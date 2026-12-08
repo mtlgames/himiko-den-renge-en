@@ -26,8 +26,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/saves/base_n0.mcd`, then from it with `tools/debug/save.py set base_n0.mcd OUT ...`:
   `edit_ok.mcd` = `--var 5=4660 --var 10=-3`; `edit_d3.mcd` = `--var 5=4660 --field disc=2`;
   `edit_items.mcd` = `--var 5=4660` plus `--byte 0x4CB+i=1` for i in 0..47 (all gifts).
-- **Last runs:** `menu_map*`, `title_menu`, `load3`, `load2`, `evmode4/5` ok this session; `e_00_*` and
-  `menu_gift_list` were started at hand-back: check `work/qa/warp/summary.tsv` and their `after.png`.
+- **Last runs:** `menu_map*`, `title_menu`, `load3`, `load2`, `evmode5`, `menu_gift_list` and all 21 `e_00_h*/r*`
+  ok. But the `e_00_*` variants all show the same shared opening at f10800: 12,000 frames do not reach the
+  v3.1/v3.2 branches. Raise their frames (try 25,000) in mkscenes.py and check that the shots differ. `evmode4`
+  was still running at hand-back (timeout now frames/10): re-run it alone.
 - **Next (phase 2, to meet done-when):**
   1. Ring commands 移動 練兵 偵察 攻撃 探索 編成 誘い (and 鍛冶/祈導, which ZMAP's ring table also lists, for special
      castles) stay on the ring with `edit_ok`: find money (map shows 0枚) and troop/target fields, set them in a
