@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (231 scenes; map menus, title menu, gift list, disc-3 load, ending variants
-  added this session; ring commands other than 情報, map item list, TACT/KAKU sub-screens, game over left).
+- **Phase:** 2. Debug tool in progress (232 scenes; session 4 added PRESS wait steps and the practice TACT battle
+  scenes; ring commands other than 情報, map item list, KAKU sub-screens, game over left).
   Last build: none yet.
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
@@ -22,6 +22,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     menu; `omake_1`/`omake_2` show only the "DISC 1 と交換" prompt (the menu is on disc 1): keep them as the
     scenes for that prompt graphic. B_/C_/N1 scenes end back at the council (mash picks 装備), FIE_C/REN_C end
     on the idle map: their talk is earlier in `after.png`.
+  - Session 4: PRESS steps `@COND` / `@+COND` (wait for RAM, optionally mashing circle; `docs/re/flow.md`), the
+    disc-1 map tutorial scripted to its practice TACT battle: `tact_tut_menu` (command cross 情報/道具/移動/方術/退却 and
+    the 情報, 道具, 方術 panels) and `tact_tut_defeat` (退却 -> 敗北 art). ZMAP prompt routine 0x8009B804 mapped.
 - **Cards (work/ is gitignored; rebuild):** `warp.py evmode7`, copy `work/qa/warp/evmode7/memcard1.mcd` to
   `work/saves/base_n0.mcd`, then from it with `tools/debug/save.py set base_n0.mcd OUT ...`:
   `edit_ok.mcd` = `--var 5=4660 --var 10=-3`; `edit_d3.mcd` = `--var 5=4660 --field disc=2`;
@@ -31,14 +34,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   v3.1/v3.2 branches. Raise their frames (try 25,000) in mkscenes.py and check that the shots differ. `evmode4`
   was still running at hand-back (timeout now frames/10): re-run it alone.
 - **Next (phase 2, to meet done-when):**
+  0. Best lead for 1-4: win the practice battle, then follow the disc-1 tutorial to the live map and save there
+     (map menu 記録) for a game-written turn-1 card with real armies/money (`work/saves/map_t1.mcd`). In the battle
+     (route `_TUT` in mkscenes.py, then circle = command cross, circle again = 移動) the cursor scrolls the 3D field
+     (`warp.py zmap1_0 --as tutH` tried right x3 + up x2 + circle: something moved, unclear what; read its p*.png).
+     Find the enemy unit position (TACT RAM) or try 移動 onto each red marker; then `@+0x800608E0=1` and
+     `@+0x800BE288=1` to step through the tutorial's next prompts (log prints the prompt index).
   1. Ring commands 移動 練兵 偵察 攻撃 探索 編成 誘い (and 鍛冶/祈導, which ZMAP's ring table also lists, for special
      castles) stay on the ring with `edit_ok`: find money (map shows 0枚) and troop/target fields, set them in a
      save, then add `menu_map_<cmd>` scenes. Prompt strings for each are in ZMAP 0x800C9548 (誰を誘いますか？ ...).
   2. Map 道具一覧 item store: still empty with every gift set. Find it (ZMAP list code; weapon/armour names at
      ZMAP 0x800C9640, 118 entries) and add a filled `menu_map_items` variant plus an item-detail shot.
-  3. TACT battle menus (HUD art 情報 道具 移動 方術 退却) and KAKU sub-screens: the overlay warps ignore input, so
-     enter a battle from the live map (攻撃 once item 1 works, or a B_ battle event), then add PRESS scenes.
-  4. Game over (負け art; not B_99/C_99, which are story events): lose a TACT/KAKU battle (poke HP) once 3 works.
+  3. TACT menus: done for the practice battle (`tact_tut_*`); still missing: 移動 target screen and a 方術 cast.
+     KAKU sub-screens: the overlay warp ignores input; reach a duel from a battle (the tutorial may have one).
+  4. Game over (負け art; not B_99/C_99, which are story events): 退却 gives 敗北 (`tact_tut_defeat`), not 負け;
+     lose a story battle or a KAKU duel (poke HP).
   5. Chapter cards: check N0-N3 and A_00 shots for the date/location cards; zoom one per card.
   6. Then re-run `warp.py --all --jobs 6` (~50 min) and confirm every scene ok.
   `--state` regen of `work/states/` is not usable: PCSX-Redux freezes on CD reads after a state load
