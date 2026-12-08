@@ -9,7 +9,7 @@ kaku	2	1		4	12000				KAKU real-time battle (leftover debug setup menu first)
 evmode1	2	1	N0		11000	0x80060119=1		tools/pcsx/memcard1.mcd	EVENT.BIN mode 1 sub-screen
 evmode2	2	1	N0		11000	0x80060119=2		tools/pcsx/memcard1.mcd	EVENT.BIN mode 2 sub-screen
 evmode3	2	1	N0		11000	0x80060119=3		tools/pcsx/memcard1.mcd	EVENT.BIN mode 3 sub-screen
-evmode4	2	1	N0		11000	0x80060119=4		tools/pcsx/memcard1.mcd	EVENT.BIN mode 4 sub-screen
+evmode4	2	1	N0		10200	0x80060119=4		tools/pcsx/memcard1.mcd	EVENT.BIN mode 4 sub-screen
 evmode5	2	1	N0		11000	0x80060119=5		tools/pcsx/memcard1.mcd	EVENT.BIN mode 5 sub-screen
 evmode7	2	1	N0		11000	0x80060119=7		tools/pcsx/memcard1.mcd	EVENT.BIN mode 7 sub-screen
 load2	2	1			6000	v0.5=4660,v0.10=-3		work/saves/edit_ok.mcd	load an edited save (save.py) on disc 2: council screen

@@ -24,8 +24,11 @@ HAND = [
     ("kaku", 2, 1, "", 4, 12000, "", "", "", "KAKU real-time battle (leftover debug setup menu first)"),
 ]
 # EVENT.BIN sub-screens: its mode byte 0x80060119 picks the handler (docs/re/flow.md); blank card in slot 1.
+# Mode 4 stalls the emulator between f10500 and f10800 (same frame on every run), after its sub-screen and the
+# council text have shown (f9600-f9900): end it at f10200.
 for _m in (1, 2, 3, 4, 5, 7):
-    HAND.append((f"evmode{_m}", 2, 1, "N0", "", 11000, f"0x80060119={_m}", "", "tools/pcsx/memcard1.mcd",
+    HAND.append((f"evmode{_m}", 2, 1, "N0", "", 10200 if _m == 4 else 11000, f"0x80060119={_m}", "",
+                 "tools/pcsx/memcard1.mcd",
                  f"EVENT.BIN mode {_m} sub-screen"))
 # Load scenes (no eve, no ovl): boot, load the card's first save; poke = what must hold in RAM after the load.
 # work/saves/edit_ok.mcd = save.py set on the card evmode7 writes (docs/re/save.md).

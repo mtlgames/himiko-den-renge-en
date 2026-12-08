@@ -2,8 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (241 scenes; session 6 fixed the ending variants, filled the map item store,
-  checked the chapter cards; the full re-run reached 184 ok before a memory kill: 57 scenes left to re-run).
+- **Phase:** 3. Identity build next (phase 2 done in session 7: all 241 scenes ok in `work/qa/warp/summary.tsv`).
   Last build: none yet.
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
@@ -47,12 +46,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `edit_items.mcd` = `--var 5=4660` plus `--byte 0x4CB+i=1` for i in 0..47 (all gifts);
   `edit_rich.mcd` = from `edit_ok.mcd`, `--field money=9999`; `edit_store.mcd` = from `edit_rich.mcd`,
   `--byte 0x830+i=1` for i in 0..95.
-- **Last runs (session 6):** `warp.py --all --jobs 6` was killed by the host for low memory after 184 of 241 scenes
-  (all 184 ok, logs newer than commit 9702c8c). Not finished: `evmode4`, `chr_13_2`..`chr_15_2`, every
-  `fie_c_*_2`, `n0_2`..`n3_2`, every `omake*_2`, every `ren_c_*_2`, `tansaku_2` (57). Re-run just those, at
-  `--jobs 3` to spare memory (list them: scenes whose `log.txt` is older than the commit or lacks "final frame").
-- **Next (phase 2, to meet done-when):**
-  0. Re-run the 57 scenes above and confirm each is ok; then phase 2's done-when is met for the current list.
+  - Session 7: re-ran the 57 scenes the memory kill left, then the E_00 variants, `load2` and the menu_map rows
+    whose summary lines the kill had lost: all 241 ok (`--jobs 3`; `--jobs 6` ran out of host memory). Shots
+    read: content in every new sheet; the dark final frames are omake fades and the "DISC 3 と交換" prompt.
+    `evmode4` stalls the emulator at f10500-10800 on every run (after its sub-screen and council text show), so
+    its scene ends at f10200 (`mkscenes.py`).
+- **Next (phase 3):** identity build: unpack each disc with dumpsxiso, repack with mkpsxiso, and test byte-identity
+  against `rom/` (disc 1 has 2 CD-DA tracks). `build.py` checks `rom.sha1` first.
+- **Moved to phase 8 (more coverage; add the scenes when a sheet needs them):**
   1. Ring 移動 and 編成 still stay on the ring with `edit_rich` (9999 money). 編成 likely needs 2+ generals in the
      castle (army table 0x80053778, 36 x 0x38, from save +0x5C0, 16 bytes each; byte 1 = castle?); 移動 may need
      an owned neighbour castle (castle table 0x800559F0, 12 bytes each, from save +0x512, 6 bytes each). 鍛冶/祈導
@@ -62,8 +63,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. TACT: a 方術 cast and the 情報/道具 panels in a real battle (`battle_n_move` reaches the command cross; the
      `battle_e_kaku` route's 方術 press moved the cursor instead: the cross needs the unit selected first). A KAKU
      win screen (勝利?): poke the enemy's KAKU HP or let a stronger general fight.
-  Items 1-2 add coverage beyond the current list; if they stall, move them to phase 8 (add scenes when a sheet
-  needs them) rather than holding phase 2.
   `--state` regen of `work/states/` is not usable: PCSX-Redux freezes on CD reads after a state load
   (`docs/skill-gotchas.md`); QA stays on cold-boot scenes.
 - Phase 5 notes (from phase 1): `EVENT1/N0.EVE` is 58,160 bytes with 16-bit jumps, so English text must move out of

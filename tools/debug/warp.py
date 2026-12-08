@@ -64,7 +64,7 @@ def overlay_entry(tree, ovl):
 def run(sc, args):
     disc = int(sc["disc"])
     frames = args.frames or int(sc["frames"])
-    # wall-clock limit: ~10 fps floor, since 6 parallel jobs run well under 60 fps (evmode4 timed out at 400 s)
+    # wall-clock limit: ~10 fps floor, since 6 parallel jobs run well under 60 fps
     timeout = max(400, frames // 10)
     tree = ROOT / f"work/disc{disc}/tree"
     out = ROOT / "work/qa/warp" / (args.as_ or sc["scene"])
