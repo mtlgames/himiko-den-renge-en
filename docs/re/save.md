@@ -1,0 +1,17 @@
+# Memory card saves (`tools/debug/save.py`, `tools/debug/save_layout.tsv`)
+
+- **verified** One save = one 8 KiB block, directory name `BISLPS-01890` + 2-digit slot (`00`..). Block +0x04: the
+  PS1 title (SJIS, e.g. `火魅子伝－恋解－１　　会議　　城０１　００：００`), +0x80..0x1FF icon frames.
+- **verified** Block +0x200: record header (byte 3 = 1, then SJIS `会議`, `1/04/1` in-game date, `城01` castle).
+- **verified** Two copies of the game image, block +0x280 and +0xB80, each 0x898 bytes, each followed by one byte:
+  the sum of its 0x898 bytes mod 256 (diffed two game-written saves: v0.5 = 0x1234 moved both images and both sums
+  by +70). The game loads a card whose first sum is broken (falls back to the second copy, not checked further).
+- **verified** Image +0x8: EVE variable bank 0 (0x200 bytes, var 0.i at +0x8 + 2i) -> 0x80085E60. Bank 3 (turn
+  counter v3.1) is not saved. Other fields from the EXE load routine 0x8001315C (`docs/re/flow.md`), not yet tested
+  by edit: +0 overlay index, +6 disc, +0x208/+0x361/+0x3DC per-character tables.
+- **verified** Save screen: EXE 0x80025D64 (load screen 0x80025540), state in gp+0xF0. Callers: EVENT.BIN
+  0x800B373C (mode 7), ZMAP 0x800ADEE4 (map menu 記録), KAKU 0x80094030; load from OPENING 0x80093724 and KAKU.
+- How the base card is made: scene `evmode7` (EVENT.BIN mode 7 = save screen; New Game data, blank card in slot 1;
+  the mash saves to slot 00) writes `work/qa/warp/evmode7/memcard1.mcd`. Copy it to `work/saves/base_n0.mcd`, then
+  `save.py set work/saves/base_n0.mcd work/saves/edit_ok.mcd --var 5=4660 --var 10=-3` makes the card the `load2` and
+  `menu_*` scenes use. `load2` asserts the edited values are in RAM after the load.

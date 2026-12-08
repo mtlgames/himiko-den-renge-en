@@ -70,3 +70,12 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   file from the host into the buffer at *0x800D190C and set the state its loader sets (above). Under EVENT.BIN the
   same files run to a black screen: they need ZMAP's display.
 - POKE items `vB.I=V` set EVE variables at the warp and again at the ZMAP injection (ZMAP init resets some).
+- **verified** Disc 1 (folder 0): ZMAP loads and runs `ZMAP1` itself at once (the prologue on the map, then a
+  map tutorial that asks for a unit move, ~f18600) and never reaches state 3; warp.lua checks the buffer instead.
+- **verified** EVENT.BIN modes (scenes `evmode1..7`, poke 0x80060119): 1 council talk, 2 equipment (外す), 3 a
+  formation screen, 4 hangs, 5 gifts (贈り物), 7 save screen (writes the card).
+- **verified** The overlay warp to ZMAP (`zmap2`, `zmap3`) shows the map but ignores input (pad reaches RAM).
+  For a live map, load a save and leave the council: scene `menu_end` (council 終了 -> map; circle on the cursor
+  selects a castle). Council hub after a load: 装備 / 贈り物 / 心鏡 / 記録 / 終了 (`menu_*` scenes).
+- PRESS (scene column `press`): a route warp.lua plays once the scene is ready, with a shot `pNN.png` after each
+  step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).

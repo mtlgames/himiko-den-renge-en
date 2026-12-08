@@ -18,4 +18,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [font.md](font.md) | HMKKNJ.DAT font, box size | verified |
 | [graphics.md](graphics.md) + [graphics_text.tsv](graphics_text.tsv) | image formats (VLZ, DVE, DVEB, TIM, LZD), static sweep, every image with text | verified (decoded; every sheet reviewed) |
 | [flow.md](flow.md) | main loop, overlay switching, disc id, EVENT/ZMAP script loading, EVE variables, how the warp works | verified (disassembly + warp runs) |
+| [save.md](save.md) | memory card save format, sums, save/load screen code, how the base card is made | verified (game-written saves diffed; an edited save loads) |
 | [emulator.md](emulator.md) | boot timeline, New Game route, savestates | verified (runs in work/qa) |

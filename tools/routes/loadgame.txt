@@ -1,0 +1,9 @@
+# Cold boot disc 2 or 3 -> title -> load screen (those discs offer only Load) -> the first save on card 1.
+# warp.py mashes circle after this: confirm the save, then the council (会議) screen opens. Loaded by ~f2760.
+1500 -
+4 start
+300 -
+4 start
+300 -
+4 start
+300 -

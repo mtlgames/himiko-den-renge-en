@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (warp done for every EVE script and overlay; save.py, menus, review left).
+- **Phase:** 2. Debug tool in progress (warp for every EVE script and overlay, save.py and council menus done;
+  map menus, battle sub-screens, visual review left).
   Last build: none yet.
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
@@ -16,18 +17,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
     **188/189 ok** (`work/qa/warp/summary.tsv`); a pixel check found every ok scene shows frames that are neither
     black nor the idle map. Helpers: `evevars.py` (vars each script tests), `evestats.py`, `tools/lua/probe_flow.lua`,
     `probe_words.lua`.
+- **Done (phase 2, session 2):** `zmap1_0` ok (ZMAP on disc 1 loads ZMAP1 itself; warp.lua checks the buffer).
+  Scene columns `press` (route played when the scene is ready, shot `pNN.png` per step) and `sav` (card). EVENT.BIN
+  sub-screens `evmode1/2/3/5/7` (council talk, equipment, formation, gifts, save screen). `tools/debug/save.py`
+  (info/check/set, layout `save_layout.tsv`, format `docs/re/save.md`): an edited save loads on disc 2 and the
+  edited vars are in RAM (`load2` ok). Council menu scenes `menu_equip/gift/kokoro/save/end` all ok; `menu_end`
+  reaches a live world map. 201 scenes.
+- **Rebuild the cards (work/ is gitignored):** `warp.py evmode7`, copy `work/qa/warp/evmode7/memcard1.mcd` to
+  `work/saves/base_n0.mcd`, then `save.py set work/saves/base_n0.mcd work/saves/edit_ok.mcd --var 5=4660 --var 10=-3`.
 - **Next (phase 2, to meet done-when):**
-  1. `zmap1_0` (EVENT0/ZMAP1, prologue map, interpreter 2) fails: ZMAP on disc 1 never reaches state 3 or uses
-     another buffer/state (ZMAP 0x80092F50 loads it; check 0x800AE134). Fix or reach it by warping to A_00 and
-     letting the prologue hand over.
-  2. Visual review of each `work/qa/warp/<scene>/after.png` (read-only pass in chunks); fix pokes for scenes that
+  1. Map menus from `menu_end`'s live map (circle on the cursor selects a castle; find the ターン終了/記録/道具一覧
+     menu, the item list, unit move, the 祈導 fortune screens) as `menu_map_*` scenes. The overlay-warp maps
+     (`zmap2`, `zmap3`) ignore input: base map scenes on a loaded save instead.
+  2. `evmode4` hangs (exit 124): find what mode 4 needs, or drop it with a note.
+  3. Visual review of each `work/qa/warp/<scene>/after.png` (read-only pass in chunks); fix pokes for scenes that
      show the wrong thing (e.g. talk scripts ending early: try other v3.1 values from `evevars.py`).
-  3. Menus and screens not yet in the list: ZMAP command menus and submenus (press routes after map idle: add an
-     `L.press` queue to warp.lua), KAKU status/army screens, save/load screen (EXE strings 記録します...), config,
-     OMAKE menu entries, game over (B_99/C_99?), chapter cards (check N0-N3 shots), ending E_00 variants (v3.2).
-  4. `tools/debug/save.py`: get a game-written memory card save (find the save menu, KAKU.BIN データセーブ or
-     ZMAP), map layout from the EXE save-load copy at 0x8001315C (`docs/re/flow.md`), checksum, test edits load.
-  5. `--state` regen of `work/states/` for key scenes.
+  4. Still missing: KAKU (real-time battle; has a leftover debug setup menu) and TACT sub-screens, config, OMAKE
+     menu entries, game over (B_99/C_99?), chapter cards (check N0-N3 shots), ending E_00 variants (v3.2), disc-3
+     load scene (save with disc byte 2: `save.py set --field disc=2`, test).
+  5. `--state` regen of `work/states/`: savestates freeze PCSX-Redux once the game reads the CD (see
+     `docs/skill-gotchas.md`), so keep QA on cold-boot scenes; states only for non-CD probes.
 - Phase 5 notes (from phase 1): `EVENT1/N0.EVE` is 58,160 bytes with 16-bit jumps, so English text must move out of
   the EVE files or jumps widen; VLZ/DVE encoders are needed for name plates/cards/UI art; free-space gaps EVENT
   0x800D99D0 and ZMAP 0x800D4FC8 need a trap-fill test; odd-address strings in `text.md`.

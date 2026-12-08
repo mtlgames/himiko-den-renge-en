@@ -39,9 +39,35 @@ end
 
 local f, prev, done = 0, nil, false
 WARPED = false   -- other hook scripts can test this
+-- LOADGAME: no warp; the route loads a save from the card (tools/routes/loadgame.txt). Proof of the load: once
+-- OPENING hands over, every EXPECT item ("vB.I=V" or "0xADDR=V", as POKE) holds in RAM, so the edited save
+-- (tools/debug/save.py) was accepted and copied in, not refused as corrupt.
+local function holds(spec)
+  for item in string.gmatch(spec or "", "[^,]+") do
+    local a, v = item:match("^%s*(0x%x+)=(%-?%d+)%s*$")
+    if a then
+      if u8(tonumber(a)) ~= tonumber(v) % 256 then return false end
+    else
+      local b, i, x = item:match("^%s*v(%d+)%.(%d+)=(%-?%d+)%s*$")
+      if not b then error("bad EXPECT item: " .. item) end
+      local addr = 0x80085E60 + tonumber(b) * 0x200 + tonumber(i) * 2
+      if u8(addr) + u8(addr + 1) * 256 ~= tonumber(x) % 65536 then return false end
+    end
+  end
+  return true
+end
+if LOADGAME then done = true end
 L.on_frame(function()
   f = f + 1
   local ovl = s16(0x800608E0)
+  if LOADGAME and not LOADED and prev == 6 and ovl ~= 6 then HANDOVER = f end
+  if LOADGAME and not LOADED and HANDOVER and holds(EXPECT) then
+    LOADED = f
+    WARPED = HANDOVER
+    L.log(string.format("warp f%d (save loaded, overlay %d)", HANDOVER, ovl))
+    L.log(string.format("loaded f%d expect %s", f, EXPECT or ""))
+    if PRESS then MASH = 0 end  -- menu scenes: PRESS drives the menu from its first screen
+  end
   if not done and ovl == 6 and DISC and DISC > 0 then w8(0x800608AC, 0) end
   if not done and prev == 6 and ovl == 0 then
     -- OPENING just chose New Game: EVENT.BIN is about to load and reads these on entry.
@@ -77,6 +103,20 @@ L.on_frame(function()
   if ZFILE and LOADED and not ZDONE then
     local st = u8(0x800C8AE8) + u8(0x800C8AE9) * 256
     if st == 3 then IDLE = IDLE or f else IDLE = nil end
+    -- ZMAP may load the file itself (disc 1 runs EVENT0/ZMAP1, the prologue on the map, at once and never goes
+    -- idle): then the buffer already starts with the file's bytes and there is nothing to inject.
+    if not ZHEAD then
+      local fh = assert(io.open(ZFILE, "rb")); ZHEAD = fh:read(64); fh:close()
+    end
+    local b = u8(0x800D190C) + u8(0x800D190D) * 256 + u8(0x800D190E) * 65536 + 0x80000000
+    if u8(0x800D190F) == 0x80 then
+      local same = true
+      for i = 1, #ZHEAD do if u8(b + i - 1) ~= ZHEAD:byte(i) then same = false; break end end
+      if same then
+        ZDONE = f
+        L.log(string.format("zmap script f%d loaded by ZMAP itself -> %08X", f, b))
+      end
+    end
   end
   if ZFILE and LOADED and not ZDONE and IDLE and f >= IDLE + 30 then
     local fh = assert(io.open(ZFILE, "rb")); local data = fh:read("*a"); fh:close()
@@ -94,5 +134,35 @@ L.on_frame(function()
     ZDONE = f
     L.log(string.format("zmap script f%d %d bytes -> %08X kind %d", f, #data, buf, ZKIND or 1))
   end
+  -- PRESS: a route ("FRAMES KEYS;FRAMES KEYS;...") played once the scene is ready: ZMAP idle 30 frames (state 3)
+  -- for map scenes, else PRESS_AT frames (default 300) after the load proof. The mash stops then, and a shot
+  -- p<NN>.png is taken at the end of each step, so menu scenes show every screen they open.
+  if PRESS and LOADED and not PSTART then
+    local ready
+    if OVL == 1 and not ZFILE then
+      local st = u8(0x800C8AE8) + u8(0x800C8AE9) * 256
+      if st == 3 then PIDLE = PIDLE or f else PIDLE = nil end
+      ready = PIDLE and f >= PIDLE + 30
+    else
+      ready = (ZFILE and ZDONE and f >= ZDONE + (PRESS_AT or 300)) or (not ZFILE and f >= LOADED + (PRESS_AT or 300))
+    end
+    if ready then
+      PSTART = f
+      MASH = 0
+      PSHOTS = {}
+      local t, k = f, 0
+      for step in string.gmatch(PRESS, "[^;]+") do
+        local n, keys = step:match("^%s*(%d+)%s+(%S+)%s*$")
+        if not n then error("bad PRESS step: " .. step) end
+        L.press(keys, tonumber(n))
+        t = t + tonumber(n)
+        k = k + 1
+        PSHOTS[t] = string.format("p%02d.png", k)
+      end
+      PEND = t
+      L.log(string.format("press f%d %d steps, ends f%d", f, k, t))
+    end
+  end
+  if PSHOTS and PSHOTS[f] then L.shot(PSHOTS[f]) end
   prev = ovl
 end)

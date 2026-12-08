@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
 SCENES = ROOT / "tools/debug/scenes.tsv"
-COLS = ["scene", "disc", "folder", "eve", "ovl", "frames", "poke", "note"]
+COLS = ["scene", "disc", "folder", "eve", "ovl", "frames", "poke", "press", "sav", "note"]
 OVL_BASE = 0x800911B0
 OVL_FILES = {0: "EVENT.BIN", 1: "ZMAP.BIN", 3: "TACT.BIN", 4: "KAKU.BIN", 6: "OPENING.BIN", 7: "STAFF.BIN"}
 EXE_OVL_TABLE = 0x800528A8 - 0x8000F800  # name[32] + entry, 36 bytes each
@@ -65,8 +65,12 @@ def run(sc, args):
     disc = int(sc["disc"])
     tree = ROOT / f"work/disc{disc}/tree"
     out = ROOT / "work/qa/warp" / sc["scene"]
+    # No eve and no ovl: a load scene. The route loads the card's first save; the poke column is then what must
+    # hold in RAM after the load (warp.lua EXPECT), not something to write.
+    load = not sc["eve"] and not sc["ovl"]
+    route = "loadgame.txt" if load else "newgame.txt"
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue(disc, args.build)),
-           "--out", str(out), "--route", str(ROOT / "tools/routes/newgame.txt"),
+           "--out", str(out), "--route", str(ROOT / "tools/routes" / route),
            "--frames", str(args.frames or int(sc["frames"])), "--mash", "40", "--mash-key", "circle",
            "--shot-every", "300", "--timeout", "400", "--script", str(ROOT / "tools/debug/warp.lua"),
            "--var", f"DISC={int(sc['folder'])}"]
@@ -89,10 +93,17 @@ def run(sc, args):
         off = entry - OVL_BASE
         cmd += ["--var", f"OVL={ovl}", "--var", f"OVLHEAD={lua_str(code[off:off + 16].hex().upper())}",
                 "--var", f"OVLHEAD_AT={entry:#x}"]
-    if sc["poke"]:
+    if load:
+        cmd += ["--var", "LOADGAME=true", "--var", f"EXPECT={lua_str(sc['poke'])}"]
+    elif sc["poke"]:
         cmd += ["--var", f"POKE={lua_str(sc['poke'])}"]
     if args.state:
         cmd += ["--state-out", str(ROOT / "work/states" / f"{sc['scene']}.sstate")]
+    card = args.sav or (sc["sav"] and str(ROOT / sc["sav"]))
+    if card:  # the game's writes land in <out>/memcard1.mcd; the file given is never written
+        cmd += ["--sav", card]
+    if sc["press"]:
+        cmd += ["--var", f"PRESS={lua_str(sc['press'])}"]
     for x in args.probe or []:  # extra hook scripts, e.g. tools/lua/probe_words.lua
         cmd += ["--script", str(ROOT / x)]
     for x in args.var or []:
@@ -121,6 +132,7 @@ def main():
     ap.add_argument("--frames", type=int, help="override every scene's frame count")
     ap.add_argument("--build", action="store_true", help="warp on build/ discs instead of rom/")
     ap.add_argument("--state", action="store_true", help="save work/states/<scene>.sstate at the end")
+    ap.add_argument("--sav", help="PS1 memory card for slot 1 (overrides the scene's sav column)")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--probe", action="append", help="extra --script for emu.py (repo-relative), repeatable")
     ap.add_argument("--var", action="append", help="extra --var for emu.py, repeatable")
