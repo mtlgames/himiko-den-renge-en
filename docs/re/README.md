@@ -14,5 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [files.md](files.md) | disc layout, which files hold what, cross-disc duplicates | verified (sha1 compare) |
 | [eve.md](eve.md) | EVE interpreter, op table, expressions, jump offsets, text encoding, text ops, box size | verified (EXE tables + whole-corpus parse, `tools/eve.py check`) |
-| [text.md](text.md) | text sites outside EVE (overlays, VLY, DAT, LZD) | first scan only |
+| [text.md](text.md) | text sites outside EVE, pointer forms, EVE size limits, heap and free space | verified (xref, loaders); free-space gaps are candidates |
+| [font.md](font.md) | HMKKNJ.DAT font, box size | verified |
+| [graphics.md](graphics.md) + [graphics_text.tsv](graphics_text.tsv) | image formats (VLZ, DVE, DVEB, TIM, LZD), static sweep, every image with text | verified (decoded; every sheet reviewed) |
 | [emulator.md](emulator.md) | boot timeline, New Game route, savestates | verified (runs in work/qa) |

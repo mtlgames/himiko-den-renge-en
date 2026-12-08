@@ -20,9 +20,48 @@ EVENT0 is the prologue, disc 2 EVENT1 and disc 3 EVENT2 the two halves of the st
 | `KAKU.BIN` | 133 | status/army screens, save menu (データセーブ) | 0x800911B0 + offset |
 | `OPENING.BIN` 9, `GRED.BIN` 7, `STAFF.BIN` 2, `OPENING/*.DAT` 30 | | not yet sampled | |
 
-Strings there are reached from code by lui/addiu pairs or pointer tables (`tools/recon.py xref ADDR --ovl X.BIN`);
-longer English needs relocation into free space found per overlay (open). `TACTDATA/*.LZD` (317 files) are
-compressed (header starts `40 10 00 00`); format unread.
+`TACTDATA/*.LZD` are LZSS-compressed images and map data, no plain text (`graphics.md`). `GRED.BIN` is a
+developer graphics editor (ランダム作成, セーブ, ロード, スケール; no code references found, likely unused). The
+OPENING.BIN/STAFF.BIN runs are noise.
+
+## Pointer forms (`tools/strrefs.py`, **verified** by xref over EXE + overlay, 2026-12-08)
+
+String start (back to the previous NUL) -> how code reaches it:
+| File | pointer word (tables) | lui/addiu pair | none found |
+|---|---|---|---|
+| EXE | 149 | 8 | 11 |
+| EVENT.BIN | 144 | 19 | 13 |
+| ZMAP.BIN | 260 | 56 | 29 |
+| TACT.BIN | 15 (+2 both) | 106 | 11 |
+| KAKU.BIN | 91 | 22 | 13 |
+
+Almost every "none" is image/code bytes that decode as SJIS. Real strings with no direct reference are few and
+start at odd addresses (EVENT ＳＴＡＲＴで終了 0x80092FCD, ZMAP を編成してください 0x80091515 and
+まだまだ経験不足のようだな、0x8009175D): probably the tail of a string reached by base+offset; check each one at
+extraction. So the overlay inserter must rewrite pointer words and lui/addiu pairs (both halves; the low half can sit
+up to 16 instructions after the lui, `strrefs.py` uses the recon.py rules). `work/strrefs.tsv` lists every string.
+
+## EVE size limits (**verified** from the loaders, 2026-12-08)
+
+- EVENT.BIN loads `\EVENT%d\%s` into a `malloc(0x10000)` buffer (EVENT.BIN 0x80093640 -> 0x800936F0); ZMAP.BIN loads
+  B_/C_/FIE_C_/TANSAKU/ZMAP1 into `malloc(0x18000)` (ZMAP.BIN 0x80094864, pointer 0x800D190C).
+- Jump targets are 16-bit offsets from file start, so 65,535 bytes is a hard ceiling whatever the buffer.
+- Largest files: `EVENT1/N0.EVE` 58,160 bytes (32,853 of them text), `EVENT2/N0.EVE` 53,551, then FIE_C_06 ~33 KB.
+  Text is 37% of all EVE bytes. English roughly doubles the text bytes, so N0 cannot keep its text inline:
+  **phase 5 needs text moved out of the EVE files** (e.g. text op -> id into a per-file English bank loaded on the
+  heap, which has 1.1 MB: below) or 32-bit jumps. Decide at the engine spike.
+
+## Free space and RAM (2026-12-08)
+
+- Overlays all load at 0x800911B0; each file ends in its own BSS (zero-filled in the file and **in use**: EVENT.BIN's
+  globals 0x800BAE84.. are there), so the zero runs inside overlay files are not free space.
+- Heap (K&R malloc 0x8002EEC4, init 0x8002EE64(base, size), free list at 0x800568A0), set per overlay:
+  EVENT 0x800DD000 + 0x11B000, ZMAP 0x800E0000 + 0x118000, KAKU computed from a table (ends at 0x801F8000),
+  EXE boot 0x8015A000 + 0x96000; STAFF (0x80091208) and OPENING (0x8009133C, 0x80094314) init their own (bounds
+  not read yet). TACT.BIN has no heap-init call (inherits ZMAP's? unverified).
+- **Candidates** (guess: unreferenced gap between overlay end and heap start; trap-fill and tour before use):
+  EVENT.BIN 0x800D99D0-0x800DD000 (13,872 bytes), ZMAP.BIN 0x800D4FC8-0x800E0000 (45,112 bytes).
+- EXE zero runs >= 256 bytes total 10 KB (largest 0x80056925, 4,203 bytes); unverified, probably BSS too.
 
 **verified noise** (graphics data that happens to decode as SJIS: no readable runs with `--min 4`): `KAKU/*.VLY`,
 `PUPPET/*.VLY`, `ZMAP/*.DAT` (TEISATU, MAP0, CLOUD, ETC), `KAKU/*.UPL/UMP/TRS/TRD`. Text drawn inside those images

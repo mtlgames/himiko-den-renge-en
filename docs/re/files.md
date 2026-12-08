@@ -14,12 +14,12 @@ each shared file can be written to all three discs. Event scripts differ per dis
 | `EVENT1/*.EVE` | 2 (81 files, 1.08 MB) | main story: `B_*` battle events, `CHR_*`, `FIE_C_*` (field/talk), `N0-N3` (narrative), `REN_C_*` (romance), `TANSAKU` (explore) |
 | `EVENT2/*.EVE` | 3 (80 files, 1.11 MB) | same naming as EVENT1 for the second half |
 | `EVENT.BIN` (297 KB) | all | Shift-JIS strings (209 runs): likely event/system tables |
-| `TACT.BIN` (220 KB), `TACTDATA/*.LZD` (317) | all | tactics battle; `.LZD` = LZ-compressed (format not yet read) |
+| `TACT.BIN` (220 KB), `TACTDATA/*.LZD` (317) | all | tactics battle; `.LZD` = LZSS (`tools/lzd.py`): TIMs, SCENE map packs (`graphics.md`) |
 | `KAKU.BIN` (292 KB), `KAKU/*.VLY/UPL/UMP/TRS/TRD` | all | KAKU (character/status?) data; `KSGR*`, `KSBK*`, `KSMG*`, `KSP*`, `KSSTATE*.VLY` hold SJIS runs |
 | `ZMAP.BIN`, `ZMAP/*.DAT` | all | world map; `TEISATU.DAT` (scouting), `ETC.DAT` |
 | `PUPPET/*.VLY`, `ITEMPIC.PCK` | all | sprite/puppet layouts with SJIS labels (names?) |
 | `HMKKNJ.DAT` (65,536) | all | game font (name: HiMiKo KaNJi); not a plain 1bpp bitmap at 16 or 32 px rows; zlib ratio 0.84 (packed/compressed?) |
-| `FACEDATA.CHM`, `EVCGDATA.CHM`, `NAMEDATA.CHM`, `STAFF.CHM` | all | image archives: faces, event CGs, name plates (graphics text!), staff roll |
+| `FACEDATA.CHM`, `EVCGDATA.CHM`, `NAMEDATA.CHM`, `STAFF.CHM` | all | image archives (offset/size pairs of DVE/DVEB images, `graphics.md`): faces, event CGs and cards, name plates, staff roll |
 | `STAFF.BIN` | all | staff roll script |
 | `OPENING.BIN`, `OPENING/OPENING0.DAT` | all | opening sequence (vertical kanji text seen in the attract intro) |
 | `BG/*.TIM` | all | 102 backgrounds |

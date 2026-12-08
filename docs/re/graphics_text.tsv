@@ -1,0 +1,762 @@
+file	offset	kind	size	lang	use	text (reviewer transcription, best effort)
+BG/CHBG036A.TIM	0x0	TIM	320x240	jp	sign	(vertical paper sign on the left post of the festival stage; too small to read)
+BG/CHBG051A.TIM	0x0	TIM	320x240	jp	sign	(possible shop sign or price tags on the stall; uncertain, too small to read)
+BG/CHBG069A.TIM	0x0	TIM	512x240	jp	other	(lettering on the coin held by the snow maneki-neko statue, probably 千万両; uncertain)
+BG/CHBG083A.TIM	0x0	TIM	320x240	jp	sign	(kanji labels on the sake barrels and bottles in the liquor shop; too small to read)
+EVCGDATA.CHM	0x14e0	DVE	320x144	jp	title card	1999年 5月 九州――
+EVCGDATA.CHM	0xbd98	DVE	320x144	jp	title card	発掘現場
+EVCGDATA.CHM	0x21fb4	DVE	320x144	jp	title card	九州総合大学
+EVCGDATA.CHM	0x2d5c4	DVE	320x144	jp	title card	九州総合大学考古学研究所
+EVCGDATA.CHM	0x65a28	DVE	320x144	jp	logo	天 (circled emblem on chest)
+EVCGDATA.CHM	0x69bd8	DVE	320x144	jp	logo	天 (circled emblem on chest)
+EVCGDATA.CHM	0x71984	DVE	320x144	jp	logo	天 (circled emblem on chest)
+EVCGDATA.CHM	0x7982c	DVE	320x144	jp	logo	天 (partly hidden circled emblem, bottom left)
+EVCGDATA.CHM	0x82688	DVE	320x144	jp	logo	天 (circled emblem on chest)
+EVCGDATA.CHM	0x177c18	DVE	72x120	jp	name plate	蛇渇 / 左道士監 / 狗根国
+EVCGDATA.CHM	0x30ae08	DVE	400x240	jp	story card	耶麻台国の残党が挙兵し 狗根国軍を打ち破り 国府城を落としたという事実は... (ends: 身を投じようとする人間が現れるようになっていた)
+EVCGDATA.CHM	0x386210	DVE	64x144	jp	name plate	紫香楽 / 征西都督府長官
+EVCGDATA.CHM	0x390148	DVE	96x144	jp	name plate	天目 / 月輪将軍 / 四天王 / 九洲占領軍
+EVCGDATA.CHM	0x3c8500	DVE	320x144	jp	other	stylised glyphs on banners above the fortress (not sure they are real characters)
+EVCGDATA.CHM	0x4745ac	DVE	72x128	jp	name plate	平八郎 / 艦長(?) / 機動要塞枇杷島
+EVCGDATA.CHM	0x4ec850	DVE	320x256	mixed	other	YOU WON!! / 負け
+EVCGDATA.CHM	0x4f6ef4	DVE	320x144	jp	menu label	今週のデートスポット
+EVCGDATA.CHM	0x58e7d4	DVE	128x136	jp	name plate	鋼雷 / 飛燕将軍 / 四天王 / 九洲占領軍
+EVCGDATA.CHM	0x59abf0	DVE	88x128	jp	name plate	帖佐 / 氷蒼将軍 / 四天王 / 九洲占領軍
+EVCGDATA.CHM	0x5a30d8	DVE	80x80	jp	name plate	雲母 / 月影将軍 / 四天王 / 九洲占領軍
+EVCGDATA.CHM	0x5c2368	DVE	640x240	jp	story card	... (long vertical passage, too small to read on the sheet)
+EVCGDATA.CHM	0x602ccc	DVE	80x120	jp	name plate	東山 / 常勝将軍 / 上将軍 / 狗根国
+EVCGDATA.CHM	0x60a0e4	DVE	104x128	jp	name plate	?青 (first glyph cut off) / 黄泉将軍 / 上将軍 / 狗根国
+EVCGDATA.CHM	0x629f44	DVE	88x112	jp	story card	翌日 狗根国軍から 天目の姿が 消えた (tiles stored out of order)
+EVCGDATA.CHM	0x7b2e28	DVE	32x72	jp	title card	国府城
+EVCGDATA.CHM	0x7b3938	DVE	24x72	jp	title card	同地下
+EVCGDATA.CHM	0x7b4208	DVE	32x104	jp	title card	暗黒神殿
+EVCGDATA.CHM	0x7c3424	DVE	32x72	jp	title card	狗根国
+EVCGDATA.CHM	0x7c3f34	DVE	32x112	jp	title card	征西都督府
+EVCGDATA.CHM	0x7c4f44	DVE	320x144	jp	sign	乱 / 重丘城(?) (map label)
+EVCGDATA.CHM	0x7dd984	DVE	320x144	mixed	menu label	九峪 Lv 1 HP 96/96 NORMAL / 情報 道具 移動 方術 退却 / 命令 / 戦場ノ図
+EVCGDATA.CHM	0x7e76f0	DVE	320x144	jp	menu label	準備中 / 準備完了 / 戦場ノ図
+EVCGDATA.CHM	0x823668	DVE	320x248	jp	menu label	おんがく / イベント絵 / ムービー / おまけもーど
+EVCGDATA.CHM	0x836e78	DVE	256x136	jp	menu label	おんがく / イベント絵 / ムービー + kanji numerals 一二三四五六七八九〇
+EVCGDATA.CHM	0x83ccc0	DVE	320x144	jp	story card	このかんざしはお前が嫁に行く時に渡そうと思っていた... (ends: 織部 幸せになれ)
+EVCGDATA.CHM	0x86f244	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　伊万里　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x870460	DVE	320x144	jp	sign	乱 (large brush kanji, top-left); map label 高千穂城 (best guess; small and blurry)
+EVCGDATA.CHM	0x87a144	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　志野　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x87b62c	DVE	24x144	jp	title card	旧耶麻台国王都 (vertical brush text)
+EVCGDATA.CHM	0x87c5bc	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　星華　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x87d790	DVE	40x112	jp	title card	耶牟原城 (vertical brush text)
+EVCGDATA.CHM	0x87eb20	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　藤那　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x887190	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　香蘭　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x888374	DVE	320x144	jp	story card	こうして / 耶麻台国復興の戦いに / 活躍した　只深　は / 第十三代火魅子の座に / 就くこととなった――
+EVCGDATA.CHM	0x893c9c	DVE	320x144	jp	other	天 (circled kanji emblem on the creature's bib)
+EVCGDATA.CHM	0x8d5ba8	DVE	320x144	jp	other	glowing glyphs on the pillars, maybe 乱 (uncertain; possibly ornament)
+EVCGDATA.CHM	0xbee280	DVE	320x144	jp	sign	わたしおめでとう (best guess; hand-lettered banner, top-left)
+EVCGDATA.CHM	0xce65a0	DVE	320x144	jp	other	dark red background shapes that may be sound-effect kana (uncertain)
+EVCGDATA.CHM	0xd41ddc	DVE	320x144	other	other	small marking on the machine, looks like ーハ (uncertain, tiny)
+EVCGDATA.CHM	0xe361fc	DVE	320x144	jp	sign	vertical shop signboards in the street (illegible at this size)
+EVCGDATA.CHM	0xe40f38	DVE	320x144	jp	sign	small placard signs on stakes, top-left (illegible)
+EVCGDATA.CHM	0xe83fd4	DVE	320x144	jp	sign	festival banners and nobori with vertical lettering (illegible)
+EVCGDATA.CHM	0xf0b4f0	DVE	320x144	jp	other	sake bottle and jar labels on the shelf (probably lettering, illegible)
+EVCGDATA.CHM	0xf57f18	DVE	320x240	jp	other	red stylised lettering on the apron, maybe やまと (uncertain)
+EVCGDATA.CHM	0xf86f8c	DVE	320x240	jp	other	brush character on the gourd/bottle, maybe 酒 (stylised)
+EVCGDATA.CHM	0x116f97c	DVE	320x144	jp	sign	(uncertain) red glyph-like markings on the two pillars; probably decorative runes rather than text
+EVCGDATA.CHM	0x1283fc0	DVE	320x144	jp	sign	(uncertain) the same red glyph-like markings on the pillars behind the character; probably decorative
+EVCGDATA.CHM	0x13ca8f4	DVE	320x144	mixed	other	火魅子伝 (logo, himikoden) DISC 1 と交換してください
+EVCGDATA.CHM	0x13cc73c	DVE	320x144	mixed	other	火魅子伝 (logo, himikoden) DISC 2 と交換してください
+EVCGDATA.CHM	0x13ce5b4	DVE	320x144	mixed	other	火魅子伝 (logo, himikoden) DISC 3 と交換してください
+EVCGDATA.CHM	0x13d0428	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 良馬調達 / 夏祭り; 鷹狩り / 海水浴; 矢ガモ反対！ / 月見; ... / 雪遊び; キャンプ / 潮干狩り; ...1 / ...2
+EVCGDATA.CHM	0x13e3c38	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 恐怖のダンス教室 / 雪遊び; 一座の思い出 / 潮干狩り; 夏祭り / ×; 海水浴 / ×; 月見 / ×; 七夕 / ×
+EVCGDATA.CHM	0x13f7448	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 雨ごい / 七夕; 堤防 / 雪遊び; 軍事訓練 / 潮干狩り; 夏祭り / ×; 海水浴 / ×; 月見 / ×
+EVCGDATA.CHM	0x140ac58	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 博打 / 七夕; ゴキブリ退治 / 雪遊び; 軍事訓練 / 潮干狩り; 夏祭り / ×; 海水浴 / ×; 月見 / ×
+EVCGDATA.CHM	0x141e468	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 乾布摩擦 / 月見; 異種格闘技戦！ / 七夕; クンフーつんでる？ / 雪遊び; 桃園の誓い / 潮干狩り; 麻雀 / ×; 海水浴 / ×
+EVCGDATA.CHM	0x1431c78	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; お墓参り / 月見; お宝鑑定だ / 七夕; 営業は辛いよ / 雪遊び; やけ食い / 潮干狩り; 夏祭り / ×; 海水浴 / ×
+EVCGDATA.CHM	0x1445488	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 武器の交換 / 海水浴; 稲妻落とし / 月見; 下着ドロ退治 / 七夕; 煙幕 / 雪遊び; 軍事訓練 / 潮干狩り; 夏祭り / ×
+EVCGDATA.CHM	0x1458c98	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; やけ食い / 潮干狩り; 夏祭り / ×; 海水浴 / ×; 月見 / ×; 七夕 / ×; 雪遊び / ×
+EVCGDATA.CHM	0x146c4a8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; ボート / 雪遊び; 合コン / 潮干狩り; 踊るよ / ×; やけ食い / ×; 海水浴 / ×; 七夕 / ×
+EVCGDATA.CHM	0x147fcb8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 料理は？ / 初詣; 除霊 / 海水浴; トイレ掃除 / 七夕; 盆栽 / 雪遊び; 釣り / 潮干狩り; 軍事訓練 / ×
+EVCGDATA.CHM	0x14934c8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 女相撲 / 海水浴; 石蹴り / 七夕; 早朝マラソン / 雪遊び; 未確認飛行物体 / 潮干狩; 勇猛vs恐竜 / ×; やけ食い / ×
+EVCGDATA.CHM	0x14a6cd8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; フライングカーペット / 雪遊び; お菓子作り / 潮干狩り; 似合う？ / ×; 踊るよ / ×; 海水浴 / ×; 七夕 / ×
+EVCGDATA.CHM	0x14ba4e8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; 墓参り / 海水浴; 夜回り / 月見; 宝の地図 / 七夕; ひなたぼっこ / 雪遊び; やけ食い / 潮干狩り; 夏祭り / ×
+EVCGDATA.CHM	0x14cdcf8	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; こんにちわ赤ちゃん / 月見; 貝殻拾い / 七夕; 健康診断 / 雪遊び; お風呂修理 / 潮干狩り; 夏祭り / ×; 海水浴 / ×
+EVCGDATA.CHM	0x14e1508	DVE	320x248	jp	menu label	イベント絵 / 顔絵 / 前のメニュー; モンキーダンス / 夏祭り; 陶器焼き / 海水浴; バックハンド / 月見; リンボーダンス / 七夕; 踊るよ / 雪遊び; やけ食い / 潮干狩り
+EVCGDATA.CHM	0x14f50a8	DVE	320x144	jp	title card	第一軍団 軍団長 九峪 / 直属部隊長 清瑞 (vertical)
+EVCGDATA.CHM	0x14fe3e4	DVE	320x144	jp	title card	第二軍団 軍団長 伊万里 / 直属部隊長 上乃 (vertical)
+EVCGDATA.CHM	0x1508784	DVE	320x144	jp	title card	第三軍団 軍団長 志野 / 直属部隊長 珠洲 (vertical)
+EVENT.BIN	0x28468	VLZ	56x16	jp	menu label	枚 (counter label with icon)
+FACEDATA.CHM	0x8b6d98	DVE	120x240	jp	other	天 (circled emblem on costume)
+FACEDATA.CHM	0x8bbbfc	DVE	120x240	jp	other	天 (circled emblem on costume)
+FACEDATA.CHM	0x8c0d84	DVE	120x240	jp	other	天 (circled emblem on costume)
+FACEDATA.CHM	0x8c5c38	DVE	120x240	jp	other	天 (circled emblem on costume, partly hidden by hands)
+FACEDATA.CHM	0x8ca7cc	DVE	120x240	jp	other	天 (circled emblem on costume)
+FACEDATA.CHM	0x8cf2e0	DVE	120x240	jp	other	天 (circled emblem on costume)
+FACEDATA.CHM	0x8dd344	DVE	120x240	jp	other	天 (circled emblem on costume, dark palette)
+FACEDATA.CHM	0x8e1f4c	DVE	120x240	jp	other	天 (circled emblem on costume, dark palette)
+FACEDATA.CHM	0x9a739c	DVE	120x240	jp	other	(uncertain) black brush-stroke emblem on white hood, possibly a stylised kanji, unreadable at sheet scale
+FACEDATA.CHM	0x9ac5bc	DVE	120x240	jp	other	(uncertain) same hood emblem as #2691
+FACEDATA.CHM	0xa35734	DVE	120x240	jp	other	(uncertain) red brushed glyph on hat/talisman front, looks like a stylised character, unreadable at sheet scale; dark mark below may be a second glyph
+KAKU/KSP000.VLY	0x0	VLZ	256x256	jp	menu label	遅早元疲禁攻防
+KAKU/KSP004.VLY	0x0	VLZ	256x128	jp	other	呆 争 (small brush kanji on a texture; my reading is uncertain)
+KAKU/KSP005.VLY	0x0	VLZ	256x128	jp	other	八 / 子? (brush glyphs; may only be a costume pattern)
+KAKU/KSP008.VLY	0x0	VLZ	256x128	jp	other	大 凶凶 (red kanji on a texture)
+KAKU/KSP042.VLY	0x0	VLZ	256x128	jp	other	怨 (single kanji on a texture)
+KAKU/KSP043.VLY	0x0	VLZ	256x128	jp	other	風? (vertical orange brush script on a white band; my reading is uncertain)
+KAKU/KSP049.VLY	0x0	VLZ	256x128	jp	other	忍? (large grey brush strokes, possibly stylised kanji)
+KAKU/KSP054.VLY	0x0	VLZ	256x128	jp	other	鉄? (small red kanji on a texture; my reading is uncertain)
+KAKU/KSP060.VLY	0x0	VLZ	256x128	jp	other	封? (white glyph in a red circle; my reading is uncertain)
+KAKU/KSP061.VLY	0x0	VLZ	256x128	jp	other	封? (same red circle as #3005)
+KAKU/KSP079.VLY	0x0	VLZ	128x128	jp	other	(red writing on a talisman tag; can't read it)
+KAKU/KSP087.VLY	0x0	VLZ	128x128	jp	other	(same talisman tag as #3024)
+KAKU/KSP088.VLY	0x0	VLZ	128x128	jp	other	(same talisman tag as #3024)
+KAKU/KSP164.VLY	0x0	VLZ	256x128	jp	other	猫屋…（女性です…ない物と… (handwritten note, cut off at the right edge of the texture)
+KAKU/KSSTATE.VLY	0x0	VLZ	256x256	mixed	menu label	コンボ可 / 気 / 0123456789 / 小 中 大 / 〇一二三四五六七八九 / 斬 / 気力不足! / 速 遅 元 疲 鋭 鈍 硬 軟 封 / 防 / こうげき とくしゅ どうぐ まあい たいけい たいきゃく / EXP+
+KAKU/KSSTATE2.VLY	0x0	VLZ	256x256	jp	menu label	引き分け / 時間切れ / 勝利 / 敗北 / 消耗率 / 速 遅 元 / 疲 鋭 鈍 / 硬 軟 封 / 123 456 789 0% / 逃走
+NAMEDATA.CHM	0x278	DVE	96x32	jp	name plate	日魅子 / ヒミコ
+NAMEDATA.CHM	0x44c	DVE	96x32	jp	name plate	上乃 / アガノ
+NAMEDATA.CHM	0x5c8	DVE	96x32	jp	name plate	伊万里 / イマリ
+NAMEDATA.CHM	0x7bc	DVE	96x32	jp	name plate	星華 / セイカ
+NAMEDATA.CHM	0x980	DVE	96x32	other	name plate	??? / ???
+NAMEDATA.CHM	0xb74	DVE	96x32	jp	name plate	花火 / ハナビ
+NAMEDATA.CHM	0xd38	DVE	96x32	jp	name plate	藤那 / フジナ
+NAMEDATA.CHM	0xf1c	DVE	96x32	jp	name plate	織部 / オリベ
+NAMEDATA.CHM	0x10e8	DVE	96x32	jp	name plate	志野 / シノ
+NAMEDATA.CHM	0x127c	DVE	96x32	jp	name plate	亜衣 / アイ
+NAMEDATA.CHM	0x1408	DVE	96x32	jp	name plate	衣緒 / イオ
+NAMEDATA.CHM	0x159c	DVE	96x32	jp	name plate	羽江 / ウエ
+NAMEDATA.CHM	0x1704	DVE	96x32	jp	name plate	愛宕 / アタゴ
+NAMEDATA.CHM	0x18d4	DVE	96x32	jp	name plate	清瑞 / キヨミズ
+NAMEDATA.CHM	0x1acc	DVE	96x32	jp	name plate	音羽 / オトワ
+NAMEDATA.CHM	0x1c78	DVE	96x32	jp	name plate	魅土 / ミズチ
+NAMEDATA.CHM	0x1e40	DVE	96x32	jp	name plate	香蘭 / コウラン
+NAMEDATA.CHM	0x2030	DVE	96x32	jp	name plate	紅玉 / コウギョク
+NAMEDATA.CHM	0x2230	DVE	96x32	jp	name plate	虎桃 / コトウ
+NAMEDATA.CHM	0x23d8	DVE	96x32	jp	name plate	九峪 / クタニ
+NAMEDATA.CHM	0x2568	DVE	96x32	jp	name plate	重然 / ジュウゼン
+NAMEDATA.CHM	0x27b0	DVE	96x32	jp	name plate	伊雅 / イガ
+NAMEDATA.CHM	0x2944	DVE	96x32	jp	name plate	嵩虎 / タカトラ
+NAMEDATA.CHM	0x2b40	DVE	96x32	jp	name plate	遠州 / エンシュウ
+NAMEDATA.CHM	0x2d4c	DVE	96x32	jp	name plate	土岐 / トキ
+NAMEDATA.CHM	0x2ea0	DVE	96x32	jp	name plate	砥部 / トベ
+NAMEDATA.CHM	0x3024	DVE	96x32	jp	name plate	兎音 / トネ
+NAMEDATA.CHM	0x31a4	DVE	96x32	jp	name plate	兎奈美 / トナミ
+NAMEDATA.CHM	0x33d4	DVE	96x32	jp	name plate	沙泥 / サディ
+NAMEDATA.CHM	0x35b0	DVE	96x32	jp	name plate	鞍美尉 / クラビイ
+NAMEDATA.CHM	0x381c	DVE	96x32	jp	name plate	華魅羅 / カミラ
+NAMEDATA.CHM	0x3a78	DVE	96x32	jp	name plate	羅魅亜 / ラミア
+NAMEDATA.CHM	0x3cc4	DVE	96x32	jp	name plate	魔魅 / マミ
+NAMEDATA.CHM	0x3e74	DVE	96x32	jp	name plate	美羅 / ミラ
+NAMEDATA.CHM	0x4030	DVE	96x32	jp	name plate	妙明 / ミャオメイ
+NAMEDATA.CHM	0x4240	DVE	96x32	jp	name plate	魔斑 / マブチ
+NAMEDATA.CHM	0x4414	DVE	96x32	jp	name plate	雲母 / キラ
+NAMEDATA.CHM	0x45b4	DVE	96x32	jp	name plate	天目 / テンモク
+NAMEDATA.CHM	0x4794	DVE	96x32	jp	name plate	忌瀬 / キノセ
+NAMEDATA.CHM	0x4960	DVE	96x32	jp	name plate	帖佐 / チョウサ
+NAMEDATA.CHM	0x4b48	DVE	96x32	jp	name plate	鋼雷 / コウライ
+NAMEDATA.CHM	0x4d34	DVE	96x32	jp	name plate	東山 / トウザン
+NAMEDATA.CHM	0x4ef4	DVE	96x32	jp	name plate	回青 / カイセイ
+NAMEDATA.CHM	0x50b8	DVE	96x32	jp	name plate	蛇渇 / ジャカツ
+NAMEDATA.CHM	0x52c8	DVE	96x32	jp	name plate	巣羅阿武 / スラアブ
+NAMEDATA.CHM	0x5598	DVE	96x32	jp	name plate	土羅久流 / ドラクル
+NAMEDATA.CHM	0x583c	DVE	96x32	jp	name plate	黒狼牙 / コクロウガ
+NAMEDATA.CHM	0x5ab4	DVE	96x32	jp	name plate	魔狼牙 / マロウガ
+NAMEDATA.CHM	0x5d10	DVE	96x32	jp	name plate	紫香楽 / シカラ
+NAMEDATA.CHM	0x5f64	DVE	96x32	jp	name plate	平八郎 / ヘイハチロウ
+NAMEDATA.CHM	0x61d4	DVE	96x32	jp	name plate	永閃 / エイセン
+NAMEDATA.CHM	0x63b0	DVE	96x32	jp	name plate	永楽 / エイラク
+NAMEDATA.CHM	0x65a4	DVE	96x32	jp	name plate	閑谷 / カンヤ
+NAMEDATA.CHM	0x6778	DVE	96x32	jp	name plate	キョウ / キョウ
+NAMEDATA.CHM	0x6944	DVE	96x32	jp	name plate	只深 / タダミ
+NAMEDATA.CHM	0x6b20	DVE	96x32	jp	name plate	珠洲 / スズ
+NAMEDATA.CHM	0x6cc4	DVE	96x32	jp	name plate	寝太郎 / ネタロウ
+NAMEDATA.CHM	0x6f10	DVE	96x32	jp	name plate	夢狐 / ユメコ
+NAMEDATA.CHM	0x70b0	DVE	96x32	jp	name plate	朱泥 / シュデイ
+NAMEDATA.CHM	0x72ac	DVE	96x32	jp	name plate	兎華乃 / トカノ
+NAMEDATA.CHM	0x74ac	DVE	96x32	jp	name plate	姫島教授 / ヒメジマ
+NAMEDATA.CHM	0x777c	DVE	96x32	jp	name plate	趙次郎 / チョウジロウ
+NAMEDATA.CHM	0x7a40	DVE	96x32	jp	name plate	鹿谷城 城主 / 鹿谷城 城主
+NAMEDATA.CHM	0x7dfc	DVE	96x32	jp	name plate	久指間城 城主 / 久指間城 城主
+NAMEDATA.CHM	0x8240	DVE	96x32	jp	name plate	国府城 城主 / 国府城 城主
+NAMEDATA.CHM	0x85d4	DVE	96x32	jp	name plate	大将軍 / 大将軍
+NAMEDATA.CHM	0x8828	DVE	96x32	jp	name plate	三太夫 / サンダユウ
+NAMEDATA.CHM	0x8a7c	DVE	96x32	jp	name plate	五郎左右衛門 / ゴロウザエモン
+NAMEDATA.CHM	0x8dd0	DVE	96x32	jp	name plate	市松 / イチマツ
+NAMEDATA.CHM	0x8fb0	DVE	96x32	jp	name plate	副長 / 副長
+NAMEDATA.CHM	0x918c	DVE	96x32	jp	name plate	左道士 / 左道士
+NAMEDATA.CHM	0x9398	DVE	96x32	jp	name plate	兵士 / 兵士
+NAMEDATA.CHM	0x9510	DVE	96x32	jp	name plate	権左右衛門 / ゴンザエモン
+NAMEDATA.CHM	0x9848	DVE	96x32	jp	name plate	抵抗組織の男 / 抵抗組織の男
+NAMEDATA.CHM	0x9c78	DVE	96x32	jp	name plate	町人 / 町人
+NAMEDATA.CHM	0x9dd0	DVE	96x32	jp	name plate	押し売り / 押し売り
+NAMEDATA.CHM	0xa324	DVE	96x32	jp	name plate	子供 / 子供
+NAMEDATA.CHM	0xa4b8	DVE	96x32	jp	name plate	宗像三姉妹 / 宗像三姉妹
+OPENING/GAMEOVER.DAT	0x14	VLZ	320x144	jp	story card	邪麻台国復興の夢は / ついえた― (large background kanji 滅)
+OPENING/GAMEOVER.DAT	0x3acc	VLZ	320x144	jp	story card	天目を破った東山軍は / その勢いに乗じて... (large background kanji 滅)
+OPENING/GAMEOVER.DAT	0x88d4	VLZ	320x144	jp	story card	一翼を固める青軍に破られ / 陣を乱された耶麻台国軍... (large background kanji 滅)
+OPENING/GAMEOVER.DAT	0xd5b8	VLZ	320x144	jp	story card	蛇渇軍に一翼が突破された... (large background kanji 滅)
+OPENING/GAMEOVER.DAT	0x12344	VLZ	320x144	jp	story card	邪麻台国復興に時間がかかりすぎたため / キョウは力つきた…… / 九峪は現代に戻ることができなくなった…… (large background kanji 失)
+OPENING/OPENING0.DAT	0x38cc	VLZ	256x256	jp	logo	火魅子伝 (stylised title logo, two copies)
+OPENING/OPENING0.DAT	0x7110	VLZ	256x256	mixed	menu label	himiko-den / 蓮華 (stylised, ruby "ren ge") / Push START button / new game / continue / omake mode / vibration on off / sound stereo mono
+OPENING/OPENING0.DAT	0xc2f8	VLZ	320x240	mixed	logo	博報堂 / アミューズ / RED
+OPENING/OPENING0.DAT	0xde1c	VLZ	320x240	jp	other	本ソフトは開発中の為、不具合が発生してもソフトの交換等は行いません (development-build disclaimer)
+OPENING/OPENING0.DAT	0xfc0c	VLZ	256x256	mixed	menu label	himiko-den / 蓮華 (stylised, ruby "ren ge") / Push start button / demonstration (x5)
+OPENING/OPENING1.DAT	0x20	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x64f0	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0xe5ec	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x16438	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x1f22c	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x27080	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x2ed9c	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+OPENING/OPENING1.DAT	0x36608	VLZ	320x240	jp	title card	火魅子伝 (logo over character art)
+PUPPET/11101A.VLY	0x0	VLZ	472x200	en	number	48.32 (tiny yellow dev label, bottom of sheet, by a portrait thumbnail)
+PUPPET/15025A.VLY	0x0	VLZ	560x240	jp	other	mahjong tile row: 四萬 伍萬 六萬 七萬 中 (kanji on tile sprites)
+PUPPET/23007B.VLY	0x0	VLZ	576x240	en	other	NL? (tiny red 2-letter dev marker under a black square; unreadable, low confidence)
+PUPPET/23110B.VLY	0x0	VLZ	640x224	mixed	other	センター 143,123 (small dev label with arrow, bottom of sheet)
+PUPPET/28110A.VLY	0x0	VLZ	200x96	mixed	other	40.0 ライト (red vertical bar, looks like a debug/light label)
+PUPPET/HMK_EQP.VLY	0x0	VLZ	352x184	jp	menu label	外す / 装備 / 攻 防 俊 / 攻撃力 防御力 俊敏
+PUPPET/HMK_NAI.VLY	0x0	VLZ	96x192	jp	menu label	装備 / 贈り物 / 心鏡 / 情報 / 記録 / 終了 / 枚 / 年 月 週
+PUPPET/HMK_PREZ.VLY	0x0	VLZ	480x64	jp	menu label	贈り物 (red plate under the face strip; small icon glyphs beside it)
+PUPPET/HMK_TE01.VLY	0x0	VLZ	584x240	jp	other	single kanji on gold round tokens (illegible at this size)
+PUPPET/ITEMPIC.PCK	0x148c4	VLZ	144x96	jp	other	handwritten-style text in the open book (illegible)
+PUPPET/ITEMPIC.PCK	0x1dfdc	VLZ	144x96	jp	other	handwritten-style text on the scroll (illegible)
+PUPPET/ITEMPIC.PCK	0x3809c	VLZ	144x96	jp	other	faint writing at the bottom of the red cloth (illegible)
+PUPPET/ITEMPIC.PCK	0x393b0	VLZ	144x96	jp	sign	vertical kanji on the omamori charm (illegible; maybe ○○安全/守護)
+SLPS_018.90	0x41140	TIM	64x96	jp	other	読み込み中… (vertical, "Loading…")
+SLPS_018.90	0x42c18	TIM	136x16	jp	other	読み込み中 (horizontal, with diamond ornaments)
+STAFF.CHM	0x534bc	DVE	88x88	jp	title card	完
+STAFF.CHM	0x54118	DVE	192x16	jp	credits	製作スタッフ
+STAFF.CHM	0x542e4	DVE	192x16	jp	credits	製作
+STAFF.CHM	0x543ec	DVE	192x16	jp	credits	小野 清司 [博報堂]
+STAFF.CHM	0x54694	DVE	192x16	jp	credits	山本 久 [アミューズ]
+STAFF.CHM	0x548ac	DVE	192x16	jp	credits	広井 王子 [レッドカンパニー]
+STAFF.CHM	0x54b98	DVE	192x16	jp	credits	チーフプロデューサー
+STAFF.CHM	0x54da0	DVE	192x16	jp	credits	大塚 康高 [博報堂]
+STAFF.CHM	0x5505c	DVE	192x16	jp	credits	安永 義郎 [博報堂]
+STAFF.CHM	0x55314	DVE	192x16	jp	credits	長尾 哲士 [アミューズ]
+STAFF.CHM	0x555a4	DVE	192x16	jp	credits	小林 正樹 [レッドカンパニー]
+STAFF.CHM	0x558a8	DVE	192x16	jp	credits	プロデューサー
+STAFF.CHM	0x55a2c	DVE	192x16	jp	credits	曽根 康正 [博報堂]
+STAFF.CHM	0x55cd8	DVE	192x16	jp	credits	峯岸 卓生 [博報堂]
+STAFF.CHM	0x55f84	DVE	192x16	jp	credits	都丸 雅明 [アミューズ]
+STAFF.CHM	0x56228	DVE	192x16	jp	credits	家入 多佳文 [レッドカンパニー]
+STAFF.CHM	0x56558	DVE	192x16	jp	credits	プロデューサーアシスタント
+STAFF.CHM	0x56814	DVE	192x16	jp	credits	横山 恭子 [博報堂]
+STAFF.CHM	0x56abc	DVE	192x16	jp	credits	村杉 理絵 [アミューズ]
+STAFF.CHM	0x56d70	DVE	192x16	jp	credits	行本 方子 [レッドカンパニー]
+STAFF.CHM	0x57074	DVE	192x16	jp	credits	広告・宣伝
+STAFF.CHM	0x57218	DVE	192x16	jp	credits	日根 延祥 [博報堂]
+STAFF.CHM	0x574c8	DVE	192x16	jp	credits	井上 博文 [博報堂]
+STAFF.CHM	0x57754	DVE	192x16	jp	credits	望月 圭介 [博報堂]
+STAFF.CHM	0x579fc	DVE	192x16	jp	credits	春名 慶 [博報堂]
+STAFF.CHM	0x57c74	DVE	192x16	jp	credits	小栗 真一 [レッドカンパニー]
+STAFF.CHM	0x57f4c	DVE	192x16	jp	credits	加藤 秀樹 [レッドカンパニー]
+STAFF.CHM	0x5827c	DVE	192x16	jp	credits	小霜 和也 [スリースピリッツ]
+STAFF.CHM	0x585b4	DVE	192x16	jp	credits	パブリシティ・販売
+STAFF.CHM	0x587e8	DVE	192x16	jp	credits	山本 和寛 [博報堂]
+STAFF.CHM	0x58a7c	DVE	192x16	jp	credits	大久保 重伸 [博報堂]
+STAFF.CHM	0x58d78	DVE	192x16	jp	credits	古川 直正 [スリースピリッツ]
+STAFF.CHM	0x59084	DVE	192x16	jp	credits	水野 巧也 [スリースピリッツ]
+STAFF.CHM	0x593b8	DVE	192x16	jp	credits	鎌田 絵里 [スリースピリッツ]
+STAFF.CHM	0x596e0	DVE	192x16	jp	credits	イベント
+STAFF.CHM	0x597f8	DVE	192x16	jp	credits	山之内 弘二 [博報堂]
+STAFF.CHM	0x59aa8	DVE	192x16	jp	credits	田淵 和秀 [ジークス]
+STAFF.CHM	0x59d30	DVE	192x16	jp	credits	マーチャンダイジング
+STAFF.CHM	0x59f9c	DVE	192x16	jp	credits	柴田 由貴子 [博報堂]
+STAFF.CHM	0x5a28c	DVE	192x16	jp	credits	吉原 京子 [ビズインターナショナル]
+STAFF.CHM	0x5a634	DVE	192x16	jp	credits	土屋　弘美［ビズインターナショナル］
+STAFF.CHM	0x5a9d8	DVE	192x16	jp	credits	音楽制作協力
+STAFF.CHM	0x5ac1c	DVE	192x16	jp	credits	柴矢　敏彦［アミューズ］
+STAFF.CHM	0x5aec8	DVE	192x16	jp	credits	小澤　達夫［エアーズ］
+STAFF.CHM	0x5b130	DVE	192x16	jp	credits	伊藤　善之［エアーズ］
+STAFF.CHM	0x5b3ac	DVE	192x16	mixed	credits	鈴木　一博［パイオニアLDC］
+STAFF.CHM	0x5b6a0	DVE	192x16	mixed	credits	中田　常雄［パイオニアLDC］
+STAFF.CHM	0x5b9b0	DVE	192x16	jp	credits	福本　真由美［サムライミュージック］
+STAFF.CHM	0x5bd70	DVE	192x16	jp	credits	スタッフ
+STAFF.CHM	0x5be84	DVE	192x16	jp	credits	西田　富士雄［博報堂］
+STAFF.CHM	0x5c168	DVE	192x16	jp	credits	徳　仁美［博報堂］
+STAFF.CHM	0x5c3c8	DVE	192x16	jp	credits	畔　大［博報堂］
+STAFF.CHM	0x5c5d8	DVE	192x16	jp	credits	吉原　恒朗［博報堂］
+STAFF.CHM	0x5c894	DVE	192x16	jp	credits	山本　洋［博報堂］
+STAFF.CHM	0x5caec	DVE	192x16	jp	credits	佐藤　龍郎［ファイブワン］
+STAFF.CHM	0x5cdd4	DVE	192x16	jp	credits	川添　賢二［東北新社］
+STAFF.CHM	0x5d0a0	DVE	192x16	mixed	credits	矢嶋　弘毅［D・A・C］
+STAFF.CHM	0x5d334	DVE	192x16	jp	credits	キャスト
+STAFF.CHM	0x5d45c	DVE	192x16	jp	credits	丸裕　：関　智一
+STAFF.CHM	0x5d634	DVE	192x16	jp	credits	キョウ　：南　央美
+STAFF.CHM	0x5d84c	DVE	192x16	jp	credits	姫島日魅子　：吉宮　つばさ (surname uncertain)
+STAFF.CHM	0x5db74	DVE	192x16	jp	credits	伊万里　：水谷　優子
+STAFF.CHM	0x5ddf8	DVE	192x16	jp	credits	志野　：平松　晶子
+STAFF.CHM	0x5e040	DVE	192x16	jp	credits	星華　：高田　由美
+STAFF.CHM	0x5e290	DVE	192x16	jp	credits	藤那　：田中　敦子
+STAFF.CHM	0x5e4d0	DVE	192x16	jp	credits	香蘭　：氷上　恭子
+STAFF.CHM	0x5e724	DVE	192x16	jp	credits	只深　：小桜　エツ子
+STAFF.CHM	0x5e968	DVE	192x16	jp	credits	清瑞　：笠原　チャコ (surname uncertain)
+STAFF.CHM	0x5ebc4	DVE	192x16	jp	credits	上乃　：岡村　明美
+STAFF.CHM	0x5edf8	DVE	192x16	jp	credits	亜衣　：伊藤　美紀
+STAFF.CHM	0x5f064	DVE	192x16	jp	credits	夷緒　：井上　喜久子
+STAFF.CHM	0x5f2e0	DVE	192x16	jp	credits	羽江　：豊嶋　真千子
+STAFF.CHM	0x5f55c	DVE	192x16	jp	credits	天目　：高島　雅羅
+STAFF.CHM	0x5f79c	DVE	192x16	jp	credits	織部　：新山　志保
+STAFF.CHM	0x5f9f0	DVE	192x16	jp	credits	音羽　：高乃　麗
+STAFF.CHM	0x5fbe4	DVE	192x16	jp	credits	愛宕　：矢島　晶子
+STAFF.CHM	0x5fe38	DVE	192x16	jp	credits	紫香楽　：森川　智之
+STAFF.CHM	0x600c8	DVE	192x16	jp	credits	平八郎　：大川　透
+STAFF.CHM	0x602f8	DVE	192x16	jp	credits	蛇渇　：若本　規夫
+STAFF.CHM	0x60558	DVE	192x16	jp	credits	東山　：玄田　哲章
+STAFF.CHM	0x60790	DVE	192x16	jp	credits	回青　：渡辺　美佐
+STAFF.CHM	0x609ec	DVE	192x16	jp	credits	鋼雷　：檜山　修之
+STAFF.CHM	0x60c34	DVE	192x16	jp	credits	帖佐　：松本　保典
+STAFF.CHM	0x60ea4	DVE	192x16	jp	credits	雲母　：深見　梨加
+STAFF.CHM	0x610f4	DVE	192x16	jp	credits	来混　：藤原　啓治 (role name uncertain)
+STAFF.CHM	0x6135c	DVE	192x16	jp	credits	伊雅　：石井　康嗣
+STAFF.CHM	0x615c0	DVE	192x16	jp	credits	閑谷　：石田　彰
+STAFF.CHM	0x617c0	DVE	192x16	jp	credits	永閃　：飛田　展男
+STAFF.CHM	0x61a14	DVE	192x16	jp	credits	水楽　：宮原　永海
+STAFF.CHM	0x61c6c	DVE	192x16	jp	credits	寝太郎　：結城　比呂
+STAFF.CHM	0x61f08	DVE	192x16	jp	credits	虎桃　：夏樹　リオ
+STAFF.CHM	0x62150	DVE	192x16	jp	credits	兎音　：半場　友恵
+STAFF.CHM	0x623a8	DVE	192x16	jp	credits	兎奈美　：笹本　優子
+STAFF.CHM	0x62650	DVE	192x16	jp	credits	兎華乃　：山田　美穂
+STAFF.CHM	0x628d0	DVE	192x16	jp	credits	重然　：坂東　尚樹
+STAFF.CHM	0x62b34	DVE	192x16	jp	credits	遠州　：山崎　たくみ
+STAFF.CHM	0x62d9c	DVE	192x16	jp	credits	嵩虎　：星野　充昭 (role name uncertain)
+STAFF.CHM	0x63000	DVE	192x16	jp	credits	制作スタッフ
+STAFF.CHM	0x631c4	DVE	192x16	jp	credits	企画・原作・シナリオ
+STAFF.CHM	0x63450	DVE	192x16	jp	credits	舞阪　洸
+STAFF.CHM	0x635ac	DVE	192x16	jp	credits	シナリオ制作進行
+STAFF.CHM	0x63820	DVE	192x16	jp	credits	小栗　真一［レッドカンパニー］
+STAFF.CHM	0x63af8	DVE	192x16	jp	credits	シナリオライター
+STAFF.CHM	0x63cd8	DVE	192x16	jp	credits	佐武　義訓
+STAFF.CHM	0x63e90	DVE	192x16	jp	credits	田中　雅貴
+STAFF.CHM	0x6401c	DVE	192x16	jp	credits	雑賀　由真
+STAFF.CHM	0x641b0	DVE	192x16	jp	credits	工藤　永里子
+STAFF.CHM	0x64370	DVE	192x16	jp	credits	宮下　裕香
+STAFF.CHM	0x64508	DVE	192x16	jp	credits	蔵元　三四郎
+STAFF.CHM	0x646dc	DVE	192x16	jp	credits	平柳　益実
+STAFF.CHM	0x6487c	DVE	192x16	jp	credits	高塚　哲哉
+STAFF.CHM	0x64a34	DVE	192x16	jp	credits	丸茂　慶太
+STAFF.CHM	0x64bc8	DVE	192x16	jp	credits	伊武　俊朗
+STAFF.CHM	0x64d7c	DVE	192x16	jp	credits	ゲーム制作
+STAFF.CHM	0x64f0c	DVE	192x16	jp	credits	チャイム
+STAFF.CHM	0x6501c	DVE	192x16	jp	credits	ゲーム監督
+STAFF.CHM	0x651a8	DVE	192x16	jp	credits	松本　憲之
+STAFF.CHM	0x65334	DVE	192x16	jp	credits	プログラム
+STAFF.CHM	0x6549c	DVE	192x16	jp	credits	吉田　寛次
+STAFF.CHM	0x65628	DVE	192x16	jp	credits	佐野　国芳
+STAFF.CHM	0x657c8	DVE	192x16	jp	credits	大澤　将広
+STAFF.CHM	0x65958	DVE	192x16	jp	credits	椎野　清一郎
+STAFF.CHM	0x65b1c	DVE	192x16	jp	credits	田中　誠一
+STAFF.CHM	0x65c74	DVE	192x16	jp	credits	プログラムサポート
+STAFF.CHM	0x65ea0	DVE	192x16	jp	credits	小野　健
+STAFF.CHM	0x65fe8	DVE	192x16	jp	credits	宮之下　義仁
+STAFF.CHM	0x6619c	DVE	192x16	jp	credits	グラフィックス
+STAFF.CHM	0x66358	DVE	192x16	jp	credits	監督
+STAFF.CHM	0x6644c	DVE	192x16	jp	credits	茂木　昌夫
+STAFF.CHM	0x665dc	DVE	192x16	mixed	credits	3Dパート
+STAFF.CHM	0x66720	DVE	192x16	jp	credits	小川　唯
+STAFF.CHM	0x6685c	DVE	192x16	jp	credits	柴崎　一久
+STAFF.CHM	0x669c0	DVE	192x16	jp	credits	土屋　勝
+STAFF.CHM	0x66af8	DVE	192x16	jp	credits	坂本　健児
+STAFF.CHM	0x66c9c	DVE	192x16	mixed	credits	2Dパート
+STAFF.CHM	0x66de8	DVE	192x16	jp	credits	長岡　俊一
+STAFF.CHM	0x66f54	DVE	192x16	jp	credits	池田　義明
+STAFF.CHM	0x670e4	DVE	192x16	jp	credits	岩舘　伴泰 (uncertain)
+STAFF.CHM	0x6728c	DVE	192x16	jp	credits	小林　光
+STAFF.CHM	0x673cc	DVE	192x16	jp	credits	高橋　功
+STAFF.CHM	0x67534	DVE	192x16	jp	credits	丹治　康浩
+STAFF.CHM	0x676dc	DVE	192x16	jp	credits	岸　信光
+STAFF.CHM	0x67830	DVE	192x16	jp	credits	エーエルユー
+STAFF.CHM	0x67984	DVE	192x16	jp	credits	野澤　長二
+STAFF.CHM	0x67afc	DVE	192x16	jp	credits	木村　由宏
+STAFF.CHM	0x67c88	DVE	192x16	jp	credits	松尾　公介
+STAFF.CHM	0x67e14	DVE	192x16	jp	credits	阿部　治行
+STAFF.CHM	0x67fb4	DVE	192x16	jp	credits	二見　雅弘
+STAFF.CHM	0x68120	DVE	192x16	jp	credits	市川　宏
+STAFF.CHM	0x6826c	DVE	192x16	jp	credits	山田　朋泰
+STAFF.CHM	0x683e0	DVE	192x16	jp	credits	作画協力
+STAFF.CHM	0x68568	DVE	192x16	jp	credits	吉村　清人
+STAFF.CHM	0x686f8	DVE	192x16	jp	credits	尾仲　亜紀子［レッドカンパニー］
+STAFF.CHM	0x68a48	DVE	192x16	jp	credits	佐々木　重明
+STAFF.CHM	0x68c24	DVE	192x16	jp	credits	制作管理
+STAFF.CHM	0x68dbc	DVE	192x16	jp	credits	山口　正司
+STAFF.CHM	0x68f14	DVE	192x16	jp	credits	シナリオスクリプト管理
+STAFF.CHM	0x691d8	DVE	192x16	jp	credits	塩谷　修
+STAFF.CHM	0x69334	DVE	192x16	jp	credits	平嶋　和慶
+STAFF.CHM	0x694e4	DVE	192x16	jp	credits	ゲームデザイン
+STAFF.CHM	0x696a4	DVE	192x16	jp	credits	栗田　祥男［アルシオン］
+STAFF.CHM	0x69968	DVE	192x16	jp	credits	デバッグ
+STAFF.CHM	0x69a80	DVE	192x16	jp	credits	川俣　建治
+STAFF.CHM	0x69c2c	DVE	192x16	jp	credits	興石　豪士
+STAFF.CHM	0x69dd4	DVE	192x16	jp	credits	高野　俊昭
+STAFF.CHM	0x69f88	DVE	192x16	jp	credits	林　健太郎
+STAFF.CHM	0x6a144	DVE	192x16	jp	credits	丸茂　慶太
+STAFF.CHM	0x6a2e0	DVE	192x16	jp	credits	本山　真二
+STAFF.CHM	0x6a448	DVE	192x16	jp	credits	ボール　トゥ　ウイン
+STAFF.CHM	0x6a648	DVE	192x16	jp	credits	キャラクター原案
+STAFF.CHM	0x6a870	DVE	192x16	jp	credits	大暮　維人
+STAFF.CHM	0x6a9fc	DVE	192x16	jp	credits	キャラクター制作進行
+STAFF.CHM	0x6acb8	DVE	192x16	mixed	credits	桜田　綾美［O'S Corporation］
+STAFF.CHM	0x6b01c	DVE	192x16	jp	credits	キャラクター・アニメーション制作
+STAFF.CHM	0x6b378	DVE	192x16	jp	credits	グループタック
+STAFF.CHM	0x6b534	DVE	192x16	jp	credits	プロデューサー
+STAFF.CHM	0x6b6b8	DVE	192x16	jp	credits	桜井　宏
+STAFF.CHM	0x6b814	DVE	192x16	jp	credits	アニメーション監督
+STAFF.CHM	0x6ba40	DVE	192x16	jp	credits	外山　草
+STAFF.CHM	0x6bb74	DVE	192x16	jp	credits	キャラクターデザイン・作画監督
+STAFF.CHM	0x6bf18	DVE	192x16	jp	credits	東出　太
+STAFF.CHM	0x6c044	DVE	192x16	jp	credits	ビジュアルデザイン
+STAFF.CHM	0x6c28c	DVE	192x16	jp	credits	小倉　宏昌
+STAFF.CHM	0x6c418	DVE	192x16	jp	credits	美術監督
+STAFF.CHM	0x6c5ac	DVE	192x16	jp	credits	吉宮　陽子
+STAFF.CHM	0x6c730	DVE	192x16	jp	credits	本間　薫
+STAFF.CHM	0x6c87c	DVE	192x16	mixed	credits	CGテクニカルディレクター
+STAFF.CHM	0x6cb64	DVE	192x16	jp	credits	伊藤　正弘
+STAFF.CHM	0x6cd04	DVE	192x16	jp	credits	ムービー絵コンテ
+STAFF.CHM	0x6cedc	DVE	192x16	jp	credits	佐藤　卓哉
+STAFF.CHM	0x6d090	DVE	192x16	jp	credits	原画
+STAFF.CHM	0x6d18c	DVE	192x16	jp	credits	馬場　俊子
+STAFF.CHM	0x6d33c	DVE	192x16	jp	credits	梅原　隆弘
+STAFF.CHM	0x6d4f0	DVE	192x16	jp	credits	杉江　敏治
+STAFF.CHM	0x6d698	DVE	192x16	jp	credits	島崎　知美
+STAFF.CHM	0x6d834	DVE	192x16	jp	credits	長野　伸明
+STAFF.CHM	0x6d9c0	DVE	192x16	jp	credits	諏訪　昌夫
+STAFF.CHM	0x6db60	DVE	192x16	jp	credits	柳瀬　雄之
+STAFF.CHM	0x6dd00	DVE	192x16	jp	credits	福田　紀之
+STAFF.CHM	0x6de74	DVE	192x16	jp	credits	安田　喜孝
+STAFF.CHM	0x6dff4	DVE	192x16	jp	credits	青島　克己
+STAFF.CHM	0x6e180	DVE	192x16	jp	credits	門上　洋子
+STAFF.CHM	0x6e2e0	DVE	192x16	jp	credits	阿部　美佐緒
+STAFF.CHM	0x6e4dc	DVE	192x16	jp	credits	阿部　邦博
+STAFF.CHM	0x6e68c	DVE	192x16	jp	credits	小森　佳容
+STAFF.CHM	0x6e830	DVE	192x16	jp	credits	八木　元喜
+STAFF.CHM	0x6e99c	DVE	192x16	jp	credits	松本　清
+STAFF.CHM	0x6eaf4	DVE	192x16	jp	credits	渡辺　伸弘
+STAFF.CHM	0x6ec90	DVE	192x16	jp	credits	三浦　貴弘
+STAFF.CHM	0x6ee24	DVE	192x16	jp	credits	関崎　高明
+STAFF.CHM	0x6efdc	DVE	192x16	jp	credits	三浦　一樹
+STAFF.CHM	0x6f140	DVE	192x16	jp	credits	永井　達郎
+STAFF.CHM	0x6f2dc	DVE	192x16	jp	credits	安彦　英二
+STAFF.CHM	0x6f454	DVE	192x16	jp	credits	谷口　明弘
+STAFF.CHM	0x6f5d0	DVE	192x16	jp	credits	丹羽　恭利
+STAFF.CHM	0x6f764	DVE	192x16	jp	credits	船塚　純子
+STAFF.CHM	0x6f918	DVE	192x16	jp	credits	横田　馨
+STAFF.CHM	0x6fa6c	DVE	192x16	jp	credits	森　亜紀子
+STAFF.CHM	0x6fbf8	DVE	192x16	jp	credits	後藤　祐司
+STAFF.CHM	0x6fda4	DVE	192x16	jp	credits	鰲沢　敬二 (surname uncertain)
+STAFF.CHM	0x6ff28	DVE	192x16	jp	credits	背景
+STAFF.CHM	0x70010	DVE	192x16	jp	credits	吉崎　正樹
+STAFF.CHM	0x701ac	DVE	192x16	jp	credits	伊奈　淳子
+STAFF.CHM	0x70344	DVE	192x16	jp	credits	斉藤　久恵
+STAFF.CHM	0x704f0	DVE	192x16	jp	credits	小倉工房
+STAFF.CHM	0x70658	DVE	192x16	jp	credits	小倉　宏昌
+STAFF.CHM	0x707e4	DVE	192x16	jp	credits	黒田　聡
+STAFF.CHM	0x70928	DVE	192x16	jp	credits	伊井　蔵
+STAFF.CHM	0x70a7c	DVE	192x16	jp	credits	佐藤　豪志
+STAFF.CHM	0x70c3c	DVE	192x16	jp	credits	風戸　亜希子
+STAFF.CHM	0x70de8	DVE	192x16	jp	credits	深谷　陽彦
+STAFF.CHM	0x70f98	DVE	192x16	jp	credits	動画検査
+STAFF.CHM	0x71144	DVE	192x16	jp	credits	後藤　祐司
+STAFF.CHM	0x712f0	DVE	192x16	jp	credits	鰲沢　敬二 (surname uncertain)
+STAFF.CHM	0x71474	DVE	192x16	jp	credits	動画
+STAFF.CHM	0x71570	DVE	192x16	jp	credits	石黒　篤
+STAFF.CHM	0x716c4	DVE	192x16	jp	credits	篠原　信子
+STAFF.CHM	0x71874	DVE	192x16	jp	credits	鈴木　多智子
+STAFF.CHM	0x71a40	DVE	192x16	jp	credits	亜細亜堂
+STAFF.CHM	0x71bc8	DVE	192x16	jp	credits	長澤　美奈子
+STAFF.CHM	0x71da4	DVE	192x16	jp	credits	江川　陽司
+STAFF.CHM	0x71f24	DVE	192x16	jp	credits	無錫馬良動画有限公司
+STAFF.CHM	0x72260	DVE	192x16	jp	credits	小島　恵
+STAFF.CHM	0x72394	DVE	192x16	jp	credits	アニメアール
+STAFF.CHM	0x72508	DVE	192x16	jp	credits	高田　真由美
+STAFF.CHM	0x726ec	DVE	192x16	jp	credits	高橋　紀子
+STAFF.CHM	0x7288c	DVE	192x16	jp	credits	西山　忍
+STAFF.CHM	0x729bc	DVE	192x16	jp	credits	中村　吉宏
+STAFF.CHM	0x72b40	DVE	192x16	jp	credits	銅玄　直也 (surname uncertain)
+STAFF.CHM	0x72cec	DVE	192x16	jp	credits	スタジオジュニオ
+STAFF.CHM	0x72f00	DVE	192x16	jp	credits	辻　美也子
+STAFF.CHM	0x73084	DVE	192x16	jp	credits	加藤　史洋
+STAFF.CHM	0x73228	DVE	192x16	jp	credits	木村　ゆき
+STAFF.CHM	0x733a0	DVE	192x16	jp	credits	井上　みえ
+STAFF.CHM	0x734ec	DVE	192x16	jp	credits	吉田　咲子
+STAFF.CHM	0x73660	DVE	192x16	jp	credits	スタジオニード
+STAFF.CHM	0x73818	DVE	192x16	jp	credits	鈴木　孝明
+STAFF.CHM	0x739b0	DVE	192x16	jp	credits	日高　真由美
+STAFF.CHM	0x73b84	DVE	192x16	jp	credits	片岡　規吉
+STAFF.CHM	0x73d04	DVE	192x16	jp	credits	スタジオディーン
+STAFF.CHM	0x73ef0	DVE	192x16	jp	credits	倉田　純
+STAFF.CHM	0x7403c	DVE	192x16	jp	credits	尾形　健一郎
+STAFF.CHM	0x7420c	DVE	192x16	jp	credits	スタジオファンタジア
+STAFF.CHM	0x74470	DVE	192x16	jp	credits	前田　ひとみ
+STAFF.CHM	0x74628	DVE	192x16	jp	credits	猪狩　円
+STAFF.CHM	0x74770	DVE	192x16	jp	credits	東京アニメーションセンター
+STAFF.CHM	0x74a58	DVE	192x16	jp	credits	茂木　良一
+STAFF.CHM	0x74bb8	DVE	192x16	jp	credits	英里泰　ミクダナー (uncertain)
+STAFF.CHM	0x74df8	DVE	192x16	jp	credits	土井　晃二郎
+STAFF.CHM	0x74fa8	DVE	192x16	jp	credits	久保田　弘美
+STAFF.CHM	0x75180	DVE	192x16	jp	credits	板井　寛幸
+STAFF.CHM	0x7531c	DVE	192x16	jp	credits	虫プロダクション
+STAFF.CHM	0x7552c	DVE	192x16	jp	credits	小松　政徳
+STAFF.CHM	0x756c0	DVE	192x16	jp	credits	長谷川　貴子
+STAFF.CHM	0x75888	DVE	192x16	jp	credits	鈴木　康之
+STAFF.CHM	0x75a14	DVE	192x16	jp	credits	勝部　知子
+STAFF.CHM	0x75b90	DVE	192x16	jp	credits	金子　絵美
+STAFF.CHM	0x75d24	DVE	192x16	jp	credits	動画協力
+STAFF.CHM	0x75eb8	DVE	192x16	jp	credits	文成動画
+STAFF.CHM	0x76048	DVE	192x16	jp	credits	サムタック企画
+STAFF.CHM	0x7623c	DVE	192x16	jp	credits	スタジオミュー
+STAFF.CHM	0x763e4	DVE	192x16	jp	credits	色彩設定
+STAFF.CHM	0x7657c	DVE	192x16	jp	credits	新垣　純子
+STAFF.CHM	0x76720	DVE	192x16	jp	credits	色彩設定協力
+STAFF.CHM	0x7695c	DVE	192x16	jp	credits	伊藤　貴子
+STAFF.CHM	0x76b08	DVE	192x16	jp	credits	デジタル彩色
+STAFF.CHM	0x76cf8	DVE	192x16	jp	credits	グループ・タック　デジタルラボ
+STAFF.CHM	0x77038	DVE	192x16	jp	credits	丸山　哲右
+STAFF.CHM	0x771b4	DVE	192x16	jp	credits	大西　治子
+STAFF.CHM	0x77338	DVE	192x16	jp	credits	佐藤　節子
+STAFF.CHM	0x774ec	DVE	192x16	jp	credits	井上　由香
+STAFF.CHM	0x77658	DVE	192x16	jp	credits	籾子　修一
+STAFF.CHM	0x777cc	DVE	192x16	jp	credits	関口　敦子
+STAFF.CHM	0x77954	DVE	192x16	jp	credits	江連　孝博
+STAFF.CHM	0x77af4	DVE	192x16	mixed	credits	高橋プロダクション　T2 Studio
+STAFF.CHM	0x77e78	DVE	192x16	jp	credits	垣田　由紀子
+STAFF.CHM	0x78044	DVE	192x16	jp	credits	那須　亜紀子
+STAFF.CHM	0x78228	DVE	192x16	jp	credits	村田　ゆき
+STAFF.CHM	0x7839c	DVE	192x16	jp	credits	斉藤　美智子
+STAFF.CHM	0x78594	DVE	192x16	jp	credits	清水　亜紀子
+STAFF.CHM	0x7877c	DVE	192x16	jp	credits	光陽社
+STAFF.CHM	0x788d0	DVE	192x16	jp	credits	平野　晃一
+STAFF.CHM	0x78a20	DVE	192x16	jp	credits	川　保行
+STAFF.CHM	0x78b74	DVE	192x16	jp	credits	谷　克史
+STAFF.CHM	0x78cb8	DVE	192x16	jp	credits	篠原　奈美
+STAFF.CHM	0x78e70	DVE	192x16	jp	credits	稲員　理恵
+STAFF.CHM	0x79008	DVE	192x16	jp	credits	ディジメーション
+STAFF.CHM	0x791dc	DVE	192x16	jp	credits	北村　直樹
+STAFF.CHM	0x79384	DVE	192x16	jp	credits	川崎　亜矢
+STAFF.CHM	0x79514	DVE	192x16	jp	credits	鈴木　寿枝
+STAFF.CHM	0x796b4	DVE	192x16	jp	credits	佐藤　香織
+STAFF.CHM	0x79884	DVE	192x16	jp	credits	太田　亜由美
+STAFF.CHM	0x79a4c	DVE	192x16	jp	credits	旭プロダクション
+STAFF.CHM	0x79c68	DVE	192x16	jp	credits	鎌田　悦世
+STAFF.CHM	0x79dfc	DVE	192x16	jp	credits	高屋　佳代子
+STAFF.CHM	0x79ff4	DVE	192x16	jp	credits	山田　和弘
+STAFF.CHM	0x7a164	DVE	192x16	jp	credits	冨田　佳宏
+STAFF.CHM	0x7a2fc	DVE	192x16	jp	credits	木村　正恵
+STAFF.CHM	0x7a488	DVE	192x16	jp	credits	堀越　幸雄
+STAFF.CHM	0x7a62c	DVE	192x16	jp	credits	武蔵
+STAFF.CHM	0x7a738	DVE	192x16	jp	credits	佐々木　夏江
+STAFF.CHM	0x7a904	DVE	192x16	jp	credits	原　弘樹
+STAFF.CHM	0x7aa58	DVE	192x16	jp	credits	永尾　憲一
+STAFF.CHM	0x7abc8	DVE	192x16	jp	credits	前田　徹
+STAFF.CHM	0x7ad10	DVE	192x16	jp	credits	山田　健司
+STAFF.CHM	0x7ae8c	DVE	192x16	jp	credits	デジタル撮影
+STAFF.CHM	0x7b090	DVE	192x16	jp	credits	グループ・タック　デジタルラボ
+STAFF.CHM	0x7b3d0	DVE	192x16	jp	credits	丸山　哲右
+STAFF.CHM	0x7b54c	DVE	192x16	jp	credits	大西　治子
+STAFF.CHM	0x7b6d0	DVE	192x16	jp	credits	佐藤　節子
+STAFF.CHM	0x7b884	DVE	192x16	jp	credits	井上　由香
+STAFF.CHM	0x7b9f0	DVE	192x16	jp	credits	籾子　修一
+STAFF.CHM	0x7bb64	DVE	192x16	jp	credits	関口　敦子
+STAFF.CHM	0x7bcec	DVE	192x16	mixed	credits	高橋プロダクション　T2 Studio
+STAFF.CHM	0x7c070	DVE	192x16	jp	credits	福島　敏行
+STAFF.CHM	0x7c214	DVE	192x16	jp	credits	木村　俊也
+STAFF.CHM	0x7c3c0	DVE	192x16	jp	credits	垣田　由紀子
+STAFF.CHM	0x7c58c	DVE	192x16	jp	credits	荒川　浩介
+STAFF.CHM	0x7c738	DVE	192x16	jp	credits	高橋　賢太郎
+STAFF.CHM	0x7c93c	DVE	192x16	jp	credits	ディジメーション
+STAFF.CHM	0x7cb10	DVE	192x16	jp	credits	林　康次郎
+STAFF.CHM	0x7ccb8	DVE	192x16	jp	credits	吉岡　宏夫
+STAFF.CHM	0x7ce40	DVE	192x16	jp	credits	小泉　裕孝
+STAFF.CHM	0x7cfe4	DVE	192x16	jp	credits	旭プロダクション
+STAFF.CHM	0x7d200	DVE	192x16	jp	credits	長谷川　洋一
+STAFF.CHM	0x7d398	DVE	192x16	jp	credits	中島　裕子
+STAFF.CHM	0x7d520	DVE	192x16	jp	credits	高塚　万里子
+STAFF.CHM	0x7d708	DVE	192x16	jp	credits	撮影協力
+STAFF.CHM	0x7d8bc	DVE	192x16	jp	credits	スタジオ　ユー
+STAFF.CHM	0x7da44	DVE	192x16	jp	credits	演出助手
+STAFF.CHM	0x7dbd0	DVE	192x16	jp	credits	山里　亜希
+STAFF.CHM	0x7dd3c	DVE	192x16	jp	credits	制作担当
+STAFF.CHM	0x7dec8	DVE	192x16	jp	credits	田口　佳雄
+STAFF.CHM	0x7e03c	DVE	192x16	jp	credits	制作進行
+STAFF.CHM	0x7e1e0	DVE	192x16	jp	credits	永瀬　一弘
+STAFF.CHM	0x7e344	DVE	192x16	jp	credits	大薮　芳広
+STAFF.CHM	0x7e4e4	DVE	192x16	jp	credits	篠崎　康行
+STAFF.CHM	0x7e6a0	DVE	192x16	jp	credits	片岳　大
+STAFF.CHM	0x7e7dc	DVE	192x16	jp	credits	ゲーム音楽
+STAFF.CHM	0x7e95c	DVE	192x16	jp	credits	林　哲司
+STAFF.CHM	0x7eab4	DVE	192x16	jp	credits	音楽・音声加工
+STAFF.CHM	0x7eccc	DVE	192x16	jp	credits	ソーファイブ
+STAFF.CHM	0x7ee24	DVE	192x16	jp	credits	プロデューサー
+STAFF.CHM	0x7efa8	DVE	192x16	jp	credits	堀口　比呂志
+STAFF.CHM	0x7f174	DVE	192x16	jp	credits	ディレクター
+STAFF.CHM	0x7f2e8	DVE	192x16	jp	credits	吉村　幸二
+STAFF.CHM	0x7f450	DVE	192x16	jp	credits	サウンドデザイン
+STAFF.CHM	0x7f668	DVE	192x16	jp	credits	溝端　修一
+STAFF.CHM	0x7f7ec	DVE	192x16	jp	credits	ボイスデータ
+STAFF.CHM	0x7f980	DVE	192x16	jp	credits	大野　直子
+STAFF.CHM	0x7fafc	DVE	192x16	jp	credits	音響制作
+STAFF.CHM	0x7fc98	DVE	192x16	jp	credits	神南スタジオ
+STAFF.CHM	0x7fe7c	DVE	192x16	jp	credits	音響監督
+STAFF.CHM	0x80018	DVE	192x16	jp	credits	藤山　房伸
+STAFF.CHM	0x8019c	DVE	192x16	jp	credits	効果
+STAFF.CHM	0x80298	DVE	192x16	jp	credits	加藤　昭二
+STAFF.CHM	0x80418	DVE	192x16	jp	credits	[アニメサウンドプロダクション]
+STAFF.CHM	0x80748	DVE	192x16	jp	credits	調整
+STAFF.CHM	0x80864	DVE	192x16	jp	credits	山下　裕康
+STAFF.CHM	0x809e8	DVE	192x16	jp	credits	[ヒロ・サウンドプロダクション]
+STAFF.CHM	0x80d00	DVE	192x16	jp	credits	山田　均
+STAFF.CHM	0x80e28	DVE	192x16	mixed	credits	A／Rスタジオ
+STAFF.CHM	0x81018	DVE	192x16	jp	credits	エコースタジオ
+STAFF.CHM	0x811d0	DVE	192x16	mixed	credits	D／Bスタジオ
+STAFF.CHM	0x813bc	DVE	192x16	jp	credits	神南スタジオ
+STAFF.CHM	0x815a0	DVE	192x16	jp	credits	主題歌
+STAFF.CHM	0x816e4	DVE	192x16	mixed	credits	「Pure Snow」
+STAFF.CHM	0x81870	DVE	192x16	jp	credits	プロデューサー　木根　尚登
+STAFF.CHM	0x81b4c	DVE	192x16	jp	credits	作詞　佐々木　ゆう子
+STAFF.CHM	0x81de4	DVE	192x16	jp	credits	山本　英美
+STAFF.CHM	0x81f70	DVE	192x16	jp	credits	作曲　木根　尚登
+STAFF.CHM	0x821a8	DVE	192x16	jp	credits	編曲　西脇　辰弥
+STAFF.CHM	0x82404	DVE	192x16	jp	credits	歌　佐々木　ゆう子
+STAFF.CHM	0x82644	DVE	192x16	mixed	credits	(パイオニアLDC)
+STAFF.CHM	0x82850	DVE	192x16	jp	credits	ゲームテーマソング
+STAFF.CHM	0x82a4c	DVE	192x16	jp	credits	「炎の女王（かぎろいのひめみこ）」
+STAFF.CHM	0x82e34	DVE	192x16	jp	credits	プロデューサー　林　哲司
+STAFF.CHM	0x830c0	DVE	192x16	jp	credits	作詞　舞阪　洸
+STAFF.CHM	0x832c4	DVE	192x16	jp	credits	作曲　林　哲司
+STAFF.CHM	0x834ac	DVE	192x16	jp	credits	編曲　白川　雅
+STAFF.CHM	0x83698	DVE	192x16	jp	credits	歌　伊万里・志野・星華
+STAFF.CHM	0x839a0	DVE	192x16	jp	credits	藤那・香蘭・只深
+STAFF.CHM	0x83c08	DVE	192x16	jp	credits	姫島日魅子（エアーズ）
+STAFF.CHM	0x83ed0	DVE	192x16	jp	credits	エンディング
+STAFF.CHM	0x8404c	DVE	192x16	jp	credits	「忘れないで」
+STAFF.CHM	0x8420c	DVE	192x16	jp	credits	プロデューサー　林　哲司
+STAFF.CHM	0x84498	DVE	192x16	jp	credits	作詞　舞阪　洸
+STAFF.CHM	0x8469c	DVE	192x16	jp	credits	作曲　林　哲司
+STAFF.CHM	0x84884	DVE	192x16	jp	credits	編曲　白川　雅
+STAFF.CHM	0x84a70	DVE	192x16	jp	credits	歌　伊万里・志野・星華
+STAFF.CHM	0x84d78	DVE	192x16	jp	credits	藤那・香蘭・只深
+STAFF.CHM	0x84fe0	DVE	192x16	jp	credits	姫島日魅子（エアーズ）
+STAFF.CHM	0x852b4	DVE	192x16	jp	credits	総合プロデューサー
+STAFF.CHM	0x854e4	DVE	192x16	jp	credits	広井　王子
+TACTDATA/DEFEAT.LZD	0x0	LZD/TIM	128x64	jp	title card	敗北
+TACTDATA/ESCAPE.LZD	0x0	LZD/TIM	128x64	jp	title card	敗北
+TACTDATA/NME000.LZD	0x0	LZD/TIM	64x64	jp	name plate	伊雅 (red tilted seal)
+TACTDATA/NME001.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME002.LZD	0x0	LZD/TIM	64x64	jp	name plate	組頭
+TACTDATA/NME003.LZD	0x0	LZD/TIM	64x64	jp	name plate	?次郎 (first kanji unclear, maybe 趙)
+TACTDATA/NME004.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME005.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME006.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME007.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME008.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME009.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔? (second kanji unclear, maybe 瑠 or 琉)
+TACTDATA/NME010.LZD	0x0	LZD/TIM	64x64	jp	name plate	美羅
+TACTDATA/NME011.LZD	0x0	LZD/TIM	64x64	jp	name plate	?魅羅 (first kanji unclear, maybe 華)
+TACTDATA/NME012.LZD	0x0	LZD/TIM	64x64	jp	name plate	黒狼牙
+TACTDATA/NME013.LZD	0x0	LZD/TIM	64x64	jp	name plate	沙泥
+TACTDATA/NME014.LZD	0x0	LZD/TIM	64x64	jp	name plate	妙明
+TACTDATA/NME015.LZD	0x0	LZD/TIM	64x64	jp	name plate	忌瀬
+TACTDATA/NME016.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔魅
+TACTDATA/NME017.LZD	0x0	LZD/TIM	64x64	jp	name plate	羅魅亜
+TACTDATA/NME018.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔狼牙
+TACTDATA/NME019.LZD	0x0	LZD/TIM	64x64	jp	name plate	業羅阿武 (first kanji uncertain)
+TACTDATA/NME020.LZD	0x0	LZD/TIM	64x64	jp	name plate	土羅久流
+TACTDATA/NME021.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗沙泥
+TACTDATA/NME022.LZD	0x0	LZD/TIM	64x64	jp	name plate	岷明 (first kanji uncertain)
+TACTDATA/NME023.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔魅伊羅
+TACTDATA/NME024.LZD	0x0	LZD/TIM	64x64	jp	name plate	羅魅亜
+TACTDATA/NME025.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔狼牙衆
+TACTDATA/NME026.LZD	0x0	LZD/TIM	64x64	jp	name plate	鏡挫羨威 (uncertain)
+TACTDATA/NME027.LZD	0x0	LZD/TIM	64x64	jp	name plate	虎魔斑 (first kanji uncertain)
+TACTDATA/NME028.LZD	0x0	LZD/TIM	64x64	jp	name plate	泰封 (first kanji uncertain)
+TACTDATA/NME029.LZD	0x0	LZD/TIM	64x64	jp	name plate	羅魅羅
+TACTDATA/NME030.LZD	0x0	LZD/TIM	64x64	jp	name plate	赤狼牙
+TACTDATA/NME031.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎音
+TACTDATA/NME032.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎奈美
+TACTDATA/NME033.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎華乃
+TACTDATA/NME034.LZD	0x0	LZD/TIM	64x64	jp	name plate	平八郎
+TACTDATA/NME035.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME036.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME037.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME038.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME039.LZD	0x0	LZD/TIM	64x64	jp	name plate	鞍美尉 (uncertain)
+TACTDATA/NME040.LZD	0x0	LZD/TIM	64x64	jp	name plate	鬼魔斑
+TACTDATA/NME041.LZD	0x0	LZD/TIM	64x64	jp	name plate	鋼雷
+TACTDATA/NME042.LZD	0x0	LZD/TIM	64x64	jp	name plate	美琉
+TACTDATA/NME043.LZD	0x0	LZD/TIM	64x64	jp	name plate	帖佐
+TACTDATA/NME044.LZD	0x0	LZD/TIM	64x64	jp	name plate	白狼牙
+TACTDATA/NME045.LZD	0x0	LZD/TIM	64x64	jp	name plate	雲母
+TACTDATA/NME046.LZD	0x0	LZD/TIM	64x64	jp	name plate	雲母
+TACTDATA/NME047.LZD	0x0	LZD/TIM	64x64	jp	name plate	毘丹生
+TACTDATA/NME048.LZD	0x0	LZD/TIM	64x64	jp	name plate	天目
+TACTDATA/NME049.LZD	0x0	LZD/TIM	64x64	jp	name plate	夷素麿 (uncertain)
+TACTDATA/NME050.LZD	0x0	LZD/TIM	64x64	jp	name plate	巳弥明
+TACTDATA/NME051.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔魅伊琉
+TACTDATA/NME052.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔狼牙衆流 (uncertain)
+TACTDATA/NME053.LZD	0x0	LZD/TIM	64x64	jp	name plate	大那婆血 (uncertain)
+TACTDATA/NME054.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME055.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME056.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME057.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME058.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME059.LZD	0x0	LZD/TIM	64x64	jp	name plate	膳所
+TACTDATA/NME060.LZD	0x0	LZD/TIM	64x64	jp	name plate	棧陀 (first kanji uncertain)
+TACTDATA/NME061.LZD	0x0	LZD/TIM	64x64	jp	name plate	今戸
+TACTDATA/NME062.LZD	0x0	LZD/TIM	64x64	jp	name plate	東山
+TACTDATA/NME063.LZD	0x0	LZD/TIM	64x64	jp	name plate	回青
+TACTDATA/NME064.LZD	0x0	LZD/TIM	64x64	jp	name plate	蛇渇
+TACTDATA/NME065.LZD	0x0	LZD/TIM	64x64	jp	name plate	東山
+TACTDATA/NME066.LZD	0x0	LZD/TIM	64x64	jp	name plate	回青
+TACTDATA/NME067.LZD	0x0	LZD/TIM	64x64	jp	name plate	蛇渇
+TACTDATA/NME068.LZD	0x0	LZD/TIM	64x64	jp	name plate	紫香楽
+TACTDATA/NME069.LZD	0x0	LZD/TIM	64x64	jp	name plate	腐乱素
+TACTDATA/NME070.LZD	0x0	LZD/TIM	64x64	jp	name plate	武羅土
+TACTDATA/NME071.LZD	0x0	LZD/TIM	64x64	jp	name plate	六朱 (second kanji uncertain)
+TACTDATA/NME072.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔陀羅
+TACTDATA/NME073.LZD	0x0	LZD/TIM	64x64	jp	name plate	美隷 (second kanji uncertain)
+TACTDATA/NME074.LZD	0x0	LZD/TIM	64x64	jp	name plate	金狼牙
+TACTDATA/NME075.LZD	0x0	LZD/TIM	64x64	jp	name plate	魔禍羅
+TACTDATA/NME076.LZD	0x0	LZD/TIM	64x64	jp	name plate	腐乱素
+TACTDATA/NME077.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME078.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME079.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME080.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME081.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NME082.LZD	0x0	LZD/TIM	64x64	jp	name plate	狗根国軍
+TACTDATA/NMP000.LZD	0x0	LZD/TIM	64x64	jp	name plate	九峪
+TACTDATA/NMP001.LZD	0x0	LZD/TIM	64x64	jp	name plate	伊万里
+TACTDATA/NMP002.LZD	0x0	LZD/TIM	64x64	jp	name plate	志野
+TACTDATA/NMP003.LZD	0x0	LZD/TIM	64x64	jp	name plate	星華
+TACTDATA/NMP004.LZD	0x0	LZD/TIM	64x64	jp	name plate	藤那
+TACTDATA/NMP005.LZD	0x0	LZD/TIM	64x64	jp	name plate	香蘭
+TACTDATA/NMP006.LZD	0x0	LZD/TIM	64x64	jp	name plate	只深
+TACTDATA/NMP007.LZD	0x0	LZD/TIM	64x64	jp	name plate	清瑞
+TACTDATA/NMP008.LZD	0x0	LZD/TIM	64x64	jp	name plate	天目
+TACTDATA/NMP009.LZD	0x0	LZD/TIM	64x64	jp	name plate	上乃
+TACTDATA/NMP010.LZD	0x0	LZD/TIM	64x64	jp	name plate	亜衣
+TACTDATA/NMP011.LZD	0x0	LZD/TIM	64x64	jp	name plate	夷緒
+TACTDATA/NMP012.LZD	0x0	LZD/TIM	64x64	jp	name plate	羽江
+TACTDATA/NMP013.LZD	0x0	LZD/TIM	64x64	jp	name plate	織部
+TACTDATA/NMP014.LZD	0x0	LZD/TIM	64x64	jp	name plate	音羽
+TACTDATA/NMP015.LZD	0x0	LZD/TIM	64x64	jp	name plate	愛宕
+TACTDATA/NMP016.LZD	0x0	LZD/TIM	64x64	jp	name plate	魅土
+TACTDATA/NMP017.LZD	0x0	LZD/TIM	64x64	jp	name plate	永閃
+TACTDATA/NMP018.LZD	0x0	LZD/TIM	64x64	jp	name plate	永楽
+TACTDATA/NMP019.LZD	0x0	LZD/TIM	64x64	jp	name plate	遠州
+TACTDATA/NMP020.LZD	0x0	LZD/TIM	64x64	jp	name plate	土岐
+TACTDATA/NMP021.LZD	0x0	LZD/TIM	64x64	jp	name plate	珠洲
+TACTDATA/NMP022.LZD	0x0	LZD/TIM	64x64	jp	name plate	閑谷
+TACTDATA/NMP023.LZD	0x0	LZD/TIM	64x64	jp	name plate	寝太郎
+TACTDATA/NMP024.LZD	0x0	LZD/TIM	64x64	jp	name plate	紅玉
+TACTDATA/NMP025.LZD	0x0	LZD/TIM	64x64	jp	name plate	重然
+TACTDATA/NMP026.LZD	0x0	LZD/TIM	64x64	jp	name plate	虎桃
+TACTDATA/NMP027.LZD	0x0	LZD/TIM	64x64	jp	name plate	忌瀬
+TACTDATA/NMP028.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎音
+TACTDATA/NMP029.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎奈美
+TACTDATA/NMP030.LZD	0x0	LZD/TIM	64x64	jp	name plate	兎華乃
+TACTDATA/NMP031.LZD	0x0	LZD/TIM	64x64	jp	name plate	砥部
+TACTDATA/NMP032.LZD	0x0	LZD/TIM	64x64	jp	name plate	満虎 (first kanji uncertain)
+TACTDATA/NMP033.LZD	0x0	LZD/TIM	64x64	jp	name plate	伊雅
+TACTDATA/NMP034.LZD	0x0	LZD/TIM	64x64	jp	name plate	永閃
+TACTDATA/NMP035.LZD	0x0	LZD/TIM	64x64	jp	name plate	永楽
+TACTDATA/VICTORY.LZD	0x0	LZD/TIM	128x64	jp	title card	勝利
+ZMAP/ETC.DAT	0x14	VLZ	256x128	mixed	other	道の色0xF0予約 / MAX256X128 (developer notes on a texture page; not shown in game)
+ZMAP/ETC.DAT	0x3060	VLZ	256x128	mixed	menu label	年 月 週 枚 / みたな(?) handwritten-style glyphs / MAX 256X128 (dev note)
+ZMAP/ETC.DAT	0x10140	VLZ	256x256	mixed	menu label	九峪軍団 伊万里軍団 志野軍団 星華軍団 藤那軍団 香蘭軍団 只深軍団 未配属 軍団情報 隊長情報 方術情報 兵士情報 / Lv 体力 攻撃力 防御力 俊敏 士気 経験値 武具 防具 装具
+ZMAP/ETC.DAT	0x15c10	VLZ	256x256	mixed	menu label	Lv / Lv × / 体 / 攻 防 俊 / 民民民民民 / LOW Hi / EX icons
