@@ -13,5 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [files.md](files.md) | disc layout, which files hold what, cross-disc duplicates | verified (sha1 compare) |
-| [text.md](text.md) | EVE text encoding (1-byte kana + SJIS kanji), message framing, script bytecode guesses, other text sites, font | encoding verified by decode; bytecode/pointers guessed |
-| [emulator.md](emulator.md) | boot, title route, headless stall after New Game | verified (runs in work/qa) |
+| [eve.md](eve.md) | EVE interpreter, op table, expressions, jump offsets, text encoding, text ops, box size | verified (EXE tables + whole-corpus parse, `tools/eve.py check`) |
+| [text.md](text.md) | text sites outside EVE (overlays, VLY, DAT, LZD) | first scan only |
+| [emulator.md](emulator.md) | boot timeline, New Game route, savestates | verified (runs in work/qa) |
