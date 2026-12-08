@@ -1,7 +1,8 @@
 """Text by box for the width gate ($SKILL/scripts/boxes.py) and the string-read probe (tools/lua/probe_strings.lua).
 
     python -X utf8 tools/boxes_text.py starts            # work/qa/strings_starts.txt for probe_strings.lua
-    python -X utf8 tools/boxes_text.py groups LOGDIR..   # read probe logs -> docs/bin_groups.tsv (keeps hand rows)
+    python -X utf8 tools/boxes_text.py groups LOGDIR..   # read probe logs -> docs/bin_groups.tsv (keeps hand rows;
+                                                         # --fresh drops the earlier probe rows)
     python -X utf8 tools/boxes_text.py text              # work/qa/boxes_text.tsv: id, group, jp, en (every string)
     python -X utf8 tools/boxes_text.py check             # text, then boxes.py on it with docs/boxes.tsv
 
@@ -50,24 +51,36 @@ def cmd_starts(_):
     print(f"{out}: {len(addrs)} starts in {len(clusters)} ranges")
 
 
-TAG = re.compile(r"([XEZTK])(\d+)\.")
-
-
-def marker_tags():
-    """{tag: id}: the tag a marker build writes at the start of each string (insert.bin_marker)."""
-    by_tag = {}
+def marker_heads():
+    """{addr: [(id, first bytes)]}: what a marker build holds at each string start, per binary. The overlays share
+    load addresses, so a read at an address belongs to the string whose marker bytes are in RAM then; a tail the
+    linker shared holds the middle of its parent's marker (insert.bin_patches skips it the same way)."""
+    out = {}
     for name, doc in insert.bin_docs():
+        mem, written_to = {}, -1
         for k, e in enumerate(doc["lines"]):
-            by_tag[f"{insert.BIN_TAG[name]}{k}"] = e["id"]
-    return by_tag
+            a = int(e["id"].split("@")[1], 16)
+            if e.get("status") == "unused" or a < written_to:
+                continue
+            new = insert.codec.sjis_encode(insert.bin_marker(e, f"{insert.BIN_TAG[name]}{k}"))
+            for i, b in enumerate(new + bytes(e["max"] - len(new))):
+                mem[a + i] = b
+            written_to = a + e["max"]
+        for e in doc["lines"]:
+            if e.get("status") != "unused":
+                a = int(e["id"].split("@")[1], 16)
+                known = []
+                while len(known) < 6 and a + len(known) in mem:   # past the string's room: not the build's bytes
+                    known.append(mem[a + len(known)])
+                out.setdefault(a, []).append((e["id"], bytes(known)))
+    return out
 
 
 def read_logs(dirs):
-    """[(id, ra, scene)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's run)."""
-    by_tag = marker_tags()
-    addr_ids = {}
-    for _, e in bin_entries():
-        addr_ids.setdefault(int(e["id"].split("@")[1], 16), []).append(e["id"])
+    """[(id, ra, scene)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's run): a read
+    counts for the string whose marker bytes (marker_heads) match the bytes logged, so another overlay's string at
+    the same address or a stray read of the Japanese build is never credited."""
+    heads = marker_heads()
     out = []
     for d in dirs:
         for log in sorted(Path(d).rglob("log.txt")):
@@ -76,10 +89,7 @@ def read_logs(dirs):
                 if not m:
                     continue
                 addr, ra, head = int(m.group(1), 16), m.group(3), bytes.fromhex(m.group(4))
-                cands = addr_ids.get(addr, [])
-                t = TAG.match(head.decode("latin-1"))
-                if t and by_tag.get(t.group(0)[:-1]) in cands:
-                    cands = [by_tag[t.group(0)[:-1]]]
+                cands = [eid for eid, want in heads.get(addr, []) if want and head[:len(want)] == want[:len(head)]]
                 for eid in cands if len(cands) == 1 else []:
                     out.append((eid, ra, log.parent.name))
     return out
@@ -110,7 +120,8 @@ def cmd_groups(a):
         for ln in GROUPS.read_text(encoding="utf-8").splitlines():
             if ln and not ln.startswith("#"):
                 c = ln.split("\t")
-                rows[(c[0], c[2])] = c
+                if c[2] == "hand" or not a.fresh:
+                    rows[(c[0], c[2])] = c
     for eid, ra, scene in read_logs(a.logdir):
         if names.get(ra) == "skip":
             continue
@@ -168,6 +179,7 @@ def main():
     sub.add_parser("starts")
     g = sub.add_parser("groups")
     g.add_argument("logdir", nargs="+")
+    g.add_argument("--fresh", action="store_true", help="drop the probe rows already in the file (keep hand rows)")
     sub.add_parser("text")
     sub.add_parser("check")
     a = ap.parse_args()

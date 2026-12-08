@@ -29,11 +29,12 @@ local function hit(addr)
   local r = PCSX.getRegisters()
   local pc, ra = r.pc % 0x100000000, r.GPR.n.ra % 0x100000000
   if pc >= 0xA0000000 or pc < 0x80010000 then return end   -- BIOS, kernel: loads and copies, not drawing
-  local key = string.format("%08X %08X", addr, ra)
-  if seen[key] then return end
-  seen[key] = true
   local b = {}
   for i = 0, 5 do b[#b + 1] = string.format("%02X", MEM:readU8At((addr + i) & 0x1FFFFF)) end
+  -- the bytes are part of the key: overlays share addresses, so the same caller may read another overlay's string
+  local key = string.format("%08X %08X %s", addr, ra, table.concat(b))
+  if seen[key] then return end
+  seen[key] = true
   L.log(string.format("TEXT %08X pc=%08X ra=%08X f%d %s", addr, r.pc, r.GPR.n.ra, FRAME, table.concat(b)))
 end
 STR_BPS = {}

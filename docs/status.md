@@ -2,8 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 12: binary strings in the marker build, width-gate tooling;
-  probe tour and boxes.tsv are next).
+- **Phase:** 5. Engine spike in progress (session 13: probe-log reader fixed for shared overlay addresses; the
+  probe tour must be re-run, then bin_callers.tsv and boxes.tsv).
+- **Session 13:** the overlays (EVENT/ZMAP/TACT/KAKU.BIN) load at the same addresses, so `boxes_text.py groups`
+  credited a read to every overlay's string at that address, and raw copies too: 649 strings "seen", mostly false.
+  Now a read counts only when the logged bytes match that string's marker bytes (`marker_heads`, tails included;
+  `tests/test_boxes_text.py`); `groups --fresh` drops earlier probe rows (hand rows kept). `probe_strings.lua` now
+  keys its once-only log on (addr, ra, bytes): before, a caller's read in one overlay hid the same caller reading
+  another overlay's string at that address later. With the old logs: 151 strings seen, 1,638 bin rows unseen.
+  The re-run of all 51 probe scenes (`work/qa/probe_dirs.txt`, `--jobs 3`) was killed by Claude Code for low host
+  memory after ~8 scenes (title, staff1/3, zmap2/3, n0_1 done; kaku, tact, evmode1/2 partial): re-run with
+  `--jobs 1` as a background task and nothing else running.
+  Choice box: `zmap1_0` never shows ZMAP1's はい/いいえ (11000 f, `probe_ptr` PTR 800D27BC never pointed at text):
+  that choice is the save prompt 記録しますか？ (ZMAP1@00219/00224), so look for it in `menu_map_save` shots.
   Last build: disc 1 `build.py --disc 1 --marker`, 2026-12-09: boots; `a_00_0` (EVENT) and `zmap1_0` (ZMAP-run
   script, interpreter 2) show `[id] The quick brown fox...` markers in Latin. Identity build still `build.py --verify`.
 - **Session 11:** the wrong glyphs were `text.asm` patching 0x800 bytes late (armips header size; the old readers
@@ -37,14 +48,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  1. Probe tour, rest: `python -X utf8 tools/boxes_text.py starts`, then `warp.py <scenes> --build --debugger
-     --jobs 2 --probe tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"` over the
-     menu_*, battle_*, tact_tut_*, game_over, title_menu, load2/3, n0_1..n3_1, zmap1_0, a_00_0, e_00_h00, omake
-     scenes; then `boxes_text.py groups work/qa/warp/<each scene>`. Name the callers in `docs/bin_callers.tsv`
+  1. Probe tour, all 51 scenes again (fixed probe): `build.py --marker`, `boxes_text.py starts`, then
+     `warp.py $(sed 's#work/qa/warp/##g' work/qa/probe_dirs.txt) --build --debugger --jobs 1 --probe
+     tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"` (2 scenes time out under
+     the debugger, menu_map_turn and n0_1: their logs still count); then `boxes_text.py groups --fresh
+     $(cat work/qa/probe_dirs.txt)`. Name the callers in `docs/bin_callers.tsv`
      (`ra<TAB>group`, `skip` for copies/compares that are not drawing): one group per box (list column, help line,
      prompt window, staff roll...). Strings never read: debug (`status: debug` with a reason) or find their scene.
-  2. Choice box in-game: `zmap1_0` reaches ZMAP1's はい/いいえ after one line (shots every 10-60 frames, with
-     `probe_ptr.lua --var "PTR='800D27BC'"`); also one op-87 EVENT choice (FIE_C_01 after 4 lines).
+  2. Choice box in-game: ZMAP1's はい/いいえ is the save prompt, so try `menu_map_save` with `--shot-every 10`
+     and `probe_ptr.lua --var "PTR='800D27BC'"`; also one op-87 EVENT choice (FIE_C_01 after 4 lines, a talk the
+     map triggers; not reached in 13000 f).
   3. `docs/boxes.tsv`: one row per group (event = self 32, 3 rows, `torture_ruler.png`; choice; each bin group:
      line_max from a zoomed marker shot; in place the marker fills the JP width, so wider budgets need a `--qa`
      relocation test in phase 7: note them as JP-width). `boxes_text.py check` must exit 0.
