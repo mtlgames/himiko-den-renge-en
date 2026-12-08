@@ -89,5 +89,16 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
 - **verified** OMAKE: the bonus menu `OMAKE.EVE` is on disc 1; on discs 2-3 (`omake_1`, `omake_2`) it shows only the
   "DISC 1 と交換してください" prompt (graphics text). `OMAKE_07`.. show their pictures and text, then ask for DISC 3
   when they hand back to the menu. The swap check probes `\DISK%d.;1` files (EXE strings at 0x80010025..).
+- **verified** ZMAP prompt line: 0x8009B804(n) shows prompt n (pointer table 0x800C9530: 0 移動先を指定, 1 どの軍団を
+  移動, 2 攻撃先, 3 どの軍団が攻撃, ... 0x13 偵察先), sets u32 0x800BE288 = 1 and u32 0x800D0AE8 = n. Callers pass
+  their own n (24 call sites); one of them is a 14-way jump table on s16 0x800C8AF4 at 0x800A5C3C (table 0x80091D48),
+  probably the ring command states (unverified).
+- **verified** Disc 1 map tutorial (`ZMAP1`, New Game data): after the prologue it shows prompt 0 (move destination)
+  with the cursor on 隠れ里; the right-hand node is 14 frames right + 19 up of it. Circle there -> talk -> the practice
+  TACT battle 練習面 (overlay 3; "PUSH START BUTTON", then Start). Circle on the unit opens the command cross 情報 (up)
+  道具 (left) 移動 (centre) 方術 (right) 退却 (down). 退却 -> confirm (left = はい) -> 敗北 art -> map talk -> the
+  tutorial starts over at prompt 0. Winning the practice battle is what leads on (not yet scripted).
 - PRESS (scene column `press`): a route warp.lua plays once the scene is ready, with a shot `pNN.png` after each
   step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).
+  A step `@COND` (items as POKE, e.g. `@0x800608E0=3`) waits until COND has held 30 frames; `@+COND` also presses
+  circle every 40 frames meanwhile (talk between two prompts). The log has `press wait fN step K COND`.

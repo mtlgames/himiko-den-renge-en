@@ -147,7 +147,12 @@ L.on_frame(function()
   -- p<NN>.png is taken at the end of each step, so menu scenes show every screen they open.
   if PRESS and LOADED and not PSTART then
     local ready
-    if OVL == 1 and not ZFILE then
+    if PRESS_WHEN then
+      -- PRESS_WHEN: items as EXPECT ("0xADDR=V" bytes, "vB.I=V"), held 30 frames, e.g. ZMAP's prompt index
+      -- 0x800D0AE8 (docs/re/flow.md) when a tutorial step waits for input.
+      if holds(PRESS_WHEN) then PWHEN = PWHEN or f else PWHEN = nil end
+      ready = PWHEN and f >= PWHEN + 30
+    elseif OVL == 1 and not ZFILE then
       local st = u8(0x800C8AE8) + u8(0x800C8AE9) * 256
       if st == 3 then PIDLE = PIDLE or f else PIDLE = nil end
       ready = PIDLE and f >= PIDLE + 30
@@ -157,20 +162,40 @@ L.on_frame(function()
     if ready then
       PSTART = f
       MASH = 0
-      PSHOTS = {}
-      local t, k = f, 0
+      PSTEPS = {}
       for step in string.gmatch(PRESS, "[^;]+") do
+        local plus, cond = step:match("^%s*@(%+?)(%S+)%s*$")
         local n, keys = step:match("^%s*(%d+)%s+(%S+)%s*$")
-        if not n then error("bad PRESS step: " .. step) end
-        L.press(keys, tonumber(n))
-        t = t + tonumber(n)
-        k = k + 1
-        PSHOTS[t] = string.format("p%02d.png", k)
+        if not (cond or n) then error("bad PRESS step: " .. step) end
+        PSTEPS[#PSTEPS + 1] = cond and { cond = cond, mash = plus == "+" } or { n = tonumber(n), keys = keys }
       end
-      PEND = t
-      L.log(string.format("press f%d %d steps, ends f%d", f, k, t))
+      PI, PNEXT = 0, f
+      L.log(string.format("press f%d %d steps", f, #PSTEPS))
     end
   end
-  if PSHOTS and PSHOTS[f] then L.shot(PSHOTS[f]) end
+  -- PRESS steps run one after another: "N KEYS" holds KEYS N frames (shot pNN.png at its end); "@COND" (items as
+  -- EXPECT, joined by commas) waits until COND has held 30 frames, so a route can wait for the next prompt of a
+  -- tutorial instead of guessing its frame (shot pNN.png when it fires; log "press wait"); "@+COND" also presses
+  -- circle every 40 frames until COND holds.
+  if PSTEPS and PNEXT and f >= PNEXT then
+    if PI > 0 and PSTEPS[PI].n then L.shot(string.format("p%02d.png", PI)) end
+    local s = PSTEPS[PI + 1]
+    if not s then
+      L.log(string.format("press done f%d", f)); PNEXT = nil
+    elseif s.cond then
+      if holds(s.cond) then PCOND = PCOND or f else PCOND = nil end
+      -- "@+COND": press circle every 40 frames while COND does not hold (talk between two prompts)
+      if s.mash and not PCOND and L.route_done() and (f - PNEXT) % 40 == 0 then L.press("circle", 6) end
+      if PCOND and f >= PCOND + 30 then
+        PI = PI + 1; PCOND = nil
+        L.shot(string.format("p%02d.png", PI))
+        L.log(string.format("press wait f%d step %d %s (zmap prompt %d)", f, PI, s.cond, u8(0x800D0AE8)))
+      end
+    else
+      PI = PI + 1
+      L.press(s.keys, s.n)
+      PNEXT = f + s.n
+    end
+  end
   prev = ovl
 end)

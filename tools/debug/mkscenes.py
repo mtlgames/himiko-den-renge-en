@@ -67,6 +67,19 @@ for _name, _route, _note in (
          "6 right;60 -;30 circle;150 -;6 right;60 -;6 left;60 -",
          "ring > 情報: unit list, unit detail, roster panel")):
     HAND.append((_name, 2, 1, "", "", 9500, "v0.5=4660", _route, "work/saves/edit_ok.mcd", _note))
+# Disc 1 map tutorial (ZMAP1, New Game state): wait for its 移動先 prompt (ZMAP prompt flag 0x800BE288 = 1, index
+# 0x800D0AE8 = 0), move the cursor from 隠れ里 to the right-hand node, circle; the tutorial then starts the practice
+# TACT battle (練習面). Circle on the unit opens the command cross 情報 (up) 道具 (left) 移動 (centre) 方術 (right)
+# 退却 (down). 退却 + はい shows the 敗北 (defeat) art, then the tutorial goes back to the move prompt.
+_TUT = ("@+0x800BE288=1,0x800D0AE8=0;14 right;10 -;19 up;20 -;6 circle;60 -;@+0x800608E0=3;600 -;6 start;120 -;"
+        "6 circle;90 -;")
+for _name, _route, _frames, _note in (
+        ("tact_tut_menu", _TUT + "6 up;30 -;6 circle;120 -;6 down;60 -;6 cross;90 -;6 circle;90 -;6 left;30 -;"
+         "6 circle;120 -;6 down;60 -;6 cross;90 -;6 circle;90 -;6 right;30 -;6 circle;120 -;6 down;60 -;6 cross;90 -;"
+         "6 cross;90 -", 25000, "practice TACT battle: command cross, 情報 / 道具 / 方術 panels"),
+        ("tact_tut_defeat", _TUT + "6 down;30 -;6 circle;120 -;6 circle;120 -;6 left;30 -;6 circle;120 -;"
+         "@+0x800608E0=1;300 -", 26000, "practice TACT battle: 退却 confirm, 敗北 defeat art, back to the map")):
+    HAND.append((_name, 1, 0, "ZMAP1", 1, _frames, "", _route, "", _note))
 # Title menu: one line across the logo, cycled with up/down (new game, sound, vibration...; English in the original).
 HAND.append(("title_menu", 1, 0, "", "", 11000, "", "6 start;120 -" + ";6 down;60 -" * 6 + ";6 circle;120 -",
              "", "title > Start: menu entries, then circle on the last (cold boot, no warp)"))
