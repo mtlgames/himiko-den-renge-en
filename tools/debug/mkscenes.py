@@ -31,6 +31,9 @@ for _m in (1, 2, 3, 4, 5, 7):
 # work/saves/edit_ok.mcd = save.py set on the card evmode7 writes (docs/re/save.md).
 HAND.append(("load2", 2, 1, "", "", 6000, "v0.5=4660,v0.10=-3", "", "work/saves/edit_ok.mcd",
              "load an edited save (save.py) on disc 2: council screen"))
+# edit_d3.mcd = base_n0.mcd with --var 5=4660 --field disc=2: the story's disc byte says disc 3.
+HAND.append(("load3", 3, 2, "", "", 6000, "v0.5=4660,0x80060118=2", "", "work/saves/edit_d3.mcd",
+             "load a save edited to need disc 3 (save.py --field disc=2), on disc 3"))
 # Council menu (装備 贈り物 心鏡 記録 終了) after loading that save; shots p01.. after each step.
 _D = "6 down;20 -;"
 for _name, _route, _note in (
@@ -40,6 +43,39 @@ for _name, _route, _note in (
         ("menu_save", "300 -;" + _D * 3 + "6 circle;180 -;6 circle;120 -;6 cross;120 -", "council > 記録 save"),
         ("menu_end", "300 -;" + _D * 4 + "6 circle;120 -;6 circle;900 -", "council > 終了 (end the council)")):
     HAND.append((_name, 2, 1, "", "", 6000, "v0.5=4660", _route, "work/saves/edit_ok.mcd", _note))
+# edit_items.mcd = base_n0.mcd with --var 5=4660 and every gift count (save field gifts, +0x4CB) = 1: the list
+# fills, and giving one plays the character's reaction.
+HAND.append(("menu_gift_list", 2, 1, "", "", 6000, "v0.5=4660",
+             "300 -;" + _D + "6 circle;120 -;6 circle;120 -;6 down;30 -;6 down;30 -;6 circle;120 -;6 circle;120 -",
+             "work/saves/edit_items.mcd", "council > 贈り物 with every gift owned: list, give one, reaction"))
+# World map (live, after council 終了). Start = map menu ターン終了/記録/道具一覧. Left puts the cursor on 国府城;
+# circle there opens the command ring 移動 練兵 偵察 攻撃 探索 情報 編成 誘い (right/down rotate it). A ring command
+# takes circle only once the ring has settled (~150 frames); with this early save only 情報 opens, the other seven
+# stay on the ring (docs/re/flow.md).
+_MAP = "300 -;" + _D * 4 + "6 circle;120 -;6 circle;1200 -;"
+_RING = _MAP + "4 left;30 -;6 circle;120 -;"
+for _name, _route, _note in (
+        ("menu_map", _MAP + "6 start;90 -;6 down;30 -;6 down;30 -", "map > Start: map menu"),
+        ("menu_map_items", _MAP + "6 start;60 -;" + _D * 2 + "6 circle;150 -;6 cross;90 -",
+         "map menu > 道具一覧 item list (empty with this save)"),
+        ("menu_map_save", _MAP + "6 start;60 -;" + _D + "6 circle;180 -;6 circle;180 -;6 cross;120 -;6 cross;120 -",
+         "map menu > 記録: confirm, slot list"),
+        ("menu_map_turn", _MAP + "6 start;60 -;6 circle;120 -;6 circle;300 -;600 -;600 -;6 circle;600 -",
+         "map menu > ターン終了: confirm, advisor, next council"),
+        ("menu_map_ring", _RING + "6 right;60 -;" * 8, "map > castle 国府城 > command ring, every label"),
+        ("menu_map_info", _RING + "6 right;60 -;" * 5 + "90 -;30 circle;150 -;6 down;60 -;30 circle;150 -;"
+         "6 right;60 -;30 circle;150 -;6 right;60 -;6 left;60 -",
+         "ring > 情報: unit list, unit detail, roster panel")):
+    HAND.append((_name, 2, 1, "", "", 9500, "v0.5=4660", _route, "work/saves/edit_ok.mcd", _note))
+# Title menu: one line across the logo, cycled with up/down (new game, sound, vibration...; English in the original).
+HAND.append(("title_menu", 1, 0, "", "", 11000, "", "6 start;120 -" + ";6 down;60 -" * 6 + ";6 circle;120 -",
+             "", "title > Start: menu entries, then circle on the last (cold boot, no warp)"))
+# Ending E_00 (disc 1 only): sections branch on v3.1 (1-6) and v3.2 (heroine 0-15). e_00_0 (family row) is
+# v3.1=1,v3.2=1; these cover every other v3.2, then every other v3.1.
+for _k in [0] + list(range(2, 16)):
+    HAND.append((f"e_00_h{_k:02d}", 1, 0, "E_00", "", 12000, f"v3.1=1,v3.2={_k}", "", "", f"ending, v3.2={_k}"))
+for _j in range(2, 7):
+    HAND.append((f"e_00_r{_j}", 1, 0, "E_00", "", 12000, f"v3.1={_j},v3.2=1", "", "", f"ending, v3.1={_j}"))
 
 # family prefix -> (runs under ZMAP?, poke, frames)
 FAMILY = {

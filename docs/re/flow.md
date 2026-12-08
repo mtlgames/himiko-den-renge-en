@@ -77,5 +77,17 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
 - **verified** The overlay warp to ZMAP (`zmap2`, `zmap3`) shows the map but ignores input (pad reaches RAM).
   For a live map, load a save and leave the council: scene `menu_end` (council 終了 -> map; circle on the cursor
   selects a castle). Council hub after a load: 装備 / 贈り物 / 心鏡 / 記録 / 終了 (`menu_*` scenes).
+- **verified** Live map controls (`menu_map*` scenes): Start opens the map menu ターン終了 / 記録 / 道具一覧
+  (end turn: confirm, advisor talk, next council; save: confirm, slot list; items: list box). Left from the start
+  position puts the cursor on 国府城 (name plate); circle there opens the command ring 移動 練兵 偵察 攻撃 探索 情報
+  編成 誘い (right/down rotate it, cross closes). A ring command takes circle only after the ring settles (~150
+  frames; a 30-frame hold also works). With the early `edit_ok` save only 情報 opens (unit list -> unit detail ->
+  roster panel); the other seven stay on the ring (they need money, troops or a target: not yet found).
+- **verified** Title menu (disc 1, `title_menu`): Start on the logo, then up/down cycle one line: new game /
+  continue / vibration / sound (English in the original). The OPENING overlay warp (`title`) plays the intro
+  instead (vertical credits, picture cards), so title scenes boot cold (`tools/routes/title.txt`, warp.lua TITLEAT).
+- **verified** OMAKE: the bonus menu `OMAKE.EVE` is on disc 1; on discs 2-3 (`omake_1`, `omake_2`) it shows only the
+  "DISC 1 と交換してください" prompt (graphics text). `OMAKE_07`.. show their pictures and text, then ask for DISC 3
+  when they hand back to the menu. The swap check probes `\DISK%d.;1` files (EXE strings at 0x80010025..).
 - PRESS (scene column `press`): a route warp.lua plays once the scene is ready, with a shot `pNN.png` after each
   step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).

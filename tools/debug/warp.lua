@@ -56,7 +56,7 @@ local function holds(spec)
   end
   return true
 end
-if LOADGAME then done = true end
+if LOADGAME or TITLEAT then done = true end
 L.on_frame(function()
   f = f + 1
   local ovl = s16(0x800608E0)
@@ -67,6 +67,14 @@ L.on_frame(function()
     L.log(string.format("warp f%d (save loaded, overlay %d)", HANDOVER, ovl))
     L.log(string.format("loaded f%d expect %s", f, EXPECT or ""))
     if PRESS then MASH = 0 end  -- menu scenes: PRESS drives the menu from its first screen
+  end
+  -- TITLEAT: title scenes (no warp). Ready once OPENING (overlay 6) runs at frame TITLEAT (the logo is up by then
+  -- on tools/routes/title.txt); the PRESS route then drives the title menu.
+  if TITLEAT and not LOADED and f >= TITLEAT and ovl == 6 then
+    LOADED = f
+    WARPED = f
+    L.log(string.format("warp f%d (title)", f))
+    L.log(string.format("loaded f%d title", f))
   end
   if not done and ovl == 6 and DISC and DISC > 0 then w8(0x800608AC, 0) end
   if not done and prev == 6 and ovl == 0 then

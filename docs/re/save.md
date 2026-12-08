@@ -9,6 +9,12 @@
 - **verified** Image +0x8: EVE variable bank 0 (0x200 bytes, var 0.i at +0x8 + 2i) -> 0x80085E60. Bank 3 (turn
   counter v3.1) is not saved. Other fields from the EXE load routine 0x8001315C (`docs/re/flow.md`), not yet tested
   by edit: +0 overlay index, +6 disc, +0x208/+0x361/+0x3DC per-character tables.
+- **verified** Image +0x4CB: gifts owned, u8 count per gift id (48) -> 0x80085DA0 (EXE load routine copies it in
+  0x10-byte rows). Names and preference flags: EVENT.BIN table 0x800BACC8 (name pointer + u32 per gift); the
+  贈り物 list (0x800D7088 ids, count 0x800D70BE) shows only ids with a non-zero count. Setting all 48 to 1
+  (`work/saves/edit_items.mcd`) fills the list, and giving one plays the reaction (`menu_gift_list`).
+- Not yet found: the map 道具一覧 item store (stays empty with every gift set; ZMAP has a 118-entry
+  weapon/armour name table at 0x800C9640) and money (`0枚` on the map).
 - **verified** Save screen: EXE 0x80025D64 (load screen 0x80025540), state in gp+0xF0. Callers: EVENT.BIN
   0x800B373C (mode 7), ZMAP 0x800ADEE4 (map menu 記録), KAKU 0x80094030; load from OPENING 0x80093724 and KAKU.
 - How the base card is made: scene `evmode7` (EVENT.BIN mode 7 = save screen; New Game data, blank card in slot 1;

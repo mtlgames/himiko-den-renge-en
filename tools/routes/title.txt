@@ -1,0 +1,12 @@
+# Cold boot to the title logo (disc 1: "push START button" from ~frame 8,700). Scenes with no eve, ovl or card
+# (tools/debug/warp.py title mode) then play their PRESS route from frame TITLEAT + 300.
+1500 -
+4 start
+300 -
+4 start
+300 -
+4 circle
+300 -
+4 circle
+600 -
+5984 -

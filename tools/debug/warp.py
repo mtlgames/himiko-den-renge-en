@@ -63,16 +63,21 @@ def overlay_entry(tree, ovl):
 
 def run(sc, args):
     disc = int(sc["disc"])
+    frames = args.frames or int(sc["frames"])
+    # wall-clock limit: ~10 fps floor, since 6 parallel jobs run well under 60 fps (evmode4 timed out at 400 s)
+    timeout = max(400, frames // 10)
     tree = ROOT / f"work/disc{disc}/tree"
-    out = ROOT / "work/qa/warp" / sc["scene"]
+    out = ROOT / "work/qa/warp" / (args.as_ or sc["scene"])
     # No eve and no ovl: a load scene. The route loads the card's first save; the poke column is then what must
     # hold in RAM after the load (warp.lua EXPECT), not something to write.
-    load = not sc["eve"] and not sc["ovl"]
-    route = "loadgame.txt" if load else "newgame.txt"
+    # No card either: a title scene. Cold boot to the title logo (tools/routes/title.txt), then the PRESS route.
+    title = not sc["eve"] and not sc["ovl"] and not sc["sav"]
+    load = not sc["eve"] and not sc["ovl"] and not title
+    route = "title.txt" if title else "loadgame.txt" if load else "newgame.txt"
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue(disc, args.build)),
            "--out", str(out), "--route", str(ROOT / "tools/routes" / route),
-           "--frames", str(args.frames or int(sc["frames"])), "--mash", "40", "--mash-key", "circle",
-           "--shot-every", "300", "--timeout", "400", "--script", str(ROOT / "tools/debug/warp.lua"),
+           "--frames", str(frames), "--mash", "40", "--mash-key", "circle",
+           "--shot-every", "300", "--timeout", str(timeout), "--script", str(ROOT / "tools/debug/warp.lua"),
            "--var", f"DISC={int(sc['folder'])}"]
     zmap_script = sc["eve"] and sc["ovl"] == "1"
     if zmap_script:
@@ -93,7 +98,9 @@ def run(sc, args):
         off = entry - OVL_BASE
         cmd += ["--var", f"OVL={ovl}", "--var", f"OVLHEAD={lua_str(code[off:off + 16].hex().upper())}",
                 "--var", f"OVLHEAD_AT={entry:#x}"]
-    if load:
+    if title:
+        cmd += ["--var", "TITLEAT=8800"]
+    elif load:
         cmd += ["--var", "LOADGAME=true", "--var", f"EXPECT={lua_str(sc['poke'])}"]
     elif sc["poke"]:
         cmd += ["--var", f"POKE={lua_str(sc['poke'])}"]
@@ -136,6 +143,8 @@ def main():
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--probe", action="append", help="extra --script for emu.py (repo-relative), repeatable")
     ap.add_argument("--var", action="append", help="extra --var for emu.py, repeatable")
+    ap.add_argument("--as", dest="as_", help="output dir name under work/qa/warp (one scene; for trying --var PRESS=..."
+                    " variants side by side); not written to summary.tsv")
     args = ap.parse_args()
     rows = load_scenes()
     if args.list:
@@ -152,6 +161,12 @@ def main():
         todo = [by[s] for s in args.scenes]
     if not todo:
         ap.error("no scenes: name some, or --all")
+    if args.as_:
+        if len(todo) != 1:
+            ap.error("--as takes one scene")
+        r = run(todo[0], args)
+        print("\t".join(r))
+        return 0 if r[1] == "ok" else 1
     with ThreadPoolExecutor(args.jobs) as ex:
         res = list(ex.map(lambda s: run(s, args), todo))
     summ = ROOT / "work/qa/warp/summary.tsv"

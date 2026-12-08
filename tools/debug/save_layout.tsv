@@ -5,3 +5,4 @@ vars	0x8	0x200	s16[256]	EVE variable bank 0 -> 0x80085E60 (var 0.i at 0x8 + 2*i)
 chars_a	0x208	0x159	u8[15][23]	per-character table -> 0x80086680 (EXE 0x8001315C)
 chars_b	0x361	0x78	u8[15][8]	per-character table -> 0x80085DE8
 chars_c	0x3DC	0xB4	u8[15][12]	per-character table -> 0x80085CC8
+gifts	0x4CB	0x30	u8[48]	gifts owned, count per gift id (names: EVENT.BIN table 0x800BACC8) -> 0x80085DA0
