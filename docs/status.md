@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (240 scenes; session 5 found money, opened 5 more ring commands, reached real
-  TACT and KAKU battles and the game over; map item store, 移動/編成, chapter-card check, full re-run left).
+- **Phase:** 2. Debug tool in progress (241 scenes; session 6 fixed the ending variants, filled the map item store,
+  checked the chapter cards; the full re-run reached 184 ok before a memory kill: 57 scenes left to re-run).
   Last build: none yet.
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
@@ -29,29 +29,41 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `menu_map_scout` 偵察, `menu_map_attack` 攻撃, `menu_map_search` 探索, `menu_map_invite` 誘い. Real battles from
     攻撃 (held map cursor): `battle_n_move` (読み込み中 card, TACT, 移動 route screen), `battle_e_kaku` (対 card, KAKU
     duels, 消耗率/時間切れ/敗北), `game_over` (滅, 耶麻台国復興の夢はついえた). All 9 ok, shots read.
+  - Session 6: E_00 sets v3.1/v3.2 itself on entry, so the old pokes never took (all 21 variants were identical).
+    Variants now poke the inputs (queen ranking 0x80085CC8, v0.245), run 48,000 frames (story ~f35000, staff roll,
+    clear-save screen), and `e_00_h*` nop the first four section calls (new POKE item `s0xOFF=HEX`, a script
+    patch; `docs/re/flow.md`). Checked: variants diverge (queen art differs at the reveal, v3.2 ones right after
+    the load). Map 道具一覧: save +0x830 (field `store`, 96 counts) -> `edit_store.mcd`, scene `menu_map_store`
+    (names, counts, kinds, descriptions shown). Chapter cards: `a_00_0` shows 1999年5月 九州, 発掘現場, 九州総合大学
+    考古学研究所; N0-N3 are council reports (no cards); the queen cards (こうして…火魅子に) are in `e_00_r*`. The
+    vertical location cards (国府城, 同地下, 暗黒神殿, 狗根国, 征西都督府, 旧耶麻台国王都, 耶牟原城) are not yet mapped to a
+    scene: phase 8 must find which scripts show them (all scripts are in the list).
+  - Bug found and fixed: scenes with no card used the emulator's own `tools/pcsx/memcard1.mcd`; E_00's clear-save
+    screen saved to it and every New Game scene then failed (intro not skipped). Restored from `blank.mcd`;
+    warp.py now always passes a card (`tools/pcsx/memcard2.mcd`, blank, when the scene has none).
 - **Cards (work/ is gitignored; rebuild):** `warp.py evmode7`, copy `work/qa/warp/evmode7/memcard1.mcd` to
   `work/saves/base_n0.mcd`, then from it with `tools/debug/save.py set base_n0.mcd OUT ...`:
   `edit_ok.mcd` = `--var 5=4660 --var 10=-3`; `edit_d3.mcd` = `--var 5=4660 --field disc=2`;
   `edit_items.mcd` = `--var 5=4660` plus `--byte 0x4CB+i=1` for i in 0..47 (all gifts);
-  `edit_rich.mcd` = from `edit_ok.mcd`, `--field money=9999`.
-- **Last runs:** `menu_map*`, `title_menu`, `load3`, `load2`, `evmode5`, `menu_gift_list` and all 21 `e_00_h*/r*`
-  ok. But the `e_00_*` variants all show the same shared opening at f10800: 12,000 frames do not reach the
-  v3.1/v3.2 branches. Raise their frames (try 25,000) in mkscenes.py and check that the shots differ. `evmode4`
-  was still running at hand-back (timeout now frames/10): re-run it alone.
+  `edit_rich.mcd` = from `edit_ok.mcd`, `--field money=9999`; `edit_store.mcd` = from `edit_rich.mcd`,
+  `--byte 0x830+i=1` for i in 0..95.
+- **Last runs (session 6):** `warp.py --all --jobs 6` was killed by the host for low memory after 184 of 241 scenes
+  (all 184 ok, logs newer than commit 9702c8c). Not finished: `evmode4`, `chr_13_2`..`chr_15_2`, every
+  `fie_c_*_2`, `n0_2`..`n3_2`, every `omake*_2`, every `ren_c_*_2`, `tansaku_2` (57). Re-run just those, at
+  `--jobs 3` to spare memory (list them: scenes whose `log.txt` is older than the commit or lacks "final frame").
 - **Next (phase 2, to meet done-when):**
+  0. Re-run the 57 scenes above and confirm each is ok; then phase 2's done-when is met for the current list.
   1. Ring 移動 and 編成 still stay on the ring with `edit_rich` (9999 money). 編成 likely needs 2+ generals in the
      castle (army table 0x80053778, 36 x 0x38, from save +0x5C0, 16 bytes each; byte 1 = castle?); 移動 may need
      an owned neighbour castle (castle table 0x800559F0, 12 bytes each, from save +0x512, 6 bytes each). 鍛冶/祈導
      (special castles) too. Also take 偵察/攻撃 past the prompt for 偵察's result screen (hold the cursor as in
-     `battle_*`).
-  2. Map 道具一覧 item store: still an empty box (see `docs/re/save.md`). Find the list code in ZMAP (map-menu
-     handler near 0x800ADEE4, which calls the save screen for 記録) and what it reads; then a filled variant.
-  3. TACT: a 方術 cast and the 情報/道具 panels in a real battle (`battle_n_move` reaches the command cross; the
+     `battle_*`). Leads: 移動 asks どの軍団を移動しますか？ (needs a formed 軍団); `%sを編成してください` prompts;
+     ring label pointers at ZMAP 0x800BE258, prompt pointers at 0x800C9518.. (no direct code xrefs: tables).
+  2. TACT: a 方術 cast and the 情報/道具 panels in a real battle (`battle_n_move` reaches the command cross; the
      `battle_e_kaku` route's 方術 press moved the cursor instead: the cross needs the unit selected first). A KAKU
      win screen (勝利?): poke the enemy's KAKU HP or let a stronger general fight.
-  4. Chapter cards: check N0-N3 and A_00 shots for the date/location cards; zoom one per card.
-  5. `e_00_*` frames to ~25,000 (see Last runs), then re-run `warp.py --all --jobs 6` (~60 min) and confirm every
-     scene ok. Then phase 2 is done.
+  Items 1-2 add coverage beyond the current list; if they stall, move them to phase 8 (add scenes when a sheet
+  needs them) rather than holding phase 2.
   `--state` regen of `work/states/` is not usable: PCSX-Redux freezes on CD reads after a state load
   (`docs/skill-gotchas.md`); QA stays on cold-boot scenes.
 - Phase 5 notes (from phase 1): `EVENT1/N0.EVE` is 58,160 bytes with 16-bit jumps, so English text must move out of
