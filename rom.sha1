@@ -1,2 +1,6 @@
-# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+# SHA-1 of the supported dump (Redump-style filenames), in sha1sum format (`sha1sum -c rom.sha1` works too).
+42ea331f3604514e7ac11274dc18c58fccee5e84  rom/Himiko-den - Renge (Japan) (Disc 1) (Track 1).bin
+55414b9460c4906e606250b0d54dc547511791ae  rom/Himiko-den - Renge (Japan) (Disc 1) (Track 2).bin
+b932a4e72c8fdf2ea81662f197ca3e84fd37e255  rom/Himiko-den - Renge (Japan) (Disc 1) (Track 3).bin
+4e546ef4dd071d64a4ab159594372d34c355e4c3  rom/Himiko-den - Renge (Japan) (Disc 2).bin
+23a585d77e9f7e7d7c2ec43b69aa488c3024846f  rom/Himiko-den - Renge (Japan) (Disc 3).bin
