@@ -2,9 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4 done in session 9: every text site extracted to
-  `script/`, roundtrip and coverage green).
-  Last build: identity build, 2026-12-09, every track's SHA-1 equals `rom.sha1`; smoke ok on disc 1.
+- **Phase:** 5. Engine spike in progress (session 10: event text moved out of the EVE files and booting; the
+  renderer's single-byte glyphs are next).
+  Last build: disc 1 `build.py --disc 1 --marker`, 2026-12-09: boots, title/opening ok, `a_00_0` warps and shows
+  its lines (as wrong glyphs, below). Identity build still `build.py --verify` (test_build, slow).
+- **Phase 5 so far (session 10, `docs/re/engine.md`):**
+  - `tools/asm/text.asm` (armips, run by `build.py`): both text readers replaced by a bank-reference copier;
+    EVENT.BIN script buffer 0x10000 -> 0x20000. `tools/insert.py` (`stats`): op-85 text -> `1F lo hi 00` + bank
+    appended to the EVE file, jumps re-based; untranslated lines expanded so a normal build shows Japanese.
+    `tests/test_insert.py`. `eve.py` parses the ref form.
+  - `build.py --marker` (every line `[short id] filler`, `insert.marker`), `--qa ID=text` overrides; grown files
+    move to the track end with a dummy left in the hole (without it the boot hung, see engine.md).
+  - `warp.py --build` now warps with the build's own EVE files (HEAD/ZFILE from `build/stage/`), plus `--debugger`,
+    `--mash N`, `--shot-every N`. Probes: `tools/lua/probe_text.lua` (each line's ref and bank text),
+    `probe_watch.lua` (who reads/writes an address), `probe_cdlog.lua` (file loads, CD seeks), `probe_pc.lua`.
+  - Found: EVENT lays text out on a 40x3 byte grid (0x800D5810, routine 0x800A73C8): single bytes take 6 px, SJIS
+    12 px, it wraps by itself at the window width.
+- **Next (phase 5, in order):**
+  1. Single-byte glyphs: `ABC abc 123` drew `モ` first (work/qa/warp/a00s f9830). Trace the grid drawer (EVENT
+     0x800A95FC -> EXE 0x8001CA44.. string drawer, font `docs/re/font.md`) and make bytes 0x20-0x7E draw Latin
+     (remap to the font's half-width ASCII, or a VWF). Then the glyph torture line (`--qa`) and the marker tour.
+  2. Choices (op 87/C0, raw-string reader 0x8002D3A4 + handler decode) and binary strings (`script/bin`, refs,
+     `max`) into the inserter and the marker build; ZMAP-run scripts (B_/C_/FIE_C_/TANSAKU/ZMAP1) through the
+     interpreter-2 reader: warp one (`fie_c_*` scenes) on a marker build.
+  3. Width gate: `docs/boxes.tsv` + `boxes.py`; the grid has 40 cells per row but measure the visible box.
 - **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
   in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
   the same bytes): 37,827 lines, 500 choices, 30 printf. `script/bin/` 1,796 EXE/overlay strings with `refs` (pointer
@@ -65,7 +86,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     read: content in every new sheet; the dark final frames are omake fades and the "DISC 3 と交換" prompt.
     `evmode4` stalls the emulator at f10500-10800 on every run (after its sub-screen and council text show), so
     its scene ends at f10200 (`mkscenes.py`).
-- **Next (phase 5):** engine spike: font/VWF decision (HMKKNJ.DAT, `docs/re/font.md`; the renderer already draws
+- **Phase 5 plan (session 9, still the scope):** engine spike: font/VWF decision (HMKKNJ.DAT, `docs/re/font.md`; the renderer already draws
   ASCII 20-3F single bytes and `13 xx` letters), text moved out of the EVE files (N0 is 58 KB with 16-bit jumps:
   see Phase 5 notes below), an inserter (`script/` -> `build.patches(disc)`: EVE re-encode with jump fix-up, binary
   strings rewritten via `refs`, pools keep their stride, every `copies` path written), then the marker build (every
@@ -92,4 +113,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (default taken, D5): keep as art the 火魅子伝 title logo, publisher logos, costume emblems (天) and
     diegetic scenery signs; translate every other image with text.
-  - armips needs 7-Zip to unpack (needed from phase 5).
+  - armips v0.11.0 is installed in `tools/armips/` (Windows `tar -xf` unpacks its BCJ2 7z; no 7-Zip needed).

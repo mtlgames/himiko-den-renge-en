@@ -2,13 +2,15 @@
 
     python -X utf8 build.py            # check rom.sha1, build every disc, print each track's SHA-1
     python -X utf8 build.py --disc 2   # one disc
-    python -X utf8 build.py --verify   # also fail unless every track is byte-identical to rom/ (identity build)
+    python -X utf8 build.py --verify   # identity build: no edits, fail unless every track is byte-identical to rom/
+    python -X utf8 build.py --marker   # marker build: every event line `[id] filler`
+    python -X utf8 build.py --qa 'EVENT0/A_00@0001A=text'   # override single lines (any mode but --verify)
 
 Each disc is unpacked once (cached) into work/build/discN/ with `dumpsxiso -l -e pcm`: `-l` pins every file to its
 original LBA and `-e pcm` keeps disc 1's two CD-DA tracks as raw sectors, so a repack with no edits gives back the
-original image. Edited files (later phases) go in through PATCHES: disc-relative path -> bytes, staged under
-build/stage/discN/ and swapped into the layout's `source=` attribute. A file that grows past its original sectors
-needs its LBA moved; the build refuses that until a phase handles it.
+original image. Edited files come from patches(disc) (tools/insert.py, tools/asm/*.asm through armips): disc-relative
+path -> bytes, staged under build/stage/discN/ and swapped into the layout's `source=` attribute. A file that grows
+past its original sectors moves after the last file of the data track (the game opens files by name).
 
 Output keeps the dump's file names (disc 1 split back into its three track files, plus a copy of the original cue),
 so the release can make one xdelta per original .bin.
@@ -52,12 +54,41 @@ def unpack(disc):
     return out
 
 
+MODE = "normal"      # identity (no edits), normal (English where translated), marker (every line `[id] ...`)
+OVERRIDES = {}       # --qa ID=text: single-line overrides (glyph torture, box limits)
+EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
+ARMIPS = ROOT / "tools/armips/armips.exe"
+
+
+def asm(disc, tree):
+    """Assemble tools/asm/*.asm over copies of the EXE and overlays; returns {disc path: bytes}."""
+    work = ROOT / "build/asm" / f"disc{disc}"
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    files = {"EXE": EXE_NAME[disc], "EVENTBIN": "EVENT.BIN"}
+    args = [str(ARMIPS), str(ROOT / "tools/asm/text.asm")]
+    for var, rel in files.items():
+        shutil.copyfile(tree / rel, work / rel)
+        args += ["-strequ", var, str(work / rel)]
+    r = subprocess.run(args, capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(f"armips failed:\n{r.stdout}{r.stderr}")
+    return {rel: (work / rel).read_bytes() for rel in files.values()}
+
+
 def patches(disc):
-    """Edited files for disc N: {path inside the disc, '/'-separated: bytes}. Phase 3: none (identity build)."""
-    return {}
+    """Edited files for disc N: {path inside the disc, '/'-separated: bytes}."""
+    if MODE == "identity":
+        return {}
+    import insert
+    tree = unpack(disc) / "tree"
+    out = insert.eve_patches(disc, lambda d: unpack(d) / "tree", MODE, OVERRIDES)
+    out.update(asm(disc, tree))
+    return out
 
 
-def stage(disc, src, edits):
+def stage(disc, src, edits, relocate=True):
     """Write edited files under build/stage/discN/ and return a layout.xml pointing at them."""
     tree = ET.parse(src / "layout.xml")
     stage_dir = ROOT / "build/stage" / f"disc{disc}"
@@ -73,7 +104,20 @@ def stage(disc, src, edits):
         data = left.pop(key)
         orig = (src / rel).stat().st_size
         if -(-len(data) // SECTOR) > -(-orig // SECTOR):
-            sys.exit(f"disc {disc}: {key} grows from {orig} to {len(data)} bytes, past its sectors (LBA move needed)")
+            if not relocate:
+                sys.exit(f"disc {disc}: {key} grows from {orig} to {len(data)} bytes, past its sectors "
+                         "(LBA move needed)")
+            # Move it after the last file, before the data track's closing dummy (the game finds files by name).
+            dummy = list(tree.find(".//track[@type='data']").iter("dummy"))[-1]
+            need = -(-len(data) // SECTOR)
+            # The old sectors become a dummy (valid empty Form 1 sectors). Left out, mkpsxiso writes all-zero raw
+            # sectors there, and the game's boot directory scan (32-sector reads from each directory's LBA) hung on
+            # the bad sectors when the file sat just after the EVENT0 directory.
+            hole = ET.Element("dummy", {"sectors": str(-(-orig // SECTOR)), "type": "0", "offs": f.get("offs")})
+            parent = next(p for p in tree.iter() if f in list(p))
+            parent.insert(list(parent).index(f) + 1, hole)
+            f.set("offs", dummy.get("offs"))
+            dummy.set("offs", str(int(dummy.get("offs")) + need))
         dest = stage_dir / key
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(data)
@@ -101,10 +145,13 @@ def build(disc):
     image.with_suffix(".cue").unlink()
     origs = tracks(disc)
     result = []
+    # The data track (first) may grow when a file moved to its end; the CD-DA tracks after it keep their sizes.
+    sizes = [o.stat().st_size for o in origs]
+    sizes[0] = image.stat().st_size - sum(sizes[1:])
     with open(image, "rb") as f:
-        for orig in origs:
-            data = f.read(orig.stat().st_size)
-            if len(data) != orig.stat().st_size:
+        for orig, size in zip(origs, sizes):
+            data = f.read(size)
+            if len(data) != size or size <= 0:
                 sys.exit(f"disc {disc}: image is shorter than {orig.name}")
             (ROOT / "build" / orig.name).write_bytes(data)
             result.append((orig, hashlib.sha1(data).hexdigest()))
@@ -127,8 +174,15 @@ def original_sha1():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--disc", type=int, choices=(1, 2, 3), action="append", help="disc to build (default: all)")
-    ap.add_argument("--verify", action="store_true", help="fail unless every track equals the original")
+    ap.add_argument("--verify", action="store_true", help="identity build: fail unless every track equals the original")
+    ap.add_argument("--marker", action="store_true", help="marker build: every line `[id] filler`")
+    ap.add_argument("--qa", action="append", default=[], metavar="ID=TEXT", help="override one line (\\n, {wait})")
     args = ap.parse_args()
+    global MODE
+    MODE = "identity" if args.verify else "marker" if args.marker else "normal"
+    for q in args.qa:
+        k, v = q.split("=", 1)
+        OVERRIDES[k] = v.replace("\\n", "\n")
     check_rom.check()
     want = original_sha1()
     differ = []

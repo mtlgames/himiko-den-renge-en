@@ -100,6 +100,9 @@ class Reader:
 
     def text(self):
         start = self.p
+        if self.d[start] == 0x1F and self.d[start + 3] == 0:  # English build: bank reference `1F lo hi 00`
+            self.p += 4                                        # (tools/insert.py, docs/re/engine.md)
+            return self.d[start:start + 3]
         while True:
             b = self.byte()
             if b == 0:

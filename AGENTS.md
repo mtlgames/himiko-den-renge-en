@@ -14,7 +14,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original discs: `rom/` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Disc 1 has 2 CD-DA tracks; discs 2-3 are single-track.
 - Emulator: PCSX-Redux in `tools/pcsx/` (dev-win-x64 build from distrib.app manifest, via `$SKILL/scripts/fetch_emu.py pcsx`; gitignored). BIOS: `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Japanese game: confirm = circle (`--mash-key circle`).
-- Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (v2.30), `tools/xdelta/xdelta3-3.1.0-x86_64.exe`. armips: not yet installed (release is a BCJ2 7z; needs 7-Zip).
+- Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (v2.30), `tools/xdelta/xdelta3-3.1.0-x86_64.exe`. `tools/armips/armips.exe` (v0.11.0; its BCJ2 7z unpacks with Windows `tar -xf`). Engine patches: `tools/asm/*.asm`, inserter `tools/insert.py` (`docs/re/engine.md`).
+- Build modes: `build.py --marker` (every event line `[id] filler`), `--qa 'ID=text'` (override lines), `--verify` (identity). Warp a build with `warp.py SCENE --build`; probes in `tools/lua/` need `--debugger`.
 - Savestates: `work/states/`. Text: `script/eve/` (event scripts), `script/bin/` (EXE/overlay strings, `noise.tsv` waivers); codecs `tools/codec.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings

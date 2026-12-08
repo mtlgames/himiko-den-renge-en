@@ -51,6 +51,22 @@ def cue(disc, build):
     return p
 
 
+class Tree:
+    """The disc's files: work/discN/tree, or with --build the build's copy (build/stage/discN/ for edited files)."""
+
+    def __init__(self, disc, build):
+        self.orig = ROOT / f"work/disc{disc}/tree"
+        self.stage = ROOT / "build/stage" / f"disc{disc}" if build else None
+
+    def __truediv__(self, rel):
+        if self.stage and (self.stage / rel).is_file():
+            return self.stage / rel
+        return self.orig / rel
+
+    def glob(self, pat):
+        return self.orig.glob(pat)
+
+
 def lua_str(s):
     return "'" + s.replace("\\", "/").replace("'", "") + "'"
 
@@ -66,7 +82,7 @@ def run(sc, args):
     frames = args.frames or int(sc["frames"])
     # wall-clock limit: ~10 fps floor, since 6 parallel jobs run well under 60 fps
     timeout = max(400, frames // 10)
-    tree = ROOT / f"work/disc{disc}/tree"
+    tree = Tree(disc, args.build)
     out = ROOT / "work/qa/warp" / (args.as_ or sc["scene"])
     # No eve and no ovl: a load scene. The route loads the card's first save; the poke column is then what must
     # hold in RAM after the load (warp.lua EXPECT), not something to write.
@@ -76,19 +92,19 @@ def run(sc, args):
     route = "title.txt" if title else "loadgame.txt" if load else "newgame.txt"
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue(disc, args.build)),
            "--out", str(out), "--route", str(ROOT / "tools/routes" / route),
-           "--frames", str(frames), "--mash", "40", "--mash-key", "circle",
-           "--shot-every", "300", "--timeout", str(timeout), "--script", str(ROOT / "tools/debug/warp.lua"),
+           "--frames", str(frames), "--mash", str(args.mash), "--mash-key", "circle",
+           "--shot-every", str(args.shot_every), "--timeout", str(timeout), "--script", str(ROOT / "tools/debug/warp.lua"),
            "--var", f"DISC={int(sc['folder'])}"]
     zmap_script = sc["eve"] and sc["ovl"] == "1"
     if zmap_script:
         # A script ZMAP.BIN runs: warp to the world map, then warp.lua copies the file into ZMAP's buffer.
-        f = tree / f"EVENT{sc['folder']}" / f"{sc['eve']}.EVE"
+        f = tree / f"EVENT{sc['folder']}/{sc['eve']}.EVE"
         m = re.match(r"FIE_C_(\d+)$", sc["eve"])
         cmd += ["--var", f"ZFILE={lua_str(str(f))}", "--var", f"ZKIND={2 if m else 1}"]
         if m:
             cmd += ["--var", f"ZIDX={int(m.group(1))}"]
     elif sc["eve"]:
-        f = tree / f"EVENT{sc['folder']}" / f"{sc['eve']}.EVE"
+        f = tree / f"EVENT{sc['folder']}/{sc['eve']}.EVE"
         head = f.read_bytes()[:16].hex().upper()
         cmd += ["--var", f"EVE={lua_str(sc['eve'])}", "--var", f"HEAD={lua_str(head)}"]
     if sc["ovl"]:
@@ -119,6 +135,8 @@ def run(sc, args):
         cmd += ["--script", str(ROOT / x)]
     for x in args.var or []:
         cmd += ["--var", x]
+    if args.debugger:
+        cmd += ["--debugger"]
     out.mkdir(parents=True, exist_ok=True)
     with open(out.with_suffix(".out"), "w", encoding="utf-8") as log:
         rc = subprocess.call(cmd, stdout=log, stderr=subprocess.STDOUT, cwd=ROOT)
@@ -147,6 +165,9 @@ def main():
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--probe", action="append", help="extra --script for emu.py (repo-relative), repeatable")
     ap.add_argument("--var", action="append", help="extra --var for emu.py, repeatable")
+    ap.add_argument("--mash", type=int, default=40, help="press circle every N frames (emu.py --mash)")
+    ap.add_argument("--shot-every", type=int, default=300)
+    ap.add_argument("--debugger", action="store_true", help="emu.py --debugger (interpreter; probes with breakpoints)")
     ap.add_argument("--as", dest="as_", help="output dir name under work/qa/warp (one scene; for trying --var PRESS=..."
                     " variants side by side); not written to summary.tsv")
     args = ap.parse_args()

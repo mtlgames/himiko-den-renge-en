@@ -28,7 +28,8 @@ def fake_dump(tmp_path):
     (tmp_path / "tree/lic.dat").write_bytes(b"L")
     (tmp_path / "layout.xml").write_text(
         '<iso_project><track type="data"><license file="tree/lic.dat"/><directory_tree>'
-        '<dir name="EV" source="tree/EV"><file name="A.EVE" source="tree/EV/A.EVE" type="data" offs="30"/></dir>'
+        '<dir name="EV" source="tree/EV"><file name="A.EVE" source="tree/EV/A.EVE" type="data" offs="30"/>'
+        '<dummy sectors="150" type="0" offs="40"/></dir>'
         '</directory_tree></track></iso_project>', encoding="utf-8")
     return tmp_path
 
@@ -46,7 +47,18 @@ def test_stage_refuses_growth_past_sectors(tmp_path, monkeypatch):
     monkeypatch.setattr(build, "ROOT", tmp_path / "repo")
     src = fake_dump(tmp_path / "dump")
     with pytest.raises(SystemExit, match="LBA move"):
-        build.stage(9, src, {"EV/A.EVE": b"y" * 4097})
+        build.stage(9, src, {"EV/A.EVE": b"y" * 4097}, relocate=False)
+
+
+def test_stage_moves_grown_file_to_track_end(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "ROOT", tmp_path / "repo")
+    src = fake_dump(tmp_path / "dump")
+    layout = build.stage(9, src, {"EV/A.EVE": b"y" * 4097})
+    tree = ET.parse(layout)
+    assert next(tree.iter("file")).get("offs") == "40"
+    hole, end = list(tree.iter("dummy"))
+    assert (hole.get("offs"), hole.get("sectors")) == ("30", "2")   # old sectors stay valid (empty Form 1)
+    assert end.get("offs") == "43"
 
 
 def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
