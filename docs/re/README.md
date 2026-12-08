@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [files.md](files.md) | disc layout, which files hold what, cross-disc duplicates | verified (sha1 compare) |
+| [text.md](text.md) | EVE text encoding (1-byte kana + SJIS kanji), message framing, script bytecode guesses, other text sites, font | encoding verified by decode; bytecode/pointers guessed |
+| [emulator.md](emulator.md) | boot, title route, headless stall after New Game | verified (runs in work/qa) |
