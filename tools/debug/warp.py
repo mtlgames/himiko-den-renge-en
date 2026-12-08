@@ -1,0 +1,161 @@
+"""Warp to scenes from a cold boot (phase 2 debug tool).
+
+  python -X utf8 tools/debug/warp.py SCENE [SCENE..] | --all | --kind eve [--jobs 4] [--build] [--state]
+
+Each scene in tools/debug/scenes.tsv boots its disc cold, starts New Game (tools/routes/newgame.txt) and, when the
+title hands over to EVENT.BIN, swaps in the scene's EVE script or overlay (tools/debug/warp.lua). The run must log
+"loaded": the script buffer (or overlay code) in RAM matches the file on disc. Output per scene in
+work/qa/warp/<scene>/ (shots every 300 frames, after.png = sheet of the frames after the warp), a summary in
+work/qa/warp/summary.tsv; --state also saves work/states/<scene>.sstate at the end of the run.
+Exit 0 when every scene loaded, 1 otherwise.
+"""
+import argparse
+import csv
+import re
+import struct
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from skill import SKILL  # noqa: E402
+
+SCENES = ROOT / "tools/debug/scenes.tsv"
+COLS = ["scene", "disc", "folder", "eve", "ovl", "frames", "poke", "note"]
+OVL_BASE = 0x800911B0
+OVL_FILES = {0: "EVENT.BIN", 1: "ZMAP.BIN", 3: "TACT.BIN", 4: "KAKU.BIN", 6: "OPENING.BIN", 7: "STAFF.BIN"}
+EXE_OVL_TABLE = 0x800528A8 - 0x8000F800  # name[32] + entry, 36 bytes each
+
+
+def load_scenes():
+    rows = []
+    with open(SCENES, encoding="utf-8", newline="") as fh:
+        for r in csv.reader(fh, delimiter="\t"):
+            if not r or r[0].startswith("#"):
+                continue
+            if len(r) != len(COLS):
+                sys.exit(f"{SCENES}: row {r[0]!r} has {len(r)} columns, want {len(COLS)}")
+            if r[0] == "scene":
+                continue
+            rows.append(dict(zip(COLS, r)))
+    return rows
+
+
+def cue(disc, build):
+    name = f"Himiko-den - Renge (Japan) (Disc {disc}).cue"
+    p = (ROOT / "build" / name) if build else (ROOT / "rom" / name)
+    if not p.exists():
+        sys.exit(f"missing {p}")
+    return p
+
+
+def lua_str(s):
+    return "'" + s.replace("\\", "/").replace("'", "") + "'"
+
+
+def overlay_entry(tree, ovl):
+    exe = next(tree.glob("SLPS_*"))
+    d = exe.read_bytes()
+    return struct.unpack_from("<I", d, EXE_OVL_TABLE + ovl * 36 + 32)[0]
+
+
+def run(sc, args):
+    disc = int(sc["disc"])
+    tree = ROOT / f"work/disc{disc}/tree"
+    out = ROOT / "work/qa/warp" / sc["scene"]
+    cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue(disc, args.build)),
+           "--out", str(out), "--route", str(ROOT / "tools/routes/newgame.txt"),
+           "--frames", str(args.frames or int(sc["frames"])), "--mash", "40", "--mash-key", "circle",
+           "--shot-every", "300", "--timeout", "400", "--script", str(ROOT / "tools/debug/warp.lua"),
+           "--var", f"DISC={int(sc['folder'])}"]
+    zmap_script = sc["eve"] and sc["ovl"] == "1"
+    if zmap_script:
+        # A script ZMAP.BIN runs: warp to the world map, then warp.lua copies the file into ZMAP's buffer.
+        f = tree / f"EVENT{sc['folder']}" / f"{sc['eve']}.EVE"
+        m = re.match(r"FIE_C_(\d+)$", sc["eve"])
+        cmd += ["--var", f"ZFILE={lua_str(str(f))}", "--var", f"ZKIND={2 if m else 1}"]
+        if m:
+            cmd += ["--var", f"ZIDX={int(m.group(1))}"]
+    elif sc["eve"]:
+        f = tree / f"EVENT{sc['folder']}" / f"{sc['eve']}.EVE"
+        head = f.read_bytes()[:16].hex().upper()
+        cmd += ["--var", f"EVE={lua_str(sc['eve'])}", "--var", f"HEAD={lua_str(head)}"]
+    if sc["ovl"]:
+        ovl = int(sc["ovl"])
+        entry = overlay_entry(tree, ovl)
+        code = (tree / OVL_FILES[ovl]).read_bytes()
+        off = entry - OVL_BASE
+        cmd += ["--var", f"OVL={ovl}", "--var", f"OVLHEAD={lua_str(code[off:off + 16].hex().upper())}",
+                "--var", f"OVLHEAD_AT={entry:#x}"]
+    if sc["poke"]:
+        cmd += ["--var", f"POKE={lua_str(sc['poke'])}"]
+    if args.state:
+        cmd += ["--state-out", str(ROOT / "work/states" / f"{sc['scene']}.sstate")]
+    for x in args.probe or []:  # extra hook scripts, e.g. tools/lua/probe_words.lua
+        cmd += ["--script", str(ROOT / x)]
+    for x in args.var or []:
+        cmd += ["--var", x]
+    out.mkdir(parents=True, exist_ok=True)
+    with open(out.with_suffix(".out"), "w", encoding="utf-8") as log:
+        rc = subprocess.call(cmd, stdout=log, stderr=subprocess.STDOUT, cwd=ROOT)
+    text = (out / "log.txt").read_text(encoding="utf-8", errors="replace") if (out / "log.txt").exists() else ""
+    warp = re.search(r"^warp f(\d+)", text, re.M)
+    loaded = re.search(r"^loaded f(\d+)", text, re.M)
+    if warp:
+        subprocess.call([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/sheet.py"), str(out),
+                         "--from", warp.group(1), "--out", str(out / "after.png")],
+                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    ok = rc == 0 and bool(loaded) and (not zmap_script or "zmap script f" in text)
+    return [sc["scene"], "ok" if ok else "FAIL", str(rc), warp.group(1) if warp else "",
+            loaded.group(1) if loaded else ""]
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("scenes", nargs="*")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--kind", choices=["eve", "ovl"], help="only scenes of this kind (with --all)")
+    ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--frames", type=int, help="override every scene's frame count")
+    ap.add_argument("--build", action="store_true", help="warp on build/ discs instead of rom/")
+    ap.add_argument("--state", action="store_true", help="save work/states/<scene>.sstate at the end")
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--probe", action="append", help="extra --script for emu.py (repo-relative), repeatable")
+    ap.add_argument("--var", action="append", help="extra --var for emu.py, repeatable")
+    args = ap.parse_args()
+    rows = load_scenes()
+    if args.list:
+        for r in rows:
+            print("\t".join(r[c] for c in COLS))
+        return 0
+    by = {r["scene"]: r for r in rows}
+    if args.all:
+        todo = [r for r in rows if not args.kind or bool(r["eve"]) == (args.kind == "eve")]
+    else:
+        missing = [s for s in args.scenes if s not in by]
+        if missing:
+            sys.exit(f"unknown scene(s): {missing}; see --list")
+        todo = [by[s] for s in args.scenes]
+    if not todo:
+        ap.error("no scenes: name some, or --all")
+    with ThreadPoolExecutor(args.jobs) as ex:
+        res = list(ex.map(lambda s: run(s, args), todo))
+    summ = ROOT / "work/qa/warp/summary.tsv"
+    old = {}
+    if summ.exists():
+        for line in summ.read_text(encoding="utf-8").splitlines()[1:]:
+            old[line.split("\t")[0]] = line
+    for r in res:
+        old[r[0]] = "\t".join(r)
+        print("\t".join(r))
+    summ.write_text("scene\tresult\temu_exit\twarp_frame\tloaded_frame\n" + "\n".join(old[k] for k in sorted(old))
+                    + "\n", encoding="utf-8")
+    bad = [r[0] for r in res if r[1] != "ok"]
+    print(f"{len(res) - len(bad)}/{len(res)} ok" + (f"; failed: {' '.join(bad)}" if bad else ""))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

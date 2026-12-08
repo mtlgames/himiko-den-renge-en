@@ -17,4 +17,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | text sites outside EVE, pointer forms, EVE size limits, heap and free space | verified (xref, loaders); free-space gaps are candidates |
 | [font.md](font.md) | HMKKNJ.DAT font, box size | verified |
 | [graphics.md](graphics.md) + [graphics_text.tsv](graphics_text.tsv) | image formats (VLZ, DVE, DVEB, TIM, LZD), static sweep, every image with text | verified (decoded; every sheet reviewed) |
+| [flow.md](flow.md) | main loop, overlay switching, disc id, EVENT/ZMAP script loading, EVE variables, how the warp works | verified (disassembly + warp runs) |
 | [emulator.md](emulator.md) | boot timeline, New Game route, savestates | verified (runs in work/qa) |

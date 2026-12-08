@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/<disc>.bin/.cue (checks the dump against `rom.sha1` first) (phase 3+)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `git config core.hooksPath tools/hooks` once per clone)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py "build/Himiko-den - Renge (Japan) (Disc 1).cue" --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene) (phase 2+)
+- Warp:     `python -X utf8 tools/debug/warp.py <scene>.. | --all [--jobs 6] [--build] [--state]` -> `work/qa/warp/<scene>/` (shots, `after.png`), `summary.tsv`; scenes: `tools/debug/scenes.tsv` (regenerate: `tools/debug/mkscenes.py`; how it works: `docs/re/flow.md`). Never ask the user to play to a scene.
 - Release:  `python -X utf8 tools/release.py` (xdelta per .bin + verify; never publish without the user) (phase 9)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

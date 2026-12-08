@@ -1,0 +1,72 @@
+# Game flow, overlays and warp hooks
+
+Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
+
+## Main loop (EXE)
+
+- **verified** `main` (0x80012EF8..0x80013158): init, then forever: `n = s16 0x800608E0`; if n == -1 run the
+  leftover **debug overlay menu** 0x80012D80 (lists the overlay table, d-pad picks, gp+0x7DA = choice); else load
+  overlay n (0x80018CD8 size, malloc, 0x80018D14 load + call its entry) and loop. First value 6 (OPENING).
+- **verified** Overlay table 0x800528A8 (`name[32] + entry`): 0 EVENT, 1 ZMAP, 2 EVENT, 3 TACT, 4 KAKU, 5 EVENT,
+  6 OPENING, 7 STAFF. All load at 0x800911B0.
+- Save load (EXE 0x8001315C) copies a save image back into the globals: `+0` overlay index -> 0x800608E0,
+  `+6` -> 0x80060118, `+8..+0x208` -> 0x80085E60, then per-character tables (0x80086680 15x23 bytes from +0x208,
+  0x80085DE8 15x8 from +0x361, 0x80085CC8 15x12 from +0x3DC, ...). Layout for `save.py`: not yet mapped.
+
+## Globals
+
+| Address | Size | Meaning |
+|---|---|---|
+| 0x800608E0 | s16 | next overlay index (above) |
+| 0x800608AC | s8 | disc in the drive, 0-2 (read at OPENING start, EXE 0x80024F48) |
+| 0x80060118 | u8 | disc the story needs = EVENT folder number (`\EVENT%d`); the EXE CD check 0x80025B3C asks for a disc swap when it differs from 0x800608AC |
+| 0x80060119 | u8 | EVENT.BIN mode (below) |
+| 0x80085D80 | char[] | EVE name EVENT.BIN loads on entry, e.g. `\A_00.EVE` |
+| 0x800911CC | char[] | (EVENT.BIN) next EVE name for mode 6 (script chains to script) |
+| 0x800BAE88 | u32 | (EVENT.BIN) pointer to the loaded EVE file (0x10000 buffer) |
+
+## OPENING (title)
+
+- **verified** Discs 2 and 3 boot to a load-game screen only: OPENING tests 0x800608AC != 0. New Game (disc 1)
+  copies `\A_00.EVE` into 0x80085D80, sets 0x800608E0 = 0 and returns (frame ~9,279 of `tools/routes/newgame.txt`).
+  Other names it can set: `\B_00.EVE`, `\OMAKE.EVE` (bonus menu), `\N1.EVE`.
+
+## EVENT.BIN
+
+- **verified** Entry 0x80093600: heap at 0x800DD000; if 0x80085D80 is non-empty, sprintf
+  `\EVENT%d%s` (0x80060118, 0x80085D80) and load it. Then loop on mode 0x80060119 (jump table 0x800911D0):
+  0 run script (0x800933C8), 1 0x80094B00, 2-5 sub-screens (0x800AD0A8, 0x800AF294, 0x800B0424, 0x800B3554),
+  6 load the script named at 0x800911CC and continue, 7 0x800B380C, >= 8 free buffers and return to main.
+- ZMAP.BIN sets the next EVENT script itself: `\E_00.EVE`, `\N0.EVE`, `\CHR_%02d.EVE` (0x800A1A24 switch on
+  0x800D121D), and loads `B_%02d`, `C_%02d`, `FIE_C_%02d`, `TANSAKU`, `ZMAP1` into its own buffer to run them.
+
+## ZMAP.BIN (world map)
+
+- **verified** State word 0x800C8AE8: 3 = map idle (input), 0x17 = faction card waiting for a button (disc 3 start),
+  8 = run the loaded script, 0x1A/1/0x16 = map setup. 0x800C8AF0 sub-state, 0x800D121E script kind (1 battle
+  event, 2 field talk), 0x800D121F field-talk character number, 0x800D190C pointer to the 0x18000 script buffer.
+- **verified** Battle events (0x8009D0A0): if `var[0x80060A00] & 2`, sprintf `\EVENT%d\B_%02d.EVE` (stage < 14,
+  else `C_%02d`) with stage = u8 0x80060A00, read it into the buffer, then 0x800BE21F = 1, state 8, u16 0x80086460
+  (var 3.0) = 1, 0x800D121E = 1, 0x800C8AF0 = 1, 0x800C8AEC = 0xD.
+- **verified** Field talk (0x8009EFC0): `\EVENT%d\FIE_C_%02d.EVE` (character n), read, poll, then 0x800C8AF4 = 0,
+  state 8, 0x800D121E = 2, 0x800C8AF0 = 3.
+
+## EVE variables
+
+- **verified** (EXE 0x8002CCC4) token 0x11+B, index i -> s16 at `0x80085E60 + B*0x200 + i*2`. var 3.1 (0x80086462)
+  is the turn counter most talk scripts branch on (`tools/debug/evevars.py` lists each file's tests): FIE_C_nn has a
+  talk per turn from 4 up, and with the New Game value it ends at once; CHR_ tests 6+, REN_C_ 0+ with 3.2.
+
+## Warp (`tools/debug/warp.lua`)
+
+- **verified** Boot the scene's disc, hold 0x800608AC = 0 while OPENING runs (so discs 2-3 offer New Game), run
+  `newgame.txt`; on the frame 0x800608E0 goes 6 -> 0, write the EVE name to 0x80085D80, the folder to 0x80060118
+  and 0x800608AC (the files then load from the booted disc: no disc swap). `EVENT1/N0` from disc 2 shows its first
+  box ~300 frames later. Swapping discs with `PCSX.CDRom.setIso` instead hung the emulator (mid-load) or stopped
+  the title accepting New Game (at the title); not needed.
+- **verified** Overlay warp: write the overlay index to 0x800608E0 on the same frame instead (STAFF 7, ZMAP 1,
+  TACT 3, KAKU 4, OPENING 6 all come up with default data: staff roll, map, a tactics battle, a duel).
+- **verified** ZMAP-run scripts (B_, C_, FIE_C_, TANSAKU): warp to ZMAP, wait for state 3 held 30 frames, copy the
+  file from the host into the buffer at *0x800D190C and set the state its loader sets (above). Under EVENT.BIN the
+  same files run to a black screen: they need ZMAP's display.
+- POKE items `vB.I=V` set EVE variables at the warp and again at the ZMAP injection (ZMAP init resets some).
