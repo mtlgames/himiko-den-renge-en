@@ -21,11 +21,15 @@ local function wstr(a, s)
   w8(a + #s, 0)
 end
 -- POKE: comma list of "0xADDR=V" (byte) and "vB.I=V" (EVE variable bank B index I, s16 at 0x80085E60+B*0x200+I*2;
--- bank B is token 0x11+B in the bytecode, docs/re/flow.md).
+-- bank B is token 0x11+B in the bytecode, docs/re/flow.md). "s0xOFF=HEX" items patch the loaded EVE script
+-- instead (bytes HEX at file offset OFF, applied on the frame the load proof holds, before the first op runs): e.g.
+-- "s0x1A=080808" turns E_00's first section call into nops (spokes below; pokes skips them).
 local function pokes(spec)
   for item in string.gmatch(spec or "", "[^,]+") do
     local a, v = item:match("^%s*(0x%x+)=(%-?%d+)%s*$")
-    if a then
+    if item:match("^%s*s") then
+      -- script patch: spokes()
+    elseif a then
       w8(tonumber(a), tonumber(v) % 256)
     else
       local b, i, x = item:match("^%s*v(%d+)%.(%d+)=(%-?%d+)%s*$")
@@ -95,7 +99,20 @@ L.on_frame(function()
     if u8(0x800BAE8B) == 0x80 then
       local t = {}
       for i = 0, #HEAD / 2 - 1 do t[#t + 1] = string.format("%02X", u8(0x80000000 + p + i)) end
-      if table.concat(t) == HEAD then LOADED = f; L.log(string.format("loaded f%d %s", f, EVE or "")) end
+      if table.concat(t) == HEAD then
+        LOADED = f
+        L.log(string.format("loaded f%d %s", f, EVE or ""))
+        for item in string.gmatch(POKE or "", "[^,]+") do
+          local off, hex = item:match("^%s*s(0x%x+)=(%x+)%s*$")
+          if off then
+            for i = 0, #hex / 2 - 1 do
+              w8(0x80000000 + p + tonumber(off) + i, tonumber(hex:sub(2 * i + 1, 2 * i + 2), 16))
+            end
+            L.log(string.format("script patch f%d +%s=%s (op pointer %08X)", f, off, hex,
+              u8(0x8002D48C) + u8(0x8002D48D) * 256 + u8(0x8002D48E) * 65536 + u8(0x8002D48F) * 16777216))
+          end
+        end
+      end
     end
   end
   if done and OVLHEAD and not LOADED then

@@ -67,6 +67,10 @@ for _name, _route, _note in (
          "6 right;60 -;30 circle;150 -;6 right;60 -;6 left;60 -",
          "ring > 情報: unit list, unit detail, roster panel")):
     HAND.append((_name, 2, 1, "", "", 9500, "v0.5=4660", _route, "work/saves/edit_ok.mcd", _note))
+# edit_store.mcd = edit_rich.mcd with every map item count (save field store, +0x830, 96 bytes) = 1.
+HAND.append(("menu_map_store", 2, 1, "", "", 11000, "v0.5=4660",
+             _MAP + "6 start;60 -;" + _D * 2 + "6 circle;150 -;" + "6 down;40 -;" * 24 + "6 right;60 -;" * 3
+             + "6 cross;90 -", "work/saves/edit_store.mcd", "map menu > 道具一覧 with every item: list, scrolled"))
 # edit_rich.mcd = edit_ok.mcd with money (save +0x500, u16) = 9999: 練兵 偵察 攻撃 探索 誘い then open from the ring
 # (移動 and 編成 still stay on it). k = right presses from 移動.
 for _name, _k, _note in (
@@ -108,17 +112,26 @@ for _name, _route, _frames, _note in (
 # Title menu: one line across the logo, cycled with up/down (new game, sound, vibration...; English in the original).
 HAND.append(("title_menu", 1, 0, "", "", 11000, "", "6 start;120 -" + ";6 down;60 -" * 6 + ";6 circle;120 -",
              "", "title > Start: menu entries, then circle on the last (cold boot, no warp)"))
-# Ending E_00 (disc 1 only): sections branch on v3.1 (1-6) and v3.2 (heroine 0-15). e_00_0 (family row) is
-# v3.1=1,v3.2=1; these cover every other v3.2, then every other v3.1.
+# Ending E_00 (disc 1 only): sections branch on v3.1 (queen 1-6, 1 = 伊万里) and v3.2 (0-15). E_00 sets both
+# itself on entry, so poke their inputs: v3.2 = v0.245; v3.1 = op F6 (EVENT 0x8009E378), 1 + the index of the
+# highest of six 12-byte records at 0x80085CC8 (key u16 +4, then +0, +2; ties go to the first). Byte +5 = 127
+# makes record j-1 win. e_00_0 (family row) is v3.1=1 (no poke), v0.245=1; these cover every other v3.2, then
+# every other v3.1. A whole run (mash every 40 frames) tells the story to ~f35000, rolls the staff list to
+# ~f42000, then sits in the clear-save screen: E00_FRAMES ends every variant there.
+E00_QUEEN = 0x80085CC8 + 5
+E00_SKIP4 = "s0x1A=" + "08" * 12  # nop E_00's first four section calls (none tests v3.2)
+E00_FRAMES = 48000
 for _k in [0] + list(range(2, 16)):
-    HAND.append((f"e_00_h{_k:02d}", 1, 0, "E_00", "", 12000, f"v3.1=1,v3.2={_k}", "", "", f"ending, v3.2={_k}"))
+    HAND.append((f"e_00_h{_k:02d}", 1, 0, "E_00", "", E00_FRAMES, f"{E00_SKIP4},v0.245={_k}", "", "",
+                 f"ending from section 5, v3.2={_k}"))
 for _j in range(2, 7):
-    HAND.append((f"e_00_r{_j}", 1, 0, "E_00", "", 12000, f"v3.1={_j},v3.2=1", "", "", f"ending, v3.1={_j}"))
+    HAND.append((f"e_00_r{_j}", 1, 0, "E_00", "", E00_FRAMES, f"0x{E00_QUEEN + 12 * (_j - 1):08X}=127,v0.245=1",
+                 "", "", f"ending, v3.1={_j}"))
 
 # family prefix -> (runs under ZMAP?, poke, frames)
 FAMILY = {
     "A_00": (False, "", 12000),
-    "E_00": (False, "v3.1=1,v3.2=1", 12000),
+    "E_00": (False, "v0.245=1", E00_FRAMES),
     "OMAKE": (False, "", 12000),
     "N": (False, "", 12500),
     "CHR_": (False, "v3.1=6", 12500),

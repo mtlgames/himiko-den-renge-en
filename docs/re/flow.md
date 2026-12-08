@@ -70,6 +70,12 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   file from the host into the buffer at *0x800D190C and set the state its loader sets (above). Under EVENT.BIN the
   same files run to a black screen: they need ZMAP's display.
 - POKE items `vB.I=V` set EVE variables at the warp and again at the ZMAP injection (ZMAP init resets some).
+  A script may overwrite a variable on entry: poke its source instead (E_00 sets v3.1 from op F6 and v3.2 from
+  v0.245). `s0xOFF=HEX` items patch the EVE script in RAM on the frame the load proof holds, before its first op:
+  the `e_00_h*` scenes nop E_00's first four section calls (`07 J` -> `08 08 08`) to start at the v3.2 section.
+- **verified** E_00 (ending) is ten section calls (0x1A..0x37): 1 prologue, 2-3 the queen (v3.1, 1-6), 4, 5 who
+  stays with 九峪 (v3.2, 0-15, and v3.1), 6, 7-10 epilogues (v3.1, v3.2, v3.0). With the 40-frame mash the story ends
+  ~f35000, the staff roll runs to ~f42000, then the clear-save screen.
 - **verified** Disc 1 (folder 0): ZMAP loads and runs `ZMAP1` itself at once (the prologue on the map, then a
   map tutorial that asks for a unit move, ~f18600) and never reaches state 3; warp.lua checks the buffer instead.
 - **verified** EVENT.BIN modes (scenes `evmode1..7`, poke 0x80060119): 1 council talk, 2 equipment (外す), 3 a

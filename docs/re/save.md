@@ -15,9 +15,13 @@
   (`work/saves/edit_items.mcd`) fills the list, and giving one plays the reaction (`menu_gift_list`).
 - **verified** Image +0x500: money, u16 -> 0x800609F2 (`枚` on the council and map; 2222 showed as 2222枚).
   With 9999 (`work/saves/edit_rich.mcd`) the ring commands 練兵 偵察 攻撃 探索 誘い open; 移動 and 編成 still don't.
-- Not yet found: the map 道具一覧 item store (an empty box with every gift set, with +0x492..0x4AF (-> 0x80086660)
-  set to 1..30, and after 探索 found ダルマ). The 126-entry weapon/armour name table at 0x800C9620 (ZMAP) is read
-  only by the unit detail panel (0x800AF178, 0x800AF300, 0x800B0118): equipment per character, not the store.
+- **verified** Image +0x830: map 道具一覧 item counts, u8 x 96 -> 0x800872F0 (EXE load 0x80013738; 探索 adds a
+  found item there, ZMAP 0x800A2D60, and a found gift to 0x80085DA0 instead). All 96 = 1 (`work/saves/edit_store.mcd`,
+  scene `menu_map_store`) fills the list: name, x count, kind (戦術, 拡大...), a description line. Gifts (+0x4CB) do
+  not show there. The 126-entry weapon/armour name table at 0x800C9620 (ZMAP) is read by the unit detail panel
+  (0x800AF178, 0x800AF300, 0x800B0118).
+- **verified** Image +0x3DC (-> 0x80085CC8, 12 bytes per character): the first six records rank the queen candidates;
+  EVENT op F6 (0x8009E378, used by E_00) returns 1 + the index of the highest (u16 +4, then +0, +2).
 - Image +0x4B0 (u32 -> 0x800609DC) is not money: it changes on its own while the map runs (timer or seed).
 - **verified** Save screen: EXE 0x80025D64 (load screen 0x80025540), state in gp+0xF0. Callers: EVENT.BIN
   0x800B373C (mode 7), ZMAP 0x800ADEE4 (map menu 記録), KAKU 0x80094030; load from OPENING 0x80093724 and KAKU.

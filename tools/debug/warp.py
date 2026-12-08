@@ -106,8 +106,12 @@ def run(sc, args):
         cmd += ["--var", f"POKE={lua_str(sc['poke'])}"]
     if args.state:
         cmd += ["--state-out", str(ROOT / "work/states" / f"{sc['scene']}.sstate")]
-    card = args.sav or (sc["sav"] and str(ROOT / sc["sav"]))
-    if card:  # the game's writes land in <out>/memcard1.mcd; the file given is never written
+    # Always pass a card: the game's writes land in <out>/memcard1.mcd and the file given is never written. With no
+    # --sav the emulator's own tools/pcsx/memcard1.mcd is used and kept: E_00's clear-save screen once saved to it,
+    # and every New Game scene after that booted differently (the intro no longer skipped). memcard2.mcd is the
+    # emulator's blank card (port 2 is never used).
+    card = args.sav or (sc["sav"] and str(ROOT / sc["sav"])) or str(ROOT / "tools/pcsx/memcard2.mcd")
+    if card:
         cmd += ["--sav", card]
     if sc["press"]:
         cmd += ["--var", f"PRESS={lua_str(sc['press'])}"]
