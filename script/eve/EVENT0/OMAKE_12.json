@@ -1,0 +1,1061 @@
+{
+ "file": "EVENT0/OMAKE_12.EVE",
+ "sha1": "d47629506260567c3700f2fed66c1b34c2826c4c",
+ "copies": [
+  "disc1/EVENT0/OMAKE_12.EVE",
+  "disc2/EVENT0/OMAKE_12.EVE",
+  "disc2/EVENT1/OMAKE_12.EVE",
+  "disc3/EVENT0/OMAKE_12.EVE",
+  "disc3/EVENT2/OMAKE_12.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT0/OMAKE_12@00033",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00039",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0003F",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00045",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0004B",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00051",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00057",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0005D",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0009C",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000C0",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00A6"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000C7",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00A8"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000CE",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00A9"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000D5",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00AC"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000DC",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00B0"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@000E3",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:00B6"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0031D",
+   "kind": "line",
+   "jp": "よう、羽江\n約束通り、絨毯に乗りに来たぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00348",
+   "kind": "line",
+   "jp": "ああ、九峪さま！\nよかったぁ\n来てくれないかと思ってたんだ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@003B6",
+   "kind": "line",
+   "jp": "へへ、まあ、羽江の頼みだからな\nところで、そこに見えるのが\nうわさの絨毯か？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@003F4",
+   "kind": "line",
+   "jp": "うん！\nすっごいでしょ～\n空を飛んじゃうんだよ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00418",
+   "kind": "line",
+   "jp": "まあ、百聞は一見にしかずって\n言うからな……\n早速乗ってみようぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00453",
+   "kind": "line",
+   "jp": "……じゃあ、行くよお！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@005B4",
+   "kind": "line",
+   "jp": "気持ち、い～～\nどう、九峪さまぁ？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@005D5",
+   "kind": "line",
+   "jp": "調子いいじゃん！\nそれにしても、本当に飛ぶなんて\n羽江はすごいんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00616",
+   "kind": "line",
+   "jp": "へへー、すごいでしょー\nでも、もっと速く飛べるんだよ\nちょっと待ってね……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0066C",
+   "kind": "line",
+   "jp": "ええっと……あれ……\nおかし～な～～\nも～っ！　えい!!{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@006C4",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@006CF",
+   "kind": "line",
+   "jp": "う、羽江さん？\nあの煙は？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@006EC",
+   "kind": "line",
+   "jp": "え～ん\nなんで～～!?{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00709",
+   "kind": "line",
+   "jp": "なんで～～じゃない！\nおい、なんとかしろって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00735",
+   "kind": "line",
+   "jp": "えーん\n羽江、わかんな～い～{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00750",
+   "kind": "line",
+   "jp": "そ、そんな、無責任な……\nって、どわーー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00775",
+   "kind": "line",
+   "jp": "きゃー！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00927",
+   "kind": "line",
+   "jp": "てへへ\n落ちちゃった{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00941",
+   "kind": "line",
+   "jp": "てへへ、じゃない！\nそれよりも\n早くどいてくれ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@009CE",
+   "kind": "line",
+   "jp": "あはは……\nごめんなさーい{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@009E4",
+   "kind": "line",
+   "jp": "いててて\nまったく……\nひどい目にあったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00A13",
+   "kind": "line",
+   "jp": "ふみゅ～\nごめんなさい九峪さま{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00A2E",
+   "kind": "line",
+   "jp": "（羽江の試作機に乗るのは\n　考えたほうがいいかもな……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00B96",
+   "kind": "line",
+   "jp": "羽江？\nお菓子できた？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00BB8",
+   "kind": "line",
+   "jp": "あ、九峪さま\nちょうどできたところなんだ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00BE1",
+   "kind": "line",
+   "jp": "ほら！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00C38",
+   "kind": "line",
+   "jp": "え？\nふ、うああっ!?{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00C8C",
+   "kind": "line",
+   "jp": "ふ、ふえ～\nせっかく作ったのに……\nううっ……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00CD8",
+   "kind": "line",
+   "jp": "ほら、だからいったじゃないか……\nそんなに泣くなって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00D01",
+   "kind": "line",
+   "jp": "だって……ううっ\nせっかく……九峪さまに\n食べてもらおうと思ったのに……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00D33",
+   "kind": "line",
+   "jp": "これぐらいなら、大丈夫だろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00D56",
+   "kind": "line",
+   "jp": "どれ、ぱく……\nむしゃむしゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00D7F",
+   "kind": "line",
+   "jp": "あっ……\n九峪さま、そんな……汚いよぉ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00DA5",
+   "kind": "line",
+   "jp": "大丈夫だって言ったろ？\nそれよりも……\nなかなかうまくできてるじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00DE1",
+   "kind": "line",
+   "jp": "九峪さま……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00E21",
+   "kind": "line",
+   "jp": "九峪さま…\nまだ向こうに作りかけのがあるんだ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00E48",
+   "kind": "line",
+   "jp": "そっちの方を今度は食べてよ！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00E73",
+   "kind": "line",
+   "jp": "おいおい、引っ張るなって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00E8E",
+   "kind": "line",
+   "jp": "へへへ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00EFC",
+   "kind": "line",
+   "jp": "ねえ、ねえ、九峪さま\nこんなのはどうかな～？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00F2F",
+   "kind": "line",
+   "jp": "そ～かな～\nじゃ、これは？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@00F59",
+   "kind": "line",
+   "jp": "それじゃあ、これなんか\nバッチリだと思うんだけど{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@010F0",
+   "kind": "line",
+   "jp": "さてと……\nどこで買うのか決めてるのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0111D",
+   "kind": "line",
+   "jp": "うん、あそこ！\n早く行こ！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@011A8",
+   "kind": "line",
+   "jp": "うーん\nそれはちょっと\n羽江のイメージじゃないよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@011DA",
+   "kind": "line",
+   "jp": "そ、それはちょっと……\nどこにあったんだよ、そんなの{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0120A",
+   "kind": "line",
+   "jp": "これもダメ？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0121F",
+   "kind": "line",
+   "jp": "うーん\n似合ってないこともないんだけど\n設定的にどうかな……なんて{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0125D",
+   "kind": "line",
+   "jp": "うーん、悪くないけど\nちょっと大人っぽくないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@012A4",
+   "kind": "line",
+   "jp": "それ、どういう意味ぃ？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@012BB",
+   "kind": "line",
+   "jp": "そうだなー\n羽江にはやっぱりこれだろう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@012EF",
+   "kind": "line",
+   "jp": "えー、これじゃあ\nいつもとかわらないよぉ！\n九峪さま、ひっど～い！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@013BE",
+   "kind": "line",
+   "jp": "あははは、それっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@013D4",
+   "kind": "line",
+   "jp": "きゃっ、つめたーい！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@013F1",
+   "kind": "line",
+   "jp": "やったなぁ！　九峪さま{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0142E",
+   "kind": "line",
+   "jp": "ほらほら\nあんまりはしゃぐと\n滑って、あぶないぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01470",
+   "kind": "line",
+   "jp": "えっ？\nわわわ！\nきゃーっ！　九峪さまーっ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01496",
+   "kind": "line",
+   "jp": "羽江、あぶないっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@014AF",
+   "kind": "line",
+   "jp": "えっ!!{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@014FC",
+   "kind": "line",
+   "jp": "九峪さま……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01513",
+   "kind": "line",
+   "jp": "羽江には\nちょっと早いシチュエーションだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0153E",
+   "kind": "line",
+   "jp": "ぶぅ～{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01692",
+   "kind": "line",
+   "jp": "あはは、九峪さまーっ\nやっほぉ～{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01705",
+   "kind": "line",
+   "jp": "なんだか、羽江楽しそうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01722",
+   "kind": "line",
+   "jp": "うん！\nだって、海に来るのって\n久しぶりなんだもん！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01749",
+   "kind": "line",
+   "jp": "それもそうか\n今までいろいろ大変だったもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0176F",
+   "kind": "line",
+   "jp": "ねえ、九峪さま……\n実はお願いがあるんだけど……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01794",
+   "kind": "line",
+   "jp": "うん？\nなんだい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@017B2",
+   "kind": "line",
+   "jp": "あのね、わたしね\nスイカ割りがしたいの！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@017D0",
+   "kind": "line",
+   "jp": "スイカ割り？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@017E4",
+   "kind": "line",
+   "jp": "うん、スイカ割り！\nスイカ割りしよ、ね、ね！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0180B",
+   "kind": "line",
+   "jp": "うーんそんなこといわれても\nそんなもの用意してないしな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01840",
+   "kind": "line",
+   "jp": "あっ、それなら大丈夫\nちゃんと用意してあるから{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0186B",
+   "kind": "line",
+   "jp": "えっ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01891",
+   "kind": "line",
+   "jp": "用意……周到だな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@018BE",
+   "kind": "line",
+   "jp": "はやくやろうよ！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0191A",
+   "kind": "line",
+   "jp": "よ～し、いっくよ～\n九峪さま、ちゃんと教えてね{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01943",
+   "kind": "line",
+   "jp": "九峪さま、こっちでいい？\nちゃんと向かってる？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0197F",
+   "kind": "line",
+   "jp": "ああ、だいじょうぶだよ\n",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@019A7",
+   "kind": "line",
+   "jp": "そのまままっすぐ\n",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@019BC",
+   "kind": "line",
+   "jp": "そう、そこで止まって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@019D9",
+   "kind": "line",
+   "jp": "ここ？\nここでいいの!?{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@019EE",
+   "kind": "line",
+   "jp": "ちょっとまて！\nもうちょい右だ\n",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01A14",
+   "kind": "line",
+   "jp": "そう、そう、",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01A21",
+   "kind": "line",
+   "jp": "そこでストップ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01A37",
+   "kind": "line",
+   "jp": "え～い!!{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01A7D",
+   "kind": "line",
+   "jp": "やったー\nすごーい、すごーい!!\nはははは！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01AA2",
+   "kind": "line",
+   "jp": "やったな、羽江{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01AC7",
+   "kind": "line",
+   "jp": "うん、九峪さまのおかげだよ\nそれじゃ、次のスイカ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01AEC",
+   "kind": "line",
+   "jp": "おい、まだスイカ割りやるのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01B12",
+   "kind": "line",
+   "jp": "うん！　だって、羽江\nず～っと前からスイカ割りって\nやりたかったんだもん！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01B45",
+   "kind": "line",
+   "jp": "だから、いっぱい持ってきたよ\nスイカ……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01D39",
+   "kind": "line",
+   "jp": "おっ、あの大きな笹がそうかな\n結構、みんな書いてるんだな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01D6F",
+   "kind": "line",
+   "jp": "あっ、九峪さま{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01D81",
+   "kind": "line",
+   "jp": "よう、書いてきたぜ、これ\nどこにつるしてもいいのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01DB0",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01DF0",
+   "kind": "line",
+   "jp": "よし、じゃあ\n誰にも見られないところにでも\nつけておくかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01E96",
+   "kind": "line",
+   "jp": "あーん、あんなに高くちゃ\nなに書いたのか読めないよー\n九峪さま、なにをお願いしたの？{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01ED8",
+   "kind": "line",
+   "jp": "あ？\nそ、それは……秘密だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01EFB",
+   "kind": "line",
+   "jp": "あーん、気になるぅ\nねぇ～、おしえてよぉ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01F1D",
+   "kind": "line",
+   "jp": "だーめ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@01F33",
+   "kind": "line",
+   "jp": "あーん、九峪さまの意地悪ぅー{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@025FB",
+   "kind": "line",
+   "jp": "うー、やっぱ寒いわ……\nやっぱり帰っちゃおかな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0292E",
+   "kind": "line",
+   "jp": "あー九峪さまーっ!!\nおーそーいー！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02951",
+   "kind": "line",
+   "jp": "わるいわるい\n来たんだから文句言うなって\nで、なにやるんだっけ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@0298E",
+   "kind": "line",
+   "jp": "ぶー\n雪合戦って言ったじゃない\nもう……え～い！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02B2D",
+   "kind": "line",
+   "jp": "……羽江！\nてめーこのやろー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02C2B",
+   "kind": "line",
+   "jp": "はっはっは！\nそれで逃げたと思うなよ！\nハチの巣にしてやるからな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02C7F",
+   "kind": "line",
+   "jp": "お、おい\nそれはいったい……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02C9A",
+   "kind": "line",
+   "jp": "へへへ\nこれこそ対九峪さま用、雪投げ機械\n名付けて「竜巻雪之丞」{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02CD2",
+   "kind": "line",
+   "jp": "竜巻雪之丞？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02CEA",
+   "kind": "line",
+   "jp": "今なら、説明書と\nわたしの手形付きだよ\nさぁ、いっくよぉ！　それえっ！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02D41",
+   "kind": "line",
+   "jp": "あっ、そういうの使うのって\n汚い……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02D71",
+   "kind": "line",
+   "jp": "えへへへ\n羽江の作った雪之丞\nあまくみないでよ！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@02D98",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03A48",
+   "kind": "line",
+   "jp": "あ、九峪さま\nやっぱり来てくれたんだ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03A91",
+   "kind": "line",
+   "jp": "まあ、たまには\n羽江の相手をしてやっても\nいいかなぁって思ってね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03ACA",
+   "kind": "line",
+   "jp": "ぶー\nそれってどういう意味ぃ？\n別に遊んでくれなくたっていいよ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03AFE",
+   "kind": "line",
+   "jp": "ははは、冗談だって\n潮干狩りなんだろ？\n貝を掘らなくていいのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03B38",
+   "kind": "line",
+   "jp": "大丈夫！\n対潮干狩り用特別掘削機銀次郎に\nまかせてあるから{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03BA3",
+   "kind": "line",
+   "jp": "あれじゃ、潮干狩りの意味が\nまったくないんじゃないのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03BD9",
+   "kind": "line",
+   "jp": "ええ、でも……\n手も汚れないしぃ\n貝だって一杯とれるんだもん{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03C0C",
+   "kind": "line",
+   "jp": "でも、それじゃ\nつまらないだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03C33",
+   "kind": "line",
+   "jp": "そういうときは\n銀次郎を手動操作にして\n貝をとるもん{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03C75",
+   "kind": "line",
+   "jp": "こうすれば……\nほらね{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03D08",
+   "kind": "line",
+   "jp": "まるでラジコンだな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03D34",
+   "kind": "line",
+   "jp": "……？\nなあ、羽江\nなんかこっちに向かってきてないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03DA5",
+   "kind": "line",
+   "jp": "へへへ\n操縦装置、壊れちゃった……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03DD0",
+   "kind": "line",
+   "jp": "な、なに～！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03E07",
+   "kind": "line",
+   "jp": "あっ、待って待って……\nたしか、いっしょに\n予備の操縦装置を……{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03E38",
+   "kind": "line",
+   "jp": "はっ、早くしてくれ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03E61",
+   "kind": "line",
+   "jp": "あった～！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03E93",
+   "kind": "line",
+   "jp": "って\n見せびらかしてる場合じゃないぞ\nは、早く!!{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03EC5",
+   "kind": "line",
+   "jp": "え～い！{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03F46",
+   "kind": "line",
+   "jp": "ふー\n助かった……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_12@03F63",
+   "kind": "line",
+   "jp": "えへへ\nまたやっちゃった{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  }
+ ]
+}

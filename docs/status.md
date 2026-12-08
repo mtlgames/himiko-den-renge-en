@@ -2,8 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract next (phase 3 done in session 8: all five tracks rebuild byte-identical).
+- **Phase:** 5. Engine spike and marker build next (phase 4 done in session 9: every text site extracted to
+  `script/`, roundtrip and coverage green).
   Last build: identity build, 2026-12-09, every track's SHA-1 equals `rom.sha1`; smoke ok on disc 1.
+- **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
+  in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
+  the same bytes): 37,827 lines, 500 choices, 30 printf. `script/bin/` 1,796 EXE/overlay strings with `refs` (pointer
+  words, lui/addiu pairs) and `max` (in-place room); `noise.tsv` = reviewed non-text runs. `tests/test_extract.py`
+  (in Check, ~2 s): codec units; every entry re-encodes to its original bytes, every EVE byte is parsed, every
+  Japanese run in the binaries is extracted or waived, and `script/` matches the discs (ids, jp, refs, max).
+  Not covered: text inside images (graphics survey), `TACTDATA/*.LZD` and other data files (checked: no plain text),
+  strings built by code from immediates (the marker build shows those).
 - **Done (phase 3):** `build.py` (`--verify` fails unless identical, `--disc N`): dumps each disc once into
   `work/build/discN/` with `dumpsxiso -l -e pcm` (LBAs pinned, CD-DA kept raw), repacks with mkpsxiso, splits disc 1
   back into its three track files and copies the original cues into `build/`. Edited files go in through
@@ -56,9 +65,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     read: content in every new sheet; the dark final frames are omake fades and the "DISC 3 と交換" prompt.
     `evmode4` stalls the emulator at f10500-10800 on every run (after its sub-screen and council text show), so
     its scene ends at f10200 (`mkscenes.py`).
-- **Next (phase 4):** extract the EVE scripts (and the other text sites in `docs/re/`) to the repo's text format with a
-  roundtrip test (re-encode = original bytes) and a coverage test over the text ranges; feed edits back through
-  `build.patches()`.
+- **Next (phase 5):** engine spike: font/VWF decision (HMKKNJ.DAT, `docs/re/font.md`; the renderer already draws
+  ASCII 20-3F single bytes and `13 xx` letters), text moved out of the EVE files (N0 is 58 KB with 16-bit jumps:
+  see Phase 5 notes below), an inserter (`script/` -> `build.patches(disc)`: EVE re-encode with jump fix-up, binary
+  strings rewritten via `refs`, pools keep their stride, every `copies` path written), then the marker build (every
+  line `[id]`) and the width gate (`boxes.py`). Translation memory for phase 6: 37,827 lines hold ~16k unique
+  strings; key reuse by id, not by jp (`pipeline.md` §Repo layout).
+  Debug strings in the binaries (兵士0 ID.., 恋愛候補人数.., KAKU half-width ｺﾝﾎﾞ..) are extracted: decide in the marker
+  build which ones are reachable and mark the rest `status: debug`.
 - **Moved to phase 8 (more coverage; add the scenes when a sheet needs them):**
   1. Ring 移動 and 編成 still stay on the ring with `edit_rich` (9999 money). 編成 likely needs 2+ generals in the
      castle (army table 0x80053778, 36 x 0x38, from save +0x5C0, 16 bytes each; byte 1 = castle?); 移動 may need

@@ -1,0 +1,5105 @@
+{
+ "file": "EVENT2/FIE_C_05.EVE",
+ "sha1": "a1bee1ba5f9edcc00d73ddbb8184c4db6308941b",
+ "copies": [
+  "disc3/EVENT2/FIE_C_05.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT2/FIE_C_05@004BA",
+   "kind": "line",
+   "jp": "あけましておめでとう\nきれいな初日の出だったね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@004E1",
+   "kind": "line",
+   "jp": "今年も香蘭を引きたて\nよろしくのこと{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00501",
+   "kind": "line",
+   "jp": "あ、ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00515",
+   "kind": "line",
+   "jp": "それより九峪様\n一年の芸は元旦にあり言う\nなにをお願いしたあるか？{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00549",
+   "kind": "line",
+   "jp": "え、ちなみに計だけど……\nオレ？\nいやぁオレはぁ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00569",
+   "kind": "choice",
+   "jp": "香蘭とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
+   "en": "",
+   "wide": "2-4,7,13,18-20,22,25-29"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@005BD",
+   "kind": "line",
+   "jp": "香蘭がさ\n健康であるようにって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@005DD",
+   "kind": "line",
+   "jp": "ありがとね\n香蘭、がんばる{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@005F5",
+   "kind": "line",
+   "jp": "それと……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00603",
+   "kind": "line",
+   "jp": "もっと、倭の言葉を\n勉強しろってさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00626",
+   "kind": "line",
+   "jp": "九峪さま、ひどいね\n香蘭、がんばているのに！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00649",
+   "kind": "line",
+   "jp": "あははは\nまぁ、すぐにじゃなくてな\nゆっくりでいいからさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00675",
+   "kind": "line",
+   "jp": "九峪様、教えてくれるか？{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0068E",
+   "kind": "line",
+   "jp": "もちろん、いいぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@006A4",
+   "kind": "line",
+   "jp": "ほんとか!?\nやたね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@006B7",
+   "kind": "line",
+   "jp": "ところで香蘭のお願いって\nなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@006D8",
+   "kind": "line",
+   "jp": "香蘭も\nみんなの健康、願た{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@006F3",
+   "kind": "line",
+   "jp": "そうか\nで、他には？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0070B",
+   "kind": "line",
+   "jp": "他にはないね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0071B",
+   "kind": "line",
+   "jp": "ほんとなのかぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00731",
+   "kind": "line",
+   "jp": "もう\nお願いかなたから、ないね{wait}",
+   "en": "",
+   "spk": "10:00FB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0074A",
+   "kind": "line",
+   "jp": "え？　なんだって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0075F",
+   "kind": "line",
+   "jp": "母上のおせち料理あるね\n九峪様も来るね{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00783",
+   "kind": "line",
+   "jp": "お、いいね\n待ってくれよ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@007BA",
+   "kind": "line",
+   "jp": "やぱり、耶麻台国復興あるか{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@007D6",
+   "kind": "line",
+   "jp": "ああ、一応オレは総大将だからな\nそれに戦勝祈願をしに\n初詣に来たんだもの{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00813",
+   "kind": "line",
+   "jp": "そうね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0081F",
+   "kind": "line",
+   "jp": "少しでも早く耶麻台国、復興して\n元の世界へ戻ること……\n九峪様の願いね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0085B",
+   "kind": "line",
+   "jp": "まあな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0086D",
+   "kind": "line",
+   "jp": "でも、九峪様、香蘭の弟子……\n帰たら、クンフーできないね{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0089A",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@008AD",
+   "kind": "line",
+   "jp": "教えることいぱいある……\n母上から教わたこと\n香蘭、あみ出した技……{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@008E0",
+   "kind": "line",
+   "jp": "まだ、なにも教えてないある……\n伝えてないね\n九峪様、クンフー嫌いか？{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00912",
+   "kind": "line",
+   "jp": "そんなことはないけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0092B",
+   "kind": "line",
+   "jp": "なら、残る\nここで、香蘭と修行する\n香蘭、弟子いないとさみしい……{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00966",
+   "kind": "line",
+   "jp": "……わかてる\n香蘭、わがまま\nゴメン{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00984",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00997",
+   "kind": "line",
+   "jp": "今日は帰るね\n失礼するのこと{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@009B2",
+   "kind": "line",
+   "jp": "帰る、か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@009EA",
+   "kind": "line",
+   "jp": "そうなのか……\n九峪様、他の女の子好きね……{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00A0F",
+   "kind": "line",
+   "jp": "べ、別にそういうわけじゃ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00A2B",
+   "kind": "line",
+   "jp": "全開舞踊ね{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00A3D",
+   "kind": "line",
+   "jp": "それを言うなら\n弁解無用……って\nかなり遠いぞ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00A79",
+   "kind": "line",
+   "jp": "どうして、こうなるの～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00AB2",
+   "kind": "line",
+   "jp": "九峪様！\n来てくれたね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00ACA",
+   "kind": "line",
+   "jp": "やあ、香蘭に紅玉さん！\n……ほんとにきれいだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00AF2",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00B02",
+   "kind": "line",
+   "jp": "倭国には美しい花があるのですね{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00B22",
+   "kind": "line",
+   "jp": "桜、すぐ散てしまうそうね\nすごくきれいなのに\nもったいないね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00B50",
+   "kind": "line",
+   "jp": "香蘭、あなたのお父様も\nこの桜のようにはかない\n人生を送ったのよ{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00B85",
+   "kind": "line",
+   "jp": "あいやー、父上はサクラか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00B9D",
+   "kind": "line",
+   "jp": "……紅玉さん\n香蘭にはまだ\n難しい話なんじゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00BC9",
+   "kind": "line",
+   "jp": "そのようですわね……{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00BE0",
+   "kind": "line",
+   "jp": "ん？\nん～？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00C38",
+   "kind": "line",
+   "jp": "あっ、九峪様\n来てくれたね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00C52",
+   "kind": "line",
+   "jp": "ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00C61",
+   "kind": "line",
+   "jp": "それにしてもにぎやかね！\nみんな、収穫、喜んでるね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00C86",
+   "kind": "line",
+   "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00CBB",
+   "kind": "line",
+   "jp": "そうね\nそのためにも\n香蘭たち、がんばる！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00CDB",
+   "kind": "line",
+   "jp": "ああ、そうだな\nさあ、せっかく来たんだから\n香蘭、一緒に踊ろうぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00D0F",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00D3F",
+   "kind": "line",
+   "jp": "九峪様！\n香蘭に遊びを教えに来たか！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00D63",
+   "kind": "line",
+   "jp": "あ、ああ……\nそうだなぁ……子供向けだと\nかくれんぼとか鬼ごっこ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00D90",
+   "kind": "line",
+   "jp": "あとは、カラオケとか山手線ゲーム\n王様ゲーム……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00DBC",
+   "kind": "line",
+   "jp": "王様？\n王様、すごい！\n王様ゲーム、やてみたいっ！{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00DE5",
+   "kind": "line",
+   "jp": "あ……ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00DEF",
+   "kind": "line",
+   "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00E26",
+   "kind": "line",
+   "jp": "うん{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00E31",
+   "kind": "line",
+   "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00E5B",
+   "kind": "line",
+   "jp": "はい、九峪様\n……それから\n香蘭も引く{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00E7D",
+   "kind": "line",
+   "jp": "うん\nで、王様のくじを引いた人が……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00EA1",
+   "kind": "line",
+   "jp": "わっ\n香蘭、すごい？\n香蘭が王様！{wait}",
+   "en": "",
+   "spk": "10:00EC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00EC1",
+   "kind": "line",
+   "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00F16",
+   "kind": "line",
+   "jp": "じゃあ、九峪様……\n香蘭に……キス、する！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00F3A",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00F57",
+   "kind": "line",
+   "jp": "やあ香蘭\n今日は誕生日なんだって？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00F7C",
+   "kind": "line",
+   "jp": "おお、九峪様、よく知てた！{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00F96",
+   "kind": "line",
+   "jp": "はいこれ、誕生日プレゼント！\n開けてみてくれるかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00FC6",
+   "kind": "line",
+   "jp": "ホントか？　ありがと！\nおお、クンフーのくつね！\n九峪様、わかてるね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@00FF3",
+   "kind": "line",
+   "jp": "よかった\n気に入ってもらえたみたいだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01015",
+   "kind": "line",
+   "jp": "うん、ほんと、ありがとね!!\n香蘭、大切にする！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01038",
+   "kind": "line",
+   "jp": "どういたしまして\n喜んでくれて、オレもうれしいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0106C",
+   "kind": "line",
+   "jp": "やあ香蘭\n今日、誕生日だろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0108E",
+   "kind": "line",
+   "jp": "そう！\n九峪様、よく憶えてた！{wait}",
+   "en": "",
+   "spk": "10:00FB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@010AA",
+   "kind": "line",
+   "jp": "はい！　プレゼント!!\nどうかな？\n龍の置物！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@010D6",
+   "kind": "line",
+   "jp": "ほんとか！　ありがと！\n……これすごくいい品物\n香蘭、大切にする！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01104",
+   "kind": "line",
+   "jp": "ははは\n気に入ってもらえてよかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01125",
+   "kind": "line",
+   "jp": "香蘭、すごくうれし!!\n九峪様、ありがとね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01147",
+   "kind": "line",
+   "jp": "どういたしまして\n喜んでもらえてオレもうれしいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01177",
+   "kind": "line",
+   "jp": "やあ、香蘭\nちょっといいかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01195",
+   "kind": "line",
+   "jp": "や、九峪様\nどうした？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@011AC",
+   "kind": "line",
+   "jp": "うん、天気もいいし\n今からどこかに遊びに行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@011F9",
+   "kind": "line",
+   "jp": "うん\n今日は香蘭、ヒマ\n遊び行く{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01219",
+   "kind": "line",
+   "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0123D",
+   "kind": "line",
+   "jp": "九峪様\nどこ行く？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@015BA",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@015CF",
+   "kind": "line",
+   "jp": "うん{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@015DA",
+   "kind": "line",
+   "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@015FD",
+   "kind": "line",
+   "jp": "わかた{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01616",
+   "kind": "line",
+   "jp": "今日は楽しかたね\nさあ、帰るね、九峪様{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01639",
+   "kind": "line",
+   "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01680",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01691",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0169C",
+   "kind": "line",
+   "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@016D9",
+   "kind": "line",
+   "jp": "……わかた{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@016F4",
+   "kind": "line",
+   "jp": "……\nもう帰るね、九峪様……{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0170F",
+   "kind": "line",
+   "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0178E",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@017A3",
+   "kind": "line",
+   "jp": "うん\n香蘭、ここ結構、気に入ってる\n九峪様、よくわかった{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@017D1",
+   "kind": "line",
+   "jp": "そうか\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01801",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0181A",
+   "kind": "line",
+   "jp": "今日はとても楽しかた……\nまた誘うね、九峪様{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01840",
+   "kind": "line",
+   "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@018A7",
+   "kind": "line",
+   "jp": "ごめんなさいのこと\nこれから訓練ある……{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@018C9",
+   "kind": "line",
+   "jp": "ごめんなさいのこと\nこれから会議ある……{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@018E8",
+   "kind": "line",
+   "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01907",
+   "kind": "line",
+   "jp": "また時間あるとき\n声かけて欲し{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01949",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0195D",
+   "kind": "line",
+   "jp": "九峪様、隙あり！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01986",
+   "kind": "line",
+   "jp": "げふっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01997",
+   "kind": "line",
+   "jp": "九峪様、まだまだ甘いね{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@019AF",
+   "kind": "line",
+   "jp": "相変わらず乱暴だな、香蘭は{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@019D4",
+   "kind": "line",
+   "jp": "九峪様は神の遣いか？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@019EC",
+   "kind": "line",
+   "jp": "え、あ、うん\nまあ、一応な{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01A08",
+   "kind": "line",
+   "jp": "いちおうとはなんだ？\n王様の名前なのか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01A29",
+   "kind": "line",
+   "jp": "いや、そうじゃなくて……\n取り合えずというか\n仮にというか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01A59",
+   "kind": "line",
+   "jp": "ふーん\n倭の言葉は難しいな\nそれじゃ、神でも王でもないのか？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01A87",
+   "kind": "line",
+   "jp": "いや、そうとも言えないんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01AA3",
+   "kind": "line",
+   "jp": "……九峪様、はきりしないある\n香蘭、チチンプイプイある{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01ACE",
+   "kind": "line",
+   "jp": "それなら九峪様、強いあるか？\nわざとか持てないあるか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01AF8",
+   "kind": "line",
+   "jp": "ほら……オレってさ\n「遣い」だからさ……\nあんまり凄い技とかはないんだ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01B2D",
+   "kind": "line",
+   "jp": "じゃあ、九峪様、香蘭たちと\nあまし、変わらないあるか？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01B58",
+   "kind": "line",
+   "jp": "まあね\n特別な力を持つと\n危険でもあるからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01B81",
+   "kind": "line",
+   "jp": "香蘭、全然、よくわからない\nでも、九峪様と仲良くするの\nよくわかた{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01BB4",
+   "kind": "line",
+   "jp": "まあ、よろしくな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01BCE",
+   "kind": "line",
+   "jp": "やあ、香蘭！\n調子はどう？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01BEC",
+   "kind": "line",
+   "jp": "おお、九峪様\n香蘭、豆腐とり落とす勢いある{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01C13",
+   "kind": "line",
+   "jp": "……もしや\n飛ぶ鳥落とす勢いでは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01C2F",
+   "kind": "line",
+   "jp": "ま、いいか……\n……で、ここの生活になじんでる？\n体調くずしたりしてないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01C67",
+   "kind": "line",
+   "jp": "大丈夫、ちゃんと、よく寝てる\n寝る子は巣立つもの{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01C90",
+   "kind": "line",
+   "jp": "育つだ……\nもっとここの言葉、勉強しろって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01CB7",
+   "kind": "line",
+   "jp": "わかたよ\nでも香蘭、漢方や整体\n勉強しているから、大変{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01CE5",
+   "kind": "line",
+   "jp": "香蘭は勉強熱心だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01D01",
+   "kind": "line",
+   "jp": "でも、勉強嫌いね\n香蘭、母上のよに美しく強い\n格闘家に呆れていること{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01D39",
+   "kind": "line",
+   "jp": "憧れているだ、香蘭！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01D53",
+   "kind": "line",
+   "jp": "そうとも言う\nま、仲良くやれよ九峪様{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01D74",
+   "kind": "line",
+   "jp": "仲良くして下さいだ、香蘭！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01D92",
+   "kind": "line",
+   "jp": "あちょーっ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01DA4",
+   "kind": "line",
+   "jp": "ふん！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01DB0",
+   "kind": "line",
+   "jp": "とめられたか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01DC5",
+   "kind": "line",
+   "jp": "九峪様、まだまだ甘いね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01DE7",
+   "kind": "line",
+   "jp": "どうした九峪様\n私の胸になにかついている？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E0A",
+   "kind": "line",
+   "jp": "いや……なんか\n少し育ったみたいだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E2B",
+   "kind": "line",
+   "jp": "急に人間は育たないぞ{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E43",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E52",
+   "kind": "line",
+   "jp": "香蘭、大人になたか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E69",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E74",
+   "kind": "line",
+   "jp": "？？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E7F",
+   "kind": "line",
+   "jp": "……そうじゃなくて{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01E96",
+   "kind": "line",
+   "jp": "九峪様、香蘭は\nまだ子どもなんですよ{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01EB7",
+   "kind": "line",
+   "jp": "そうみたいですね……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01ED1",
+   "kind": "line",
+   "jp": "やあ、香蘭！\n訓練かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01EE8",
+   "kind": "line",
+   "jp": "おう、九峪様\nそうだ\n兵士たちにクンフー、教えてた{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F10",
+   "kind": "line",
+   "jp": "ちょっと休んで\n遊びにでも行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F2E",
+   "kind": "line",
+   "jp": "そこの兵士！\n真面目にやるね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F4B",
+   "kind": "line",
+   "jp": "あの……香蘭？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F5B",
+   "kind": "line",
+   "jp": "ダメダメ！　腰がガラガラね！{wait}",
+   "en": "",
+   "spk": "10:00EC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F75",
+   "kind": "line",
+   "jp": "ガクガクかガタガタって\n言うんだってば……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01F96",
+   "kind": "line",
+   "jp": "やればできる\nやってもできないことばかり{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01FB3",
+   "kind": "line",
+   "jp": "……なんか違うぞ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01FC9",
+   "kind": "line",
+   "jp": "おや、九峪様\nまだいたか？\n今、忙しいね{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@01FEB",
+   "kind": "line",
+   "jp": "まだ、うまくいってないよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02004",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02012",
+   "kind": "line",
+   "jp": "あいや、九峪様{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02025",
+   "kind": "line",
+   "jp": "紅玉さんの具合もよくなったし\n三人で遊びに行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02050",
+   "kind": "line",
+   "jp": "よし、そうするね{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02064",
+   "kind": "line",
+   "jp": "九峪様\n今までご心配おかけしました{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02084",
+   "kind": "line",
+   "jp": "いや、でも治ってよかったですよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0209B",
+   "kind": "line",
+   "jp": "今日は私が手料理を\nお持ちしました{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@020BA",
+   "kind": "line",
+   "jp": "母上の料理、とてもおいしい{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@020D2",
+   "kind": "line",
+   "jp": "母上、そこらで遊んできていいか？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@020EC",
+   "kind": "line",
+   "jp": "でしたら、九峪様もご一緒に……{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02107",
+   "kind": "line",
+   "jp": "私、一人で遊んでくるね{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0211D",
+   "kind": "line",
+   "jp": "九峪様？\nうちの娘と\nうまくいってないんですか？{wait}",
+   "en": "",
+   "spk": "11:0104"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02145",
+   "kind": "line",
+   "jp": "きえーっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02157",
+   "kind": "line",
+   "jp": "はぁっ！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02165",
+   "kind": "line",
+   "jp": "また、ダメか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0217A",
+   "kind": "line",
+   "jp": "気を落とすでない、九峪様\nだんだん、よくなてきてる{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@021AA",
+   "kind": "line",
+   "jp": "九峪様、大陸のこと\n知てるか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@021C8",
+   "kind": "line",
+   "jp": "香蘭の国のことか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@021E1",
+   "kind": "line",
+   "jp": "うん、そう！\nすごく広い！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@021F8",
+   "kind": "line",
+   "jp": "そんなに広いのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0220F",
+   "kind": "line",
+   "jp": "百万人乗っても、ダイジョーブ{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0222B",
+   "kind": "line",
+   "jp": "大陸か……\n……見てみたいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02248",
+   "kind": "line",
+   "jp": "ヤクソク！\n可愛い子には旅させよと\n言うではないか{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0226F",
+   "kind": "line",
+   "jp": "？　香蘭、使い方が違うぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0228D",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@022A1",
+   "kind": "line",
+   "jp": "九峪様か{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@022B1",
+   "kind": "line",
+   "jp": "一緒に遊ぼうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@022C9",
+   "kind": "line",
+   "jp": "それ、いい{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@022DD",
+   "kind": "line",
+   "jp": "はあ、はあ……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@022ED",
+   "kind": "line",
+   "jp": "はあ、はあ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02301",
+   "kind": "line",
+   "jp": "まあ、あなたたち、なにしてるの！{wait}",
+   "en": "",
+   "spk": "11:0104"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0231E",
+   "kind": "line",
+   "jp": "いい汗かいてた！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02334",
+   "kind": "line",
+   "jp": "なんですって！{wait}",
+   "en": "",
+   "spk": "11:0104"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02345",
+   "kind": "line",
+   "jp": "クンフーの練習ですけど？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02360",
+   "kind": "line",
+   "jp": "九峪様、なかなかやる{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02376",
+   "kind": "line",
+   "jp": "香蘭に教えてもらってるおかげだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02396",
+   "kind": "line",
+   "jp": "まあ、すっかり仲よしさんね{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@023B1",
+   "kind": "line",
+   "jp": "うん、九峪様と香蘭、仲よし！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@023D5",
+   "kind": "line",
+   "jp": "香蘭！\nまたクンフーの練習かい？\n熱心だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@023FD",
+   "kind": "line",
+   "jp": "九峪様も、感心しないで\n熱心したらどうだ？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02422",
+   "kind": "line",
+   "jp": "……その言葉、無理があるぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02441",
+   "kind": "line",
+   "jp": "熱心は当たり前だ\nそれが母上の教えだからな{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02466",
+   "kind": "line",
+   "jp": "紅玉さんが、そんなに厳しい人とは\n思えないけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02490",
+   "kind": "line",
+   "jp": "とんでも八分、歩いて五分だ{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@024AB",
+   "kind": "line",
+   "jp": "……？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@024BB",
+   "kind": "line",
+   "jp": "母上は偉大な格闘家\n香蘭、尊敬してる\n香蘭もかくありたい！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@024EE",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@024FD",
+   "kind": "line",
+   "jp": "倭の国の人々も優しい\n九峪様はもっと優しい\nでも、厳しさと優しさは一緒！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02537",
+   "kind": "line",
+   "jp": "！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02545",
+   "kind": "line",
+   "jp": "優しいだけでは生きていけないね{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0255F",
+   "kind": "line",
+   "jp": "……名言だぞ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0257D",
+   "kind": "line",
+   "jp": "香蘭、元気かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02590",
+   "kind": "line",
+   "jp": "九峪様、随分ごぶさたね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@025AA",
+   "kind": "line",
+   "jp": "そ、そうかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@025B7",
+   "kind": "line",
+   "jp": "九峪様、他の女の子たちには\nごぶさたでないね\n香蘭、地獄眼ね　なんでも知ってる{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@025F3",
+   "kind": "line",
+   "jp": "それは地獄耳と千里眼だな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0260E",
+   "kind": "line",
+   "jp": "九峪様の態度はコロコロ転ぶ{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0262B",
+   "kind": "line",
+   "jp": "おしい……\n変わるだ……\n意味はわかるけどな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0264D",
+   "kind": "line",
+   "jp": "確信できない！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0265F",
+   "kind": "line",
+   "jp": "信用だって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0266F",
+   "kind": "line",
+   "jp": "他の女の子と仲よくしてるがいい\n砥部、行こ！{wait}",
+   "en": "",
+   "spk": "10:00F0"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02692",
+   "kind": "line",
+   "jp": "九峪様\n……失礼します{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@026AA",
+   "kind": "line",
+   "jp": "ふう\n参ったな、こりゃ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@026C6",
+   "kind": "line",
+   "jp": "どうしたの、香蘭？\nなんか元気がないね？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@026E5",
+   "kind": "line",
+   "jp": "香蘭、ヒジを抱えて考えてる{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02700",
+   "kind": "line",
+   "jp": "ヒザだろ\nなにか悩みでもあるの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02719",
+   "kind": "line",
+   "jp": "悩み……多い\n倭の人、香蘭避けてる{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0273A",
+   "kind": "line",
+   "jp": "……なんかあったのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0274C",
+   "kind": "line",
+   "jp": "悪いのは香蘭\n香蘭、異国の人、うまく話せない\nだから、みな、煙にまくね……{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02784",
+   "kind": "line",
+   "jp": "そんなことないさ\nまだ、みんな慣れてないだけだよ…{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@027A5",
+   "kind": "line",
+   "jp": "そんなことある！\n倭の人の心も言葉も、難しいね！{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@027CC",
+   "kind": "line",
+   "jp": "……ふう\nなにか溝があるみたい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@027EC",
+   "kind": "line",
+   "jp": "香蘭、食事でもしないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02803",
+   "kind": "line",
+   "jp": "九峪様、また誰かにふられたか？{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0281F",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02828",
+   "kind": "line",
+   "jp": "九峪様、誰かにふられる\n仕方なく、香蘭に声かける{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02852",
+   "kind": "line",
+   "jp": "そ、そんなことないよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02864",
+   "kind": "line",
+   "jp": "ウソね\n香蘭、九峪様がなに\n考えてるかわからない{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02885",
+   "kind": "line",
+   "jp": "イガイガするね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02897",
+   "kind": "line",
+   "jp": "……そりゃ、イライラだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@028A9",
+   "kind": "line",
+   "jp": "九峪様、他の女の子ばかり\n追いかける\n香蘭はどうでもいいね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@028D7",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@028E9",
+   "kind": "line",
+   "jp": "やあ、香蘭\n野草摘みかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02902",
+   "kind": "line",
+   "jp": "そうだ\n九峪様も味見につきあう？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0291F",
+   "kind": "line",
+   "jp": "味見って、まさか食べるつもりじゃ\nないだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02940",
+   "kind": "line",
+   "jp": "九峪様はなにも知らない\nこれ薬{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0295D",
+   "kind": "line",
+   "jp": "ああ\n漢方薬の材料なの{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02974",
+   "kind": "line",
+   "jp": "それ以外\n野草がなんの役に立つ？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02993",
+   "kind": "line",
+   "jp": "女の子は花が好きなんじゃないの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@029AE",
+   "kind": "line",
+   "jp": "九峪様、今はいくさの最中ね\n得にも薬にもならない野草摘みは\n無駄でないか？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@029E9",
+   "kind": "line",
+   "jp": "……そりゃ、毒にも薬にもだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A09",
+   "kind": "line",
+   "jp": "九峪様……{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A1A",
+   "kind": "line",
+   "jp": "あ、香蘭\nちょうど今、君を誘おうと\n思っていたんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A40",
+   "kind": "line",
+   "jp": "……頼みがある{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A51",
+   "kind": "line",
+   "jp": "頼み？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A5C",
+   "kind": "line",
+   "jp": "香蘭の裸……見て欲しい{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A74",
+   "kind": "line",
+   "jp": "え!?　え!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02A82",
+   "kind": "line",
+   "jp": "香蘭、大人か、どか……\n母上に負けない体か、どか……\n九峪様に確かめて欲しい{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02ABE",
+   "kind": "line",
+   "jp": "ちょ、ちょっと待て！\n香蘭！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02AD6",
+   "kind": "line",
+   "jp": "ここにいるのは、九峪様と香蘭だけ\n……恥ずかしくない{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02AFF",
+   "kind": "line",
+   "jp": "そ、そういう問題じゃなくて！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02B17",
+   "kind": "line",
+   "jp": "香蘭、まだ大人じゃないか？\n母上ほど美しくないか？\n魅力ないか？{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02B4A",
+   "kind": "line",
+   "jp": "お、落ち着け！　香蘭！\n香蘭には香蘭の魅力があるんだ\nよさがあるんだよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02B7F",
+   "kind": "line",
+   "jp": "そか……\n仕方ない\n砥部に見てもらう{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02BAF",
+   "kind": "line",
+   "jp": "ま、待て！　香蘭！\nは、はやまるなぁー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02BD7",
+   "kind": "line",
+   "jp": "やあ、香蘭\nなにを見ているの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02BEF",
+   "kind": "line",
+   "jp": "地平線……見てた{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C03",
+   "kind": "line",
+   "jp": "地平線か……ここは眺めがいいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C1D",
+   "kind": "line",
+   "jp": "九峪様、あの地平線の向こうに\nなにあると思う？{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C45",
+   "kind": "line",
+   "jp": "さあ……なにかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C54",
+   "kind": "line",
+   "jp": "……香蘭の生まれた国ある{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C6D",
+   "kind": "line",
+   "jp": "!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C76",
+   "kind": "line",
+   "jp": "父上のお墓ある{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02C89",
+   "kind": "line",
+   "jp": "……帰りたいのか、大陸へ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02CA0",
+   "kind": "line",
+   "jp": "……わからない\nでも……ここは香蘭の国じゃない\n香蘭、そう……思う{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02CD1",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02CDF",
+   "kind": "line",
+   "jp": "あれ、香蘭は？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02CF5",
+   "kind": "line",
+   "jp": "先ほど、倉庫の方へ\n走って行かれましたが……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02D18",
+   "kind": "line",
+   "jp": "わかった\n行ってみるよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02D34",
+   "kind": "line",
+   "jp": "香蘭、いるか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02D49",
+   "kind": "line",
+   "jp": "誰？\n九峪様!?{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02D5C",
+   "kind": "line",
+   "jp": "そうだよ\nどうした、香蘭！\nどうしてこんなところに？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02D85",
+   "kind": "line",
+   "jp": "……香蘭、倭の言葉、ダメ\n兵士たち、香蘭なに言てるか\nわからない　言てた{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02DC1",
+   "kind": "line",
+   "jp": "香蘭、聞いてしまた\n兵士、香蘭の悪口言てる\n香蘭さみしい、だからここいる{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02DFA",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02E0D",
+   "kind": "line",
+   "jp": "香蘭、大陸の子\n耶麻台国、倭の国\nホントの仲間なれない{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02E3E",
+   "kind": "line",
+   "jp": "いや……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02E4F",
+   "kind": "line",
+   "jp": "倭の国のこと、わからない\n真っ暗\n夜と同じ……暗い、怖い{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02E81",
+   "kind": "line",
+   "jp": "香蘭、いつも一人きり\n真っ暗\n暗い、怖い{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02EA6",
+   "kind": "line",
+   "jp": "そんなことない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02EBA",
+   "kind": "line",
+   "jp": "真っ暗……見えない\n香蘭、闇、怖い{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02EDA",
+   "kind": "line",
+   "jp": "大丈夫だよ\nオレがここにいる{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02EF8",
+   "kind": "line",
+   "jp": "暗いところ、怖い{wait}",
+   "en": "",
+   "spk": "10:00F7"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02F0B",
+   "kind": "line",
+   "jp": "オレは香蘭のそばにいるよ……\nいつだって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02F30",
+   "kind": "line",
+   "jp": "香蘭、暗いところ平気になりたい！\n九峪様、手伝てくれるか？{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02F60",
+   "kind": "line",
+   "jp": "わかった\nどうすればいい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02F7A",
+   "kind": "line",
+   "jp": "一緒にいてくれるでいい{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02F90",
+   "kind": "line",
+   "jp": "……わかった\n震えてるのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02FAC",
+   "kind": "line",
+   "jp": "手、握ていか？{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02FBE",
+   "kind": "line",
+   "jp": "ああ、しっかり握って\n香蘭、大丈夫だよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02FDC",
+   "kind": "line",
+   "jp": "……香蘭？\n……寝ちゃったのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@02FFE",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0300C",
+   "kind": "line",
+   "jp": "九峪様、呉越同舟という言葉\n知てるか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03032",
+   "kind": "line",
+   "jp": "ごえつどうしゅう？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03042",
+   "kind": "line",
+   "jp": "嫌いな者、一緒にいること{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0305B",
+   "kind": "line",
+   "jp": "ああ……\nなんか授業で習ったような気がする{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03079",
+   "kind": "line",
+   "jp": "呉という国の人と越という国の人が\n仲が悪いのに同じ舟に乗る\nという話だろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@030B4",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@030BF",
+   "kind": "line",
+   "jp": "それが、どうかした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@030D0",
+   "kind": "line",
+   "jp": "九峪様\n香蘭の気持ちわかってくれない{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@030F2",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@030FB",
+   "kind": "line",
+   "jp": "香蘭が、なぜ、その話をするのか\n九峪様、全然考えない！{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03129",
+   "kind": "line",
+   "jp": "ちょっと待てよ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0313D",
+   "kind": "line",
+   "jp": "もういい！\n九峪様、答えは自分の胸に\n聞くがいいね！{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03162",
+   "kind": "line",
+   "jp": "もう、耶麻台国のことだけ考える\n九峪様のこと、知らない！{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@031A1",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@031AA",
+   "kind": "line",
+   "jp": "九峪、良いことを\nおしえてやろうか{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@031C7",
+   "kind": "line",
+   "jp": "うわぁ、清瑞！\nどうしてここに!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@031E2",
+   "kind": "line",
+   "jp": "あのな、香蘭様は\nご自分と九峪を\n呉と越になぞらえたんだ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03211",
+   "kind": "line",
+   "jp": "ど、どういうことだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03222",
+   "kind": "line",
+   "jp": "つまりだな、同じ目的のために\n仲の悪い呉と越が\n同じ船に乗っている……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03254",
+   "kind": "line",
+   "jp": "今の九峪と香蘭様が\nそういう状態だと\n彼女は言ってるんだ！{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03284",
+   "kind": "line",
+   "jp": "!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0328D",
+   "kind": "line",
+   "jp": "ニブイヤツ……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@032A4",
+   "kind": "line",
+   "jp": "やあ、香蘭\n修行中かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@032BC",
+   "kind": "line",
+   "jp": "香蘭、女王候補\n日々鍛練しなければ\n女王になれないね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@032E9",
+   "kind": "line",
+   "jp": "頼もしいね\nオレはがんばり屋の香蘭が好きさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0330A",
+   "kind": "line",
+   "jp": "ウソ\n香蘭のこと、どうでもいい\n思てる{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03329",
+   "kind": "line",
+   "jp": "そんなことないよ\n香蘭はオレにとって大事な人だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0334D",
+   "kind": "line",
+   "jp": "もういい\n九峪様、最後までウソつく！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0336D",
+   "kind": "line",
+   "jp": "ウソじゃないってば！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0337F",
+   "kind": "line",
+   "jp": "ほんと？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0338C",
+   "kind": "line",
+   "jp": "ほんとだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03398",
+   "kind": "line",
+   "jp": "九峪様、香蘭のトモダチ！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@033B2",
+   "kind": "line",
+   "jp": "トモダチか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@033C9",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@033D7",
+   "kind": "line",
+   "jp": "九峪様、今日は大事な話がある{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@033F6",
+   "kind": "line",
+   "jp": "大事な話？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03405",
+   "kind": "line",
+   "jp": "今日こそはホントの気持ちを\nうちあける{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03425",
+   "kind": "line",
+   "jp": "ホントの気持ち？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03436",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03443",
+   "kind": "line",
+   "jp": "砥部のことが好き{wait}",
+   "en": "",
+   "spk": "10:00EF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0345B",
+   "kind": "line",
+   "jp": "とべ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03466",
+   "kind": "line",
+   "jp": "砥部ぇ!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03475",
+   "kind": "line",
+   "jp": "いや、わし、照れる……{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03488",
+   "kind": "line",
+   "jp": "これから砥部と仲良くするね\nでも九峪様ともトモダチ{wait}",
+   "en": "",
+   "spk": "10:00EF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@034B1",
+   "kind": "line",
+   "jp": "トモダチ……友達ね……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@034CE",
+   "kind": "line",
+   "jp": "香蘭、この間はよく頑張ったな\n暗いところ\n怖くなくなったかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03501",
+   "kind": "line",
+   "jp": "暗いところ、まだこわい\nでも九峪様、香蘭と一緒に\nいてくれることわかた{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03535",
+   "kind": "line",
+   "jp": "そうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03545",
+   "kind": "line",
+   "jp": "ありがと、九峪様\n香蘭も頑張ることにした\nやれるだけのこと、やることにした{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0357A",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03589",
+   "kind": "line",
+   "jp": "だからたとえ女王になれなくても\n母上の期待を裏切っても……\n豪快はない！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@035BF",
+   "kind": "line",
+   "jp": "……後悔だって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@035D5",
+   "kind": "line",
+   "jp": "香蘭、まだ子供\nでも少しずつ大人になる{wait}",
+   "en": "",
+   "spk": "10:00FE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@035F8",
+   "kind": "line",
+   "jp": "大人になって、一人の女として……\n九峪様の力になりたい\n一緒に戦っていきたい！{wait}",
+   "en": "",
+   "spk": "10:00FE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03633",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03642",
+   "kind": "line",
+   "jp": "香蘭、九峪様のこと好き\nこの気持ち\nなにがあっても変わらない{wait}",
+   "en": "",
+   "spk": "10:00FE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03672",
+   "kind": "line",
+   "jp": "……ありがとう\n香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@036AF",
+   "kind": "line",
+   "jp": "やあ香蘭、遊びに来たよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@036CC",
+   "kind": "line",
+   "jp": "九峪様、ちょどいい\n外は雨、香蘭、ヒマをもてなしてた{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@036F6",
+   "kind": "line",
+   "jp": "じゃ、散歩に行こうか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03712",
+   "kind": "line",
+   "jp": "雨なのに行くのか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03726",
+   "kind": "line",
+   "jp": "雨だから見られるものもある\n雨の中の散歩もいいもんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03753",
+   "kind": "line",
+   "jp": "わかた\n雨の散歩行くのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0376E",
+   "kind": "line",
+   "jp": "……な、雨の中歩くのも\nけっこう楽しいもんだったろう？\n途中で雨もあがったし……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@037AA",
+   "kind": "line",
+   "jp": "うん、そうね、九峪様\nあっ！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@037C4",
+   "kind": "line",
+   "jp": "ん？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@037D3",
+   "kind": "line",
+   "jp": "ほら、あれ！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@037E6",
+   "kind": "line",
+   "jp": "きれいな虹ね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@037F0",
+   "kind": "choice",
+   "jp": "そうだね、きれいだね\nあの虹に向かって走ろう\nこれがオレ様の実力だ！",
+   "en": "",
+   "wide": "0-9,11-12,14,16-18,20-21,23-27,29,32-33"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03850",
+   "kind": "line",
+   "jp": "九峪様、一緒だと、なおきれいね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0386D",
+   "kind": "line",
+   "jp": "香蘭……\n香蘭も……きれいだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0388D",
+   "kind": "line",
+   "jp": "九峪様、なにいてる\n香蘭、虹じゃない{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@038AF",
+   "kind": "line",
+   "jp": "ははは、そうだな……\nとにかく、今日は楽しかったね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@038D8",
+   "kind": "line",
+   "jp": "うん、たのしかた\n九峪様、また、さそてほしい{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@038FA",
+   "kind": "line",
+   "jp": "ああ、そうするよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03929",
+   "kind": "line",
+   "jp": "うん、わかた\n九峪様、用意はいいか{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03948",
+   "kind": "line",
+   "jp": "お、おい\n待て待て、冗談だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03967",
+   "kind": "line",
+   "jp": "よい、ドーン！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0398B",
+   "kind": "line",
+   "jp": "おーい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0399B",
+   "kind": "line",
+   "jp": "九峪様、おそいおそーい{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@039B0",
+   "kind": "line",
+   "jp": "はぁ、はぁ\n冗談の通じない相手だったよな\nでも、楽しそうだからいいか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A02",
+   "kind": "line",
+   "jp": "ん？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A0D",
+   "kind": "line",
+   "jp": "つまり、神の遣いの\n超常パワーによって\nオレが虹を作り出したのだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A3A",
+   "kind": "line",
+   "jp": "なっ、はっ、はっ、はっ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A52",
+   "kind": "line",
+   "jp": "そか、さすが九峪様、すごい\nじゃ、もう一回\n雨、降らせて欲しい！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A84",
+   "kind": "line",
+   "jp": "あ、雨か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03A98",
+   "kind": "line",
+   "jp": "さ、早く、九峪様\n香蘭、雨の散歩好きになた\n雨、降らせて欲しい！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03ACE",
+   "kind": "line",
+   "jp": "……に、虹しか作れないんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03AEA",
+   "kind": "line",
+   "jp": "えっ？\n……九峪様の実力……\n不便ね{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B0C",
+   "kind": "line",
+   "jp": "ご、ごめんよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B22",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B36",
+   "kind": "line",
+   "jp": "九峪様！\nいいところに来た{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B50",
+   "kind": "line",
+   "jp": "どうしたんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B64",
+   "kind": "line",
+   "jp": "猿が暴れてみんな困ってる！\n助けて欲しい{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B86",
+   "kind": "line",
+   "jp": "さるって、猿か？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03B9C",
+   "kind": "line",
+   "jp": "他に、猿がいるのか？{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03BB1",
+   "kind": "line",
+   "jp": "そういう意味じゃないんだが……\nと、とにかく猿を捕まえよう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03BD8",
+   "kind": "line",
+   "jp": "……よし、決めたぞ、こうしよう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03BEC",
+   "kind": "choice",
+   "jp": "ワナを仕掛けるんだ\n猿には犬だ、犬をけしかけよう\nオレ様直々に引導を渡してやる",
+   "en": "",
+   "wide": "0-2,5-8,11-12,14-15,17-23,25-26,30,33,35-38"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03C56",
+   "kind": "line",
+   "jp": "とうに仕掛けた\nなんの役にも立たなかったね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03C78",
+   "kind": "line",
+   "jp": "どんなワナを仕掛けたんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03C94",
+   "kind": "line",
+   "jp": "みんなで棒持って\n猿を待ってたね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03CB2",
+   "kind": "line",
+   "jp": "それはワナって言わないんじゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03CD1",
+   "kind": "line",
+   "jp": "九峪様、香蘭のやり方文句ある！\nもいい、他の人頼む{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03D0F",
+   "kind": "line",
+   "jp": "お、おい……\n行っちまった……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03D46",
+   "kind": "line",
+   "jp": "あいや！　さすが九峪様ね！\n猿が近寄らなくなったよ！{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03D6F",
+   "kind": "line",
+   "jp": "えっへん！\n犬猿の仲って言うだろう\n簡単なものさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03D9A",
+   "kind": "line",
+   "jp": "よくわからないけど\n香蘭、九峪様見直したね{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03DBE",
+   "kind": "line",
+   "jp": "はは、ありがとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03DED",
+   "kind": "line",
+   "jp": "九峪様、立派\n猿、強い\nがんばるのこと{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03E1D",
+   "kind": "line",
+   "jp": "九峪様、どうだったか？\nあいや、その傷どうしたか？\n猿にやられたか？{wait}",
+   "en": "",
+   "spk": "10:00EC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03E4D",
+   "kind": "line",
+   "jp": "……そうだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03E60",
+   "kind": "line",
+   "jp": "九峪様、弱いか？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03E75",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03E93",
+   "kind": "line",
+   "jp": "さてと、香蘭のところに行くかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03EB6",
+   "kind": "line",
+   "jp": "く、九峪様！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03EC8",
+   "kind": "line",
+   "jp": "どうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03EDA",
+   "kind": "line",
+   "jp": "は、早く……お逃げ下さい！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03EF3",
+   "kind": "line",
+   "jp": "なんだ、どうした!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F0A",
+   "kind": "line",
+   "jp": "香蘭様が……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F1C",
+   "kind": "line",
+   "jp": "香蘭がどうかしたのか!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F37",
+   "kind": "line",
+   "jp": "お、お灸を……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F48",
+   "kind": "line",
+   "jp": "お灸？　おい、しっかりしろ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F64",
+   "kind": "line",
+   "jp": "あいや、九峪様！\nちょうどよかったね、お灸する\n元気モリモリね{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03F8C",
+   "kind": "choice",
+   "jp": "健康には、いいそうだけど……\nオレにもやってくれ\nやめろ、文化の違いがあるんだ",
+   "en": "",
+   "wide": "2-13,15-23,25-28,31,33-38"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@03FF6",
+   "kind": "line",
+   "jp": "その通りね！\nはい、脱ぐね！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04010",
+   "kind": "line",
+   "jp": "ま、待て香蘭！\nオレはいいから\n他の女王候補にやってやれ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04041",
+   "kind": "line",
+   "jp": "九峪様いらない？\nどうして他のみんなにやる？{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04064",
+   "kind": "line",
+   "jp": "女王になるには健康が一番！\nみんなが香蘭みたいに\n元気でいられるように、だ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@040A0",
+   "kind": "line",
+   "jp": "九峪様、やさしね\n他の女王候補思いやる\nでも九峪様一番ね！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@040D3",
+   "kind": "line",
+   "jp": "な、なんでだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@040E6",
+   "kind": "line",
+   "jp": "九峪様、耶麻台国の総大将\n健康でいて欲し\nさあ、覚悟するのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0411D",
+   "kind": "line",
+   "jp": "うわー\n誰か助けて……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04144",
+   "kind": "line",
+   "jp": "九峪様、ちょと目がヤバいね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0415F",
+   "kind": "line",
+   "jp": "やってくれよぉ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04175",
+   "kind": "line",
+   "jp": "九峪様ヘン！\nヘンだから、香蘭、お灸する！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@041A2",
+   "kind": "line",
+   "jp": "来た来た来たぁっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@041BC",
+   "kind": "line",
+   "jp": "九峪様喜んでるか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@041D2",
+   "kind": "line",
+   "jp": "最高だっ！\nあ、ありがとうっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0420A",
+   "kind": "line",
+   "jp": "どゆこと？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04218",
+   "kind": "line",
+   "jp": "お灸をありがたく思う文化もあれば\nいやがる文化もある\n人によって違うってことさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0424C",
+   "kind": "line",
+   "jp": "香蘭がおもしろいからって\n人がいやがってること\nやっちゃダメだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0427D",
+   "kind": "line",
+   "jp": "でも、おもしろい！\nいやでも、やるね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04298",
+   "kind": "line",
+   "jp": "そんなこと言ってると\n紅玉さんに言いつけてやる！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@042C1",
+   "kind": "line",
+   "jp": "そっ、それだけは勘弁してほし！\n香蘭、二千年の歴史と伝統の\n大技だけは、もう味わいたくないね{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04306",
+   "kind": "line",
+   "jp": "二千年の歴史と伝統の大技？\nどんなんだよ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04331",
+   "kind": "line",
+   "jp": "名前を思い出すだけで恐ろしね{wait}",
+   "en": "",
+   "spk": "10:00EC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0434D",
+   "kind": "line",
+   "jp": "そんなにすごいのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04364",
+   "kind": "line",
+   "jp": "想像できないくらいスゴイね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04382",
+   "kind": "line",
+   "jp": "まあまあ\n香蘭、こんなところに\nいたのですか？{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@043A8",
+   "kind": "line",
+   "jp": "……は、母上っ！{wait}",
+   "en": "",
+   "spk": "10:00EC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@043BF",
+   "kind": "line",
+   "jp": "香蘭、もうわかってますね？{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@043DB",
+   "kind": "line",
+   "jp": "いやぁっ！\n助けて、九峪様！{wait}",
+   "en": "",
+   "spk": "10:00F6"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@043F7",
+   "kind": "line",
+   "jp": "がんばれよぉ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0441D",
+   "kind": "line",
+   "jp": "やあ、香蘭\nどう？\n最近疲れてるんじゃない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04446",
+   "kind": "line",
+   "jp": "そうね、ちょと疲れてる\n香蘭、九峪様に整体頼みたいね{wait}",
+   "en": "",
+   "spk": "10:00FD"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04472",
+   "kind": "line",
+   "jp": "整体か、やったことないけど……\n身体を揉みほぐすんだよね\nいいよ、やってみよう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@044A2",
+   "kind": "choice",
+   "jp": "腰を揉む\n気を揉む\n胸を揉む",
+   "en": "",
+   "wide": "1,3,6,8,11,13"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@044DA",
+   "kind": "line",
+   "jp": "く、九峪様……\nそこそこ、そこいいね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@044F9",
+   "kind": "line",
+   "jp": "ここか、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0450E",
+   "kind": "line",
+   "jp": "もうちょっと下……\nそこ！　そこも気持ちいいね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04536",
+   "kind": "line",
+   "jp": "九峪様、上手ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04569",
+   "kind": "line",
+   "jp": "九峪様、なにしてる？{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0457F",
+   "kind": "line",
+   "jp": "えぇと、気を揉んでる……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0459B",
+   "kind": "line",
+   "jp": "香蘭、気持ちよくない！\n九峪様、ちゃんとやる！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@045C2",
+   "kind": "line",
+   "jp": "すいません……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@045F0",
+   "kind": "line",
+   "jp": "きゃーっ！　なにするか!!{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04606",
+   "kind": "line",
+   "jp": "ま、待て、香蘭！\n誤解だ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04625",
+   "kind": "line",
+   "jp": "ほんとに誤解と言い切れるか？{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04640",
+   "kind": "line",
+   "jp": "頭ではちゃんとしようと思うのに\nこの手が勝手に………{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0466C",
+   "kind": "line",
+   "jp": "九峪様とてつもなくいやらしいね！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@046A7",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@046BB",
+   "kind": "line",
+   "jp": "あ、九峪様、おなか減てない？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@046D6",
+   "kind": "line",
+   "jp": "おなか……\nそう言われると\nハラが減ったような気も……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04701",
+   "kind": "line",
+   "jp": "香蘭、キョド料理作る\n九峪様、食べる！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04728",
+   "kind": "line",
+   "jp": "キョド？\nああ、郷土料理ね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04747",
+   "kind": "line",
+   "jp": "香蘭、激辛の中華麺を作たね\nさ、食べるがいい{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0476A",
+   "kind": "choice",
+   "jp": "ラーメンは激辛が一番だね\n……まっかっかのラーメンだな\nオレより他の女王に食わせてやろう",
+   "en": "",
+   "wide": "0-4,7,10-11,13-26,28-31,33-34,36,38-43"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@047DE",
+   "kind": "line",
+   "jp": "そうねそうね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@047ED",
+   "kind": "line",
+   "jp": "いっただきまーす！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04803",
+   "kind": "line",
+   "jp": "二千年の歴史ね！\nおいし？{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0481E",
+   "kind": "line",
+   "jp": "……う{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0482E",
+   "kind": "line",
+   "jp": "あいや！　どうしたか九峪様\n顔色、急に悪くなったね{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04857",
+   "kind": "line",
+   "jp": "だ、大丈夫だよ\nこれくらい………たぶん\nうーん……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0488E",
+   "kind": "line",
+   "jp": "九峪様！\n食べてる途中で寝るの\n行儀よくないのこと！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@048D9",
+   "kind": "line",
+   "jp": "おお、ほめられるほどじゃないね{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@048F2",
+   "kind": "line",
+   "jp": "ほめたんじゃないって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0490B",
+   "kind": "line",
+   "jp": "ほめてない？\nじゃ、食べないか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04927",
+   "kind": "line",
+   "jp": "まず、香蘭が食べてみろよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04945",
+   "kind": "line",
+   "jp": "香蘭、おなかいぱいね！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0495B",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04984",
+   "kind": "line",
+   "jp": "それは無理ね\nみんな寝てるね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0499E",
+   "kind": "line",
+   "jp": "寝てる？\nまさか……これ食って\n病気になったんじゃないよな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@049CA",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@049D5",
+   "kind": "line",
+   "jp": "もう食わせたんだな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@049ED",
+   "kind": "line",
+   "jp": "……うん{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@049FA",
+   "kind": "line",
+   "jp": "……ああ\n助けてくれ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04A17",
+   "kind": "line",
+   "jp": "やあ、香蘭はどこだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04A31",
+   "kind": "line",
+   "jp": "九峪様、その前にお話を……\n実は私たち、みんな困っております\n香蘭様のお言葉がわかりません！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04A75",
+   "kind": "line",
+   "jp": "……オレもわからねえもんな……\nしょうがない\n少し考えてみるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04AA3",
+   "kind": "line",
+   "jp": "はい、ありがとうございます\nご指示くださいませ{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04AC0",
+   "kind": "choice",
+   "jp": "オレが、香蘭に倭の言葉を教えるよ\n全員、香蘭の言葉を勉強しろ！\nそんなもん、気合いで乗り越えろ",
+   "en": "",
+   "wide": "0-3,6,8,11,13-15,19,22,25,28-30,32-37,40-41,43,45-46"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04B3A",
+   "kind": "line",
+   "jp": "九峪様\n倭の国の言葉教えるか？\nこれで香蘭、ましになるか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04B6A",
+   "kind": "line",
+   "jp": "もちろん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04B7B",
+   "kind": "line",
+   "jp": "じゃ、倭の言葉、教えて！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04B95",
+   "kind": "line",
+   "jp": "よ～し\n少しずつ、覚えていってくれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04BB7",
+   "kind": "line",
+   "jp": "ありがと、九峪様{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04BE9",
+   "kind": "line",
+   "jp": "九峪様\n香蘭の仕事増やしては困るよ！\nでもみなの言葉、ましになた{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04C21",
+   "kind": "line",
+   "jp": "九峪様\n香蘭様の国の言葉\nやぱりよくわからないね！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04C4C",
+   "kind": "line",
+   "jp": "ん？\nなんだって？\nもう一回言ってくれ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04C6F",
+   "kind": "line",
+   "jp": "……九峪様\nこの言葉、どこわからないね？{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04C91",
+   "kind": "line",
+   "jp": "香蘭の言葉が移っただけかいっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04CBF",
+   "kind": "line",
+   "jp": "気合と言葉は違います！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04CD8",
+   "kind": "line",
+   "jp": "そう言ってもなあ\nものごとには限度が………{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04CFD",
+   "kind": "line",
+   "jp": "それは、あきらめろ、と？{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D12",
+   "kind": "line",
+   "jp": "しょうがないだろうな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D2B",
+   "kind": "line",
+   "jp": "……はい{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D3C",
+   "kind": "line",
+   "jp": "九峪様\nなにしてる？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D52",
+   "kind": "line",
+   "jp": "あ、香蘭\nい、いや、別に……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D70",
+   "kind": "line",
+   "jp": "では失礼します{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04D86",
+   "kind": "line",
+   "jp": "九峪様\nあの兵士、なにかこまてたね\nうまくやてくれないとダメね{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04DB3",
+   "kind": "line",
+   "jp": "あ、ああ\nそうだね……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04DCB",
+   "kind": "line",
+   "jp": "九峪様\nしかり、がんばるのこと{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04DE6",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E01",
+   "kind": "line",
+   "jp": "やあ、香蘭は……\nどうかした？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E1F",
+   "kind": "line",
+   "jp": "香蘭様は風邪をひかれて\nお休みになっております{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E43",
+   "kind": "line",
+   "jp": "そうか\nようすを見にいくよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E5C",
+   "kind": "line",
+   "jp": "やあ、香蘭\n大丈夫かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E7D",
+   "kind": "line",
+   "jp": "あ、九峪様\n香蘭、風邪ひいちゃた……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04E99",
+   "kind": "choice",
+   "jp": "よし、氷まくらを作ってあげるよ\nよし、お粥を作ってあげるよ\nよし、薬を作ってあげるよ",
+   "en": "",
+   "wide": "0-2,4-7,9-14,16-19,21,23-28,30-32,34,36-41"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F09",
+   "kind": "line",
+   "jp": "九峪様、氷まくらってなにか？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F22",
+   "kind": "line",
+   "jp": "氷を入れて冷たくしたまくらだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F41",
+   "kind": "line",
+   "jp": "そうか、でも氷どうする？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F55",
+   "kind": "line",
+   "jp": "え？\nそうか、冷蔵庫もないもんな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F77",
+   "kind": "line",
+   "jp": "九峪様\n役に立たないね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04F8E",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04FB7",
+   "kind": "line",
+   "jp": "おかゆ、たべたい\nでも九峪様、料理できるか？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@04FDA",
+   "kind": "line",
+   "jp": "大丈夫、大丈夫\n難しいのは無理だけど\nおかゆくらいなら………{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0500E",
+   "kind": "line",
+   "jp": "じゃ、香蘭\nおとなしくしてる……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05028",
+   "kind": "line",
+   "jp": "香蘭、できたぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05040",
+   "kind": "line",
+   "jp": "九峪様、このおかゆおいしい！\n香蘭、少し元気出てきた！\nありがと、ありがと{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05075",
+   "kind": "line",
+   "jp": "どういたしまして\n早く元気になるといいね、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@050B8",
+   "kind": "line",
+   "jp": "九峪様の作る薬、心配ね\n香蘭、飲みたくないよ！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@050E0",
+   "kind": "line",
+   "jp": "じゃ、どうするんだよ？\nそのままじゃ、治んないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05109",
+   "kind": "line",
+   "jp": "香蘭様、失礼いたします\n忌瀬様から、お薬が届きました{wait}",
+   "en": "",
+   "spk": "47:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05134",
+   "kind": "line",
+   "jp": "そっか、忌瀬がいたんだよな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05152",
+   "kind": "line",
+   "jp": "忌瀬の作る薬なら、安心\n香蘭飲む{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05172",
+   "kind": "line",
+   "jp": "ちぇっ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05183",
+   "kind": "line",
+   "jp": "……それから、九峪様\n忌瀬様からこの手紙も預かりました\n九峪様にお渡しするようにと……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@051C3",
+   "kind": "line",
+   "jp": "ああ、なになに……\nこれは……請求書……\nがーん……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@051F2",
+   "kind": "line",
+   "jp": "よう、香蘭\nどこか遊びにいこうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05213",
+   "kind": "line",
+   "jp": "じゃあ、森に行きたい！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0522A",
+   "kind": "line",
+   "jp": "なにしに？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0523C",
+   "kind": "line",
+   "jp": "どうしても行きたいね\nそういう気分ね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0525A",
+   "kind": "line",
+   "jp": "わかったよ、森に行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05279",
+   "kind": "line",
+   "jp": "九峪様、道に迷ったみたいね\nどうするか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05295",
+   "kind": "choice",
+   "jp": "じっとして助けを待つんだ\n香蘭が森に行こうなんていうから…\nたしか切り株で方角がわかるはず…",
+   "en": "",
+   "wide": "1-4,6-7,9-11,15,17,19-28,30-32,34,36,39-45"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0530D",
+   "kind": "line",
+   "jp": "それがいいか？\nなんか頼りないね{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05327",
+   "kind": "line",
+   "jp": "こういうとき無闇に動き回るのが\n一番危険なんだ\n落ち着いて助けを待とう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05363",
+   "kind": "line",
+   "jp": "じっとしてるの、退屈！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0537A",
+   "kind": "line",
+   "jp": "香蘭……\nわかってくれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0539E",
+   "kind": "line",
+   "jp": "……ここにおられましたか\n九峪様、香蘭様\nご無事でなによりです{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@053D2",
+   "kind": "line",
+   "jp": "……九峪様\nさっきはワガママ言ってわるかた\n香蘭、九峪様のこと、見直した{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0540A",
+   "kind": "line",
+   "jp": "……ありがとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05438",
+   "kind": "line",
+   "jp": "九峪様、なんで、香蘭責めるか!?{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05457",
+   "kind": "line",
+   "jp": "どうしても行きたいって\n言ったのは香蘭だろ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0547E",
+   "kind": "line",
+   "jp": "でも、九峪様も行くって言った！\n香蘭だけ責めるの卑怯！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@054AC",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@054C4",
+   "kind": "line",
+   "jp": "……ここにおられましたか\n九峪様、香蘭様\nご無事でなによりです{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@054F4",
+   "kind": "line",
+   "jp": "……助かった\nさあ、香蘭行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05514",
+   "kind": "line",
+   "jp": "……九峪様、冷たかたね{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0552C",
+   "kind": "line",
+   "jp": "……ごめん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05558",
+   "kind": "line",
+   "jp": "切り株？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05567",
+   "kind": "line",
+   "jp": "切り株を見ると\n年輪の形で方角がわかるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05591",
+   "kind": "line",
+   "jp": "九峪様、すごい\n香蘭、尊敬する！{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@055B1",
+   "kind": "line",
+   "jp": "ふっふっふっ\nさてさて……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@055C7",
+   "kind": "line",
+   "jp": "あれ？　あれれ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@055DC",
+   "kind": "line",
+   "jp": "九峪様、どした\n切り株、あるよ{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@055F9",
+   "kind": "line",
+   "jp": "うーん\nどっちが北なのか……\n見てもわからない……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05620",
+   "kind": "line",
+   "jp": "九峪様……\n一瞬でも尊敬した私\nバカだったね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05654",
+   "kind": "line",
+   "jp": "……ここにおられましたか\n九峪様、香蘭様\nご無事でなによりです{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05684",
+   "kind": "line",
+   "jp": "……助かった\nさあ、香蘭行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@056A4",
+   "kind": "line",
+   "jp": "……九峪様、マヌケだたね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@056BC",
+   "kind": "line",
+   "jp": "……いやぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@056DF",
+   "kind": "line",
+   "jp": "やあ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@056F3",
+   "kind": "line",
+   "jp": "九峪様！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05703",
+   "kind": "line",
+   "jp": "どうした？\nいつもより真剣な顔して{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05724",
+   "kind": "line",
+   "jp": "九峪様は異世界から来たね？{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05741",
+   "kind": "line",
+   "jp": "そ、そうだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05754",
+   "kind": "line",
+   "jp": "なぜ倭の国の言葉、うまい？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05769",
+   "kind": "choice",
+   "jp": "そりゃ、日本人だからさ\nそりゃ、神の遣いだからね\nそういう香蘭の方がうまいよ",
+   "en": "",
+   "wide": "0-3,7-10,12-15,17,19-23,25-28,31,33-37"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@057D1",
+   "kind": "line",
+   "jp": "日本ってなにか？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@057E4",
+   "kind": "line",
+   "jp": "えっと……\n日本っていうのは\n異世界にある国のことだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05812",
+   "kind": "line",
+   "jp": "それと、倭の国の言葉うまいのと\nどう関係ある？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05838",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05847",
+   "kind": "line",
+   "jp": "香蘭、大陸から来た\n九峪様、異世界から来た\n条件同じ、なのに香蘭倭の言葉へた{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0588F",
+   "kind": "line",
+   "jp": "香蘭、悲しい……{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@058A3",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@058D0",
+   "kind": "line",
+   "jp": "なるほど\n神の遣いだからうまいのか{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@058EC",
+   "kind": "line",
+   "jp": "まあ、そういうことになるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05906",
+   "kind": "line",
+   "jp": "そうか、九峪様、さすが\n香蘭にも、倭の言葉\nもっと教えて欲しい{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05938",
+   "kind": "line",
+   "jp": "ああ、いいよ\n任せてくれ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0596C",
+   "kind": "line",
+   "jp": "そなわけ、ない\n九峪様、ウソつきね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0598A",
+   "kind": "line",
+   "jp": "いや、香蘭の言葉も\nまあまあだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@059AB",
+   "kind": "line",
+   "jp": "やぱりそう\nさきは香蘭の方がうまい、言った\n九峪様、大ウソつきね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@059DD",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@059FC",
+   "kind": "line",
+   "jp": "やあ、香蘭？\nん？\nいつもより元気がないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05A23",
+   "kind": "line",
+   "jp": "……九峪様\n香蘭悩んでる{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05A3E",
+   "kind": "line",
+   "jp": "悩んでる？\nなにを？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05A56",
+   "kind": "line",
+   "jp": "香蘭、倭の国に来てから\n少し、太た気がする\nどうしたらいいか？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05A80",
+   "kind": "choice",
+   "jp": "無理して痩せることないぞ\n太った香蘭を見てみたいな……\n食べるのを我慢するしかないね",
+   "en": "",
+   "wide": "2-3,5-10,14-15,18-26,30-32,35-41"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05AF0",
+   "kind": "line",
+   "jp": "やぱり九峪様もそう思うか？{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05B0A",
+   "kind": "line",
+   "jp": "誰かに同じこと言われたのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05B29",
+   "kind": "line",
+   "jp": "母上が言った\n無理に痩せることない{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05B49",
+   "kind": "line",
+   "jp": "オレもそう思うよ\n健康のためにも無理はしちゃだめだ\n今のままの香蘭が一番だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05B86",
+   "kind": "line",
+   "jp": "九峪様、香蘭心配してくれる\nうれしね！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05BC7",
+   "kind": "line",
+   "jp": "……それて、今の香蘭は\nふとてないとのこと？{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05BE9",
+   "kind": "line",
+   "jp": "そうだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05BFA",
+   "kind": "line",
+   "jp": "九峪様！\n香蘭、ふとてない！\nふとてないね！　よかた！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05C23",
+   "kind": "line",
+   "jp": "ははは\n今のままの香蘭が一番だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05C45",
+   "kind": "line",
+   "jp": "九峪様\nありがとね！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05C79",
+   "kind": "line",
+   "jp": "やぱり九峪様もそう思うか？{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05C93",
+   "kind": "line",
+   "jp": "誰かに同じこと言われたの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05CB1",
+   "kind": "line",
+   "jp": "うん、ふとてる嵩虎に聞いた\n嵩虎がんばて、食べるの我慢してる\nでも香蘭は食べたいね{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05CF0",
+   "kind": "line",
+   "jp": "難しいよねぇ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D05",
+   "kind": "line",
+   "jp": "九峪様、人ごと\n香蘭、くやし{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D26",
+   "kind": "line",
+   "jp": "きえぇー{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D34",
+   "kind": "line",
+   "jp": "わあー\nやめてくれー{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D5B",
+   "kind": "line",
+   "jp": "やあ、香蘭\nちょっと訓練のことで\n話があるんだけど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D86",
+   "kind": "line",
+   "jp": "あい、どんなことね{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05D98",
+   "kind": "line",
+   "jp": "うん\n最近、香蘭の軍団の訓練が……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05DBE",
+   "kind": "line",
+   "jp": "あ、砥部だ！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05DCF",
+   "kind": "line",
+   "jp": "香蘭、まだ話の途中だぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05DED",
+   "kind": "line",
+   "jp": "香蘭、砥部とも話がしたい\n香蘭、砥部好き{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05E0E",
+   "kind": "choice",
+   "jp": "大陸の人同士、仲よしだね\nオレと話してるのになんだよ……\nそんなんじゃ女王になれないぞ",
+   "en": "",
+   "wide": "2,6,8-11,13-15,17-27,29-32,34-35,37-41"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05E80",
+   "kind": "line",
+   "jp": "そう、香蘭と砥部、仲よし！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05E9F",
+   "kind": "line",
+   "jp": "香蘭まだまだ子供\nわし、ときどき大陸のこと話す\n香蘭、疲れとれる{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05ED2",
+   "kind": "line",
+   "jp": "ああ、ありがとう、砥部\n香蘭、砥部とゆっくり話してきな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05F01",
+   "kind": "line",
+   "jp": "九峪様、ありがと！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05F41",
+   "kind": "line",
+   "jp": "じゃ、三人で話するといい\n砥部呼んでくる{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05F65",
+   "kind": "line",
+   "jp": "違うんだ\nオレは今、香蘭に会いに来ている\n香蘭と話がしたくてここに来ている{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05FA1",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05FB0",
+   "kind": "line",
+   "jp": "オレはせっかくの香蘭との時間を\n大切にしたいんだ\nわかるかい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@05FE1",
+   "kind": "line",
+   "jp": "うん、香蘭わかた\n九峪様の気持ち\nとてもありがとう{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0600E",
+   "kind": "line",
+   "jp": "今日は香蘭、九峪様と話す{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0602B",
+   "kind": "line",
+   "jp": "……ありがとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06066",
+   "kind": "line",
+   "jp": "どして？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06073",
+   "kind": "line",
+   "jp": "人の話をちゃんと聞かないと\n誰もついてこなくなっちゃうんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@060A1",
+   "kind": "line",
+   "jp": "九峪様の言うとおり\n人の話を聞かない、ダメ{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@060CA",
+   "kind": "line",
+   "jp": "砥部……\n……香蘭、わかた\n人の話、聞く{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@060EE",
+   "kind": "line",
+   "jp": "……そんなに\nしゅんとならなくても……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06111",
+   "kind": "line",
+   "jp": "やあ、香蘭\nそんなに落ち込んでどうした{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06135",
+   "kind": "line",
+   "jp": "九峪様……\n今日、昔の知り合いと話した{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0615A",
+   "kind": "line",
+   "jp": "うん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06169",
+   "kind": "line",
+   "jp": "母上の道場にいた男……\n耶麻台国軍の兵士になた{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06195",
+   "kind": "line",
+   "jp": "そうか……で、どうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@061AE",
+   "kind": "line",
+   "jp": "大陸の道場\n香蘭と母上抜けて、弱くなた\n香蘭と母上に、もどて欲しい言てる{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@061EB",
+   "kind": "line",
+   "jp": "そうか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@061F3",
+   "kind": "choice",
+   "jp": "今はここが道場だぜ！\n行ってきたらどうだ？\nオレも海外行きたいな！",
+   "en": "",
+   "wide": "1-4,7,9,12-20,22-24,28-32"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06251",
+   "kind": "line",
+   "jp": "そうね\n耶麻台国軍、道場のよう\n九峪様の言うとおりね{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0627F",
+   "kind": "line",
+   "jp": "わかってくれたか、香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0629B",
+   "kind": "line",
+   "jp": "うん、わかた！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@062AB",
+   "kind": "line",
+   "jp": "わかったら\nあの夕日に向かって\n走るんだ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@062D1",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@062FB",
+   "kind": "line",
+   "jp": "行きたいけど、今はだめね{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06312",
+   "kind": "line",
+   "jp": "どうしてそう思うんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0632B",
+   "kind": "line",
+   "jp": "香蘭、女王候補、兵士もいる！\nたくさんの人の信頼、いぱい\n香蘭、裏切れない！{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06368",
+   "kind": "line",
+   "jp": "香蘭……\nその通りだ\nありがとうな！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@063A4",
+   "kind": "line",
+   "jp": "九峪様\n香蘭、真剣に悩んでる！\nバカにしないでほしい{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@063CF",
+   "kind": "line",
+   "jp": "……ごめん\n慰めようと思ったんだけど……\n悪かったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06409",
+   "kind": "line",
+   "jp": "さて、香蘭と海にでもいこう\n今日は思いっきり楽しむぞぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0643A",
+   "kind": "line",
+   "jp": "九峪様\nなに、ブツブツ言てるのこと{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06458",
+   "kind": "line",
+   "jp": "な、なにって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0646B",
+   "kind": "line",
+   "jp": "九峪様、変人ね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06480",
+   "kind": "line",
+   "jp": "いいか、香蘭……\nこれは、お約束というやつだ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@064A9",
+   "kind": "line",
+   "jp": "そうあるか～\n倭国のしきたり、むずかしね{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@064C9",
+   "kind": "line",
+   "jp": "コホン\nまぁ、それはさておき{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@064DD",
+   "kind": "line",
+   "jp": "ああ香蘭、ちょうどよかった\nもしよければ一緒に\n海へ行かないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0650F",
+   "kind": "line",
+   "jp": "やぱり九峪様、変人\nついていけないね……{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06531",
+   "kind": "line",
+   "jp": "だから、お約束だって\n話がすすまないじゃないか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0655B",
+   "kind": "line",
+   "jp": "海？\n海、行くね！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06570",
+   "kind": "line",
+   "jp": "それで、よろしい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0658E",
+   "kind": "line",
+   "jp": "そういえば\nこのあいだも香蘭と海に来たよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@065B4",
+   "kind": "line",
+   "jp": "来てないね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@065C3",
+   "kind": "line",
+   "jp": "あれ、こなかったっけ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@065DB",
+   "kind": "line",
+   "jp": "それないね\n人違いね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@065F0",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@065FF",
+   "kind": "line",
+   "jp": "九峪様、ひどいですわ\nこの香蘭というものが\nありながら、他の女の方と……{wait}",
+   "en": "",
+   "spk": "10:00FC"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06633",
+   "kind": "line",
+   "jp": "なぜ、そこだけ\nすらすらと話せるんだぁ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06658",
+   "kind": "line",
+   "jp": "九峪様、ひどいね\nここはお約束ね！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0668E",
+   "kind": "line",
+   "jp": "しまったぁ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@066A3",
+   "kind": "line",
+   "jp": "はい～！{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@066C5",
+   "kind": "line",
+   "jp": "香蘭は最近元気ないんだよな\n誘っても大丈夫かな……\nとりあえず、行くだけ行ってみるか{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06708",
+   "kind": "line",
+   "jp": "九峪様、それはお待ち下さい\n香蘭様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06747",
+   "kind": "line",
+   "jp": "やっぱりそうか\nじゃどうすればいいんだ……{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06760",
+   "kind": "choice",
+   "jp": "あきらめて他の女の子を誘うか\n紅玉さんにはげましてもらおう",
+   "en": "",
+   "wide": "0-4,6-8,10,12-13,17-28"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@067B3",
+   "kind": "line",
+   "jp": "しかたない\nしばらくほうっておこう……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@067EB",
+   "kind": "line",
+   "jp": "はい\n紅玉様をお呼びいたします{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06810",
+   "kind": "line",
+   "jp": "九峪様\n香蘭の元気がないそうですね{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06831",
+   "kind": "line",
+   "jp": "ええ、そうなんです\nそこでオレと一緒に\n香蘭を元気づけてもらえればと……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06869",
+   "kind": "line",
+   "jp": "……わかりました\nなんとかしましょう{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0688D",
+   "kind": "line",
+   "jp": "香蘭、私です\n近頃、元気がないと聞きましたよ\nそんなことでどうするのです{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@068C6",
+   "kind": "line",
+   "jp": "母上……\n心配させた、ごめなさい{wait}",
+   "en": "",
+   "spk": "10:00EE"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@068E7",
+   "kind": "line",
+   "jp": "いいえ、そんなことより\n早く元気をお出しなさい{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0690F",
+   "kind": "line",
+   "jp": "うん、もうだいじょぶ\n母上の顔見た、香蘭、もう元気！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@0693F",
+   "kind": "line",
+   "jp": "そうですか\nそれなら\n九峪様にお礼を言いなさい{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06964",
+   "kind": "line",
+   "jp": "……やあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06975",
+   "kind": "line",
+   "jp": "九峪様？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06989",
+   "kind": "line",
+   "jp": "香蘭に元気がないので\n私に励ましてほしいって……{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@069B4",
+   "kind": "line",
+   "jp": "九峪様……{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@069C9",
+   "kind": "line",
+   "jp": "では私は\n自分の部屋に戻りますよ……{wait}",
+   "en": "",
+   "spk": "11:0101"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@069EA",
+   "kind": "line",
+   "jp": "お、オレも行きます\n……香蘭、元気出せよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06A11",
+   "kind": "line",
+   "jp": "うん……{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/FIE_C_05@06A22",
+   "kind": "line",
+   "jp": "九峪様……ありがと{wait}",
+   "en": "",
+   "spk": "10:00EF"
+  }
+ ]
+}

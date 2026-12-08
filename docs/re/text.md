@@ -41,6 +41,26 @@ start at odd addresses (EVENT ＳＴＡＲＴで終了 0x80092FCD, ZMAP を編�
 extraction. So the overlay inserter must rewrite pointer words and lui/addiu pairs (both halves; the low half can sit
 up to 16 instructions after the lui, `strrefs.py` uses the recon.py rules). `work/strrefs.tsv` lists every string.
 
+## Extraction (phase 4, `tools/extract.py`, **verified** by roundtrip + coverage, `tests/test_extract.py`, 2026-12-09)
+
+- EVE: every op of every script parses back to back from 0 to the file end; text sites are 85 (T), 87 (choice
+  list), C0 (3 choices), F5 (printf, OMAKE horse race); every other string argument is plain ASCII (file names).
+  37,827 dialogue + 500 choice + 30 printf entries in 145 unique files. 519 entries mix table bytes with Shift-JIS
+  pairs for the same kana (kept exact by `wide`). Controls in the corpus: 0D, 15, 12 (19x), 09 (5x), and `13 xx`
+  for `C D I S` (DISC) and half-width `｢ ｣ ｯ`.
+- Binaries: 1,796 strings (EXE 438, EVENT 226, ZMAP 521, TACT 186, KAKU 418, GRED 7 unused). Text controls there:
+  0x0D new line, 0x10-0x13 pad-button icons (`{12}はい {13}いいえ`: a filter without 0x13 dropped every yes/no
+  prompt), 0x15 end of box, 0x0A only in debug printf. Name tables live in the EXE: castles 0x800106B8.., units
+  0x80011244.., items 0x80011644.., spells 0x80011AA4.., characters and classes 0x80060124.. (8-byte slots), spell
+  short names 0x80060618..; ZMAP 0x800923A0.. has names with katakana readings (イガ 伊雅).
+- **Packed pools**: EVENT 0x80091FE4 and ZMAP 0x80093B68 are one kanji + NUL per heroine (伊 志 星 藤 香 ...), only
+  the first referenced: index * 3 from the base. The extractor follows every string to the next one after its NUL
+  padding.
+- **Data that decodes as text** (`script/bin/noise.tsv`, never translate): the EVE kana tables (EXE 0x8002D644 and
+  copy 0x8002E61C), a KAKU glyph list at 0x8009136C (18 kanji + pad icons: the KAKU screens' preloaded glyphs; an
+  English font plan must check what reads it), Shift-JIS code tables at EXE 0x80052D74 and 0x800580E0, and code
+  bytes.
+
 ## EVE size limits (**verified** from the loaders, 2026-12-08)
 
 - EVENT.BIN loads `\EVENT%d\%s` into a `malloc(0x10000)` buffer (EVENT.BIN 0x80093640 -> 0x800936F0); ZMAP.BIN loads

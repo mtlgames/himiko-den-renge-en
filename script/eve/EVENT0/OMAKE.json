@@ -1,0 +1,37 @@
+{
+ "file": "EVENT0/OMAKE.EVE",
+ "sha1": "2564b4b9bbe69d2a521dfa6c83dd57383edd49f2",
+ "copies": [
+  "disc1/EVENT0/OMAKE.EVE",
+  "disc2/EVENT0/OMAKE.EVE",
+  "disc2/EVENT1/OMAKE.EVE",
+  "disc3/EVENT0/OMAKE.EVE",
+  "disc3/EVENT2/OMAKE.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT0/OMAKE@00D67",
+   "kind": "line",
+   "jp": "チェック中",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE@00D7D",
+   "kind": "line",
+   "jp": "DISC 情報取得中",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE@00D9F",
+   "kind": "line",
+   "jp": "DISC が違います",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE@00DBD",
+   "kind": "line",
+   "jp": "DISC が入っていません",
+   "en": ""
+  }
+ ]
+}

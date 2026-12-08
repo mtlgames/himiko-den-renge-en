@@ -1,0 +1,1591 @@
+{
+ "file": "EVENT1/CHR_05.EVE",
+ "sha1": "206102988eee0bffa9f2a02259c6247f90373d9d",
+ "copies": [
+  "disc2/EVENT1/CHR_05.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/CHR_05@0047B",
+   "kind": "line",
+   "jp": "あ、九峪様\n来てくれたね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@004C4",
+   "kind": "line",
+   "jp": "こりゃまた\nずいぶんと水が引いてるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@004E8",
+   "kind": "line",
+   "jp": "おかげで大漁ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0050C",
+   "kind": "line",
+   "jp": "しかし、他には誰も\nいないみたいだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0052D",
+   "kind": "line",
+   "jp": "おかしね\n皆、アサリいらないのこと？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00549",
+   "kind": "line",
+   "jp": "まさか、そんなことないだろ\nま、気にしない、気にしない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00589",
+   "kind": "line",
+   "jp": "そいえば、九峪様{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@005A3",
+   "kind": "line",
+   "jp": "どうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@005B5",
+   "kind": "line",
+   "jp": "香蘭、近くの人、言われた\n砂浜、行かない方がいい\nどして？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@005E4",
+   "kind": "line",
+   "jp": "地元の人がかぁ？\nきっと、あんまり\n捕られたくないからじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00617",
+   "kind": "line",
+   "jp": "こういう日\nあぶない、言てた\nなぜ？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0063C",
+   "kind": "line",
+   "jp": "あぶないかぁ……\n地元の人がねぇ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00698",
+   "kind": "line",
+   "jp": "なぁ……香蘭\nなんか沖のほうが\n妙にもりあがってないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@006D2",
+   "kind": "line",
+   "jp": "あいや～\nすごい大き波ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@006F9",
+   "kind": "line",
+   "jp": "って！　馬鹿!!\nありゃ、津波だーっ!!\n逃げるぞ!!{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0073C",
+   "kind": "line",
+   "jp": "心配ないね\n香蘭にまかせるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00761",
+   "kind": "line",
+   "jp": "はぁ～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00775",
+   "kind": "line",
+   "jp": "なにやってるんだ、香蘭！\n早く逃げないと……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0079C",
+   "kind": "line",
+   "jp": "はぁ～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@007D0",
+   "kind": "line",
+   "jp": "あわわ……\nもうダメだぁ～！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00905",
+   "kind": "line",
+   "jp": "はぁ……はぁ……\nやた……ね……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00920",
+   "kind": "line",
+   "jp": "す、すごいぞ、香蘭\n東洋の神秘だぜ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00948",
+   "kind": "line",
+   "jp": "でも、すごく疲れるね\nこの技……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00994",
+   "kind": "line",
+   "jp": "まったく、無茶するなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00AA5",
+   "kind": "line",
+   "jp": "きれいだよなあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00AB9",
+   "kind": "line",
+   "jp": "そうねぇ{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00AD0",
+   "kind": "line",
+   "jp": "話はかわるけど\n香蘭、星座って知ってる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00AF7",
+   "kind": "line",
+   "jp": "もちろん、知てるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00B28",
+   "kind": "line",
+   "jp": "あれが、熊座",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00B35",
+   "kind": "line",
+   "jp": "こちが虎座",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00B4D",
+   "kind": "line",
+   "jp": "それから鮫座{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00B69",
+   "kind": "line",
+   "jp": "ニシキヘビ座もあるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00B86",
+   "kind": "line",
+   "jp": "それって、危険な野生動物\nばかりなような、気がするぞ\nしかも、ニシキヘビ座ってなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00BD0",
+   "kind": "line",
+   "jp": "みな、香蘭の修行の相手ある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00BF5",
+   "kind": "line",
+   "jp": "修行の相手って……\n鮫とかニシキヘビがか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00C26",
+   "kind": "line",
+   "jp": "そうね\nみな手ごわかった{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00C48",
+   "kind": "line",
+   "jp": "紅玉さんって\n自分の娘に\nすごい修行させてるんだなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00C7F",
+   "kind": "line",
+   "jp": "あのさ、香蘭……\nまさか、みんな\n星になったなんて言うんじゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00CBD",
+   "kind": "line",
+   "jp": "星なてない\nみんな、生きてるよ\n香蘭のトモダチね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00CE2",
+   "kind": "line",
+   "jp": "香蘭、みんな、とても好き\nだから、星座にしたね\nそうすれば、いつでも会える{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00D1F",
+   "kind": "line",
+   "jp": "香蘭らしいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00D3D",
+   "kind": "line",
+   "jp": "そう、九峪様\nいつかみんなと修行する！\n楽しいよ{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00D6D",
+   "kind": "line",
+   "jp": "え、遠慮しとくって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00D85",
+   "kind": "line",
+   "jp": "遠慮いらない\n九峪様もみんなと\nクンフーつむよろし{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00DD1",
+   "kind": "line",
+   "jp": "こうやって見てると\n香蘭も、ただの\nかわいい女の子なんだけどなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00E02",
+   "kind": "line",
+   "jp": "どかしたか、九峪様？\n香蘭、顔になにかあるか{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00E27",
+   "kind": "line",
+   "jp": "い、いや\nなんでもない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00E3F",
+   "kind": "line",
+   "jp": "九峪さま\nおかしいね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00E54",
+   "kind": "line",
+   "jp": "きれいだなって、さ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@00E6A",
+   "kind": "line",
+   "jp": "そうあるねぇ\n星、きれいね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01088",
+   "kind": "line",
+   "jp": "あはは、九峪様ーっ\n冷たいね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@010FE",
+   "kind": "line",
+   "jp": "アイヤー\nやてしまたね\n技でてしまた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01144",
+   "kind": "line",
+   "jp": "ははは、こいつぅ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0115F",
+   "kind": "line",
+   "jp": "九峪様、すごいね\n香蘭の技、効いてないのこと{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01191",
+   "kind": "line",
+   "jp": "向こうにいってみようぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@011AB",
+   "kind": "line",
+   "jp": "わ、わかたね\n行くのこと{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@011DD",
+   "kind": "line",
+   "jp": "あっ！\n九峪様\nそこクラゲいぱいいるね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01207",
+   "kind": "line",
+   "jp": "ク、クラゲ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01221",
+   "kind": "line",
+   "jp": "うそある\nひかかったね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0123F",
+   "kind": "line",
+   "jp": "そうか……よかった{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01272",
+   "kind": "line",
+   "jp": "……って\nホントにいるじゃねえか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@012B2",
+   "kind": "line",
+   "jp": "アイヤー\nしびれクラゲね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01414",
+   "kind": "line",
+   "jp": "あっ、九峪様{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0142C",
+   "kind": "line",
+   "jp": "やあ、香蘭\nみごとな名月だね\n心が洗われるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01455",
+   "kind": "line",
+   "jp": "洗うは川で洗濯ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@014A7",
+   "kind": "line",
+   "jp": "ちょっと違うぞ、香蘭\n月を見て\nいい気分になるってことさ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@014D9",
+   "kind": "line",
+   "jp": "そうかぁ\n九峪様って知人ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@014FE",
+   "kind": "line",
+   "jp": "それは詩人だ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01523",
+   "kind": "line",
+   "jp": "香蘭、修行してるとき\nやぱり、月、出てた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01546",
+   "kind": "line",
+   "jp": "香蘭の生まれた国でか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01563",
+   "kind": "line",
+   "jp": "香蘭、クンフーの技\nうまくできなかたね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01582",
+   "kind": "line",
+   "jp": "うまくできるまで\n母上、ずっと修行させた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@015AC",
+   "kind": "line",
+   "jp": "紅玉さんが……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@015C2",
+   "kind": "line",
+   "jp": "夜、香蘭、修行疲れて\n母上、恨んで泣いてた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@015EA",
+   "kind": "line",
+   "jp": "香蘭、空見たら\nおおきなお月様出てた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0160B",
+   "kind": "line",
+   "jp": "ずと見てた\n香蘭、ただ見てた……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01626",
+   "kind": "line",
+   "jp": "そしたら、香蘭\n父上、見てる思った\nお月様、父上……見えた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01655",
+   "kind": "line",
+   "jp": "父上、見てる\nだから、香蘭、がんばた\n技できた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01699",
+   "kind": "line",
+   "jp": "母上、ほめてくれた\n技できたて、ほめてくれた{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@016BB",
+   "kind": "line",
+   "jp": "でも、父上の話したら\n母上泣いてた\n香蘭も泣いたよ……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@016EC",
+   "kind": "line",
+   "jp": "ここの月も同じある\n香蘭、がんばれ言てる\n香蘭、月見て、がんばる{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0171E",
+   "kind": "line",
+   "jp": "そうだよな\n香蘭を見てくれてるんだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01749",
+   "kind": "line",
+   "jp": "そう、ある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0177A",
+   "kind": "line",
+   "jp": "九峪様は、月、なに見るか{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@017A8",
+   "kind": "line",
+   "jp": "香蘭、かな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@017DD",
+   "kind": "line",
+   "jp": "むぅ～\n香蘭、あなにまるくない{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01802",
+   "kind": "line",
+   "jp": "へ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01811",
+   "kind": "line",
+   "jp": "もと、やせてるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0182E",
+   "kind": "line",
+   "jp": "あはは、たしかに\n香蘭はあんなにまるくないよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01854",
+   "kind": "line",
+   "jp": "そうね\n失礼のこと……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@018CD",
+   "kind": "line",
+   "jp": "あ～ら、九峪様\n私たちにだまって月見とは\nずいぶんつれないわね{wait}",
+   "en": "",
+   "spk": "3B:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01906",
+   "kind": "line",
+   "jp": "そうそう\n今夜は魔兎族にとって神聖な夜！{wait}",
+   "en": "",
+   "spk": "1B:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0192F",
+   "kind": "line",
+   "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
+   "en": "",
+   "spk": "1A:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0195E",
+   "kind": "line",
+   "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0199C",
+   "kind": "line",
+   "jp": "では、踊らせていただきます\nはい！{wait}",
+   "en": "",
+   "spk": "3B:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@019CE",
+   "kind": "line",
+   "jp": "って、こりゃ\nラインダンスじゃねーか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@019EF",
+   "kind": "line",
+   "jp": "ま、サービス、サービス！{wait}",
+   "en": "",
+   "spk": "3B:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01F3F",
+   "kind": "line",
+   "jp": "う～、寒いぃ\nそういえば、香蘭はどこかなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@01F82",
+   "kind": "line",
+   "jp": "九峪様ぁ\nこっちね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@022AA",
+   "kind": "line",
+   "jp": "お、香蘭\n遊びに来たぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@022BE",
+   "kind": "line",
+   "jp": "って、なんだ!?\n氷柱割り……\nそれって、本当に雪遊びなのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@022FB",
+   "kind": "line",
+   "jp": "そうね\n香蘭の国ではみんなやってるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02322",
+   "kind": "line",
+   "jp": "おいおい……\nやってないって、絶対{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02348",
+   "kind": "line",
+   "jp": "ぜひ\n九峪様もいっしょに遊ぶね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0236F",
+   "kind": "line",
+   "jp": "できないって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02383",
+   "kind": "line",
+   "jp": "香蘭の記録、十本ね\n九峪様、挑戦するね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@023AA",
+   "kind": "line",
+   "jp": "お～い\n聞いてるか、人の話？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@023C9",
+   "kind": "line",
+   "jp": "見てるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@023EC",
+   "kind": "line",
+   "jp": "はぁ～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0244A",
+   "kind": "line",
+   "jp": "あちょぉ～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@024EB",
+   "kind": "line",
+   "jp": "簡単ね\nさぁ、やってみるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0250A",
+   "kind": "line",
+   "jp": "で、できるか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02762",
+   "kind": "line",
+   "jp": "しかし、香蘭と乾布摩擦だなんて\nちょっとうれし恥ずかしって\n感じだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@027EB",
+   "kind": "line",
+   "jp": "よぉ香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0280B",
+   "kind": "line",
+   "jp": "よかった、九峪様！\n今、始またばかりある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0282D",
+   "kind": "line",
+   "jp": "って、香蘭は準備しないのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02855",
+   "kind": "line",
+   "jp": "香蘭、まったく準備いらない\nもう、みんな準備よろしある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@028A9",
+   "kind": "line",
+   "jp": "みんなって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@028C3",
+   "kind": "line",
+   "jp": "寒風摩擦、開始ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@028F9",
+   "kind": "line",
+   "jp": "な、なんだ\nなんなんだ、いったい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02947",
+   "kind": "line",
+   "jp": "九峪様も早く始めるね\n寒風摩擦、肌と肌のつきあい\n友情、深まるあるよ{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02980",
+   "kind": "line",
+   "jp": "ちょ、ちょっと待てよ\n友情なんていらないぞ\nオレは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@029E0",
+   "kind": "line",
+   "jp": "遠慮よくない\n仲よきこと、よきこと{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02A2E",
+   "kind": "line",
+   "jp": "はいぃ～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02A42",
+   "kind": "line",
+   "jp": "助けてくれ～\nこのままじゃ、ハダカのつきあいに\nなっちまうぞぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02C00",
+   "kind": "line",
+   "jp": "覚えてるのこと～\n来週はかならず\nやっつけるのこと～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02C5C",
+   "kind": "line",
+   "jp": "どこで、覚えてくるんだ\nそんなもん……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02CEB",
+   "kind": "line",
+   "jp": "負けちまったな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02D02",
+   "kind": "line",
+   "jp": "気にするなって\n次は勝てるさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02D29",
+   "kind": "line",
+   "jp": "香蘭……母上以外……\n負けたことなかた……\n……自信あったある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02D5A",
+   "kind": "line",
+   "jp": "勝負は時の運って言うだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02D79",
+   "kind": "line",
+   "jp": "でも……\n香蘭……一番……強かたはず{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02D99",
+   "kind": "line",
+   "jp": "香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02DB5",
+   "kind": "line",
+   "jp": "香蘭……いぱい……修行つんだ\nなのに……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02DD6",
+   "kind": "line",
+   "jp": "相手が、あの怪力の夷緒じゃなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02DFA",
+   "kind": "line",
+   "jp": "香蘭……技出す前に負けた\nクンフーより……馬力か？\n力が……正義あるか？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02E32",
+   "kind": "line",
+   "jp": "そんなことないって\n柔よく剛を制すってな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02E4C",
+   "kind": "line",
+   "jp": "どんな小さな人間も\n技を磨けば、でっかいヤツも\n倒せるんだって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02E74",
+   "kind": "line",
+   "jp": "日本の柔道の格言だ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02E99",
+   "kind": "line",
+   "jp": "でも……香蘭、拳法家ね\n柔道ない{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02EBF",
+   "kind": "line",
+   "jp": "だから、たとえでさ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02EF3",
+   "kind": "line",
+   "jp": "わかた　九峪様\n香蘭、お稽古足りなかったね\nもっと、もっとクンフーつむね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02F2E",
+   "kind": "line",
+   "jp": "そうだ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02F63",
+   "kind": "line",
+   "jp": "ありがと、九峪様\n香蘭、明日からもガンバル{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02F93",
+   "kind": "line",
+   "jp": "ちなみに、柔よくだぞ\n重力じゃないからな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@02FBB",
+   "kind": "line",
+   "jp": "あいやー\nそうだたあるか……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03134",
+   "kind": "line",
+   "jp": "お、香蘭やってるな\nって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03151",
+   "kind": "line",
+   "jp": "あちょぉ～～{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0323B",
+   "kind": "line",
+   "jp": "九峪様\n大丈夫か？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03253",
+   "kind": "line",
+   "jp": "ここは、オレ？\nどこは、誰？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0326F",
+   "kind": "line",
+   "jp": "九峪様、混乱してるのこと……\n気合入れるね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@032C5",
+   "kind": "line",
+   "jp": "だぁ～\nやめろよ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@032EA",
+   "kind": "line",
+   "jp": "よかた\n九峪様、元気そうね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03305",
+   "kind": "line",
+   "jp": "なんとか……な{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03322",
+   "kind": "line",
+   "jp": "香蘭、注意足りなかた\nゴメンある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03347",
+   "kind": "line",
+   "jp": "まぁ、いいって\nいつものことだ、気にするなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03372",
+   "kind": "line",
+   "jp": "許してもらてるか？\nそれとも、怒られてるか？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03393",
+   "kind": "line",
+   "jp": "まぁ、気にするなって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@035F3",
+   "kind": "line",
+   "jp": "やぁ香蘭\nしっかし、ほんとに満開だよなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0361B",
+   "kind": "line",
+   "jp": "九峪様、よく来た{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03634",
+   "kind": "line",
+   "jp": "それより酒は\n持て来たか、九峪様？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0365A",
+   "kind": "line",
+   "jp": "香蘭にもオレにも\nお酒はまだ早いんじゃない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03682",
+   "kind": "line",
+   "jp": "酒は百薬の長と言うよ？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@036A1",
+   "kind": "line",
+   "jp": "……何で間違えないんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@036C2",
+   "kind": "line",
+   "jp": "酒は飲むとも飲まれるな！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@036E0",
+   "kind": "line",
+   "jp": "くっ\nまた正解だ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@036FE",
+   "kind": "line",
+   "jp": "酒なくて、なんの己が桜かな！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0371E",
+   "kind": "line",
+   "jp": "……あってる\nでも、ここじゃ桃だよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03748",
+   "kind": "line",
+   "jp": "固いことはぬきにするね！\nさ、乾杯！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0376C",
+   "kind": "line",
+   "jp": "まぁ、未成年のオレたちは\nお茶で乾杯だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0379A",
+   "kind": "line",
+   "jp": "うぅ～\nしかたないある{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@037B0",
+   "kind": "line",
+   "jp": "まぁ、そのうち\n何年かしたらほんとのお酒でな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03815",
+   "kind": "line",
+   "jp": "始めるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03827",
+   "kind": "line",
+   "jp": "たとえ、我ら三人\n生まれたときは違っても……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@03851",
+   "kind": "line",
+   "jp": "三人いねぇって\nしかも、そりゃ三国志だ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0387D",
+   "kind": "line",
+   "jp": "ダメあるか？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0388C",
+   "kind": "line",
+   "jp": "ああ、ダメ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0389E",
+   "kind": "line",
+   "jp": "桃園の誓い……{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@038B7",
+   "kind": "line",
+   "jp": "わけわかんないよ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04035",
+   "kind": "line",
+   "jp": "どれきるあるか？\n（{12}ボタンで決定）",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@041F2",
+   "kind": "line",
+   "jp": "その通りね！\n九峪様、なかなかよいよいね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04227",
+   "kind": "line",
+   "jp": "う～ん、九峪様ねらいすぎよくない\nテンパイできる時\n確実安心安全ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04271",
+   "kind": "line",
+   "jp": "テンパイだけど\n大きく勝てるときは\nねらうよろし{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04292",
+   "kind": "line",
+   "jp": "あいやぁ～\n九峪様、修行ぶそくね！\nねぎカモねぎカモ{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@046A0",
+   "kind": "line",
+   "jp": "香蘭、麻雀しに来たぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@046BD",
+   "kind": "line",
+   "jp": "おお、飛んで来る来る夏の虫！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@046DF",
+   "kind": "line",
+   "jp": "そりゃ、火に入るだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@046F7",
+   "kind": "line",
+   "jp": "ネギが鴨、しょって来たね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04710",
+   "kind": "line",
+   "jp": "そりゃ、逆だ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04725",
+   "kind": "line",
+   "jp": "倭の言葉むずかしね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04743",
+   "kind": "line",
+   "jp": "って、他のメンツは？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0475B",
+   "kind": "line",
+   "jp": "いないね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0476E",
+   "kind": "line",
+   "jp": "麻雀って四人でやるもんだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0478D",
+   "kind": "line",
+   "jp": "なに言てる\n麻雀、二人でやるもの{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@047B1",
+   "kind": "line",
+   "jp": "それは、なにかよからぬ麻雀では……まさか、オレが勝ったら\n香蘭が脱いでいくという……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@047F4",
+   "kind": "line",
+   "jp": "違うね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0480C",
+   "kind": "line",
+   "jp": "香蘭、母上に教わた\n二人で麻雀、練習したね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0483B",
+   "kind": "line",
+   "jp": "そっかぁ\n香蘭と紅玉さん二人か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04860",
+   "kind": "line",
+   "jp": "とにかく、弟子！\n今日は勉強、勉強{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04888",
+   "kind": "line",
+   "jp": "おお！\nかかってこい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0489F",
+   "kind": "line",
+   "jp": "返り討ちね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@048FD",
+   "kind": "line",
+   "jp": "あいやー\n正解ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04916",
+   "kind": "line",
+   "jp": "どうだ\nこれがオレの実力だ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04938",
+   "kind": "line",
+   "jp": "九峪様、なかなかやるね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0494F",
+   "kind": "line",
+   "jp": "ちゃんと、予習してきたからな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@0496C",
+   "kind": "line",
+   "jp": "なら、香蘭と勝負ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@049A8",
+   "kind": "line",
+   "jp": "アイヤー\nこんな問題もわからないのこと！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@049CD",
+   "kind": "line",
+   "jp": "オレはしろうとだぞ\nこんな問題がわかるか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@049F8",
+   "kind": "line",
+   "jp": "ぬぅ、師匠に逆らう、大罪あるね\nちょと、懲らしめるのこと\nかかってくるね！{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04A2D",
+   "kind": "line",
+   "jp": "よし、やってやるぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04A8C",
+   "kind": "line",
+   "jp": "緑一色ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04AA2",
+   "kind": "line",
+   "jp": "りゅ、りゅ～い～そぉ～!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04AC6",
+   "kind": "line",
+   "jp": "九峪様の大敗ね{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04AE1",
+   "kind": "line",
+   "jp": "なんてこった……\n一回も勝てなかった……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04B0E",
+   "kind": "line",
+   "jp": "修行が足りん{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04B4C",
+   "kind": "line",
+   "jp": "やあ、香蘭！\nそういえば、二人だけで会うのは\n初めてだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04BCE",
+   "kind": "line",
+   "jp": "九峪様\n二人だけというの、どういうこと？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04BF0",
+   "kind": "line",
+   "jp": "今日は二人で遊ぼうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C0D",
+   "kind": "line",
+   "jp": "倭の国では\n二人でする遊び、ある？{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C2D",
+   "kind": "line",
+   "jp": "今日は香蘭のやりたいことを\nいっしょにやろうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C5E",
+   "kind": "line",
+   "jp": "じゃ、九峪様、こち向く{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C77",
+   "kind": "line",
+   "jp": "は？\nあ、はいはい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C8D",
+   "kind": "line",
+   "jp": "礼{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT1/CHR_05@04C98",
+   "kind": "line",
+   "jp": "……礼？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04CB1",
+   "kind": "line",
+   "jp": "キエーッ{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_05@04CCE",
+   "kind": "line",
+   "jp": "ま、待てっ、ちがう\nちがうって香蘭！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

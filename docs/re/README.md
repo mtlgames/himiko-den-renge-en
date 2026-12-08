@@ -14,7 +14,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [files.md](files.md) | disc layout, which files hold what, cross-disc duplicates | verified (sha1 compare) |
 | [eve.md](eve.md) | EVE interpreter, op table, expressions, jump offsets, text encoding, text ops, box size | verified (EXE tables + whole-corpus parse, `tools/eve.py check`) |
-| [text.md](text.md) | text sites outside EVE, pointer forms, EVE size limits, heap and free space | verified (xref, loaders); free-space gaps are candidates |
+| [text.md](text.md) | text sites outside EVE, pointer forms, extraction results (pools, noise), EVE size limits, heap and free space | verified (xref, loaders, `tests/test_extract.py`); free-space gaps are candidates |
+| [../text-format.md](../text-format.md) | the `script/` JSON format, ids, fields, `noise.tsv` | verified (`tools/extract.py check`) |
 | [font.md](font.md) | HMKKNJ.DAT font, box size | verified |
 | [graphics.md](graphics.md) + [graphics_text.tsv](graphics_text.tsv) | image formats (VLZ, DVE, DVEB, TIM, LZD), static sweep, every image with text | verified (decoded; every sheet reviewed) |
 | [flow.md](flow.md) | main loop, overlay switching, disc id, EVENT/ZMAP script loading, EVE variables, how the warp works | verified (disassembly + warp runs) |

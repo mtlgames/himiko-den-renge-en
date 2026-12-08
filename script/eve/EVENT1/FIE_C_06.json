@@ -1,0 +1,5917 @@
+{
+ "file": "EVENT1/FIE_C_06.EVE",
+ "sha1": "5ff89350cb2ea508b0c862cd696c16cca5cbf34c",
+ "copies": [
+  "disc2/EVENT1/FIE_C_06.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/FIE_C_06@004CA",
+   "kind": "line",
+   "jp": "あけましておめでとう\nきれいな初日の出だったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@004F1",
+   "kind": "line",
+   "jp": "おめでとさん\n今年もよろしゅうな{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0050C",
+   "kind": "line",
+   "jp": "いやいや、こちらこそ……\n丁寧なご挨拶、いたみいります\n昨年中はなにかと……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00546",
+   "kind": "line",
+   "jp": "似合わんて、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0055D",
+   "kind": "line",
+   "jp": "やっぱりな\nまぁ、よろしくってことだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0057E",
+   "kind": "line",
+   "jp": "ご利益あるとええな、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00599",
+   "kind": "line",
+   "jp": "そうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@005A2",
+   "kind": "line",
+   "jp": "ところで、只深のお願いってなに？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@005C2",
+   "kind": "line",
+   "jp": "いやぁ、内緒ですわ\nそういう九峪はんは\nなにを祈らはったんですか？{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@005EC",
+   "kind": "choice",
+   "jp": "只深とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
+   "en": "",
+   "wide": "2-4,7,13,18-20,22,25-29"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00640",
+   "kind": "line",
+   "jp": "只深のことをね\nいろいろと……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0065E",
+   "kind": "line",
+   "jp": "なんや、いろいろって\n変なこと考えてへんか？{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0067F",
+   "kind": "line",
+   "jp": "ケガをしないように、とか\nサイフをなくさないように、とか\nまぁ、細かいことをいっぱいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@006BA",
+   "kind": "line",
+   "jp": "うちはサイフはなくさへんで\nいのちより大事なもんや{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@006DE",
+   "kind": "line",
+   "jp": "そういや、そうだな\nそんなわけないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@006FD",
+   "kind": "line",
+   "jp": "でも、ありがとうな\n心配してもろうて……{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0071C",
+   "kind": "line",
+   "jp": "当然のことさ\nところで……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00738",
+   "kind": "line",
+   "jp": "せやから\nうちの願いごとは言わへんて\n秘密や！{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0075C",
+   "kind": "line",
+   "jp": "う～、気になるぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00774",
+   "kind": "line",
+   "jp": "言うてしもうて\nかなわんかったら恥ずかしいやろ{wait}",
+   "en": "",
+   "spk": "36:01D2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00796",
+   "kind": "line",
+   "jp": "そんなもんかぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@007AC",
+   "kind": "line",
+   "jp": "そんなもんや{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@007BF",
+   "kind": "line",
+   "jp": "まったく九峪はんは\nよう気がつかへんなぁ{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@007E0",
+   "kind": "line",
+   "jp": "なんで、初日の出\n一緒に見にきてんねん\nほんま、鈍感やなぁ{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0080E",
+   "kind": "line",
+   "jp": "なにか言ったか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00824",
+   "kind": "line",
+   "jp": "ううん、なんでもないのぉ\n行きましょ、九峪さま……{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0084A",
+   "kind": "line",
+   "jp": "あのな……\n似合わないって、そういうの{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0086C",
+   "kind": "line",
+   "jp": "あ～　失礼でっせ\nうちだって、女の子やのにぃ{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00890",
+   "kind": "line",
+   "jp": "いつもの只深でいいって\nいつもの……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@008B1",
+   "kind": "line",
+   "jp": "ははは、そやな\nほな、行きまっか{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@008E7",
+   "kind": "line",
+   "jp": "そやなぁ\n耶麻台国の復興が\n九峪はんの使命ですもんなぁ{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00917",
+   "kind": "line",
+   "jp": "ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00926",
+   "kind": "line",
+   "jp": "あのな、九峪はん\nもし、耶麻台国が復興したらな\n九峪はん、どうするん？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0095C",
+   "kind": "line",
+   "jp": "自分の世界に戻るんか？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00975",
+   "kind": "line",
+   "jp": "そうなるのかな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0098B",
+   "kind": "line",
+   "jp": "つれないなぁ{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0099B",
+   "kind": "line",
+   "jp": "只深……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@009AE",
+   "kind": "line",
+   "jp": "耶麻台国が復興したかて\nまだ、ぎょうさん仕事は\n残ってるんやで{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@009DF",
+   "kind": "line",
+   "jp": "戦争で壊れた建物なおしたり\n治水したり、法律や制度も\n改めなならん{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00A15",
+   "kind": "line",
+   "jp": "ぎょうさん、金もかかるし\n書類も書かなならん\nほんま、大忙しや{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00A43",
+   "kind": "line",
+   "jp": "そうだよな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00A57",
+   "kind": "line",
+   "jp": "わかってるんやったら\nなんで、うちらを置いて\nいってしまうねん{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00A80",
+   "kind": "line",
+   "jp": "九峪はんを、みんな頼りに\nしてるんやで{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00A9F",
+   "kind": "line",
+   "jp": "ここまでこれたんは\n九峪はんのおかげや\nみんなそう思っとる{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00AC8",
+   "kind": "line",
+   "jp": "オレの力だけじゃない\nここまでこれたのは\nみんなの力があったからだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00AF9",
+   "kind": "line",
+   "jp": "かっこつけんといて！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00B0C",
+   "kind": "line",
+   "jp": "只深……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00B1F",
+   "kind": "line",
+   "jp": "わかっとる\n九峪はんに頼ったらあかんて！\nみんなで力をあわせるんやて！{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00B4F",
+   "kind": "line",
+   "jp": "うちがわがまま言うとるって！\nみんなわかっとるんや……\nでもな……{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00B7E",
+   "kind": "line",
+   "jp": "さみしいんや……{wait}",
+   "en": "",
+   "spk": "36:01D3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00B8F",
+   "kind": "line",
+   "jp": "うち、ほんまはさみしいんや{wait}",
+   "en": "",
+   "spk": "36:01D3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00BB9",
+   "kind": "line",
+   "jp": "待てよ！　只深！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00BD1",
+   "kind": "line",
+   "jp": "すんまへん\n今は、ほっといてんか{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00BED",
+   "kind": "line",
+   "jp": "帰る……か{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00C24",
+   "kind": "line",
+   "jp": "なに言うてんねん{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00C36",
+   "kind": "line",
+   "jp": "た、只深……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00C4B",
+   "kind": "line",
+   "jp": "なに言うてんのや\nこの女ったらし！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00C6A",
+   "kind": "line",
+   "jp": "だったら\nなんでうちとこんなとこにおるんや\nその娘と仲良くやっとき！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00C98",
+   "kind": "line",
+   "jp": "ま、まぁ\n落ち付けよ只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00CB6",
+   "kind": "line",
+   "jp": "ほんま、なに考えとんや！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00CCC",
+   "kind": "line",
+   "jp": "ご、誤解なんだって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00CE4",
+   "kind": "line",
+   "jp": "かぁ～\nまだ言い訳するんかいな\n腹立つぅ～{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00D20",
+   "kind": "line",
+   "jp": "ちょっと、まずかったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00D58",
+   "kind": "line",
+   "jp": "九峪はん！\n来てくれたんか{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00D71",
+   "kind": "line",
+   "jp": "ああ\n……ほんとにきれいだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00D8C",
+   "kind": "line",
+   "jp": "うん、でもただでこんな\nいいもん見れるなんて{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00DAB",
+   "kind": "line",
+   "jp": "只深……\nこういうときはお金のことは\n忘れろよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00DD3",
+   "kind": "line",
+   "jp": "そうですね……{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00E34",
+   "kind": "line",
+   "jp": "あっ、九峪はん\n来てくれはったんですね{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00E53",
+   "kind": "line",
+   "jp": "ああ、なんとかね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00E68",
+   "kind": "line",
+   "jp": "それにしてもこのにぎわい\n人々は収穫を喜んではりますね{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00E91",
+   "kind": "line",
+   "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00EC6",
+   "kind": "line",
+   "jp": "そうやね……\nそのためにも\nうちら、がんばらんと{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00EE7",
+   "kind": "line",
+   "jp": "ああ、そうだな\nさあ、せっかく来たんだから\n只深、一緒に踊ろうぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00F1B",
+   "kind": "line",
+   "jp": "えっ？\n……はい、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00F49",
+   "kind": "line",
+   "jp": "早起きって\n案外、気持ちのいいもんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00F6F",
+   "kind": "line",
+   "jp": "それに、けっこうな掘り出し物を\n見つけるときもありまっせ{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00F97",
+   "kind": "line",
+   "jp": "たしかに、いろんなもん\n売ってるよなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00FB9",
+   "kind": "line",
+   "jp": "そやろ？\n乳母車から棺桶まで\nなんでもそろってるんや{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@00FE1",
+   "kind": "line",
+   "jp": "棺桶って……\n朝市ってそういうもんなのかぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01009",
+   "kind": "line",
+   "jp": "ま、まぁ、棺桶は冗談としても\nほんとになんでもありまっせ{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01033",
+   "kind": "line",
+   "jp": "ふ～ん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0103C",
+   "kind": "line",
+   "jp": "ん？　あれは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01049",
+   "kind": "line",
+   "jp": "こ、これは！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0105C",
+   "kind": "line",
+   "jp": "あちゃぁ～{wait}",
+   "en": "",
+   "spk": "36:01CB"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0106C",
+   "kind": "line",
+   "jp": "これは、伊万里、星華、それに志野\nこっちには香蘭……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0109C",
+   "kind": "line",
+   "jp": "九峪はん、九峪はん\nほらあっちに、めっちゃ\nおもろいもんがありまっせ{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@010CB",
+   "kind": "line",
+   "jp": "只深ぃ\nさては、なにかごまかそうと\nしてるな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@010EA",
+   "kind": "line",
+   "jp": "ははぁ\nなんとなくわかったぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01109",
+   "kind": "line",
+   "jp": "堪忍や　九峪はん\n魔が差したんや{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01128",
+   "kind": "line",
+   "jp": "只深は、これで商売してんだな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01148",
+   "kind": "line",
+   "jp": "耶麻台国軍の女将軍さんたちの\n人気はうなぎ上りなんや\nそれでな……{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0117C",
+   "kind": "line",
+   "jp": "それで……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0118E",
+   "kind": "line",
+   "jp": "肖像画なんか\n売ったらもうかるんやないか\n思ったんや{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@011B6",
+   "kind": "line",
+   "jp": "ほんのちょっと……\n刺激的なやつをな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@011D4",
+   "kind": "line",
+   "jp": "なるほどぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@011E7",
+   "kind": "line",
+   "jp": "どや、なかなかやろ\n九峪はんも一枚どうや？{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01209",
+   "kind": "line",
+   "jp": "只深ぃ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0121C",
+   "kind": "line",
+   "jp": "はいな{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01228",
+   "kind": "line",
+   "jp": "只深のがないぞぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01241",
+   "kind": "line",
+   "jp": "はぁ？{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01268",
+   "kind": "line",
+   "jp": "いらっしゃい、九峪はん\n見に来はったん？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01288",
+   "kind": "line",
+   "jp": "自分で誘ったんじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@012A5",
+   "kind": "line",
+   "jp": "ははは……\nそ、そうでしたな\nすんません{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@012C6",
+   "kind": "line",
+   "jp": "ところで、どないです？\nなんぞ、めぼしいモン\n見つけはりました？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@012F1",
+   "kind": "line",
+   "jp": "めぼしいものはないね\nだいたいこんなガラクタ\n見ても時間のムダじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01327",
+   "kind": "line",
+   "jp": "なに、言うてますねん！\nこういうところでええモンを\n見つける目をつくらな！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0135B",
+   "kind": "line",
+   "jp": "いいでっか？\n九峪はんはいつも戦場でお宝の山を\n前にしてはんのや{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0138B",
+   "kind": "line",
+   "jp": "そら、中には箸にも棒にも\nかからんもんもあります{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@013AF",
+   "kind": "line",
+   "jp": "しかしでんな\nときにはごっつい値打ちもんも\nありますねん{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@013D6",
+   "kind": "line",
+   "jp": "九峪はんは\nそれを見逃してしまっとるんや{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@013F6",
+   "kind": "line",
+   "jp": "いくさに勝つだけではあかん！\n軍隊をきりもりせな！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0141B",
+   "kind": "line",
+   "jp": "そうか、只深\nわかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01436",
+   "kind": "line",
+   "jp": "そうでっしゃろ\nいやぁ、九峪はんならわかって\nもらえると思いましたわ{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01469",
+   "kind": "line",
+   "jp": "というわけで\nなんぞ買うてもらえまへんか？{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01489",
+   "kind": "line",
+   "jp": "って？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01499",
+   "kind": "line",
+   "jp": "いやぁ、なかなか\n商品の価値のわかるお客が\nおらへんのですわ{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@014C6",
+   "kind": "line",
+   "jp": "……\nオレにもわからないかも……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@014F9",
+   "kind": "line",
+   "jp": "九峪はん\n思い出してくれはったん？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01517",
+   "kind": "line",
+   "jp": "そうだな……\nカラオケとか山手線ゲーム……\nそれから、王様ゲームなんてどう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01550",
+   "kind": "line",
+   "jp": "王様ゲーム？　おもしろそやな\n王様ゲームというものを\n教えてくれへんか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01584",
+   "kind": "line",
+   "jp": "あ……ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0158E",
+   "kind": "line",
+   "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@015C5",
+   "kind": "line",
+   "jp": "はいな{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@015D1",
+   "kind": "line",
+   "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@015FB",
+   "kind": "line",
+   "jp": "はい、九峪はん\n……それからうちも……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01619",
+   "kind": "line",
+   "jp": "うん\nで、王様のくじを引いた人が……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0163D",
+   "kind": "line",
+   "jp": "おおっ！\nうちが王様や！{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01654",
+   "kind": "line",
+   "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0168E",
+   "kind": "line",
+   "jp": "じゃあ、九峪はん……\nうちにキスしてんか？{wait}",
+   "en": "",
+   "spk": "36:01D5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@016AF",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@016DF",
+   "kind": "line",
+   "jp": "さあ……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@016FE",
+   "kind": "line",
+   "jp": "やあ只深\n誕生日おめでとう！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0171E",
+   "kind": "line",
+   "jp": "ありがとな！\nでも、どうしてわかったん？{wait}",
+   "en": "",
+   "spk": "36:01D2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0173B",
+   "kind": "line",
+   "jp": "ふふ、チェックは当然してるさ\nはい、プレゼント！\n開けてみてくれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01773",
+   "kind": "line",
+   "jp": "おおきに！\nわ、どえらい上物の指輪やな！\n宝もんにしますわ！{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0179D",
+   "kind": "line",
+   "jp": "よかった、気に入ってくれるか\nちょっと心配してたんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@017C8",
+   "kind": "line",
+   "jp": "いえいえ！\nほんまにおおきに!!\nごっつう感謝しますわ！{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@017ED",
+   "kind": "line",
+   "jp": "どういたしまして\nそうやって喜んでもらえると\nオレもうれしいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01810",
+   "kind": "line",
+   "jp": "只深にはいつもお世話に\nなってるからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01834",
+   "kind": "line",
+   "jp": "うふふ、そうやね……\nでも、ほんまおおきにな！{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01866",
+   "kind": "line",
+   "jp": "やあ只深\n誕生日、今日だったよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0188A",
+   "kind": "line",
+   "jp": "で、なんですそれ？{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0189C",
+   "kind": "line",
+   "jp": "さすが目ざといな！\n只深へのプレゼントだよ\nこのあいだ見つけてきたんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@018D6",
+   "kind": "line",
+   "jp": "うわ、めっちゃかわいい\n財布やないんか！\nええんか、こんなんもろて{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01900",
+   "kind": "line",
+   "jp": "もちろんさ！\nよかった、気に入ってくれた\nみたいだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01929",
+   "kind": "line",
+   "jp": "いや～！　ほんまに\nありがとな!!\n大事に使わしてもらいますわ{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01953",
+   "kind": "line",
+   "jp": "どういたしまして\n趣味に合ったみたいだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01977",
+   "kind": "line",
+   "jp": "こんなええもん、もろたからには\nうちもなんかお返しせえへんとな{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0199E",
+   "kind": "line",
+   "jp": "いやいや、いいんだよ\n只深が喜んでくれただけで\nオレは満足さ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@019CE",
+   "kind": "line",
+   "jp": "さすが九峪はん\nなかなかうまいこと言いはるね\nでも、ほんまにおおきにな！{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01A0C",
+   "kind": "line",
+   "jp": "やあ、只深\nちょっといいかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01A2A",
+   "kind": "line",
+   "jp": "あら、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01A3C",
+   "kind": "line",
+   "jp": "今日は天気もいいし\n今からどこかに遊びに行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01A8B",
+   "kind": "line",
+   "jp": "今日は特になんもないし……\nええですよ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01AAA",
+   "kind": "line",
+   "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01ACE",
+   "kind": "line",
+   "jp": "それでは九峪はん\nどこに行きますの？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01E53",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01E68",
+   "kind": "line",
+   "jp": "……はい{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01E75",
+   "kind": "line",
+   "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01E98",
+   "kind": "line",
+   "jp": "そやね{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01EB1",
+   "kind": "line",
+   "jp": "今日はまあまあでしたな\nほな、帰りますか、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01ED8",
+   "kind": "line",
+   "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01F1F",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01F30",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01F3B",
+   "kind": "line",
+   "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01F78",
+   "kind": "line",
+   "jp": "……そやな……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01F95",
+   "kind": "line",
+   "jp": "……\nもう帰りまへんか、九峪はん……{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@01FB3",
+   "kind": "line",
+   "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02032",
+   "kind": "line",
+   "jp": "やっと着いたね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02047",
+   "kind": "line",
+   "jp": "……はい\n実はうち……\nここ結構、気に入ってるんですわ{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02070",
+   "kind": "line",
+   "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@020A2",
+   "kind": "line",
+   "jp": "……そうやね！{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@020BF",
+   "kind": "line",
+   "jp": "今日はえらい楽しかったわぁ……\nまた誘ってえな、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01D2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@020EB",
+   "kind": "line",
+   "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02152",
+   "kind": "line",
+   "jp": "すんまへんなぁ\nこれから訓練があるんですわ……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02178",
+   "kind": "line",
+   "jp": "すんまへんなぁ\nこれから会議があるんですわ……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0219B",
+   "kind": "line",
+   "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@021BA",
+   "kind": "line",
+   "jp": "またヒマがあるときに\n声かけてぇな{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02200",
+   "kind": "line",
+   "jp": "やあ、只深\n……どうしたんだ？\nまじまじと人の顔を見たりして{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02231",
+   "kind": "line",
+   "jp": "九峪はんは神の遣いなんやろ？\nうち、前からひとつ聞いてみたい\nことがあったんやけど{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02269",
+   "kind": "line",
+   "jp": "ふーん？\nいいよ、なんでも聞きなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02288",
+   "kind": "line",
+   "jp": "ほな、九峪はん！\n商売で成功するコツを\n教えてもらえんやろか？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@022B7",
+   "kind": "line",
+   "jp": "え？　商売で儲けるコツ？\nそれは専門外だなあ……そんなのが\nあったら、こっちが教えて欲しいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@022FA",
+   "kind": "line",
+   "jp": "はあ……、神の遣いの九峪はんでも\n商売には暗いんでっか\nこれは意外でんなあ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02331",
+   "kind": "line",
+   "jp": "ねえ、只深\nもっと、他のことは訊かないの？\n趣味とか、好きな食べ物とかさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0236C",
+   "kind": "line",
+   "jp": "他のことでっか？\n興味がないことは\n訊こうとは思わんわ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02395",
+   "kind": "line",
+   "jp": "只深……まさかとは思うけど\n商売のことしか興味ないの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@023C4",
+   "kind": "line",
+   "jp": "せやな！\n商売人たるもの、と～ぜんですがな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@023E7",
+   "kind": "line",
+   "jp": "そ、そうか、ははは……はは……\nうーん……只深がそれでいいなら\n止めやしないけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02418",
+   "kind": "line",
+   "jp": "でも、前途多難な感じ……\nはあ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0243B",
+   "kind": "line",
+   "jp": "只深、もうかってるかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02456",
+   "kind": "line",
+   "jp": "ぼちぼちでんな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02468",
+   "kind": "line",
+   "jp": "今日、これからつき合わないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02487",
+   "kind": "line",
+   "jp": "ええ、いいですよ\nうちもひまですさかい{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@024A6",
+   "kind": "line",
+   "jp": "そういえば只深は\nどんな生活をしてたんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@024CD",
+   "kind": "line",
+   "jp": "そうでんなぁ……幼いころから\n商売人の養父と行商をしとったん\n旅から旅への毎日ですわ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0250D",
+   "kind": "line",
+   "jp": "同じ年ごろの子と話すことが\n少なかったから、ずいぶん\nさみしい思いもしたっけ……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02546",
+   "kind": "line",
+   "jp": "そっかあ……\nいつの世でも、転勤族は\n大変なんだなあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02573",
+   "kind": "line",
+   "jp": "なんですのん？\n天……金属って？\nそれ、金目のもんでっか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0259E",
+   "kind": "line",
+   "jp": "あ、ええと、金属じゃなくて……\n働く場所がすぐに変わる人のことを\n言うんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@025D3",
+   "kind": "line",
+   "jp": "でも、意外だなあ\n只深なら、だれとでもすぐに\n仲良くなれそうだけど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02608",
+   "kind": "line",
+   "jp": "そうでっしゃろか？\n同じ年ごろの子とは話題が\n合わへんもんやから……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0263A",
+   "kind": "line",
+   "jp": "おっちゃんやおばちゃんとは\nすぐに仲良くなれるんやけど……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02663",
+   "kind": "line",
+   "jp": "はははっ\nそうか、よかった\nちょっと、心配しちゃったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0268D",
+   "kind": "line",
+   "jp": "そりゃ、だてに長いこと商売人を\nやってるわけやおまへんで{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@026B6",
+   "kind": "line",
+   "jp": "うちは、ひとりだけでも\n世の中わたってけますさかい\n心配せんでも大丈夫ですがな！{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@026EE",
+   "kind": "line",
+   "jp": "そうかい\nまあ、オレもグチのひとつや\nふたつは聞いてやれるからさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0271D",
+   "kind": "line",
+   "jp": "ええ、そのときはまた\nよろしゅうお願いします{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02744",
+   "kind": "line",
+   "jp": "あ、いたいた！　只深\nよかったら、少し話し相手に\nなってくれないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02778",
+   "kind": "line",
+   "jp": "はいな！\nそれくらい、お安い御用でんがな{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02798",
+   "kind": "line",
+   "jp": "「でんがな、まんがな」\nこっちへ来て、こんなひびきの\n言葉を聞くとは思わなかったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@027D4",
+   "kind": "line",
+   "jp": "うちの言葉遣い\nそんなにヘンやろか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@027F2",
+   "kind": "line",
+   "jp": "ヘンだとは思わないよ\nオレのいた世界にも\n只深と同じ口調の人はいるからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0282D",
+   "kind": "line",
+   "jp": "へーえ、神の遣いさんの中にも\nうちと同じ言葉をしゃべる人が\nいてはるとは驚きやわ{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02868",
+   "kind": "line",
+   "jp": "あ、ええと、それは……\nまあ、いろんなヤツがいるからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02890",
+   "kind": "line",
+   "jp": "ふうん、そうでっか\nでも、九峪はん……お友だちと\n離れ離れでさみしくありまへんの？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@028C7",
+   "kind": "line",
+   "jp": "ん？　大丈夫だよ\nオレはひとりじゃない\nみんながいるからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@028ED",
+   "kind": "line",
+   "jp": "それに、気がめいってるときでも\n只深と話してると、いつの間にか\n楽しくなってくるんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0292A",
+   "kind": "line",
+   "jp": "そやけど、楽しいちゅうことは\nおもろいってことやろ？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0294E",
+   "kind": "line",
+   "jp": "うちの話し方って\n色気がないんとちゃいますの？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02972",
+   "kind": "line",
+   "jp": "ちゃうちゃう！\nあっ、移っちゃったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02992",
+   "kind": "line",
+   "jp": "んなもん、伝染しまっかいな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@029AA",
+   "kind": "line",
+   "jp": "でも、その言葉遣いが\n只深のかわいらしさを\n引き立ててるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@029DD",
+   "kind": "line",
+   "jp": "うちが、かわいい？　ホンマ？{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@029F4",
+   "kind": "line",
+   "jp": "こんな純情な乙女になにいいますの\nうれしいこと言うてくれはって{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02A20",
+   "kind": "line",
+   "jp": "はは、でもこうやってると\nマンザイやってるみたいで\n楽しいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02A4D",
+   "kind": "line",
+   "jp": "まあ、うちも楽しいです{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02A62",
+   "kind": "line",
+   "jp": "じゃあ、またつき合ってよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02A7D",
+   "kind": "line",
+   "jp": "ええ{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02A8F",
+   "kind": "line",
+   "jp": "やあ、只深……あれっ\n今日はなんだかごきげんななめだね\nどうかしたの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02ABD",
+   "kind": "line",
+   "jp": "どうもこうもありまっかいな！\n九峪はん、このごろムダな出費が\n多すぎまへんか{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02AF1",
+   "kind": "line",
+   "jp": "ムダな出費？\nオレ、なんか大きな買い物したかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02B14",
+   "kind": "line",
+   "jp": "女の子を誘っては\n金を使いまくってるやないですか{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02B39",
+   "kind": "line",
+   "jp": "ああ、そのこと\nそれは、みんなの士気を\n高めるためだからな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02B5E",
+   "kind": "line",
+   "jp": "しょうがないでしょ\nなんとか処理しといてよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02B7C",
+   "kind": "line",
+   "jp": "んなこというて、九峪はんは\nうちと出かけるときは、そんなお金\n使おうともしないやないの！{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02BB6",
+   "kind": "line",
+   "jp": "だって、使おうとすると\nいつも怒るじゃないか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02BD7",
+   "kind": "line",
+   "jp": "使い道がまともなら\nなにも文句はおまへん{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02BF8",
+   "kind": "line",
+   "jp": "じゃあ、今度、二人で\n温泉にでも行って、豪遊する？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02C22",
+   "kind": "line",
+   "jp": "それもいいけど……\nそんなお金があるんやったら\n現金でくれはる？{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02C4E",
+   "kind": "line",
+   "jp": "そ、それはダメ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02C65",
+   "kind": "line",
+   "jp": "なあ、只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02C73",
+   "kind": "line",
+   "jp": "なんでっしゃろか？\n九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02C8C",
+   "kind": "line",
+   "jp": "只深は趣味……\nいや……特技とかあるの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02CAD",
+   "kind": "line",
+   "jp": "一応、商売に必要なことは\n学んできたつもりですけど\n……そろばんとか……{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02CE1",
+   "kind": "line",
+   "jp": "へえ……只深はこんな世の中でも\n習いごとをしてきてるんだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02D0A",
+   "kind": "line",
+   "jp": "こんな時代やさかい、生き残る\nためには、取り柄がなければ\nあかんのとちゃいまっか{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02D3B",
+   "kind": "line",
+   "jp": "なにか人より抜きんでてなければ\nさっさと戦いに狩り出されて\n犬死にするしかないんやもん{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02D70",
+   "kind": "line",
+   "jp": "うちは商人だった養父に\n商売の心得を教わりましたがな\nそれこそ必死で{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02DA6",
+   "kind": "line",
+   "jp": "……女の子なのにそんな心配を\nしなきゃならないとはね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02DCA",
+   "kind": "line",
+   "jp": "んなこと、男やろうが女やろうが\n関係ないと思いますけど{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02DF2",
+   "kind": "line",
+   "jp": "そうなのかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E04",
+   "kind": "line",
+   "jp": "只深、もうかってるかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E19",
+   "kind": "line",
+   "jp": "ま、ぼちぼちでんな……\nで、今日はなんですか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E3D",
+   "kind": "line",
+   "jp": "ちょっと二人でくつろがないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E54",
+   "kind": "line",
+   "jp": "ほなそうしまひょか{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E69",
+   "kind": "line",
+   "jp": "そういえばちょっと聞きたいことが\nあったんですわ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E8B",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02E97",
+   "kind": "line",
+   "jp": "うちて、みんなに、がめついと\n思われてるのとちゃうやろか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02EBE",
+   "kind": "line",
+   "jp": "いや、それはそうだけど\nオレは見方を変えて\n堅実ということだと思ってるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02EEE",
+   "kind": "line",
+   "jp": "ホンマに？\nホンマにそう思いまっか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02F0A",
+   "kind": "line",
+   "jp": "男はね、華やかな女の子と\n遊び回るのも好きだけど\n一緒に暮らすということになれば…{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02F42",
+   "kind": "line",
+   "jp": "安心して家計を任せられる\nシッカリ者の奥さんを選ぶ\n……ものじゃないかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02F77",
+   "kind": "line",
+   "jp": "ふうん……そんなもんかいな？\nホンマにそうなら嬉しいんやけど{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02F9F",
+   "kind": "line",
+   "jp": "それに……女王になれる人物ならば\nフツーの人とはどっか違う\nフシギな一面があるもんさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@02FD8",
+   "kind": "line",
+   "jp": "さっすが、九峪はん！\n総大将たる人の言うことは\n他の人とはちゃいまんなあ{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03008",
+   "kind": "line",
+   "jp": "こないして九峪はんと話してると\nこんな自分にも自信が持てるような\n気がしてくるわ{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0303C",
+   "kind": "line",
+   "jp": "九峪はんには女をそんな気にさせる\n力があるのかもしれへんな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03066",
+   "kind": "line",
+   "jp": "そういう只深だって\nオレをリッパな男みたいな気に\nさせてくれてるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03093",
+   "kind": "line",
+   "jp": "そうか、なんか九峪はんとは\nホンマにウマがあいそうやな\nそれに……{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@030BF",
+   "kind": "line",
+   "jp": "それに？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@030CA",
+   "kind": "line",
+   "jp": "……うふふ\nないしょや！{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@030E6",
+   "kind": "line",
+   "jp": "只深、また金を数えてるのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@030FE",
+   "kind": "line",
+   "jp": "……九峪はんは、どうしてうちが\nお金の勘定ばかりしてると\n思います？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0312F",
+   "kind": "line",
+   "jp": "さあ、どうしてかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0313F",
+   "kind": "line",
+   "jp": "うち、怖いんです{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03151",
+   "kind": "line",
+   "jp": "怖い？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0315C",
+   "kind": "line",
+   "jp": "人が殺し合うのが\n怖いんです{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03171",
+   "kind": "line",
+   "jp": "こうしてお金を数えてるときだけ\n怖さを忘れることができますねん\nうち、臆病なんやね{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@031A9",
+   "kind": "line",
+   "jp": "そんなことはない\nオレだって戦いが怖いときもあるさ\nでも、安心したよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@031D6",
+   "kind": "line",
+   "jp": "只深にも女の子らしいところが\nあって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@031F2",
+   "kind": "line",
+   "jp": "それ、どういう意味やの{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03208",
+   "kind": "line",
+   "jp": "だって、お金ばかり数えてると\n守銭奴みたいに思われがちだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03233",
+   "kind": "line",
+   "jp": "そうですな　なかなかうちを\nわかってくれるお人はおりまへん\nでも、九峪はんは別や{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03268",
+   "kind": "line",
+   "jp": "オレは別かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03277",
+   "kind": "line",
+   "jp": "ええ、うちをようわかってはる\nちょっと怖いくらいやわ{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0329B",
+   "kind": "line",
+   "jp": "怖がらなくてもいいじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@032B2",
+   "kind": "line",
+   "jp": "ううん、そうやな……\n九峪はんは、うちを裏切るような\nお人やないよね？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@032E3",
+   "kind": "line",
+   "jp": "えっ？\nああ、そうだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@032F5",
+   "kind": "line",
+   "jp": "今日は楽しかったわ、おおきに\nまた会いに来てください{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0331D",
+   "kind": "line",
+   "jp": "ああ、そうするよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03331",
+   "kind": "line",
+   "jp": "さて只深はどこかな？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03344",
+   "kind": "line",
+   "jp": "只深様は倉庫に\nいらっしゃいました{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03361",
+   "kind": "line",
+   "jp": "なるほど倉庫ね{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03376",
+   "kind": "line",
+   "jp": "よっ、只深\nむずかしい顔して、仕事中かい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03397",
+   "kind": "line",
+   "jp": "九峪はん\n気が散るから、少しの間\nそっとしといてくれまへんか？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@033C5",
+   "kind": "line",
+   "jp": "ソロバンをはじいてる人を見ると\n横から玉をつつきたくなるんだ\nツン！　なんちゃって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@033F9",
+   "kind": "line",
+   "jp": "もう、しゃあないお人やわ\nわかりました\nうちも、ちょっと息抜きしますわ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03428",
+   "kind": "line",
+   "jp": "ああ、ごめんね\nジャマしちゃって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03440",
+   "kind": "line",
+   "jp": "いえいえ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0344D",
+   "kind": "line",
+   "jp": "へえ、そろばんか\nなつかしいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03463",
+   "kind": "line",
+   "jp": "九峪はんもやったことあるんですか{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0347E",
+   "kind": "line",
+   "jp": "ああ、子供の頃、少し習わされたよ\nどれどれ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@034A4",
+   "kind": "line",
+   "jp": "あっ、九峪はん……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@034B8",
+   "kind": "line",
+   "jp": "これ苦手だったんだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@034CC",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@034D9",
+   "kind": "line",
+   "jp": "どうしたの只深？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@034EA",
+   "kind": "line",
+   "jp": "えっ？\nあっ、うち\nそろそろもどらんと{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03506",
+   "kind": "line",
+   "jp": "あっ、ごめんね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03514",
+   "kind": "line",
+   "jp": "九峪はん……\n今日は来てくれはっておおきに\nまた来て下さいね{wait}",
+   "en": "",
+   "spk": "36:01D2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03542",
+   "kind": "line",
+   "jp": "ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03550",
+   "kind": "line",
+   "jp": "只深、いるかい{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03560",
+   "kind": "line",
+   "jp": "只深様はおでかけに\nなられました{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0357A",
+   "kind": "line",
+   "jp": "そうか、ありがとう{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0358F",
+   "kind": "line",
+   "jp": "あれ只深のようだけど\nずいぶん機嫌が悪そうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@035B3",
+   "kind": "line",
+   "jp": "これは九峪はん\nええとこでお会いしましたわ{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@035D4",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@035E0",
+   "kind": "line",
+   "jp": "こんなところで\nなに、油売っとるんや！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@035FE",
+   "kind": "line",
+   "jp": "ちがうよ！\n只深を探しに来たんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0361A",
+   "kind": "line",
+   "jp": "そんなノンキなこと言うとる場合と\nちゃいまんがな\n台所が火の車やっちゅうのに……{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0364C",
+   "kind": "line",
+   "jp": "どこぞの城でも攻め落として\nなんぼか稼いできて欲しいわ{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03677",
+   "kind": "line",
+   "jp": "わ、わかったよ\nよし、城攻めにがんばるか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03694",
+   "kind": "line",
+   "jp": "ぶつぶつ……{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@036A4",
+   "kind": "line",
+   "jp": "ふう、只深は機嫌が悪いときは\nうるさいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@036CD",
+   "kind": "line",
+   "jp": "只深！\nちょうどいいところで会ったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@036E5",
+   "kind": "line",
+   "jp": "オレ、なんだか腹が\nへっちゃってさ……\nなにか食べさせてくれない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03710",
+   "kind": "line",
+   "jp": "なにをおっしゃいますやら\nロクに働かないモンに食わせる\nメシなどありまへんで！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03742",
+   "kind": "line",
+   "jp": "なんだよ、その言い方！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03756",
+   "kind": "line",
+   "jp": "女の子の尻を追いかけるばかりで\nなに一つご自分の務めを\n果たそうともしてへんやないの{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03791",
+   "kind": "line",
+   "jp": "オレが？　いつ、さぼったって？\nオレは、いたってマジメに……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@037B8",
+   "kind": "line",
+   "jp": "マジメに、他の女の子を口説いて\nはるってこと？\nそうやろとは思っとったけど……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@037EE",
+   "kind": "line",
+   "jp": "そんな、そういう意味じゃないよ！\nたまには息抜きだって必要だろ？\nしょうがないじゃんか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03828",
+   "kind": "line",
+   "jp": "そうやって言い訳しはるんか\nこれ以上、なまける気なら\n夕飯も抜きにしまっせ！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03873",
+   "kind": "line",
+   "jp": "只深の機嫌しだいで飯抜きに\nされちゃ、たまらんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@038A1",
+   "kind": "line",
+   "jp": "只深\n一働きしてきたぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@038B8",
+   "kind": "line",
+   "jp": "ほんで、ぶっちゃけた話\nなんぼ稼いできてくれましたん？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@038E0",
+   "kind": "line",
+   "jp": "おいおい、戦利品を気にかける前に\nこっちが生きて戻ったことを\n喜んでくれてもいいんじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0391E",
+   "kind": "line",
+   "jp": "そないなこと、見ればわかります\nそれより、金目のモノ\nありましたんかいな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03947",
+   "kind": "line",
+   "jp": "戦いをしかけるのにも元手が\nかかってますんやで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03964",
+   "kind": "line",
+   "jp": "まさか……\n手ぶらで戻って来たんや\nないでっしゃろな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0398B",
+   "kind": "line",
+   "jp": "あ、ああ\nそれは後で報告するよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@039A4",
+   "kind": "line",
+   "jp": "しっかり頼むで！{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@039B6",
+   "kind": "line",
+   "jp": "ああ\n（こりゃ口説くどころじゃないな）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@039DE",
+   "kind": "line",
+   "jp": "只深、ちょっといいかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@039F2",
+   "kind": "line",
+   "jp": "ああ、そういえば\n九峪はんにひとつ訊いておきたい\nことがあるんやけど{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03A20",
+   "kind": "line",
+   "jp": "なんだい、あらたまって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03A32",
+   "kind": "line",
+   "jp": "九峪はんが一番大事にしてる\n宝ってなんですの？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03A59",
+   "kind": "line",
+   "jp": "オレの宝？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03A66",
+   "kind": "line",
+   "jp": "心の中の宝物でもいいですわ……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03A82",
+   "kind": "line",
+   "jp": "そうだな\nそういう意味じゃ只深も\nオレの宝だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03AA6",
+   "kind": "line",
+   "jp": "まあ！{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03AB2",
+   "kind": "line",
+   "jp": "オレの下で戦ってくれる\n兵士の一人一人が宝なんだ\nだから誰一人、失いたくないんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03AEF",
+   "kind": "line",
+   "jp": "……九峪はん、うちは、うちは今\nモーレツに感動してまっせ\n九峪はんはやっぱり神の遣いや{wait}",
+   "en": "",
+   "spk": "36:01C9"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03B2A",
+   "kind": "line",
+   "jp": "よっ、憎いお方や！{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03B3E",
+   "kind": "line",
+   "jp": "そんなにヨイショしても\nなにも出ないぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03B5B",
+   "kind": "line",
+   "jp": "あっ、やっぱり？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03B73",
+   "kind": "line",
+   "jp": "やあ、只深\nこんなところにいたのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03B89",
+   "kind": "line",
+   "jp": "……いつも、思うんだけど\nその服、似合ってるね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03BAB",
+   "kind": "line",
+   "jp": "そりゃ、どうも\n九峪はんも、あいかわらず\n口がお上手でんな{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03BD6",
+   "kind": "line",
+   "jp": "その服を着て\nこうして庭で花を眺めてる只深って\nなんかすごくはまってるなあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03C09",
+   "kind": "line",
+   "jp": "まさか、それって……\nうちがガキっぽいって\nいう意味ですのん？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03C2F",
+   "kind": "line",
+   "jp": "それは女心を踏みにじるような\nもの言いでっせ！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03C53",
+   "kind": "line",
+   "jp": "そんな！\nオレはそんな只深の\nあどけない顔が好きだから……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03C7B",
+   "kind": "line",
+   "jp": "九峪はん　うちは背も低いし\n子供みたいな顔かもしれん\nそやけど、そやけど……{wait}",
+   "en": "",
+   "spk": "36:01C5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03CAB",
+   "kind": "line",
+   "jp": "恋の苦しみも哀しみも\n知ってる、大人の女です{wait}",
+   "en": "",
+   "spk": "36:01C5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03CD0",
+   "kind": "line",
+   "jp": "大ゲサだなあ\nもう……悪かった！\nオレが悪かったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03CF4",
+   "kind": "line",
+   "jp": "あやまってもろても\n仕方ありまへん\nここは現金で話つけましょか{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03D21",
+   "kind": "line",
+   "jp": "こら、調子に乗るなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03D35",
+   "kind": "line",
+   "jp": "ちぇ、あかんかったか{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03D49",
+   "kind": "line",
+   "jp": "まったく、只深は……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03D65",
+   "kind": "line",
+   "jp": "只深、いつも暗い部屋で\n金ばかり数えてると\nまいっちゃうぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03D8D",
+   "kind": "line",
+   "jp": "たまには外へ\nいい空気吸いに\n行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03DAE",
+   "kind": "line",
+   "jp": "はいはい\nそのうちおつきあいします{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03DC2",
+   "kind": "line",
+   "jp": "けど、今はそれどころか\n数える金も満足にないんや{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03DE8",
+   "kind": "line",
+   "jp": "金なら後でなんとかするからさ\nどっか行こうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03E08",
+   "kind": "line",
+   "jp": "んなこと言うて、金がなんとか\nなったためしはおまへん\nこれでは戦いにも勝てまへんで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03E3E",
+   "kind": "line",
+   "jp": "ちぇ、イヤだね、貧乏は\n女の子とデートもできないんだから{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03E66",
+   "kind": "line",
+   "jp": "そう思たら\nどこぞで一稼ぎして\n来たらどないです{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03E8C",
+   "kind": "line",
+   "jp": "……\n（かわいくないヤツ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03EA7",
+   "kind": "line",
+   "jp": "さてと、今日も只深のところに\n行ってみるか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03EC8",
+   "kind": "line",
+   "jp": "ん？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03ED1",
+   "kind": "line",
+   "jp": "炊事場から火が出たぞ！\nこのままでは倉庫に燃え移るぞ！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F01",
+   "kind": "line",
+   "jp": "なんだって？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F17",
+   "kind": "line",
+   "jp": "みんな無事か？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F27",
+   "kind": "line",
+   "jp": "はい、しかし只深様が\n倉庫の中に取り残されております{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F52",
+   "kind": "line",
+   "jp": "只深が!?\nちょっと待て！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F69",
+   "kind": "line",
+   "jp": "あっ、九峪様、危険です！{wait}",
+   "en": "",
+   "spk": "47:01F6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03F88",
+   "kind": "line",
+   "jp": "あかん　蔵が燃えたら\n貴重な物資が灰になってしまう\n早う火を消さんと！{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03FBE",
+   "kind": "line",
+   "jp": "ゴホッゴホッゴホッ……\n只深ぃー！　ただみーぃ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@03FE4",
+   "kind": "line",
+   "jp": "アカン、九峪はんの声がしてきた\nもううちも終わりやな{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0400B",
+   "kind": "line",
+   "jp": "只深！　無事か？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0401E",
+   "kind": "line",
+   "jp": "えっ、九峪はん？\nホンマもんか\nよかった……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0403F",
+   "kind": "line",
+   "jp": "只深、しっかりしろ！\nほら、逃げるぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04069",
+   "kind": "line",
+   "jp": "もう、大丈夫だ、只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0407F",
+   "kind": "line",
+   "jp": "……ああ、倉庫が焼けてしもた{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04099",
+   "kind": "line",
+   "jp": "なに、言ってるんだよ\n倉庫なんてどうでもいいだろ！\nそれより只深、無事でよかった{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@040CF",
+   "kind": "line",
+   "jp": "九峪はん……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@040E7",
+   "kind": "line",
+   "jp": "どうしたんだい、只深\n不景気な顔して{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04106",
+   "kind": "line",
+   "jp": "不景気な顔にしたのは\nどこのお人や？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04126",
+   "kind": "line",
+   "jp": "そう、つっかかるなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04137",
+   "kind": "line",
+   "jp": "こんなお人に尽くしてきたうちは\nなんて不幸な女やろか{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0415E",
+   "kind": "line",
+   "jp": "それはオレのせいなのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04171",
+   "kind": "line",
+   "jp": "こりゃ、あきれたお人やこと{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04182",
+   "kind": "line",
+   "jp": "だいたい甲斐性もないくせに\nやたら女の子を誘いまくり\nうちにまで誘いをかけるやなんて{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@041B5",
+   "kind": "line",
+   "jp": "九峪はん！\nもうアンタとはやってられんわ\n今後、二度と誘わんといて下さい{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@041EA",
+   "kind": "line",
+   "jp": "わかったよ……\nこれからは総大将として\n只深に協力をお願いするよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04222",
+   "kind": "line",
+   "jp": "只深、今はひまかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04236",
+   "kind": "line",
+   "jp": "どないしました？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04247",
+   "kind": "line",
+   "jp": "ちょっと遊びに行かないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0425E",
+   "kind": "line",
+   "jp": "ああ、その話はやめにしましょ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04276",
+   "kind": "line",
+   "jp": "えっ、どうしてだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04287",
+   "kind": "line",
+   "jp": "今はそんなことやっとる場合ですか\nうちは耶麻台国の\n復興しか考えてまへん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@042BE",
+   "kind": "line",
+   "jp": "確かにそうだけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@042D0",
+   "kind": "line",
+   "jp": "くどい！\nもうやめにしてください{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@042E3",
+   "kind": "line",
+   "jp": "まあ、うちは九峪はんの仲間\nこれでええやないですか？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0430A",
+   "kind": "line",
+   "jp": "わかった\nこれからはそうしよう\n協力を頼むよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0432A",
+   "kind": "line",
+   "jp": "おおきに{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0433E",
+   "kind": "line",
+   "jp": "やあ、只深\nなんだ、嵩虎も一緒かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0435D",
+   "kind": "line",
+   "jp": "実は、九峪はんに\nお伝えしておきたいことが\nありまして{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04385",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0438E",
+   "kind": "line",
+   "jp": "恥ずかしながら\nそういうことになりました{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@043AA",
+   "kind": "line",
+   "jp": "うち、今日からこの嵩虎はんと\nおつきあいさせてもらいます{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@043D3",
+   "kind": "line",
+   "jp": "あ……そう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@043DF",
+   "kind": "line",
+   "jp": "嵩虎はんは優しくて、金回りも\nよさそうやし……この人こそ\nうちが求めてた人やったんです{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04419",
+   "kind": "line",
+   "jp": "いやぁ……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04426",
+   "kind": "line",
+   "jp": "なあ、嵩虎はん？{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04437",
+   "kind": "line",
+   "jp": "いやはや……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04446",
+   "kind": "line",
+   "jp": "……そうか\nじゃあ、お幸せに{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04466",
+   "kind": "line",
+   "jp": "やあ、只深\nどうしたんだ、ぼーっとして{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04483",
+   "kind": "line",
+   "jp": "ああ、九峪はん\nこの前の火事のこと\n思い出してたんや{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@044AD",
+   "kind": "line",
+   "jp": "……どうしてあのとき\n逃げようとしなかったんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@044CC",
+   "kind": "line",
+   "jp": "逃げられへん\n大事な物資があるのに……{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@044ED",
+   "kind": "line",
+   "jp": "只深は、誰よりも責任感が\n強いんだなって思うよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04515",
+   "kind": "line",
+   "jp": "そないなことあらへん\nでもな、九峪はん……{wait}",
+   "en": "",
+   "spk": "36:01D4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04533",
+   "kind": "line",
+   "jp": "九峪はんが燃える倉庫の中から\n助けてくれはったとき\nホンマ、かっこよかったで{wait}",
+   "en": "",
+   "spk": "36:01D5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04569",
+   "kind": "line",
+   "jp": "そんなに持ち上げても\nなにも出ないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04586",
+   "kind": "line",
+   "jp": "ううん、そんなもん、いらへん！\nうちが欲しいのは……\n九峪はんだけや{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@045AE",
+   "kind": "line",
+   "jp": "……うち、もうなにがあっても\n九峪はんのそばをはなれへん！\n……おおきにな{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@045DE",
+   "kind": "line",
+   "jp": "只深……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04607",
+   "kind": "line",
+   "jp": "さて、今日は只深を誘おうかな\n只深はどこかな？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04637",
+   "kind": "line",
+   "jp": "あっ、九峪はん\nちょっと見て下さい{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04654",
+   "kind": "line",
+   "jp": "あ、只深　一緒に食事でもしようと\n思ってたんだけど……\nどうかしたのかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0468D",
+   "kind": "line",
+   "jp": "ふふふ、よくぞ聞いてくれました\n実は幻の宝石と呼ばれる\n黒いメノウを手にいれたんや{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@046C8",
+   "kind": "line",
+   "jp": "やけに、気味の悪い宝石だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@046E7",
+   "kind": "line",
+   "jp": "ええ、なんでもこの宝石\n聞くところによると\n持ち主に災いをもたらすそうですわ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0471C",
+   "kind": "line",
+   "jp": "まさか、そんなことあるわけ\nないと思いません？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04737",
+   "kind": "choice",
+   "jp": "売っちゃえ\n捨てちゃえよ\n呪いの宝石の話をしようか？",
+   "en": "",
+   "wide": "1-4,7-11,14-15,18,20-25"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04787",
+   "kind": "line",
+   "jp": "そんなもったいない！{wait}",
+   "en": "",
+   "spk": "36:01C5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0479A",
+   "kind": "line",
+   "jp": "バカ！\n見るからに怪しいだろ、この宝石\n只深に災いが降りかかるぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@047CF",
+   "kind": "line",
+   "jp": "九峪はん、そんなん迷信やて{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@047E9",
+   "kind": "line",
+   "jp": "だめだ、おおげさなようだけど\n魔界のものかもしれないだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04815",
+   "kind": "line",
+   "jp": "そうかな\nちぇ、もったいない……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04852",
+   "kind": "line",
+   "jp": "捨てるんかいな！{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04864",
+   "kind": "line",
+   "jp": "ああ、こんなものは\n捨てるにかぎる{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04883",
+   "kind": "line",
+   "jp": "そんなぁ\nもったいないなぁ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0489B",
+   "kind": "line",
+   "jp": "オレは別にいいんだぜ\n只深に呪いがかかったところで\n痛くもかゆくもない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@048D1",
+   "kind": "line",
+   "jp": "わ、わかりましたわ\n捨てます……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04916",
+   "kind": "line",
+   "jp": "の、呪いの宝石？{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0492A",
+   "kind": "line",
+   "jp": "ああ、オレがいた世界にも\n「呪いの宝石」って\n話があってな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0495A",
+   "kind": "line",
+   "jp": "どないな話なんです？{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0496E",
+   "kind": "line",
+   "jp": "やっぱり持ってるだけで\n不幸になるんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04989",
+   "kind": "line",
+   "jp": "病気になったり\n全財産をなくしたり……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@049AE",
+   "kind": "line",
+   "jp": "そ、その全財産を\nなくしてしまうというのは\nこまりますわな……{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@049D9",
+   "kind": "line",
+   "jp": "そう思うなら\nその宝石をどうにかするんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@049FE",
+   "kind": "line",
+   "jp": "そうしますわ……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04A1F",
+   "kind": "line",
+   "jp": "さて、今日は只深を誘おうかな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04A3E",
+   "kind": "line",
+   "jp": "只深はどこかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04A55",
+   "kind": "line",
+   "jp": "あっ、九峪はん\nこんなところでどうしたん？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04A75",
+   "kind": "line",
+   "jp": "ああ、只深\n今日は一緒に食事でもしないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04A9E",
+   "kind": "line",
+   "jp": "ああ、うちもひましてるんで\nいいですよ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04ABA",
+   "kind": "line",
+   "jp": "そうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04ACA",
+   "kind": "line",
+   "jp": "……そういえば\n九峪はんの行ってた学校て\nどんなとこやったんです？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04AF3",
+   "kind": "choice",
+   "jp": "市場みたいなところだよ\n勉強するところに決まってるだろ\nひまつぶしに行くところだったな",
+   "en": "",
+   "wide": "2-10,14-19,21-26,28-30,32-33,35-42"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04B65",
+   "kind": "line",
+   "jp": "なんやそれ？\n九峪はんて商売人とちゃうくせに\nそんなとこ行く必要ないやん{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04B9A",
+   "kind": "line",
+   "jp": "ははは、ばれた？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04BAF",
+   "kind": "line",
+   "jp": "もう、人をかろこうて\n九峪はんもいじわるやな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04BD2",
+   "kind": "line",
+   "jp": "ごめん、ごめん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04BE6",
+   "kind": "line",
+   "jp": "でもそんなようすやと\nあんまり勉強してへんでしょ{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04C09",
+   "kind": "line",
+   "jp": "どきっ！\nそ、そ、そんなことないよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04C27",
+   "kind": "line",
+   "jp": "……ばればれですわ{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04C57",
+   "kind": "line",
+   "jp": "へえ、どんな勉強をするの？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04C6F",
+   "kind": "line",
+   "jp": "それが、国語、数学、理科、社会\nその他いろいろ勉強させられるんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04CA7",
+   "kind": "line",
+   "jp": "うわあ、そんなに勉強するんですか\n九峪はん、じゃあ物知りなんやな{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04CD7",
+   "kind": "line",
+   "jp": "ははは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04CE5",
+   "kind": "line",
+   "jp": "いっぺんにそんなに憶えられないし\nたいていは、忘れてしまうな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04D13",
+   "kind": "line",
+   "jp": "ふうん……\nでも学校っておもろいん？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04D30",
+   "kind": "line",
+   "jp": "そうだな\n友達とかできるし……\nけっこう、楽しいぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04D5A",
+   "kind": "line",
+   "jp": "へえー\nうちも行ってみたいなぁ{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04D92",
+   "kind": "line",
+   "jp": "なんや、そんなところ\n行く必要あるんか？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04DB2",
+   "kind": "line",
+   "jp": "いや退屈なんだよ、これが{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04DCD",
+   "kind": "line",
+   "jp": "でも、ふだんは\nそこで、なにしてはったの？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04DEB",
+   "kind": "line",
+   "jp": "まあほんとうは勉強しに\n行くところなんだけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04E12",
+   "kind": "line",
+   "jp": "なんや、九峪はんも\nその世界では\n怠けてはったんやね！{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04E3B",
+   "kind": "line",
+   "jp": "い、いや\nそんなこともなかったぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04E5A",
+   "kind": "line",
+   "jp": "……ばればれやね{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04E6B",
+   "kind": "line",
+   "jp": "ちぇ、ウソでも\n勉強するところって\n言っとけばよかったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04EA4",
+   "kind": "line",
+   "jp": "さて、今日は只深を誘おうかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04EBA",
+   "kind": "line",
+   "jp": "やあ、只深\nひまなら、ちょっとつきあわないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04EDF",
+   "kind": "line",
+   "jp": "ええ、どうせうちは\nひましてましたんで{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04F04",
+   "kind": "line",
+   "jp": "突然ですんまへんけど\n九峪はんが、男として\n大事にしてることってなんです？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04F39",
+   "kind": "line",
+   "jp": "えっ？\n確かに唐突な質問だね\nそうだな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04F56",
+   "kind": "choice",
+   "jp": "出世することだな\n金もうけすることだろ\n愛する人を守りきることだな",
+   "en": "",
+   "wide": "2-7,10-18,21-22,24,26-32"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04FB4",
+   "kind": "line",
+   "jp": "ふーん、確かに出世欲とか\n野心とかある男の人は多いなあ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@04FE1",
+   "kind": "line",
+   "jp": "ああ、少年よ大志を抱けさ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05000",
+   "kind": "line",
+   "jp": "でも、出世しても\n最低なヤツおるで{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0501E",
+   "kind": "line",
+   "jp": "そうだな……\nまあ、その人間次第なんだろうね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05045",
+   "kind": "line",
+   "jp": "ふうーん、九峪はんは出世しても\n最低の人間にならない自信が\nあるんですの？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0507D",
+   "kind": "line",
+   "jp": "う、うーん\n……難しい問題だなぁ\nじゃ、また今度ね、只深！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@050C3",
+   "kind": "line",
+   "jp": "あっ、逃げはった！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@050F4",
+   "kind": "line",
+   "jp": "なるほどなあ\n確かにお金は大事やね{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05112",
+   "kind": "line",
+   "jp": "ああ、だってそれが\n一番、大事なことだろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05137",
+   "kind": "line",
+   "jp": "いやいや、そうでもあらへん\n金だけっていうのもさみしいやろ{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0515E",
+   "kind": "line",
+   "jp": "まあ、そうかもな\n只深は違ったのかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05181",
+   "kind": "line",
+   "jp": "それは失礼やわ！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05194",
+   "kind": "line",
+   "jp": "あ、ごめん！\nなんかそんなイメージがあって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@051B7",
+   "kind": "line",
+   "jp": "まあ、よくそう思われるけど\n九峪はんにはわかってほしいわ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@051DF",
+   "kind": "line",
+   "jp": "ごめん、気をつけるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@051F7",
+   "kind": "line",
+   "jp": "人は外見だけで判断でけへんよ\n九峪はんって軽率やな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05221",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0524A",
+   "kind": "line",
+   "jp": "うんうん、そうや！\nうちもそう思うんや{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05267",
+   "kind": "line",
+   "jp": "結局、そのためにお金ためたり\n出世しようとしたり\nするんと違うのかなって{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0529A",
+   "kind": "line",
+   "jp": "そうだな\nそれを忘れると大変だよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@052BB",
+   "kind": "line",
+   "jp": "ちなみに\n九峪はんの守りたい人って誰なん？{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@052DE",
+   "kind": "line",
+   "jp": "そうだな、とりあえずは\n秘密にしておくけど\n只深もその一人だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05310",
+   "kind": "line",
+   "jp": "なんや、ちょっぴり恥ずかしいな\nでもうれしいわ\nおおきに！{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05348",
+   "kind": "line",
+   "jp": "今日は只深を誘いたいな\nさて、只深はどこかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0536D",
+   "kind": "line",
+   "jp": "あっ、九峪はん\nこんなところで\nどないしたんですか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05392",
+   "kind": "line",
+   "jp": "ああ、只深\nちょっと町の外に出てみないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@053B2",
+   "kind": "line",
+   "jp": "へえ、それもいいですね{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@053C9",
+   "kind": "line",
+   "jp": "九峪はん……\nとらぬタヌキの皮算用ですけど\nうちが女王になったら……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@053F4",
+   "kind": "line",
+   "jp": "耶麻台国を立派で豊かな国に\nしたいなあっておもてます{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05419",
+   "kind": "line",
+   "jp": "貧しい人にも\nきちんと目が届いて\n誰も貧乏に苦しまへん国にしたい{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0544B",
+   "kind": "line",
+   "jp": "へえー、それは素晴らしいね\nそうだな\nもしオレなら……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0546B",
+   "kind": "choice",
+   "jp": "税金を高くしてやるっ\n海外貿易をしよう\n国土開発をしてみるか",
+   "en": "",
+   "wide": "2,4-9,15-18,24-29"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@054BD",
+   "kind": "line",
+   "jp": "そりゃ、なかなかの暴君に\nなれそうやな{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@054DB",
+   "kind": "line",
+   "jp": "そうそう！\nで、逆らう者には\n厳しい罰が待っている……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05502",
+   "kind": "line",
+   "jp": "冷酷無比な王様とよばれるわけやな{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05521",
+   "kind": "line",
+   "jp": "そうそう！\nで、それから……\n可愛い女の子をいっぱい後宮に！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0554B",
+   "kind": "line",
+   "jp": "これでスケベ大王としても\n歴史に残るわな！{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0556E",
+   "kind": "line",
+   "jp": "そうそう！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0557A",
+   "kind": "line",
+   "jp": "それで、九峪王国は革命により\nわずか数年で滅び去った……\nってなりたいの？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@055B3",
+   "kind": "line",
+   "jp": "そうそう！\nって、え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@055C5",
+   "kind": "line",
+   "jp": "アホやな……{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@055EC",
+   "kind": "line",
+   "jp": "ふうーん\n確かにそれは魅力的やな{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05609",
+   "kind": "line",
+   "jp": "この国は狭すぎるんだ\nあの海の向こうでは、広い大陸に\n大勢の人々がすんでいるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05642",
+   "kind": "line",
+   "jp": "その人たちと交流したいと\n思わないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05660",
+   "kind": "line",
+   "jp": "へえ、なんか夢があるなあ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05676",
+   "kind": "line",
+   "jp": "だろ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0567E",
+   "kind": "line",
+   "jp": "でも、オレがこの国を治めるのは\n女王と結婚でもしない限り\nありえないからな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@056B0",
+   "kind": "line",
+   "jp": "てことは……\n九峪はんとうちが結婚……\nいやーん、恥ずかしい！{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@056DD",
+   "kind": "line",
+   "jp": "ま、まだ先の話さ\nお互いにがんばろうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@056FA",
+   "kind": "line",
+   "jp": "……そやな{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05720",
+   "kind": "line",
+   "jp": "国土開発？\nそれって、どないなことしますの？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05743",
+   "kind": "line",
+   "jp": "まず、木を切り払って\n山を崩すよな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05761",
+   "kind": "line",
+   "jp": "ふんふん{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0576E",
+   "kind": "line",
+   "jp": "それから\nそのあたりに遊び場をつくるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0578D",
+   "kind": "line",
+   "jp": "そないなところに遊び場をつくって\nどないしますの？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@057B2",
+   "kind": "line",
+   "jp": "広い土地全部が遊び場なんだぜ\nそしたら人が集まるじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@057E2",
+   "kind": "line",
+   "jp": "……そうやろか{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@057F2",
+   "kind": "line",
+   "jp": "そしたらそこで売ってるもの全部を\n他より何割か高い値段で売るんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05824",
+   "kind": "line",
+   "jp": "……あくどいことしまんな{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05839",
+   "kind": "line",
+   "jp": "まあまあ\nでもって、儲かった金は\n次の開発に回すんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05860",
+   "kind": "line",
+   "jp": "でも、そないなことしたら\n土地が足りなくなりまへんか？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05887",
+   "kind": "line",
+   "jp": "山を崩したろ？\nその土で、海を埋め立てるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@058AB",
+   "kind": "line",
+   "jp": "おおっ！{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@058B8",
+   "kind": "line",
+   "jp": "そして\n全ての土地が平らになったところで\n津波が来て海の底にしずむ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@058EB",
+   "kind": "line",
+   "jp": "……つきあったうちが\nアホでしたわ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05915",
+   "kind": "line",
+   "jp": "さあ、今日も\n只深にアタックするぞ！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0593A",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05945",
+   "kind": "line",
+   "jp": "あっ、いたいた\nおーい、只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0595C",
+   "kind": "line",
+   "jp": "あっ、九峪はん\nどないしはったんですか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0597B",
+   "kind": "line",
+   "jp": "只深を探してたんだよ\nどうしたの？\n川をのぞき込んだりして……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@059A7",
+   "kind": "line",
+   "jp": "いや\nちょっと考えごとしてたんや{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@059C1",
+   "kind": "line",
+   "jp": "そうだ\nじゃオレが只深の考えてること\n言い当ててやるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@059E9",
+   "kind": "line",
+   "jp": "ふーん、どうぞ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@059FA",
+   "kind": "line",
+   "jp": "そうだな、只深が考えてるのは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05A10",
+   "kind": "choice",
+   "jp": "晩ごはんのメニューだな\n財テクについてだろ？\n戦争が終わったらどうするか",
+   "en": "",
+   "wide": "1-10,13-21,25,27-35"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05A6E",
+   "kind": "line",
+   "jp": "そやな、おなかもすいてきたし\n……って川のぞきながら\n考える人なんておらへんよ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05AA2",
+   "kind": "line",
+   "jp": "でも、例えば魚を見ちゃったら\nおいしそうとか考えない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05AC7",
+   "kind": "line",
+   "jp": "考えませんて！\n九峪はん\nよっぽど飢えてるんとちゃうか？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05AFC",
+   "kind": "line",
+   "jp": "なあ、なんで川の流れを\nもくもくと見ながら\nそんなこと考えるん？{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05B28",
+   "kind": "line",
+   "jp": "それも、そうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05B37",
+   "kind": "line",
+   "jp": "人が川を見てるときって\nもっといろいろ考えるやろ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05B5B",
+   "kind": "line",
+   "jp": "じゃあ、流しそうめんのことか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05B73",
+   "kind": "line",
+   "jp": "なんで流しそうめんやねん！\nだいたい、流しそうめんで\nなに考えるんや？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05BA2",
+   "kind": "line",
+   "jp": "いや、流しかたとか\n受け取り方のテクニックとかさ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05BC7",
+   "kind": "line",
+   "jp": "ええかげんにしなさい！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05BF3",
+   "kind": "line",
+   "jp": "そうやな\n今はせいいっぱいやっとるけど\n戦争がおわったら、なにしよか……{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05C23",
+   "kind": "line",
+   "jp": "やることは、山ほどあるぜ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05C37",
+   "kind": "line",
+   "jp": "戦争で荒れ果てたこの国を\n豊かにするまでが\nオレたちの役目だからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05C67",
+   "kind": "line",
+   "jp": "……そうやったな\nさすがは九峪はんや！\nちょっと惚れ直したで！{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05C93",
+   "kind": "line",
+   "jp": "ははは、照れるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05CB5",
+   "kind": "line",
+   "jp": "あれ、只深を知らないか？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05CD1",
+   "kind": "line",
+   "jp": "はい\nさきほど庭園でお見かけしましたが{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05CED",
+   "kind": "line",
+   "jp": "よし、行ってみるよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05D03",
+   "kind": "line",
+   "jp": "……やあ只深、そいつは？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05D1E",
+   "kind": "line",
+   "jp": "ああ、九峪はん\n昔の行商仲間ですわ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05D43",
+   "kind": "line",
+   "jp": "これは、これは\n耶麻台国の総大将さま！\nなにかお買い求めいただけませんか{wait}",
+   "en": "",
+   "spk": "4B:020C"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05D7D",
+   "kind": "line",
+   "jp": "昔の知り合いとはいえ\nここで行商されるのは困るんや{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05DA9",
+   "kind": "line",
+   "jp": "いやいや\nこれは総大将様に\nお聞きしてるんだよ{wait}",
+   "en": "",
+   "spk": "4B:020C"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05DD2",
+   "kind": "line",
+   "jp": "……どないします？{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05DDE",
+   "kind": "choice",
+   "jp": "この場からおっぱらえ！\nしょうがない　義理で買ってやるか\n狗根国へ追いやってしまえ！",
+   "en": "",
+   "wide": "0-1,3-10,12-18,21,23-27,32,34-41"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05E4E",
+   "kind": "line",
+   "jp": "ちっ、旧知を頼った\nおれがバカだったな{wait}",
+   "en": "",
+   "spk": "4B:020C"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05E71",
+   "kind": "line",
+   "jp": "さすがは九峪はん\nしっかり断りますな！{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05E90",
+   "kind": "line",
+   "jp": "しかし\nあんなやつとつき合いがあったのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05EB2",
+   "kind": "line",
+   "jp": "ううん、顔見知りなだけや\nまあ、行商の世界でも\nあいつは嫌なやつやったんや{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05EE7",
+   "kind": "line",
+   "jp": "でも、さすが九峪はんや\nかっこよかったで！{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05F07",
+   "kind": "line",
+   "jp": "ははは、ありがと！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05F37",
+   "kind": "line",
+   "jp": "おおきに！{wait}",
+   "en": "",
+   "spk": "4B:020C"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05F49",
+   "kind": "line",
+   "jp": "ほんま、九峪はんも甘いな\nなにも買わんでよかったのに\nしかも、あないな高いモン……{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05F80",
+   "kind": "line",
+   "jp": "だって、せっかく来たんだろ\n買ってやってもいいじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05FAC",
+   "kind": "line",
+   "jp": "そんなんやったら、これからも\n要らんもん、山ほど買わされるで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05FD6",
+   "kind": "line",
+   "jp": "わかったよ\n気をつけるからさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@05FF2",
+   "kind": "line",
+   "jp": "だらしないなー{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06002",
+   "kind": "line",
+   "jp": "そ、そうかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06036",
+   "kind": "line",
+   "jp": "うわ、なにをするんですか！{wait}",
+   "en": "",
+   "spk": "4B:020C"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06050",
+   "kind": "line",
+   "jp": "あちゃー、ずいぶんとカゲキやな{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0606A",
+   "kind": "line",
+   "jp": "あたりまえだ\nあんなやつに\nでかい面されてたまるか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06092",
+   "kind": "line",
+   "jp": "でも、あいつは口が悪いさかい\n行商の間で耶麻台国の評判が\n下がってしまわへんやろうか？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@060D2",
+   "kind": "line",
+   "jp": "あっ、そうか\nそういう考え方もあるか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@060F5",
+   "kind": "line",
+   "jp": "もう、九峪はん\nなんも考えてへんなぁ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06124",
+   "kind": "line",
+   "jp": "よう只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06137",
+   "kind": "line",
+   "jp": "あ、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06148",
+   "kind": "line",
+   "jp": "一緒に町でも歩かないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06164",
+   "kind": "line",
+   "jp": "ああ、いいですね\nうちもそうしたい思てたんですわ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06186",
+   "kind": "line",
+   "jp": "よし、じゃあ行こうぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@061A5",
+   "kind": "line",
+   "jp": "……お城はきゅうくつでかなわんね\n町ではほんとに羽根が伸ばせるわ{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@061D7",
+   "kind": "line",
+   "jp": "す、すみません\nちょっといいですか？{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@061F2",
+   "kind": "line",
+   "jp": "なんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06203",
+   "kind": "line",
+   "jp": "実は私の母が重病で……\n私には用意できないほどの\n大金が必要なのです……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0623C",
+   "kind": "line",
+   "jp": "先ほど、只深様をお見かけして\n声をかけるべきか\n迷ったのですが……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06271",
+   "kind": "line",
+   "jp": "そりゃ、えらいこっちゃな\n九峪はん、どうしましょ？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0628F",
+   "kind": "choice",
+   "jp": "よし、金を貸してやろう\nだれでも、優遇はできないよ\n只深、貸してあげてよ",
+   "en": "",
+   "wide": "0-2,4,6-10,12-16,19-24,28,30-35"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@062F3",
+   "kind": "line",
+   "jp": "ちょっと待って、九峪はん……\nせめて一度\nみんなと相談せんとあきませんて！{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06328",
+   "kind": "line",
+   "jp": "なあに、こんなときは\n迷わず助けてやることが\n大事なんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06355",
+   "kind": "line",
+   "jp": "もうしわけありません！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06369",
+   "kind": "line",
+   "jp": "いいってことさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0637D",
+   "kind": "line",
+   "jp": "……九峪はん\nさっきのことなんですけど……{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0639D",
+   "kind": "line",
+   "jp": "ああ、どうかしたのかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@063B6",
+   "kind": "line",
+   "jp": "勝手にお金を貸したこと\nやっぱり問題やと思うんです{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@063DF",
+   "kind": "line",
+   "jp": "だって、あれはしょうがないだろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@063FB",
+   "kind": "line",
+   "jp": "でもみんなに\nひとこと相談してからでも\n遅くなかったんやないやろか{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06428",
+   "kind": "line",
+   "jp": "なんだよ、良心でやったのに{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06444",
+   "kind": "line",
+   "jp": "財政を預かる身としては\n気をつけて欲しいですわ{wait}",
+   "en": "",
+   "spk": "36:01CF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0646A",
+   "kind": "line",
+   "jp": "ちぇ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0647C",
+   "kind": "line",
+   "jp": "まあ、でも本音言うと\nちょっと見直しましたで\n九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@064A6",
+   "kind": "line",
+   "jp": "そうか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0650A",
+   "kind": "line",
+   "jp": "すまないが\nきみ一人だけを例外として\nあつかえないんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0652E",
+   "kind": "line",
+   "jp": "でないと、次々と\nお金を借りに来る人が\n出てくるだろう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0655D",
+   "kind": "line",
+   "jp": "そ、そんな……{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06571",
+   "kind": "line",
+   "jp": "ちょっと待って！\nわかった\nうちがなんとかするわ{wait}",
+   "en": "",
+   "spk": "36:01C1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06597",
+   "kind": "line",
+   "jp": "ほ、ほんとうですか？{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@065AE",
+   "kind": "line",
+   "jp": "あとで、うちのところに来てえな\nお金はそこで渡すさかい……{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@065DB",
+   "kind": "line",
+   "jp": "ありがとうございます{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@065F3",
+   "kind": "line",
+   "jp": "……それにしても九峪はんは\n融通がきかへんな{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06616",
+   "kind": "line",
+   "jp": "わ、悪かったな！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0662C",
+   "kind": "line",
+   "jp": "誘ってくれはるのもええけど\nもうちょい気配りもできんと……\nもてへんで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0665B",
+   "kind": "line",
+   "jp": "わ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06689",
+   "kind": "line",
+   "jp": "兵隊さん、今日はついてたな\nうちが聞いたからには大丈夫や\nあとでうちのところ、きたってや{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@066D0",
+   "kind": "line",
+   "jp": "九峪はん、さっきのことやけど{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@066E9",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@066FB",
+   "kind": "line",
+   "jp": "うちに頼んでくれたこと……\nうれしかったで{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0671A",
+   "kind": "line",
+   "jp": "人それぞれ得意なことは違うからね\nお金のことは只深に頼むのが一番さ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06753",
+   "kind": "line",
+   "jp": "えへへ、おおきに{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06768",
+   "kind": "line",
+   "jp": "でもそれがわかってるちゅうことは\n九峪はんが、立派な大将てことやね{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06798",
+   "kind": "line",
+   "jp": "あはは、ありがとよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@067BE",
+   "kind": "line",
+   "jp": "おや、今日は只深\n楽しそうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@067D9",
+   "kind": "line",
+   "jp": "うん\nじつは女王になるお人のために\n衣裳を調達したんや{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06804",
+   "kind": "line",
+   "jp": "どれどれ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0680F",
+   "kind": "line",
+   "jp": "へえ、きれいだね\nでもこれ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06821",
+   "kind": "choice",
+   "jp": "自分が着るつもり？\nみんな似合いそうだね\nお金がもったいないな",
+   "en": "",
+   "wide": "2,4-8,10-12,15-19,21,23-30"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06875",
+   "kind": "line",
+   "jp": "そこまで、がめつうないわ{wait}",
+   "en": "",
+   "spk": "36:01C5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0688A",
+   "kind": "line",
+   "jp": "いや、そんな意味じゃ\nなかったんだけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@068A9",
+   "kind": "line",
+   "jp": "もちろん、そうやろうけど\nそういう質問は失礼やで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@068CE",
+   "kind": "line",
+   "jp": "あ、ああ\n……ごめん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@068DF",
+   "kind": "line",
+   "jp": "こういうときは\n素直にきれいな服をほめるもんや{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06902",
+   "kind": "line",
+   "jp": "わかったよ\nなんか只深には\n教わることが多いね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06924",
+   "kind": "line",
+   "jp": "いいや、こういうのは\n気持ちの問題なんや{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06945",
+   "kind": "line",
+   "jp": "……はい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0696A",
+   "kind": "line",
+   "jp": "うん、うちもそう思う！\n女王が一人だけっていうのが\nほんとにもったいないわ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0699C",
+   "kind": "line",
+   "jp": "でも、只深も気がきくね\nもちろん、耶麻台国が\n復興されないとダメだけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@069D0",
+   "kind": "line",
+   "jp": "そうやな……\nこの服がムダにならへんように\nがんばらんとな{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@069F7",
+   "kind": "line",
+   "jp": "ああでもこの服は\n只深が着れるように\nがんばってほしいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06A1E",
+   "kind": "line",
+   "jp": "九峪はん、ええんやで\nそんなこといわんでも{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06A3E",
+   "kind": "line",
+   "jp": "いいや\nせっかく只深が頼んだものなんだ\n只深に着て欲しいんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06A6B",
+   "kind": "line",
+   "jp": "うふふ、おおきに{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06A94",
+   "kind": "line",
+   "jp": "もう……九峪はんは\n女の子の気持ちちゅうもんが\nわかってへんな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06AC1",
+   "kind": "line",
+   "jp": "でもこんなことに\n使えるお金があったのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06ADF",
+   "kind": "line",
+   "jp": "もちろん、ケチなうちが\nちゃんと考えてるんやもの\nそれは大丈夫や！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06B07",
+   "kind": "line",
+   "jp": "それよりも\n女の子にはおしゃれしたいときが\nあるんやで{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06B2C",
+   "kind": "line",
+   "jp": "そういえば、よく女の子は\n洋服とか買いこんでるもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06B51",
+   "kind": "line",
+   "jp": "そういうことや！\nだから女の子には、たまには\nきれいな服を買ってあげる{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06B7A",
+   "kind": "line",
+   "jp": "そういう気配りが必要なんや\nみんなも、それでこそやる気に\nなるっていうもんや{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06BAE",
+   "kind": "line",
+   "jp": "なるほど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06BBB",
+   "kind": "line",
+   "jp": "まあ、がんばってな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06BCD",
+   "kind": "line",
+   "jp": "ああ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06BF2",
+   "kind": "line",
+   "jp": "よっ、只深！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06C07",
+   "kind": "line",
+   "jp": "あ、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06C18",
+   "kind": "line",
+   "jp": "……川を見てるんだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06C30",
+   "kind": "line",
+   "jp": "うん……他の女王候補と違うて\nお供してくれる人がいないんで\nけっこう、ひまなんですわ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06C6A",
+   "kind": "line",
+   "jp": "たしかに伊万里には妹みたいな上乃\n星華には宗像三姉妹\n志野には珠洲がいるし……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06CA7",
+   "kind": "line",
+   "jp": "藤那には弟みたいな閑谷\n香蘭にも優しい紅玉さんがいるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06CD9",
+   "kind": "line",
+   "jp": "うん、うちだけ一人でしょ\nちょっぴりさみしいですわ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06CFE",
+   "kind": "line",
+   "jp": "大丈夫だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06D09",
+   "kind": "choice",
+   "jp": "人それぞれなんだから\n只深は一人でも十分ににぎやかだよ\nご飯でも食べに行こう",
+   "en": "",
+   "wide": "1-2,4-9,13,16-17,20-26,28,30-31,34,36-37"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06D71",
+   "kind": "line",
+   "jp": "う……ん\nまあ、そうなんやけど……{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06D8B",
+   "kind": "line",
+   "jp": "それにさみしくなったら\nオレのところに来ればいい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06DB1",
+   "kind": "line",
+   "jp": "ホンマですか？\nうるさいとか、ジャマやとか\n言いまへんか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06DD9",
+   "kind": "line",
+   "jp": "ああ、大丈夫だよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06DF1",
+   "kind": "line",
+   "jp": "九峪はん、ありがとうございます\n気が楽になりましたわ{wait}",
+   "en": "",
+   "spk": "36:01D2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06E37",
+   "kind": "line",
+   "jp": "なんや、それって\nうちが一人で\nバカ騒ぎしてるみたいやないの！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06E62",
+   "kind": "line",
+   "jp": "あれ、そう？\nそんなつもりじゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06E81",
+   "kind": "line",
+   "jp": "そんなもこんなもありまっかいな{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06E99",
+   "kind": "line",
+   "jp": "一人でも十分にぎやか、ってことは\nバカ騒ぎしとる言うてるんでっせ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06EC8",
+   "kind": "line",
+   "jp": "あ、そうか……\nごめん、言い過ぎたよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06EE9",
+   "kind": "line",
+   "jp": "あきまへん\nうちの心は傷つきましたわ{wait}",
+   "en": "",
+   "spk": "36:01C2"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06F06",
+   "kind": "line",
+   "jp": "オレ、どうすれば……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06F1D",
+   "kind": "line",
+   "jp": "治療費、高うつきまっせ！{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06F36",
+   "kind": "line",
+   "jp": "また金の話かい！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06F67",
+   "kind": "line",
+   "jp": "はあー\nなんか九峪はんて\nええ性格してるわ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06F89",
+   "kind": "line",
+   "jp": "そういわずに食べに行こうぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06FA7",
+   "kind": "line",
+   "jp": "あーあ、気が重いわ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06FC2",
+   "kind": "line",
+   "jp": "いやー、うまいわ\nやっぱり、こういうときは\nうまいものに限るな{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@06FEC",
+   "kind": "line",
+   "jp": "て、さっきまでさんざん\n気が重いとか言ってたのに{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07015",
+   "kind": "line",
+   "jp": "やっぱりこもってたら\nあかんな{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0702D",
+   "kind": "line",
+   "jp": "でも只深、元気になってよかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0704E",
+   "kind": "line",
+   "jp": "おおきに\nよかったら、また誘ってな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07069",
+   "kind": "line",
+   "jp": "ああ、只深が元気になるんなら\nいつでもいいぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07091",
+   "kind": "line",
+   "jp": "九峪はん、ほんまにありがとうな\n……うち、やっぱり一人やない！\nだって九峪はんがいるもん{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@070CC",
+   "kind": "line",
+   "jp": "って……うち\n変なこと言うてしもたかな{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@070EA",
+   "kind": "line",
+   "jp": "いいや\nオレもそう思ってるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07112",
+   "kind": "line",
+   "jp": "さて只深に会いに行くか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07133",
+   "kind": "line",
+   "jp": "あ、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07144",
+   "kind": "line",
+   "jp": "やあ、只深\nん？\nなんかいいにおい……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07166",
+   "kind": "line",
+   "jp": "うちこれから\nごはんにしようと\n思うてたんですけど……{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0718B",
+   "kind": "line",
+   "jp": "うーん\nオレも腹減ってきた……\nごちそうしてくれない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@071B5",
+   "kind": "line",
+   "jp": "……しゃあないな\nほな、食べてかれます？{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@071D4",
+   "kind": "line",
+   "jp": "あ、ありがとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@071E5",
+   "kind": "line",
+   "jp": "な、なんでこんなに貧相なの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07202",
+   "kind": "line",
+   "jp": "すんまへん\n今月は厳しいんですわ{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0721C",
+   "kind": "line",
+   "jp": "世帯じみてるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07229",
+   "kind": "choice",
+   "jp": "今度おごってやるよ\n只深の手料理はおいしいなあ\nもう少し、おかずをつけろよ",
+   "en": "",
+   "wide": "2-8,12,16-22,24-25,27-36"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07292",
+   "kind": "line",
+   "jp": "えーっ！\nやったーぁ!!\nねね、どこ行こか{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@072B2",
+   "kind": "line",
+   "jp": "まあ、まあ\nそうあせるなよ\n今度だって、言ったろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@072DA",
+   "kind": "line",
+   "jp": "……そうやな{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@072E9",
+   "kind": "line",
+   "jp": "でも\n只深の作ったご飯もおいしいね\nいい奥さんになれるぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07318",
+   "kind": "line",
+   "jp": "またまたー\n九峪はんも優しいだんなはんに\nなりそうやね{wait}",
+   "en": "",
+   "spk": "36:01D1"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0733F",
+   "kind": "line",
+   "jp": "えっ？　そうかい\nなはははは\nいやあ、このたくあん、おいしいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07385",
+   "kind": "line",
+   "jp": "つくづく貧乏性やな\n九峪はんて{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@073A1",
+   "kind": "line",
+   "jp": "そうかい？\nオレは只深のご飯\nおいしいと思うよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@073C9",
+   "kind": "line",
+   "jp": "なんでもほめりゃええって\nいうもんでもないで{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@073E6",
+   "kind": "line",
+   "jp": "そうかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@073F8",
+   "kind": "line",
+   "jp": "ニブイなぁ\n来月はぜいたくしようねとか\n言うてくれると張り合いも出るのに{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0742B",
+   "kind": "line",
+   "jp": "ぜいたくは敵だ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07442",
+   "kind": "line",
+   "jp": "はいはい\nじゃ、九峪はんだけ\n毎日、お新香ね{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07466",
+   "kind": "line",
+   "jp": "もしもし？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07492",
+   "kind": "line",
+   "jp": "なに言わはるんですか\n九峪はんが来たせいで\nただでさえ予定外の出費やいうのに{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@074C8",
+   "kind": "line",
+   "jp": "そんなこと言われても\nやっぱりこれじゃさみしいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@074EF",
+   "kind": "line",
+   "jp": "でも、やっぱり無理ですわ\n九峪はんが\nもっと稼いでくれればねぇ……{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0751D",
+   "kind": "line",
+   "jp": "そ、そうか……\nわかった\n我慢するよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0753E",
+   "kind": "line",
+   "jp": "それから\n請求書は回しときますさかいな{wait}",
+   "en": "",
+   "spk": "36:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0755C",
+   "kind": "line",
+   "jp": "金まで取るのかよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07585",
+   "kind": "line",
+   "jp": "さて、只深はどこかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0759F",
+   "kind": "line",
+   "jp": "あら、九峪はん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@075B1",
+   "kind": "line",
+   "jp": "やあ只深\nこれからちょっとつき合わないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@075D6",
+   "kind": "line",
+   "jp": "へへぇ、誘ってるんですか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@075EE",
+   "kind": "line",
+   "jp": "まあ、そうなるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07603",
+   "kind": "line",
+   "jp": "ほな、買い物でも行きまへんか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0761E",
+   "kind": "line",
+   "jp": "へえ、只深が\n買い物に誘うなんて珍しいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07645",
+   "kind": "line",
+   "jp": "欲しいものがありますねん\nいけまへんか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07663",
+   "kind": "line",
+   "jp": "いけなくはないよ\n買い物に行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07686",
+   "kind": "line",
+   "jp": "今日は、九峪はんに\nええモノ、買うたげます{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@076A9",
+   "kind": "line",
+   "jp": "ほんと？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@076BA",
+   "kind": "line",
+   "jp": "いつもお世話になってますさかいな{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@076D5",
+   "kind": "line",
+   "jp": "なんか悪いな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@076E9",
+   "kind": "line",
+   "jp": "この服なんか\nどうですやろ？{wait}",
+   "en": "",
+   "spk": "36:01CA"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07701",
+   "kind": "line",
+   "jp": "いいのかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0770A",
+   "kind": "choice",
+   "jp": "気を使わなくていいよ\n大事にするよ！\n現金にして欲しいな",
+   "en": "",
+   "wide": "1,3-9,13-17,21-23,25-27"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0775E",
+   "kind": "line",
+   "jp": "え？　そうかな\nうち、喜んでもらえると\n思とったのに{wait}",
+   "en": "",
+   "spk": "36:01CE"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07783",
+   "kind": "line",
+   "jp": "確かにうれしいけど\n別にそこまで気を使ってくれる\n必要はないよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@077B5",
+   "kind": "line",
+   "jp": "そう？\nなーんか、思いっきり\n張り合いなくしてしもたわ{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@077DC",
+   "kind": "line",
+   "jp": "だって\nオレはどう言えばいいんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@077FB",
+   "kind": "line",
+   "jp": "こういうときは\n素直にありがとうって\n受け取って欲しいもんや{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07827",
+   "kind": "line",
+   "jp": "わかったよ、ありがとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0783F",
+   "kind": "line",
+   "jp": "どういたしまして\n……でもちょっと\n言うのが遅いわ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07881",
+   "kind": "line",
+   "jp": "うん、よろこんでもろて\nうちもうれしいわ！{wait}",
+   "en": "",
+   "spk": "36:01C6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0789F",
+   "kind": "line",
+   "jp": "只深がいいもの\nプレゼントしてくれたからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@078C5",
+   "kind": "line",
+   "jp": "……なんやすごい\nドキドキしてるんやで{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@078E3",
+   "kind": "line",
+   "jp": "……只深の気持ちが\nこもってるのがよくわかるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0790B",
+   "kind": "line",
+   "jp": "そう？{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07917",
+   "kind": "line",
+   "jp": "只深\nお礼は必ずさせてもらうよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07937",
+   "kind": "line",
+   "jp": "いいですわ\n九峪はんの気持ちだけ\nもらっときます！{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0797B",
+   "kind": "line",
+   "jp": "えらい冷めたお人やな{wait}",
+   "en": "",
+   "spk": "36:01C7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07990",
+   "kind": "line",
+   "jp": "だって現金が一番\n使い勝手がいいじゃん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@079B8",
+   "kind": "line",
+   "jp": "……九峪はんに贈るんは\nこの服やない\nうちの気持ちがはじめにあるんよ{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@079EA",
+   "kind": "line",
+   "jp": "その気持ちはお金では\n買えへんもんです{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07A0A",
+   "kind": "line",
+   "jp": "……ということで\n九峪はんもまだまだやね{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07A29",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07A42",
+   "kind": "line",
+   "jp": "さて、只深を海にでも誘おうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07A61",
+   "kind": "line",
+   "jp": "あっ、九峪はん\nこんなところでどないしはったん？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07A84",
+   "kind": "line",
+   "jp": "おっ只深、ちょうどよかった\n一緒に海へ行かないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07AAF",
+   "kind": "line",
+   "jp": "海ですか、いいでんなぁ\nちょうどうちも\nそう思っとったんや{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07AD8",
+   "kind": "line",
+   "jp": "よし決まった\nそれじゃ、いこうぜ\nオレたちの青春の海へ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B10",
+   "kind": "line",
+   "jp": "そういえばこのあいだも\n只深と海に来たよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B36",
+   "kind": "line",
+   "jp": "あれ、そうやった？{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B48",
+   "kind": "line",
+   "jp": "あれ、こなかったっけ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B60",
+   "kind": "line",
+   "jp": "九峪はん……\nそれって誰かとうちとを\n勘違いしてはりません？{wait}",
+   "en": "",
+   "spk": "36:01D0"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B8C",
+   "kind": "line",
+   "jp": "あ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07B9B",
+   "kind": "line",
+   "jp": "まったく、失礼な話やなぁ\n九峪はんには記憶力ってもんが\nありまへんのんか？{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07BD2",
+   "kind": "line",
+   "jp": "いいやぁ、ごめん\nそ、その……たんなる勘違いでさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07BFA",
+   "kind": "line",
+   "jp": "たんなるやてぇ？{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07C0C",
+   "kind": "line",
+   "jp": "ご、ごめん\nなんでもするからさ\n機嫌直してくれよ　な、只深{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07C3B",
+   "kind": "line",
+   "jp": "ほんまやな\nほんまに、なんでもやな{wait}",
+   "en": "",
+   "spk": "36:01D7"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07C55",
+   "kind": "line",
+   "jp": "あ、ああ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07C66",
+   "kind": "line",
+   "jp": "そやったら\nまず……{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07C98",
+   "kind": "line",
+   "jp": "財布もほしぃなあ\nそれから、靴も……{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07CB7",
+   "kind": "line",
+   "jp": "助けてくれぇ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07CCC",
+   "kind": "line",
+   "jp": "まぁ、いい機会やから\nいじめといたろ……\n楽しいなぁ　ふふふ{wait}",
+   "en": "",
+   "spk": "36:01D6"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07D09",
+   "kind": "line",
+   "jp": "最近の只深、なんか怒ってるよなぁ\nなんとか、機嫌を\n直してもらわないとなぁ……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07D3D",
+   "kind": "line",
+   "jp": "お、噂をすれば……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07D55",
+   "kind": "line",
+   "jp": "只深は元気がないよな\n誘っても大丈夫かな……\nとりあえず、行くだけ行ってみるか{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07D93",
+   "kind": "line",
+   "jp": "九峪様、それはお待ち下さい\n只深様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07DD2",
+   "kind": "line",
+   "jp": "やっぱりそうか\nじゃどうすればいいんだ……{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07DEB",
+   "kind": "choice",
+   "jp": "あきらめて他の女の子を誘うか\n嵩虎にはげましてもらおう",
+   "en": "",
+   "wide": "0-4,6-8,10,12-13,17-26"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07E3A",
+   "kind": "line",
+   "jp": "しかたない\nしばらくほうっておこう……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07E72",
+   "kind": "line",
+   "jp": "はい\n嵩虎様をお呼びします{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07E95",
+   "kind": "line",
+   "jp": "九峪様\nいったいなにが……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07EAE",
+   "kind": "line",
+   "jp": "実は只深に元気がないんだ\nで、おまえから励ましてやって\nもらいたいんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07EE4",
+   "kind": "line",
+   "jp": "は、はあ{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07EFA",
+   "kind": "line",
+   "jp": "只深様、嵩虎ですが……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07F17",
+   "kind": "line",
+   "jp": "なんの用です？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07F2C",
+   "kind": "line",
+   "jp": "只深様、近頃お元気がないと\n聞きまして……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07F56",
+   "kind": "line",
+   "jp": "そうでっか……{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07F6A",
+   "kind": "line",
+   "jp": "……早く元気になって下さい{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07F88",
+   "kind": "line",
+   "jp": "……もう大丈夫やで\n嵩虎はんのおかげで\n元気出てきたわ　おおきにな{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07FBE",
+   "kind": "line",
+   "jp": "お礼なら、九峪様に……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07FD6",
+   "kind": "line",
+   "jp": "……やあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07FE7",
+   "kind": "line",
+   "jp": "九峪はん……{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@07FFC",
+   "kind": "line",
+   "jp": "只深様に元気がないので\n私に励ますようにと……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@08027",
+   "kind": "line",
+   "jp": "そうでっか……{wait}",
+   "en": "",
+   "spk": "36:01CC"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0803B",
+   "kind": "line",
+   "jp": "では私はこれで……{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@0804E",
+   "kind": "line",
+   "jp": "お、オレも行くよ\n……只深、元気出せよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/FIE_C_06@08074",
+   "kind": "line",
+   "jp": "九峪はん\nおおきに……{wait}",
+   "en": "",
+   "spk": "36:01C3"
+  }
+ ]
+}

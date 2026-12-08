@@ -1,0 +1,954 @@
+{
+ "file": "EVENT1/REN_C_07.EVE",
+ "sha1": "c4336cc0f99cf997c688223b0daf8de2d2d5b0b0",
+ "copies": [
+  "disc2/EVENT1/REN_C_07.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/REN_C_07@00384",
+   "kind": "line",
+   "jp": "……九峪\n最近、精進を怠っていないか？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@003A7",
+   "kind": "line",
+   "jp": "私のところに来い\n訓練につきあってやらんでもないぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@003D3",
+   "kind": "line",
+   "jp": "……九峪\n忙しさにかまけて\n精進を怠っていないか？{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@003FB",
+   "kind": "line",
+   "jp": "おまえのバカにつきあうのも\n面倒だが、これもお役目……\nつべこべ言わず、私のところに来い{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0043E",
+   "kind": "line",
+   "jp": "……九峪\n忙しさにかまけて\n精進を怠っていないか？{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00466",
+   "kind": "line",
+   "jp": "おまえのバカにつきあうのも\n面倒だが、これもお役目……\nつべこべ言わず、私のところに来い{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@004A9",
+   "kind": "line",
+   "jp": "……九峪\nおまえのバカにつきあうのも\nつくづくうんざりではあるが……{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@004D8",
+   "kind": "line",
+   "jp": "今週もまた、おまえの暇つぶしに\nつきあってやる……\n待ってるからな……忘れるなよ{wait}",
+   "en": "",
+   "spk": "0D:00D6"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00514",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00521",
+   "kind": "line",
+   "jp": "よお、清瑞\n今年ももうすぐ終わりだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00546",
+   "kind": "line",
+   "jp": "ああ、この一年\nなんとか九峪を無事に守れたな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0056C",
+   "kind": "line",
+   "jp": "おお、清瑞には感謝してるぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00583",
+   "kind": "line",
+   "jp": "しかし、狗根国の奴らを倒さないと\n安全なんてないんだよなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@005B5",
+   "kind": "line",
+   "jp": "そうだな……\nどうだ？　神事は大事と言う\n初詣に行き、戦勝祈願をしないか？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@005EF",
+   "kind": "line",
+   "jp": "うーん、どうしようかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00607",
+   "kind": "line",
+   "jp": "行った方がいいと思うぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00624",
+   "kind": "line",
+   "jp": "九峪\n今頃の季節になると\n潮干狩りができるらしいぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00650",
+   "kind": "line",
+   "jp": "清瑞が潮干狩り？\nなんかピンとこないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00676",
+   "kind": "line",
+   "jp": "どんな状況だろうと\n食料を調達し生き延びる！\nそれが忍びだ{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@006A7",
+   "kind": "line",
+   "jp": "まさか\nその訓練とか言わないよな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@006C8",
+   "kind": "line",
+   "jp": "察しがいいな{wait}",
+   "en": "",
+   "spk": "0D:00DB"
+  },
+  {
+   "id": "EVENT1/REN_C_07@006D8",
+   "kind": "line",
+   "jp": "潮干狩りが訓練になるのか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@006F8",
+   "kind": "line",
+   "jp": "……\nとにかく、待っているぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00716",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00723",
+   "kind": "line",
+   "jp": "やあ清瑞、なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0073C",
+   "kind": "line",
+   "jp": "もうすぐ七夕だ\n城下はずいぶん賑わっているようだ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00764",
+   "kind": "line",
+   "jp": "こういうときは町を巡回して\nなにも起こらないか\nきちんと監視した方がいいだろう{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0079B",
+   "kind": "line",
+   "jp": "へえ、そういえば\nもう、そんな時期なんだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@007BF",
+   "kind": "line",
+   "jp": "そうだ\n巡回に行くのなら\nもちろん私が護衛につく{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@007E6",
+   "kind": "line",
+   "jp": "それって、ようするに\n七夕に一緒に行かないか、って\nことじゃないのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0081B",
+   "kind": "line",
+   "jp": "なにを勘違いしている！\nあくまでも巡回が目的だ{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00841",
+   "kind": "line",
+   "jp": "わかったよ\n予定と相談してみる\nほんと、素直じゃないんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00872",
+   "kind": "line",
+   "jp": "なに!?{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0087F",
+   "kind": "line",
+   "jp": "なんでもないよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00893",
+   "kind": "line",
+   "jp": "いいな！\nあくまで巡回だぞ！{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@008B2",
+   "kind": "line",
+   "jp": "九峪、ちょっといいか{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@008C7",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@008D9",
+   "kind": "line",
+   "jp": "そろそろ\n九峪にも遊泳の訓練を\nしておかねばと思ってな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00904",
+   "kind": "line",
+   "jp": "それって、いわゆる海水浴か\nいいねぇ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00927",
+   "kind": "line",
+   "jp": "なにをのんきなことを！\nこれはあくまでも訓練だ\n手加減はなしだぞ!!{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00958",
+   "kind": "line",
+   "jp": "ああ、わかったよ！\nちぇっ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00975",
+   "kind": "line",
+   "jp": "では、待っているからな{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0098F",
+   "kind": "line",
+   "jp": "九峪\nもうすぐ、夏祭りだな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@009AA",
+   "kind": "line",
+   "jp": "へえ、夏祭りか！\nいいな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@009C5",
+   "kind": "line",
+   "jp": "で、行く予定はあるのか？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@009DD",
+   "kind": "line",
+   "jp": "そうだなぁ\nたまには……な{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@009F8",
+   "kind": "line",
+   "jp": "私はそうは思わんが……\nまぁ、たまには、な\nとにかく、護衛が必要だな……{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00A2C",
+   "kind": "line",
+   "jp": "って、それはつまり\n「私も夏祭りに連れてって」って\nことじゃないのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00A60",
+   "kind": "line",
+   "jp": "いいや、あくまでも護衛だ\n危機感に乏しい\n我が軍の総大将のためにな{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00A95",
+   "kind": "line",
+   "jp": "でも、行けるかどうか\nわからないぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00AB5",
+   "kind": "line",
+   "jp": "では、待ってるからな{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00AC9",
+   "kind": "line",
+   "jp": "待ってるって……\nやっぱり行きたいんじゃないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00AF2",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00AFF",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00B11",
+   "kind": "line",
+   "jp": "今夜は仲秋の名月だ\n月見をするなら\n私を護衛につけろ！{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00B3F",
+   "kind": "line",
+   "jp": "いよいよ秋だな\nようするに……\n月見をしないかってことか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00B6A",
+   "kind": "line",
+   "jp": "そんなことは言ってないが\n行くのなら必ず一声かけてくれ{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00B98",
+   "kind": "line",
+   "jp": "九峪\nそろそろ秋祭りの時期らしいな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00BB8",
+   "kind": "line",
+   "jp": "ああ、もうそんな時期なのか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00BD6",
+   "kind": "line",
+   "jp": "九峪は行くのか？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00BEA",
+   "kind": "line",
+   "jp": "そうだな……\nまだ決めてないけど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00C08",
+   "kind": "line",
+   "jp": "行くのなら\n一声かけてくれ\n護衛が必要だからな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00C2F",
+   "kind": "line",
+   "jp": "ああ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00C41",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00C4E",
+   "kind": "line",
+   "jp": "おう、清瑞か\nこの寒いのに元気だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00C71",
+   "kind": "line",
+   "jp": "当然だ\n日頃の鍛錬を怠っていないからな\nそれよりも外を見てみるがいい{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00CA4",
+   "kind": "line",
+   "jp": "お、雪だ！\nどうりで寒いわけだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00CC2",
+   "kind": "line",
+   "jp": "こんなときは雪中訓練に限る\nそう思わないか？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00CE7",
+   "kind": "line",
+   "jp": "どうしてそうなるんだ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D00",
+   "kind": "line",
+   "jp": "つべこべ言わず\n私と訓練に行くのだ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D21",
+   "kind": "line",
+   "jp": "おいおい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D32",
+   "kind": "line",
+   "jp": "では、待っているぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D46",
+   "kind": "line",
+   "jp": "って、あいつ\nなんの訓練するつもりなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D6B",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D78",
+   "kind": "line",
+   "jp": "ああ、清瑞か\nどうかしたのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00D96",
+   "kind": "line",
+   "jp": "実は……\nこいつの刃こぼれがひどくてな\n新しい物を手にいれたいのだが……{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00DC9",
+   "kind": "line",
+   "jp": "なんだ、武器を\n交換しに行きたいのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00DE5",
+   "kind": "line",
+   "jp": "でも、オレが\nわざわざついていく必要もないだろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E0D",
+   "kind": "line",
+   "jp": "いや……ある{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E1C",
+   "kind": "line",
+   "jp": "なんだよ……\nやけにきっぱり言うな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E3B",
+   "kind": "line",
+   "jp": "只深だ\nあいつを説得してほしい{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E57",
+   "kind": "line",
+   "jp": "なるほどねぇ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E6D",
+   "kind": "line",
+   "jp": "財政ひっぱくを理由に\nまともな刀をよこさん{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00E90",
+   "kind": "line",
+   "jp": "なるほどな……\n予定があけばいくからさ\nそれでいいだろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00EBB",
+   "kind": "line",
+   "jp": "よかろう\nでは待っているぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00ED8",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00EE5",
+   "kind": "line",
+   "jp": "な、なんだ清瑞\nどこから、現れたんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F07",
+   "kind": "line",
+   "jp": "私の新しい技の稽古を\n手伝ってもらいたいんだが……{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F30",
+   "kind": "line",
+   "jp": "オレがいないとだめなのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F4A",
+   "kind": "line",
+   "jp": "そういうことだ\nでは待ってるからな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F6A",
+   "kind": "line",
+   "jp": "九峪！{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F78",
+   "kind": "line",
+   "jp": "なんだ、清瑞？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00F8E",
+   "kind": "line",
+   "jp": "最近、城下では下着泥棒が\n出没してるらしい{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00FB6",
+   "kind": "line",
+   "jp": "オ、オレじゃないぞ！\n絶対、オレじゃないからな!!{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@00FE1",
+   "kind": "line",
+   "jp": "どうしてそんなに強く否定する\nなにかやましいことがあるのか？{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0100B",
+   "kind": "line",
+   "jp": "……とにかくそいつを退治したい\nつき合ってくれるな？{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01031",
+   "kind": "line",
+   "jp": "そうだな\nひまがあれば行ってやるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01050",
+   "kind": "line",
+   "jp": "よし！\nでは待っているぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0106C",
+   "kind": "line",
+   "jp": "九峪！{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0107A",
+   "kind": "line",
+   "jp": "ああ、清瑞か\nなんだよ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01095",
+   "kind": "line",
+   "jp": "最近、九峪の行動には\nムダな時間が多すぎる{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@010BC",
+   "kind": "line",
+   "jp": "だらだらと時間を浪費するようでは\n耶麻台国軍の総大将はつとまらんぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@010F3",
+   "kind": "line",
+   "jp": "それで？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01104",
+   "kind": "line",
+   "jp": "私が、九峪のために\n一肌、脱いでやろうというのだ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0112B",
+   "kind": "line",
+   "jp": "それって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0113E",
+   "kind": "line",
+   "jp": "待て、しゃべる前から\n完全に予測できるボケはやめろ\nそれも時間の無駄だ{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01175",
+   "kind": "line",
+   "jp": "そ、そうか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01189",
+   "kind": "line",
+   "jp": "とにかく、待ってるからな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0119F",
+   "kind": "line",
+   "jp": "わかった……\nよく考えてから決めるから{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@011C1",
+   "kind": "line",
+   "jp": "では{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@011D1",
+   "kind": "line",
+   "jp": "九峪、ちょっといいか{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@011E6",
+   "kind": "line",
+   "jp": "なんだ、清瑞か{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@011FC",
+   "kind": "line",
+   "jp": "失礼な\nなんだとはひどい物言いだな{wait}",
+   "en": "",
+   "spk": "0D:00DC"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0121A",
+   "kind": "line",
+   "jp": "じゃあ、一夜を共にしたこともある\nオレの愛する清瑞さん！\nキミ、いったいどうしたんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0125A",
+   "kind": "line",
+   "jp": "九峪に、煙幕の使い方を伝授しよう{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0127B",
+   "kind": "line",
+   "jp": "ビクッ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@0128C",
+   "kind": "line",
+   "jp": "敵に背を向けるのは\n恥ずべきことと思うだろうが……{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@012B4",
+   "kind": "line",
+   "jp": "退くべきときは退く……\n軍団の長としては\n戦いに勝つために必要なことなのだ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@012EC",
+   "kind": "line",
+   "jp": "だから、煙幕か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01304",
+   "kind": "line",
+   "jp": "そのとおり{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01312",
+   "kind": "line",
+   "jp": "わかったよ\n愛する清瑞のために……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01333",
+   "kind": "line",
+   "jp": "冗談も過ぎると\n痛い目を見るぞ？{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01352",
+   "kind": "line",
+   "jp": "わ、わかったから\nそのどこからでも\n襲ってくる刀を納めろって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01380",
+   "kind": "line",
+   "jp": "待っているからな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01392",
+   "kind": "line",
+   "jp": "都合つけて、いけたらいくよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@013AF",
+   "kind": "line",
+   "jp": "九峪{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@013BC",
+   "kind": "line",
+   "jp": "うわっ！　清瑞！\nどうして、おまえは\n突然現れるんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@013E9",
+   "kind": "line",
+   "jp": "のんびり挨拶をしながら\n現れる忍びなどいない\nところで、ずいぶんとヒマそうだな{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01420",
+   "kind": "line",
+   "jp": "そんなことはないぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01439",
+   "kind": "line",
+   "jp": "わかった、鍛えなおしてやろう{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01451",
+   "kind": "line",
+   "jp": "おいおい\n会話が一方的じゃないか\nオレは鍛えてほしくなんかないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@01486",
+   "kind": "line",
+   "jp": "体が動かなければ\nいざというときに泣きを見るぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@014AB",
+   "kind": "line",
+   "jp": "まぁ、言われてみれば\n確かにそうだろうけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/REN_C_07@014D2",
+   "kind": "line",
+   "jp": "では、待っているぞ{wait}",
+   "en": "",
+   "spk": "0D:00D5"
+  },
+  {
+   "id": "EVENT1/REN_C_07@014E6",
+   "kind": "line",
+   "jp": "お～い{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

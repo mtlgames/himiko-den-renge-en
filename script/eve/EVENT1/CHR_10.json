@@ -1,0 +1,1311 @@
+{
+ "file": "EVENT1/CHR_10.EVE",
+ "sha1": "485811d0f4dd7810177cf5ff4e5200993bf4255b",
+ "copies": [
+  "disc2/EVENT1/CHR_10.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/CHR_10@0020F",
+   "kind": "line",
+   "jp": "確か亜衣さんから聞いた場所って\nここだったと思ったけど……\nなんだか薄気味悪いところだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00275",
+   "kind": "line",
+   "jp": "……九峪様\nあけましておめでとうございます{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@002BF",
+   "kind": "line",
+   "jp": "わっ！　あ、亜衣さんか\nびっくりした……\nあっ、あけましておめでとう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@002E7",
+   "kind": "line",
+   "jp": "そ、それにしても……\nずいぶんと古い神社だね……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00316",
+   "kind": "line",
+   "jp": "すてきな神社だと思いませんか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00337",
+   "kind": "line",
+   "jp": "う～ん、すてきっていうよりも\n不気味な神社って感じだけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00369",
+   "kind": "line",
+   "jp": "うふふ、その不気味さが\nすてきなんじゃありませんか\nこのただよう妖気、たまりませんわ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@003A2",
+   "kind": "line",
+   "jp": "さあ、九峪様\nこの妖気がおさまらないうちに\nお参りをすませましょう{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@003D9.0",
+   "kind": "choice",
+   "jp": "よし、お参りしよう",
+   "en": "",
+   "wide": "0-3,5-8"
+  },
+  {
+   "id": "EVENT1/CHR_10@003D9.1",
+   "kind": "choice",
+   "jp": "本当に御利益あるのか？",
+   "en": "",
+   "wide": "2,6-10"
+  },
+  {
+   "id": "EVENT1/CHR_10@003D9.2",
+   "kind": "choice",
+   "jp": "こんなところ嫌だ",
+   "en": "",
+   "wide": "0-5,7"
+  },
+  {
+   "id": "EVENT1/CHR_10@0048B",
+   "kind": "line",
+   "jp": "（今年こそ、どうか\n　亜衣さんといい仲に\n　なれますように……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@004BF",
+   "kind": "line",
+   "jp": "素晴らしい盆栽と\nかっこいい土偶に\n巡り逢えますように……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@004FF",
+   "kind": "line",
+   "jp": "亜衣さんはなにを願ったの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0051E",
+   "kind": "line",
+   "jp": "って、口に出していってるじゃん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00543",
+   "kind": "line",
+   "jp": "あら、この世の中\n目にしたもの、耳にしたものが\nすべてとは限りませんわよ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00576",
+   "kind": "line",
+   "jp": "そ、そうなんだ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0058C",
+   "kind": "line",
+   "jp": "ですから、私が本当に\nなにをお祈りしたかは永遠の謎……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@005BB",
+   "kind": "line",
+   "jp": "ところで\n九峪様はなにを\nお願いなさったのですか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@005E1",
+   "kind": "line",
+   "jp": "えっ、あっ、ああ……\nオレも亜衣さんと\n似たようなことだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0060E",
+   "kind": "line",
+   "jp": "そうなのですか\nようやく九峪様の美的センスも\nよくなってきたようですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0063F",
+   "kind": "line",
+   "jp": "そ、そうだね\nはは、はははは{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0065A",
+   "kind": "line",
+   "jp": "ふふふ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@006CC",
+   "kind": "line",
+   "jp": "（うう、やっぱり\n　まわりが気になって\n　お参りどこじゃないよ……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@006FC",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0070B",
+   "kind": "line",
+   "jp": "（いったい、なにをお願い\n　してるんだ？　亜衣さんは…\n　長い、長すぎるぞ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0074C",
+   "kind": "line",
+   "jp": "九峪様のこと\nたくさんお願いして\nおきましたからね……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00792",
+   "kind": "line",
+   "jp": "そ、それはどうも……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@007A9",
+   "kind": "line",
+   "jp": "……祈願の内容を\n聞きたくないのですか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@007D4",
+   "kind": "line",
+   "jp": "い、いえ\n結構です……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@007F4",
+   "kind": "line",
+   "jp": "つまらないですね\nたとえば……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0080C",
+   "kind": "line",
+   "jp": "さ、さあ、お参りもすんだことだし\nそろそろ戻ろうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0084C",
+   "kind": "line",
+   "jp": "なにを言ってるんですか！\nこれからまだ\n何カ所もまわるんですよ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00877",
+   "kind": "line",
+   "jp": "えっ……\nもう、帰らない？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0089B",
+   "kind": "line",
+   "jp": "さあ、早く行かないと\n日が暮れてしまいますわ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0093C",
+   "kind": "line",
+   "jp": "わっ、あ、亜衣さん？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0099F",
+   "kind": "line",
+   "jp": "まあ！\n九峪様にはまだ美的センスが\n足りないみたいですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@009CA",
+   "kind": "line",
+   "jp": "そんな方と一緒にいると\n私の美的センスも\n疑われてしまいますわ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@009FF",
+   "kind": "line",
+   "jp": "ちょ、ちょっと亜衣さん！？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00A21",
+   "kind": "line",
+   "jp": "申し訳ありませんが\nお先に失礼させていただきます！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00A83",
+   "kind": "line",
+   "jp": "こんなところに\nおいてかないでくれぇ～！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00CAA",
+   "kind": "line",
+   "jp": "あら、九峪様\nいらして下さったんですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00CD3",
+   "kind": "line",
+   "jp": "なんだか貝探しをしている\n亜衣さんを想像してたら\nとても楽しそうだったから{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00D12",
+   "kind": "line",
+   "jp": "そうですか？\nよろしければ\n私の手伝いをしていただけません？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00D45",
+   "kind": "line",
+   "jp": "手伝い？\n別に構わないけど\n貝を探せばばいいの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00D76",
+   "kind": "line",
+   "jp": "ええ\n私の美的感覚にマッチした\nきれいな貝をお願いします{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00DF8",
+   "kind": "line",
+   "jp": "う～ん、亜衣さんに似合う貝か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00E8F",
+   "kind": "line",
+   "jp": "あっ、これはなかなかきれいな貝だ\nこれなんか亜衣さんにぴったりだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00EB7",
+   "kind": "line",
+   "jp": "よし、とりあえず亜衣さんに\n見せてあげよう！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00F5C",
+   "kind": "line",
+   "jp": "どうだい、亜衣さん\nかなりいけてるだろ、この貝{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00F8C",
+   "kind": "line",
+   "jp": "……ダメです\n私の美的感覚にそむいてますわ\nもっと、美しいものでないと……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@00FC9",
+   "kind": "line",
+   "jp": "そ、そうかな……\nこれ以上きれいな貝なんて\nそうそう見つからないよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01003",
+   "kind": "line",
+   "jp": "そんなことありませんわ\nもっとよく探せば\nかならず見つかります{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0102C",
+   "kind": "line",
+   "jp": "う～ん、わかった\nもう少しがんばってみるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0105F",
+   "kind": "line",
+   "jp": "どうだい、亜衣さん\nこれなら文句なしだろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0108D",
+   "kind": "line",
+   "jp": "…うーん、たしかに少しは\n私の美的感覚に近づいてますけど\nそれ以上のものでないと……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@010D3",
+   "kind": "line",
+   "jp": "これ以上……ねえ……\nそれってかなり難しいよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01103",
+   "kind": "line",
+   "jp": "そんなことありませんわ\nもっともっとよく探せば\nかならず見つかります{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0112F",
+   "kind": "line",
+   "jp": "う～ん、わかった\nもう少しがんばってみるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01192",
+   "kind": "line",
+   "jp": "う～ん\nあさりで近づいてるんだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@011A9",
+   "kind": "line",
+   "jp": "亜衣さんのセンスって\n結構どころか\nかなり人とずれてるってことか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@011D3",
+   "kind": "line",
+   "jp": "だとしたら……\nこれ……かな……\nとりあえず見せてみるか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0125A",
+   "kind": "line",
+   "jp": "亜衣さん……\nこんなのじゃ……ダメだよね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01287",
+   "kind": "line",
+   "jp": "それですわ！\nそれこそ私が捜し求めていた\n美しさですわ!!{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@012BA",
+   "kind": "line",
+   "jp": "こ、これが？\nこんなのが!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@012DE",
+   "kind": "line",
+   "jp": "この魅力的な黒光り！\n愛くるしい形……\nそしてこの統一感!!{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0130F",
+   "kind": "line",
+   "jp": "これこそ\n私が捜していた芸術ですわ！\nありがとうございます、九峪様！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0134B",
+   "kind": "line",
+   "jp": "う、うん\n喜んでくれてオレも嬉しいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01362",
+   "kind": "line",
+   "jp": "（なんとなく\n　亜衣さんのセンスが\n　わかってきた気がする……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@013AD",
+   "kind": "line",
+   "jp": "今日は亜衣さんと七夕か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@014E4",
+   "kind": "line",
+   "jp": "あ～\nやっぱりこうなるんだぁ～！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01504",
+   "kind": "line",
+   "jp": "やりました九峪様！\n台風祈願をした甲斐がありました！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01530",
+   "kind": "line",
+   "jp": "そんな祈願しないでくれ～！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01597",
+   "kind": "line",
+   "jp": "九峪様、雷ですよ　雷！\nもう、最高!!{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0169D",
+   "kind": "line",
+   "jp": "うっわー、このよどみ……\nまったく底が見えないや……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@016CC",
+   "kind": "line",
+   "jp": "ああ……\nこの景色を見ていると\n心が洗われるようだわ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@016F9",
+   "kind": "line",
+   "jp": "亜衣さんは楽しそうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0171A",
+   "kind": "line",
+   "jp": "ええ\nとてもすばらしい景色を見て\n心がわきたっております{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01748",
+   "kind": "line",
+   "jp": "すばらしい……ねえ……\nこんな海に落ちたら…{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01795",
+   "kind": "line",
+   "jp": "う、うわぁ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@017AA",
+   "kind": "line",
+   "jp": "あっ、九峪様\nそこらへんは滑りやすいので……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@017CD",
+   "kind": "line",
+   "jp": "って、遅いぜ！\n亜衣さん……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@017FB",
+   "kind": "line",
+   "jp": "まぁ、九峪さまったら\nこんなよどんだ海で泳ごうなんて\nす・て・き{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0183B",
+   "kind": "line",
+   "jp": "泳がないって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01C6D",
+   "kind": "line",
+   "jp": "う～、寒い……\n亜衣さん、先に行ってるって\n言ったけど、どこにいるのかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01C9C",
+   "kind": "line",
+   "jp": "……うん？\nなんだ、あの変な形の雪像は……\nもしかすると……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01FD1",
+   "kind": "line",
+   "jp": "あら、九峪様\nおこしになられたのですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@01FEE",
+   "kind": "line",
+   "jp": "やあ、亜衣さん\nそれにしても……\nすごい雪像だね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02020",
+   "kind": "line",
+   "jp": "どうですか？\nとても精かんな\nすばらしい雪像でしょう？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02069",
+   "kind": "line",
+   "jp": "えっ？　そ、そうだな……\n精かんというよりは\n巨漢……て感じかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@020A4",
+   "kind": "line",
+   "jp": "そうですか？\nこんなにたくましそうなのに{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@020BF",
+   "kind": "line",
+   "jp": "まあ、たくましそうではあるけどね\nある意味では……だけど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@020F3",
+   "kind": "line",
+   "jp": "まあ、いいですわ\nこれよりも、もっとすごいのを\n私、作りましたもの{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0212C",
+   "kind": "line",
+   "jp": "うん？\nこれよりもっとすごいやつ？？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0215D",
+   "kind": "line",
+   "jp": "ええ、あれです{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0219F",
+   "kind": "line",
+   "jp": "な、なんだありゃ!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@021C2",
+   "kind": "line",
+   "jp": "私が作りあげた最高傑作ですわ！\nじっくりと私の芸術性を\n堪能して下さいね、九峪様{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02208",
+   "kind": "line",
+   "jp": "ははは、はは……\n(どうやったら\n　あんなのが作れるんだよー！){wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02379",
+   "kind": "line",
+   "jp": "やあ、亜衣さん\nなんだか気になっちゃって……\n占ってよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@023C4",
+   "kind": "line",
+   "jp": "いらしていただいて\nありがとうございます\nでは、そちらにお座りください{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0243C",
+   "kind": "line",
+   "jp": "これから占ってもらうなんて\nどきどきしちゃうな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02463",
+   "kind": "line",
+   "jp": "では、占ってみましょう{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02488",
+   "kind": "line",
+   "jp": "はぁ～あっ！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02499",
+   "kind": "line",
+   "jp": "はぁ～～あっ!!{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@024CC",
+   "kind": "line",
+   "jp": "出ました{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02502",
+   "kind": "line",
+   "jp": "で、どうなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02520",
+   "kind": "line",
+   "jp": "「大凶」です{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02555",
+   "kind": "line",
+   "jp": "そ、そうか、大凶か……\nじゃあ、次の戦闘あたりで\n……ふぅ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@025A7",
+   "kind": "line",
+   "jp": "九峪様……\nあら、やだ、気絶しちゃったわ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@025D6",
+   "kind": "line",
+   "jp": "｢大凶｣なんて\nめったに出るものじゃないのに\nうらやましいわ、九峪様{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0260A",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02619",
+   "kind": "line",
+   "jp": "ほんとはなんにも見えなかった……\n九峪様って神の遣いだから\n占いには出ないのね……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02652",
+   "kind": "line",
+   "jp": "でも、おもしろいから黙ってましょ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@027AE",
+   "kind": "line",
+   "jp": "除霊か……\n面白そうだな\n早く、やって見せてよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@027D8",
+   "kind": "line",
+   "jp": "これは遊びではありません\n軽々しく考えるのは危険です{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0281C",
+   "kind": "line",
+   "jp": "キエーィッ！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02885",
+   "kind": "line",
+   "jp": "……ふう……\nこれで、この鏡は\n清められました……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@028F9",
+   "kind": "line",
+   "jp": "ううーっ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0293D",
+   "kind": "line",
+   "jp": "しまった！\n今度は九峪様に悪霊が……\n成敗してやる！　えいっ!!{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@029B1",
+   "kind": "line",
+   "jp": "イテーッ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02A15",
+   "kind": "line",
+   "jp": "ああ、よかった\n我に返ったようですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02A46",
+   "kind": "line",
+   "jp": "…う～ん\nイテテテテ\nなんなの、この痛みは？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02E20",
+   "kind": "line",
+   "jp": "おっ、やってるな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02E47",
+   "kind": "line",
+   "jp": "あら、九峪様\n来てくださったのですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02E6C",
+   "kind": "line",
+   "jp": "って、これがトイレ？\nなんか、悪趣味……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02E99",
+   "kind": "line",
+   "jp": "まあ！\nこのかわやのどこが悪趣味ですの？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02EB9",
+   "kind": "line",
+   "jp": "九峪様にもこのセンスのよさが\nおわかりにならないようですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02EE8",
+   "kind": "line",
+   "jp": "あはは……\n（いや、誰もわからないって\n　だって便器が熊だぜ、熊……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02F29",
+   "kind": "line",
+   "jp": "とりあえず、掃除を続けましょう\n私は上半身の方をやりますので\n九峪様は下半身をお願い致します{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02F76",
+   "kind": "line",
+   "jp": "あっ、えっ？\nああ、わかった……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@02FDB",
+   "kind": "line",
+   "jp": "ふー、やっと終わりました\n九峪様の方はどうですか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0300E",
+   "kind": "line",
+   "jp": "ああ……こっちも終わったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03032",
+   "kind": "line",
+   "jp": "おかげさまで、またもとの\n美しいかわやに戻りました\nどうもありがとうございました{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0307B",
+   "kind": "line",
+   "jp": "あっ、ああ……\n（亜衣さんのセンスは\n　わからないや……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0324D",
+   "kind": "line",
+   "jp": "あら、九峪様\n見にきてくださったのですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0329E",
+   "kind": "line",
+   "jp": "ああ、なんとなく……\n亜衣さんの盆栽ってのに\n興味があってね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@032CF",
+   "kind": "line",
+   "jp": "まあ、九峪様も\n盆栽に興味がおありなのですか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@032FF",
+   "kind": "line",
+   "jp": "いや、オレが興味あるのは\n亜衣さんがどんなに変わった\n盆栽を作ったのかの方さ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03341",
+   "kind": "line",
+   "jp": "変わった？\nまあ、普通の人には\nわからないでしょうけどね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0336A",
+   "kind": "line",
+   "jp": "九峪様にわかっていただけるか\nわかりませんが……\n盆栽をじっくり見ていって下さいね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@033F2",
+   "kind": "line",
+   "jp": "……\nこれって……\n食虫植物じゃないのか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03420",
+   "kind": "line",
+   "jp": "どうです？\nすばらしく美しい盆栽でしょ？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0344F",
+   "kind": "line",
+   "jp": "……\n（ああ～、やっぱり\n　亜衣さんのセンスはわからない）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03680",
+   "kind": "line",
+   "jp": "やあ、亜衣さん\nどう、釣れてる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@036A3",
+   "kind": "line",
+   "jp": "まあ、九峪様\n来ていただけたのですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@036F0",
+   "kind": "line",
+   "jp": "ああ\nたまには釣りなんかもいいかなぁ\nなんて思ってね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03710",
+   "kind": "line",
+   "jp": "ところで\n釣竿とか持ってないんだけど……\nオレの分なんか、余ってる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0374D",
+   "kind": "line",
+   "jp": "ええ、そちらの方に予備の竿と\n「ぎじばり」がありますので\nそれをお使い下さい{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@037BA",
+   "kind": "line",
+   "jp": "ぎじばり？　ああ、ルアーのことね\nじゃあ、使わせてもらおうかな\nうーん、どのルアーにしようかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03829",
+   "kind": "line",
+   "jp": "うっ、なんだこのルアーは！\nまあ……亜衣さんのものじゃな\nでもこんなんじゃ１匹も釣れや……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03888",
+   "kind": "line",
+   "jp": "ふふ、かかりました{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@038B8",
+   "kind": "line",
+   "jp": "う、うそ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03965",
+   "kind": "line",
+   "jp": "まあまあの獲物ね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03978",
+   "kind": "line",
+   "jp": "十分でかいって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03995",
+   "kind": "line",
+   "jp": "さあ、これから\nどんどん釣り上げるわよ！\nこの華麗な「ぎじばり」で！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@039CB",
+   "kind": "line",
+   "jp": "亜衣さんの奇妙なルアー……\n謎の巨大魚……\nわからないことだらけだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03CFD",
+   "kind": "line",
+   "jp": "亜衣さん\nいちおう、来たけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03D26",
+   "kind": "line",
+   "jp": "九峪様\nよくいらっしゃいました{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03D78",
+   "kind": "line",
+   "jp": "その、訓練って……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03D90",
+   "kind": "line",
+   "jp": "あら、早速訓練の話ですか？\n私はもっと\n九峪様とお話がしたいのですが……{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03DCD",
+   "kind": "line",
+   "jp": "あ、それ賛成{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03DE8",
+   "kind": "line",
+   "jp": "しかたないですね\n私のことなどよりも\nご自分の訓練の方が大事なのですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03E1C",
+   "kind": "line",
+   "jp": "あの……話しよ、お話……\n木陰で休みながらさ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03E4F",
+   "kind": "line",
+   "jp": "では、そこのひもを\n腰に巻きつけて下さい{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03E75",
+   "kind": "line",
+   "jp": "やらなきゃダメ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03E90",
+   "kind": "line",
+   "jp": "はい{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03ED2",
+   "kind": "line",
+   "jp": "は、はは……\nあの亜衣さん？\nあの土偶はいったい……？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@03EFE",
+   "kind": "line",
+   "jp": "すぐにわかります\nさぁ、始めましょう{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@04003",
+   "kind": "line",
+   "jp": "きっと\nこのまま走るんだよね……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@04021",
+   "kind": "line",
+   "jp": "はい{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0416D",
+   "kind": "line",
+   "jp": "さぁさぁ、がんばってください\nとりあえず、広場を十周ですね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@041A3",
+   "kind": "line",
+   "jp": "もたもたしない！{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@04220",
+   "kind": "line",
+   "jp": "あら、九峪様\nどうかなさいましたか？{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0423E",
+   "kind": "line",
+   "jp": "ああ、食事でも\nどうかなと思ってさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0425F",
+   "kind": "line",
+   "jp": "ええ、よろしいですよ\nちょうど私も食事にしようと\n思っておりましたので{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0428F",
+   "kind": "line",
+   "jp": "よし、じゃあ行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@042B0",
+   "kind": "line",
+   "jp": "どうも、ごちそうになりました{wait}",
+   "en": "",
+   "spk": "09:008C"
+  },
+  {
+   "id": "EVENT1/CHR_10@042C7",
+   "kind": "line",
+   "jp": "いやいや、ところで亜衣さんって\nメガネが似合ってるね\nほんと知的な感じだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@04302",
+   "kind": "line",
+   "jp": "ええ、こういってはなんなのですが\n私、自分の美意識や美的感覚には\nかなりの自信を持っております{wait}",
+   "en": "",
+   "spk": "09:008C"
+  },
+  {
+   "id": "EVENT1/CHR_10@04347",
+   "kind": "line",
+   "jp": "へえ、たとえば？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0435C",
+   "kind": "line",
+   "jp": "そうですね\n泥池に潜むナマズの日干しなんかは\n自然美の極みですね{wait}",
+   "en": "",
+   "spk": "09:008C"
+  },
+  {
+   "id": "EVENT1/CHR_10@0438F",
+   "kind": "line",
+   "jp": "??{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@0439E",
+   "kind": "line",
+   "jp": "あと、最近の土偶のプロポーション\nあの短足とズンドウは\n理想的な体型美の象徴でしょうね{wait}",
+   "en": "",
+   "spk": "09:0091"
+  },
+  {
+   "id": "EVENT1/CHR_10@043E4",
+   "kind": "line",
+   "jp": "あ……あのさ、亜衣さんって\n変わってるって言われないかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_10@04412",
+   "kind": "line",
+   "jp": "……うふふ\n世間が無粋なだけですよ{wait}",
+   "en": "",
+   "spk": "09:0092"
+  },
+  {
+   "id": "EVENT1/CHR_10@04430",
+   "kind": "line",
+   "jp": "そ、そうなんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

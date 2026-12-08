@@ -1,0 +1,933 @@
+{
+ "file": "EVENT2/REN_C_05.EVE",
+ "sha1": "cd39581c7acaf3772c84c2dd19f4913444db7dab",
+ "copies": [
+  "disc3/EVENT2/REN_C_05.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT2/REN_C_05@00384",
+   "kind": "line",
+   "jp": "九峪様\n私、これから持ち場へ戻るのこと{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@003A7",
+   "kind": "line",
+   "jp": "時間あったら\n私のところ\n遊びに来るがいい{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@003D0",
+   "kind": "line",
+   "jp": "九峪様\n最近、忙しそうのこと{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/REN_C_05@003ED",
+   "kind": "line",
+   "jp": "ヒマなとき\nまた私のところ\n遊びに来て欲し{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00410",
+   "kind": "line",
+   "jp": "香蘭、待ってる{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00428",
+   "kind": "line",
+   "jp": "九峪様\n最近、忙しそうのこと{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00445",
+   "kind": "line",
+   "jp": "ヒマなとき\n私のところ\n遊びに来る、よい{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0046B",
+   "kind": "line",
+   "jp": "九峪様！\n今週もまた遊びに来る、よい\n香蘭、待ってる{wait}",
+   "en": "",
+   "spk": "10:00FA"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0049E",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@004AD",
+   "kind": "line",
+   "jp": "やあ、香蘭\n今年も、もうすぐ終わりだね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@004D3",
+   "kind": "line",
+   "jp": "一年、早いのこと\nこれ強引、矢のごとしね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@004F6",
+   "kind": "line",
+   "jp": "ははは、光陰、矢のごとしだよ\nで、どうしたんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0051E",
+   "kind": "line",
+   "jp": "初日の出見にいく\n九峪様、お願いするね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00541",
+   "kind": "line",
+   "jp": "なるほどねぇ\nそうだなぁ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00556",
+   "kind": "line",
+   "jp": "狗根国との戦いも\n早く終わらせなきゃならないしな\n戦勝祈願にでもいくか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00590",
+   "kind": "line",
+   "jp": "それがいいね\nなら香蘭待ってるのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@005AE",
+   "kind": "line",
+   "jp": "わかったよ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@005C6",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@005D5",
+   "kind": "line",
+   "jp": "やあ香蘭、なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@005EE",
+   "kind": "line",
+   "jp": "近くの桜並木、全開\n母上と花見行く\n九峪様、ぜひ来て欲しいね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0062A",
+   "kind": "line",
+   "jp": "九峪様\n海の水がなくなたらしいね{wait}",
+   "en": "",
+   "spk": "10:00F5"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00648",
+   "kind": "line",
+   "jp": "はぁ？\n海の水がなくなったぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00668",
+   "kind": "line",
+   "jp": "そうね\nだから、アサリとるね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0067F",
+   "kind": "line",
+   "jp": "アサリ？\nあ～あ～、ああ……\nそれは潮干狩りってわけだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@006AD",
+   "kind": "line",
+   "jp": "そうよ、それ\n「消費がいい」ね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@006C7",
+   "kind": "line",
+   "jp": "絶望的だぞ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@006E2",
+   "kind": "line",
+   "jp": "香蘭、待てるね\n早くいて、アサリとる{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00706",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00715",
+   "kind": "line",
+   "jp": "やあ香蘭、なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0072E",
+   "kind": "line",
+   "jp": "もうすぐ七夕\n星きれいね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00747",
+   "kind": "line",
+   "jp": "星かぁ、なんかいいよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00761",
+   "kind": "line",
+   "jp": "香蘭、九峪様と星みる！\n楽しみにしてるね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00785",
+   "kind": "line",
+   "jp": "忙しかたら、これないね\nヒマにして来てほしいのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@007A9",
+   "kind": "line",
+   "jp": "普通\n好きなようには\nヒマにはなれないと思うぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@007D4",
+   "kind": "line",
+   "jp": "だから、がんばてヒマにするね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@007EB",
+   "kind": "line",
+   "jp": "わ、わかったよ\nヒマになるようがんばるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0080C",
+   "kind": "line",
+   "jp": "香蘭、待ってる{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00824",
+   "kind": "line",
+   "jp": "九峪様\n近く、きれいな海岸あるね！\n泳ぎにいくのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0084E",
+   "kind": "line",
+   "jp": "海水浴か、いいね！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00867",
+   "kind": "line",
+   "jp": "おひまなら来てよね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0087A",
+   "kind": "line",
+   "jp": "そんなの\n誰に教わるんだ、いったい……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0089C",
+   "kind": "line",
+   "jp": "とにかく待てるね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@008AE",
+   "kind": "line",
+   "jp": "ああ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@008C4",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@008D3",
+   "kind": "line",
+   "jp": "なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@008E5",
+   "kind": "line",
+   "jp": "今度、九洲の名月！\nお月見するね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00905",
+   "kind": "line",
+   "jp": "それは仲秋だろ、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00920",
+   "kind": "line",
+   "jp": "どちでも同じ\nまんまるお月さまね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0093C",
+   "kind": "line",
+   "jp": "それは、まぁそうだが……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0094E",
+   "kind": "line",
+   "jp": "いや、いかん\nもっと香蘭に日本語を\n勉強させなければ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00976",
+   "kind": "line",
+   "jp": "もし耶麻台国の女王になっても\n会話が成立しなければ\n民衆はついてこないぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@009AD",
+   "kind": "line",
+   "jp": "これは、香蘭のためでもあり\n耶麻台国のためなんだ\nここはオレも心を鬼にして……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@009E9",
+   "kind": "line",
+   "jp": "…ぜひ、来てほしいよ\n待てるね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00A05",
+   "kind": "line",
+   "jp": "いいか、香蘭\n九洲の……って\nいないじゃねぇか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00A30",
+   "kind": "line",
+   "jp": "九峪様\nそろそろ、秋祭りの時期らし\n香蘭、聞いた{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00A5B",
+   "kind": "line",
+   "jp": "ああ、もうそんな時期か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00A77",
+   "kind": "line",
+   "jp": "九峪様、秋祭り、行くのか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00A93",
+   "kind": "line",
+   "jp": "そうだな、まだ未定だけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00AB0",
+   "kind": "line",
+   "jp": "見てえ？\nそんなに秋祭り見たい？\nなら香蘭も一緒に行く！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00ADC",
+   "kind": "line",
+   "jp": "いや\nそういうわけじゃなくてな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00AFB",
+   "kind": "line",
+   "jp": "じゃ、待てるね！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B0E",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B1E",
+   "kind": "line",
+   "jp": "九峪様{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B2D",
+   "kind": "line",
+   "jp": "おう、香蘭\nこんな寒い中なのに\nさすが元気だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B57",
+   "kind": "line",
+   "jp": "香蘭、鍛えてる\n寒さ平気ね{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B73",
+   "kind": "line",
+   "jp": "オレは\n修行がたりないもんなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00B92",
+   "kind": "line",
+   "jp": "そうね、日頃から修行ね！\nそれより、外を見るのこと{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00BB9",
+   "kind": "line",
+   "jp": "お、雪かぁ\nどうりで寒いわけだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00BD8",
+   "kind": "line",
+   "jp": "せかく、雪降ったね！\n九峪様\n遊びにいくのこと！{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00C00",
+   "kind": "line",
+   "jp": "今日は一日コタツで\nゆっくりしていたいよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00C25",
+   "kind": "line",
+   "jp": "もう、そんなことではダメね\n香蘭、待てるのこと{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00C49",
+   "kind": "line",
+   "jp": "あ、おい香蘭\nって、行っちゃったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00C6B",
+   "kind": "line",
+   "jp": "九峪様！\n一緒に寒風摩擦をやらない!?{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00C90",
+   "kind": "line",
+   "jp": "そりゃ乾布摩擦だろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00CAA",
+   "kind": "line",
+   "jp": "あいやー！\n寒空の中で裸になって\nやるではないか？{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00CD0",
+   "kind": "line",
+   "jp": "だから、字が違うんだって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00CEC",
+   "kind": "line",
+   "jp": "……意味は通じるではないか？{wait}",
+   "en": "",
+   "spk": "10:0100"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D07",
+   "kind": "line",
+   "jp": "そ、そうだけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D1D",
+   "kind": "line",
+   "jp": "ということで\n体、健康にする\n待ってることね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D45",
+   "kind": "line",
+   "jp": "九峪様は\n香蘭、強いと思う？{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D63",
+   "kind": "line",
+   "jp": "なんだよ突然？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D79",
+   "kind": "line",
+   "jp": "香蘭、自分のジツリキ試したい！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00D97",
+   "kind": "line",
+   "jp": "ジツリキ？\nああ、実力ね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00DB3",
+   "kind": "line",
+   "jp": "で、決めたあるね\n誰が、一番か決める！\nそのために戦うね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00DDE",
+   "kind": "line",
+   "jp": "世界統一格闘技戦あるね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00DFA",
+   "kind": "line",
+   "jp": "って、いいけどさ……\nケガすんなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00E19",
+   "kind": "line",
+   "jp": "大丈夫\n殺す、よくない\n半殺しなら、よし{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00E3C",
+   "kind": "line",
+   "jp": "お～い\n半殺しもだめだぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00E5B",
+   "kind": "line",
+   "jp": "だめあるか？\nなら、泣かすくらいで勘弁ね{wait}",
+   "en": "",
+   "spk": "10:00F4"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00E7B",
+   "kind": "line",
+   "jp": "気をつけてやれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00E91",
+   "kind": "line",
+   "jp": "九峪様、来る！\n当然ね{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00EAB",
+   "kind": "line",
+   "jp": "お、オレは試合には出ないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00EC9",
+   "kind": "line",
+   "jp": "それでいい\n九峪様、香蘭応援する{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00EE9",
+   "kind": "line",
+   "jp": "いいけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00EFC",
+   "kind": "line",
+   "jp": "頼んだある\n来ないと、五時起きね{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00F1A",
+   "kind": "line",
+   "jp": "それを言うなら、お仕置きだ……\nなんか、まちがえるほうが\n大変じゃないか、香蘭{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00F56",
+   "kind": "line",
+   "jp": "では、香蘭行くね\nこれから地獄のお稽古ね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00F7A",
+   "kind": "line",
+   "jp": "地獄の特訓だろ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00F93",
+   "kind": "line",
+   "jp": "九峪様！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00FA3",
+   "kind": "line",
+   "jp": "な、なんだ香蘭!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00FBB",
+   "kind": "line",
+   "jp": "最近、クンフーつんでないあるね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00FD5",
+   "kind": "line",
+   "jp": "そ、そういえばそうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@00FED",
+   "kind": "line",
+   "jp": "なまける、よくない\n今度、一緒に修行するね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01011",
+   "kind": "line",
+   "jp": "お、オレはいい……\n遠慮しとく{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0102F",
+   "kind": "line",
+   "jp": "遠慮いらない\nどしどし、修行するね{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0104D",
+   "kind": "line",
+   "jp": "香蘭と修行すると\n命がけだからなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01071",
+   "kind": "line",
+   "jp": "それじゃ、九峪様\nまた、今度！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0108F",
+   "kind": "line",
+   "jp": "お～い、香蘭ってば{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@010A9",
+   "kind": "line",
+   "jp": "九峪様、桃好きあるか？{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@010C2",
+   "kind": "line",
+   "jp": "ああ\nうまいよな、桃って{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@010DC",
+   "kind": "line",
+   "jp": "香蘭、食べる桃、言てない\n桃の花のことね{wait}",
+   "en": "",
+   "spk": "10:00F9"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01101",
+   "kind": "line",
+   "jp": "桃の花？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01114",
+   "kind": "line",
+   "jp": "桃園、花いっぱい\n一緒に花見をするよろし{wait}",
+   "en": "",
+   "spk": "10:00FF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01137",
+   "kind": "line",
+   "jp": "花見か……\n風情があっていいなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01159",
+   "kind": "line",
+   "jp": "九峪様！\n麻雀するね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01172",
+   "kind": "line",
+   "jp": "麻雀？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01184",
+   "kind": "line",
+   "jp": "九峪様、知らないか？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0119B",
+   "kind": "line",
+   "jp": "普通の高校生は知らないかもな……\n少なくともオレは知らない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@011CD",
+   "kind": "line",
+   "jp": "わかた\n香蘭教える！\n香蘭、九峪様の先生！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/REN_C_05@011F5",
+   "kind": "line",
+   "jp": "これでクンフーと麻雀の\n先生なったね！{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01215",
+   "kind": "line",
+   "jp": "なら、弟子くるよろし\n待てるよ{wait}",
+   "en": "",
+   "spk": "10:00F2"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01235",
+   "kind": "line",
+   "jp": "九峪様っ！{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01246",
+   "kind": "line",
+   "jp": "うわっ！\n香蘭か、どうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01263",
+   "kind": "line",
+   "jp": "香蘭、ヒマ！\n九峪様、なんとかする！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01283",
+   "kind": "line",
+   "jp": "ひ、ひまなのか\nストレートなヤツだな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@012A4",
+   "kind": "line",
+   "jp": "なにか楽しいことない？{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@012B9",
+   "kind": "line",
+   "jp": "楽しいこと？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@012CD",
+   "kind": "line",
+   "jp": "そだ！\n九峪様の世界の遊び\n香蘭に教える！{wait}",
+   "en": "",
+   "spk": "10:00F8"
+  },
+  {
+   "id": "EVENT2/REN_C_05@012F5",
+   "kind": "line",
+   "jp": "オレがいた世界の遊び？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01311",
+   "kind": "line",
+   "jp": "うん！{wait}",
+   "en": "",
+   "spk": "10:00F3"
+  },
+  {
+   "id": "EVENT2/REN_C_05@0131D",
+   "kind": "line",
+   "jp": "そんなに急に言われても……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_05@01339",
+   "kind": "line",
+   "jp": "じゃ、香蘭待ってる！\n思い出したら\n来るのこと{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  }
+ ]
+}

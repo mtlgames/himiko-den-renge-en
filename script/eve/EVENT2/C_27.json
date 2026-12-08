@@ -1,0 +1,261 @@
+{
+ "file": "EVENT2/C_27.EVE",
+ "sha1": "b0f7879f9c1e75911c25f1bcf9045ca83519e627",
+ "copies": [
+  "disc3/EVENT2/C_27.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT2/C_27@00031",
+   "kind": "line",
+   "jp": "どうだ、なにか\nそれらしい物は見つかったか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@00058",
+   "kind": "line",
+   "jp": "いえ、まだ{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT2/C_27@00064",
+   "kind": "line",
+   "jp": "そうか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT2/C_27@00074",
+   "kind": "line",
+   "jp": "焦ってはいけませんわ\n簡単に見つかるものでも\nないでしょうし……{wait}",
+   "en": "",
+   "spk": "25:016A"
+  },
+  {
+   "id": "EVENT2/C_27@0009E",
+   "kind": "line",
+   "jp": "ああ、そうだな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT2/C_27@000C1",
+   "kind": "line",
+   "jp": "うん？\n日魅子の鈴が鳴った……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@000E2",
+   "kind": "line",
+   "jp": "この音は？{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@00104",
+   "kind": "line",
+   "jp": "鈴がひとりでに鳴ってる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0011F",
+   "kind": "line",
+   "jp": "それは……討魔の鈴？\n代々姫神子様の家系だけが\n持つことを許されるものだが……{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0015C",
+   "kind": "line",
+   "jp": "……九峪殿、その鈴を掲げて\nその辺をぐるっと回って\nみてもらえませんか{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0018E",
+   "kind": "line",
+   "jp": "こうか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@001B4",
+   "kind": "line",
+   "jp": "ある方角を向くと音が強くなります\nその鈴はなにかに\n反応しているようですね{wait}",
+   "en": "",
+   "spk": "32:01A0"
+  },
+  {
+   "id": "EVENT2/C_27@001EE",
+   "kind": "line",
+   "jp": "まさか、「無限の笙」!?{wait}",
+   "en": "",
+   "spk": "25:016D"
+  },
+  {
+   "id": "EVENT2/C_27@0020A",
+   "kind": "line",
+   "jp": "それは、まだ、わかりません\nしかし、確かめてみる必要は\nあるでしょうね{wait}",
+   "en": "",
+   "spk": "32:01A0"
+  },
+  {
+   "id": "EVENT2/C_27@0024C",
+   "kind": "line",
+   "jp": "ここに立つと\n鈴の音が強くなる……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0026E",
+   "kind": "line",
+   "jp": "その井戸は？{wait}",
+   "en": "",
+   "spk": "33:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@002AD",
+   "kind": "line",
+   "jp": "井戸が……{wait}",
+   "en": "",
+   "spk": "33:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@002C7",
+   "kind": "line",
+   "jp": "えっ!?\nじ、地震ですの！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@002E4",
+   "kind": "line",
+   "jp": "お、大きいぞ！{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0031C",
+   "kind": "line",
+   "jp": "おさまったわ……{wait}",
+   "en": "",
+   "spk": "25:0177"
+  },
+  {
+   "id": "EVENT2/C_27@0032F",
+   "kind": "line",
+   "jp": "こ、今度はいったいなにが!?{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT2/C_27@0034C",
+   "kind": "line",
+   "jp": "い、井戸だ\n井戸の中から音が聞こえる！{wait}",
+   "en": "",
+   "spk": "32:01A2"
+  },
+  {
+   "id": "EVENT2/C_27@00373",
+   "kind": "line",
+   "jp": "あっ！{wait}",
+   "en": "",
+   "spk": "25:016D"
+  },
+  {
+   "id": "EVENT2/C_27@0038A",
+   "kind": "line",
+   "jp": "地底から吹き出す空気によって\n井戸が鳴っているのか!?{wait}",
+   "en": "",
+   "spk": "33:01A5"
+  },
+  {
+   "id": "EVENT2/C_27@003BB",
+   "kind": "line",
+   "jp": "井戸が泣いている？{wait}",
+   "en": "",
+   "spk": "35:01B6"
+  },
+  {
+   "id": "EVENT2/C_27@003D7",
+   "kind": "line",
+   "jp": "うおっ{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@003EA",
+   "kind": "line",
+   "jp": "こっ、これは……{wait}",
+   "en": "",
+   "spk": "33:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@00408",
+   "kind": "line",
+   "jp": "ま、まさか……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@0041C",
+   "kind": "line",
+   "jp": "この遺跡自体が\n「無限の笙」だったのか!?{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@004C5",
+   "kind": "line",
+   "jp": "へ、変身してる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@004DC",
+   "kind": "line",
+   "jp": "ありがとう、九峪殿{wait}",
+   "en": "",
+   "spk": "32:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@004F5",
+   "kind": "line",
+   "jp": "どうやらわたしと兄様は\n天空人としての能力を\n取り戻せたようだ{wait}",
+   "en": "",
+   "spk": "33:FFFF"
+  },
+  {
+   "id": "EVENT2/C_27@00533",
+   "kind": "line",
+   "jp": "これで東山や回青と\n戦えるめどがついたわ{wait}",
+   "en": "",
+   "spk": "25:016C"
+  },
+  {
+   "id": "EVENT2/C_27@00559",
+   "kind": "line",
+   "jp": "でも、なんだか、おかしい……\n力が完全には元に戻って\nいないようです{wait}",
+   "en": "",
+   "spk": "32:01A3"
+  },
+  {
+   "id": "EVENT2/C_27@0058D",
+   "kind": "line",
+   "jp": "えっ!?\nなんですって？{wait}",
+   "en": "",
+   "spk": "25:016D"
+  },
+  {
+   "id": "EVENT2/C_27@005A6",
+   "kind": "line",
+   "jp": "もしかして……\nまだ、思い出していないことが\nあるのかもしれません{wait}",
+   "en": "",
+   "spk": "32:01A3"
+  }
+ ]
+}

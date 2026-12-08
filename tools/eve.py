@@ -186,11 +186,12 @@ def e_prim(r, tok, calls):
 
 
 class Op:
-    __slots__ = ("off", "end", "code", "args", "text", "jumps", "calls")
+    __slots__ = ("off", "end", "code", "args", "text", "jumps", "calls", "strs")
 
     def __init__(self, off, code):
         self.off, self.code, self.end = off, code, off
         self.args, self.text, self.jumps, self.calls = [], None, [], []
+        self.strs = []  # (offset, bytes) of each S argument
 
 
 def parse_op(r, inline=False):
@@ -219,7 +220,9 @@ def parse_op(r, inline=False):
             elif a == "E":
                 expr_top(r, op.calls)
             elif a == "S":
+                at = r.p
                 op.args.append(r.cstr())
+                op.strs.append((at, op.args[-1]))
             elif a == "T":
                 op.text = (r.p, r.text())
             elif a == "J":

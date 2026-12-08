@@ -1,0 +1,1290 @@
+{
+ "file": "EVENT1/CHR_04.EVE",
+ "sha1": "48373681f5577543eba2f38eab1de9396bcf4dba",
+ "copies": [
+  "disc2/EVENT1/CHR_04.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/CHR_04@0024E",
+   "kind": "line",
+   "jp": "お、九峪\n来たか{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0028F",
+   "kind": "line",
+   "jp": "こりゃまた\nずいぶんと潮が引いてるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@002B3",
+   "kind": "line",
+   "jp": "しかも、他に人がいない\n好きに捕り放題というわけだ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@002DF",
+   "kind": "line",
+   "jp": "サザエを肴に一献\n想像するだけで、酒がすすむ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0030B",
+   "kind": "line",
+   "jp": "って、ここまで来て酒かぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00330",
+   "kind": "line",
+   "jp": "まぁ\nあたしは十分に収穫したからな\nあとは、九峪にまかせたぞ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0035F",
+   "kind": "line",
+   "jp": "そりゃないぜ、藤那{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00378",
+   "kind": "line",
+   "jp": "働かざる者、食うべからずだ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00399",
+   "kind": "line",
+   "jp": "わかった\n自分の分くらい自分で捕る！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@003C7",
+   "kind": "line",
+   "jp": "そうしたら\n閑谷が料理してくれるからな\n楽しみにな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@003EE",
+   "kind": "line",
+   "jp": "どうせなら\n藤那の手料理がオレはいいぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0041D",
+   "kind": "line",
+   "jp": "うむ……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0042A",
+   "kind": "line",
+   "jp": "頼むよ藤那{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00448",
+   "kind": "line",
+   "jp": "まぁ、そこまで九峪が言うなら{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00469",
+   "kind": "line",
+   "jp": "じゃぁ、はりきっていきますか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@004A7",
+   "kind": "line",
+   "jp": "藤那ぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@004BA",
+   "kind": "line",
+   "jp": "なんだ{wait}",
+   "en": "",
+   "spk": "06:005D"
+  },
+  {
+   "id": "EVENT1/CHR_04@004C6",
+   "kind": "line",
+   "jp": "アサリの砂くらい抜いてくれぇ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@004E4",
+   "kind": "line",
+   "jp": "砂を抜く？\nむずかしいこと、言うな{wait}",
+   "en": "",
+   "spk": "06:005D"
+  },
+  {
+   "id": "EVENT1/CHR_04@00505",
+   "kind": "line",
+   "jp": "まだ、たくさん残っているからな\n九峪のために心をこめて作った\nあたしのアサリの味噌汁……{wait}",
+   "en": "",
+   "spk": "06:0063"
+  },
+  {
+   "id": "EVENT1/CHR_04@00542",
+   "kind": "line",
+   "jp": "うう、わかったよぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00559",
+   "kind": "line",
+   "jp": "これでも、料理の勉強とか\nこっそりしてるんですよ\n藤那は……{wait}",
+   "en": "",
+   "spk": "34:01AE"
+  },
+  {
+   "id": "EVENT1/CHR_04@00586",
+   "kind": "line",
+   "jp": "そうなのかぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0059D",
+   "kind": "line",
+   "jp": "誰のためなのかは知りませんが……{wait}",
+   "en": "",
+   "spk": "34:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@006BE",
+   "kind": "line",
+   "jp": "まさに満天の星空\nきれいだよなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@006EC",
+   "kind": "line",
+   "jp": "ああ、今宵の酒もまた格別{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00706",
+   "kind": "line",
+   "jp": "これだけきれいに星が見える\nってのは圧巻だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00738",
+   "kind": "line",
+   "jp": "まったく、きれいきれいと\n年頃の娘のようにはしゃぐな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0076B",
+   "kind": "line",
+   "jp": "そうは言うけどなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00783",
+   "kind": "line",
+   "jp": "元来、星空とは\nそういったものではない{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@007A3",
+   "kind": "line",
+   "jp": "じゃぁ、いったいなんなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@007C0",
+   "kind": "line",
+   "jp": "母より生まれ土に帰る\nそれが人の定め……\n星空はその定めを映す鏡{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@007F4",
+   "kind": "line",
+   "jp": "凶星の怪しい輝きがあれば\n明くる日には、葬儀の列ができる{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00822",
+   "kind": "line",
+   "jp": "狗根国のもたらした災い\n人々が戦火に包まれ\nそれに呼応し、星も哀しい光を放つ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0086C",
+   "kind": "line",
+   "jp": "……たしかに、はしゃいで\n見るもんじゃないかもな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0089E",
+   "kind": "line",
+   "jp": "だが、最近は人の死を知らせる\nまがまがしい星の輝きも\n少なくなった{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@008DC",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@008F7",
+   "kind": "line",
+   "jp": "耶麻台国軍……\nいや、あたしの活躍のおかげかな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0092A",
+   "kind": "line",
+   "jp": "いくさが終われば\n星はもっと優しく輝くってわけか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0095F",
+   "kind": "line",
+   "jp": "お、九峪もしゃれたことを\n言うじゃないか{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00980",
+   "kind": "line",
+   "jp": "ははは、まぁな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@009BD",
+   "kind": "line",
+   "jp": "まぁ、九峪はがんばって\nあたしが星を見ながらうまい酒が\n飲めるようにしておくれな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00ADF",
+   "kind": "line",
+   "jp": "青い空、白い砂浜\n優しくささやきかける波音\nそして、喉を潤す冷えた酒……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00B18",
+   "kind": "line",
+   "jp": "夏の海はいいなぁ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00B2C",
+   "kind": "line",
+   "jp": "って、海に来ても、それかぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00B49",
+   "kind": "line",
+   "jp": "山に行ってもこれだぞ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00B5F",
+   "kind": "line",
+   "jp": "いばるなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00B8E",
+   "kind": "line",
+   "jp": "……酒が切れた\n帰ろう{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00BB2",
+   "kind": "line",
+   "jp": "おいおい\n唐突だなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00BCC",
+   "kind": "line",
+   "jp": "さぁ、九峪、帰ろう{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00BF3",
+   "kind": "line",
+   "jp": "誰もいない海というのは\n苦手だ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00C0F",
+   "kind": "line",
+   "jp": "人がいないって\nいちおう、オレがいるじゃん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00C40",
+   "kind": "line",
+   "jp": "だから、なおさらだ……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00C5A",
+   "kind": "line",
+   "jp": "藤那、わかんないよ\nちょっとまってくれよぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00D82",
+   "kind": "line",
+   "jp": "やはり\n祭りはにぎやかでいいな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00D9B",
+   "kind": "line",
+   "jp": "そうだよな\nみんな楽しそうだもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00DC6",
+   "kind": "line",
+   "jp": "これなら、毎日祭りでも\nかまわんくらいだ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00DF2",
+   "kind": "line",
+   "jp": "そうはいかないって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00E16",
+   "kind": "line",
+   "jp": "じゃぁ、週に一回{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00E2C",
+   "kind": "line",
+   "jp": "難しいんじゃないかぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00E52",
+   "kind": "line",
+   "jp": "大まけにまけて\n月１回で、手を打たないか？{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00E76",
+   "kind": "line",
+   "jp": "まけるとか、まけないじゃ\nないだろうに{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00EA3",
+   "kind": "line",
+   "jp": "そうかぁ……残念だな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00EB9",
+   "kind": "line",
+   "jp": "でも、なんで祭りなんだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00EDF",
+   "kind": "line",
+   "jp": "そりゃぁ\n辛気臭い雰囲気の中じゃ\n酒もうまくないさ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00F17",
+   "kind": "line",
+   "jp": "だから、毎日祭りを、か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00F40",
+   "kind": "line",
+   "jp": "楽しそうにしてる人の顔を肴に\n酒を飲むのはいいぞぉ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00F6A",
+   "kind": "line",
+   "jp": "そうだよな\n祭りの間なら\nみんな笑ってられるものな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00F93",
+   "kind": "line",
+   "jp": "そう、平和が一番ってことだ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00FAD",
+   "kind": "line",
+   "jp": "狗根国との戦いを終わらせれば\n毎日がお祭りみたいに\nみんな笑顔でいられるもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@00FF7",
+   "kind": "line",
+   "jp": "九峪もな……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0101A",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01035",
+   "kind": "line",
+   "jp": "おまえも肴だと言ったろう\n九峪が沈んでいれば\nこっちも酒がまずくなる{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01066",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01081",
+   "kind": "line",
+   "jp": "九峪が笑ってるのが、一番の肴……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@010AC",
+   "kind": "line",
+   "jp": "藤那……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@010BB",
+   "kind": "line",
+   "jp": "って、寝てる\nまったく……お約束な奴だ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01108",
+   "kind": "line",
+   "jp": "ほぉ、きれいなものだな……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0111F",
+   "kind": "line",
+   "jp": "オレの世界では夏は\nよくこうやって遊ぶんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01146",
+   "kind": "line",
+   "jp": "来年もまた祭りにいこう{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0115D",
+   "kind": "line",
+   "jp": "ああ、そうだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@012E0",
+   "kind": "line",
+   "jp": "よく来たな、九峪{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01328",
+   "kind": "line",
+   "jp": "みごとな名月だね\n心が洗われるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01357",
+   "kind": "line",
+   "jp": "ああ、月見酒は最高にうまいぞ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0137F",
+   "kind": "line",
+   "jp": "なんだ、藤那\nもう始めちゃってるのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@013AE",
+   "kind": "line",
+   "jp": "ほら、閑谷！\nもう酒がないぞ!!{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@013CF",
+   "kind": "line",
+   "jp": "はい、藤那\n（うう、ひどいや！）{wait}",
+   "en": "",
+   "spk": "34:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01412",
+   "kind": "line",
+   "jp": "しかし、酒はいいけど\nお団子とかはないのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01438",
+   "kind": "line",
+   "jp": "あたしは\n酒さえあればいいのだが……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0145A",
+   "kind": "line",
+   "jp": "酒が飲めないオレにとっては\n月見に団子はほしいぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01491",
+   "kind": "line",
+   "jp": "どちらかといえば\nアタリメやメザシのほうが\nあたしにはいいな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@014B9",
+   "kind": "line",
+   "jp": "それじゃ風情がない、風情が{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@014D8",
+   "kind": "line",
+   "jp": "月見で一杯……\n十分風情があると思うが？{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01503",
+   "kind": "line",
+   "jp": "でも藤那は\n月見とかに関係なく\n年中飲んでるじゃん{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0153E",
+   "kind": "line",
+   "jp": "満開の桜の前なら花見酒\n満月を見上げて月見酒\n初雪を見つつ雪見酒{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01576",
+   "kind": "line",
+   "jp": "本来、酒とは\nいつでも風情のある物なのだ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@015A5",
+   "kind": "line",
+   "jp": "そんなもんかぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@015CD",
+   "kind": "line",
+   "jp": "九峪も\n酒が飲めるようになればわかる{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@015EC",
+   "kind": "line",
+   "jp": "そのときは二人で\n朝まで飲み明かそうな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0160D",
+   "kind": "line",
+   "jp": "そうだな、よろしくたのむぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01628",
+   "kind": "line",
+   "jp": "もちろん、九峪のおごりでな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01640",
+   "kind": "line",
+   "jp": "はいはい\nそう来るだろうと思ったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01660",
+   "kind": "line",
+   "jp": "ははは\nだいぶ、九峪も話せるように\nなったではないか{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01AA3",
+   "kind": "line",
+   "jp": "う～、寒いぃ\n藤那はどこかなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01AC5",
+   "kind": "line",
+   "jp": "九峪、こっちだ\nこっち！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01DC0",
+   "kind": "line",
+   "jp": "ワカサギ釣りとは\nかなり渋いな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01DE4",
+   "kind": "line",
+   "jp": "冬の風物としてはワカサギ釣りさ\nなかなか、このよさは\n理解されないがな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01E76",
+   "kind": "line",
+   "jp": "ったく、全然かからないぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01E98",
+   "kind": "line",
+   "jp": "まぁ、気長に待つことだな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01EB1",
+   "kind": "line",
+   "jp": "オレって、才能ないのかなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01ECE",
+   "kind": "line",
+   "jp": "そんなことはないと思うぞ\nだが……九峪ももう少し\n忍耐を身につけなければ……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01F05",
+   "kind": "line",
+   "jp": "まぁ、たしかに言われてみれば……\nもう少し待ってみるか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01F3C",
+   "kind": "line",
+   "jp": "お、かかった、かかった{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01F72",
+   "kind": "line",
+   "jp": "九峪、竿を離せ！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01F8D",
+   "kind": "line",
+   "jp": "おいおい\nせっかく、釣れたってのに……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01FAE",
+   "kind": "line",
+   "jp": "いいから！\n早く、竿を離せ！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@01FCE",
+   "kind": "line",
+   "jp": "ああ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0206F",
+   "kind": "line",
+   "jp": "さぁ、今日はお開きのようだな{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0208A",
+   "kind": "line",
+   "jp": "な、なんだったんだ今のは{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@020AD",
+   "kind": "line",
+   "jp": "まぁ、知らないほうが\n幸せなこともある……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@020CE",
+   "kind": "line",
+   "jp": "なにが棲んでるんだ……\nいったい、なにが……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@02740",
+   "kind": "printf",
+   "jp": "各馬いっせいにスタート！",
+   "en": "",
+   "wide": "2-11"
+  },
+  {
+   "id": "EVENT1/CHR_04@02764",
+   "kind": "printf",
+   "jp": "--- 選んだ馬 = %と ---",
+   "en": "",
+   "wide": "5-6"
+  },
+  {
+   "id": "EVENT1/CHR_04@02785",
+   "kind": "printf",
+   "jp": "---  勝つ馬  = %と ---",
+   "en": "",
+   "wide": "6"
+  },
+  {
+   "id": "EVENT1/CHR_04@02E1E",
+   "kind": "line",
+   "jp": "あっ！\nおい！　藤那！\n待てよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@02E4D",
+   "kind": "line",
+   "jp": "こ、ここは……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@02FA0",
+   "kind": "line",
+   "jp": "なんだ……\n大将として必要な器量っていうから\nどんなことかと思ったら{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@02FE2",
+   "kind": "line",
+   "jp": "大将には運も必要！\n運のない大将には\n人も勝利も近寄ってこないのだ！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03026",
+   "kind": "line",
+   "jp": "戦いって\n運だけじゃないと思うんだけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0304C",
+   "kind": "line",
+   "jp": "さぁ、九峪\n馬は全部で６頭だ！\nどの馬にかける？{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03076",
+   "kind": "line",
+   "jp": "そうだなぁ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03081",
+   "kind": "choice",
+   "jp": "スカイマリー\nダンシングシノ\nスターセイカ\nフジナカクテル\nチャイナコウラン\nタダミアキンド",
+   "en": "",
+   "wide": "0-5,7-10,12-13,15-20,22,24-28,30-37,39-44"
+  },
+  {
+   "id": "EVENT1/CHR_04@03102",
+   "kind": "line",
+   "jp": "さぁ、始まるぞ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03121",
+   "kind": "line",
+   "jp": "藤那……\n興奮してるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0320C",
+   "kind": "line",
+   "jp": "なんてことだ、ハズレたではないか\nあの馬、修練が足りん\nあたしが鍛え直してやる！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03250",
+   "kind": "line",
+   "jp": "まぁ、まぁ、そう興奮するなよ\n勝負は時の運っていうじゃないか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0328D",
+   "kind": "line",
+   "jp": "甘い！\n時の運で、勝ったり負けたりしたら\n戦ってる兵士はたまらん！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@032CB",
+   "kind": "line",
+   "jp": "って、どっちなんだよ藤那\n言ってることが、さっきと違うぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0331A",
+   "kind": "line",
+   "jp": "……そ、そうか？{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0333B",
+   "kind": "line",
+   "jp": "ぬ？\nも、もしや九峪\nその馬券は当たっているではないか{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03370",
+   "kind": "line",
+   "jp": "そ、そうか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03383",
+   "kind": "line",
+   "jp": "しかも、大穴！\n大穴の賞品は、酒樽！\nそう、酒樽{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@033BA",
+   "kind": "line",
+   "jp": "しょうがないなぁ\nこれ、藤那にやるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@033E8",
+   "kind": "line",
+   "jp": "そうか？{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03405",
+   "kind": "line",
+   "jp": "じゃぁ、もらっておいてやろう{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0341E",
+   "kind": "line",
+   "jp": "でも、あんまり飲みすぎるなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03465",
+   "kind": "line",
+   "jp": "やった、大穴だ！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03488",
+   "kind": "line",
+   "jp": "ナニ？　九峪は大ハズレ！\nなあに、勝負は時の運……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@034C2",
+   "kind": "line",
+   "jp": "本チャンのいくさで\n勝利を収めればいいのだ\n気にするな！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@034F8",
+   "kind": "line",
+   "jp": "藤那……\n言ってることが違ってないか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@036B3",
+   "kind": "line",
+   "jp": "オレだってゴキブリは\n大っキライなんだぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@036FA",
+   "kind": "line",
+   "jp": "そんなことを言うな！\n九峪は男ではないか！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0371C",
+   "kind": "line",
+   "jp": "男だったらゴキブリを\n退治しろってのか？\n無茶を言うな！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0375A",
+   "kind": "line",
+   "jp": "日頃から、酒ばっかり飲んで\n散らかしてるから\nこうなるんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03789",
+   "kind": "line",
+   "jp": "な、なにを失礼な！{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0379D",
+   "kind": "line",
+   "jp": "だいたい、こういうことこそ\n閑谷に頼め、閑谷に！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@037D3",
+   "kind": "line",
+   "jp": "あいつは真っ先に逃げた……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0380A",
+   "kind": "line",
+   "jp": "こっちに来るぞっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0383A",
+   "kind": "line",
+   "jp": "こ、こうなったら……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@0385F",
+   "kind": "line",
+   "jp": "や、やめろ\nこんなところでそんな物騒なモノ\n取り出すな！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03892",
+   "kind": "line",
+   "jp": "し、しかし……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@038A2",
+   "kind": "line",
+   "jp": "とにかく\n術を使うのはやめてくれ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@038D4",
+   "kind": "line",
+   "jp": "ふぅ……そうか……\nどうやら、あたしの力では\n現状を打開できないようだな……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03909",
+   "kind": "line",
+   "jp": "藤那……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03928",
+   "kind": "line",
+   "jp": "では、そういうことで\n九峪の健闘を祈る\n……この場はこれにて、失礼{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03984",
+   "kind": "line",
+   "jp": "ま、待て、藤那！\n逃げるなぁっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03AFC",
+   "kind": "line",
+   "jp": "ほぉら、あと五周だぞぉ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03B2C",
+   "kind": "line",
+   "jp": "なんなんだ\nこの古式豊かな訓練方法は！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03B53",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03B76",
+   "kind": "line",
+   "jp": "しかも、寝てるし……\n藤那ぁ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03B9A",
+   "kind": "line",
+   "jp": "ほらぁ、あと十周だぞぉ{wait}",
+   "en": "",
+   "spk": "06:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03BB3",
+   "kind": "line",
+   "jp": "って、増えてるじゃんかぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03BE7",
+   "kind": "line",
+   "jp": "やあ、藤那\n元気でやってる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03C61",
+   "kind": "line",
+   "jp": "あたしか？\n見ての通り、今日も元気だ{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/CHR_04@03C81",
+   "kind": "line",
+   "jp": "九峪こそ、どうなのだ\n軍の総大将は大変なんだろ？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/CHR_04@03CAA",
+   "kind": "line",
+   "jp": "そんなこともないよ\nま、ちょっとは\n大変なときもあるけど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03CD5",
+   "kind": "line",
+   "jp": "ところで、九峪\nアッチの方はいける口か？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/CHR_04@03CF6",
+   "kind": "line",
+   "jp": "アッチって……どっち？\nまさかエッチ……じゃないよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03D1E",
+   "kind": "line",
+   "jp": "また、わけのわからないことを\nアッチといえば、酒のことに\n決まっているではないか{wait}",
+   "en": "",
+   "spk": "06:0057"
+  },
+  {
+   "id": "EVENT1/CHR_04@03D51",
+   "kind": "line",
+   "jp": "酒？　酒ならだいじょうぶ……\nなわけないでしょ\n未成年なんだから{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/CHR_04@03D85",
+   "kind": "line",
+   "jp": "ふふふ……心配はご無用\nこのあたしがついてるからな{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/CHR_04@03DAB",
+   "kind": "line",
+   "jp": "みっちり、みちみち\n教えてやるぞ{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/CHR_04@03DC6",
+   "kind": "line",
+   "jp": "だから未成年なんだっつーの{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

@@ -1,0 +1,1059 @@
+{
+ "file": "EVENT0/OMAKE_03.EVE",
+ "sha1": "e58d32f41a8140707c169ddd3a6f3d46aaa9cac0",
+ "copies": [
+  "disc1/EVENT0/OMAKE_03.EVE",
+  "disc2/EVENT0/OMAKE_03.EVE",
+  "disc2/EVENT1/OMAKE_03.EVE",
+  "disc3/EVENT0/OMAKE_03.EVE",
+  "disc3/EVENT2/OMAKE_03.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT0/OMAKE_03@00033",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00039",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0003F",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00045",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0004B",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00051",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00057",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0005D",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00063",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00069",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0006F",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00075",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0007B",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00081",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000C0",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000CD",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000D3",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000D9",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000DF",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000E5",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000EB",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000F1",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000F7",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@000FD",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00103",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00127",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:0037"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0012E",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:003B"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00135",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:003D"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0013C",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:0040"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00143",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:0043"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0014A",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:0046"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00151",
+   "kind": "line",
+   "jp": "{wait}",
+   "en": "",
+   "spk": "FF:004C"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@003C5",
+   "kind": "line",
+   "jp": "やあ、星華\n雨乞いの方はどう？\nきざしでも見えた？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00553",
+   "kind": "line",
+   "jp": "九峪様って\nけっこう、意地悪なんですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00575",
+   "kind": "line",
+   "jp": "別にそんなつもりじゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00694",
+   "kind": "line",
+   "jp": "……あれ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@006AF",
+   "kind": "line",
+   "jp": "!?\n雨……雨ですね!?{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@006CF",
+   "kind": "line",
+   "jp": "そうだよ、星華！\n雨だ！\nすごいよ、星華！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@006FF",
+   "kind": "line",
+   "jp": "祈りが通じたんですね……\n嬉しい！\n九峪様のお陰です！{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00734",
+   "kind": "line",
+   "jp": "オレはなにもしてないって！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0088F",
+   "kind": "line",
+   "jp": "やあ、星華{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@008A3",
+   "kind": "line",
+   "jp": "九峪様！\nいらしていただけたんですね！{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@008CB",
+   "kind": "line",
+   "jp": "みんなに働かせて\n楽をしてるわけにはいかないと\n思ってね！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@008F8",
+   "kind": "line",
+   "jp": "ありがとうございます{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00928",
+   "kind": "line",
+   "jp": "みんな、九峪様が\nお手伝いに来てくださったわよ！{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0097E",
+   "kind": "line",
+   "jp": "九峪様のおかげで\n予想より早くできあがりそうです！\nありがとうございます！{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00B0D",
+   "kind": "line",
+   "jp": "九峪様！\nまだまだですよ！",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00B32",
+   "kind": "line",
+   "jp": "もうかんべんしてくれよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00E92",
+   "kind": "line",
+   "jp": "あ、九峪さまだぁ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00ED2",
+   "kind": "line",
+   "jp": "九峪様も\n打ち上げ花火を見たいって{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00F06",
+   "kind": "line",
+   "jp": "えへへ　これはきれいだよ\n前の花火なんか\n比べものにならないんだから{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00F43",
+   "kind": "line",
+   "jp": "前のがうまくいったからって\n今度のもそうだとは限らないですよ{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00F84",
+   "kind": "line",
+   "jp": "亜衣姉さま\nそんなこと言っては\n羽江がかわいそうですよ{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00FB2",
+   "kind": "line",
+   "jp": "そうだぁ、かわいそうだぁ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00FD6",
+   "kind": "line",
+   "jp": "だって、ほんとうのことですもの{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@00FF7",
+   "kind": "line",
+   "jp": "まあ、まあ\nとにかく、見せてよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01034",
+   "kind": "line",
+   "jp": "はーい{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@010E4",
+   "kind": "line",
+   "jp": "た～まやぁ～{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01103",
+   "kind": "line",
+   "jp": "すごくきれいよ、羽江{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01125",
+   "kind": "line",
+   "jp": "えへへ　きれいでしょぉ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01144",
+   "kind": "line",
+   "jp": "まあまあね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0115C",
+   "kind": "line",
+   "jp": "ほんと、きれいです{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0116E",
+   "kind": "line",
+   "jp": "（か～ぎぃやぁ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0118E",
+   "kind": "line",
+   "jp": "よおし、最大最高の傑作をいくぞぉ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@011FF",
+   "kind": "line",
+   "jp": "３、２、１、発射ぁ!!{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0129D",
+   "kind": "line",
+   "jp": "やっぱり、最後はこうなるのね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@012C0",
+   "kind": "line",
+   "jp": "しょぼーん{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@012D2",
+   "kind": "line",
+   "jp": "まぁ、次はうまくいくさ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@012EE",
+   "kind": "line",
+   "jp": "そうですね……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@013D1",
+   "kind": "line",
+   "jp": "風が気持ちいいですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@013ED",
+   "kind": "line",
+   "jp": "そうだね……\n海って広いよね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01410",
+   "kind": "line",
+   "jp": "はい？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01437",
+   "kind": "line",
+   "jp": "いや、さ\nこんなに世界って大きいんだなって\n思ってさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01462",
+   "kind": "line",
+   "jp": "そうですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01470",
+   "kind": "line",
+   "jp": "ちっぽけなこの島国でさ\nなんで、国を取り合ったり\nしてるんだろう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@014A3",
+   "kind": "line",
+   "jp": "九峪様……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@014B4",
+   "kind": "line",
+   "jp": "なんて\n総大将のオレが言っちゃ\n無責任か……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@014E7",
+   "kind": "line",
+   "jp": "みんな、争わなくても\n譲りあい、分け合いながら\n暮らせないかな……って{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01518",
+   "kind": "line",
+   "jp": "そんな国を作りたいよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01532",
+   "kind": "line",
+   "jp": "はい、九峪様{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01574",
+   "kind": "line",
+   "jp": "いこうか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0158B",
+   "kind": "line",
+   "jp": "はい{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@017C4",
+   "kind": "line",
+   "jp": "あっ、九峪様{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@017D6",
+   "kind": "line",
+   "jp": "やあ、星華\n見事な名月だね\n心が洗われるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01808",
+   "kind": "line",
+   "jp": "雨にならなくてよかったね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01834",
+   "kind": "line",
+   "jp": "きっと\n私の日ごろの行いがよいからですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0185D",
+   "kind": "line",
+   "jp": "オレは？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01871",
+   "kind": "line",
+   "jp": "……そうですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01881",
+   "kind": "line",
+   "jp": "今、一瞬考えただろ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0189C",
+   "kind": "line",
+   "jp": "そうでしたか？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@018AC",
+   "kind": "line",
+   "jp": "オレだって、がんばってるのになぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@018CA",
+   "kind": "line",
+   "jp": "もちろん\n九峪様は耶麻台国復興のために\n尽力なさっています　ただ……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01900",
+   "kind": "line",
+   "jp": "ただ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0191C",
+   "kind": "line",
+   "jp": "うふふ、なんでもありません{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01932",
+   "kind": "line",
+   "jp": "教えてくれよ\nただ、なんなんだよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0196C",
+   "kind": "line",
+   "jp": "星華さま、楽しそうだね{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01987",
+   "kind": "line",
+   "jp": "そうですね{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01999",
+   "kind": "line",
+   "jp": "星華様\n朝から、お祈りしてた甲斐が\nあったみたい{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@019C5",
+   "kind": "line",
+   "jp": "そうですよね\n雨が降らないようにって{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@019E6",
+   "kind": "line",
+   "jp": "そうだったの？\n星華さま、お祈りしてたんだ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01A0B",
+   "kind": "line",
+   "jp": "あなたがまだ寝てる頃からね{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01A27",
+   "kind": "line",
+   "jp": "今日はわたし\nお寝坊しないで起きたのになぁ\n星華さま、早起きぃ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01A5E",
+   "kind": "line",
+   "jp": "さて、のぞきなんて\n不粋なことやめて\n私たちも他でお月見としますか{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01A92",
+   "kind": "line",
+   "jp": "そうよね\nお団子も用意してありますよ{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01ABB",
+   "kind": "line",
+   "jp": "わ～い\nお団子ぉ～{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01AE5",
+   "kind": "line",
+   "jp": "しぃ～っ　静かに{wait}",
+   "en": "",
+   "spk": "09:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01B43",
+   "kind": "line",
+   "jp": "おや？\n星華、寝ちゃったの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01B6D",
+   "kind": "line",
+   "jp": "しぃ～っ　静かにぃ{wait}",
+   "en": "",
+   "spk": "0B:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01C99",
+   "kind": "line",
+   "jp": "きれいだよなあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01CB7",
+   "kind": "line",
+   "jp": "はい？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01CCC",
+   "kind": "line",
+   "jp": "こんなきれいな夜空を見るのは\n初めてだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01CF8",
+   "kind": "line",
+   "jp": "ええ、そうですね……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01D17",
+   "kind": "line",
+   "jp": "……\n（でも、この世界には\n　夜空よりも美しいものが……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01D51",
+   "kind": "line",
+   "jp": "あの、なにか？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01D6A",
+   "kind": "line",
+   "jp": "あ？　ああ、なんでもない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01D95",
+   "kind": "line",
+   "jp": "そうですか……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01DAB",
+   "kind": "line",
+   "jp": "あ、あのさ……星華{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01DDF",
+   "kind": "line",
+   "jp": "あれ、見てください\n九峪様{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01E13",
+   "kind": "line",
+   "jp": "どれどれ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@01E25",
+   "kind": "line",
+   "jp": "あれ、あれですよ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@021E2",
+   "kind": "line",
+   "jp": "う～、寒いぃ\n……そういえば\n星華はどこかなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0220C",
+   "kind": "line",
+   "jp": "九峪さまーっ!!{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02508",
+   "kind": "line",
+   "jp": "あっ星華!!\nなんだ！\nまさか、かまくらをつくるとはね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02563",
+   "kind": "line",
+   "jp": "意外でしたか？\nけっこう積もっていたから\n大きなかまくらが作れました{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0259C",
+   "kind": "line",
+   "jp": "すごい、すごい\n中って入れるの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@025BB",
+   "kind": "line",
+   "jp": "はい\n中は広くて暖かいですよ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@025E8",
+   "kind": "line",
+   "jp": "外は雪だってのに\n中は暖かくて落ちつくね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0260E",
+   "kind": "line",
+   "jp": "くつろげる我が家って\n感じですよね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0262C",
+   "kind": "line",
+   "jp": "さしずめ\n星華とオレの新居ってところか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02650",
+   "kind": "line",
+   "jp": "そうですねぇ……でも\nそのときはもっと広い居間とか\n子供部屋とか、ほしいですねぇ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0268A",
+   "kind": "line",
+   "jp": "使いやすい台所とか\n子犬の飼える庭とかもだよね？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@026B6",
+   "kind": "line",
+   "jp": "フフフ、そうですねぇ\nでも、ちょっとぜいたくかな？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@026E2",
+   "kind": "line",
+   "jp": "ミ、ミカンでも食べますか？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@026FA",
+   "kind": "line",
+   "jp": "はい　いただきます{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@0286F",
+   "kind": "line",
+   "jp": "あ、九峪様\n来て下さったんですね{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@028AD",
+   "kind": "line",
+   "jp": "こりゃまた\nずいぶんと水が引いてるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@028D1",
+   "kind": "line",
+   "jp": "そのおかげで\nアサリやシジミがたくさん\n捕れてますよ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@029BB",
+   "kind": "line",
+   "jp": "潮干狩りで捕った貝が夕食にのぼる\nなんか、自然って感じだよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@029FE",
+   "kind": "line",
+   "jp": "そうですかぁ？\n普通ですよ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02A20",
+   "kind": "line",
+   "jp": "オレのいた国でも潮干狩りは\nあったけど、どっちかっていうと\n観光だったもんなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02A51",
+   "kind": "line",
+   "jp": "実際、食うものは\nコンビニやスーパーでって感じでさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02A86",
+   "kind": "line",
+   "jp": "こんびに？　すーぱー？{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02A9B",
+   "kind": "line",
+   "jp": "いろんなモノが売ってる\nお店のことさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02AB2",
+   "kind": "line",
+   "jp": "肉とか野菜とか\nもちろんアサリとかもさ\n自然の恵みって感じじゃないもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02AF8",
+   "kind": "line",
+   "jp": "なにか、さみしそうなところですね\n九峪様の世界って{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02B3E",
+   "kind": "line",
+   "jp": "おおらかでいいよ\nこういうのって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02B64",
+   "kind": "line",
+   "jp": "じゃぁ、九峪様にはもっと\nこの国のことを知って\nもらわなくちゃ{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02B93",
+   "kind": "line",
+   "jp": "潮干狩りだけじゃなくって……\nきれいな桜の木や小川のせせらぎ\nきらきら光る海……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02BCE",
+   "kind": "line",
+   "jp": "そうだよな\nまだ、オレってこの九洲のこと\nよく知らないもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02BFC",
+   "kind": "line",
+   "jp": "私が案内しますから\nいろんなところを……{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02C2B",
+   "kind": "line",
+   "jp": "うれしいぜ\nそうしたら、いつも星華と\nいっしょにいられるもんな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02C63",
+   "kind": "line",
+   "jp": "はい{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  },
+  {
+   "id": "EVENT0/OMAKE_03@02C7B",
+   "kind": "line",
+   "jp": "って、茶化さないでください{wait}",
+   "en": "",
+   "spk": "03:FFFF"
+  }
+ ]
+}

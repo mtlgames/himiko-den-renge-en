@@ -1,0 +1,3313 @@
+{
+ "file": "EVENT1/TANSAKU.EVE",
+ "sha1": "b3302b46551b335a999b0af72fb79faf653a6304",
+ "copies": [
+  "disc2/EVENT1/TANSAKU.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT1/TANSAKU@00157",
+   "kind": "line",
+   "jp": "探索の結果\n優秀な武将を発見しました\n次の会議にお連れいたします{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00194",
+   "kind": "line",
+   "jp": "探索により\n優秀な人物を見つけました\n次の会議にお連れいたします{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@001CE",
+   "kind": "line",
+   "jp": "指定の場所を探索したところ\n新しい人材を発見しました\n次の会議でご紹介いたします{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00212",
+   "kind": "line",
+   "jp": "権左右衛門という、腕の立つ猟師が\nいるそうです　彼に頼めば魔兎族を\n捕獲することができるのでは？{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00266",
+   "kind": "line",
+   "jp": "魔兎族を捕獲できるかも、か……\n会ってみようか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00297",
+   "kind": "line",
+   "jp": "……猟師……　おもしろそうね\nどれほどの腕前か……\nそうね、会ってみましょう{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@002D6",
+   "kind": "line",
+   "jp": "魔兎族を捕獲できるのですか？\nお会いしてみたいですね{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0030A",
+   "kind": "line",
+   "jp": "魔兎族を捕獲できるかもしれない？\n会ってみる価値はありそうですね{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00346",
+   "kind": "line",
+   "jp": "魔兎族を捕獲できる、か……\nまあ、しょうがない\n行ってやるか{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0037E",
+   "kind": "line",
+   "jp": "魔兎族つかまえられる？\n香蘭、行く！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@003AA",
+   "kind": "line",
+   "jp": "魔兎族を捕まえられるんか？\n会う価値はありそうやな{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@003DB",
+   "kind": "line",
+   "jp": "ちょいと、おまえさん\nお客さんだよ！{wait}",
+   "en": "",
+   "spk": "FF:0206"
+  },
+  {
+   "id": "EVENT1/TANSAKU@003F5",
+   "kind": "line",
+   "jp": "なんじゃ？\nわしに客だと？\n借金取りなら、追い返せ{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0041C",
+   "kind": "line",
+   "jp": "なに言ってんだい\n耶麻台国の兵隊さんだよ{wait}",
+   "en": "",
+   "spk": "FF:0206"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0043E",
+   "kind": "line",
+   "jp": "ん？\nなんだ、おめえたちは\nわしになにか用かえ？{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0046B",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいんだ\nまあ、兎と言っても\n魔兎族なんだけどね{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0049E",
+   "kind": "line",
+   "jp": "ありがとう\nもらっていくよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@004BF",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいのよ\n……兎って言っても\n魔兎族なんだけど{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@004F1",
+   "kind": "line",
+   "jp": "なるほど……　良くできた仕掛けね\nこれなら、魔兎族にも使えそう……\nありがとう　もらって行くわ{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0053C",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいんです\n……兎と言っても\n魔兎族なんですけど{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0056F",
+   "kind": "line",
+   "jp": "ありがとうございます\nいただいていきます{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00598",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいのです\n……兎と言っても\n魔兎族なんですが{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@005CA",
+   "kind": "line",
+   "jp": "ありがとう\nもらっていきます{wait}",
+   "en": "",
+   "spk": "03:0038"
+  },
+  {
+   "id": "EVENT1/TANSAKU@005EC",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいんだ\n……兎と言っても\n魔兎族なんだがな{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0061D",
+   "kind": "line",
+   "jp": "すまんな\nもらっていくぞ{wait}",
+   "en": "",
+   "spk": "06:0051"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0063E",
+   "kind": "line",
+   "jp": "じつは、兎、捕まえたいね\n兎と言ても、魔兎族ね{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00667",
+   "kind": "line",
+   "jp": "ありがと！\nもていく！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00686",
+   "kind": "line",
+   "jp": "じつは、兎を捕まえたいんや\n……兎というても\n魔兎族なんやけどね{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@006B7",
+   "kind": "line",
+   "jp": "ありがとな\nもろてくで！{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/TANSAKU@006D3",
+   "kind": "line",
+   "jp": "魔兎族だろうがなんだろうが\nまんず、兎にゃ代わりあんめえ\nそういうときゃあ……{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00702",
+   "kind": "line",
+   "jp": "こん「特製虎ばさみ」を使うだぁよ\n兎を捕まえるときにゃあ\nこいつを持ってくだぁ{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00735",
+   "kind": "line",
+   "jp": "そうすりゃあ\n兎なんぞイチコロよ{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0074A",
+   "kind": "line",
+   "jp": "そら、こいつを\n持って行きなぁ{wait}",
+   "en": "",
+   "spk": "48:0205"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00768",
+   "kind": "line",
+   "jp": "今回の探索で\nあやしいカプセルの中で\n寝たままの人物が発見されました{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00797",
+   "kind": "line",
+   "jp": "ところが、なにをしても寝たままで\nいっこうに目を覚まさないんです{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@007CE",
+   "kind": "line",
+   "jp": "あやしいカプセルの中で寝たまま？\nふーん……\nもっと詳しいことを調べといてよ{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0080E",
+   "kind": "line",
+   "jp": "寝たままでは、仕方ないわね……\nもっと詳しく調べておいて下さい{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00848",
+   "kind": "line",
+   "jp": "寝たままでは\nどうしようもないですね……\nもっと詳しく調べてみて下さい{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00884",
+   "kind": "line",
+   "jp": "寝たままでは\nどうしようもありませんね……\nもっと詳しく調べてみなさい{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@008BF",
+   "kind": "line",
+   "jp": "寝たままでは\nどうしようもないだろうが……\nもっと詳しく調べてみろ{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@008F8",
+   "kind": "line",
+   "jp": "寝たママが起きないあるか？\nきっと、家族が困ってるね\nそれ、起こし方を調べるのこと！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0093F",
+   "kind": "line",
+   "jp": "寝たままでは\nどうしようもないやんか……\nもっと詳しく調べてくれはる？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0096D",
+   "kind": "line",
+   "jp": "はっ\nさっそく、調べて参ります{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00992",
+   "kind": "line",
+   "jp": "報告します！\n温泉が見つかりました{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@009BB",
+   "kind": "line",
+   "jp": "そうか、温泉か！\n温泉ファンも喜ぶぞ！{wait}",
+   "en": "",
+   "spk": "13:0116"
+  },
+  {
+   "id": "EVENT1/TANSAKU@009F0",
+   "kind": "line",
+   "jp": "そう、ご苦労さん！\nこれで、この町でも\n温泉にはいれるわけね……{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00A2F",
+   "kind": "line",
+   "jp": "報告ありがとう……\n温泉ですか……{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00A5E",
+   "kind": "line",
+   "jp": "そうですか、ご苦労様でした\nこれでこの町でも\n温泉に入れるんですね{wait}",
+   "en": "",
+   "spk": "03:0038"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00AA0",
+   "kind": "line",
+   "jp": "そうか！　うん、よくやったぞ！\nこれで、温泉で一杯！\n考えただけで、たまらんな{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00AE7",
+   "kind": "line",
+   "jp": "そうか、よく見つけたのこと\n熱湯歓迎ね！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00B19",
+   "kind": "line",
+   "jp": "よっしゃあ！\n客を集めて商売や！{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00B3A",
+   "kind": "line",
+   "jp": "さて温泉にでも入ろうかな\n……ん？\nだれか先に入ってるぞ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00DC7",
+   "kind": "line",
+   "jp": "おおっ！\n伊万里と上乃が！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00DE3",
+   "kind": "line",
+   "jp": "しかも、気づいてない！\nよっしゃあ……ラッキー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00E00",
+   "kind": "line",
+   "jp": "いやあ温泉って\nこうじゃなくっちゃ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00E2D",
+   "kind": "line",
+   "jp": "おおっ！\nあれは志野と珠洲！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00E4C",
+   "kind": "line",
+   "jp": "志野\n今日はひさしぶりに\nふたりっきりだね？{wait}",
+   "en": "",
+   "spk": "37:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00E74",
+   "kind": "line",
+   "jp": "ええ、このところ\nあわただしい日々が\n続きましたからね……{wait}",
+   "en": "",
+   "spk": "08:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00EA4",
+   "kind": "line",
+   "jp": "志野\n今日はずっと\nふたりっきりでいようね{wait}",
+   "en": "",
+   "spk": "37:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00EE9",
+   "kind": "line",
+   "jp": "おおっ！\nせ、星華じゃん！\nしかも三姉妹もセットだ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00F0C",
+   "kind": "line",
+   "jp": "こっちに気づいていないみたいだし\nよっしゃあ！\nこれはラッキーだ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00F46",
+   "kind": "line",
+   "jp": "おおお！\nあれは藤那！\nいい体してるよな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00F62",
+   "kind": "line",
+   "jp": "こっちには気づいてないようだ……\nこうしてると藤那もかわいいな……\nやっぱ保養は温泉だよな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00FC6",
+   "kind": "line",
+   "jp": "母上！\n温泉て、気持ちいい！\n修行にもいい{wait}",
+   "en": "",
+   "spk": "10:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@00FF0",
+   "kind": "line",
+   "jp": "ええ……本当に\nでも、あまりはしゃいでは\n他の方の迷惑になりますよ……{wait}",
+   "en": "",
+   "spk": "11:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01020",
+   "kind": "line",
+   "jp": "おお！\n香蘭と紅玉さん！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01037",
+   "kind": "line",
+   "jp": "きょうはラッキーだったぜ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0105C",
+   "kind": "line",
+   "jp": "おや？\nあれは只深じゃないか！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01071",
+   "kind": "line",
+   "jp": "只深はこっちに気づいてない……\nやった！\n今日はラッキー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@010B1",
+   "kind": "line",
+   "jp": "ふぅ……疲れがとれる……{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@010C6",
+   "kind": "line",
+   "jp": "ん！\nこの声は……清瑞！\n見つかったら大変だけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@010F2",
+   "kind": "line",
+   "jp": "この湯は、最高だな……{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01107",
+   "kind": "line",
+   "jp": "……き、清瑞も最高だよ……\nまさに虎穴に入らずんば\n虎児を得ず……ラッキー！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01154",
+   "kind": "line",
+   "jp": "温泉を発見するなんて\n耶麻台国もやることが粋よね……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0117D",
+   "kind": "line",
+   "jp": "おおっ！\nあれは、天目！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01198",
+   "kind": "line",
+   "jp": "さあて、明日のためにも\nこの体をきれいにしなくっちゃ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@011BC",
+   "kind": "line",
+   "jp": "ずいぶんと保養になるな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@011E9",
+   "kind": "line",
+   "jp": "はぁぁぁぁ\n気持ちいいぜぇ{wait}",
+   "en": "",
+   "spk": "07:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01205",
+   "kind": "line",
+   "jp": "おや？\nいまの声は？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0121D",
+   "kind": "line",
+   "jp": "かぁぁぁっ！\nいい湯だぜ{wait}",
+   "en": "",
+   "spk": "07:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01235",
+   "kind": "line",
+   "jp": "はは……織部って\n一人のときでも豪快だな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0126E",
+   "kind": "line",
+   "jp": "はぁ……\nそろそろ、わたしも\nだんな様を見つけないと……{wait}",
+   "en": "",
+   "spk": "0E:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01293",
+   "kind": "line",
+   "jp": "あれは……音羽さんか！\n……きれいな体してるなぁ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@012CC",
+   "kind": "line",
+   "jp": "きゃっ{wait}",
+   "en": "",
+   "spk": "0C:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@012D6",
+   "kind": "line",
+   "jp": "おや？\nこの声は……愛宕か！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@012EE",
+   "kind": "line",
+   "jp": "あ～あ、転んでやんの……\nあいかわらず、どじなヤツ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0131C",
+   "kind": "line",
+   "jp": "いったーい\nでも、温泉だから　いっか\nえへへっ{wait}",
+   "en": "",
+   "spk": "0C:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0134C",
+   "kind": "line",
+   "jp": "なんだ、遠州か{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01362",
+   "kind": "line",
+   "jp": "ああ、これは九峪様……{wait}",
+   "en": "",
+   "spk": "17:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01377",
+   "kind": "line",
+   "jp": "ちぇ、つまんないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0138E",
+   "kind": "line",
+   "jp": "は？{wait}",
+   "en": "",
+   "spk": "17:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01397",
+   "kind": "line",
+   "jp": "なんでもないよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@013B7",
+   "kind": "line",
+   "jp": "おや、閑谷だ\nこっちに気づいてないぞ\nようし……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@013E1",
+   "kind": "line",
+   "jp": "ああ、気持ちいいなぁ\nたまにはこうして\n藤那とは別行動というのも……{wait}",
+   "en": "",
+   "spk": "34:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01412",
+   "kind": "line",
+   "jp": "わっ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01422",
+   "kind": "line",
+   "jp": "うわああ!!{wait}",
+   "en": "",
+   "spk": "34:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01441",
+   "kind": "line",
+   "jp": "あははは\nあいつ、そそっかしいな\n裸で飛び出してったぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01479",
+   "kind": "line",
+   "jp": "む、湯煙の向こうに\n人影が！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0148F",
+   "kind": "line",
+   "jp": "ようし……\n気づかれないようにそろそろと{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@014B6",
+   "kind": "line",
+   "jp": "おお！\nきれいな、おみ足!!\nこの足の持ち主は？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@014DF",
+   "kind": "line",
+   "jp": "うふふ、わたしよ！{wait}",
+   "en": "",
+   "spk": "38:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@014EF",
+   "kind": "line",
+   "jp": "（か、体中の\n　ちからが抜けていく……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0151F",
+   "kind": "line",
+   "jp": "げげっ！\n重然！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01536",
+   "kind": "line",
+   "jp": "おっ！\nこれは九峪様！{wait}",
+   "en": "",
+   "spk": "14:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0154B",
+   "kind": "line",
+   "jp": "しかし重然\nいかつい体のわりには……\nずいぶん、なんというか、その……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0157F",
+   "kind": "line",
+   "jp": "くくうっ！\n九峪様、その間接的な表現……\n感謝します！{wait}",
+   "en": "",
+   "spk": "14:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@015AB",
+   "kind": "line",
+   "jp": "いや、同情するよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@015CE",
+   "kind": "line",
+   "jp": "げっ！\nたっ嵩虎！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@015E6",
+   "kind": "line",
+   "jp": "ああ、これは九峪様……\nいい湯加減ですな……{wait}",
+   "en": "",
+   "spk": "16:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01609",
+   "kind": "line",
+   "jp": "……\n（はずれだ……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01633",
+   "kind": "line",
+   "jp": "耶麻台のためなら\nえーんやこーらー{wait}",
+   "en": "",
+   "spk": "47:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0164E",
+   "kind": "line",
+   "jp": "ちぇっ\nこの雰囲気じゃ\n女の子は来ないな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01682",
+   "kind": "line",
+   "jp": "げっ！　はにわ兵!?\nてめえ、なんでこんなところで\nくつろいでるんだよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@016C0",
+   "kind": "line",
+   "jp": "……こうしてやる！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@016F2",
+   "kind": "line",
+   "jp": "げげ！\nク、クマだぁ!?\nな、なんでクマなんかいるんだよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01713",
+   "kind": "line",
+   "jp": "だれか\n女の子がいると思ったのに！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0175A",
+   "kind": "line",
+   "jp": "このあたりに\nすご腕の鍛冶屋がいる、という\n情報を入手しました！{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01796",
+   "kind": "line",
+   "jp": "すご腕の鍛冶屋か……\n会ってみる価値はありそうだな……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@017CC",
+   "kind": "line",
+   "jp": "すご腕の鍛冶屋？\n一度会って見たいわね……{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@017FC",
+   "kind": "line",
+   "jp": "まあ、そんなにすごいんですか？\n一度お会いしたいですね……{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01830",
+   "kind": "line",
+   "jp": "すご腕の鍛冶屋さん？\nぜひ、会っておきたいですね……{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01864",
+   "kind": "line",
+   "jp": "どうも、うさん臭いな……\nまあ、一度くらいなら\n会ってみるのも一興か……{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@018A2",
+   "kind": "line",
+   "jp": "すごい火事？\n行たほうがいい？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT1/TANSAKU@018C8",
+   "kind": "line",
+   "jp": "ま、行くだけ行ってみよか{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@018F4",
+   "kind": "line",
+   "jp": "あんたがすご腕の鍛冶屋さんかい？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01912",
+   "kind": "line",
+   "jp": "オレたちは耶麻台国復興のために\n戦ってるんだけど\n力を貸してくれないか？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01949",
+   "kind": "line",
+   "jp": "ありがとう\nこれでオレたちは\n目標に一歩近づいたよ！{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0197D",
+   "kind": "line",
+   "jp": "あなたがすご腕の鍛冶屋さん？{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01999",
+   "kind": "line",
+   "jp": "わたしたちは耶麻台国復興のために\n狗根国と戦っているのですが……\nあなたの力を借りたいのです{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@019DD",
+   "kind": "line",
+   "jp": "ありがとうございます！{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@019FD",
+   "kind": "line",
+   "jp": "あの……\nあなたが、すご腕と噂の\n鍛冶屋さんですか？{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01A26",
+   "kind": "line",
+   "jp": "わたしたちは耶麻台国復興のため\n戦っているのですが……\n力を貸していただけませんか{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01A62",
+   "kind": "line",
+   "jp": "ありがとうございます{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01A81",
+   "kind": "line",
+   "jp": "すご腕の鍛冶屋と噂なのは\nあなたですか？{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01AA4",
+   "kind": "line",
+   "jp": "私たちは耶麻台国復興のために\n狗根国を相手に戦っているのですが\nあなたの力をお借りしたいのです{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01AEC",
+   "kind": "line",
+   "jp": "ありがとうございます\nとてもうれしいです{wait}",
+   "en": "",
+   "spk": "03:0038"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01B15",
+   "kind": "line",
+   "jp": "あんたかい、すご腕ってえ噂の\n鍛冶屋は？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01B38",
+   "kind": "line",
+   "jp": "あたしらは耶麻台国復興のために\n狗根国を相手にしてるんだ\n力を貸してくれないか？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01B77",
+   "kind": "line",
+   "jp": "ほう、ものわかりがいいな……{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01B8C",
+   "kind": "line",
+   "jp": "私も狗根国の支配には\n納得できないものが\nありますからな{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01BC4",
+   "kind": "line",
+   "jp": "火事、どこ？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01BD3",
+   "kind": "line",
+   "jp": "火事？\n私は鍛冶屋ですが？{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01BED",
+   "kind": "line",
+   "jp": "火事と違うの？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01BFE",
+   "kind": "line",
+   "jp": "違います……{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01C0C",
+   "kind": "line",
+   "jp": "そういえばすごうでて言てた\nそんなにすごい？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01C2D",
+   "kind": "line",
+   "jp": "香蘭たち、いま戦ってる！\n力貸して欲しい！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01C52",
+   "kind": "line",
+   "jp": "ほんとか！{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01C6B",
+   "kind": "line",
+   "jp": "あんさんが\nすご腕っちゅう噂の\n鍛冶屋さんでっか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01C93",
+   "kind": "line",
+   "jp": "うちらな、いま狗根国を相手に\n耶麻台国を復興させるっちゅう\n戦いをしとんねん{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01CC8",
+   "kind": "line",
+   "jp": "あんさんの力を貸してくれへんか？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01CE4",
+   "kind": "line",
+   "jp": "よっしゃ！　あんがとな！\n（これで\n　うちが仲介料を取ったら……）{wait}",
+   "en": "",
+   "spk": "36:01CD"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01D1B",
+   "kind": "line",
+   "jp": "私は、中松五郎左右衛門と申します{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01D38",
+   "kind": "line",
+   "jp": "ですが、すご腕とは……{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01D47",
+   "kind": "line",
+   "jp": "他の方たちより\n少しばかりていねいに\n仕事をしているだけですよ{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01D73",
+   "kind": "line",
+   "jp": "わかりました\nよろしいでしょう{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01D85",
+   "kind": "line",
+   "jp": "私独自の技法をもちいれば\nこれまでよりも\nずっと効率のいい鍛え方ができます{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01DB6",
+   "kind": "line",
+   "jp": "私の技法は耶麻台国軍に\n協力してくれる鍛冶屋仲間に\n広めておきましょう……{wait}",
+   "en": "",
+   "spk": "43:01F9"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01DF7",
+   "kind": "line",
+   "jp": "情報通の三太夫という\n人物から話が聞けるそうです{wait}",
+   "en": "",
+   "spk": "47:01F5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01E2D",
+   "kind": "line",
+   "jp": "こっちには情報が少ないからな\n会いに行く必要はあるかもな{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01E64",
+   "kind": "line",
+   "jp": "ふうん……\nま、会いに行ってみるか……{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01E8D",
+   "kind": "line",
+   "jp": "いい情報があるといいですね\n一度、会いに行かないと……{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01EC2",
+   "kind": "line",
+   "jp": "まあ、あの三太夫？\n久々に会ってみようかしら{wait}",
+   "en": "",
+   "spk": "03:0038"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01EF2",
+   "kind": "line",
+   "jp": "情報通か……\n面倒だが……おもしろいかもな{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01F20",
+   "kind": "line",
+   "jp": "さんだーゆう？\nなにそれ？\nとにかく行てみる！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01F4C",
+   "kind": "line",
+   "jp": "情報通か……\nええ話があるとええなぁ{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01F8F",
+   "kind": "line",
+   "jp": "あんたが三太夫かい{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01FA2",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01FB2",
+   "kind": "line",
+   "jp": "オレか？\nオレは耶麻台国の総大将、九峪だ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@01FD6",
+   "kind": "line",
+   "jp": "ほう、あんさんが……\nあんさんのおうわさは\nほうぼうで聞いてまっせ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02000",
+   "kind": "line",
+   "jp": "いろんな情報を\n持っているそうだな？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0201C",
+   "kind": "line",
+   "jp": "ええ、まあそうでんな\nま、今後、お見知りおきを……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0204C",
+   "kind": "line",
+   "jp": "あなたが三太夫さん？{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02060",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02070",
+   "kind": "line",
+   "jp": "わたしは耶麻台国軍の一人\n伊万里だけど……{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02096",
+   "kind": "line",
+   "jp": "ほう、あんさんが！\nあんさんのおうわさは\nこっちでも有名ですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@020BE",
+   "kind": "line",
+   "jp": "いろんな情報を持っているそうね{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@020D7",
+   "kind": "line",
+   "jp": "ええ、そうですわ\nま、今後、お見知りおきを……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02105",
+   "kind": "line",
+   "jp": "あの……\nあなたが三太夫さんですか？{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02121",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02131",
+   "kind": "line",
+   "jp": "耶麻台国の軍団長の一人\n志野です{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02153",
+   "kind": "line",
+   "jp": "ほう、あの踊り子はん……\nあんさんのおうわさは\nあちこちで聞きますわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0217F",
+   "kind": "line",
+   "jp": "聞くところによると\n情報収集をされているそうですね？{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT1/TANSAKU@021A5",
+   "kind": "line",
+   "jp": "ええ、そうですわ\nま、今後、お見知りおきを……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@021D3",
+   "kind": "line",
+   "jp": "久しぶりね、三太夫{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@021E8",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@021F8",
+   "kind": "line",
+   "jp": "あら……\nしばらく会わないうちに\n私のことを忘れたの？{wait}",
+   "en": "",
+   "spk": "03:0037"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0221D",
+   "kind": "line",
+   "jp": "おや、これは「花火」様……\nいや、今は星華様ですな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02244",
+   "kind": "line",
+   "jp": "いろいろと頼みますよ……\nおまえの情報収集の能力は\n頼りになりますからね……{wait}",
+   "en": "",
+   "spk": "03:0038"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02279",
+   "kind": "line",
+   "jp": "恐れいります{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02294",
+   "kind": "line",
+   "jp": "おまえが三太夫か？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@022A7",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@022B7",
+   "kind": "line",
+   "jp": "あたしは耶麻台国軍団長でも最強\nなおかつ、最も美しいと\n言われている藤那だ！{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@022F2",
+   "kind": "line",
+   "jp": "ほう、そうは聞いてませんが……\nあんさんのお名前だけは\nかねがね伺ってますわ……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02325",
+   "kind": "line",
+   "jp": "ふん……\n聞けば情報収集が\n仕事だそうだな？{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02349",
+   "kind": "line",
+   "jp": "ええ、そうですわ\nま、今後、お見知りおきを……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02377",
+   "kind": "line",
+   "jp": "おまえが三太夫？{wait}",
+   "en": "",
+   "spk": "10:00EB"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02389",
+   "kind": "line",
+   "jp": "大陸の方ですな……\nなんの用でっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@023A6",
+   "kind": "line",
+   "jp": "おう、わたし香蘭！\n耶麻台国の軍団長ね！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@023CA",
+   "kind": "line",
+   "jp": "ほう、あのクンフーの達人の……\nあんさんのおうわさは\nあちこちで耳にしまっせ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@023FA",
+   "kind": "line",
+   "jp": "おまえ、いろんな情報ちゅうちゅう\n吸ってた聞いた！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0241E",
+   "kind": "line",
+   "jp": "はあ？\nま、情報収集ですけど……\n以後、お見知りおきのほどを……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02459",
+   "kind": "line",
+   "jp": "あんたが三太夫はん？{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0246D",
+   "kind": "line",
+   "jp": "どなたはんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0247D",
+   "kind": "line",
+   "jp": "うちか？\nうちは耶麻台国の\n軍団長のひとり、只深や！{wait}",
+   "en": "",
+   "spk": "36:01C0"
+  },
+  {
+   "id": "EVENT1/TANSAKU@024A7",
+   "kind": "line",
+   "jp": "ほう、あのお金にうるさい……\nうわさは聞いてまっせ\nかなりがめついて……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@024D4",
+   "kind": "line",
+   "jp": "ひとことよけいや！\nまあ、それはおいといて……\n情報収集が得意やそうやな？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02506",
+   "kind": "line",
+   "jp": "ええ、そうですわ\nま、今後、お見知りおきを{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02528",
+   "kind": "line",
+   "jp": "これはこれは……\nようこそお越し下さいましたわ……\nなにについて話しまひょ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02561",
+   "kind": "choice",
+   "jp": "狗根国と魔界の関係について\n火魅子候補の女の子について\n恋人候補の女の子について",
+   "en": "",
+   "wide": "3,6,9-12,19-21,23-26,32-34,36-39"
+  },
+  {
+   "id": "EVENT1/TANSAKU@025B9",
+   "kind": "choice",
+   "jp": "狗根国と魔界の関係について",
+   "en": "",
+   "wide": "3,6,9-12"
+  },
+  {
+   "id": "EVENT1/TANSAKU@025EB",
+   "kind": "line",
+   "jp": "かつて……天界と魔界との間に\n戦争があったの、知ってまっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02614",
+   "kind": "choice",
+   "jp": "聞いたことがある\n聞いたことない",
+   "en": "",
+   "wide": "1-7,10-15"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0264B",
+   "kind": "line",
+   "jp": "今から数百年も前……\n魔界と天界との間で\n激しい戦争があったんですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0267D",
+   "kind": "line",
+   "jp": "もともとは魔獣界、仙界……\n人間界なんかの\n支配権をめぐってやったんですがね{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@026B6",
+   "kind": "line",
+   "jp": "その戦争は、一進一退を繰り返し\nとうとう、こうちゃく状態に\nおちいってしまったそうですわ……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@026F1",
+   "kind": "line",
+   "jp": "結局、それ以上は意味がない言うて\n天界と魔界、互いに\n和平の協定が結ばれました{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0272C",
+   "kind": "line",
+   "jp": "その際、魔界は魔獣界の支配を……\n天界は仙界の支配を\nそれぞれ分担して統治するとなって{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0276D",
+   "kind": "line",
+   "jp": "人間界には\n互いに干渉しないっちゅう\n約束が交わされました{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@027A7",
+   "kind": "line",
+   "jp": "そのいきさつからすれば\n魔界の側が\n約束を破ってるんじゃないのか？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@027D9",
+   "kind": "line",
+   "jp": "そうだったのか！{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@027EB",
+   "kind": "line",
+   "jp": "なるほど、よくわかったよ……\n勝つために\n手段を選ばないとは……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02819",
+   "kind": "line",
+   "jp": "ああ、よくわかったよ{wait}",
+   "en": "",
+   "spk": "13:010F"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02837",
+   "kind": "line",
+   "jp": "そのいきさつから考えたら\n魔界は約束を破ってるわ！{wait}",
+   "en": "",
+   "spk": "02:001D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02860",
+   "kind": "line",
+   "jp": "なんて卑劣な……{wait}",
+   "en": "",
+   "spk": "02:001D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02874",
+   "kind": "line",
+   "jp": "そこまでして……\nそこまでして\n自分たちが支配したいの？{wait}",
+   "en": "",
+   "spk": "02:001D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0289E",
+   "kind": "line",
+   "jp": "ええ！\n絶対に負けない！{wait}",
+   "en": "",
+   "spk": "02:001D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@028C1",
+   "kind": "line",
+   "jp": "まあ！　そんなことが……{wait}",
+   "en": "",
+   "spk": "08:0079"
+  },
+  {
+   "id": "EVENT1/TANSAKU@028D4",
+   "kind": "line",
+   "jp": "でも、いまの話が本当とすると\nなぜ魔人が？\nおかしくないですか{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02903",
+   "kind": "line",
+   "jp": "まあ！{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02910",
+   "kind": "line",
+   "jp": "そんな卑怯なことをしてまで\n勝ちたいのですか……{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02935",
+   "kind": "line",
+   "jp": "負けられない理由が増えましたね{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0295C",
+   "kind": "line",
+   "jp": "魔界は約束を破ってるんですね！{wait}",
+   "en": "",
+   "spk": "03:0041"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0297A",
+   "kind": "line",
+   "jp": "それでは魔界が約束を\n破ったのではなく……\n狗根国がやっていることだと……{wait}",
+   "en": "",
+   "spk": "03:003C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@029B1",
+   "kind": "line",
+   "jp": "その話を聞いて\nますます狗根国が\n許せなくなりました！{wait}",
+   "en": "",
+   "spk": "03:0045"
+  },
+  {
+   "id": "EVENT1/TANSAKU@029DC",
+   "kind": "line",
+   "jp": "絶対に、勝ちます！{wait}",
+   "en": "",
+   "spk": "03:0040"
+  },
+  {
+   "id": "EVENT1/TANSAKU@029FC",
+   "kind": "line",
+   "jp": "しょせん、魔界の側は\nその約束を守る気が\nなかっただけなのだろう？{wait}",
+   "en": "",
+   "spk": "06:005A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02A2E",
+   "kind": "line",
+   "jp": "ほう……{wait}",
+   "en": "",
+   "spk": "06:005C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02A3C",
+   "kind": "line",
+   "jp": "ほう……だが、まあいいだろう\nどちらにしても、敵は一つだ！{wait}",
+   "en": "",
+   "spk": "06:005C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02A65",
+   "kind": "line",
+   "jp": "安心しろ……\nこのあたしが\n負けるわけがないだろう{wait}",
+   "en": "",
+   "spk": "06:004E"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02A95",
+   "kind": "line",
+   "jp": "よくわかんないけど……\n魔人いるよ……\nなんで？{wait}",
+   "en": "",
+   "spk": "10:00ED"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02AB9",
+   "kind": "line",
+   "jp": "全部、狗根国が悪いの\n香蘭、わかた！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02ADD",
+   "kind": "line",
+   "jp": "香蘭、許せない！\n狗根国、やつけるね!!{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02B01",
+   "kind": "line",
+   "jp": "うん！\nぜたい、勝つよ！{wait}",
+   "en": "",
+   "spk": "10:00F1"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02B23",
+   "kind": "line",
+   "jp": "それ、契約違反やで！\n罰金をふんだくらな!!{wait}",
+   "en": "",
+   "spk": "36:01C5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02B49",
+   "kind": "line",
+   "jp": "なるほど……\n魔界の側は、契約を無視は\nしとらんわけや……{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02B77",
+   "kind": "line",
+   "jp": "ひっきょうやなぁ……\nそこまでして勝ちたいんか？{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02B9B",
+   "kind": "line",
+   "jp": "その話聞いてもうたら\n負けられんがな！{wait}",
+   "en": "",
+   "spk": "36:01C4"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02BBB",
+   "kind": "line",
+   "jp": "九峪様もお好きですな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02BD2",
+   "kind": "line",
+   "jp": "な、なにを言ってるんだ！{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02BE6",
+   "kind": "line",
+   "jp": "隠してもムダですがな……\nで、どなたはんのことを\nお話すればいいんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02C44",
+   "kind": "line",
+   "jp": "伊万里はんでっか？\nずいぶんと気が強いでっせ……\n例えば……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02C70",
+   "kind": "line",
+   "jp": "例えば？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02C7C",
+   "kind": "line",
+   "jp": "例えば、着替えてるところを\n見てしまったとしますな？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02CA0",
+   "kind": "line",
+   "jp": "な、な、な、なにを言ってるんだ！{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02CB8",
+   "kind": "line",
+   "jp": "たとえばの話でんがな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02CCC",
+   "kind": "line",
+   "jp": "あ、ああ\n例えばね、例えば……{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02CE4",
+   "kind": "line",
+   "jp": "へたしたら殺されまっせ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02CF8",
+   "kind": "line",
+   "jp": "なに？　オレが死んだら\nゲームオーバーに\nなってしまうじゃないか！{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D23",
+   "kind": "line",
+   "jp": "冗談言うとる場合と\nちゃいまっせ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D40",
+   "kind": "line",
+   "jp": "だ、だいじょうぶだよ\nそんなことしないから……{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D60",
+   "kind": "line",
+   "jp": "ほんまでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D6E",
+   "kind": "line",
+   "jp": "ほんとだってば！{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D7D",
+   "kind": "line",
+   "jp": "もう少し、伊万里はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02D9C",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02DC8",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02DD4",
+   "kind": "line",
+   "jp": "伊万里　７月２２日生まれ\n身長１６４センチ　体重４８キロ\nＢ８８　Ｗ５８　Ｈ８６{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02E2B",
+   "kind": "line",
+   "jp": "志野はんでっか？\nこのお人は、別の意味で\n冗談がききまへんな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02E58",
+   "kind": "line",
+   "jp": "どういう意味だよ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02E6A",
+   "kind": "line",
+   "jp": "とにかく素直なんですわ\nせやさかい、すぐに人を\n信用してしまうんですな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02E9A",
+   "kind": "line",
+   "jp": "疑い深いよりはずっといいじゃん{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02EB3",
+   "kind": "line",
+   "jp": "そう言わはりますけどな\nもしあんさんが誰か一人を指さして\nあいつは敵や、言うたら……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02EEB",
+   "kind": "line",
+   "jp": "どうなるんだよ？{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02EFA",
+   "kind": "line",
+   "jp": "志野はんは、敵やて\n信じてしまいますで？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F1A",
+   "kind": "line",
+   "jp": "そ、それは……\nちょっとやっかいかもしれない……{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F39",
+   "kind": "line",
+   "jp": "そうでっしゃろ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F48",
+   "kind": "line",
+   "jp": "ああ、そう言われると\nそうかもしれない……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F65",
+   "kind": "line",
+   "jp": "そないに思たら\nこの人にはウソついたら\nあきまへんで？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F89",
+   "kind": "line",
+   "jp": "ああ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02F98",
+   "kind": "line",
+   "jp": "もう少し、志野はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02FB5",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02FE1",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@02FED",
+   "kind": "line",
+   "jp": "志野　７月９日生まれ\n身長１６８センチ　体重４４キロ\nＢ８２　Ｗ５２　Ｈ８４{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03040",
+   "kind": "line",
+   "jp": "星華はんでっか？\nこの人、マジメすぎて\n融通がききまへんからな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0306E",
+   "kind": "line",
+   "jp": "ああ、オレもそう思うよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03081",
+   "kind": "line",
+   "jp": "せやさかい、そのせいで\n困ることがあるかも\nしれまへんな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@030A7",
+   "kind": "line",
+   "jp": "どういうことだよ？{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@030B7",
+   "kind": "line",
+   "jp": "張りつめた糸ほど切れやすい\nいいまっしゃろ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@030D7",
+   "kind": "line",
+   "jp": "聞いたことあるなぁ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@030E9",
+   "kind": "line",
+   "jp": "せやさかい\nそんなときはあんさんが\nふぉろーせなあきまへんで？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03110",
+   "kind": "line",
+   "jp": "オレはなにをすればいいんだよ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03126",
+   "kind": "line",
+   "jp": "あんさんのいいかげんな性格で\nふぉろーしてあげれば\nそれでいいんですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03153",
+   "kind": "line",
+   "jp": "てめえ！\nオレがいいかげんな性格だと!?{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03170",
+   "kind": "line",
+   "jp": "まじめな性格の人が\n女の子のことを聞きに\nこないなところに来ますかいな？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@031A2",
+   "kind": "line",
+   "jp": "うっ！\nた、たしかにっ!!{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@031B6",
+   "kind": "line",
+   "jp": "そういうことですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@031C6",
+   "kind": "line",
+   "jp": "もう少し、星華はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@031E3",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0320F",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0321B",
+   "kind": "line",
+   "jp": "星華　３月９日生まれ\n身長１５５センチ　体重４２キロ\nＢ９０　Ｗ５６　Ｈ８８{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0326E",
+   "kind": "line",
+   "jp": "藤那はんでっか？\nこのお人はするどいお人やで……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03291",
+   "kind": "line",
+   "jp": "そうなのか？\nオレは藤那には酒さえ渡しておけば\nだいじょうぶだと思ってたぞ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@032C6",
+   "kind": "line",
+   "jp": "そないなことはおまへんがな\nまわりで起こったことを\nじっと見つめてま……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@032F3",
+   "kind": "line",
+   "jp": "へえ、そうなんだ……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03304",
+   "kind": "line",
+   "jp": "ですから、自分が正しくないと\n思たら、あんさんの判断でも\n怒り出すかもしれまへんで？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0333D",
+   "kind": "line",
+   "jp": "へえ……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03348",
+   "kind": "line",
+   "jp": "せやさかい\nこのお人に接するときは\nよーく注意せなあきまへん{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03371",
+   "kind": "line",
+   "jp": "なるほど\nよくわかったよ{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03384",
+   "kind": "line",
+   "jp": "もう少し、藤那はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@033A1",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@033CD",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@033D9",
+   "kind": "line",
+   "jp": "藤那　１１月１９日生まれ\n身長１７３センチ　体重５２キロ\nＢ９２　Ｗ６０　Ｈ９２{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03430",
+   "kind": "line",
+   "jp": "香蘭はんでっか？\nこのお人はお子様やで……\n無邪気なもんや{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0345C",
+   "kind": "line",
+   "jp": "お子様？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03469",
+   "kind": "line",
+   "jp": "母親の……\nええと、なんて言いましたかな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03489",
+   "kind": "line",
+   "jp": "紅玉さん{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03496",
+   "kind": "line",
+   "jp": "そうそう、その紅玉はん……\nよっぽど大事に育てはったんやな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@034C0",
+   "kind": "line",
+   "jp": "せやさかい\n体は成長しても\n心は子供のままや……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@034E5",
+   "kind": "line",
+   "jp": "へえ……\nでも、見てるとそんな気もするな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03501",
+   "kind": "line",
+   "jp": "心が子供ですさかい\n怒ったら手がつけられまへんわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03525",
+   "kind": "line",
+   "jp": "と言うと？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03532",
+   "kind": "line",
+   "jp": "忘れはったんですか？\n香蘭はんはクンフーの達人でっせ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03559",
+   "kind": "line",
+   "jp": "ああ、そう言えば……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0356B",
+   "kind": "line",
+   "jp": "怒らはったら歯止めがききまへん\n用心することですな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03592",
+   "kind": "line",
+   "jp": "わかった……\n香蘭は怒らせないようにするよ{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@035B1",
+   "kind": "line",
+   "jp": "もう少し、香蘭はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@035CE",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@035FA",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03606",
+   "kind": "line",
+   "jp": "香蘭　８月２５日生まれ\n身長１５３センチ　体重４０キロ\nＢ８０　Ｗ５３　Ｈ８４{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0365B",
+   "kind": "line",
+   "jp": "只深はんでっか？\nこの方は大人でっせ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03679",
+   "kind": "line",
+   "jp": "へ？\n只深って子供に見えるけど？{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03694",
+   "kind": "line",
+   "jp": "見た目の話やありまへんがな\n中身の話ですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@036B5",
+   "kind": "line",
+   "jp": "あの年頃の女の子っちゅうのは\nたいがい、多少はませとるモンや\nせやけど、只深はんはちゃうで{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@036F0",
+   "kind": "line",
+   "jp": "どう違うんだよ？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03700",
+   "kind": "line",
+   "jp": "普通は背伸びしとるもんやが\n只深はんは、大人が地や\nごまかしがききまへん{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03735",
+   "kind": "line",
+   "jp": "そ、それはまずいかも……{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03748",
+   "kind": "line",
+   "jp": "なにかまずいことでもありまっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0375F",
+   "kind": "line",
+   "jp": "そんなことは\n心配してくれなくていいんだよ{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03779",
+   "kind": "line",
+   "jp": "と、とにかく、只深への接し方は\n考える必要があることが\nよくわかったよ{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@037AA",
+   "kind": "line",
+   "jp": "もう少し、只深はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@037C7",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@037F3",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@037FF",
+   "kind": "line",
+   "jp": "只深　９月１１日生まれ\n身長１４０センチ　体重３８キロ\nＢ７６　Ｗ５６　Ｈ７６{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03854",
+   "kind": "line",
+   "jp": "清瑞はんでっか？\nわかりまへんか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0386E",
+   "kind": "line",
+   "jp": "わかんないから聞いてるんだよ{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03884",
+   "kind": "line",
+   "jp": "昔は無感情、無表情やったんですが\n最近は感情や表情が\n少しずつ出てきてますわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@038C0",
+   "kind": "line",
+   "jp": "いまよりも少なかったのか！{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@038D5",
+   "kind": "line",
+   "jp": "そないなことで驚かれても……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@038EB",
+   "kind": "line",
+   "jp": "じゃあ、なんで驚くんだよ？{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03901",
+   "kind": "line",
+   "jp": "清瑞はんに感情を戻さしたのは\nあんさんでっせ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03924",
+   "kind": "line",
+   "jp": "オレ？{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0392E",
+   "kind": "line",
+   "jp": "せやさかい、清瑞はんと\n仲良くなりたいんなら……\nこまめに会うことですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0395E",
+   "kind": "line",
+   "jp": "へえ、清瑞がねえ……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03971",
+   "kind": "line",
+   "jp": "もう少し、清瑞はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0398E",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@039BA",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@039C6",
+   "kind": "line",
+   "jp": "清瑞　２月２３日生まれ\n身長１６２センチ　体重４５キロ\nＢ８５　Ｗ５４　Ｈ８６{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03A1B",
+   "kind": "line",
+   "jp": "てっ天目はんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03A2E",
+   "kind": "line",
+   "jp": "ああっ！\n天目こそ、男の最終目標！\n聞かなくてどうする!?{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03A5A",
+   "kind": "line",
+   "jp": "そう思ってはるなら\nそれでもかまいまへんけど……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03A7A",
+   "kind": "line",
+   "jp": "早く教えろよ{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03A89",
+   "kind": "line",
+   "jp": "まあ、早く言えば気まぐれですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03AA3",
+   "kind": "line",
+   "jp": "そんなことはわかってるんだよ{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03AB8",
+   "kind": "line",
+   "jp": "天目はんを甘く見てはいけまへん\n自分の都合、それも美容という\nそのためだけに動きますさかいな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03AF7",
+   "kind": "line",
+   "jp": "でも、女の子ならそんなもんだろ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B0F",
+   "kind": "line",
+   "jp": "それが甘い、言いますねん{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B24",
+   "kind": "line",
+   "jp": "え？\nどういうこと？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B35",
+   "kind": "line",
+   "jp": "これ以上は恐ろしくて\nとても、言えまへん……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B56",
+   "kind": "line",
+   "jp": "どういうことなんだよ！\n教えろよ！{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B6F",
+   "kind": "line",
+   "jp": "これ以上は言えまへん……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B87",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03B90",
+   "kind": "line",
+   "jp": "もう少し、天目はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03BAD",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03BD9",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03BE5",
+   "kind": "line",
+   "jp": "天目　１１月１１日生まれ\n身長１８２センチ　体重５９キロ\nＢ９４　Ｗ５９　Ｈ９０{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03C3C",
+   "kind": "line",
+   "jp": "上乃はんでっか？\n上乃はんはわかりやすい方でっせ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03C60",
+   "kind": "line",
+   "jp": "わかりやすい？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03C6E",
+   "kind": "line",
+   "jp": "ええ、行動するときの動機が\n男か、食い物か、飾りモンですがな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03C9B",
+   "kind": "line",
+   "jp": "どこかわかりにくいところが\nありまっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03CB6",
+   "kind": "line",
+   "jp": "そ、そう言われると……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03CC9",
+   "kind": "line",
+   "jp": "でっしゃろ？\nせやさかい、なんぞするときは\nそのことを忘れんようにしとけば{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03CF7",
+   "kind": "line",
+   "jp": "オッケーってわけだな？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D09",
+   "kind": "line",
+   "jp": "そうですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D15",
+   "kind": "line",
+   "jp": "よくわかったよ\nありがとう{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D29",
+   "kind": "line",
+   "jp": "もう少し、上乃はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D46",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D72",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03D7E",
+   "kind": "line",
+   "jp": "上乃　４月１２日生まれ\n身長１６５センチ　体重４９キロ\nＢ８５　Ｗ５５　Ｈ８８{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03DD3",
+   "kind": "line",
+   "jp": "亜衣はんでっか？\nやめといた方がいいんと\nちゃいまっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03DF9",
+   "kind": "line",
+   "jp": "へ？\nなんで？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E07",
+   "kind": "line",
+   "jp": "もうすでに、好きな方が\nおられますがな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E25",
+   "kind": "line",
+   "jp": "なにぃっ？\n誰だ、それは？{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E3B",
+   "kind": "line",
+   "jp": "聞きたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E4B",
+   "kind": "line",
+   "jp": "ぜひ!!{wait}",
+   "en": "",
+   "spk": "13:010F"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E57",
+   "kind": "line",
+   "jp": "では、言いますわ……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E69",
+   "kind": "line",
+   "jp": "もったいぶってないで\n早く言えよ{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E83",
+   "kind": "line",
+   "jp": "嵩虎はんですわ……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03E95",
+   "kind": "line",
+   "jp": "たっ嵩虎ぁ？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03EA5",
+   "kind": "line",
+   "jp": "ええ……\nほんまですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03EB7",
+   "kind": "line",
+   "jp": "だいじょうぶだ！\nヤツになら勝てる!!{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03ED4",
+   "kind": "line",
+   "jp": "そううまくいくと\n苦労せえへんのですが……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03EF2",
+   "kind": "line",
+   "jp": "もう少し、亜衣はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03F0F",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03F3B",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03F47",
+   "kind": "line",
+   "jp": "亜衣　１１月３日生まれ\n身長１６８センチ　体重５６キロ\nＢ８８　Ｗ５７　Ｈ８６{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03F9C",
+   "kind": "line",
+   "jp": "夷緒はんでっか？\n難しいのとちゃいますやろか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03FBD",
+   "kind": "line",
+   "jp": "へ？\nなんで、難しいの？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03FD1",
+   "kind": "line",
+   "jp": "じつは夷緒はんて\n男の人とつきおうたことが\nおまへんねや……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@03FFB",
+   "kind": "line",
+   "jp": "だからなんだってんだ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0400D",
+   "kind": "line",
+   "jp": "ええでっか？\n夷緒はんはまず、恥ずかしがり屋や{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0402F",
+   "kind": "line",
+   "jp": "ああ、そうみたいだね{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04040",
+   "kind": "line",
+   "jp": "それに加えてあの筋肉や\n恥ずかしがって身をよじったと\n思ってみてください{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04072",
+   "kind": "line",
+   "jp": "いま、非常に恐ろしい考えが\n頭に浮かんだんだが……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04098",
+   "kind": "line",
+   "jp": "たぶん、振り飛ばされるか\n思いっきり殴り飛ばされるか……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@040C1",
+   "kind": "line",
+   "jp": "やめてくれっ！\nもう聞きたくないっ！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/TANSAKU@040DB",
+   "kind": "line",
+   "jp": "もう少し、夷緒はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@040F8",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04124",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04130",
+   "kind": "line",
+   "jp": "夷緒　６月８日生まれ\n身長１５３センチ　体重４８キロ\nＢ８４　Ｗ５６　Ｈ８７{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04183",
+   "kind": "line",
+   "jp": "羽江はんでっか？\nほんまにあの子供を？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@041A1",
+   "kind": "line",
+   "jp": "ぜひ聞きたい！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/TANSAKU@041B1",
+   "kind": "line",
+   "jp": "あの子は簡単ですよ\n誰にも警戒心がないし\nまわりに気を使うし……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@041E1",
+   "kind": "line",
+   "jp": "あの発明さえなければ……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@041F6",
+   "kind": "line",
+   "jp": "玉にキズて言いまっしゃろ？\n完璧な人はおりまへんがな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0421D",
+   "kind": "line",
+   "jp": "それともうひとつ\n最大の問題が！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04238",
+   "kind": "line",
+   "jp": "あのトシだ！\nもう少しトシが上だったら……{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04256",
+   "kind": "line",
+   "jp": "それはあきらめるしか\nおまへんな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0426F",
+   "kind": "line",
+   "jp": "もう少し、羽江はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0428C",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@042B8",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@042C4",
+   "kind": "line",
+   "jp": "羽江　１２月１日生まれ\n身長１３２センチ　体重３１キロ\nＢ６８　Ｗ５２　Ｈ７０{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04319",
+   "kind": "line",
+   "jp": "織部はんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0432A",
+   "kind": "line",
+   "jp": "ああ、そうだ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04337",
+   "kind": "line",
+   "jp": "あれで、意外と女っぽいんでっせ？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04351",
+   "kind": "line",
+   "jp": "ほんとか？\nどうも想像できないな……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0436C",
+   "kind": "line",
+   "jp": "ホンマですて……\nよく注意してください\nそのうち気がつきまっせ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04395",
+   "kind": "line",
+   "jp": "わかった\n今度から、注意してみるよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@043B1",
+   "kind": "line",
+   "jp": "もう少し、織部はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@043CE",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@043FA",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04406",
+   "kind": "line",
+   "jp": "織部　１０月１４日生まれ\n身長１６８センチ　体重５０キロ\nＢ８６　Ｗ５６　Ｈ８８{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0445D",
+   "kind": "line",
+   "jp": "音羽はんでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0446E",
+   "kind": "line",
+   "jp": "ああ、あの人には\n秘密がありそうだからな{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0448C",
+   "kind": "line",
+   "jp": "残念ながら\nこちらの情報網にも\n入ってきてまへんな……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@044B4",
+   "kind": "line",
+   "jp": "え？\nそうなの？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@044C3",
+   "kind": "line",
+   "jp": "もうしわけありまへんな\nお役に立てまへんで……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@044E3",
+   "kind": "line",
+   "jp": "じゃあ、なんか\nつかんでる情報はない？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04500",
+   "kind": "line",
+   "jp": "そうでんな……\n女性と男の子が混じったような\n人ですさかい、気いつけた方が……{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04536",
+   "kind": "line",
+   "jp": "どういう意味だよ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04548",
+   "kind": "line",
+   "jp": "女性相手に話してるつもりが\n男の子で受けられたり、男の子に\n話したつもりが女性で受けられたり{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04589",
+   "kind": "line",
+   "jp": "な、なるほど……\nそれは気をつけた方がよさそうだ{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@045AA",
+   "kind": "line",
+   "jp": "まあ、せいぜい\n気をつけて下さいや？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@045C6",
+   "kind": "line",
+   "jp": "わかった\nよく気をつけるよ……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT1/TANSAKU@045DD",
+   "kind": "line",
+   "jp": "もう少し、音羽はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@045FA",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04626",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04632",
+   "kind": "line",
+   "jp": "音羽　４月２８日生まれ\n身長１９０センチ　体重６５キロ\nＢ９２　Ｗ６０　Ｈ９４{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04687",
+   "kind": "line",
+   "jp": "愛宕はんでっか？\nあの方はドジでんなぁ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@046A7",
+   "kind": "line",
+   "jp": "そんなことはわかってるんだよ\nそれ以外のことを聞きたいんだ{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT1/TANSAKU@046CE",
+   "kind": "line",
+   "jp": "それやったら、愛宕はんが\n連れてはるミー君ちゅう\nヘビに気を使いなはれ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@046FE",
+   "kind": "line",
+   "jp": "ミー君に気を使え？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04711",
+   "kind": "line",
+   "jp": "ミー君ちゅうのはペットやのうて\n愛宕はんのともだちですさかい\n気を使えば気に入ってもらえますわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0474F",
+   "kind": "line",
+   "jp": "なるほど……\n将を射んとすれば\nまず馬を射よってことだな？{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04777",
+   "kind": "line",
+   "jp": "だいたい、そないなもんですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@0478C",
+   "kind": "line",
+   "jp": "よし、わかった\n注意してみるよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT1/TANSAKU@047A4",
+   "kind": "line",
+   "jp": "もう少し、愛宕はんのことを\n知りたいでっか？{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@047C1",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT1/TANSAKU@047ED",
+   "kind": "line",
+   "jp": "これはおまけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@047F9",
+   "kind": "line",
+   "jp": "愛宕　５月４日生まれ\n身長１５０センチ　体重４０キロ\nＢ８２　Ｗ５２　Ｈ８０{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04848",
+   "kind": "line",
+   "jp": "いやいや\nそれは狗根国の後ろに\n魔界がついてる場合ですがな{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@04870",
+   "kind": "line",
+   "jp": "狗根国はこのいきさつを\n知っていながら\n魔人たちを召喚しているんですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@048A3",
+   "kind": "line",
+   "jp": "魔人ちゅうのは好戦的な種族\n召喚する側と、される側の\n利害が一致したっちゅうわけですわ{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  },
+  {
+   "id": "EVENT1/TANSAKU@048E5",
+   "kind": "line",
+   "jp": "ええ、ですからこの戦い……\n負けられませんで{wait}",
+   "en": "",
+   "spk": "42:01F8"
+  }
+ ]
+}

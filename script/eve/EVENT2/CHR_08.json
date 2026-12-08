@@ -1,0 +1,667 @@
+{
+ "file": "EVENT2/CHR_08.EVE",
+ "sha1": "54adfa93564fbaf156a32d1dd850ecf10f7b9b89",
+ "copies": [
+  "disc3/EVENT2/CHR_08.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT2/CHR_08@00218",
+   "kind": "line",
+   "jp": "なんだいないのか\n天目のやつ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0022D",
+   "kind": "line",
+   "jp": "……！\nもしや……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00239",
+   "kind": "line",
+   "jp": "なにか派手なことを\nやらかすつもりで\nどっかに隠れてるな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00267",
+   "kind": "line",
+   "jp": "おほほほ！\n九峪様ーっ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@002C1",
+   "kind": "line",
+   "jp": "やはりあたくしの美貌は\nこうやって見ていただかないと！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@002E7",
+   "kind": "line",
+   "jp": "あ、ああ……\nたしかに、凄いな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0030C",
+   "kind": "line",
+   "jp": "そうでしょうとも！\nああ、怖いくらいに美しいわ！\nおーほほほほ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@004D6",
+   "kind": "line",
+   "jp": "きれいだよなあ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@004F4",
+   "kind": "line",
+   "jp": "あら、あたくしって罪ね\nまさにそのとおりですわ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00534",
+   "kind": "line",
+   "jp": "ま、まあな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00551",
+   "kind": "line",
+   "jp": "この世界！\nこの夜空の美しさは\nすべてあたくしの輝き!!{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0058A",
+   "kind": "line",
+   "jp": "あたくしがいなければ\n星も輝きを失い、きれいな夜空も\n真っ暗闇なのですわ!!{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@005FE",
+   "kind": "line",
+   "jp": "……\n（ま、確かに美人だよな……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00643",
+   "kind": "line",
+   "jp": "あら……\nどうかいたしましたの？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00665",
+   "kind": "line",
+   "jp": "あ？\nああ、なんでもない{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@007F6",
+   "kind": "line",
+   "jp": "ねえ、九峪様……\nこんなふうに海を見ていると\nときどき思いますのよ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00825",
+   "kind": "line",
+   "jp": "大勢の人が見守る孤島で\n暮らせたら最高……って{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00857",
+   "kind": "line",
+   "jp": "大勢の人が見守るって……\n孤島っていうと\n無人島のイメージがあるけどな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0089A",
+   "kind": "line",
+   "jp": "無人島ですって？\nそんな地味なところ\nあたくしには耐えられませんわ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@008FC",
+   "kind": "line",
+   "jp": "やはりあたくしは\nこの美貌をもって\n大勢の人の目を楽しませなくては！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0092E",
+   "kind": "line",
+   "jp": "はいはい……\n（要するに目立ちたいんだろ）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00978",
+   "kind": "line",
+   "jp": "九峪様\nなにかおっしゃいまして？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@009E4",
+   "kind": "line",
+   "jp": "でも、誰かさんがいれば\n無人島も悪くないかも\nしれないわね……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00A1A",
+   "kind": "line",
+   "jp": "今、なんか言った？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00A3B",
+   "kind": "line",
+   "jp": "おほほほ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00A4C",
+   "kind": "line",
+   "jp": "なんでもありませんわ！\nさあ、行きますわよ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00AB4",
+   "kind": "line",
+   "jp": "おーい、天目さーん！\nなにかおっしゃいましたぁ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00CB0",
+   "kind": "line",
+   "jp": "まあ、にぎやかなこと……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00CCF",
+   "kind": "line",
+   "jp": "あたくしの美しさをたたえる……\nただそれだけのために\nこんなに大勢の人が……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00D08",
+   "kind": "line",
+   "jp": "そうじゃないってば……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00D68",
+   "kind": "line",
+   "jp": "おーほほほ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00D77",
+   "kind": "line",
+   "jp": "あたくしに視線が集まる……\nこの快感!!{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00D99",
+   "kind": "line",
+   "jp": "はいはい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00EE3",
+   "kind": "line",
+   "jp": "そういえば\n羽江が打ち上げ花火を\n発明したんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00F0F",
+   "kind": "line",
+   "jp": "打ち上げ花火？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00F23",
+   "kind": "line",
+   "jp": "もうすぐ打ち上げだから\n見りゃわかるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00F46",
+   "kind": "line",
+   "jp": "あら、そう……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00F6F",
+   "kind": "line",
+   "jp": "ほら、あがるよ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00FAE",
+   "kind": "line",
+   "jp": "まあ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00FC0",
+   "kind": "line",
+   "jp": "さすがの天目もこれには\nびっくりしたのかな？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@00FE6",
+   "kind": "line",
+   "jp": "ま、まだまだ\nあたくしの足下にも\n及ばないわねぇ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0135E",
+   "kind": "line",
+   "jp": "あ～ら、九峪様{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0137B",
+   "kind": "line",
+   "jp": "みごとな名月だね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0139B",
+   "kind": "line",
+   "jp": "ふふふ\n月さえもあたくしの輝きを受けて\n夜空を照らしているのね……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@013D4",
+   "kind": "line",
+   "jp": "おいおい\nいくらなんでもそりゃ\n言い過ぎじゃないのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01408",
+   "kind": "line",
+   "jp": "あら\n疑うんでしたら試してみます？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01437",
+   "kind": "line",
+   "jp": "よく、ご覧なさい{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0150F",
+   "kind": "line",
+   "jp": "そ、そんなバカな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@015CE",
+   "kind": "line",
+   "jp": "おーっほほほ！\nおわかりになって？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01600",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01618",
+   "kind": "line",
+   "jp": "あの月の光は\nあたくしの輝きを映したもの……\nおーほほほ！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01A69",
+   "kind": "line",
+   "jp": "天目はどこだ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01A97",
+   "kind": "line",
+   "jp": "なんだ\nいないじゃないか……\nもう帰っちゃったのかな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01AC0",
+   "kind": "line",
+   "jp": "しかたない\n今日は帰るとするか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01E5D",
+   "kind": "line",
+   "jp": "どう？\nこの雪の白さにも勝る\nあたくしのこの美貌……{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01E85",
+   "kind": "line",
+   "jp": "雪さえも溶かす\nあたくしの熱いまなざしを\n九峪様は受け止められるかしら？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@01ED9",
+   "kind": "line",
+   "jp": "こういうのも雪遊びに入るのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0213C",
+   "kind": "line",
+   "jp": "まったく、九峪様ときたら……\nあたくしを怒らせるなんて\nいい度胸をなさってますわね！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@021A6",
+   "kind": "line",
+   "jp": "よう、天目{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@021C3",
+   "kind": "line",
+   "jp": "あーら、九峪様\nなにかご用ですの？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0220C",
+   "kind": "line",
+   "jp": "い、いや、別に……\nそれにしてもいい食いっぷりだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02241.0",
+   "kind": "choice",
+   "jp": "オレも対抗して食べよう",
+   "en": "",
+   "wide": "0-2,5-6,9-10"
+  },
+  {
+   "id": "EVENT2/CHR_08@02241.1",
+   "kind": "choice",
+   "jp": "とめる！",
+   "en": "",
+   "wide": "0-3"
+  },
+  {
+   "id": "EVENT2/CHR_08@02241.2",
+   "kind": "choice",
+   "jp": "とりあえずおごる",
+   "en": "",
+   "wide": "0-7"
+  },
+  {
+   "id": "EVENT2/CHR_08@022C2",
+   "kind": "line",
+   "jp": "ようし\nじゃオレも負けてられないな\n食べるぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@022F7",
+   "kind": "line",
+   "jp": "邪魔しないでくださいます？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0230F",
+   "kind": "line",
+   "jp": "天目がおいしそうに食べるから\nオレもお腹すいちゃってさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0235A",
+   "kind": "line",
+   "jp": "そうですか！\nでは、ごゆっくり!!{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0239D",
+   "kind": "line",
+   "jp": "あっ天目！\nもう食べないのか？\nもったいないな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@023D7",
+   "kind": "line",
+   "jp": "すみませんがお連れの方ですか？{wait}",
+   "en": "",
+   "spk": "4A:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@023FD",
+   "kind": "line",
+   "jp": "え？\nええ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02411",
+   "kind": "line",
+   "jp": "あの、先ほどのお客様は\nお代がまだなのですが……{wait}",
+   "en": "",
+   "spk": "4A:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02436",
+   "kind": "line",
+   "jp": "へ？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0246A",
+   "kind": "line",
+   "jp": "もう、やめときなよ……\nでないと太るぜ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0248C",
+   "kind": "line",
+   "jp": "大きなお世話ですわ！\nそれにあたくし、もともと太らない\n体質ですので、ご心配なく！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@024C6",
+   "kind": "line",
+   "jp": "そんなに怒らないでくれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@024EC",
+   "kind": "line",
+   "jp": "まだ、なにかご用ですの？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02523",
+   "kind": "line",
+   "jp": "いや\n気がすむまで食べていいけど\n食べ過ぎて歩けなくなるなよ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02579",
+   "kind": "line",
+   "jp": "うるさいわね！{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@025A9",
+   "kind": "line",
+   "jp": "わかった、わかった\n今日はオレがおごるから\n心ゆくまで食べてくれ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@025EE",
+   "kind": "line",
+   "jp": "あら、珍しいこともございますわね\nどういう風の吹き回しですの？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0261B",
+   "kind": "line",
+   "jp": "いや……やっぱりこのあいだは\nオレが悪かったかなぁ～って\n思ったから、おわびのしるしにね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02659",
+   "kind": "line",
+   "jp": "まあ、今日はやけに\n素直なんですのね{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02678",
+   "kind": "line",
+   "jp": "うん、怒った顔もいいけど\nやっぱり天目は笑顔が一番\nきれいだからね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@026BA",
+   "kind": "line",
+   "jp": "うふふ……\nわかってるじゃありませんの{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@026D7",
+   "kind": "line",
+   "jp": "ああ、まあね\n（やれやれ\n　なんとか機嫌がなおったぞ……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@027A3",
+   "kind": "line",
+   "jp": "あーら\nなにが無謀なんですの？{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@027BD",
+   "kind": "line",
+   "jp": "げっ、て、天目!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@027D5",
+   "kind": "line",
+   "jp": "おほほほほ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@027E3",
+   "kind": "line",
+   "jp": "まあ、確かに\nあたくしをデートに誘うなんて\n身の程を知らないやからでしょうね{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@02818",
+   "kind": "line",
+   "jp": "……でも、たで食う虫も好きずき\nと言うじゃないか\n恐いモノ見たさとか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0284F",
+   "kind": "line",
+   "jp": "おほほほほほ{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0285E",
+   "kind": "line",
+   "jp": "そうかしら\nまあ、それほどでもないわよ\nでも諦めずに、またいらっしゃいね{wait}",
+   "en": "",
+   "spk": "25:FFFF"
+  },
+  {
+   "id": "EVENT2/CHR_08@0288C",
+   "kind": "line",
+   "jp": "ほめた覚えはないんだけどな\nまあ、いいか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

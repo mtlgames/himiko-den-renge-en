@@ -1,0 +1,4552 @@
+{
+ "file": "EVENT0/ZMAP1.EVE",
+ "sha1": "92e715037dc64ff6a56e3a9840e557792c6de669",
+ "copies": [
+  "disc1/EVENT0/ZMAP1.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT0/ZMAP1@00219",
+   "kind": "line",
+   "jp": "記録しますか？",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@00224",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT0/ZMAP1@002BF",
+   "kind": "line",
+   "jp": "記録しますか？",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@002CA",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0032D",
+   "kind": "line",
+   "jp": "記録しますか？",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@00338",
+   "kind": "choice",
+   "jp": "はい\nいいえ",
+   "en": "",
+   "wide": "0-1,3-5"
+  },
+  {
+   "id": "EVENT0/ZMAP1@004F0",
+   "kind": "line",
+   "jp": "チェック中",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@00506",
+   "kind": "line",
+   "jp": "DISC 情報取得中",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@00528",
+   "kind": "line",
+   "jp": "DISC が違います",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@00546",
+   "kind": "line",
+   "jp": "DISC が入っていません",
+   "en": ""
+  },
+  {
+   "id": "EVENT0/ZMAP1@0059D",
+   "kind": "line",
+   "jp": "ここが伊雅のいる隠れ里だよ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@005BB",
+   "kind": "line",
+   "jp": "まあ、困ったことがあったら\nおいらを呼んでよ　なにか助言して\nあげられるかもしれないから{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@005F4",
+   "kind": "line",
+   "jp": "……あげられない場合もあるけどね\nじゃあね、頑張って！{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0061B",
+   "kind": "line",
+   "jp": "あ、おい\nちょっと待てよ、こら！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00646",
+   "kind": "line",
+   "jp": "……無責任なヤツ{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00660",
+   "kind": "line",
+   "jp": "ちわー\n伊雅って人、いる？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0067D",
+   "kind": "line",
+   "jp": "なんだ、おまえ？{wait}",
+   "en": "",
+   "spk": "04:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0068C",
+   "kind": "line",
+   "jp": "ふっ、オレか？　オレはな\n耶麻台国の神の遣いだ！{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@006B7",
+   "kind": "line",
+   "jp": "帰れ{wait}",
+   "en": "",
+   "spk": "04:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@006C1",
+   "kind": "line",
+   "jp": "あ、てめえ\nそういう言い方するか!?{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@006E2",
+   "kind": "line",
+   "jp": "さっさと帰らないと、殺すぞ！{wait}",
+   "en": "",
+   "spk": "04:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00700",
+   "kind": "line",
+   "jp": "待て、清瑞{wait}",
+   "en": "",
+   "spk": "04:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00715",
+   "kind": "line",
+   "jp": "伊雅様!?{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0072A",
+   "kind": "line",
+   "jp": "あなたが耶麻台国の\n神の遣いだとして\nここになんの用かな？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00755",
+   "kind": "line",
+   "jp": "元耶麻台国副王・伊雅……\nなんだろ、あんた？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0079C",
+   "kind": "line",
+   "jp": "きさま、なぜ!?{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@007B2",
+   "kind": "line",
+   "jp": "まあ、待ちなさい、清瑞{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@007CD",
+   "kind": "line",
+   "jp": "……はい{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@007E1",
+   "kind": "line",
+   "jp": "で、わたしが\nあなたが言う男だったら\nどうしようと言うのかな？{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0080A",
+   "kind": "line",
+   "jp": "力になってやるよ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00820",
+   "kind": "line",
+   "jp": "はて？{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0082A",
+   "kind": "line",
+   "jp": "火魅子の血を引く女を見つけて\n耶麻台国を復興させようって\n言ってるのさ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00866",
+   "kind": "line",
+   "jp": "はーっはっはっはっ{wait}",
+   "en": "",
+   "spk": "15:0129"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00876",
+   "kind": "line",
+   "jp": "なにがおかしい!?{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0088C",
+   "kind": "line",
+   "jp": "いや、これは失礼\nしかし、そんなことが\nそう簡単にできるとは思えないが{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@008BB",
+   "kind": "line",
+   "jp": "ところが、神の遣いのオレには\n造作もないことなのさ\nまあ、これを見なよ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00941",
+   "kind": "line",
+   "jp": "それは!?{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0095A",
+   "kind": "line",
+   "jp": "さすがに元副王は\n知ってるようだな{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0097C",
+   "kind": "line",
+   "jp": "耶麻台王家に伝わる神器\n「天魔鏡」……{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@009A3",
+   "kind": "line",
+   "jp": "落城の際に行方知れずに\nなったはず……\nなぜあなたが？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@009CC",
+   "kind": "line",
+   "jp": "まあ、いろいろあってね\nそれより……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@009E5",
+   "kind": "line",
+   "jp": "こいつも見てくれ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A0D",
+   "kind": "line",
+   "jp": "やあ、伊雅{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A21",
+   "kind": "line",
+   "jp": "ま、まさか!?{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A35",
+   "kind": "line",
+   "jp": "これは!?{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A47",
+   "kind": "line",
+   "jp": "天魔鏡の精は\n火魅子様にしか\n喚び出せないはずだ{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A77",
+   "kind": "line",
+   "jp": "じっさいに顔を合わせるのは\n初めてだね{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00A97",
+   "kind": "line",
+   "jp": "おいらが\n天魔鏡の精「キョウ」さ\nよろしく{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00AC0",
+   "kind": "line",
+   "jp": "ははっ！{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00AD1",
+   "kind": "line",
+   "jp": "伊雅様？{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00ADF",
+   "kind": "line",
+   "jp": "堅苦しい挨拶は抜きだ\nまあ、立ちなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00B07",
+   "kind": "line",
+   "jp": "これは、耶麻台国の神の遣いという\nあなたの言葉を信じないわけには\nいきませんな　その……{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00B44",
+   "kind": "line",
+   "jp": "九峪だ！{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00B57",
+   "kind": "line",
+   "jp": "九峪……様{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00B66",
+   "kind": "line",
+   "jp": "王家の血筋の女性を映し出す\nこの天魔鏡があれば\n火魅子候補を探せるはずだ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00B9D",
+   "kind": "line",
+   "jp": "火魅子候補がいれば\n狗根国と戦える\nそうだろ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00BC9",
+   "kind": "line",
+   "jp": "それは、確かに……{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00BDA",
+   "kind": "line",
+   "jp": "てえわけで、耶麻台国を復興させて\n女王・火魅子を即位させよう！{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C12",
+   "kind": "line",
+   "jp": "ありがたきお言葉！{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C24",
+   "kind": "line",
+   "jp": "でないと\nオレが還れないからな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C41",
+   "kind": "line",
+   "jp": "え？　なにか？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C4F",
+   "kind": "line",
+   "jp": "いや、なんでもない{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C5F",
+   "kind": "line",
+   "jp": "ところで\nそっちの生意気そうな姉ちゃんは？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00C85",
+   "kind": "line",
+   "jp": "ああ、紹介が遅れましたな\nこれは「清瑞」\n行動を共にしている忍者です{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00CBA",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00CC3",
+   "kind": "line",
+   "jp": "ふうん、忍者ねえ{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00CD4",
+   "kind": "line",
+   "jp": "この時代に\n忍者なんていたっけ？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00CF5",
+   "kind": "line",
+   "jp": "まあ……\n九峪が知ってる古代の世界とは\nちょっとちがうからね{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00D21",
+   "kind": "line",
+   "jp": "ふうん{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00D31",
+   "kind": "line",
+   "jp": "なにか？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00D3C",
+   "kind": "line",
+   "jp": "ああ、なんでもない\n気にしないでくれ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00D5C",
+   "kind": "line",
+   "jp": "神の遣いである九峪様が\n現れてくださった……{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00D81",
+   "kind": "line",
+   "jp": "なんだか、耶麻台国復興が\nかないそうな気がしてきましたぞ{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00DB2",
+   "kind": "line",
+   "jp": "で、これからわたしたちは\nどうしたらいいのでしょう？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00DD3",
+   "kind": "line",
+   "jp": "ああ、それなんだけどさ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00DE1",
+   "kind": "line",
+   "jp": "じつはオレ、別の世界から\n「天魔鏡を使って女王候補を探せ」\nと言われて遣わされただけなんだ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00E1F",
+   "kind": "line",
+   "jp": "だもんで、この世界のことは\n全然なんにもまったく\nこれっぽっちも知らないのさ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00E58",
+   "kind": "line",
+   "jp": "は？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00E61",
+   "kind": "line",
+   "jp": "だから、しばらく\n勉強する期間をくれ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00E84",
+   "kind": "line",
+   "jp": "はあ……{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00E8F",
+   "kind": "line",
+   "jp": "まあ、そういうことだから\n以後よろしく{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00EA7",
+   "kind": "line",
+   "jp": "そっちの、無表情で無愛想な\n姉ちゃんも、よろしくな{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00ED4",
+   "kind": "line",
+   "jp": "はい！{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00EE6",
+   "kind": "line",
+   "jp": "（なんか……怪しい）{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00F08",
+   "kind": "line",
+   "jp": "なあ、あんなんで\n良かったのか？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00F26",
+   "kind": "line",
+   "jp": "上出来、上出来{wait}",
+   "en": "",
+   "spk": "35:01B8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00F3C",
+   "kind": "line",
+   "jp": "女忍者は疑わしそうな顔してたけど\n根が単純な伊雅なんか\n完全に信じ切ってたもん{wait}",
+   "en": "",
+   "spk": "35:01B8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00F78",
+   "kind": "line",
+   "jp": "そうか\nなら、いいんだけどさ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00F93",
+   "kind": "line",
+   "jp": "まあ、お互いの目的のためにも\n今後ともうまく協力して\nやってこうよ{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00FC4",
+   "kind": "line",
+   "jp": "おいらは耶麻台国の復興\n九峪は元の世界へ還るという\n互いの目的のためにさ{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@00FFE",
+   "kind": "line",
+   "jp": "ああ……そうだな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01024",
+   "kind": "line",
+   "jp": "では、訓練を始めますぞ{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0103A",
+   "kind": "line",
+   "jp": "ああ、頼むよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0104E",
+   "kind": "line",
+   "jp": "では清瑞\n説明して差し上げなさい{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01071",
+   "kind": "line",
+   "jp": "イヤだ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01081",
+   "kind": "line",
+   "jp": "こ、こら、清瑞！\nなんということを{wait}",
+   "en": "",
+   "spk": "15:0127"
+  },
+  {
+   "id": "EVENT0/ZMAP1@010A1",
+   "kind": "line",
+   "jp": "めんどうくさい\nだってこいつ、いくら言っても\nちっとも覚えようとしないし{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@010CE",
+   "kind": "line",
+   "jp": "お、おい\n神の遣いに向かって\n「こいつ」はないだろ！{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@010F8",
+   "kind": "line",
+   "jp": "神の遣いというなら、もう少し\n物覚えがよくなってくれると\n助かるんだがな{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01129",
+   "kind": "line",
+   "jp": "こっ、こんの野郎～～{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01144",
+   "kind": "line",
+   "jp": "わたしは女だ\n野郎ではない{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01160",
+   "kind": "line",
+   "jp": "いいかげんにしないか、清瑞！{wait}",
+   "en": "",
+   "spk": "15:0127"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0117D",
+   "kind": "line",
+   "jp": "申し訳ありません、九峪様\nあとできつく言っておきますから\n大目に見てもらえませんか？{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@011B6",
+   "kind": "line",
+   "jp": "……まあ、いいか\nあとで、きっちり叱っとけよ{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@011DA",
+   "kind": "line",
+   "jp": "ありがとうございます{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@011F2",
+   "kind": "line",
+   "jp": "さあ、清瑞\nちゃんと九峪様に説明するんだ{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01214",
+   "kind": "line",
+   "jp": "……わかりました\nよいか、神の使い殿{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0122C",
+   "kind": "line",
+   "jp": "戦術の基本は\nどれだけ上手に\n部隊を動かせるかという事だ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0125C",
+   "kind": "line",
+   "jp": "部隊は戦場に入ると\n各々の意志で目標を決め\nそこへ向かって動き始める{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01290",
+   "kind": "line",
+   "jp": "その目標を変えさせたり\n方術や道具を使わせるには\n命令を与えなければならない{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@012C4",
+   "kind": "line",
+   "jp": "しかし、命令を出すといっても\nいつでも出来るわけではない\n準備が整ってなければ駄目だ{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01302",
+   "kind": "line",
+   "jp": "顔の横にゲージがあるだろう\nそのゲージが一杯にならなければ\n命令は出せない{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01335",
+   "kind": "line",
+   "jp": "つまり準備をしている状態\nというわけだ{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01356",
+   "kind": "line",
+   "jp": "戦いの目的は\nそこにいる敵の大将を倒す事だ\nすべての敵を倒す必要はない{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01389",
+   "kind": "line",
+   "jp": "戦場で注意すべきは\nまず第一に、地形の影響だ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@013AD",
+   "kind": "line",
+   "jp": "地形によって\n移動の速さが違ってくるし\n戦闘は有利にも不利にもなる{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@013DD",
+   "kind": "line",
+   "jp": "それから、敵味方の兵士の間には\n“相性”というものがある{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01406",
+   "kind": "line",
+   "jp": "得意な敵と戦えば有利だが\n苦手な敵と戦うことになれば\n損害は大きくなるだろう{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0143C",
+   "kind": "line",
+   "jp": "だから、どの敵と、どの場所で\n戦わせればよいのかをよく考え、\n命令を与えることが必要なのだ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01476",
+   "kind": "line",
+   "jp": "おおざっぱに言えばこういう事だ\nあとは実戦で覚えていくしか\nないだろう{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@014C4",
+   "kind": "line",
+   "jp": "まだまだですな{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@014D4",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@014E1",
+   "kind": "line",
+   "jp": "（この男、ほんとに\n　神の遣いなのか？）{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01507",
+   "kind": "line",
+   "jp": "九峪様は、たまたま調子が\n出なかっただけだろう\n訓練は日を改めてすればいい{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0153F",
+   "kind": "line",
+   "jp": "さあ、今日のところは\n里へ戻るとしましょう{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01568",
+   "kind": "line",
+   "jp": "うむ、その調子ですぞ{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01582",
+   "kind": "line",
+   "jp": "このくらいやってもらわなくては\nこちらが困る{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@015A0",
+   "kind": "line",
+   "jp": "むっ{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@015AF",
+   "kind": "line",
+   "jp": "さ、さあ、今日は\nこれぐらいにしておきましょう{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@015D0",
+   "kind": "line",
+   "jp": "ああ{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@015DB",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@015EA",
+   "kind": "line",
+   "jp": "では帰るとしますか{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01627",
+   "kind": "line",
+   "jp": "見つけたぞ、耶麻台国の落人ども\nこんなところに\n隠れ住んでいたとはな{wait}",
+   "en": "",
+   "spk": "46:01FF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0165F",
+   "kind": "line",
+   "jp": "いかがいたしますか？{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01676",
+   "kind": "line",
+   "jp": "どうもこうもない\n見つけしだい殺せと言われておる{wait}",
+   "en": "",
+   "spk": "46:01FF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@016BB",
+   "kind": "line",
+   "jp": "禍つ八嶋の暗き底より這い出よ\n魔界の獣ども{wait}",
+   "en": "",
+   "spk": "46:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@016E3",
+   "kind": "line",
+   "jp": "我に与えよ\nその力{wait}",
+   "en": "",
+   "spk": "46:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@016F8",
+   "kind": "line",
+   "jp": "さすれば我は与えん\n血と肉と骨{wait}",
+   "en": "",
+   "spk": "46:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01719",
+   "kind": "line",
+   "jp": "「奴狼！」{wait}",
+   "en": "",
+   "spk": "46:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01732",
+   "kind": "line",
+   "jp": "ここは……神社……だよな\nずいぶんとボロいけど{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01759",
+   "kind": "line",
+   "jp": "……ええ……\nここも耶麻台国滅亡のおりに\n狗根国に襲撃され……{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0178C",
+   "kind": "line",
+   "jp": "無惨にも破壊されて\nしまったのです……{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@017B3",
+   "kind": "line",
+   "jp": "かつてはここで子供たちに\n言葉や文字などを\n教えたりもしていたのですが{wait}",
+   "en": "",
+   "spk": "15:0127"
+  },
+  {
+   "id": "EVENT0/ZMAP1@017E4",
+   "kind": "line",
+   "jp": "ああ、こっちの世界の\n学校ってことか……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01809",
+   "kind": "line",
+   "jp": "がっこう……？{wait}",
+   "en": "",
+   "spk": "15:012C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01817",
+   "kind": "line",
+   "jp": "そう、勉強するところさ\nオレも行ってたんだぜ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0183E",
+   "kind": "line",
+   "jp": "ふーん\nおまえも勉強するのか{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01855",
+   "kind": "line",
+   "jp": "え？　今、なにか言った？{wait}",
+   "en": "",
+   "spk": "13:0116"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01870",
+   "kind": "line",
+   "jp": "いいや、なにも{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0187E",
+   "kind": "line",
+   "jp": "あ～あ……今頃、何時間目だろ？\nいつもなら、学食のカレーパン\n食ってる頃かもなあ{wait}",
+   "en": "",
+   "spk": "13:011A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@018BB",
+   "kind": "line",
+   "jp": "（そう言えば、日魅子元気かな？\n　少しくらいはオレのこと心配して\n　くれてんだろーなあ？）{wait}",
+   "en": "",
+   "spk": "13:010E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@018FC",
+   "kind": "line",
+   "jp": "（オレが急にいなくなって、毎夜\n　枕を涙でぬらしたりしてるかも\n　……それはないか）{wait}",
+   "en": "",
+   "spk": "13:0115"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01934",
+   "kind": "line",
+   "jp": "ま、悩んでてもしょーがない！\n早く女王を見つけないとな\nよっしゃ、がんばるぞ！{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0196C",
+   "kind": "line",
+   "jp": "頼もしいお言葉ですな\nその調子で、戦闘の訓練の方も\nよろしくお願いしますぞ{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01A19",
+   "kind": "line",
+   "jp": "こ、これは……{wait}",
+   "en": "",
+   "spk": "15:012A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01A2D",
+   "kind": "line",
+   "jp": "ふっふっふっ\n見張っていたかいが\nあったというものだ{wait}",
+   "en": "",
+   "spk": "46:01FF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01A55",
+   "kind": "line",
+   "jp": "村を襲ったのは\nおまえたちか……{wait}",
+   "en": "",
+   "spk": "15:0127"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01A74",
+   "kind": "line",
+   "jp": "くっくくく、だとしたら？{wait}",
+   "en": "",
+   "spk": "46:01FF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01A8D",
+   "kind": "line",
+   "jp": "……許さん!!{wait}",
+   "en": "",
+   "spk": "15:012B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01AA2",
+   "kind": "line",
+   "jp": "バカめ、許さんのはこちらだ\n耶麻台国の残党は\n一人も生かしてはおかん！{wait}",
+   "en": "",
+   "spk": "46:01FF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01AD6",
+   "kind": "line",
+   "jp": "え？　ちょ、ちょっと待て！\n皆殺しって、オレらを？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01AFF",
+   "kind": "line",
+   "jp": "いよいよ、あんたの訓練の成果を\n試すときが来たようだな{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01B27",
+   "kind": "line",
+   "jp": "恐ろしいことを冷静な顔で言うな！\n訓練と違って、切られたらホントに\n死ぬんだろっ!?{wait}",
+   "en": "",
+   "spk": "13:0114"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01B68",
+   "kind": "line",
+   "jp": "もちろんだ\n……油断するな！{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01B90",
+   "kind": "line",
+   "jp": "誰かいる……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01B9E",
+   "kind": "line",
+   "jp": "なんだって？{wait}",
+   "en": "",
+   "spk": "13:0114"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01BB3",
+   "kind": "line",
+   "jp": "ほほお\nわしの気配に気づくとは{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01BCD",
+   "kind": "line",
+   "jp": "誰だてめえ!?{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01C58",
+   "kind": "line",
+   "jp": "わしは狗根国の左道士監・蛇渇{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01C78",
+   "kind": "line",
+   "jp": "おぬしら、何者だ\n部隊長、いや、軍団長にも\n匹敵する力量の持ち主と見た{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01CB2",
+   "kind": "line",
+   "jp": "……耶麻台国が滅亡した後も\n各地にその残党が潜み\nいまだに我らに抵抗しておる{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01CF0",
+   "kind": "line",
+   "jp": "殺さなくては……\nおぬしらのような者は\n抹殺せねばならない{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D1A",
+   "kind": "line",
+   "jp": "わしが見つけた以上\n逃がしはせんよ\n覚悟するがよい{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D50",
+   "kind": "line",
+   "jp": "お逃げ下さい……{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D61",
+   "kind": "line",
+   "jp": "おっさん！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D73",
+   "kind": "line",
+   "jp": "行け、清瑞{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D8B",
+   "kind": "line",
+   "jp": "……おい、行くぞ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01D9C",
+   "kind": "line",
+   "jp": "だってよ……{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01DAF",
+   "kind": "line",
+   "jp": "いいから来るんだ!!{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01DDA",
+   "kind": "line",
+   "jp": "ここいらへんが\n潮時というやつかもしれんな{wait}",
+   "en": "",
+   "spk": "15:0128"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01DFE",
+   "kind": "line",
+   "jp": "狗根国の左道士監が相手なら\n不足はない{wait}",
+   "en": "",
+   "spk": "15:0126"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01E29",
+   "kind": "line",
+   "jp": "行くぞ！{wait}",
+   "en": "",
+   "spk": "15:0127"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01E71",
+   "kind": "line",
+   "jp": "消えた火魅子様を求め\n九洲各地を渡り歩いたが\nついに見つけることはできなかった{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01EB5",
+   "kind": "line",
+   "jp": "早くに竜人族に引き取られた\n藤那様は、竜人族共々、狗根国の\n追及を逃れて姿を隠しておられる{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01F01",
+   "kind": "line",
+   "jp": "宗像神社に引き取られた星華様も\n神社が狗根国に取りつぶされて以来\n消息を聞かない{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01F4F",
+   "kind": "line",
+   "jp": "それ以外の王家の血を引く\n三人の赤子は落城のどさくさで\n行方知れずになっている……{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01F90",
+   "kind": "line",
+   "jp": "九峪様が来てくれたおかげで\n耶麻台国復興にも希望が出てきた{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@01FC3",
+   "kind": "line",
+   "jp": "天魔鏡を使えば藤那様や星華様\nそれに王家の血を引く三人の女性を\n見つけだすこともできよう{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02011",
+   "kind": "line",
+   "jp": "九峪様\n耶麻台国復興のこと\nお頼み申しましたぞ！{wait}",
+   "en": "",
+   "spk": "15:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0206A",
+   "kind": "line",
+   "jp": "おい、いいのかよ\nおっさん、死ぬぞ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0209D",
+   "kind": "line",
+   "jp": "しかたがない{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@020AA",
+   "kind": "line",
+   "jp": "しかたがないって……\nおい、悔しくないのかよ!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@020D0",
+   "kind": "line",
+   "jp": "悔しくないはずがなかろう！{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@020EB",
+   "kind": "line",
+   "jp": "伊雅様の気持ちを\nムダにはできない\n今は逃げ切ることだけを考えろ{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0211D",
+   "kind": "line",
+   "jp": "伊雅様の仇を討つのはそのあとだ{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02142",
+   "kind": "line",
+   "jp": "まずい、追いつかれた！{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02162",
+   "kind": "line",
+   "jp": "ふっふっふっふっ　追いついたわい\nあの男には、ちと手間取ったがな{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02190",
+   "kind": "line",
+   "jp": "……おぬしらにはその分\nじっくり楽しませてもらうぞ{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@021B6",
+   "kind": "line",
+   "jp": "耶麻台国の残党はこのわしが\n一人残らず始末してくれるわ{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@021E3",
+   "kind": "line",
+   "jp": "くそう……\nもうこうなったら破れかぶれだ！\nいくぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02223",
+   "kind": "line",
+   "jp": "なに!?{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02234",
+   "kind": "line",
+   "jp": "こちらへ！{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02246",
+   "kind": "line",
+   "jp": "キミたちは？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02259",
+   "kind": "line",
+   "jp": "話はあとで！{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02272",
+   "kind": "line",
+   "jp": "くそっ！\nこんなケガさえおわなければ\n奴らを逃がしはしないものを！{wait}",
+   "en": "",
+   "spk": "2B:0190"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0229F",
+   "kind": "line",
+   "jp": "この調子では、耶麻台国の\n復興を考える愚か者、まだまだ\nいるやもしれんな{wait}",
+   "en": "",
+   "spk": "2B:0190"
+  },
+  {
+   "id": "EVENT0/ZMAP1@022D7",
+   "kind": "line",
+   "jp": "通報者への報奨金の額を\n増やしておいて正解だったわい{wait}",
+   "en": "",
+   "spk": "2B:0190"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02316",
+   "kind": "line",
+   "jp": "ここまでくれば安全です{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0232D",
+   "kind": "line",
+   "jp": "ああ、助かったよ、ありがとう\nけど、キミたちは何者なんだい？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0235B",
+   "kind": "line",
+   "jp": "狩猟を生業にしている山人です\nわたしは伊万里{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02387",
+   "kind": "line",
+   "jp": "あたしは上乃、よろしくね{wait}",
+   "en": "",
+   "spk": "01:0005"
+  },
+  {
+   "id": "EVENT0/ZMAP1@023A2",
+   "kind": "line",
+   "jp": "私たちを襲ったのが\n狗根国の奴らだと承知の上か？{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@023D0",
+   "kind": "line",
+   "jp": "ええ{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@023DF",
+   "kind": "line",
+   "jp": "連中に逆らっていいのか？\nまあ、あんたらがほんとうに\nただの山人だとしたらだが{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02418",
+   "kind": "line",
+   "jp": "ただの山人にも、狗根国を\n快く思わない者はいるのですよ{wait}",
+   "en": "",
+   "spk": "02:0024"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02444",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0245D",
+   "kind": "line",
+   "jp": "ここがわたしたちの村です\nさあ、こちらへどうぞ{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02486",
+   "kind": "line",
+   "jp": "義父上（ちちうえ）{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@024A1",
+   "kind": "line",
+   "jp": "おお、戻ったか\n上乃、伊万里{wait}",
+   "en": "",
+   "spk": "3D:01EA"
+  },
+  {
+   "id": "EVENT0/ZMAP1@024C2",
+   "kind": "line",
+   "jp": "この人たちが狗根国の者に\n襲われていたので、助けたのです{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@024F2",
+   "kind": "line",
+   "jp": "それはそれは\n危ないところでしたな\nささ、こちらへ{wait}",
+   "en": "",
+   "spk": "3D:01EA"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0251C",
+   "kind": "line",
+   "jp": "わたしの養父で上乃の父でもある\nこの里の長、趙次郎です{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02548",
+   "kind": "line",
+   "jp": "やあ、どうも\nオレは九峪と言います{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02569",
+   "kind": "line",
+   "jp": "清瑞だ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0257B",
+   "kind": "line",
+   "jp": "ここまで来れば、大丈夫です\n狗根国のやつらも\nこんな山奥までは来ますまい{wait}",
+   "en": "",
+   "spk": "3D:01EA"
+  },
+  {
+   "id": "EVENT0/ZMAP1@025B2",
+   "kind": "line",
+   "jp": "たいしたものはありませんが\n今夜はゆっくりしていってくだされ\nわたしはこれで失礼します{wait}",
+   "en": "",
+   "spk": "3D:01EA"
+  },
+  {
+   "id": "EVENT0/ZMAP1@025E8",
+   "kind": "line",
+   "jp": "じゃ、遠慮なくいただくぜ！{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0261A",
+   "kind": "line",
+   "jp": "疲れたな\n今夜は早めに寝るとしよう{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0263D",
+   "kind": "line",
+   "jp": "もう食べないの？{wait}",
+   "en": "",
+   "spk": "35:01BB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02654",
+   "kind": "line",
+   "jp": "私は、もういい{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02663",
+   "kind": "line",
+   "jp": "どうでもいいけど……\n同じ部屋で寝るのか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02689",
+   "kind": "line",
+   "jp": "私はかまわないが……\nまちがっても\nおかしなことを考えるなよ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@026AC",
+   "kind": "choice",
+   "jp": "襲うかよ\n失敬な\nちぇっ",
+   "en": "",
+   "wide": "1-3,7,9,11"
+  },
+  {
+   "id": "EVENT0/ZMAP1@026E0",
+   "kind": "line",
+   "jp": "おやすみ……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0270B",
+   "kind": "line",
+   "jp": "じょじょじょ、冗談だって\nほら、清瑞ちゃんが\nあまりにも魅力的だからさ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0273B",
+   "kind": "line",
+   "jp": "ついふらふらと、その気に\nなっちゃうかもしれないなあって\n……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0276B",
+   "kind": "line",
+   "jp": "ふん{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02788",
+   "kind": "line",
+   "jp": "おい{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02791",
+   "kind": "line",
+   "jp": "どうした？{wait}",
+   "en": "",
+   "spk": "13:011D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@027A3",
+   "kind": "line",
+   "jp": "どうもようすがおかしい……\n家の中を探ってみる{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@027C4",
+   "kind": "line",
+   "jp": "あ、待てよ、オレも行く{wait}",
+   "en": "",
+   "spk": "13:0123"
+  },
+  {
+   "id": "EVENT0/ZMAP1@027E1",
+   "kind": "line",
+   "jp": "伊万里殿、上乃殿{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@027FD",
+   "kind": "line",
+   "jp": "お二人とも\n起きていましたか{wait}",
+   "en": "",
+   "spk": "02:0028"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0281B",
+   "kind": "line",
+   "jp": "ああ……{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0282C",
+   "kind": "line",
+   "jp": "なんか、ようすが変なのよ\n屋敷の中にだれもいないし{wait}",
+   "en": "",
+   "spk": "01:0011"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02856",
+   "kind": "line",
+   "jp": "……売られたようだな{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02868",
+   "kind": "line",
+   "jp": "売られた？\nあの長がオレたちを!?{wait}",
+   "en": "",
+   "spk": "13:011E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02888",
+   "kind": "line",
+   "jp": "そんなバカな！{wait}",
+   "en": "",
+   "spk": "02:0029"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0289C",
+   "kind": "line",
+   "jp": "議論をしている暇はない{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@028B3",
+   "kind": "line",
+   "jp": "とにかく、屋敷の裏から\n逃げなくては{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@028E4",
+   "kind": "line",
+   "jp": "これはなんのまね、父上？{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02902",
+   "kind": "line",
+   "jp": "上乃、そやつらは耶麻台国の\n残党で逃亡者だ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0292B",
+   "kind": "line",
+   "jp": "罪人を通報するのは\n里の長としてのわしの務めだ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02956",
+   "kind": "line",
+   "jp": "なんてことを！\nあなたは元耶麻台国の\n武将ではないか!!{wait}",
+   "en": "",
+   "spk": "02:0029"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02986",
+   "kind": "line",
+   "jp": "そんな昔のことは忘れたな\n今のわしは山人の里の村長だ\nこの村と仲間を守る義務がある{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@029C6",
+   "kind": "line",
+   "jp": "それに、罪人を密告すれば\n報奨金にありつけるしな{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@029F2",
+   "kind": "line",
+   "jp": "金で人を売るのか、義父上!?{wait}",
+   "en": "",
+   "spk": "02:0029"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02A13",
+   "kind": "line",
+   "jp": "おまえに\n父と呼ばれる覚えはない{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02A33",
+   "kind": "line",
+   "jp": "なに？{wait}",
+   "en": "",
+   "spk": "02:002A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02A43",
+   "kind": "line",
+   "jp": "今まで黙っていたが、おまえも\n耶麻台国王家に連なる重罪人だ\nそいつらと共に捕まってもらうぞ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02A88",
+   "kind": "line",
+   "jp": "そうすれば、報奨金の額が\n倍にも三倍にもなるわ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02AB3",
+   "kind": "line",
+   "jp": "王家に連なる？\nどういうことだ？{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02AD3",
+   "kind": "line",
+   "jp": "なんだって、このクソ親父ぃ！\nてめえ、金に目がくらんだのか!?{wait}",
+   "en": "",
+   "spk": "01:000E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02B04",
+   "kind": "line",
+   "jp": "な、なんだとう!?\nおまえ、実の父に向かって\nなんということを!!{wait}",
+   "en": "",
+   "spk": "3D:01EC"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02B35",
+   "kind": "line",
+   "jp": "ふざけるなっ！\nそんな恥知らずは\nあたしの親じゃないよ！{wait}",
+   "en": "",
+   "spk": "01:000E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02B5F",
+   "kind": "line",
+   "jp": "伊万里、あたしも\nいっしょに行くからね{wait}",
+   "en": "",
+   "spk": "01:000E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02B83",
+   "kind": "line",
+   "jp": "でも……{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02B94",
+   "kind": "line",
+   "jp": "いいの、いいの\nあんなクソ親父、こっちから\n親子の縁を切ってやるからさ{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02BCA",
+   "kind": "line",
+   "jp": "こ、こ、このばか者め{wait}",
+   "en": "",
+   "spk": "3D:01EC"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02BE2",
+   "kind": "line",
+   "jp": "ばかはどっちだ\nこの大ばか野郎め！{wait}",
+   "en": "",
+   "spk": "01:000E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02C03",
+   "kind": "line",
+   "jp": "こっこっこっの……\nかまわん、上乃もいっしょに\n斬り捨ててしまえっ！{wait}",
+   "en": "",
+   "spk": "3D:01EC"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02C41",
+   "kind": "line",
+   "jp": "う……\nす、済まなかった\n命ばかりは……{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02C64",
+   "kind": "line",
+   "jp": "命乞いをする気？\nあたしを斬り捨てろと\n命令しておいて……今さら！{wait}",
+   "en": "",
+   "spk": "01:000E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02C9A",
+   "kind": "line",
+   "jp": "わしが悪かった……\nだが、仕方なかったのだ……{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02CBD",
+   "kind": "line",
+   "jp": "耶麻台国王家に連なる者を\n密告すれば、その見返りとして\n村は救われるのだ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02CF7",
+   "kind": "line",
+   "jp": "これから先\n狗根国がわしらに\n手を出さないと約束したのだ{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02D24",
+   "kind": "line",
+   "jp": "すべて、村の長として\n村のためにやったことだ\n村のためには、仕方がなかった{wait}",
+   "en": "",
+   "spk": "3D:01EB"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02D5D",
+   "kind": "line",
+   "jp": "村のため……か、そのために\n血のつながった娘も殺すのか{wait}",
+   "en": "",
+   "spk": "01:0010"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02D85",
+   "kind": "line",
+   "jp": "……\nもういい、あんたのことはもう\n父親とは思わない{wait}",
+   "en": "",
+   "spk": "01:0010"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02DAB",
+   "kind": "line",
+   "jp": "親子の縁も、切ったしね\n……もう、二度と会わないよ\nさようなら{wait}",
+   "en": "",
+   "spk": "01:0010"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02DF3",
+   "kind": "line",
+   "jp": "あの男は赤ん坊の上乃と\nわたしを連れ、落城寸前の\n耶牟原城から脱出したといいます{wait}",
+   "en": "",
+   "spk": "02:002D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02E34",
+   "kind": "line",
+   "jp": "その後、あちこちを渡り歩き\nこの山まで落ち延びて\nきたらしいのです{wait}",
+   "en": "",
+   "spk": "02:002D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02E63",
+   "kind": "line",
+   "jp": "キミは、王族なんだ？{wait}",
+   "en": "",
+   "spk": "13:011D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02E7C",
+   "kind": "line",
+   "jp": "いえ……{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02E87",
+   "kind": "line",
+   "jp": "だって、あの男が\nさっきそう言ってたじゃないか{wait}",
+   "en": "",
+   "spk": "13:011D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02EAE",
+   "kind": "line",
+   "jp": "そのようなこと、初耳です{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02EC9",
+   "kind": "line",
+   "jp": "あたしも初耳だわねえ{wait}",
+   "en": "",
+   "spk": "01:0011"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02EDC",
+   "kind": "line",
+   "jp": "じゃあさ、この鏡を\nのぞいてみてくれないか{wait}",
+   "en": "",
+   "spk": "13:011D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02F01",
+   "kind": "line",
+   "jp": "これは？{wait}",
+   "en": "",
+   "spk": "02:002E"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02F15",
+   "kind": "line",
+   "jp": "なに、なに？　その鏡？{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02F2E",
+   "kind": "line",
+   "jp": "なーんだ、なにも映らないじゃない\n変なのぉー{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02F4F",
+   "kind": "line",
+   "jp": "これは「天魔鏡」といって\n耶麻台王家の血を引く女性を\n映し出す鏡なんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02F8D",
+   "kind": "line",
+   "jp": "へえー　じゃ、伊万里は？{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02FC3",
+   "kind": "line",
+   "jp": "映った！\nおい、キョウ、映ったぞ！{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@02FF5",
+   "kind": "line",
+   "jp": "やあ！\nおいら、キョウ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0300D",
+   "kind": "line",
+   "jp": "間違いないね、九峪\nこのお姉ちゃんは\n耶麻台王家の人間だ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03050",
+   "kind": "line",
+   "jp": "な、なに、これ？{wait}",
+   "en": "",
+   "spk": "02:002A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03065",
+   "kind": "line",
+   "jp": "「これ」はないだろ\nおいらは天魔鏡の精{wait}",
+   "en": "",
+   "spk": "35:01BE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03085",
+   "kind": "line",
+   "jp": "そして、彼……九峪は\n耶麻台国の守り神の遣いなのさ{wait}",
+   "en": "",
+   "spk": "35:01BE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@030B5",
+   "kind": "line",
+   "jp": "えっ!?{wait}",
+   "en": "",
+   "spk": "02:002A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@030C6",
+   "kind": "line",
+   "jp": "えっ!?{wait}",
+   "en": "",
+   "spk": "01:000F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@030D7",
+   "kind": "line",
+   "jp": "さい先よく火魅子候補が一人\n見つかったんだ　さっそく\n打倒狗根国の兵を挙げるべきだね{wait}",
+   "en": "",
+   "spk": "35:01BE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0311A",
+   "kind": "line",
+   "jp": "そうすれば、各地に潜んでる\n耶麻台国ゆかりの人たちが\n駆けつけてくるはずさ{wait}",
+   "en": "",
+   "spk": "35:01BE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0314F",
+   "kind": "line",
+   "jp": "ほんとうだな？{wait}",
+   "en": "",
+   "spk": "13:0121"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03163",
+   "kind": "line",
+   "jp": "たぶん……{wait}",
+   "en": "",
+   "spk": "35:01BF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03170",
+   "kind": "line",
+   "jp": "この野郎{wait}",
+   "en": "",
+   "spk": "13:0121"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03183",
+   "kind": "line",
+   "jp": "だって、あれだけの騒ぎを\n起こしたんだから\nいずれ狗根国に見つかるよ{wait}",
+   "en": "",
+   "spk": "35:01BD"
+  },
+  {
+   "id": "EVENT0/ZMAP1@031B3",
+   "kind": "line",
+   "jp": "そうなるまえに\n先手を打たなきゃ{wait}",
+   "en": "",
+   "spk": "35:01BD"
+  },
+  {
+   "id": "EVENT0/ZMAP1@031CD",
+   "kind": "line",
+   "jp": "そうだな……清瑞はどう思う？{wait}",
+   "en": "",
+   "spk": "13:0120"
+  },
+  {
+   "id": "EVENT0/ZMAP1@031EB",
+   "kind": "line",
+   "jp": "確かに逃げてるだけじゃ\nいずれ捕まってしまうだろう{wait}",
+   "en": "",
+   "spk": "0D:00D4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0320F",
+   "kind": "line",
+   "jp": "うーん……やっぱり\nこちらから反撃に出ないと\nどうしようもないか{wait}",
+   "en": "",
+   "spk": "13:0120"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0323F",
+   "kind": "line",
+   "jp": "そうそう{wait}",
+   "en": "",
+   "spk": "35:01BE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0324A",
+   "kind": "line",
+   "jp": "相変わらず、気軽に\n言ってくれるぜ、こいつ{wait}",
+   "en": "",
+   "spk": "13:0121"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03272",
+   "kind": "line",
+   "jp": "しかし、わたしが\n耶麻台王家の人間だなどと……{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0329D",
+   "kind": "line",
+   "jp": "いいじゃんいいじゃん、伊万里{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@032B9",
+   "kind": "line",
+   "jp": "神器の精と神の遣いが\n言ってるんだから\nまちがいないって{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@032E4",
+   "kind": "line",
+   "jp": "耶麻台国を復興させて\n女王になってよ\n伊万里ならできるって{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03318",
+   "kind": "line",
+   "jp": "……けど{wait}",
+   "en": "",
+   "spk": "02:002B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03329",
+   "kind": "line",
+   "jp": "ああ、もう伊万里だなんて\n気軽に呼べなくなっちゃうかな\nやっぱり「伊万里様」よね{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03369",
+   "kind": "line",
+   "jp": "やめてよ、上乃\nあなたにそんなふうに\n呼ばれたくない{wait}",
+   "en": "",
+   "spk": "02:002C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0338F",
+   "kind": "line",
+   "jp": "今まで通り\n「伊万里」でいいから{wait}",
+   "en": "",
+   "spk": "02:002C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@033B1",
+   "kind": "line",
+   "jp": "そう？\nあたしはその方が嬉しいけど{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@033D1",
+   "kind": "line",
+   "jp": "わかりました、九峪様\nわたしもお手伝いいたします{wait}",
+   "en": "",
+   "spk": "02:002D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@033F7",
+   "kind": "line",
+   "jp": "わたしが女王にふさわしいとは\n思えないけど、なんとか\n耶麻台国の力になりたい{wait}",
+   "en": "",
+   "spk": "02:002D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03431",
+   "kind": "line",
+   "jp": "あたしもやる！\n神の遣いがいてくれるんなら\n心強いし{wait}",
+   "en": "",
+   "spk": "01:000D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03456",
+   "kind": "line",
+   "jp": "よし、やろう！\n狗根国を倒し\n耶麻台国を復興させるんだ！{wait}",
+   "en": "",
+   "spk": "13:0122"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03495",
+   "kind": "line",
+   "jp": "女王候補・伊万里が仲間になった{wait}",
+   "en": "",
+   "spk": "13:0122"
+  },
+  {
+   "id": "EVENT0/ZMAP1@034C8",
+   "kind": "line",
+   "jp": "……九峪……九峪{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@034DE",
+   "kind": "line",
+   "jp": "ん？　清瑞？\nまだ夜が明けたばっかじゃねえか\nもうちょっと、寝かせてくれよぉ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03518",
+   "kind": "line",
+   "jp": "ん……ふあー{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0352B",
+   "kind": "line",
+   "jp": "どうかしたんですか？{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03542",
+   "kind": "line",
+   "jp": "おい、あれ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03554",
+   "kind": "line",
+   "jp": "なに、なに？{wait}",
+   "en": "",
+   "spk": "01:0005"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03561",
+   "kind": "line",
+   "jp": "え？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03573",
+   "kind": "line",
+   "jp": "あれは……\n旧耶麻台国の住民かな……{wait}",
+   "en": "",
+   "spk": "01:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03599",
+   "kind": "line",
+   "jp": "……あっちは狗根国の兵士ね……{wait}",
+   "en": "",
+   "spk": "02:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@035B7",
+   "kind": "line",
+   "jp": "いったいどこに\n連れていかれるんだ？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@035D7",
+   "kind": "line",
+   "jp": "耶麻台国旧王都、耶牟原城……\nそのどこかで\n強制労働させられるらしいの{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03610",
+   "kind": "line",
+   "jp": "無理矢理連れていかれて\n働かされるのか！{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03637",
+   "kind": "line",
+   "jp": "……狗根国の兵士の数は\n大したことないよな{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0365A",
+   "kind": "line",
+   "jp": "……それって\nまた戦うってか？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03673",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0367C",
+   "kind": "line",
+   "jp": "……よ、よし\nいっちょやってやるぜ{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@036A6",
+   "kind": "line",
+   "jp": "……大丈夫でしたか？{wait}",
+   "en": "",
+   "spk": "02:001B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@036C0",
+   "kind": "line",
+   "jp": "あ……ありがとう{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@036CF",
+   "kind": "line",
+   "jp": "ひどい目にあったな\nなんでこんなことに{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@036F0",
+   "kind": "line",
+   "jp": "あいつら、狗根国の兵隊です\nおれたちは国府（こくぶ）城から\n連れてこられました{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03730",
+   "kind": "line",
+   "jp": "狗根国の奴ら……年貢が払えないと\n旧耶麻台国の住民を片っ端から\n強制労働に連れていくんです{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03779",
+   "kind": "line",
+   "jp": "そうか……\nでもまあ、もう自由の身だぜ\n元の生活に戻るといいよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@037AD",
+   "kind": "line",
+   "jp": "はい、ありがとうございます\n……でも、おれたちには\nもう帰るところはないんです{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@037DD",
+   "kind": "line",
+   "jp": "なんでだ？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@037EF",
+   "kind": "line",
+   "jp": "……バカ{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03800",
+   "kind": "line",
+   "jp": "国府城から連れてこられたのに\n国府城に戻ることはできないだろ\n狗根国の兵士がいるんだから{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03840",
+   "kind": "line",
+   "jp": "あ、そうか{wait}",
+   "en": "",
+   "spk": "13:0116"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03852",
+   "kind": "line",
+   "jp": "けど、なんで、おれたちを\n助けてくれたんです？{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03873",
+   "kind": "line",
+   "jp": "そんなことしたら\n狗根国を敵に回すことに……{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0389B",
+   "kind": "line",
+   "jp": "もともとあたしたちは\n狗根国を相手に戦ってるんだ～\nまだ人数は少ないけどね～{wait}",
+   "en": "",
+   "spk": "01:0005"
+  },
+  {
+   "id": "EVENT0/ZMAP1@038D3",
+   "kind": "line",
+   "jp": "そ、そうそう{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@038E0",
+   "kind": "line",
+   "jp": "狗根国を追い払って\n耶麻台国を復興させるんだ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0390E",
+   "kind": "line",
+   "jp": "狗根国を追い払うって……\n国府城からもか？{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03932",
+   "kind": "line",
+   "jp": "……国府城って……\nどこ？{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0394B",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0395A",
+   "kind": "line",
+   "jp": "ここからそう遠くはない\n最初の拠点にするには\nいい場所かもしれんな{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03989",
+   "kind": "line",
+   "jp": "そ、そうそう\nオレたちは最初の拠点として\n国府城を解放する……つもりさ{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@039BC",
+   "kind": "line",
+   "jp": "……そうだ！\nもしどうせ帰る場所が\nないんなら……{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@039DB",
+   "kind": "line",
+   "jp": "国府城を解放する手伝いを\nしてくれないか{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@039F9",
+   "kind": "line",
+   "jp": "そうすれば\n狗根国に占領される前の\n国府城が取り戻せる{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03A2C",
+   "kind": "line",
+   "jp": "狗根国に占領される前の……\n国府城が取り戻せる……\nでもおれたちは戦うことなんて……{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03A69",
+   "kind": "line",
+   "jp": "大丈夫だよ\nオレが戦ってるんだぜ！{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03A8C",
+   "kind": "line",
+   "jp": "……胸を張るな{wait}",
+   "en": "",
+   "spk": "0D:00D2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03AA2",
+   "kind": "line",
+   "jp": "……わかった……\n昔の国府城が取り戻せるなら……\nそれまでは……戦ってみるよ……{wait}",
+   "en": "",
+   "spk": "4A:020B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03AD8",
+   "kind": "line",
+   "jp": "よし、きまった！\n国府城解放まででかまわない\n協力してくれ！{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03B07",
+   "kind": "line",
+   "jp": "国府城解放のため\n旧耶麻台国の住民が\n協力してくれることになった{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03B78",
+   "kind": "line",
+   "jp": "相馬様、連れて参りました\nご要望の二人にございます{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03BA8",
+   "kind": "line",
+   "jp": "お招きいただき有難うございます\nわたくし、白拍子の志野　こちらは\n人形使いの珠洲でございます{wait}",
+   "en": "",
+   "spk": "08:007A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03BF2",
+   "kind": "line",
+   "jp": "おまえたちが町でも名高い白拍子と\n人形使いか\n噂に違わぬ美しさじゃのう{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03C2F",
+   "kind": "line",
+   "jp": "お初にお目にかかります\n城主様にはご機嫌麗しく\n恐悦至極に存じまする{wait}",
+   "en": "",
+   "spk": "37:01D8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03C6C",
+   "kind": "line",
+   "jp": "では、わたくしどもの舞い\nごゆるりと、ごらんめされよ{wait}",
+   "en": "",
+   "spk": "08:007A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03CA2",
+   "kind": "line",
+   "jp": "がっははは、いいぞいいぞ{wait}",
+   "en": "",
+   "spk": "40:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03D21",
+   "kind": "line",
+   "jp": "どうどうと城内に入り込み\n城主を暗殺しようとは……\nこの汚い女狐め！{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03D56",
+   "kind": "line",
+   "jp": "だが、他の者の目はごまかせても\nわしの目からは逃れられんぞ！{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03D87",
+   "kind": "line",
+   "jp": "蛇渇様！\nなぜこのようなところに？{wait}",
+   "en": "",
+   "spk": "40:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03DA9",
+   "kind": "line",
+   "jp": "のんきに女にうつつを\n抜かしていると痛い目にあうと\nさんざん忠告したはずだが？{wait}",
+   "en": "",
+   "spk": "2B:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03DE3",
+   "kind": "line",
+   "jp": "そ、そうではございますが……\nこんな小娘がまさか暗殺者とは\n気が付きませんで……{wait}",
+   "en": "",
+   "spk": "40:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03E23",
+   "kind": "line",
+   "jp": "おぬしがそのような調子だから\n目と鼻の先に敵が潜んでいるのが\n見つけられんのだ！{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03E5F",
+   "kind": "line",
+   "jp": "なんですと!?{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03E73",
+   "kind": "line",
+   "jp": "耶麻台国の残党ども、こしゃくにも\nこの城のそばに隠れ里をつくって\nおった……　知らんと申す気か？{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03EBC",
+   "kind": "line",
+   "jp": "まさか……そんな!?{wait}",
+   "en": "",
+   "spk": "40:01F2"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03ED3",
+   "kind": "line",
+   "jp": "その、まさかだ\nつい今しがた、そやつらを\n葬ってきたところよ{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03F00",
+   "kind": "line",
+   "jp": "蛇渇様……そのお怪我は？\nまさか、そやつらに？{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03F25",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "2B:0190"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03F34",
+   "kind": "line",
+   "jp": "し、失礼しました{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03F4B",
+   "kind": "line",
+   "jp": "……その際に何人か\n逃げた者がいるのだ{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03F6C",
+   "kind": "line",
+   "jp": "そやつらの後始末はおぬしがせよ！\n今度、失敗をすれば、おぬしの\n処分も……わかっておろうな!?{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03FB1",
+   "kind": "line",
+   "jp": "はっ！　た、ただちに！\nところで、この娘たちの始末は\nどういたしましょう、蛇渇様？{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@03FED",
+   "kind": "line",
+   "jp": "万が一、仲間がいた場合\n面倒なことになる\n尋問にかけてから始末しろ{wait}",
+   "en": "",
+   "spk": "2B:018F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04027",
+   "kind": "line",
+   "jp": "ははっ！　かしこまりました！{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0404E",
+   "kind": "line",
+   "jp": "蛇渇の奴！　自分で耶麻台国の者を\n取り逃しながら、その始末をわしに\n押しつけおって！　許せん!!{wait}",
+   "en": "",
+   "spk": "40:01EF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0409B",
+   "kind": "line",
+   "jp": "相馬様、あの者たちは\nいかがいたしますか？{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@040C1",
+   "kind": "line",
+   "jp": "牢にでもぶち込んでおけ！\nわしがじきじきに尋問してやる{wait}",
+   "en": "",
+   "spk": "40:01EF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@040F0",
+   "kind": "line",
+   "jp": "ははっ{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04100",
+   "kind": "line",
+   "jp": "あとでたっぷりと\n可愛がってやるわ{wait}",
+   "en": "",
+   "spk": "40:01F0"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0411D",
+   "kind": "line",
+   "jp": "はっはははははは{wait}",
+   "en": "",
+   "spk": "40:01F0"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04137",
+   "kind": "line",
+   "jp": "こりゃあ、また、ずいぶんと\n荒れた城だなあ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0415C",
+   "kind": "line",
+   "jp": "ここは、旧国府城だ\n耶麻台国が滅んでから住む者もなく\n今は廃城になっている{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04196",
+   "kind": "line",
+   "jp": "ふうん、誰もいないのか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@041AF",
+   "kind": "line",
+   "jp": "……しっ！　静かに！\n中に誰かいる{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@041CA",
+   "kind": "line",
+   "jp": "え？　おい、清瑞！{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@041E6",
+   "kind": "line",
+   "jp": "い、いきなりなにをするんだ{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04200",
+   "kind": "line",
+   "jp": "こんなところに身を隠しているとは\nきさまら、狗根国の探索方であろう{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04236",
+   "kind": "line",
+   "jp": "俺が狗根国の？\nそんな、とんでもない{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04253",
+   "kind": "line",
+   "jp": "まったく、清瑞は乱暴だな\n狗根国のやつらじゃないって\n言ってんだから離してやれよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04292",
+   "kind": "line",
+   "jp": "ふん……{wait}",
+   "en": "",
+   "spk": "0D:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@042AA",
+   "kind": "line",
+   "jp": "……オレは九峪\n耶麻台国の復興のため\n神に遣わされた者さ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@042DE",
+   "kind": "line",
+   "jp": "耶麻台国の復興？\nそれじゃあ\n狗根国の手下じゃないんだな{wait}",
+   "en": "",
+   "spk": "04:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04314",
+   "kind": "line",
+   "jp": "当たり前だ！{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04329",
+   "kind": "line",
+   "jp": "狗根国はわたしたちの敵よ\nわたしたち、奴らに\n命を狙われてるの{wait}",
+   "en": "",
+   "spk": "02:001A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0435C",
+   "kind": "line",
+   "jp": "……そうか……{wait}",
+   "en": "",
+   "spk": "04:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04370",
+   "kind": "line",
+   "jp": "……実は、俺は\n情報を集めて狗根国に抵抗している\n組織の一員なんだ{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@043AC",
+   "kind": "line",
+   "jp": "なんだと？\n確かに、そういった組織の存在は\n私も知ってはいるが……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@043E1",
+   "kind": "line",
+   "jp": "詳しいことを聞かせてくれ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@043FC",
+   "kind": "line",
+   "jp": "狗根国の奴らが国を治めるように\nなってからと言うもの、民衆の\n生活は苦しくなる一方だ{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0443D",
+   "kind": "line",
+   "jp": "年貢は重すぎるくらいなのに\n支払いが遅れると懲罰金を課せられ\n強制労働にまで駆りだされて……{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04483",
+   "kind": "line",
+   "jp": "干ばつや洪水などの天災がおきても\n狗根国は助けようともしない{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@044B3",
+   "kind": "line",
+   "jp": "奴らのやり方はまちがっている！\n俺たちは民衆のため、狗根国打倒を\n目指しているのだ！{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@044F0",
+   "kind": "line",
+   "jp": "へええ、あんたたちもオレたちと\n同じ目的なんだ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0450E",
+   "kind": "line",
+   "jp": "……そうだ\nオレたちの仲間に加わらないか？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04533",
+   "kind": "line",
+   "jp": "……うむ……\n確かに手を組むことはできるな……\n戦力も分散しなくて済む{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04567",
+   "kind": "line",
+   "jp": "……だが、俺たちは持ち場を\n離れるわけにはいかない{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0458D",
+   "kind": "line",
+   "jp": "……そうだ\n鹿谷城に花火様という方がいる\nその方にお会いするといい{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@045BE",
+   "kind": "line",
+   "jp": "それが、あんたたちの\nリーダーなのか？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@045DE",
+   "kind": "line",
+   "jp": "……俺からは詳しいことは言えん\n花火様に直接会ってみてくれ{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0460B",
+   "kind": "line",
+   "jp": "そうか、わかった\nありがとよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04626",
+   "kind": "line",
+   "jp": "気を付けてな{wait}",
+   "en": "",
+   "spk": "49:020A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04640",
+   "kind": "line",
+   "jp": "ここには、もう帰りたくない\nあたしの居場所なんてないもん{wait}",
+   "en": "",
+   "spk": "01:000A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0466D",
+   "kind": "line",
+   "jp": "上乃……元気出して{wait}",
+   "en": "",
+   "spk": "02:0021"
+  },
+  {
+   "id": "EVENT0/ZMAP1@046AC",
+   "kind": "line",
+   "jp": "相馬様\nたいへんでございます！{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@046CC",
+   "kind": "line",
+   "jp": "どうした、騒々しい{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@046E4",
+   "kind": "line",
+   "jp": "耶麻台国の残党が\nこの城に攻め寄せてきました！\nいかがいたしましょう？{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0471D",
+   "kind": "line",
+   "jp": "しゃらくさい！\n攻めてきた奴らは\nわしが直々に蹴散らしてくれる{wait}",
+   "en": "",
+   "spk": "40:01EF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0474F",
+   "kind": "line",
+   "jp": "ははっ！{wait}",
+   "en": "",
+   "spk": "47:01F3"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0475F",
+   "kind": "line",
+   "jp": "行くぞ！\n今度こそ、国府城をおとすんだ{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04786",
+   "kind": "line",
+   "jp": "ぬわははははは！{wait}",
+   "en": "",
+   "spk": "40:01F0"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0479B",
+   "kind": "line",
+   "jp": "何度、来ようが同じことよ！{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@047BC",
+   "kind": "line",
+   "jp": "くっ！\nひとまず、退却するぞ！{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@047DB",
+   "kind": "line",
+   "jp": "はっはっはっ！{wait}",
+   "en": "",
+   "spk": "40:01F0"
+  },
+  {
+   "id": "EVENT0/ZMAP1@047EF",
+   "kind": "line",
+   "jp": "口ほどにも無い奴らめ！\n地の果てまで逃げて行きよるわ{wait}",
+   "en": "",
+   "spk": "40:01F1"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0481D",
+   "kind": "line",
+   "jp": "おぼえてらっしゃい{wait}",
+   "en": "",
+   "spk": "02:0024"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04834",
+   "kind": "line",
+   "jp": "失敗か……\n退くぞ!!{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04850",
+   "kind": "line",
+   "jp": "なによ！\nどうせ勝ったって\nぶ男はなおんないわよ{wait}",
+   "en": "",
+   "spk": "01:000B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04877",
+   "kind": "line",
+   "jp": "誰か捕まってるぞ\nカギを壊してやろう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@048B6",
+   "kind": "line",
+   "jp": "危ないところを\nありがとうございました{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@048D2",
+   "kind": "line",
+   "jp": "いいって、いいって\nところで、キミたちは？\nどうして捕まっていたんだ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04903",
+   "kind": "line",
+   "jp": "わたしは白拍子の志野\nこちらが人形使いの珠洲です{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04932",
+   "kind": "line",
+   "jp": "一年ほど前、わたしを育ててくれた\n旅芸人一座の座長がここの城主に\n殺されてしまったのです{wait}",
+   "en": "",
+   "spk": "08:007C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04975",
+   "kind": "line",
+   "jp": "おかげで一座は解散……\nみなは散り散りバラバラに\nなってしまいました{wait}",
+   "en": "",
+   "spk": "08:007C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@049AA",
+   "kind": "line",
+   "jp": "わたしと珠洲は、せめてその仇を\n討とうと、機会を狙っていました{wait}",
+   "en": "",
+   "spk": "08:007C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@049D9",
+   "kind": "line",
+   "jp": "踊り子としてこの城に招かれたので\n仇討ちの絶好の機会と思い\n応じたのですが……{wait}",
+   "en": "",
+   "spk": "08:007C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04A1A",
+   "kind": "line",
+   "jp": "もうひといきのところで邪魔が入り\nわたしたちは逆に捕えられて\nしまったのです{wait}",
+   "en": "",
+   "spk": "08:0081"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04A4C",
+   "kind": "line",
+   "jp": "ふうん{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04A5C",
+   "kind": "line",
+   "jp": "おい、九峪！{wait}",
+   "en": "",
+   "spk": "35:01B6"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04A6B",
+   "kind": "line",
+   "jp": "わっ、いきなり、なんだよ？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04A85",
+   "kind": "line",
+   "jp": "ちょ、ちょっと\nその娘を鏡に映してみて{wait}",
+   "en": "",
+   "spk": "35:01B6"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04AA2",
+   "kind": "line",
+   "jp": "なに？　まさか!?{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04AB8",
+   "kind": "line",
+   "jp": "いいから、早く！{wait}",
+   "en": "",
+   "spk": "35:01B6"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04AC8",
+   "kind": "line",
+   "jp": "よし、わかった\nねえ、悪いんだけどさ\nこの鏡、のぞいてみてよ{wait}",
+   "en": "",
+   "spk": "13:011C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04AF6",
+   "kind": "line",
+   "jp": "え？　この鏡を、ですか？{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B0D",
+   "kind": "line",
+   "jp": "なんでえ\nなにも映らないじゃんかよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B30",
+   "kind": "line",
+   "jp": "九峪のアホ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B3E",
+   "kind": "line",
+   "jp": "なにい!?{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B50",
+   "kind": "line",
+   "jp": "鏡の精であるおいらが外にいちゃ\n鏡が能力を発揮できないじゃん{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B7E",
+   "kind": "line",
+   "jp": "あ、そうか{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04B99",
+   "kind": "line",
+   "jp": "ごめん　もう一度のぞいてくれる？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04BB9",
+   "kind": "line",
+   "jp": "は……い{wait}",
+   "en": "",
+   "spk": "08:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04BE0",
+   "kind": "line",
+   "jp": "鏡に映った！\nやっぱりこの娘……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04C00",
+   "kind": "line",
+   "jp": "そう！\nこの娘も、耶麻台王家の\n血を引いてるんだ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04C3C",
+   "kind": "line",
+   "jp": "耶麻台……{wait}",
+   "en": "",
+   "spk": "08:0079"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04C51",
+   "kind": "line",
+   "jp": "王家……{wait}",
+   "en": "",
+   "spk": "37:01DD"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04C64",
+   "kind": "line",
+   "jp": "あの、いったい\nなんのことでしょうか？{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04C7E",
+   "kind": "line",
+   "jp": "キミ、座長に育てられたって\n言ったけど、実の親は\nどうしたんだ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04CB1",
+   "kind": "line",
+   "jp": "……わたし、実の両親のことは\n知らないのです{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04CD4",
+   "kind": "line",
+   "jp": "道端で泣いていた幼いわたしを\n座長が拾って実の娘同様に\n育ててくれたんです{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04D0C",
+   "kind": "line",
+   "jp": "……まちがいないな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04D22",
+   "kind": "line",
+   "jp": "うん、まちがいないね{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04D33",
+   "kind": "line",
+   "jp": "キミは、耶麻台国の王族の人間だ\nこの天魔鏡に姿が映ったのが\nなによりの証拠{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04D6A",
+   "kind": "line",
+   "jp": "耶麻台王家の血筋の女性を\n映し出すのが\nこの鏡の能力なんだ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04DA1",
+   "kind": "line",
+   "jp": "ま、まさか!?{wait}",
+   "en": "",
+   "spk": "08:0079"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04DB5",
+   "kind": "line",
+   "jp": "ほんとうだよ\n信じられないだろうけどね{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04DD7",
+   "kind": "line",
+   "jp": "でも……{wait}",
+   "en": "",
+   "spk": "08:0078"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04DE2",
+   "kind": "line",
+   "jp": "まあ、それはそれとしてさ\nオレたち、打倒・狗根国の兵を\n挙げたところなんだ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04E11",
+   "kind": "line",
+   "jp": "耶麻台国の復興のためにも\n手を貸してくれないか？\n今は一人でも戦力が欲しいんだ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04E53",
+   "kind": "line",
+   "jp": "ええ……　これといって行くあても\nありませんし、わたしの力が\n役に立つのであれば……{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04E88",
+   "kind": "line",
+   "jp": "よし、じゃあ、決まりだ\n自分が耶麻台王家の人間かどうかは\nおいおい確認していけばいいよ{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04ECD",
+   "kind": "line",
+   "jp": "そう……ですね\nわかりました\n珠洲はどうする？{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04EF3",
+   "kind": "line",
+   "jp": "志野が行くのなら、わたしも{wait}",
+   "en": "",
+   "spk": "37:01D8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04F0A",
+   "kind": "line",
+   "jp": "こちらは一人でも\n戦力が欲しいからね\n手伝ってくれるなら大歓迎さ{wait}",
+   "en": "",
+   "spk": "13:0110"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04F41",
+   "kind": "line",
+   "jp": "では、二人で\nお世話になります{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04F6D",
+   "kind": "line",
+   "jp": "女王候補・志野が仲間になった{wait}",
+   "en": "",
+   "spk": "08:0077"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04FB5",
+   "kind": "line",
+   "jp": "おめえ、また食ってるのか{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@04FCF",
+   "kind": "line",
+   "jp": "いいじゃん、別に\n鏡の外に出られたのは\nほんとうに久しぶりなんだから{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05001",
+   "kind": "line",
+   "jp": "おいしいもの\nいっぱい食べたいの{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0501D",
+   "kind": "line",
+   "jp": "変なやつ……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05031",
+   "kind": "line",
+   "jp": "九峪……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0503E",
+   "kind": "line",
+   "jp": "あん？\nなんか用か、清瑞？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0505B",
+   "kind": "line",
+   "jp": "用があるから呼んだんだ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0506F",
+   "kind": "line",
+   "jp": "むっ\nあのな「九峪」はないだろ\n清瑞{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05092",
+   "kind": "line",
+   "jp": "では、なんと呼べばいい？{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@050A7",
+   "kind": "line",
+   "jp": "まあ「九峪様」だろうな{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@050C2",
+   "kind": "line",
+   "jp": "九峪……様{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@050D1",
+   "kind": "line",
+   "jp": "うんうん{wait}",
+   "en": "",
+   "spk": "13:0117"
+  },
+  {
+   "id": "EVENT0/ZMAP1@050DC",
+   "kind": "line",
+   "jp": "で、なんだ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@050EF",
+   "kind": "line",
+   "jp": "我々の挙兵に協力したいという\n武将が何人か城を\n訪ねてきているが会ってみるか？{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0512A",
+   "kind": "line",
+   "jp": "もちろんだとも\nすぐ行くよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05154",
+   "kind": "line",
+   "jp": "訪ねてきたのは、この三人だ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0516B",
+   "kind": "line",
+   "jp": "順番に話を聞こう\nまず、あんたは誰だい？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05191",
+   "kind": "line",
+   "jp": "嵩虎と言います\n私の父は以前に耶麻台国で\n役人をしていました{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@051C5",
+   "kind": "line",
+   "jp": "実はどちらかというと\n内政や実務の方が得意なんです{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@051EF",
+   "kind": "line",
+   "jp": "でも、耶麻台国復興にかける熱意は\n誰にも負けません{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05219",
+   "kind": "line",
+   "jp": "オレは九峪\nまあ、今後ともよろしく{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0523B",
+   "kind": "line",
+   "jp": "よろしくお願いします{wait}",
+   "en": "",
+   "spk": "16:012D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0524D",
+   "kind": "line",
+   "jp": "次に……あんたは？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05264",
+   "kind": "line",
+   "jp": "わしは砥部\n北の国から交易に来た{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05284",
+   "kind": "line",
+   "jp": "わしらの船、途中で\n狗根国の奴らに襲われた{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT0/ZMAP1@052AA",
+   "kind": "line",
+   "jp": "仲間、大勢おぼれ死んだ\nわしはみなの仇、討ちたい\nどうだ、仲間にしてくれないか？{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT0/ZMAP1@052E3",
+   "kind": "line",
+   "jp": "いいともさ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@052EB",
+   "kind": "line",
+   "jp": "オレは、ここの総大将の九峪\n頼りにしてるぜ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05314",
+   "kind": "line",
+   "jp": "まかせてくれ{wait}",
+   "en": "",
+   "spk": "19:0133"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05321",
+   "kind": "line",
+   "jp": "えーっと、それから……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05339",
+   "kind": "line",
+   "jp": "はあい、虎桃でーす\nきっときっとお役に立ちますぅ\nねっ、仲間に入れて{wait}",
+   "en": "",
+   "spk": "12:0107"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0536A",
+   "kind": "line",
+   "jp": "なんだか、ずいぶんと\n軽いやつだな\nだいじょうぶかな{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05395",
+   "kind": "line",
+   "jp": "あー、今\n変なこと考えたでしょ？{wait}",
+   "en": "",
+   "spk": "12:0109"
+  },
+  {
+   "id": "EVENT0/ZMAP1@053AF",
+   "kind": "line",
+   "jp": "そ、そんなことないぞ{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT0/ZMAP1@053C7",
+   "kind": "line",
+   "jp": "ほんと？{wait}",
+   "en": "",
+   "spk": "12:0106"
+  },
+  {
+   "id": "EVENT0/ZMAP1@053D2",
+   "kind": "line",
+   "jp": "ほんと、ほんと{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT0/ZMAP1@053E6",
+   "kind": "line",
+   "jp": "じゃあ、入れてくれる？{wait}",
+   "en": "",
+   "spk": "12:0106"
+  },
+  {
+   "id": "EVENT0/ZMAP1@053FA",
+   "kind": "line",
+   "jp": "あ……ああ{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0540C",
+   "kind": "line",
+   "jp": "ありがと\nあたしを仲間にしたら\nそのうちいいことがあるから{wait}",
+   "en": "",
+   "spk": "12:0106"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05432",
+   "kind": "line",
+   "jp": "いいことって、なんだ？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0544A",
+   "kind": "line",
+   "jp": "バカね、そんなこと\n女に言わせるなんて{wait}",
+   "en": "",
+   "spk": "12:0108"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05467",
+   "kind": "line",
+   "jp": "（なに言ってるんだ、こいつ!?）{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05481",
+   "kind": "line",
+   "jp": "と、ところで、どうして\nオレたちの仲間に\n加わろうと思ったんだ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@054B2",
+   "kind": "line",
+   "jp": "あん、そんなこと、女の子に\n訊くもんじゃないわよ{wait}",
+   "en": "",
+   "spk": "12:0108"
+  },
+  {
+   "id": "EVENT0/ZMAP1@054D6",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@054E5",
+   "kind": "line",
+   "jp": "よ・ろ・し・く・ねっ{wait}",
+   "en": "",
+   "spk": "12:0108"
+  },
+  {
+   "id": "EVENT0/ZMAP1@054F6",
+   "kind": "line",
+   "jp": "……なんだかわからない\nヤツもいるが、とりあえず\n三人とも頼むぜ！{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0553C",
+   "kind": "line",
+   "jp": "九峪……{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05549",
+   "kind": "line",
+   "jp": "だから「九峪様」だろってば！{wait}",
+   "en": "",
+   "spk": "13:0116"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05567",
+   "kind": "line",
+   "jp": "この世に二人といない\nすばらしく偉い神の遣いで\nあらせられる九峪様{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05598",
+   "kind": "line",
+   "jp": "……わかった\nもう「九峪」でいいよ{wait}",
+   "en": "",
+   "spk": "13:0111"
+  },
+  {
+   "id": "EVENT0/ZMAP1@055B8",
+   "kind": "line",
+   "jp": "そうか\nそれならそう呼ばせてもらおう\n……九峪{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@055D9",
+   "kind": "line",
+   "jp": "はいよ{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@055E9",
+   "kind": "line",
+   "jp": "我々の挙兵の知らせを聞きつけ\n近隣の村から一般兵の志願者が\n続々と集まってきているようだ{wait}",
+   "en": "",
+   "spk": "0D:00CE"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0562E",
+   "kind": "line",
+   "jp": "そうか、そいつは助かる\n武将が増えて兵の補充が\n必要だったところだからな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0565E",
+   "kind": "line",
+   "jp": "そっちの処理はたのんだぜ、清瑞{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05689",
+   "kind": "line",
+   "jp": "ねえねえ、九峪{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05699",
+   "kind": "line",
+   "jp": "なんだよ？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@056AB",
+   "kind": "line",
+   "jp": "この先、いくつもの城を\n攻めたり守ったり\nしなけりゃいけなくなるから……{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@056DC",
+   "kind": "line",
+   "jp": "いくつか軍団を作っておいた方が\nいいと思うよ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@056FE",
+   "kind": "line",
+   "jp": "そんなもんかな{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05712",
+   "kind": "line",
+   "jp": "じゃ、説明するね\nよく聞いてよ{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0572E",
+   "kind": "line",
+   "jp": "まず、九峪の率いる軍団を\n第一軍団としよう{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0575C",
+   "kind": "line",
+   "jp": "あとは、女王の資格のある娘を\nそれぞれ軍団長として\n互いに競わせるのがいいと思うな{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05797",
+   "kind": "line",
+   "jp": "そうか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@057A8",
+   "kind": "line",
+   "jp": "そう　耶麻台国復興の暁には\nあの中の誰かに女王になって\nもらわなくちゃいけないんだから{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@057E4",
+   "kind": "line",
+   "jp": "そうだな　そうでないと\nオレは還れないんだものな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0580D",
+   "kind": "line",
+   "jp": "伊万里を第二軍団長としよう\n必然的に上乃は第二軍団所属ね{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0584C",
+   "kind": "line",
+   "jp": "お次が志野　彼女が第三軍団長で\n珠洲が同じく第三軍団所属さ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05883",
+   "kind": "line",
+   "jp": "なるほど{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05894",
+   "kind": "line",
+   "jp": "あとは、今いる武将を\nどの軍団に振り分けるかだな{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@058C0",
+   "kind": "line",
+   "jp": "今後、行動は軍団単位で行うんだ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@058DF",
+   "kind": "line",
+   "jp": "わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@058F4",
+   "kind": "line",
+   "jp": "いよいよだね{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05901",
+   "kind": "line",
+   "jp": "なにが？{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05912",
+   "kind": "line",
+   "jp": "なにがって、狗根国との\n本格的な戦いが\nいよいよ始まるってことだよ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05942",
+   "kind": "line",
+   "jp": "ああ、そうか\nそうだよな{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0595B",
+   "kind": "line",
+   "jp": "なんか気のない返事{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05970",
+   "kind": "line",
+   "jp": "しっかりしてよね\n耶麻台国復興は九峪の肩に\nかかってるんだよ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@059A0",
+   "kind": "line",
+   "jp": "……{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@059AF",
+   "kind": "line",
+   "jp": "あ、ちょっと、九峪\nどこ行くのさ？{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@059CA",
+   "kind": "line",
+   "jp": "ちょっと、な{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@059FC",
+   "kind": "line",
+   "jp": "おじいちゃん{wait}",
+   "en": "",
+   "spk": "00:0000"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A0A",
+   "kind": "line",
+   "jp": "先生{wait}",
+   "en": "",
+   "spk": "13:010A"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A1E",
+   "kind": "line",
+   "jp": "ああ、日魅子、それに九峪くんも{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A3F",
+   "kind": "line",
+   "jp": "むこうで\nスタッフの人が呼んでたよ{wait}",
+   "en": "",
+   "spk": "00:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A5F",
+   "kind": "line",
+   "jp": "なにかな{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A6A",
+   "kind": "line",
+   "jp": "さあ　なんだか\nずいぶん興奮してたけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05A8F",
+   "kind": "line",
+   "jp": "そうか\nじゃあ行ってみよう{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05AB1",
+   "kind": "line",
+   "jp": "ほほお\nこれは素晴らしい銅鏡だ……{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05ACF",
+   "kind": "line",
+   "jp": "それにこの木簡……\nなにか文字が書かれているようだ\n調べてみる必要がありそうだな……{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05B27",
+   "kind": "line",
+   "jp": "ねえ、おじいちゃん　一昨日\n耶牟原（やんばる）遺跡で\n見つかった木簡さあ{wait}",
+   "en": "",
+   "spk": "00:0000"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05B61",
+   "kind": "line",
+   "jp": "なにが書いてあるか、わかった？{wait}",
+   "en": "",
+   "spk": "00:0000"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05B7E",
+   "kind": "line",
+   "jp": "一部だけだな\n赤外線を当てても読めないほど\n磨耗してるのでな{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05BB2",
+   "kind": "line",
+   "jp": "で、で、なんて書かれてたの？\nもしかして、邪馬台国の在処とか？{wait}",
+   "en": "",
+   "spk": "00:0001"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05BE5",
+   "kind": "line",
+   "jp": "残念だが、そんなものではない\n書かれていたのは簡単に言うと\nこんなことだ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05C18",
+   "kind": "line",
+   "jp": "……大昔、この地にあった\nある国が滅んだ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05C3A",
+   "kind": "line",
+   "jp": "その後、異世界から降臨した\n神の遣いに率いられた人々が\n魔人や魔物と戦い……{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05C79",
+   "kind": "line",
+   "jp": "激しい戦いの後、ついにその国を\n復興することができた……{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05CA4",
+   "kind": "line",
+   "jp": "……と、まあ、おとぎ話というか\n神話というかホラ話というか{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05CCE",
+   "kind": "line",
+   "jp": "いずれにしても\n内容自体には価値はないな{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05CF5",
+   "kind": "line",
+   "jp": "なーんだ{wait}",
+   "en": "",
+   "spk": "00:0002"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05D00",
+   "kind": "line",
+   "jp": "つまんね{wait}",
+   "en": "",
+   "spk": "13:0119"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05D11",
+   "kind": "line",
+   "jp": "はっはは、まあ、そう言うな\n信憑性はないかもしれんが\n文学的には大発見だぞ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05D49",
+   "kind": "line",
+   "jp": "書かれた年代は特定できんが\n少なくとも日本書紀や古事記を\n遡ること数百年もの昔にだ……{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05D8F",
+   "kind": "line",
+   "jp": "こんな物語が\n存在したんだからな{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05DB0",
+   "kind": "line",
+   "jp": "ふうん{wait}",
+   "en": "",
+   "spk": "00:0001"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05DBA",
+   "kind": "line",
+   "jp": "でもさあ、先生\nそんな昔の日本に\n文字なんか、あったっけ？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05DEB",
+   "kind": "line",
+   "jp": "その時代の文字らしきものは\nいくつか見つかっているよ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05E12",
+   "kind": "line",
+   "jp": "もっともこれだけ大量の\n文字が書かれた資料が\n見つかった例はない{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05E43",
+   "kind": "line",
+   "jp": "それだけでも、これが超一級の\n考古学的発見と言えるさ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05E6D",
+   "kind": "line",
+   "jp": "そんなもんすかね{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05E82",
+   "kind": "line",
+   "jp": "それに、この銅鏡だ{wait}",
+   "en": "",
+   "spk": "3C:01E9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05E9D",
+   "kind": "line",
+   "jp": "この見事なできばえは\n今までに発掘されている銅鏡の\n比ではない{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05ECC",
+   "kind": "line",
+   "jp": "まあ、ちょっと見てみたまえ{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05EE2",
+   "kind": "line",
+   "jp": "この作り、このデザイン\n当時の技術の粋を集めて作られた\n究極の一品にちがいない{wait}",
+   "en": "",
+   "spk": "3C:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F1E",
+   "kind": "line",
+   "jp": "はあ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F2F",
+   "kind": "line",
+   "jp": "わ、見せて見せて{wait}",
+   "en": "",
+   "spk": "00:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F57",
+   "kind": "line",
+   "jp": "ええっ!?{wait}",
+   "en": "",
+   "spk": "00:0003"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F63",
+   "kind": "line",
+   "jp": "どした？\nヘンな声出して{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F7E",
+   "kind": "line",
+   "jp": "い、今の見た!?{wait}",
+   "en": "",
+   "spk": "00:0003"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F8E",
+   "kind": "line",
+   "jp": "なにを？{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05F9F",
+   "kind": "line",
+   "jp": "かっ、鏡の中から\n変なものが出たでしょ!?{wait}",
+   "en": "",
+   "spk": "00:0003"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05FBF",
+   "kind": "line",
+   "jp": "変なものぉ!?\nなんだよ、それ？{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05FDE",
+   "kind": "line",
+   "jp": "だ、だから\n変なものよ！{wait}",
+   "en": "",
+   "spk": "00:0001"
+  },
+  {
+   "id": "EVENT0/ZMAP1@05FF8",
+   "kind": "line",
+   "jp": "寝ぼけてるのかね、日魅子\nまあ、発掘で朝が早かったからな\nもう帰って寝たらどうだ{wait}",
+   "en": "",
+   "spk": "3C:01E8"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06038",
+   "kind": "line",
+   "jp": "そういう言われ方すると\n傷ついちゃうなあ、わたし{wait}",
+   "en": "",
+   "spk": "00:0004"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0607D",
+   "kind": "line",
+   "jp": "な、……なんだ、ここは……!?{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0608F",
+   "kind": "line",
+   "jp": "研究室は……\n日魅子はどうしたんだ？{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@060AA",
+   "kind": "line",
+   "jp": "いったいオレは\nどこに来ちまったんだ!?{wait}",
+   "en": "",
+   "spk": "13:011B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@060CE",
+   "kind": "line",
+   "jp": "あれえ？　おっかしいなあ……\nなんでキミが……{wait}",
+   "en": "",
+   "spk": "04:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@060EC",
+   "kind": "line",
+   "jp": "わっ!!\nなんだおまえ!?{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0610D",
+   "kind": "line",
+   "jp": "おいらは「天魔鏡の精」さ\nまあ「キョウちゃん」とでも\n呼んでよ{wait}",
+   "en": "",
+   "spk": "35:FFFF"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0613B",
+   "kind": "line",
+   "jp": "「天魔鏡の精」だあ!?\n天魔鏡って、なんだ？{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06165",
+   "kind": "line",
+   "jp": "やだなあ\nさっきまで見てたじゃない{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0617E",
+   "kind": "line",
+   "jp": "ああ？\nひょっとして、あれか？\n発掘された銅鏡！{wait}",
+   "en": "",
+   "spk": "13:0113"
+  },
+  {
+   "id": "EVENT0/ZMAP1@061A7",
+   "kind": "line",
+   "jp": "ひょっとしなくても、そうさ{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@061BB",
+   "kind": "line",
+   "jp": "古代の銅鏡の精だと……？\nウソをつくなっ!!{wait}",
+   "en": "",
+   "spk": "13:010F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@061D9",
+   "kind": "line",
+   "jp": "いまどき、小学生だって\nそんなホラ話、信じやしないぞ！{wait}",
+   "en": "",
+   "spk": "13:010F"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06208",
+   "kind": "line",
+   "jp": "ホラ話だって……！　ひ、ひどい！\nこんなにちいさくてプリチィーな\nおいらが話してるっていうのに!?{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06244",
+   "kind": "line",
+   "jp": "ぷ、プリチィはともかくとして\nこ、こんなに、ちいせぇ人間は……\n確かに、いないよなぁ……{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0627B",
+   "kind": "line",
+   "jp": "……わかった!!\nこれは全部夢だ!!\nうん！　きっと、そーに違いない！{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@062A5",
+   "kind": "line",
+   "jp": "オレは悪い夢を見てるんだ！\nだから、こんなヘンなヤツが\n話しかけてくるんだ！{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@062D1",
+   "kind": "line",
+   "jp": "どうせ見るんなら、美女が\nワンサと出てくる夢がいいなあ{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@062FC",
+   "kind": "line",
+   "jp": "もう、往生際の悪い人だなあ\nこうなったら、こーしてやるっ!!{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0633A",
+   "kind": "line",
+   "jp": "い、いてててててっ！{wait}",
+   "en": "",
+   "spk": "13:010C"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0634B",
+   "kind": "line",
+   "jp": "人の顔をつねるな!!{wait}",
+   "en": "",
+   "spk": "13:0118"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06364",
+   "kind": "line",
+   "jp": "ね、痛いでしょ？　てことは\n残念だけど、夢じゃないんだよ{wait}",
+   "en": "",
+   "spk": "35:01B9"
+  },
+  {
+   "id": "EVENT0/ZMAP1@0638C",
+   "kind": "line",
+   "jp": "くっそう……\n思いきりつねりやがって……{wait}",
+   "en": "",
+   "spk": "13:010D"
+  },
+  {
+   "id": "EVENT0/ZMAP1@063A8",
+   "kind": "line",
+   "jp": "ホントに夢じゃないってのか？\n……じゃあ、ここはどこなんだよ！{wait}",
+   "en": "",
+   "spk": "13:010B"
+  },
+  {
+   "id": "EVENT0/ZMAP1@063D7",
+   "kind": "line",
+   "jp": "ここは大昔の日本\nまだ日本が倭（わ）と\n呼ばれていた時代さ{wait}",
+   "en": "",
+   "spk": "35:01B4"
+  },
+  {
+   "id": "EVENT0/ZMAP1@06407",
+   "kind": "line",
+   "jp": "おおむかし？\nワの時代？\nなんだって、そんな……{wait}",
+   "en": "",
+   "spk": "13:011B"
+  }
+ ]
+}

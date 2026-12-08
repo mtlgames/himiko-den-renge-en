@@ -1,0 +1,793 @@
+{
+ "file": "EVENT2/REN_C_11.EVE",
+ "sha1": "11cdd22308a5114640fb15edd82a1b7a20c4b4df",
+ "copies": [
+  "disc3/EVENT2/REN_C_11.EVE"
+ ],
+ "lines": [
+  {
+   "id": "EVENT2/REN_C_11@00364",
+   "kind": "line",
+   "jp": "……九峪さま\nわたしはこれから持ち場へ戻ります{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00389",
+   "kind": "line",
+   "jp": "お暇なときは\nぜひわたしのところに\nお立ち寄り下さいね！{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@003B8",
+   "kind": "line",
+   "jp": "……九峪さま\n近頃はお忙しいようですね{wait}",
+   "en": "",
+   "spk": "0A:00A0"
+  },
+  {
+   "id": "EVENT2/REN_C_11@003D9",
+   "kind": "line",
+   "jp": "お暇なときは\nぜひまたわたしのところに\nお立ち寄り下さいね！{wait}",
+   "en": "",
+   "spk": "0A:00A0"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00405",
+   "kind": "line",
+   "jp": "……お待ちしてますから{wait}",
+   "en": "",
+   "spk": "0A:00A0"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0041F",
+   "kind": "line",
+   "jp": "……九峪さま\n近頃はお忙しいようですね{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00440",
+   "kind": "line",
+   "jp": "お暇なときはわたしのところに\nお立ち寄り下さいね{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0046A",
+   "kind": "line",
+   "jp": "……九峪さま\n今週もまた遊びに来て下さいね！\n……お待ちしてます！{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@004A2",
+   "kind": "line",
+   "jp": "九峪さま……\nわたしに少し\nお時間をいただけませんか{wait}",
+   "en": "",
+   "spk": "0A:00A5"
+  },
+  {
+   "id": "EVENT2/REN_C_11@004CA",
+   "kind": "line",
+   "jp": "どうしたんだ、夷緒\nかしこまっちゃって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@004EC",
+   "kind": "line",
+   "jp": "もうあとわずかで年も明けます\nあの……九峪さまは\n初詣には行かれるのですか？{wait}",
+   "en": "",
+   "spk": "0A:00A5"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00522",
+   "kind": "line",
+   "jp": "あ、そうだな……\n初詣なんて考えてなかったな\n結構、忙しかったから{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00556",
+   "kind": "line",
+   "jp": "もし、もしですよ……\n初詣に行かれるのでしたら\nわたしも一緒に……{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00585",
+   "kind": "line",
+   "jp": "……一緒に連れて行って\nもらえませんか？{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@005A6",
+   "kind": "line",
+   "jp": "うーん、そうだな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@005BD",
+   "kind": "line",
+   "jp": "ダメ……ですよね……{wait}",
+   "en": "",
+   "spk": "0A:00A2"
+  },
+  {
+   "id": "EVENT2/REN_C_11@005D0",
+   "kind": "line",
+   "jp": "そんなことはないよ\nただ、行けるかわからないから……\nなんとかしてみるよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00602",
+   "kind": "line",
+   "jp": "あ、ありがとうございます\nわたし、九峪さまが来るのを\nお待ちしてます！{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00638",
+   "kind": "line",
+   "jp": "九峪さま\nつかぬことをお聞きしますが……{wait}",
+   "en": "",
+   "spk": "0A:00A5"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00658",
+   "kind": "line",
+   "jp": "うん、なんだい、夷緒？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00672",
+   "kind": "line",
+   "jp": "九峪様は貝料理がお好きですか？{wait}",
+   "en": "",
+   "spk": "0A:00A5"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00691",
+   "kind": "line",
+   "jp": "そうだな……\n別に嫌いっていうわけじゃないけど\nそれがどうかしたのか？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@006C4",
+   "kind": "line",
+   "jp": "そろそろ水もぬるむ季節に\nなってきましたよね{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@006E6",
+   "kind": "line",
+   "jp": "それと貝料理と\n関係があるのかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00705",
+   "kind": "line",
+   "jp": "で、よろしければ\n一緒に潮干狩りにでも……\nと思いまして……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00732",
+   "kind": "line",
+   "jp": "ようは貝料理が作りたいから\n潮干狩りに行きたいと{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0075F",
+   "kind": "line",
+   "jp": "はい、とても楽しいんですよ\nわたしは先に行ってますので\nよろしければお越しください{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00795",
+   "kind": "line",
+   "jp": "そうだな……\n考えておくよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@007B1",
+   "kind": "line",
+   "jp": "九峪さま{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@007C0",
+   "kind": "line",
+   "jp": "やあ夷緒、なんだい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@007D9",
+   "kind": "line",
+   "jp": "もう、七夕の季節ですね{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@007F1",
+   "kind": "line",
+   "jp": "あっそうか\nそういえば、もうそんな季節か\n全然気づかなかったな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00823",
+   "kind": "line",
+   "jp": "ええ、それで九峪さまの\nご都合がよろしければ\n一緒に天の川でも眺めませんか……{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0085C",
+   "kind": "line",
+   "jp": "うーん、そうだな\nまだわからないけど憶えておくよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00882",
+   "kind": "line",
+   "jp": "はい、楽しみに待っています！{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@008A0",
+   "kind": "line",
+   "jp": "あっ、九峪さま\n少しお時間を頂けますか？{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@008C3",
+   "kind": "line",
+   "jp": "うん？\nどうしたんだ、あらたまっちゃって{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@008E4",
+   "kind": "line",
+   "jp": "今朝、海岸を走っていたのですが\nそれがすごくきれいな海岸で……{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00913",
+   "kind": "line",
+   "jp": "へー、そうか時期的にも\nそろそろ泳げる季節なんだな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0093F",
+   "kind": "line",
+   "jp": "もし九峪さまのご予定がなければ\nぜひ、お越し下さい{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00968",
+   "kind": "line",
+   "jp": "ああ、わかったよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0097E",
+   "kind": "line",
+   "jp": "あっ、九峪さま{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00990",
+   "kind": "line",
+   "jp": "おう、夷緒か\nこんなに寒いのに元気だな{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@009B5",
+   "kind": "line",
+   "jp": "そんなことより外を見て下さい！\nほら、あんなに雪が！{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@009DB",
+   "kind": "line",
+   "jp": "ほんとだ！\n結構、積もったんだな\nゆうべって……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A00",
+   "kind": "line",
+   "jp": "どうりで寒いわけだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A17",
+   "kind": "line",
+   "jp": "九峪さま、せっかくですから\n外に行ってみませんか？{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A3D",
+   "kind": "line",
+   "jp": "うーん\nでも外は寒そうだし……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A5B",
+   "kind": "line",
+   "jp": "とりあえず、先に行ってますので\n九峪さまも来てくださいね{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A85",
+   "kind": "line",
+   "jp": "おまちしていますので{wait}",
+   "en": "",
+   "spk": "0A:009F"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00A9D",
+   "kind": "line",
+   "jp": "あの、九峪さま{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00AAF",
+   "kind": "line",
+   "jp": "やあ、夷緒\nどうしたんだ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00ACA",
+   "kind": "line",
+   "jp": "ええ……\n実はちょっとした\nお願いがあるのですけど{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00AEE",
+   "kind": "line",
+   "jp": "うん？\nなんだい、お願いって？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00B0B",
+   "kind": "line",
+   "jp": "わたしってあまり自分に……\n女の子としての自信がないんです{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00B36",
+   "kind": "line",
+   "jp": "それで、今度\n「女の中の女を決める大会」\nというのがあるみたいなので{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00B67",
+   "kind": "line",
+   "jp": "それに出てみようかと……{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00B7D",
+   "kind": "line",
+   "jp": "そうなんだ……\n夷緒は今でも十分\n女の子らしいと思うけどね{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00BA6",
+   "kind": "line",
+   "jp": "でも、夷緒が出たいって言うなら\nオレも応援しに行くよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00BD4",
+   "kind": "line",
+   "jp": "ほんとうですか！\n九峪さまが来て下されば\nわたしも心強いです！{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C02",
+   "kind": "line",
+   "jp": "がんばりますので\nぜひ、きてください！{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C24",
+   "kind": "line",
+   "jp": "あ、九峪さま{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C35",
+   "kind": "line",
+   "jp": "うん、\nああ、夷緒かどうしたの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C54",
+   "kind": "line",
+   "jp": "あの、その……{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C64",
+   "kind": "line",
+   "jp": "どうしたんだい\nそんなにモジモジしちゃって……\nなんかあるなら言ってみなよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00C99",
+   "kind": "line",
+   "jp": "実は……\n石蹴りを……\nきゃっ！{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00CB5",
+   "kind": "line",
+   "jp": "石蹴り？\n石蹴りがしたいの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00CD4",
+   "kind": "line",
+   "jp": "……はい\nあっ、もし\n時間があったらでいいんです……{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00CF9",
+   "kind": "line",
+   "jp": "うーん、石蹴りか\nまあ、考えておくよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00D1B",
+   "kind": "line",
+   "jp": "は、はい！\nよろしくお願いします{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00D3A",
+   "kind": "line",
+   "jp": "九峪さま\n少しよろしいですか{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00D54",
+   "kind": "line",
+   "jp": "おっ、夷緒か\nいいよ、なんだい{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00D72",
+   "kind": "line",
+   "jp": "実は、わたし\n毎朝、走っているんです{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00D91",
+   "kind": "line",
+   "jp": "へー、毎日走ってるんだ\n感心、感心{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00DB6",
+   "kind": "line",
+   "jp": "それで……\nもしよろしければ\n九峪さまもご一緒に……{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00DDD",
+   "kind": "line",
+   "jp": "うーん、朝早く起きれるかな\nもし、朝、起きられたらつきあうよ\nそれでもいいかい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E17",
+   "kind": "line",
+   "jp": "はい！\nお待ちしています{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E32",
+   "kind": "line",
+   "jp": "九峪さま{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E41",
+   "kind": "line",
+   "jp": "やあ、夷緒\nなにかオレに用かい？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E61",
+   "kind": "line",
+   "jp": "用というほどのことでは\nないんですが……{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E7F",
+   "kind": "line",
+   "jp": "？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00E8D",
+   "kind": "line",
+   "jp": "……い、今の時期\nとても星がきれいなんです……\nそれで……もし……{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00EBB",
+   "kind": "line",
+   "jp": "星か……\nそういえばここに来て\nまともに星なんか見てないな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00EE2",
+   "kind": "line",
+   "jp": "そうだな、たまにはじっくり\n星を見るなんてのもいいかな……\nとりあえず、考えておくよ{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00F1C",
+   "kind": "line",
+   "jp": "はい！\nありがとうございます{wait}",
+   "en": "",
+   "spk": "0A:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00F39",
+   "kind": "line",
+   "jp": "あの……九峪さま{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00F4C",
+   "kind": "line",
+   "jp": "夷緒か\nどうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00F64",
+   "kind": "line",
+   "jp": "あの……森林浴に行きたいと\n思ったのですが……\n狗根国兵に襲われたらと思うと……{wait}",
+   "en": "",
+   "spk": "0A:00A3"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00FA0",
+   "kind": "line",
+   "jp": "（夷緒なら襲われても\n　大丈夫だと思うんだけど……）{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00FC8",
+   "kind": "line",
+   "jp": "そうだなぁ……\nオレのあいてる時間でよければ\nいっしょに森に行こう{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@00FFB",
+   "kind": "line",
+   "jp": "本当ですか！\nお待ちしていますので\n絶対、声をかけて下さいね{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0102E",
+   "kind": "line",
+   "jp": "九峪さま\nちょっとよろしいですか？{wait}",
+   "en": "",
+   "spk": "0A:0099"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0104A",
+   "kind": "line",
+   "jp": "夷緒か、どうした？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@01062",
+   "kind": "line",
+   "jp": "実は戦争で両親を亡くしてしまった\n子どもたちのために\n星華様が施設をつくったんです……{wait}",
+   "en": "",
+   "spk": "0A:0099"
+  },
+  {
+   "id": "EVENT2/REN_C_11@010A2",
+   "kind": "line",
+   "jp": "そうか……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@010B4",
+   "kind": "line",
+   "jp": "今日はそこを訪ねるつもり\nなんですけど……\n……九峪さまもご一緒しません？{wait}",
+   "en": "",
+   "spk": "0A:0099"
+  },
+  {
+   "id": "EVENT2/REN_C_11@010E9",
+   "kind": "line",
+   "jp": "うーん、まだちょっと\n予定がわからないけど……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0110F",
+   "kind": "line",
+   "jp": "……もし時間があったら\nぜひ来て下さいね\nお待ちしています{wait}",
+   "en": "",
+   "spk": "0A:0099"
+  },
+  {
+   "id": "EVENT2/REN_C_11@01140",
+   "kind": "line",
+   "jp": "九峪さま！{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@01150",
+   "kind": "line",
+   "jp": "ああ、夷緒か\nどうしたの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0116C",
+   "kind": "line",
+   "jp": "実は……\nこの前、上乃さんが合コンとやらを\n開いたのですが……{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0119A",
+   "kind": "line",
+   "jp": "どうしてそういうときに\nオレを呼んでくれないの!?\nちぇっ……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@011C8",
+   "kind": "line",
+   "jp": "……そのときに盛り上がる遊びが\nなくて……{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@011EA",
+   "kind": "line",
+   "jp": "で、九峪さまなら\nなにかご存じかなって……{wait}",
+   "en": "",
+   "spk": "0A:009E"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0120C",
+   "kind": "line",
+   "jp": "合コンで盛り上がる遊び、ねえ……\nなんかあるかもしれないけど\n今すぐには思いつかないな……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0124E",
+   "kind": "line",
+   "jp": "そうですか……{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@0125E",
+   "kind": "line",
+   "jp": "ではもし思い出したら\nわたしのところに来てくださいね\nお待ちしておりますわ……{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@01292",
+   "kind": "line",
+   "jp": "ああ、わかった……\nところで……{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@012AF",
+   "kind": "line",
+   "jp": "はい？{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@012BB",
+   "kind": "line",
+   "jp": "夷緒も合コンに出たの？{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  },
+  {
+   "id": "EVENT2/REN_C_11@012D7",
+   "kind": "line",
+   "jp": "やだぁ\nわたしは羽江のつきそいで\n行ったんです{wait}",
+   "en": "",
+   "spk": "0A:00A4"
+  },
+  {
+   "id": "EVENT2/REN_C_11@012FB",
+   "kind": "line",
+   "jp": "う、羽江が出る合コン……!?{wait}",
+   "en": "",
+   "spk": "13:FFFF"
+  }
+ ]
+}

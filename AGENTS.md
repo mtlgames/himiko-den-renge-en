@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `git config core.hooksPath tools/hooks` once per clone)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py "build/Himiko-den - Renge (Japan) (Disc 1).cue" --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py <scene>.. | --all [--jobs 6] [--build] [--state]` -> `work/qa/warp/<scene>/` (shots, `after.png`), `summary.tsv`; scenes: `tools/debug/scenes.tsv` (regenerate: `tools/debug/mkscenes.py`; how it works: `docs/re/flow.md`). Never ask the user to play to a scene.
+- Extract:  `python -X utf8 tools/extract.py dump|check` -> `script/` (dump writes missing files only; check = roundtrip + coverage + JSON matches discs, also run by Check). Format: `docs/text-format.md`
 - Release:  `python -X utf8 tools/release.py` (xdelta per .bin + verify; never publish without the user) (phase 9)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
@@ -14,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Original discs: `rom/` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Disc 1 has 2 CD-DA tracks; discs 2-3 are single-track.
 - Emulator: PCSX-Redux in `tools/pcsx/` (dev-win-x64 build from distrib.app manifest, via `$SKILL/scripts/fetch_emu.py pcsx`; gitignored). BIOS: `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Japanese game: confirm = circle (`--mash-key circle`).
 - Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (v2.30), `tools/xdelta/xdelta3-3.1.0-x86_64.exe`. armips: not yet installed (release is a BCJ2 7z; needs 7-Zip).
-- Savestates: `work/states/`. Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Savestates: `work/states/`. Text: `script/eve/` (event scripts), `script/bin/` (EXE/overlay strings, `noise.tsv` waivers); codecs `tools/codec.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

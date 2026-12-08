@@ -1,0 +1,70 @@
+{
+ "file": "GRED.BIN",
+ "base": "800911B0",
+ "file_offset": "0",
+ "lines": [
+  {
+   "id": "GRED@800911B8",
+   "jp": "ランダム作成",
+   "en": "",
+   "max": 16,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@800911D0",
+   "jp": "セーブ",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@800911D8",
+   "jp": "ロード",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@800911FC",
+   "jp": "スケール",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@80091210",
+   "jp": "オブジェ番号",
+   "en": "",
+   "max": 16,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@80091300",
+   "jp": "メーセージ %s",
+   "en": "",
+   "max": 16,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  },
+  {
+   "id": "GRED@80091310",
+   "jp": "カメラ %s",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)",
+   "status": "unused"
+  }
+ ]
+}
