@@ -2,8 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build next (phase 2 done in session 7: all 241 scenes ok in `work/qa/warp/summary.tsv`).
-  Last build: none yet.
+- **Phase:** 4. Extract next (phase 3 done in session 8: all five tracks rebuild byte-identical).
+  Last build: identity build, 2026-12-09, every track's SHA-1 equals `rom.sha1`; smoke ok on disc 1.
+- **Done (phase 3):** `build.py` (`--verify` fails unless identical, `--disc N`): dumps each disc once into
+  `work/build/discN/` with `dumpsxiso -l -e pcm` (LBAs pinned, CD-DA kept raw), repacks with mkpsxiso, splits disc 1
+  back into its three track files and copies the original cues into `build/`. Edited files go in through
+  `build.patches(disc)` ({disc path: bytes}, staged in `build/stage/`); a file that grows past its sectors is refused
+  until a phase adds LBA moves. Tests: `tests/test_build.py` (identity per disc, marked slow, ~10 s; staging rules).
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
 - **Done (phase 2):**
@@ -51,8 +56,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     read: content in every new sheet; the dark final frames are omake fades and the "DISC 3 と交換" prompt.
     `evmode4` stalls the emulator at f10500-10800 on every run (after its sub-screen and council text show), so
     its scene ends at f10200 (`mkscenes.py`).
-- **Next (phase 3):** identity build: unpack each disc with dumpsxiso, repack with mkpsxiso, and test byte-identity
-  against `rom/` (disc 1 has 2 CD-DA tracks). `build.py` checks `rom.sha1` first.
+- **Next (phase 4):** extract the EVE scripts (and the other text sites in `docs/re/`) to the repo's text format with a
+  roundtrip test (re-encode = original bytes) and a coverage test over the text ranges; feed edits back through
+  `build.patches()`.
 - **Moved to phase 8 (more coverage; add the scenes when a sheet needs them):**
   1. Ring 移動 and 編成 still stay on the ring with `edit_rich` (9999 money). 編成 likely needs 2+ generals in the
      castle (army table 0x80053778, 36 x 0x38, from save +0x5C0, 16 bytes each; byte 1 = castle?); 移動 may need

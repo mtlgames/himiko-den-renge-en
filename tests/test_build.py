@@ -1,0 +1,56 @@
+"""Identity build (slow: unpacks and rebuilds all three discs) and the patch staging rules (fast, no disc tools)."""
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import build  # noqa: E402
+
+HAVE_ROM = all((ROOT / "rom" / (build.NAME.format(d) + ".cue")).is_file() for d in (1, 2, 3))
+
+
+@pytest.mark.slow
+@pytest.mark.skipif(not HAVE_ROM, reason="no dump in rom/")
+@pytest.mark.parametrize("disc", [1, 2, 3])
+def test_identity_build(disc, monkeypatch):
+    monkeypatch.setattr(build, "patches", lambda d: {})
+    want = build.original_sha1()
+    for orig, sha in build.build(disc):
+        assert sha == want[orig.name], f"{orig.name} not byte-identical"
+
+
+def fake_dump(tmp_path):
+    (tmp_path / "tree/EV").mkdir(parents=True)
+    (tmp_path / "tree/EV/A.EVE").write_bytes(b"x" * 3000)
+    (tmp_path / "tree/lic.dat").write_bytes(b"L")
+    (tmp_path / "layout.xml").write_text(
+        '<iso_project><track type="data"><license file="tree/lic.dat"/><directory_tree>'
+        '<dir name="EV" source="tree/EV"><file name="A.EVE" source="tree/EV/A.EVE" type="data" offs="30"/></dir>'
+        '</directory_tree></track></iso_project>', encoding="utf-8")
+    return tmp_path
+
+
+def test_stage_points_edits_at_stage_dir(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "ROOT", tmp_path / "repo")
+    src = fake_dump(tmp_path / "dump")
+    layout = build.stage(9, src, {"EV/A.EVE": b"y" * 4096})
+    f = next(ET.parse(layout).iter("file"))
+    assert Path(f.get("source")).read_bytes() == b"y" * 4096
+    assert f.get("offs") == "30"
+
+
+def test_stage_refuses_growth_past_sectors(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "ROOT", tmp_path / "repo")
+    src = fake_dump(tmp_path / "dump")
+    with pytest.raises(SystemExit, match="LBA move"):
+        build.stage(9, src, {"EV/A.EVE": b"y" * 4097})
+
+
+def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "ROOT", tmp_path / "repo")
+    src = fake_dump(tmp_path / "dump")
+    with pytest.raises(SystemExit, match="not on the disc"):
+        build.stage(9, src, {"EV/B.EVE": b"y"})

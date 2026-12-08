@@ -1,0 +1,146 @@
+"""build.py: rebuild the three discs into build/ with dumpsxiso + mkpsxiso.
+
+    python -X utf8 build.py            # check rom.sha1, build every disc, print each track's SHA-1
+    python -X utf8 build.py --disc 2   # one disc
+    python -X utf8 build.py --verify   # also fail unless every track is byte-identical to rom/ (identity build)
+
+Each disc is unpacked once (cached) into work/build/discN/ with `dumpsxiso -l -e pcm`: `-l` pins every file to its
+original LBA and `-e pcm` keeps disc 1's two CD-DA tracks as raw sectors, so a repack with no edits gives back the
+original image. Edited files (later phases) go in through PATCHES: disc-relative path -> bytes, staged under
+build/stage/discN/ and swapped into the layout's `source=` attribute. A file that grows past its original sectors
+needs its LBA moved; the build refuses that until a phase handles it.
+
+Output keeps the dump's file names (disc 1 split back into its three track files, plus a copy of the original cue),
+so the release can make one xdelta per original .bin.
+"""
+import argparse
+import hashlib
+import shutil
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "tools"))
+import check_rom  # noqa: E402
+
+MKPSXISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
+NAME = "Himiko-den - Renge (Japan) (Disc {})"
+SECTOR = 2048
+
+
+def tracks(disc):
+    """Original track files of a disc, in order, from its cue (rom/)."""
+    cue = ROOT / "rom" / (NAME.format(disc) + ".cue")
+    return [ROOT / "rom" / ln.split('"')[1] for ln in cue.read_text(encoding="utf-8").splitlines()
+            if ln.startswith("FILE")]
+
+
+def unpack(disc):
+    """Dump disc N once into work/build/discN/ (tree/ + layout.xml); returns that dir."""
+    out = ROOT / "work/build" / f"disc{disc}"
+    if (out / "layout.xml").is_file():
+        return out
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    cue = ROOT / "rom" / (NAME.format(disc) + ".cue")
+    subprocess.run([str(MKPSXISO / "dumpsxiso.exe"), "-q", "-l", "-e", "pcm", "-x", "tree", "-s", "layout.part.xml",
+                    str(cue)], cwd=out, check=True)
+    (out / "layout.part.xml").rename(out / "layout.xml")
+    return out
+
+
+def patches(disc):
+    """Edited files for disc N: {path inside the disc, '/'-separated: bytes}. Phase 3: none (identity build)."""
+    return {}
+
+
+def stage(disc, src, edits):
+    """Write edited files under build/stage/discN/ and return a layout.xml pointing at them."""
+    tree = ET.parse(src / "layout.xml")
+    stage_dir = ROOT / "build/stage" / f"disc{disc}"
+    if stage_dir.exists():
+        shutil.rmtree(stage_dir)
+    left = dict(edits)
+    for f in tree.iter("file"):
+        rel = f.get("source", "")
+        key = rel.removeprefix("tree/")
+        if key not in left:
+            f.set("source", str((src / rel).resolve()) if rel else rel)
+            continue
+        data = left.pop(key)
+        orig = (src / rel).stat().st_size
+        if -(-len(data) // SECTOR) > -(-orig // SECTOR):
+            sys.exit(f"disc {disc}: {key} grows from {orig} to {len(data)} bytes, past its sectors (LBA move needed)")
+        dest = stage_dir / key
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(data)
+        f.set("source", str(dest))
+    if left:
+        sys.exit(f"disc {disc}: patched files not on the disc: {sorted(left)}")
+    for t in tree.iter("track"):
+        if t.get("source"):
+            t.set("source", str((src / t.get("source")).resolve()))
+    lic = tree.find(".//license")
+    lic.set("file", str((src / lic.get("file")).resolve()))
+    layout = ROOT / "build" / f"disc{disc}.xml"
+    layout.parent.mkdir(exist_ok=True)
+    tree.write(layout, encoding="utf-8")
+    return layout
+
+
+def build(disc):
+    """Build disc N into build/ under the original file names; returns [(track file, sha1)]."""
+    src = unpack(disc)
+    layout = stage(disc, src, patches(disc))
+    image = ROOT / "build" / f"disc{disc}.tmp.bin"
+    subprocess.run([str(MKPSXISO / "mkpsxiso.exe"), "-y", "-q", "-o", str(image), "-c", str(image.with_suffix(".cue")),
+                    str(layout)], cwd=src, check=True)
+    image.with_suffix(".cue").unlink()
+    origs = tracks(disc)
+    result = []
+    with open(image, "rb") as f:
+        for orig in origs:
+            data = f.read(orig.stat().st_size)
+            if len(data) != orig.stat().st_size:
+                sys.exit(f"disc {disc}: image is shorter than {orig.name}")
+            (ROOT / "build" / orig.name).write_bytes(data)
+            result.append((orig, hashlib.sha1(data).hexdigest()))
+        if f.read(1):
+            sys.exit(f"disc {disc}: image is longer than the original tracks")
+    image.unlink()
+    shutil.copyfile(ROOT / "rom" / (NAME.format(disc) + ".cue"), ROOT / "build" / (NAME.format(disc) + ".cue"))
+    return result
+
+
+def original_sha1():
+    out = {}
+    for ln in (ROOT / "rom.sha1").read_text(encoding="utf-8").splitlines():
+        if ln.strip() and not ln.startswith("#"):
+            sha, name = ln.split(None, 1)
+            out[Path(name.strip().lstrip("*")).name] = sha.lower()
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--disc", type=int, choices=(1, 2, 3), action="append", help="disc to build (default: all)")
+    ap.add_argument("--verify", action="store_true", help="fail unless every track equals the original")
+    args = ap.parse_args()
+    check_rom.check()
+    want = original_sha1()
+    differ = []
+    for disc in args.disc or (1, 2, 3):
+        for orig, sha in build(disc):
+            same = sha == want[orig.name]
+            print(f"build/{orig.name}  {sha}  {'identical' if same else 'changed'}")
+            if not same:
+                differ.append(orig.name)
+    if args.verify and differ:
+        sys.exit(f"not identical: {differ}")
+
+
+if __name__ == "__main__":
+    main()
