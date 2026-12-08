@@ -292,6 +292,80 @@ def eve_patches(disc, tree_of, mode="normal", overrides=None):
     return out
 
 
+# ---------------------------------------------------------------- binary strings (script/bin)
+
+BIN_FILES = {"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN"}
+BIN_TAG = {"EXE": "X", "EVENT": "E", "ZMAP": "Z", "TACT": "T", "KAKU": "K"}
+EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
+# Kept as is in a marker: printf conversions, control tokens, raw bytes, line breaks.
+BIN_KEEP = re.compile(r"%[-+ #0-9.]*[a-zA-Z%]|\{\w+(?::[0-9A-F]{2})?\}|\[[0-9A-F]{2}\]|\n")
+BIN_FILL = "abcdefghijklmnopqrstuvwxyz" * 4
+
+
+def bin_marker(e, tag):
+    """Same byte length as the Japanese: each text run becomes ASCII filler of its byte width (a kanji = 2 cells),
+    the first run starts with `tag`; printf conversions, control tokens and line breaks stay where they were."""
+    out, i, first = [], 0, True
+    for m in list(BIN_KEEP.finditer(e["jp"])) + [None]:
+        seg = e["jp"][i:m.start() if m else len(e["jp"])]
+        if seg:
+            n = len(codec.sjis_encode(seg))
+            fill = (tag + "." + BIN_FILL)[:n] if first else BIN_FILL[:n]
+            first = False
+            out.append(fill)
+        if m:
+            out.append(m.group())
+            i = m.end()
+    return "".join(out)
+
+
+def bin_docs():
+    for name in BIN_FILES:
+        yield name, json.loads((SCRIPT / "bin" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def bin_patches(disc, tree_of, mode="normal", overrides=None):
+    """{disc path: bytes} for the EXE and overlays whose strings change, each written in place (within `max`).
+    A string longer than its room needs relocation (phase 7) and is refused."""
+    overrides = overrides or {}
+    out = {}
+    for name, doc in bin_docs():
+        rel = EXE_NAME[disc] if name == "EXE" else BIN_FILES[name]
+        orig = (tree_of(disc) / rel).read_bytes()
+        data = bytearray(orig)
+        base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
+        written_to = -1     # end of the last string written: a string inside it is a tail the linker shared
+        for k, e in enumerate(doc["lines"]):
+            if e.get("status") == "unused":
+                continue
+            jp = codec.sjis_encode(e["jp"])
+            off = int(e["id"].split("@")[1], 16) - base + foff
+            if orig[off:off + len(jp) + 1] != jp + b"\0":
+                raise ValueError(f"disc{disc} {e['id']}: disc bytes differ from script/bin")
+            if off < written_to:
+                if e["id"] in overrides or (mode != "marker" and e.get("en")):
+                    raise ValueError(f"{e['id']}: shares its bytes with the string before it (relocate, phase 7)")
+                continue
+            if e["id"] in overrides:
+                text = overrides[e["id"]]
+            elif mode == "marker":
+                text = bin_marker(e, f"{BIN_TAG[name]}{k}")
+            elif e.get("en"):
+                text = e["en"]
+            else:
+                continue
+            new = codec.sjis_encode(text)
+            if b"\0" in new:
+                raise ValueError(f"{e['id']}: NUL inside a string")
+            if len(new) + 1 > e["max"]:
+                raise ValueError(f"{e['id']}: {len(new)} bytes, room for {e['max'] - 1} in place")
+            data[off:off + e["max"]] = new + bytes(e["max"] - len(new))
+            written_to = off + e["max"]
+        if data != orig:
+            out[rel] = bytes(data)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["stats"])

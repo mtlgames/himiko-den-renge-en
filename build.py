@@ -3,7 +3,8 @@
     python -X utf8 build.py            # check rom.sha1, build every disc, print each track's SHA-1
     python -X utf8 build.py --disc 2   # one disc
     python -X utf8 build.py --verify   # identity build: no edits, fail unless every track is byte-identical to rom/
-    python -X utf8 build.py --marker   # marker build: every event line `[id] filler`
+    python -X utf8 build.py --marker   # marker build: every event line `[id] filler`, every EXE/overlay string
+                                       # `X12.abc...` in place (insert.bin_marker: same bytes as the Japanese)
     python -X utf8 build.py --qa 'EVENT0/A_00@0001A=text'   # override single lines (any mode but --verify)
 
 Each disc is unpacked once (cached) into work/build/discN/ with `dumpsxiso -l -e pcm`: `-l` pins every file to its
@@ -60,8 +61,10 @@ EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
 ARMIPS = ROOT / "tools/armips/armips.exe"
 
 
-def asm(disc, tree):
-    """Assemble tools/asm/*.asm over copies of the EXE and overlays; returns {disc path: bytes}."""
+def asm(disc, tree, edited=None):
+    """Assemble tools/asm/*.asm over copies of the EXE and overlays (the `edited` bytes where given, else the
+    disc's); returns {disc path: bytes}."""
+    edited = edited or {}
     work = ROOT / "build/asm" / f"disc{disc}"
     if work.exists():
         shutil.rmtree(work)
@@ -69,7 +72,10 @@ def asm(disc, tree):
     files = {"EXE": EXE_NAME[disc], "EVENTBIN": "EVENT.BIN"}
     args = [str(ARMIPS), str(ROOT / "tools/asm/text.asm")]
     for var, rel in files.items():
-        shutil.copyfile(tree / rel, work / rel)
+        if rel in edited:
+            (work / rel).write_bytes(edited[rel])
+        else:
+            shutil.copyfile(tree / rel, work / rel)
         args += ["-strequ", var, str(work / rel)]
     r = subprocess.run(args, capture_output=True, text=True)
     if r.returncode:
@@ -83,8 +89,10 @@ def patches(disc):
         return {}
     import insert
     tree = unpack(disc) / "tree"
-    out = insert.eve_patches(disc, lambda d: unpack(d) / "tree", MODE, OVERRIDES)
-    out.update(asm(disc, tree))
+    tree_of = lambda d: unpack(d) / "tree"  # noqa: E731
+    out = insert.eve_patches(disc, tree_of, MODE, OVERRIDES)
+    out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES))
+    out.update(asm(disc, tree, out))
     return out
 
 

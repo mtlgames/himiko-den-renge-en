@@ -76,3 +76,25 @@ def test_rebuild_keeps_ops_and_refs(name):
         assert raw[0] == insert.REF and len(raw) == 3
         at = (raw[1] | raw[2] << 8) * 2
         assert new[at:new.index(b"\0", at)] == insert.expand(old.text[1])
+
+
+def test_bin_marker_keeps_bytes_and_tokens():
+    e = {"id": "ZMAP@80092AB8", "jp": "九峪様\n次は%s城を攻めましょう {12}はい"}
+    m = insert.bin_marker(e, "Z7")
+    assert m.startswith("Z7.") and "%s" in m and "{12}" in m and m.count("\n") == 1
+    assert len(insert.codec.sjis_encode(m)) == len(insert.codec.sjis_encode(e["jp"]))
+    assert all(ord(c) < 0x80 for c in m)
+
+
+DISC1 = TREE.parents[1] / "disc1/tree"
+
+
+@pytest.mark.skipif(not (DISC1 / "ZMAP.BIN").is_file(), reason="disc 1 not unpacked")
+def test_bin_patches_marker_in_place():
+    out = insert.bin_patches(1, lambda d: TREE.parents[1] / f"disc{d}/tree", "marker")
+    for rel, new in out.items():
+        assert len(new) == (DISC1 / rel).stat().st_size
+    z = out["ZMAP.BIN"]
+    assert z[0x8009125C - 0x800911B0:][:4] == b"Z1.a"     # ZMAP entry 1, 攻撃: 4 bytes in place
+    with pytest.raises(ValueError, match="room for"):
+        insert.bin_patches(1, lambda d: TREE.parents[1] / f"disc{d}/tree", "normal", {"ZMAP@8009125C": "Attack!!"})
