@@ -22,7 +22,8 @@ bytes to every copy.
 - `id`: `<dir>/<name>@<offset of the op in the original file, hex>`; C0's three choices add `.0 .1 .2`.
 - `kind`: `line` (op 85 dialogue/narration, 37,827), `choice` (op 87: all options in one entry, one per line;
   op C0: one entry each; 500), `printf` (op F5, OMAKE horse race: `%と` is the raw ASCII `%d` read as kana, keep the
-  format bytes; 30).
+  format bytes; 30). **verified** (EVENT handler 0x800A3268: strcpy, strcat, printf): printf goes to the TTY, the
+  player never sees it; leave `en` empty.
 - `jp`: `\n` = new line (0x0D), `{wait}` = end of box, wait for a button (0x15), `{12}` (pad icon?) and `{09}` rare
   controls, ASCII `!?() ` are the renderer's single-byte glyphs, letters are `13 xx` escapes (`DISC`). See
   `tools/codec.py` and `docs/re/eve.md`.

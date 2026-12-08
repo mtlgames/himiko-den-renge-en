@@ -23,6 +23,23 @@
   window-3 pointer and its string.
 - Probe: `tools/lua/probe_text.lua` (warp.py `--debugger --probe`) logs each line's ref and bank string.
 
+## EXE/overlay strings (script/bin) in place (**verified** in-game, 2026-12-09)
+
+- `insert.bin_patches` writes each string over its original bytes, within `max` (through the NUL padding), on
+  each disc's EXE and EVENT/ZMAP/TACT/KAKU.BIN; `build.patches` then runs `text.asm` over the edited EXE. A string
+  longer than its room is refused: relocation (free space + rewriting every `refs` entry) is phase 7.
+- Marker build: `bin_marker` keeps the byte length (a kanji = 2 ASCII cells), every printf conversion, control
+  token and line break; the first run starts with a tag `<X|E|Z|T|K><entry index>.` (X = EXE). In-game the map
+  道具 list shows `X155.abc x 1 Z481` with the description `Z297.abcdefghijklm`, the map ring `Z33.abcdef`
+  (`docs/screenshots/phase5/`), so the menu drawers take ASCII like the event box.
+- The linker shares string tails: `TACT@800911E8` (する) is the last 4 bytes of `TACT@800911D4`. A string inside
+  the one before it is skipped by the marker (it shows the tail of its parent's marker); it can't take its own
+  English in place.
+- String drawer EXE 0x8001CA44(x, y, colour, a3): a3 is a pointer to a list of string pointers, not a string, and
+  the map lists do not go through it. Probe `tools/lua/probe_strings.lua` (read breakpoints over the string
+  ranges, LuaJIT: keep addresses positive) logs the first read of each string start per caller `ra`;
+  `tools/boxes_text.py groups` turns those logs into `docs/bin_groups.tsv`.
+
 ## Disc layout: grown files
 
 `build.stage` moves a file that outgrows its sectors to the end of the data track (before the closing 150-sector

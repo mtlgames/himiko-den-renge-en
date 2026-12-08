@@ -6,12 +6,13 @@
     python -X utf8 tools/boxes_text.py check             # text, then boxes.py on it with docs/boxes.tsv
 
 Groups (docs/boxes.tsv rows): event lines -> `event` (window 2, 32 cells x 3 rows, wraps by itself), choices ->
-`choice`, printf -> `printf`; script/bin strings take their group from docs/bin_groups.tsv (id, group, how: the
+`choice` (one row per option), printf left out (op F5 prints to the TTY, never drawn); script/bin strings take their group from docs/bin_groups.tsv (id, group, how: the
 probe's reading code `pc/ra`, or `hand` with a reason). A bin string with no row is in group `bin:unseen`, which has
 no box row, so boxes.py fails until every string is seen or waived.
 """
 import argparse
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -49,12 +50,128 @@ def cmd_starts(_):
     print(f"{out}: {len(addrs)} starts in {len(clusters)} ranges")
 
 
+TAG = re.compile(r"([XEZTK])(\d+)\.")
+
+
+def marker_tags():
+    """{tag: id}: the tag a marker build writes at the start of each string (insert.bin_marker)."""
+    by_tag = {}
+    for name, doc in insert.bin_docs():
+        for k, e in enumerate(doc["lines"]):
+            by_tag[f"{insert.BIN_TAG[name]}{k}"] = e["id"]
+    return by_tag
+
+
+def read_logs(dirs):
+    """[(id, ra, scene)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's run)."""
+    by_tag = marker_tags()
+    addr_ids = {}
+    for _, e in bin_entries():
+        addr_ids.setdefault(int(e["id"].split("@")[1], 16), []).append(e["id"])
+    out = []
+    for d in dirs:
+        for log in sorted(Path(d).rglob("log.txt")):
+            for ln in log.read_text(encoding="utf-8", errors="replace").splitlines():
+                m = re.match(r"TEXT ([0-9A-F]{8}) pc=([0-9A-F]{8}) ra=([0-9A-F]{8}) f\d+ ([0-9A-F]*)", ln)
+                if not m:
+                    continue
+                addr, ra, head = int(m.group(1), 16), m.group(3), bytes.fromhex(m.group(4))
+                cands = addr_ids.get(addr, [])
+                t = TAG.match(head.decode("latin-1"))
+                if t and by_tag.get(t.group(0)[:-1]) in cands:
+                    cands = [by_tag[t.group(0)[:-1]]]
+                for eid in cands if len(cands) == 1 else []:
+                    out.append((eid, ra, log.parent.name))
+    return out
+
+
+def load_groups():
+    """{id: [group, ...]} from docs/bin_groups.tsv."""
+    out = {}
+    if GROUPS.exists():
+        for ln in GROUPS.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                eid, group = ln.split("\t")[:2]
+                out.setdefault(eid, []).append(group)
+    return out
+
+
+def cmd_groups(a):
+    """Add a row per (id, drawing caller) seen in the logs; groups named by docs/bin_callers.tsv (ra -> group)."""
+    names = {}
+    callers = ROOT / "docs/bin_callers.tsv"
+    if callers.exists():
+        for ln in callers.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                ra, group = ln.split("\t")[:2]
+                names[ra] = group
+    rows = {}
+    if GROUPS.exists():
+        for ln in GROUPS.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                c = ln.split("\t")
+                rows[(c[0], c[2])] = c
+    for eid, ra, scene in read_logs(a.logdir):
+        if names.get(ra) == "skip":
+            continue
+        key = (eid, f"ra={ra}")
+        group = names.get(ra, f"ra:{ra}")
+        if key not in rows or rows[key][1].startswith("ra:"):
+            rows[key] = [eid, group, f"ra={ra}", scene]
+    head = ("# id\tgroup\thow\tscene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, "
+            "reason in scene)\n")
+    GROUPS.write_text(head + "".join("\t".join(r) + "\n" for _, r in sorted(rows.items())), encoding="utf-8")
+    print(f"{GROUPS}: {len(rows)} rows, {len({r[0] for r in rows.values()})} strings")
+
+
+def text_rows():
+    rows = []
+    for p in sorted((insert.SCRIPT / "eve").rglob("*.json")):
+        for e in json.loads(p.read_text(encoding="utf-8"))["lines"]:
+            if e.get("kind") == "printf":   # op F5 = printf to the TTY (debug), never drawn: docs/re/engine.md
+                continue
+            group = "choice" if e.get("kind") == "choice" else "event"
+            for k, jp in enumerate(e["jp"].split("\n") if group == "choice" else [e["jp"]]):
+                en = e.get("en", "").split("\n")[k] if group == "choice" and e.get("en") else e.get("en", "")
+                rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, jp, en))
+    groups = load_groups()
+    for _, e in bin_entries():
+        for k, g in enumerate(groups.get(e["id"], ["bin:unseen"])):
+            rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, e["jp"], e.get("en", "")))
+    return rows
+
+
+def esc(s):
+    return s.replace("\t", " ").replace("\n", "\\n")
+
+
+def cmd_text(_):
+    out = QA / "boxes_text.tsv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    rows = text_rows()
+    out.write_text("".join("\t".join(esc(c) for c in r) + "\n" for r in rows), encoding="utf-8")
+    print(f"{out}: {len(rows)} rows")
+    return out
+
+
+def cmd_check(a):
+    out = cmd_text(a)
+    skill = subprocess.run([sys.executable, str(ROOT / "tools/skill.py")], capture_output=True, text=True).stdout
+    r = subprocess.run([sys.executable, "-X", "utf8", str(Path(skill.strip()) / "scripts/boxes.py"), str(out),
+                        str(BOXES), "--root", str(ROOT)])
+    sys.exit(r.returncode)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("starts")
+    g = sub.add_parser("groups")
+    g.add_argument("logdir", nargs="+")
+    sub.add_parser("text")
+    sub.add_parser("check")
     a = ap.parse_args()
-    {"starts": cmd_starts}[a.cmd](a)
+    {"starts": cmd_starts, "groups": cmd_groups, "text": cmd_text, "check": cmd_check}[a.cmd](a)
 
 
 if __name__ == "__main__":

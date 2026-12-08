@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 11: English glyphs draw, event box measured 32x3; choices and
-  binary strings are next).
+- **Phase:** 5. Engine spike in progress (session 12: binary strings in the marker build, width-gate tooling;
+  probe tour and boxes.tsv are next).
   Last build: disc 1 `build.py --disc 1 --marker`, 2026-12-09: boots; `a_00_0` (EVENT) and `zmap1_0` (ZMAP-run
   script, interpreter 2) show `[id] The quick brown fox...` markers in Latin. Identity build still `build.py --verify`.
 - **Session 11:** the wrong glyphs were `text.asm` patching 0x800 bytes late (armips header size; the old readers
@@ -26,15 +26,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `probe_watch.lua` (who reads/writes an address), `probe_cdlog.lua` (file loads, CD seeks), `probe_pc.lua`.
   - Found: EVENT lays text out on a 40x3 byte grid (0x800D5810, routine 0x800A73C8): single bytes take 6 px, SJIS
     12 px, it wraps by itself at the window width.
+- **Session 12:** EXE/overlay strings are in the marker build, written in place (`insert.bin_patches`, same byte
+  length, tag `X155.abc..`; `docs/re/engine.md` §EXE/overlay strings). Seen in-game: map 道具 list, description,
+  ring (`docs/screenshots/phase5/marker_map_store.png`). Linker-shared string tails are skipped (TACT@800911E8).
+  F5 printf **verified** TTY-only (handler EVENT 0x800A3268), left out of the width gate.
+  Width-gate tooling: `tools/boxes_text.py starts|groups|text|check` (TEXT.tsv for `boxes.py`: event, choice per
+  option, bin strings by `docs/bin_groups.tsv`); probe `tools/lua/probe_strings.lua` (read breakpoints, needs
+  `--debugger`) logs which caller (`ra`) reads each bin string. `docs/bin_groups.tsv` so far from 13 scenes
+  (title, staff1/3, zmap2/3, tact, kaku, evmode1-5/7): 231 of 1,789 strings, auto-named `ra:XXXXXXXX`.
+  The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
+  Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  0. See a marker choice box in-game: `omake_04_0` and `fie_c_01_1` never reached theirs (mash route/branch).
-     Pick a script whose first choice comes after few lines on the route taken (CHR_10 after 8 lines, disc 2), or
-     run longer (`--frames`), with `probe_ptr.lua`; then C0 (9 unique) and F5 (OMAKE_04 horse race).
-  1. Marker tour over all scenes (`warp.py --all --build`, `--jobs 3`); the marker filler is already 32 wide.
-  2. Choices: inserter done (above), in-game check open (op 87/C0, raw-string reader 0x8002D3A4 + handler decode) and binary strings (`script/bin`, refs,
-     `max`) into the inserter and the marker build; ZMAP-run scripts (B_/C_/FIE_C_/TANSAKU/ZMAP1) through the
-     interpreter-2 reader: done (`zmap1_0` shows markers).
-  3. Width gate: `docs/boxes.tsv` + `boxes.py`; the grid has 40 cells per row but measure the visible box.
+  1. Probe tour, rest: `python -X utf8 tools/boxes_text.py starts`, then `warp.py <scenes> --build --debugger
+     --jobs 2 --probe tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"` over the
+     menu_*, battle_*, tact_tut_*, game_over, title_menu, load2/3, n0_1..n3_1, zmap1_0, a_00_0, e_00_h00, omake
+     scenes; then `boxes_text.py groups work/qa/warp/<each scene>`. Name the callers in `docs/bin_callers.tsv`
+     (`ra<TAB>group`, `skip` for copies/compares that are not drawing): one group per box (list column, help line,
+     prompt window, staff roll...). Strings never read: debug (`status: debug` with a reason) or find their scene.
+  2. Choice box in-game: `zmap1_0` reaches ZMAP1's はい/いいえ after one line (shots every 10-60 frames, with
+     `probe_ptr.lua --var "PTR='800D27BC'"`); also one op-87 EVENT choice (FIE_C_01 after 4 lines).
+  3. `docs/boxes.tsv`: one row per group (event = self 32, 3 rows, `torture_ruler.png`; choice; each bin group:
+     line_max from a zoomed marker shot; in place the marker fills the JP width, so wider budgets need a `--qa`
+     relocation test in phase 7: note them as JP-width). `boxes_text.py check` must exit 0.
+  4. Marker tour over all scenes (`warp.py --all --build --jobs 2`, no debugger) for anything still Japanese.
 - **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
   in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
   the same bytes): 37,827 lines, 500 choices, 30 printf. `script/bin/` 1,796 EXE/overlay strings with `refs` (pointer
