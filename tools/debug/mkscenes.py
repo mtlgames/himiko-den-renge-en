@@ -67,6 +67,31 @@ for _name, _route, _note in (
          "6 right;60 -;30 circle;150 -;6 right;60 -;6 left;60 -",
          "ring > 情報: unit list, unit detail, roster panel")):
     HAND.append((_name, 2, 1, "", "", 9500, "v0.5=4660", _route, "work/saves/edit_ok.mcd", _note))
+# edit_rich.mcd = edit_ok.mcd with money (save +0x500, u16) = 9999: 練兵 偵察 攻撃 探索 誘い then open from the ring
+# (移動 and 編成 still stay on it). k = right presses from 移動.
+for _name, _k, _note in (
+        ("menu_map_train", 1, "ring > 練兵 training: advisor talk, experience up"),
+        ("menu_map_scout", 2, "ring > 偵察 scouting: target prompt"),
+        ("menu_map_attack", 3, "ring > 攻撃 attack: target prompt"),
+        ("menu_map_search", 4, "ring > 探索 search: finds an item (talk)"),
+        ("menu_map_invite", 7, "ring > 誘い invite: 誰を誘う scene")):
+    HAND.append((_name, 2, 1, "", "", 8000, "v0.5=4660", _RING + "6 right;60 -;" * _k
+                 + "90 -;30 circle;150 -;6 circle;150 -;6 down;60 -;6 circle;150 -;6 circle;150 -;6 cross;120 -",
+                 "work/saves/edit_rich.mcd", _note))
+# A real battle: 攻撃 from 国府城, hold the free map cursor toward a castle on the road (20 up: the north castle;
+# 30 right + 10 up: the east one), circle through the confirms; 読み込み中 card, then TACT ("PUSH START BUTTON").
+# Start, circle on the unit = command cross; 移動 (centre) shows the move-target screen, 方術 (right) the spell list.
+_ATK = _RING + "6 right;60 -;" * 3 + "90 -;30 circle;150 -;"
+_GO = ";30 -;6 circle;150 -;6 circle;150 -;6 circle;150 -;6 circle;150 -;@+0x800608E0=3;600 -;6 start;300 -;"
+for _name, _aim, _cmd, _note in (
+        ("battle_n_move", "20 up", "6 circle;90 -;6 circle;150 -;20 up;30 -;6 circle;150 -;300 -",
+         "攻撃 the north castle: loading card, real TACT battle, 移動 target screen"),
+        ("battle_e_kaku", "30 right;10 -;10 up", "6 circle;90 -;6 right;30 -;6 circle;150 -;6 circle;150 -;"
+         "6 circle;150 -;300 -", "攻撃 the east castle: TACT, units meet (対 card), KAKU duels, 消耗率 時間切れ 敗北"),
+        ("game_over", "30 right;10 -;10 up", "6 circle;90 -;6 right;30 -;6 circle;150 -;6 circle;150 -;"
+         "6 circle;150 -;300 -", "battle_e_kaku run on: every duel lost -> game over (滅, 耶麻台国復興の夢はついえた)")):
+    HAND.append((_name, 2, 1, "", "", {"battle_e_kaku": 20000, "game_over": 26500}.get(_name, 16000), "v0.5=4660",
+                 _ATK + _aim + _GO + _cmd, "work/saves/edit_rich.mcd", _note))
 # Disc 1 map tutorial (ZMAP1, New Game state): wait for its 移動先 prompt (ZMAP prompt flag 0x800BE288 = 1, index
 # 0x800D0AE8 = 0), move the cursor from 隠れ里 to the right-hand node, circle; the tutorial then starts the practice
 # TACT battle (練習面). Circle on the unit opens the command cross 情報 (up) 道具 (left) 移動 (centre) 方術 (right)

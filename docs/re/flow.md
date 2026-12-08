@@ -98,6 +98,11 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   TACT battle 練習面 (overlay 3; "PUSH START BUTTON", then Start). Circle on the unit opens the command cross 情報 (up)
   道具 (left) 移動 (centre) 方術 (right) 退却 (down). 退却 -> confirm (left = はい) -> 敗北 art -> map talk -> the
   tutorial starts over at prompt 0. Winning the practice battle is what leads on (not yet scripted).
+- **verified** Real battles (`battle_*`, `game_over`, card `edit_rich.mcd`): ring 攻撃 shows prompt 2 (攻撃先); the
+  map cursor is free-moving (a 6-frame tap barely moves it), so hold it: 20 up = the north castle, 30 right + 10 up
+  = the east one; circle through the confirms -> 読み込み中 card -> TACT (prompt 28 logged), "PUSH START BUTTON".
+  In the east battle the units meet (対 card with name banners) and KAKU duels run (消耗率, 時間切れ, 敗北); with no
+  input every duel is lost and the game ends: 滅 / 耶麻台国復興の夢はついえた (the game-over screen, ~f26000).
 - PRESS (scene column `press`): a route warp.lua plays once the scene is ready, with a shot `pNN.png` after each
   step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).
   A step `@COND` (items as POKE, e.g. `@0x800608E0=3`) waits until COND has held 30 frames; `@+COND` also presses

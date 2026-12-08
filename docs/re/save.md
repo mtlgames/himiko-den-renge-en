@@ -13,8 +13,12 @@
   0x10-byte rows). Names and preference flags: EVENT.BIN table 0x800BACC8 (name pointer + u32 per gift); the
   贈り物 list (0x800D7088 ids, count 0x800D70BE) shows only ids with a non-zero count. Setting all 48 to 1
   (`work/saves/edit_items.mcd`) fills the list, and giving one plays the reaction (`menu_gift_list`).
-- Not yet found: the map 道具一覧 item store (stays empty with every gift set; ZMAP has a 118-entry
-  weapon/armour name table at 0x800C9640) and money (`0枚` on the map).
+- **verified** Image +0x500: money, u16 -> 0x800609F2 (`枚` on the council and map; 2222 showed as 2222枚).
+  With 9999 (`work/saves/edit_rich.mcd`) the ring commands 練兵 偵察 攻撃 探索 誘い open; 移動 and 編成 still don't.
+- Not yet found: the map 道具一覧 item store (an empty box with every gift set, with +0x492..0x4AF (-> 0x80086660)
+  set to 1..30, and after 探索 found ダルマ). The 126-entry weapon/armour name table at 0x800C9620 (ZMAP) is read
+  only by the unit detail panel (0x800AF178, 0x800AF300, 0x800B0118): equipment per character, not the store.
+- Image +0x4B0 (u32 -> 0x800609DC) is not money: it changes on its own while the map runs (timer or seed).
 - **verified** Save screen: EXE 0x80025D64 (load screen 0x80025540), state in gp+0xF0. Callers: EVENT.BIN
   0x800B373C (mode 7), ZMAP 0x800ADEE4 (map menu 記録), KAKU 0x80094030; load from OPENING 0x80093724 and KAKU.
 - How the base card is made: scene `evmode7` (EVENT.BIN mode 7 = save screen; New Game data, blank card in slot 1;

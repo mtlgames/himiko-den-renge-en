@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (232 scenes; session 4 added PRESS wait steps and the practice TACT battle
-  scenes; ring commands other than 情報, map item list, KAKU sub-screens, game over left).
+- **Phase:** 2. Debug tool in progress (240 scenes; session 5 found money, opened 5 more ring commands, reached real
+  TACT and KAKU battles and the game over; map item store, 移動/編成, chapter-card check, full re-run left).
   Last build: none yet.
 - **Done (phase 1):** recon complete: disc layout, EVE bytecode and text, font, other text sites, pointer forms,
   size limits, heap, graphics survey (`docs/re/`).
@@ -25,32 +25,33 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Session 4: PRESS steps `@COND` / `@+COND` (wait for RAM, optionally mashing circle; `docs/re/flow.md`), the
     disc-1 map tutorial scripted to its practice TACT battle: `tact_tut_menu` (command cross 情報/道具/移動/方術/退却 and
     the 情報, 道具, 方術 panels) and `tact_tut_defeat` (退却 -> 敗北 art). ZMAP prompt routine 0x8009B804 mapped.
+  - Session 5: money = save +0x500 u16 (`save_layout.tsv` field `money`). With 9999 money: `menu_map_train` 練兵,
+    `menu_map_scout` 偵察, `menu_map_attack` 攻撃, `menu_map_search` 探索, `menu_map_invite` 誘い. Real battles from
+    攻撃 (held map cursor): `battle_n_move` (読み込み中 card, TACT, 移動 route screen), `battle_e_kaku` (対 card, KAKU
+    duels, 消耗率/時間切れ/敗北), `game_over` (滅, 耶麻台国復興の夢はついえた). All 9 ok, shots read.
 - **Cards (work/ is gitignored; rebuild):** `warp.py evmode7`, copy `work/qa/warp/evmode7/memcard1.mcd` to
   `work/saves/base_n0.mcd`, then from it with `tools/debug/save.py set base_n0.mcd OUT ...`:
   `edit_ok.mcd` = `--var 5=4660 --var 10=-3`; `edit_d3.mcd` = `--var 5=4660 --field disc=2`;
-  `edit_items.mcd` = `--var 5=4660` plus `--byte 0x4CB+i=1` for i in 0..47 (all gifts).
+  `edit_items.mcd` = `--var 5=4660` plus `--byte 0x4CB+i=1` for i in 0..47 (all gifts);
+  `edit_rich.mcd` = from `edit_ok.mcd`, `--field money=9999`.
 - **Last runs:** `menu_map*`, `title_menu`, `load3`, `load2`, `evmode5`, `menu_gift_list` and all 21 `e_00_h*/r*`
   ok. But the `e_00_*` variants all show the same shared opening at f10800: 12,000 frames do not reach the
   v3.1/v3.2 branches. Raise their frames (try 25,000) in mkscenes.py and check that the shots differ. `evmode4`
   was still running at hand-back (timeout now frames/10): re-run it alone.
 - **Next (phase 2, to meet done-when):**
-  0. Best lead for 1-4: win the practice battle, then follow the disc-1 tutorial to the live map and save there
-     (map menu 記録) for a game-written turn-1 card with real armies/money (`work/saves/map_t1.mcd`). In the battle
-     (route `_TUT` in mkscenes.py, then circle = command cross, circle again = 移動) the cursor scrolls the 3D field
-     (`warp.py zmap1_0 --as tutH` tried right x3 + up x2 + circle: something moved, unclear what; read its p*.png).
-     Find the enemy unit position (TACT RAM) or try 移動 onto each red marker; then `@+0x800608E0=1` and
-     `@+0x800BE288=1` to step through the tutorial's next prompts (log prints the prompt index).
-  1. Ring commands 移動 練兵 偵察 攻撃 探索 編成 誘い (and 鍛冶/祈導, which ZMAP's ring table also lists, for special
-     castles) stay on the ring with `edit_ok`: find money (map shows 0枚) and troop/target fields, set them in a
-     save, then add `menu_map_<cmd>` scenes. Prompt strings for each are in ZMAP 0x800C9548 (誰を誘いますか？ ...).
-  2. Map 道具一覧 item store: still empty with every gift set. Find it (ZMAP list code; weapon/armour names at
-     ZMAP 0x800C9640, 118 entries) and add a filled `menu_map_items` variant plus an item-detail shot.
-  3. TACT menus: done for the practice battle (`tact_tut_*`); still missing: 移動 target screen and a 方術 cast.
-     KAKU sub-screens: the overlay warp ignores input; reach a duel from a battle (the tutorial may have one).
-  4. Game over (負け art; not B_99/C_99, which are story events): 退却 gives 敗北 (`tact_tut_defeat`), not 負け;
-     lose a story battle or a KAKU duel (poke HP).
-  5. Chapter cards: check N0-N3 and A_00 shots for the date/location cards; zoom one per card.
-  6. Then re-run `warp.py --all --jobs 6` (~50 min) and confirm every scene ok.
+  1. Ring 移動 and 編成 still stay on the ring with `edit_rich` (9999 money). 編成 likely needs 2+ generals in the
+     castle (army table 0x80053778, 36 x 0x38, from save +0x5C0, 16 bytes each; byte 1 = castle?); 移動 may need
+     an owned neighbour castle (castle table 0x800559F0, 12 bytes each, from save +0x512, 6 bytes each). 鍛冶/祈導
+     (special castles) too. Also take 偵察/攻撃 past the prompt for 偵察's result screen (hold the cursor as in
+     `battle_*`).
+  2. Map 道具一覧 item store: still an empty box (see `docs/re/save.md`). Find the list code in ZMAP (map-menu
+     handler near 0x800ADEE4, which calls the save screen for 記録) and what it reads; then a filled variant.
+  3. TACT: a 方術 cast and the 情報/道具 panels in a real battle (`battle_n_move` reaches the command cross; the
+     `battle_e_kaku` route's 方術 press moved the cursor instead: the cross needs the unit selected first). A KAKU
+     win screen (勝利?): poke the enemy's KAKU HP or let a stronger general fight.
+  4. Chapter cards: check N0-N3 and A_00 shots for the date/location cards; zoom one per card.
+  5. `e_00_*` frames to ~25,000 (see Last runs), then re-run `warp.py --all --jobs 6` (~60 min) and confirm every
+     scene ok. Then phase 2 is done.
   `--state` regen of `work/states/` is not usable: PCSX-Redux freezes on CD reads after a state load
   (`docs/skill-gotchas.md`); QA stays on cold-boot scenes.
 - Phase 5 notes (from phase 1): `EVENT1/N0.EVE` is 58,160 bytes with 16-bit jumps, so English text must move out of
