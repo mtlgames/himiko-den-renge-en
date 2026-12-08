@@ -10,6 +10,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ran). Fixed + `test_asm_writes_only_its_ranges`. Font D10: the game's 6 px half-width ASCII; torture line ok
   (`docs/screenshots/phase5/`); event box wraps by itself at 32 cells, 3 rows (`docs/re/engine.md` §Renderer).
   `tools/lua/probe_grid.lua` logs the event text grid.
+  Choices: `insert.py` now rewrites op 87/C0 choices and F5 printf inline (marker: `[id] ...` per option, printf
+  keeps its `%d`); `test_marker_rewrites_choices_inline`; all 145 scripts fit their buffers in marker mode.
+  `tools/lua/probe_ptr.lua` logs a pointer word and its string (choice window: EVENT `--var "PTR='800D6334'"`,
+  ZMAP `'800D27BC'`; hex vars must be quoted as Lua strings, an unquoted one crashed the emulator at boot).
 - **Phase 5 so far (session 10, `docs/re/engine.md`):**
   - `tools/asm/text.asm` (armips, run by `build.py`): both text readers replaced by a bank-reference copier;
     EVENT.BIN script buffer 0x10000 -> 0x20000. `tools/insert.py` (`stats`): op-85 text -> `1F lo hi 00` + bank
@@ -23,9 +27,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Found: EVENT lays text out on a 40x3 byte grid (0x800D5810, routine 0x800A73C8): single bytes take 6 px, SJIS
     12 px, it wraps by itself at the window width.
 - **Next (phase 5, in order):**
-  1. Marker tour over all scenes (`warp.py --all --build`, `--jobs 3`) after choices are in; the marker filler is
-     already 32 wide (`insert.marker`).
-  2. Choices (op 87/C0, raw-string reader 0x8002D3A4 + handler decode) and binary strings (`script/bin`, refs,
+  0. See a marker choice box in-game: `omake_04_0` and `fie_c_01_1` never reached theirs (mash route/branch).
+     Pick a script whose first choice comes after few lines on the route taken (CHR_10 after 8 lines, disc 2), or
+     run longer (`--frames`), with `probe_ptr.lua`; then C0 (9 unique) and F5 (OMAKE_04 horse race).
+  1. Marker tour over all scenes (`warp.py --all --build`, `--jobs 3`); the marker filler is already 32 wide.
+  2. Choices: inserter done (above), in-game check open (op 87/C0, raw-string reader 0x8002D3A4 + handler decode) and binary strings (`script/bin`, refs,
      `max`) into the inserter and the marker build; ZMAP-run scripts (B_/C_/FIE_C_/TANSAKU/ZMAP1) through the
      interpreter-2 reader: done (`zmap1_0` shows markers).
   3. Width gate: `docs/boxes.tsv` + `boxes.py`; the grid has 40 cells per row but measure the visible box.

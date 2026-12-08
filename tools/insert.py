@@ -122,8 +122,57 @@ def eve_line_bytes(e, raw, mode, overrides):
     return expand(raw)
 
 
-def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?"):
-    """Original EVE bytes + {id site: entry} -> new EVE bytes (bytecode with bank refs + bank)."""
+# Ops whose S arguments are drawn as text, raw (plain Shift-JIS/ASCII, no table: the op-87 handler EVENT 0x8009D824
+# stores the script pointer as window 3's text, drawn by the ASCII-capable string drawer). They stay inline.
+INLINE_OPS = {0x87: "choice", 0xC0: "choice", 0xF5: "printf"}
+OPTION_MAX = 40             # bytes per choice option: one row of the 40-byte text grid (docs/re/engine.md)
+
+
+def marker_inline(e, raw):
+    """Marker for a choice or printf entry: `[id]` first, the same number of options, each 24 characters."""
+    sid = short_id(e["id"])
+    if e["kind"] == "printf":   # keep every %d the format consumes
+        return f"[{sid}]" + " %d" * raw.count(b"%d")
+    opts = e["jp"].split("\n")
+    return "\n".join((f"[{sid}]" if k == 0 else f"{k + 1}.") + " " + FILLER[k * 7:k * 7 + 24 - len(sid) + 1].strip()
+                     for k in range(len(opts)))
+
+
+def inline_bytes(e, raw, mode, overrides):
+    if e["id"] in overrides:
+        return encode_en(overrides[e["id"]])
+    if mode == "marker":
+        return encode_en(marker_inline(e, raw))
+    if e.get("en"):
+        return encode_en(e["en"])
+    return raw
+
+
+def inline_op(data, o, entries, mode, overrides, name):
+    """The op's bytes with each choice/printf string argument re-encoded in place (NUL-terminated)."""
+    key = f"{o.off:05X}"
+    first = o.strs[0][0]
+    if any(at > first for at, _ in o.jumps):
+        raise ValueError(f"{name}: jump operand after a string at {o.off:#x}")
+    out, prev = bytearray(), o.off
+    for k, (at, raw) in enumerate(o.strs):
+        e = entries[key if o.code != 0xC0 else f"{key}.{k}"]
+        s = inline_bytes(e, raw, mode, overrides)
+        if b"\0" in s:
+            raise ValueError(f"{e['id']}: NUL inside a string")
+        if e["kind"] == "choice":
+            for opt in s.split(b"\r"):
+                if len(opt) > OPTION_MAX:
+                    raise ValueError(f"{e['id']}: option of {len(opt)} bytes, a row holds {OPTION_MAX}")
+        out += data[prev:at] + s + b"\0"
+        prev = at + len(raw) + 1
+    out += data[prev:o.end]
+    return bytes(out)
+
+
+def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?", info=None):
+    """Original EVE bytes + {id site: entry} -> new EVE bytes (bytecode with bank refs + bank).
+    `info` (a dict), if given, gets code_len: where the bytecode ends and the bank starts."""
     overrides = overrides or {}
     ops = eve.parse(data, dialect)
     texts = []                       # (index into pieces, bank bytes)
@@ -140,6 +189,10 @@ def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?")
             pieces.append(b"\0\0\0\0")
             pieces.append(tail)
             pos += len(head) + 4 + len(tail)
+        elif o.code in INLINE_OPS and o.strs:
+            seg = inline_op(data, o, entries, mode, overrides, name)
+            pieces.append(seg)
+            pos += len(seg)
         else:
             pieces.append(data[o.off:o.end])
             pos += o.end - o.off
@@ -207,6 +260,8 @@ def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?")
         else:
             out += seg
     assert len(out) == code_len
+    if info is not None:
+        info["code_len"] = code_len
     return bytes(out + bank)
 
 
@@ -227,7 +282,7 @@ def eve_patches(disc, tree_of, mode="normal", overrides=None):
         if not mine:
             continue
         data = (tree_of(disc) / mine[0]).read_bytes()
-        entries = {e["id"].split("@", 1)[1]: e for e in doc["lines"] if e["kind"] == "line"}
+        entries = {e["id"].split("@", 1)[1]: e for e in doc["lines"]}
         new = rebuild_eve(data, eve.dialect_for(doc["file"]), entries, mode, overrides, doc["file"])
         limit = buffer_for(doc["file"])
         if len(new) > limit:

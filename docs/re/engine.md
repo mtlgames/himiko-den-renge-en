@@ -13,8 +13,14 @@
 - EVENT.BIN's script buffer malloc(0x10000) -> 0x20000 (`lui a0,2` at 0x80093644). ZMAP's stays 0x18000.
   insert.py refuses a file over its buffer and a line over 255 bytes. Sizes (stats): marker build N0 108,902
   (limit 131,072), FIE_C_06 70,465 (limit 98,304).
-- Op 87/C0 choices and F5 printf are still inline Japanese (they use the raw-string reader 0x8002D3A4 and decode in
-  their handlers: not traced yet).
+- Op 87/C0 choices and F5 printf stay inline (`insert.INLINE_OPS`, re-encoded in place, jumps re-based as usual).
+  **verified** (disasm): the op-87 handler (EVENT 0x8009D824, ZMAP 0x800B2EB4) takes the raw-string reader's
+  pointer (0x8002D3A4: the script bytes themselves, no table; choices are plain Shift-JIS on disc) and stores it as
+  window 3's text (EVENT 0x800D6334, ZMAP 0x800D27BC); it sizes the box from the longest option in bytes:
+  width = ((bytes + 3) / 2 + 3) * 12 px, centred in 320. The table 0x8002D644 is used only by the op-85 reader, so
+  ASCII choices draw through the same string drawer. Options are capped at 40 bytes (`OPTION_MAX`). Not yet seen
+  in-game: `omake_04_0` (12000 f) and `fie_c_01_1` (13000 f) never reached their choice; `probe_ptr.lua` logs the
+  window-3 pointer and its string.
 - Probe: `tools/lua/probe_text.lua` (warp.py `--debugger --probe`) logs each line's ref and bank string.
 
 ## Disc layout: grown files

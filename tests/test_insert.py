@@ -23,16 +23,49 @@ def test_marker_keeps_lines_and_boxes():
     assert m.startswith("[1N0@11]") and m.count("{wait}") == 2 and m.count("\n") == 1
 
 
+def inline_entries(name, ops, jp="a\nb"):
+    out = {}
+    for o in ops:
+        kind = insert.INLINE_OPS.get(o.code)
+        if kind and o.strs:
+            keys = [f"{o.off:05X}.{k}" for k in range(len(o.strs))] if o.code == 0xC0 else [f"{o.off:05X}"]
+            for k in keys:
+                out[k] = {"id": f"EVENT1/{name}@{k}", "jp": jp, "kind": kind}
+    return out
+
+
+E00 = TREE.parents[1] / "disc1/tree/EVENT0/E_00.EVE"
+
+
+@pytest.mark.skipif(not E00.is_file(), reason="disc 1 not unpacked")
+def test_marker_rewrites_choices_inline():
+    data = E00.read_bytes()
+    ops = eve.parse(data)
+    entries = {f"{o.off:05X}": {"id": f"EVENT0/E_00@{o.off:05X}", "jp": "x", "kind": "line"} for o in ops if o.text}
+    entries.update(inline_entries("E_00", ops, jp="光の中に入る\n鈴を捨てる"))
+    info = {}
+    new = insert.rebuild_eve(data, "event", entries, "marker", info=info)
+    nops = eve.parse(new[:info["code_len"]])
+    assert [o.code for o in nops] == [o.code for o in ops]
+    choices = [o.strs[0][1] for o in nops if o.code == 0x87]
+    assert choices and all(c.startswith(b"[1E_00@") and c.count(b"\r") == 1 for c in choices)
+    assert all(b < 0x80 for c in choices for b in c)
+
+
 @pytest.mark.skipif(not (TREE / "EVENT1/N0.EVE").is_file(), reason="disc 2 not unpacked")
 @pytest.mark.parametrize("name", ["N0", "FIE_C_06"])
 def test_rebuild_keeps_ops_and_refs(name):
     data = (TREE / f"EVENT1/{name}.EVE").read_bytes()
     ops = eve.parse(data)
-    entries = {f"{o.off:05X}": {"id": f"EVENT1/{name}@{o.off:05X}", "jp": ""} for o in ops if o.text}
-    new = insert.rebuild_eve(data, "event", entries)
+    entries = {f"{o.off:05X}": {"id": f"EVENT1/{name}@{o.off:05X}", "jp": "", "kind": "line"} for o in ops if o.text}
+    entries.update(inline_entries(name, ops))
+    info = {}
+    new = insert.rebuild_eve(data, "event", entries, info=info)
     texts = [o for o in ops if o.text]
     code_len = len(data) - sum(len(o.text[1]) - 3 for o in texts)
+    assert info["code_len"] == code_len
     nops = eve.parse(new[:code_len])
+    assert [[s for _, s in o.strs] for o in nops] == [[s for _, s in o.strs] for o in ops]
     assert [o.code for o in nops] == [o.code for o in ops]
     starts = {o.off for o in nops} | {code_len}
     for o in nops:
