@@ -2,10 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 10: event text moved out of the EVE files and booting; the
-  renderer's single-byte glyphs are next).
-  Last build: disc 1 `build.py --disc 1 --marker`, 2026-12-09: boots, title/opening ok, `a_00_0` warps and shows
-  its lines (as wrong glyphs, below). Identity build still `build.py --verify` (test_build, slow).
+- **Phase:** 5. Engine spike in progress (session 11: English glyphs draw, event box measured 32x3; choices and
+  binary strings are next).
+  Last build: disc 1 `build.py --disc 1 --marker`, 2026-12-09: boots; `a_00_0` (EVENT) and `zmap1_0` (ZMAP-run
+  script, interpreter 2) show `[id] The quick brown fox...` markers in Latin. Identity build still `build.py --verify`.
+- **Session 11:** the wrong glyphs were `text.asm` patching 0x800 bytes late (armips header size; the old readers
+  ran). Fixed + `test_asm_writes_only_its_ranges`. Font D10: the game's 6 px half-width ASCII; torture line ok
+  (`docs/screenshots/phase5/`); event box wraps by itself at 32 cells, 3 rows (`docs/re/engine.md` §Renderer).
+  `tools/lua/probe_grid.lua` logs the event text grid.
 - **Phase 5 so far (session 10, `docs/re/engine.md`):**
   - `tools/asm/text.asm` (armips, run by `build.py`): both text readers replaced by a bank-reference copier;
     EVENT.BIN script buffer 0x10000 -> 0x20000. `tools/insert.py` (`stats`): op-85 text -> `1F lo hi 00` + bank
@@ -19,12 +23,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Found: EVENT lays text out on a 40x3 byte grid (0x800D5810, routine 0x800A73C8): single bytes take 6 px, SJIS
     12 px, it wraps by itself at the window width.
 - **Next (phase 5, in order):**
-  1. Single-byte glyphs: `ABC abc 123` drew `モ` first (work/qa/warp/a00s f9830). Trace the grid drawer (EVENT
-     0x800A95FC -> EXE 0x8001CA44.. string drawer, font `docs/re/font.md`) and make bytes 0x20-0x7E draw Latin
-     (remap to the font's half-width ASCII, or a VWF). Then the glyph torture line (`--qa`) and the marker tour.
+  1. Marker tour over all scenes (`warp.py --all --build`, `--jobs 3`) after choices are in; the marker filler is
+     already 32 wide (`insert.marker`).
   2. Choices (op 87/C0, raw-string reader 0x8002D3A4 + handler decode) and binary strings (`script/bin`, refs,
      `max`) into the inserter and the marker build; ZMAP-run scripts (B_/C_/FIE_C_/TANSAKU/ZMAP1) through the
-     interpreter-2 reader: warp one (`fie_c_*` scenes) on a marker build.
+     interpreter-2 reader: done (`zmap1_0` shows markers).
   3. Width gate: `docs/boxes.tsv` + `boxes.py`; the grid has 40 cells per row but measure the visible box.
 - **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
   in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
