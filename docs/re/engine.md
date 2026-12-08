@@ -25,16 +25,25 @@ game's boot directory scan (EXE 0x800174xx: reads 32 sectors from each directory
 0x80065540, 32-byte entries) hung on 読み込み中 when the hole sat right after the EVENT0 directory. Disc 1's data
 track grows; its CD-DA track files keep their size (the cue is per-track files) and the title/opening ran fine.
 
-## Renderer: single-byte characters (**partly verified**, open)
+## Renderer: single-byte characters (**verified** in-game, 2026-12-09)
 
-- Op 85 sets window 2's text pointer (0x800D6328 = 0x800D6308 + 2*12 + 8). EVENT 0x800A73C8 lays text out one
-  character per call into a 40-column x 3-row byte grid at 0x800D5810 (rows +0x28, +0x50): bytes < 0x80 take one
-  cell, x += 6 px; Shift-JIS x += 12; it wraps by itself when x + 6 passes the window width (window +6) and moves
-  14 px down on 0x0D; 0x15 = end of box (0x0C also handled). So a line has 40 half-width cells at most (the box
-  shows fewer: measure).
-- The grid rows are drawn by EVENT 0x800A95FC -> EXE 0x8001CA44.. (string drawer). **Bug to fix next:** ASCII
-  letters do not draw as Latin: `ABC abc 123` showed `モ` as its first cell (work/qa/warp/a00s, f9830). Find how the
-  drawer maps a single byte to a glyph (half-width katakana / the font sheet HMKKNJ.DAT, `font.md`), then either
-  remap it to the half-width Latin glyphs or add a VWF Latin font.
+- Op 85 sets window 2's text pointer (0x800D6328 = 0x800D6308 + 2*12 + 8) to the reader's buffer. EVENT 0x800A73C8
+  (the typewriter, one character per 6 frames; circle completes the box) lays text out into a 40-byte x 3-row grid
+  at 0x800D5810 (rows +0x28, +0x50), NUL after the last cell: bytes < 0x80 take one cell, x += 6 px; Shift-JIS
+  x += 12; it wraps by itself when x + 6 passes the window width and moves 14 px down on 0x0D; 0x15 = end of box
+  (0x0C clears).
+- **The event box wraps by itself after 32 cells (192 px)** and shows 3 rows: English budget 32 x 3 per box
+  (measured: `docs/screenshots/phase5/torture_ruler.png`, a 32-digit ruler ends inside the frame). A 4th row is not
+  shown, so English must be pre-wrapped at 32 with at most 2 `\n` per box.
+- Rows are drawn by EVENT 0x800A95FC -> EXE 0x8001CA44 (string drawer) -> 0x8001C5C4 (glyph lookup): 0x01-0x08 =
+  colour, 0x10-0x13 = icons, 0x20-0x7F = half-width ASCII (index byte-0x20: u = (i>>2)*6, bit plane i&3, 6 px),
+  0xA0-0xDF = half-width katakana (index byte-0x40), else a Shift-JIS pair (12 px).
+- **Font: the game's own 6 px half-width ASCII** (decision D10). Torture line (every printable byte, 3 rows of 32):
+  `docs/screenshots/phase5/torture_ascii.png`, all glyphs draw; 0x5C is `¥` (never use a backslash); g/p/q/y are
+  cramped (phase-8 glyph polish in HMKKNJ.DAT).
+- The "wrong glyphs" bug (`ABC` drew `モ`) was `text.asm` opening the EXE with header size 0x8000F800 - 0x800: both
+  reader patches went 0x800 bytes late (over other code) and the original readers ran on the `1F lo hi 00`
+  references. Fixed; `tests/test_build.py::test_asm_writes_only_its_ranges` guards it. Probe:
+  `tools/lua/probe_grid.lua` (logs the grid as the game fills it; no debugger needed).
 - In the prologue the mash route skips lines with no voice in ~50 frames (voiced lines wait for the voice); take
   shots every 10 frames (`warp.py --shot-every 10`) to catch a line.

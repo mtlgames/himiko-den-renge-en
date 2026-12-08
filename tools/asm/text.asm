@@ -5,7 +5,7 @@
 ; The bank holds the bytes the renderer gets (ASCII and Shift-JIS, already expanded), so the reader just copies.
 ;
 ; Input files (paths given on the armips command line with -strequ):
-;   EXE      the disc's SLPS_018.9x, load address 0x8000F800, 0x800-byte header
+;   EXE      the disc's SLPS_018.9x: 0x800-byte header, file 0x800 loads at 0x80010000 (RAM = file + 0x8000F800)
 ;   EVENTBIN EVENT.BIN, load address 0x800911B0
 
 .psx
@@ -41,7 +41,7 @@
     .endarea
 .endmacro
 
-.open EXE, 0x8000F800 - 0x800
+.open EXE, 0x8000F800             ; armips takes RAM - file offset: file 0x800 = RAM 0x80010000 (no extra -0x800)
     reader 0x8002D3D0, 0x8002D48C, 0x8002D4A4
     reader 0x8002E3A8, 0x8002E464, 0x8002E47C
 .close

@@ -66,3 +66,42 @@ def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
     src = fake_dump(tmp_path / "dump")
     with pytest.raises(SystemExit, match="not on the disc"):
         build.stage(9, src, {"EV/B.EVE": b"y"})
+
+
+# Where tools/asm/*.asm may write, per file: (RAM start, length). RAM = file offset + base. A wrong .open header size
+# once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
+ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0}
+ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093644, 4)]}
+
+
+def changed_runs(a, b):
+    runs, i = [], 0
+    while i < len(a):
+        if a[i] != b[i]:
+            j = i
+            while j < len(a) and a[j] != b[j]:
+                j += 1
+            runs.append((i, j))
+            i = j
+        i += 1
+    return runs
+
+
+@pytest.mark.skipif(not (build.ARMIPS.is_file() and (ROOT / "work/build/disc1/tree/EVENT.BIN").is_file()),
+                    reason="no armips or disc 1 not unpacked")
+def test_asm_writes_only_its_ranges():
+    tree = ROOT / "work/build/disc1/tree"
+    out = build.asm(1, tree)
+    for rel, new in out.items():
+        key = "EXE" if rel == build.EXE_NAME[1] else rel
+        orig = (tree / rel).read_bytes()
+        assert len(new) == len(orig), rel
+        base, ranges = ASM_BASE[key], ASM_RANGES[key]
+        runs = changed_runs(orig, new)
+        assert runs, f"{rel}: asm changed nothing"
+        for s, e in runs:
+            assert any(r <= s + base and e + base <= r + n for r, n in ranges), \
+                f"{rel}: write at {s + base:08X}..{e + base:08X} outside {[hex(r) for r, _ in ranges]}"
+    exe = out[build.EXE_NAME[1]]
+    word = int.from_bytes(exe[0x8002D3D0 + 0x18 - 0x8000F800:][:4], "little")
+    assert word == 0x916E0001, f"reader 1 not in place: {word:08X} (want lbu t6,1(t3))"
