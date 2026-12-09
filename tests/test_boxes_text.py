@@ -79,6 +79,11 @@ def test_tty_only_needs_the_string_in_a0_up_to_a_printf_jal():
         words = _code(0x80000000, ws + [nop] * 11 + stub)
         assert not boxes_text.tty_only(e, "EXE", words, stubs), ws
     assert not boxes_text.tty_only({"refs": ["ptr@80000010"]}, "EXE", words, stubs)
+    # a0 loaded in the jal's own delay slot (EXE 8002AC2C: lui; jal printf; addiu a0)
+    words = _code(0x80000000, [lui, jal_stub, addiu_a0] + [nop] * 13 + stub)
+    assert boxes_text.tty_only({"refs": ["lui@80000000+80000008"]}, "EXE", words, stubs)
+    words = _code(0x80000000, [lui, 0x0C000000, addiu_a0] + [nop] * 13 + stub)
+    assert not boxes_text.tty_only({"refs": ["lui@80000000+80000008"]}, "EXE", words, stubs)
 
 
 def test_caller_key_climbs_past_wrappers():

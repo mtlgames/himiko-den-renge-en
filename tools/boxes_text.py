@@ -136,6 +136,9 @@ def lui_consumer(words, name, ref):
     w = word_at(words, name, lo)
     if w is None or (w >> 16) & 31 != 4 or w >> 26 not in (0x09, 0x0D):
         return None
+    t = jal_target(word_at(words, name, lo - 4), lo - 4)
+    if t:   # the low half sits in a jal's delay slot: a0 is that call's argument
+        return t
     for k in range(4, 48, 4):
         w = word_at(words, name, lo + k)
         t = jal_target(w, lo + k)

@@ -14,3 +14,43 @@ KAKU	8009240C	80092544	debug	debug command menu: placeholder rows 魔法1-6/ア�
 KAKU	8009256C	800929D4	debug	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
 KAKU	80092A2C	80092B64	debug	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
 KAKU	80092CEC	80093540	kaku_name,kaku_skill	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+EXE	8001122C	80011368	info_class,tact_label	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
+EXE	80011AA4	80011BA4	spell_name	方術 and effect names (玄武召喚, 北斗の煌めき, 防御Down, 気合Fast), pointer records 800564B0..80056888: the TACT 方術 list, not reached yet (phase 8 TACT 方術 cast)
+EXE	800600EC	80060108	card_slot	save list fragments (周目, 　城, ：) built at EXE 8002721C..80027374, next to the card_slot line 80026A38
+EXE	8006011C	8006059C	info_name,info_class,tact_label,kaku_name,gift_name	general, enemy, race and class names, one table: its probed members (伊雅, 清瑞, 九峪, 盗賊, 槍士, 出石) drew in all five groups
+EXE	80060618	80060790	spell_name	magic short names (烈風, 恒降星, 防御Up) and placeholders 魔法01-29, pointer records 800562F4..80056834: TACT 方術 list, as 80011AA4
+EVENT	800915D8	80091B40	council_msg	advisor attack advice (九峪様、次は%s城を攻めましょう), fmt table 80091A04 read by the sprintf at EVENT 0x8009F12C: shown in the council report (seen as E2. marker in evmode1, open bug 1)
+EVENT	80091BB4	80091C94	council_msg	castle names, table 80091C9C: the %s argument of the advice above
+EVENT	80091D3C	80091DBC	council_msg	council report injury lines (前回の戦闘で%s様がケガをしました, ケガが回復しました), built at EVENT 0x8009F25C
+EVENT	80091EC8	80091EC8	debug	誘ってくる人 = %2d[%2d]\n: count dump with a newline, debug
+EVENT	80091FE4	80092164	debug	romance stat debug table (heroine initials 伊志星.., column heads 親しさ/愛しさ, %s %3d %3d %5d row), EVENT 0x800A22B4..0x800A23F4; 0x80091FE4 is overwritten at run time (staff roll)
+EVENT	80092EB0	80093048	council_help	council screen help lines: Ｌ２ボタンでアイテム整列 (HMK_EQP 装備, picked at EVENT 0x800AD03C against a blank line), ＳＴＡＲＴで終了 (pointer 800BABC8, read at 0x800AF1C4)
+ZMAP	800912C8	800912E0	info_grade	grade letters Ｆ..Ｓ, table 800912E4: the 情報 grade column
+ZMAP	80091318	80091318	info_blank	dash placeholder, ZMAP 0x80096CC0
+ZMAP	800916A4	800916A4	debug	探索 温泉初回\n: search-event trace line ending in a newline
+ZMAP	800916C4	800916C4	debug	探索 仲間とか\n: search-event trace line
+ZMAP	800916FC	800916FC	debug	探索 プレゼント %d\n: search-event trace line
+ZMAP	80091520	80091520	map_prompt	%sを編成してください (no wait): the 編成 prompt line
+ZMAP	800916E8	80091CE8	map_message	map message window lines (入手しました, レベルが上がりました, 鍛冶 and 祈導 replies, stat names 体力/攻撃力 and 、 pieces spliced into them), ZMAP 0x800A2450..0x800A5EC4 next to the probed map_message callers
+ZMAP	80091660	80091660	map_message	%sを編成してください{wait}
+ZMAP	80091D80	80091F3C	map_message	advisor's complaint when the advice was ignored (pointer table 80091F90), a map message
+ZMAP	8009208C	8009208C	map_prompt	紫香楽に挑む軍団長を選択してください
+ZMAP	800920B4	800920BC	map_pick_name	回青/蛇渇: names in the 紫香楽 pick list
+ZMAP	800920C4	800920C4	map_prompt	戦にのぞむ２軍団を選択してください
+ZMAP	800921CC	800921CC	map_menu	記録: map menu item
+ZMAP	80092254	80092254	map_prompt	%sを編成してください
+ZMAP	800922B8	800922B8	map_menu	記録\n道具一覧: map menu items
+ZMAP	800922F0	800922F0	map_message	%sを編成してください{wait}
+ZMAP	80092398	800927F4	map_pick_name,map_castle,map_castle_panel,map_message	general and castle names with their kana readings, table 800C9268: probed members (清瑞, 九峪, 邦見城, 国府城) drew in these groups
+ZMAP	80093498	800937C4	info_equip,info_grade	方術 names (甲/乙/丙) and their one-line effects: the same table as the probed 80093760/80093778 (情報 equipment column)
+ZMAP	80093834	80093834	info_equip	七支刀, ZMAP 0x800B0258 next to the 情報 weapon line 0x800B02C8
+ZMAP	80093854	80093854	map_castle_panel	%s  偵察結果: castle panel title after a scout, ZMAP 0x800B1F28 next to %s 未偵察
+ZMAP	80093A4C	80093A4C	debug	誘ってくる人 = %2d[%2d]\n, as EVENT 80091EC8
+ZMAP	80093B68	80093CE8	debug	romance stat debug table, as EVENT 80091FE4
+TACT	800915C0	800915C0	debug	＊＊＊ rule line of the AddTask error report (ERR:/WRN:AddTask, ＤＯＳ窓のエラーメッセージ), TACT 0x80096380
+TACT	80091DC8	80091F0C	debug	TACT debug menu (拡大戦闘, マップ読み込み, ＶＲＡＭ表示, Ｘオフセット, 部隊０進入方向, ＯＮ/ＯＦＦ), TACT 0x8009BD90..0x8009C358
+TACT	800927C8	800927C8	debug	無効なマップ: map loader error, TACT 0x800A3A50
+TACT	800918A0	80091A4C	tact_msg	battle message lines (魔兎族の兎音、参上！, 敵増援を確認, を取得しました): enemy entrances and item pick-ups, TACT 0x800978B4..0x8009897C
+TACT	8009210C	800924FC	tact_msg	enemy retreat/defeat lines (今日のところはこれで許してあげるわ, 伊雅様……仇は討ちました), each next to its TTY label EVENT:兎音逃げ(z0261) at TACT 0x800A0BF0..0x800A1048
+TACT	80092590	80092608	tact_result	battle result bonus labels (基本, 天運, 提案, 突破, 完勝, 方術を修得！), next to their TTY counterparts 天運(%d人)
+TACT	800911B0	80093814	tact_label	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings

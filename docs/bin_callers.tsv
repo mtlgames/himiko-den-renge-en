@@ -75,3 +75,9 @@ ZMAP:800A41E8	choice_map	map yes/no choice (はい/いいえ), menu_map_turn
 EVENT:80095F24	up	stale stack word in sprintf backtraces (menu_equip)
 EXE:800306D0>EVENT:800AB278	equip_item	%s argument: council 装備 item name
 EXE:800306D0>EVENT:800AB44C	equip_desc	%s argument: council 装備 item description
+EXE:800306D0>TACT:800ADEEC	tty	%s argument of TACT debug printf 0x800ADDD0 (unit name in a trace line)
+EXE:800306D0>TACT:800ADF58	tty	%s argument of TACT debug printf 0x800ADDD0
+EXE:800306D0>TACT:800ADFF4	tty	%s argument of TACT debug printf 0x800ADDD0 (its sprintf calls all jump to the BIOS printf at 0x800AE0DC)
+EXE:800306D0>TACT:800AE0C0	tty	%s argument of TACT debug printf 0x800ADDD0
+KAKU:800A26A8	kaku_name	KAKU duel: name drawn by a direct call of the draw routine EXE 0x8001CA44
+KAKU:800A26CC	kaku_name	KAKU duel: name drawn by a direct call of the draw routine EXE 0x8001CA44
