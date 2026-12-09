@@ -6,7 +6,7 @@
   {
    "id": "TACT@800911B0",
    "jp": "両部隊を離れた場所に飛ばす",
-   "en": "",
+   "en": "Sends both units far apart",
    "max": 28,
    "refs": [
     "ptr@800BC9A8",
@@ -18,7 +18,7 @@
   {
    "id": "TACT@800911CC",
    "jp": "ボツ",
-   "en": "",
+   "en": "Unused",
    "max": 8,
    "refs": [
     "ptr@800BC9A4"
@@ -27,7 +27,7 @@
   {
    "id": "TACT@800911D4",
    "jp": "両部隊の目的地を変更する",
-   "en": "",
+   "en": "Changes both units' goals",
    "max": 28,
    "refs": [
     "ptr@800BC9A0"
@@ -36,7 +36,7 @@
   {
    "id": "TACT@800911E8",
    "jp": "する",
-   "en": "",
+   "en": "Does",
    "max": 8,
    "refs": [
     "exe:ptr@800529C4"
@@ -45,7 +45,7 @@
   {
    "id": "TACT@800911F0",
    "jp": "使用者を複製する",
-   "en": "",
+   "en": "Clones the user",
    "max": 20,
    "refs": [
     "ptr@800BC99C"
@@ -54,7 +54,7 @@
   {
    "id": "TACT@80091204",
    "jp": "指定範囲を進入可能にする",
-   "en": "",
+   "en": "Makes the area passable",
    "max": 28,
    "refs": [
     "ptr@800BC998"
@@ -63,7 +63,7 @@
   {
    "id": "TACT@80091220",
    "jp": "両部隊を混乱させる",
-   "en": "",
+   "en": "Confuses both units",
    "max": 20,
    "refs": [
     "ptr@800BC994"
@@ -72,7 +72,7 @@
   {
    "id": "TACT@80091234",
    "jp": "味方部隊の体力を回復する",
-   "en": "",
+   "en": "Heals allied units",
    "max": 28,
    "refs": [
     "ptr@800BC990"
@@ -81,7 +81,7 @@
   {
    "id": "TACT@80091250",
    "jp": "両部隊の方術耐性を上げる",
-   "en": "",
+   "en": "Boosts sorcery resistance",
    "max": 28,
    "refs": [
     "ptr@800BC98C"
@@ -90,7 +90,7 @@
   {
    "id": "TACT@8009126C",
    "jp": "両部隊の混乱を収める",
-   "en": "",
+   "en": "Ends both units' confusion",
    "max": 24,
    "refs": [
     "ptr@800BC988"
@@ -99,7 +99,7 @@
   {
    "id": "TACT@80091284",
    "jp": "指定範囲内の部隊を誘導する",
-   "en": "",
+   "en": "Lures units in the area",
    "max": 28,
    "refs": [
     "ptr@800BC984"
@@ -108,7 +108,7 @@
   {
    "id": "TACT@800912A0",
    "jp": "味方部隊の攻撃力を上げる",
-   "en": "",
+   "en": "Raises allies' attack",
    "max": 28,
    "refs": [
     "ptr@800BC980"
@@ -117,7 +117,7 @@
   {
    "id": "TACT@800912BC",
    "jp": "指定範囲を移動しやすくする",
-   "en": "",
+   "en": "Makes area easier to cross",
    "max": 28,
    "refs": [
     "ptr@800BC97C"
@@ -126,7 +126,7 @@
   {
    "id": "TACT@800912D8",
    "jp": "指定範囲を移動しにくくする",
-   "en": "",
+   "en": "Makes area harder to cross",
    "max": 28,
    "refs": [
     "ptr@800BC978"
@@ -135,7 +135,7 @@
   {
    "id": "TACT@800912F4",
    "jp": "敵部隊の移動を遅くする",
-   "en": "",
+   "en": "Slows enemy movement",
    "max": 24,
    "refs": [
     "ptr@800BC974"
@@ -144,7 +144,7 @@
   {
    "id": "TACT@8009130C",
    "jp": "味方部隊の移動を速くする",
-   "en": "",
+   "en": "Speeds up allied movement",
    "max": 28,
    "refs": [
     "ptr@800BC970"
@@ -229,7 +229,7 @@
   {
    "id": "TACT@800918A0",
    "jp": "魔兎族の兎音、参上！{0A}耶麻台国軍のみなさん、覚悟なさ～い！",
-   "en": "",
+   "en": "Tone of the Demon Rabbits, here!{0A}Yamatai army, get ready for it~!",
    "max": 60,
    "refs": [
     "lui@800978B4+800978BC"
@@ -238,7 +238,7 @@
   {
    "id": "TACT@800918DC",
    "jp": "は～～い　みんなだいじょうぶ？{0A}魔兎族の兎奈美のお出ましよ！",
-   "en": "",
+   "en": "Hiii~! Everyone doing okay?{0A}Tonami of the Demon Rabbits is here!",
    "max": 60,
    "refs": [
     "lui@800978D4+800978DC"
@@ -247,7 +247,7 @@
   {
    "id": "TACT@80091918",
    "jp": "残党ごときになにをてこずっておるか{0A}バカものどもがぁ！",
-   "en": "",
+   "en": "Struggling against mere stragglers!?{0A}You worthless fools!",
    "max": 56,
    "refs": [
     "lui@800978F4+800978FC"
@@ -256,7 +256,7 @@
   {
    "id": "TACT@80091950",
    "jp": "耶麻台国軍の力、どれほどのものか……{0A}見せてもらいますよ",
-   "en": "",
+   "en": "The might of the Yamatai army...{0A}Let me see just what it amounts to.",
    "max": 56,
    "refs": [
     "lui@80097918+8009791C"
@@ -265,7 +265,7 @@
   {
    "id": "TACT@80091988",
    "jp": "敵増援を確認",
-   "en": "",
+   "en": "Enemy reinforcements spotted",
    "max": 16,
    "refs": [
     "lui@80097870+80097878",
@@ -293,7 +293,7 @@
   {
    "id": "TACT@80091A4C",
    "jp": "を取得しました",
-   "en": "",
+   "en": "obtained!",
    "max": 16,
    "refs": [
     "lui@8009897C+80098980"
@@ -566,7 +566,7 @@
   {
    "id": "TACT@8009210C",
    "jp": "今日のところはこれで許してあげるわ{0A}次に会うときは覚悟しなさいよ～",
-   "en": "",
+   "en": "I'll let you off with this for today.{0A}Next time, you'd better be ready~!",
    "max": 68,
    "refs": [
     "lui@800A0C14+800A0C20"
@@ -584,7 +584,7 @@
   {
    "id": "TACT@80092168",
    "jp": "いやー！{0A}なにこれー！はなしてよー！",
-   "en": "",
+   "en": "Noooo!{0A}What is this!? Let me goooo!",
    "max": 36,
    "refs": [
     "lui@800A0C48+800A0C50"
@@ -602,7 +602,7 @@
   {
    "id": "TACT@800921A8",
    "jp": "なにすんのよー！{0A}こんなモノ使うなんて卑怯者ー！",
-   "en": "",
+   "en": "What're you doing!?{0A}Using a thing like this... you cheats!",
    "max": 48,
    "refs": [
     "lui@800A0CA4+800A0CAC"
@@ -621,7 +621,7 @@
   {
    "id": "TACT@800921F0",
    "jp": "ええい、{0A}引けぇい！{0A}…耶麻台国軍め、覚えておれよ！",
-   "en": "",
+   "en": "Bah,{0A}fall back!{0A}...Yamatai army, you'll pay for this!",
    "max": 52,
    "refs": [
     "lui@800A0D14+800A0D20"
@@ -641,7 +641,7 @@
   {
    "id": "TACT@8009223C",
    "jp": "今日のところは引き下がります……{0A}……この借りは{0A}必ず返しますよ……",
-   "en": "",
+   "en": "I shall withdraw for today...{0A}...I will repay this debt{0A}without fail...",
    "max": 68,
    "refs": [
     "lui@800A0D48+800A0D54",
@@ -652,7 +652,7 @@
   {
    "id": "TACT@80092280",
    "jp": "ええい、{0A}引けぇい！{0A}…耶麻台国軍め、{0A}覚えておれよ！",
-   "en": "",
+   "en": "Bah,{0A}fall back!{0A}...Yamatai army,{0A}you'll pay for this!",
    "max": 52,
    "refs": [
     "lui@800A0D8C+800A0D98"
@@ -670,7 +670,7 @@
   {
    "id": "TACT@800922CC",
    "jp": "……この借りは必ず返す！{0A}……覚えていろ！",
-   "en": "",
+   "en": "...I'll pay you back for this!{0A}...Remember that!",
    "max": 44,
    "refs": [
     "lui@800A0E7C+800A0E84"
@@ -688,7 +688,7 @@
   {
    "id": "TACT@80092310",
    "jp": "このお返しは必ずしますわ……{0A}……覚えてらっしゃい！",
-   "en": "",
+   "en": "This I shall repay in full...{0A}...Just you remember!",
    "max": 52,
    "refs": [
     "lui@800A0EC0+800A0ECC"
@@ -706,7 +706,7 @@
   {
    "id": "TACT@8009235C",
    "jp": "くっ……{0A}今日のところは引き上げだ！",
-   "en": "",
+   "en": "Ngh...{0A}We withdraw for today!",
    "max": 36,
    "refs": [
     "lui@800A0EF4+800A0F00"
@@ -724,7 +724,7 @@
   {
    "id": "TACT@80092398",
    "jp": "……{0A}今日のところは引き上げる……",
-   "en": "",
+   "en": "...{0A}I'll withdraw for today...",
    "max": 36,
    "refs": [
     "lui@800A0F28+800A0F34"
@@ -742,7 +742,7 @@
   {
    "id": "TACT@800923D4",
    "jp": "くっ……{0A}今日のところは見逃してやるわ！",
-   "en": "",
+   "en": "Ngh...{0A}I'll let you off this time!",
    "max": 40,
    "refs": [
     "lui@800A0F5C+800A0F68"
@@ -760,7 +760,7 @@
   {
    "id": "TACT@80092414",
    "jp": "不覚……{0A}虫ケラごときに……やられるとは……",
-   "en": "",
+   "en": "Careless of me...{0A}To fall... to mere insects...",
    "max": 44,
    "refs": [
     "lui@800A0F90+800A0F98"
@@ -778,7 +778,7 @@
   {
    "id": "TACT@80092458",
    "jp": "なんということだ、なんという……{0A}きゃつら、これほどまでに強かったとは……！",
-   "en": "",
+   "en": "How can this be... how...{0A}Those wretches were this strong...!",
    "max": 76,
    "refs": [
     "lui@800A0FD8+800A0FE0"
@@ -787,7 +787,7 @@
   {
    "id": "TACT@800924A4",
    "jp": "だが、これで終わると思うな{0A}我らには魔界の……が……ある……",
-   "en": "",
+   "en": "But don't think this is the end...{0A}We have the Demon World's... ...",
    "max": 60,
    "refs": [
     "lui@800A1008+800A1010"
@@ -805,7 +805,7 @@
   {
    "id": "TACT@800924FC",
    "jp": "伊雅様……{0A}仇は討ちました",
-   "en": "",
+   "en": "Iga-sama...{0A}I have avenged you.",
    "max": 28,
    "refs": [
     "lui@800A1020+800A1024"
@@ -841,7 +841,7 @@
   {
    "id": "TACT@80092590",
    "jp": "基本",
-   "en": "",
+   "en": "Base",
    "max": 8,
    "refs": [
     "lui@800A178C+800A1798"
@@ -859,7 +859,7 @@
   {
    "id": "TACT@800925A4",
    "jp": "天運",
-   "en": "",
+   "en": "Fortune",
    "max": 8,
    "refs": [
     "lui@800A1840+800A184C"
@@ -877,7 +877,7 @@
   {
    "id": "TACT@800925B8",
    "jp": "提案",
-   "en": "",
+   "en": "Proposal",
    "max": 8,
    "refs": [
     "lui@800A18F4+800A1900"
@@ -895,7 +895,7 @@
   {
    "id": "TACT@800925CC",
    "jp": "突破",
-   "en": "",
+   "en": "Breakthrough",
    "max": 8,
    "refs": [
     "lui@800A19A8+800A19B4"
@@ -913,7 +913,7 @@
   {
    "id": "TACT@800925E0",
    "jp": "完勝",
-   "en": "",
+   "en": "Perfect Victory",
    "max": 8,
    "refs": [
     "lui@800A1A5C+800A1A64"
@@ -931,7 +931,7 @@
   {
    "id": "TACT@80092608",
    "jp": "方術を修得！",
-   "en": "",
+   "en": "Learned sorcery!",
    "max": 16,
    "refs": [
     "lui@800A1B48+800A1B4C"
@@ -985,7 +985,7 @@
   {
    "id": "TACT@8009309C",
    "jp": "－－－－－",
-   "en": "",
+   "en": "-----",
    "max": 12,
    "refs": [
     "lui@800B3814+800B3818"
@@ -994,7 +994,7 @@
   {
    "id": "TACT@800930C4",
    "jp": "情報",
-   "en": "",
+   "en": "Info",
    "max": 8,
    "refs": [
     "lui@800B72D4+800B72D8"
@@ -1003,7 +1003,7 @@
   {
    "id": "TACT@800930CC",
    "jp": "退却",
-   "en": "",
+   "en": "Flee",
    "max": 8,
    "refs": [
     "lui@800B7308+800B730C"
@@ -1012,7 +1012,7 @@
   {
    "id": "TACT@800930F0",
    "jp": "移動",
-   "en": "",
+   "en": "Move",
    "max": 8,
    "refs": [
     "lui@800B3CBC+800B3CC0",
@@ -1023,7 +1023,7 @@
   {
    "id": "TACT@800930F8",
    "jp": "道具",
-   "en": "",
+   "en": "Item",
    "max": 8,
    "refs": [
     "lui@800B3D10+800B3D14",
@@ -1034,7 +1034,7 @@
   {
    "id": "TACT@80093100",
    "jp": "方術",
-   "en": "",
+   "en": "Cast",
    "max": 8,
    "refs": [
     "lui@800B3D88+800B3D8C",
@@ -1045,7 +1045,7 @@
   {
    "id": "TACT@8009316C",
    "jp": "本当に退却しますか？",
-   "en": "",
+   "en": "Really retreat?",
    "max": 24,
    "refs": [
     "lui@800B75AC+800B75B0"
@@ -1054,7 +1054,7 @@
   {
    "id": "TACT@80093184",
    "jp": "退却する",
-   "en": "",
+   "en": "Retreat",
    "max": 12,
    "refs": [
     "lui@800B75C4+800B75C8"
@@ -1063,7 +1063,7 @@
   {
    "id": "TACT@80093190",
    "jp": "やめておく",
-   "en": "",
+   "en": "Never mind",
    "max": 12,
    "refs": [
     "lui@800B75DC+800B75E0"
@@ -1072,7 +1072,7 @@
   {
    "id": "TACT@800931B4",
    "jp": "不明",
-   "en": "",
+   "en": "Unknown",
    "max": 8,
    "refs": [
     "lui@800B4134+800B413C"
@@ -1081,7 +1081,7 @@
   {
    "id": "TACT@800931BC",
    "jp": "無し",
-   "en": "",
+   "en": "None",
    "max": 8,
    "refs": [
     "lui@800B4264+800B4268"
@@ -1090,7 +1090,7 @@
   {
    "id": "TACT@800931DC",
    "jp": "進入禁止",
-   "en": "",
+   "en": "Impassable",
    "max": 12,
    "refs": [
     "ptr@80093258",
@@ -1100,7 +1100,7 @@
   {
    "id": "TACT@800931E8",
    "jp": "平地",
-   "en": "",
+   "en": "Plain",
    "max": 8,
    "refs": [
     "ptr@8009325C"
@@ -1109,7 +1109,7 @@
   {
    "id": "TACT@800931F0",
    "jp": "草地",
-   "en": "",
+   "en": "Grassland",
    "max": 8,
    "refs": [
     "ptr@80093260"
@@ -1118,7 +1118,7 @@
   {
    "id": "TACT@800931F8",
    "jp": "荒れ地",
-   "en": "",
+   "en": "Wasteland",
    "max": 8,
    "refs": [
     "ptr@80093264"
@@ -1127,7 +1127,7 @@
   {
    "id": "TACT@80093200",
    "jp": "沼地",
-   "en": "",
+   "en": "Marsh",
    "max": 8,
    "refs": [
     "ptr@80093268"
@@ -1136,7 +1136,7 @@
   {
    "id": "TACT@80093208",
    "jp": "森林",
-   "en": "",
+   "en": "Forest",
    "max": 8,
    "refs": [
     "ptr@8009326C"
@@ -1145,7 +1145,7 @@
   {
    "id": "TACT@80093210",
    "jp": "小川",
-   "en": "",
+   "en": "Stream",
    "max": 8,
    "refs": [
     "ptr@80093270"
@@ -1154,7 +1154,7 @@
   {
    "id": "TACT@80093218",
    "jp": "浅瀬",
-   "en": "",
+   "en": "Shallows",
    "max": 8,
    "refs": [
     "ptr@80093274"
@@ -1163,7 +1163,7 @@
   {
    "id": "TACT@80093220",
    "jp": "浜辺",
-   "en": "",
+   "en": "Beach",
    "max": 8,
    "refs": [
     "ptr@80093278"
@@ -1172,7 +1172,7 @@
   {
    "id": "TACT@80093228",
    "jp": "峰",
-   "en": "",
+   "en": "Ridge",
    "max": 4,
    "refs": [
     "ptr@8009327C",
@@ -1182,7 +1182,7 @@
   {
    "id": "TACT@8009322C",
    "jp": "山",
-   "en": "",
+   "en": "Mountain",
    "max": 4,
    "refs": [
     "ptr@80093280",
@@ -1192,7 +1192,7 @@
   {
    "id": "TACT@80093230",
    "jp": "斜面",
-   "en": "",
+   "en": "Slope",
    "max": 8,
    "refs": [
     "ptr@80093284",
@@ -1202,7 +1202,7 @@
   {
    "id": "TACT@80093238",
    "jp": "荒地",
-   "en": "",
+   "en": "Rough Land",
    "max": 8,
    "refs": [
     "ptr@80093288"
@@ -1211,7 +1211,7 @@
   {
    "id": "TACT@80093240",
    "jp": "城",
-   "en": "",
+   "en": "Castle",
    "max": 4,
    "refs": [
     "ptr@80093298"
@@ -1220,7 +1220,7 @@
   {
    "id": "TACT@80093244",
    "jp": "砦",
-   "en": "",
+   "en": "Fort",
    "max": 4,
    "refs": [
     "ptr@8009329C"
@@ -1229,7 +1229,7 @@
   {
    "id": "TACT@80093248",
    "jp": "村",
-   "en": "",
+   "en": "Village",
    "max": 4,
    "refs": [
     "ptr@800932A0"
@@ -1238,7 +1238,7 @@
   {
    "id": "TACT@8009324C",
    "jp": "石碑",
-   "en": "",
+   "en": "Monument",
    "max": 8,
    "refs": [
     "ptr@800932A4"
@@ -1247,7 +1247,7 @@
   {
    "id": "TACT@80093254",
    "jp": "橋",
-   "en": "",
+   "en": "Bridge",
    "max": 4,
    "refs": [
     "ptr@800932A8"
@@ -1256,7 +1256,7 @@
   {
    "id": "TACT@800932B0",
    "jp": "移動コスト",
-   "en": "",
+   "en": "Move Cost",
    "max": 12,
    "refs": [
     "lui@800B44B0+800B44B4"
@@ -1265,7 +1265,7 @@
   {
    "id": "TACT@800932E0",
    "jp": "位置",
-   "en": "",
+   "en": "Position",
    "max": 8,
    "refs": [
     "lui@800B4AF0+800B4AF4"
@@ -1274,7 +1274,7 @@
   {
    "id": "TACT@800932E8",
    "jp": "十字釦",
-   "en": "",
+   "en": "D-Pad",
    "max": 8,
    "refs": [
     "lui@800B4B08+800B4B0C"
@@ -1283,7 +1283,7 @@
   {
    "id": "TACT@800932F0",
    "jp": "サイズ",
-   "en": "",
+   "en": "Size",
    "max": 8,
    "refs": [
     "lui@800B4B20+800B4B24"
@@ -1292,7 +1292,7 @@
   {
    "id": "TACT@800932F8",
    "jp": "△・□",
-   "en": "",
+   "en": "Tri, Square",
    "max": 8,
    "refs": [
     "lui@800B4B38+800B4B3C"
@@ -1301,7 +1301,7 @@
   {
    "id": "TACT@80093334",
    "jp": "使う",
-   "en": "",
+   "en": "Use",
    "max": 8,
    "refs": [
     "lui@800B56B0+800B56B4"
@@ -1310,7 +1310,7 @@
   {
    "id": "TACT@8009333C",
    "jp": "食べる",
-   "en": "",
+   "en": "Eat",
    "max": 8,
    "refs": [
     "lui@800B56C8+800B56CC"
@@ -1319,7 +1319,7 @@
   {
    "id": "TACT@80093344",
    "jp": "捨てる",
-   "en": "",
+   "en": "Discard",
    "max": 8,
    "refs": [
     "lui@800B56E0+800B56E4"
@@ -1328,7 +1328,7 @@
   {
    "id": "TACT@8009334C",
    "jp": "壊す",
-   "en": "",
+   "en": "Break",
    "max": 8,
    "refs": [
     "lui@800B56F8+800B56FC"
@@ -1337,7 +1337,7 @@
   {
    "id": "TACT@80093354",
    "jp": "残り時間",
-   "en": "",
+   "en": "Time",
    "max": 12,
    "refs": [
     "lui@800B5B10+800B5B14"
@@ -1346,7 +1346,7 @@
   {
    "id": "TACT@80093360",
    "jp": "分",
-   "en": "",
+   "en": "m",
    "max": 4,
    "refs": [
     "lui@800B5B54+800B5B58"
@@ -1355,7 +1355,7 @@
   {
    "id": "TACT@80093364",
    "jp": "秒",
-   "en": "",
+   "en": "s",
    "max": 4,
    "refs": [
     "lui@800B5B94+800B5B98"
@@ -1364,7 +1364,7 @@
   {
    "id": "TACT@8009337C",
    "jp": "ＰＡＵＳＥ",
-   "en": "",
+   "en": "PAUSE",
    "max": 12,
    "refs": [
     "lui@800B5C24+800B5C28"
@@ -1373,7 +1373,7 @@
   {
    "id": "TACT@80093388",
    "jp": "＊戦闘＊",
-   "en": "",
+   "en": "*Battle*",
    "max": 12,
    "refs": [
     "lui@800B5CA4+800B5CA8"
@@ -1382,7 +1382,7 @@
   {
    "id": "TACT@80093394",
    "jp": "  勝ち",
-   "en": "",
+   "en": "Win",
    "max": 8,
    "refs": [
     "lui@800B5CBC+800B5CC0"
@@ -1391,7 +1391,7 @@
   {
    "id": "TACT@8009339C",
    "jp": "  負け",
-   "en": "",
+   "en": "Lose",
    "max": 8,
    "refs": [
     "lui@800B5CD4+800B5CD8"
@@ -1400,7 +1400,7 @@
   {
    "id": "TACT@800933A4",
    "jp": " 引分け",
-   "en": "",
+   "en": "Draw",
    "max": 8,
    "refs": [
     "lui@800B5CEC+800B5CF0"
@@ -1436,7 +1436,7 @@
   {
    "id": "TACT@80093524",
    "jp": "{12}を押すと カーソルが",
-   "en": "",
+   "en": "Press {12} to lock the cursor",
    "max": 24,
    "refs": [
     "lui@800B6DBC+800B6DC0"
@@ -1445,7 +1445,7 @@
   {
    "id": "TACT@8009353C",
    "jp": "近くの部隊を捕捉します",
-   "en": "",
+   "en": "onto a nearby unit",
    "max": 24,
    "refs": [
     "lui@800B6DCC+800B6DD0"
@@ -1454,7 +1454,7 @@
   {
    "id": "TACT@80093554",
    "jp": "L2・R2を押すと カーソルが",
-   "en": "",
+   "en": "L2/R2 locks the cursor",
    "max": 28,
    "refs": [
     "lui@800B6DDC+800B6DE0",
@@ -1465,7 +1465,7 @@
   {
    "id": "TACT@80093570",
    "jp": "近くの味方部隊を捕捉します",
-   "en": "",
+   "en": "onto a nearby allied unit",
    "max": 28,
    "refs": [
     "lui@800B6DEC+800B6DF0"
@@ -1474,7 +1474,7 @@
   {
    "id": "TACT@8009358C",
    "jp": "{10}を押している間 カーソルの",
-   "en": "",
+   "en": "Hold {10} to move the",
    "max": 28,
    "refs": [
     "lui@800B6DFC+800B6E00"
@@ -1483,7 +1483,7 @@
   {
    "id": "TACT@800935A8",
    "jp": "移動速度が２倍になります",
-   "en": "",
+   "en": "cursor at double speed",
    "max": 28,
    "refs": [
     "lui@800B6E0C+800B6E10"
@@ -1492,7 +1492,7 @@
   {
    "id": "TACT@800935C4",
    "jp": "{11}でズームイン・アウトします",
-   "en": "",
+   "en": "{11} zooms in and out",
    "max": 28,
    "refs": [
     "lui@800B6E1C+800B6E20",
@@ -1502,7 +1502,7 @@
   {
    "id": "TACT@800935E0",
    "jp": "L1・R1で左右に回り込みます",
-   "en": "",
+   "en": "L1/R1 circles left and right",
    "max": 28,
    "refs": [
     "lui@800B6E2C+800B6E30",
@@ -1512,7 +1512,7 @@
   {
    "id": "TACT@80093600",
    "jp": "{12}を押すと 捕捉中の部隊を",
-   "en": "",
+   "en": "Press {12} to select the",
    "max": 28,
    "refs": [
     "lui@800B6E80+800B6E84",
@@ -1524,7 +1524,7 @@
   {
    "id": "TACT@8009361C",
    "jp": "選択します",
-   "en": "",
+   "en": "locked-on unit",
    "max": 12,
    "refs": [
     "lui@800B6E90+800B6E94"
@@ -1533,7 +1533,7 @@
   {
    "id": "TACT@80093628",
    "jp": "前・次の部隊を捕捉します",
-   "en": "",
+   "en": "Locks onto prev/next unit",
    "max": 28,
    "refs": [
     "lui@800B6EB0+800B6EB4"
@@ -1542,7 +1542,7 @@
   {
    "id": "TACT@80093644",
    "jp": "L2・R2を押すと 被選択部隊を",
-   "en": "",
+   "en": "Press L2/R2 to switch the",
    "max": 28,
    "refs": [
     "lui@800B6EFC+800B6F00"
@@ -1551,7 +1551,7 @@
   {
    "id": "TACT@80093660",
    "jp": "前・次の部隊に変更します",
-   "en": "",
+   "en": "selection to prev/next unit",
    "max": 28,
    "refs": [
     "lui@800B6F0C+800B6F10"
@@ -1560,7 +1560,7 @@
   {
    "id": "TACT@8009367C",
    "jp": "７点まで指定出来ます",
-   "en": "",
+   "en": "You can set up to 7 points",
    "max": 24,
    "refs": [
     "lui@800B6F68+800B6F6C"
@@ -1569,7 +1569,7 @@
   {
    "id": "TACT@80093694",
    "jp": "同じ場所でもう一度決定すると",
-   "en": "",
+   "en": "Confirm the same spot again",
    "max": 32,
    "refs": [
     "lui@800B6F78+800B6F7C"
@@ -1578,7 +1578,7 @@
   {
    "id": "TACT@800936B4",
    "jp": "ルートが確定します",
-   "en": "",
+   "en": "to finalize the route",
    "max": 20,
    "refs": [
     "lui@800B6F88+800B6F8C"
@@ -1587,7 +1587,7 @@
   {
    "id": "TACT@800936C8",
    "jp": "部隊に合わせて決定すると",
-   "en": "",
+   "en": "Confirm on a unit",
    "max": 28,
    "refs": [
     "lui@800B6F98+800B6F9C"
@@ -1596,7 +1596,7 @@
   {
    "id": "TACT@800936E4",
    "jp": "その部隊を追いかけます",
-   "en": "",
+   "en": "to pursue that unit",
    "max": 24,
    "refs": [
     "lui@800B6FA8+800B6FAC"
@@ -1605,7 +1605,7 @@
   {
    "id": "TACT@800936FC",
    "jp": "前・次の敵部隊を捕捉します",
-   "en": "",
+   "en": "Locks onto prev/next enemy",
    "max": 28,
    "refs": [
     "lui@800B6FC8+800B6FCC"
@@ -1614,7 +1614,7 @@
   {
    "id": "TACT@80093718",
    "jp": "↓↑を押すと １項目ずつ",
-   "en": "",
+   "en": "Down/Up: one item at a time",
    "max": 24,
    "refs": [
     "lui@800B700C+800B7010"
@@ -1623,7 +1623,7 @@
   {
    "id": "TACT@80093730",
    "jp": "移動します",
-   "en": "",
+   "en": "Scrolls the list",
    "max": 12,
    "refs": [
     "lui@800B701C+800B7020"
@@ -1632,7 +1632,7 @@
   {
    "id": "TACT@8009373C",
    "jp": "R1・R2を押すと まとめて",
-   "en": "",
+   "en": "R1/R2: several at once",
    "max": 24,
    "refs": [
     "lui@800B7028+800B702C"
@@ -1641,7 +1641,7 @@
   {
    "id": "TACT@80093754",
    "jp": "{10}を押している間",
-   "en": "",
+   "en": "While holding {10},",
    "max": 16,
    "refs": [
     "lui@800B7090+800B7094"
@@ -1650,7 +1650,7 @@
   {
    "id": "TACT@80093764",
    "jp": "カーソルの移動が速くなります",
-   "en": "",
+   "en": "the cursor moves faster",
    "max": 32,
    "refs": [
     "lui@800B70A0+800B70A4"
@@ -1659,7 +1659,7 @@
   {
    "id": "TACT@80093784",
    "jp": "R1・R2を押すと カーソルの",
-   "en": "",
+   "en": "Press R1/R2 to change",
    "max": 28,
    "refs": [
     "lui@800B70B0+800B70B4"
@@ -1668,7 +1668,7 @@
   {
    "id": "TACT@800937A0",
    "jp": "大きさが変わります",
-   "en": "",
+   "en": "the cursor's size",
    "max": 20,
    "refs": [
     "lui@800B70C0+800B70C4"
@@ -1677,7 +1677,7 @@
   {
    "id": "TACT@800937B4",
    "jp": "対象部隊数を少なくすると",
-   "en": "",
+   "en": "Targeting fewer units",
    "max": 28,
    "refs": [
     "lui@800B70D0+800B70D4"
@@ -1686,7 +1686,7 @@
   {
    "id": "TACT@800937D0",
    "jp": "より大きな効果が得られます",
-   "en": "",
+   "en": "gives a stronger effect",
    "max": 28,
    "refs": [
     "lui@800B70E0+800B70E4"
@@ -1695,7 +1695,7 @@
   {
    "id": "TACT@80093808",
    "jp": " ヘルプＯＮ",
-   "en": "",
+   "en": "Help ON",
    "max": 12,
    "refs": [
     "lui@800B7C44+800B7C48"
@@ -1704,7 +1704,7 @@
   {
    "id": "TACT@80093814",
    "jp": "ヘルプＯＦＦ",
-   "en": "",
+   "en": "Help OFF",
    "max": 13,
    "refs": [
     "lui@800B7C5C+800B7C60"

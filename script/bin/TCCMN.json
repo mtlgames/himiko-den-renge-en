@@ -6,7 +6,7 @@
   {
    "id": "TCCMN@800CEA72",
    "jp": "時増期丙",
-   "en": "",
+   "en": "Time Gain C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -14,7 +14,7 @@
   {
    "id": "TCCMN@800CEA92",
    "jp": "時増期乙",
-   "en": "",
+   "en": "Time Gain B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -22,7 +22,7 @@
   {
    "id": "TCCMN@800CEAB2",
    "jp": "時増期甲",
-   "en": "",
+   "en": "Time Gain A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -30,7 +30,7 @@
   {
    "id": "TCCMN@800CEAD2",
    "jp": "時滅期丙",
-   "en": "",
+   "en": "Time Drain C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -38,7 +38,7 @@
   {
    "id": "TCCMN@800CEAF2",
    "jp": "時滅期乙",
-   "en": "",
+   "en": "Time Drain B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -46,7 +46,7 @@
   {
    "id": "TCCMN@800CEB12",
    "jp": "時滅期甲",
-   "en": "",
+   "en": "Time Drain A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -54,7 +54,7 @@
   {
    "id": "TCCMN@800CEB32",
    "jp": "遅酷労丙",
-   "en": "",
+   "en": "Slowdown C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -62,7 +62,7 @@
   {
    "id": "TCCMN@800CEB52",
    "jp": "遅酷労乙",
-   "en": "",
+   "en": "Slowdown B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -70,7 +70,7 @@
   {
    "id": "TCCMN@800CEB72",
    "jp": "遅酷労甲",
-   "en": "",
+   "en": "Slowdown A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -78,7 +78,7 @@
   {
    "id": "TCCMN@800CEB92",
    "jp": "早速狼丙",
-   "en": "",
+   "en": "Swift Wolf C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -86,7 +86,7 @@
   {
    "id": "TCCMN@800CEBB2",
    "jp": "早速狼乙",
-   "en": "",
+   "en": "Swift Wolf B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -94,7 +94,7 @@
   {
    "id": "TCCMN@800CEBD2",
    "jp": "早速狼甲",
-   "en": "",
+   "en": "Swift Wolf A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -102,7 +102,7 @@
   {
    "id": "TCCMN@800CEBF2",
    "jp": "高攻勢丙",
-   "en": "",
+   "en": "Onslaught C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -110,7 +110,7 @@
   {
    "id": "TCCMN@800CEC12",
    "jp": "高攻勢乙",
-   "en": "",
+   "en": "Onslaught B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -118,7 +118,7 @@
   {
    "id": "TCCMN@800CEC32",
    "jp": "高攻勢甲",
-   "en": "",
+   "en": "Onslaught A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -126,7 +126,7 @@
   {
    "id": "TCCMN@800CEC52",
    "jp": "虚ろ偽丙",
-   "en": "",
+   "en": "Empty Ruse C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -134,7 +134,7 @@
   {
    "id": "TCCMN@800CEC72",
    "jp": "虚ろ偽乙",
-   "en": "",
+   "en": "Empty Ruse B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -142,7 +142,7 @@
   {
    "id": "TCCMN@800CEC92",
    "jp": "虚ろ偽甲",
-   "en": "",
+   "en": "Empty Ruse A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -150,7 +150,7 @@
   {
    "id": "TCCMN@800CECB2",
    "jp": "正幻防丙",
-   "en": "",
+   "en": "Veil Guard C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -158,7 +158,7 @@
   {
    "id": "TCCMN@800CECD2",
    "jp": "正幻防乙",
-   "en": "",
+   "en": "Veil Guard B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -166,7 +166,7 @@
   {
    "id": "TCCMN@800CECF2",
    "jp": "正幻防甲",
-   "en": "",
+   "en": "Veil Guard A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -174,7 +174,7 @@
   {
    "id": "TCCMN@800CED12",
    "jp": "左封殺丙",
-   "en": "",
+   "en": "Sado Seal C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -182,7 +182,7 @@
   {
    "id": "TCCMN@800CED32",
    "jp": "左封殺乙",
-   "en": "",
+   "en": "Sado Seal B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -190,7 +190,7 @@
   {
    "id": "TCCMN@800CED52",
    "jp": "左封殺甲",
-   "en": "",
+   "en": "Sado Seal A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -198,7 +198,7 @@
   {
    "id": "TCCMN@800CED72",
    "jp": "体育回丙",
-   "en": "",
+   "en": "Vigor Mend C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -206,7 +206,7 @@
   {
    "id": "TCCMN@800CED92",
    "jp": "体育回乙",
-   "en": "",
+   "en": "Vigor Mend B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -214,7 +214,7 @@
   {
    "id": "TCCMN@800CEDB2",
    "jp": "体育回甲",
-   "en": "",
+   "en": "Vigor Mend A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -222,7 +222,7 @@
   {
    "id": "TCCMN@800CEDD2",
    "jp": "錯乱防丙",
-   "en": "",
+   "en": "Panic Ward C",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -230,7 +230,7 @@
   {
    "id": "TCCMN@800CEDF2",
    "jp": "錯乱防乙",
-   "en": "",
+   "en": "Panic Ward B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -238,7 +238,7 @@
   {
    "id": "TCCMN@800CEE12",
    "jp": "錯乱防甲",
-   "en": "",
+   "en": "Panic Ward A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -246,7 +246,7 @@
   {
    "id": "TCCMN@800CEE32",
    "jp": "挑伝道乙",
-   "en": "",
+   "en": "Provoke B",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -254,7 +254,7 @@
   {
    "id": "TCCMN@800CEE52",
    "jp": "挑伝道甲",
-   "en": "",
+   "en": "Provoke A",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -262,7 +262,7 @@
   {
    "id": "TCCMN@800CEE72",
    "jp": "華幻分身乙",
-   "en": "",
+   "en": "Twin Image B",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -270,7 +270,7 @@
   {
    "id": "TCCMN@800CEE94",
    "jp": "華幻分身甲",
-   "en": "",
+   "en": "Twin Image A",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -278,7 +278,7 @@
   {
    "id": "TCCMN@800CEEB6",
    "jp": "誘偽乙",
-   "en": "",
+   "en": "Decoy Lure B",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -286,7 +286,7 @@
   {
    "id": "TCCMN@800CEED4",
    "jp": "誘偽甲",
-   "en": "",
+   "en": "Decoy Lure A",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -294,7 +294,7 @@
   {
    "id": "TCCMN@800CEEF2",
    "jp": "天の磐舟",
-   "en": "",
+   "en": "Heaven's Ark",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -302,7 +302,7 @@
   {
    "id": "TCCMN@800CEF72",
    "jp": "無し",
-   "en": "",
+   "en": "None",
    "max": 6,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -310,7 +310,7 @@
   {
    "id": "TCCMN@800CEF86",
    "jp": "練習面",
-   "en": "",
+   "en": "Practice",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -318,7 +318,7 @@
   {
    "id": "TCCMN@800CEF9C",
    "jp": "隠れ里１",
-   "en": "",
+   "en": "Hideaway 1",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -326,7 +326,7 @@
   {
    "id": "TCCMN@800CEFB4",
    "jp": "山人の里",
-   "en": "",
+   "en": "Hill Town",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -334,7 +334,7 @@
   {
    "id": "TCCMN@800CEFCC",
    "jp": "河原",
-   "en": "",
+   "en": "Riverbank",
    "max": 6,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -342,7 +342,7 @@
   {
    "id": "TCCMN@800CEFE0",
    "jp": "国府城",
-   "en": "",
+   "en": "Kokubu",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -350,7 +350,7 @@
   {
    "id": "TCCMN@800CEFF6",
    "jp": "鹿谷城",
-   "en": "",
+   "en": "Kanoya",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -382,7 +382,7 @@
   {
    "id": "TCCMN@800CF054",
    "jp": "四尾城",
-   "en": "",
+   "en": "Shio",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -390,7 +390,7 @@
   {
    "id": "TCCMN@800CF06A",
    "jp": "米羅城",
-   "en": "",
+   "en": "Mera",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -398,7 +398,7 @@
   {
    "id": "TCCMN@800CF080",
    "jp": "壱来城",
-   "en": "",
+   "en": "Iki",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -406,7 +406,7 @@
   {
    "id": "TCCMN@800CF096",
    "jp": "鷹鍋城",
-   "en": "",
+   "en": "Takanabe",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -414,7 +414,7 @@
   {
    "id": "TCCMN@800CF0AC",
    "jp": "和潮城",
-   "en": "",
+   "en": "Washio",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -422,7 +422,7 @@
   {
    "id": "TCCMN@800CF0C2",
    "jp": "雨草城",
-   "en": "",
+   "en": "Amakusa",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -438,7 +438,7 @@
   {
    "id": "TCCMN@800CF0F0",
    "jp": "邦見城",
-   "en": "",
+   "en": "Kunimi",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -446,7 +446,7 @@
   {
    "id": "TCCMN@800CF106",
    "jp": "火奈久城２",
-   "en": "",
+   "en": "Hinagu 2",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -454,7 +454,7 @@
   {
    "id": "TCCMN@800CF120",
    "jp": "枇杷島外部１",
-   "en": "",
+   "en": "Biwajima 1",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -462,7 +462,7 @@
   {
    "id": "TCCMN@800CF13C",
    "jp": "枇杷島外部２",
-   "en": "",
+   "en": "Biwajima 2",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -470,7 +470,7 @@
   {
    "id": "TCCMN@800CF158",
    "jp": "枇杷島外部３",
-   "en": "",
+   "en": "Biwajima 3",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -478,7 +478,7 @@
   {
    "id": "TCCMN@800CF174",
    "jp": "枇杷島外部４",
-   "en": "",
+   "en": "Biwajima 4",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -486,7 +486,7 @@
   {
    "id": "TCCMN@800CF190",
    "jp": "枇杷島外部５",
-   "en": "",
+   "en": "Biwajima 5",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -494,7 +494,7 @@
   {
    "id": "TCCMN@800CF1AC",
    "jp": "枇杷島外部６",
-   "en": "",
+   "en": "Biwajima 6",
    "max": 14,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -502,7 +502,7 @@
   {
    "id": "TCCMN@800CF1C8",
    "jp": "枇杷島内部",
-   "en": "",
+   "en": "Biwajima In",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -518,7 +518,7 @@
   {
    "id": "TCCMN@800CF1FA",
    "jp": "重丘城",
-   "en": "",
+   "en": "Shigeoka",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -534,7 +534,7 @@
   {
    "id": "TCCMN@800CF228",
    "jp": "油布城",
-   "en": "",
+   "en": "Yufu",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -542,7 +542,7 @@
   {
    "id": "TCCMN@800CF23E",
    "jp": "国咲城",
-   "en": "",
+   "en": "Kunisaki",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -550,7 +550,7 @@
   {
    "id": "TCCMN@800CF254",
    "jp": "阿楚城",
-   "en": "",
+   "en": "Aso",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -558,7 +558,7 @@
   {
    "id": "TCCMN@800CF26A",
    "jp": "飛田城",
-   "en": "",
+   "en": "Hita",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -566,7 +566,7 @@
   {
    "id": "TCCMN@800CF280",
    "jp": "植生城",
-   "en": "",
+   "en": "Ueki",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -574,7 +574,7 @@
   {
    "id": "TCCMN@800CF296",
    "jp": "縞原城",
-   "en": "",
+   "en": "Shimabara",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -606,7 +606,7 @@
   {
    "id": "TCCMN@800CF2F4",
    "jp": "筑護城",
-   "en": "",
+   "en": "Chikugo",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -614,7 +614,7 @@
   {
    "id": "TCCMN@800CF30A",
    "jp": "世振城",
-   "en": "",
+   "en": "Sefuri",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -622,7 +622,7 @@
   {
    "id": "TCCMN@800CF320",
    "jp": "陀斉城",
-   "en": "",
+   "en": "Dazai",
    "max": 8,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -630,7 +630,7 @@
   {
    "id": "TCCMN@800CF336",
    "jp": "耶牟原城１",
-   "en": "",
+   "en": "Yanbaru 1",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -638,7 +638,7 @@
   {
    "id": "TCCMN@800CF350",
    "jp": "耶牟原城２",
-   "en": "",
+   "en": "Yanbaru 2",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -646,7 +646,7 @@
   {
    "id": "TCCMN@800CF36A",
    "jp": "耶牟原城３",
-   "en": "",
+   "en": "Yanbaru 3",
    "max": 12,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"
@@ -654,7 +654,7 @@
   {
    "id": "TCCMN@800CF384",
    "jp": "暗黒神殿",
-   "en": "",
+   "en": "Dark Temple",
    "max": 10,
    "refs": [],
    "notes": "no reference found (reached by base + offset?)"

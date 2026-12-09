@@ -572,7 +572,7 @@
   {
    "id": "KAKU@80091D50",
    "jp": "後列にいる場合必殺技を受けません",
-   "en": "",
+   "en": "Immune to special attacks in the back row",
    "max": 36,
    "refs": [
     "ptr@800C1930"
@@ -581,7 +581,7 @@
   {
    "id": "KAKU@80091D74",
    "jp": "隊形を変更します",
-   "en": "",
+   "en": "Changes formation",
    "max": 20,
    "refs": [
     "ptr@800C192C"
@@ -590,7 +590,7 @@
   {
    "id": "KAKU@80091D88",
    "jp": "退却した場合敗北します",
-   "en": "",
+   "en": "Retreating counts as a defeat",
    "max": 24,
    "refs": [
     "ptr@800C1960"
@@ -599,7 +599,7 @@
   {
    "id": "KAKU@80091DA0",
    "jp": "退却します",
-   "en": "",
+   "en": "Retreats from battle",
    "max": 12,
    "refs": [
     "ptr@800C195C"
@@ -608,7 +608,7 @@
   {
    "id": "KAKU@80091DAC",
    "jp": "攻撃する敵ｷｬﾗｸﾀを選択してください",
-   "en": "",
+   "en": "Choose an enemy character to attack",
    "max": 36,
    "refs": [
     "ptr@800C198C"
@@ -617,7 +617,7 @@
   {
    "id": "KAKU@80091DD0",
    "jp": "裏・玄武を召喚します",
-   "en": "",
+   "en": "Summons the Shadow Genbu",
    "max": 24,
    "refs": [
     "ptr@800C19FC"
@@ -626,7 +626,7 @@
   {
    "id": "KAKU@80091DE8",
    "jp": "裏・朱雀を召喚します",
-   "en": "",
+   "en": "Summons the Shadow Suzaku",
    "max": 24,
    "refs": [
     "ptr@800C19F8"
@@ -635,7 +635,7 @@
   {
    "id": "KAKU@80091E00",
    "jp": "裏・白虎を召喚します",
-   "en": "",
+   "en": "Summons the Shadow Byakko",
    "max": 24,
    "refs": [
     "ptr@800C19F4"
@@ -644,7 +644,7 @@
   {
    "id": "KAKU@80091E18",
    "jp": "裏・青龍を召喚します",
-   "en": "",
+   "en": "Summons the Shadow Seiryu",
    "max": 24,
    "refs": [
     "ptr@800C19F0"
@@ -653,7 +653,7 @@
   {
    "id": "KAKU@80091E30",
    "jp": "七支刀の力を解放します",
-   "en": "",
+   "en": "Unleashes the Seven-Branched Sword's power",
    "max": 24,
    "refs": [
     "ptr@800C19EC"
@@ -662,7 +662,7 @@
   {
    "id": "KAKU@80091E48",
    "jp": "玄武を召喚します",
-   "en": "",
+   "en": "Summons the Genbu",
    "max": 20,
    "refs": [
     "ptr@800C19E8"
@@ -671,7 +671,7 @@
   {
    "id": "KAKU@80091E5C",
    "jp": "朱雀を召喚します",
-   "en": "",
+   "en": "Summons the Suzaku",
    "max": 20,
    "refs": [
     "ptr@800C19E4"
@@ -680,7 +680,7 @@
   {
    "id": "KAKU@80091E70",
    "jp": "白虎を召喚します",
-   "en": "",
+   "en": "Summons the Byakko",
    "max": 20,
    "refs": [
     "ptr@800C19E0"
@@ -689,7 +689,7 @@
   {
    "id": "KAKU@80091E84",
    "jp": "青龍を召喚します",
-   "en": "",
+   "en": "Summons the Seiryu",
    "max": 20,
    "refs": [
     "ptr@800C19DC"
@@ -698,7 +698,7 @@
   {
    "id": "KAKU@80091E98",
    "jp": "いん石を降らせます",
-   "en": "",
+   "en": "Rains meteors down",
    "max": 20,
    "refs": [
     "ptr@800C19D8"
@@ -707,7 +707,7 @@
   {
    "id": "KAKU@80091EAC",
    "jp": "悪霊を呼び出して呪い殺します",
-   "en": "",
+   "en": "Calls up evil spirits to curse foes to death",
    "max": 32,
    "refs": [
     "ptr@800C19D4"
@@ -716,7 +716,7 @@
   {
    "id": "KAKU@80091ECC",
    "jp": "氷柱で敵を凍らせます",
-   "en": "",
+   "en": "Freezes foes with icicles",
    "max": 24,
    "refs": [
     "ptr@800C19D0"
@@ -725,7 +725,7 @@
   {
    "id": "KAKU@80091EE4",
    "jp": "火山を噴火させます",
-   "en": "",
+   "en": "Makes a volcano erupt",
    "max": 20,
    "refs": [
     "ptr@800C19CC"
@@ -734,7 +734,7 @@
   {
    "id": "KAKU@80091EF8",
    "jp": "竜巻で敵を巻き上げます",
-   "en": "",
+   "en": "Sweeps foes up in a tornado",
    "max": 24,
    "refs": [
     "ptr@800C19C8"
@@ -743,7 +743,7 @@
   {
    "id": "KAKU@80091F10",
    "jp": "水の玉を敵にぶつけます",
-   "en": "",
+   "en": "Hurls a ball of water at foes",
    "max": 24,
    "refs": [
     "ptr@800C19C4"
@@ -752,7 +752,7 @@
   {
    "id": "KAKU@80091F28",
    "jp": "光の刃で切りつけます",
-   "en": "",
+   "en": "Slashes with a blade of light",
    "max": 24,
    "refs": [
     "ptr@800C19C0"
@@ -761,7 +761,7 @@
   {
    "id": "KAKU@80091F40",
    "jp": "風の刃で切りつけます",
-   "en": "",
+   "en": "Slashes with a blade of wind",
    "max": 24,
    "refs": [
     "ptr@800C19BC"
@@ -770,7 +770,7 @@
   {
    "id": "KAKU@80091F58",
    "jp": "地面から石柱が突き刺します",
-   "en": "",
+   "en": "Stone pillars stab up from the ground",
    "max": 28,
    "refs": [
     "ptr@800C19B8"
@@ -779,7 +779,7 @@
   {
    "id": "KAKU@80091F74",
    "jp": "防御力を下げます",
-   "en": "",
+   "en": "Lowers defense",
    "max": 20,
    "refs": [
     "ptr@800C1A20"
@@ -788,7 +788,7 @@
   {
    "id": "KAKU@80091F88",
    "jp": "防御力が上がります",
-   "en": "",
+   "en": "Raises defense",
    "max": 20,
    "refs": [
     "ptr@800C1A1C"
@@ -797,7 +797,7 @@
   {
    "id": "KAKU@80091F9C",
    "jp": "攻撃力を下げます",
-   "en": "",
+   "en": "Lowers attack",
    "max": 20,
    "refs": [
     "ptr@800C1A18"
@@ -806,7 +806,7 @@
   {
    "id": "KAKU@80091FB0",
    "jp": "攻撃力が上がります",
-   "en": "",
+   "en": "Raises attack",
    "max": 20,
    "refs": [
     "ptr@800C1A14"
@@ -815,7 +815,7 @@
   {
    "id": "KAKU@80091FC4",
    "jp": "特殊攻撃のダメージを減らします",
-   "en": "",
+   "en": "Reduces damage from special attacks",
    "max": 32,
    "refs": [
     "ptr@800C1A10"
@@ -824,7 +824,7 @@
   {
    "id": "KAKU@80091FE4",
    "jp": "気合の回復を遅くさせます",
-   "en": "",
+   "en": "Slows Spirit recovery",
    "max": 28,
    "refs": [
     "ptr@800C1A0C"
@@ -833,7 +833,7 @@
   {
    "id": "KAKU@80092000",
    "jp": "気合の回復が早くなります",
-   "en": "",
+   "en": "Speeds up Spirit recovery",
    "max": 28,
    "refs": [
     "ptr@800C1A08"
@@ -842,7 +842,7 @@
   {
    "id": "KAKU@8009201C",
    "jp": "ウェイトの減りを遅くさせます",
-   "en": "",
+   "en": "Makes the Wait gauge drain slower",
    "max": 32,
    "refs": [
     "ptr@800C1A04"
@@ -851,7 +851,7 @@
   {
    "id": "KAKU@8009203C",
    "jp": "ウェイトの減りが早くなります",
-   "en": "",
+   "en": "Makes the Wait gauge drain faster",
    "max": 32,
    "refs": [
     "ptr@800C1A00"
@@ -2014,7 +2014,7 @@
   {
    "id": "KAKU@80092D04",
    "jp": "魔蛇羅",
-   "en": "",
+   "en": "Madara",
    "max": 8,
    "refs": [
     "ptr@800C3B34"
@@ -2284,7 +2284,7 @@
   {
    "id": "KAKU@80092E18",
    "jp": "藤四郎",
-   "en": "",
+   "en": "Toshiro",
    "max": 8,
    "refs": [
     "ptr@800C3154"
@@ -2293,7 +2293,7 @@
   {
    "id": "KAKU@80092E20",
    "jp": "魔弾魔当",
-   "en": "",
+   "en": "Demon Shot Strike",
    "max": 12,
    "refs": [
     "ptr@800C313C",
@@ -2313,7 +2313,7 @@
   {
    "id": "KAKU@80092E34",
    "jp": "死霊放当",
-   "en": "",
+   "en": "Dead Spirit Release",
    "max": 12,
    "refs": [
     "ptr@800C311C",
@@ -2332,7 +2332,7 @@
   {
    "id": "KAKU@80092E4C",
    "jp": "連槍突刺",
-   "en": "",
+   "en": "Chain Spear Thrust",
    "max": 12,
    "refs": [
     "ptr@800C30FC",
@@ -2351,7 +2351,7 @@
   {
    "id": "KAKU@80092E60",
    "jp": "跳旋撃斧",
-   "en": "",
+   "en": "Leaping Spin Axe",
    "max": 12,
    "refs": [
     "ptr@800C30DC",
@@ -2388,7 +2388,7 @@
   {
    "id": "KAKU@80092E84",
    "jp": "強弩",
-   "en": "",
+   "en": "Heavy Crossbow",
    "max": 8,
    "refs": [
     "ptr@800C307C",
@@ -2409,7 +2409,7 @@
   {
    "id": "KAKU@80092E94",
    "jp": "連続斬",
-   "en": "",
+   "en": "Combo Slash",
    "max": 8,
    "refs": [
     "ptr@800C305C",
@@ -2439,7 +2439,7 @@
   {
    "id": "KAKU@80092EAC",
    "jp": "村長",
-   "en": "",
+   "en": "Headman",
    "max": 8,
    "refs": [
     "ptr@800C3014"
@@ -2448,7 +2448,7 @@
   {
    "id": "KAKU@80092EB4",
    "jp": "重連拳、閃く",
-   "en": "",
+   "en": "Chain Fists, Flashing!",
    "max": 16,
    "refs": [
     "ptr@800C2FFC"
@@ -2457,7 +2457,7 @@
   {
    "id": "KAKU@80092EC4",
    "jp": "美闘姫天目戦舞い",
-   "en": "",
+   "en": "Battle Beauty Tenmoku's War Dance",
    "max": 20,
    "refs": [
     "ptr@800C2FE4"
@@ -2466,7 +2466,7 @@
   {
    "id": "KAKU@80092ED8",
    "jp": "喪素雷打亜",
-   "en": "",
+   "en": "Moth Raider",
    "max": 12,
    "refs": [
     "ptr@800C2FDC"
@@ -2475,7 +2475,7 @@
   {
    "id": "KAKU@80092EE4",
    "jp": "飛空弾連射",
-   "en": "",
+   "en": "Sky Shot Barrage",
    "max": 12,
    "refs": [
     "ptr@800C2FBC"
@@ -2484,7 +2484,7 @@
   {
    "id": "KAKU@80092EF0",
    "jp": "戦車",
-   "en": "",
+   "en": "Chariot",
    "max": 8,
    "refs": [
     "ptr@800C2FB4"
@@ -2493,7 +2493,7 @@
   {
    "id": "KAKU@80092EF8",
    "jp": "北斗流星脚",
-   "en": "",
+   "en": "Big Dipper Meteor Kick",
    "max": 12,
    "refs": [
     "ptr@800C2F9C"
@@ -2511,7 +2511,7 @@
   {
    "id": "KAKU@80092F0C",
    "jp": "魔弾魔導",
-   "en": "",
+   "en": "Demon Shot Sorcery",
    "max": 12,
    "refs": [
     "ptr@800C2F5C",
@@ -2530,7 +2530,7 @@
   {
    "id": "KAKU@80092F24",
    "jp": "閃連武斬",
-   "en": "",
+   "en": "Flash Chain War Slash",
    "max": 12,
    "refs": [
     "ptr@800C2F3C",
@@ -2549,7 +2549,7 @@
   {
    "id": "KAKU@80092F40",
    "jp": "跳旋斬道",
-   "en": "",
+   "en": "Leaping Spin Slash",
    "max": 12,
    "refs": [
     "ptr@800C2F1C",
@@ -2577,7 +2577,7 @@
   {
    "id": "KAKU@80092F60",
    "jp": "艶月殺法飛鷹",
-   "en": "",
+   "en": "Siren Moon Art: Flying Hawk",
    "max": 16,
    "refs": [
     "ptr@800C2E9C"
@@ -2595,7 +2595,7 @@
   {
    "id": "KAKU@80092F78",
    "jp": "拳怒蹴雷",
-   "en": "",
+   "en": "Fury Fist Thunder Kick",
    "max": 12,
    "refs": [
     "ptr@800C2E7C",
@@ -2616,7 +2616,7 @@
   {
    "id": "KAKU@80092F8C",
    "jp": "愛の懲理威打",
-   "en": "",
+   "en": "Love's Punishing Blow",
    "max": 16,
    "refs": [
     "ptr@800C2E5C"
@@ -2634,7 +2634,7 @@
   {
    "id": "KAKU@80092FA4",
    "jp": "典膳掌劇",
-   "en": "",
+   "en": "Tenzen Palm Impact",
    "max": 12,
    "refs": [
     "ptr@800C2E44"
@@ -2643,7 +2643,7 @@
   {
    "id": "KAKU@80092FB0",
    "jp": "典膳炎劇",
-   "en": "",
+   "en": "Tenzen Flame Impact",
    "max": 12,
    "refs": [
     "ptr@800C2E3C"
@@ -2661,7 +2661,7 @@
   {
    "id": "KAKU@80092FC4",
    "jp": "鉄拳勢砕",
-   "en": "",
+   "en": "Iron Fist Discipline",
    "max": 12,
    "refs": [
     "ptr@800C2E2C"
@@ -2670,7 +2670,7 @@
   {
    "id": "KAKU@80092FD0",
    "jp": "頭落戦上",
-   "en": "",
+   "en": "Skull-Drop Assault",
    "max": 12,
    "refs": [
     "ptr@800C2E24"
@@ -2679,7 +2679,7 @@
   {
    "id": "KAKU@80092FDC",
    "jp": "礫乱れ撃ち",
-   "en": "",
+   "en": "Pebble Barrage",
    "max": 12,
    "refs": [
     "ptr@800C2E1C"
@@ -2706,7 +2706,7 @@
   {
    "id": "KAKU@80092FF8",
    "jp": "仙陣乱竜渦",
-   "en": "",
+   "en": "Sage Array: Wild Dragon Vortex",
    "max": 12,
    "refs": [
     "ptr@800C2DE4"
@@ -2715,7 +2715,7 @@
   {
    "id": "KAKU@80093004",
    "jp": "仙陣昇竜渦",
-   "en": "",
+   "en": "Sage Array: Rising Dragon Vortex",
    "max": 12,
    "refs": [
     "ptr@800C2DDC"
@@ -2753,7 +2753,7 @@
   {
    "id": "KAKU@80093028",
    "jp": "平八郎鬼幻斬",
-   "en": "",
+   "en": "Heihachiro Phantom Oni Slash",
    "max": 16,
    "refs": [
     "ptr@800C2D7C"
@@ -2780,7 +2780,7 @@
   {
    "id": "KAKU@80093048",
    "jp": "波裏拳連呪",
-   "en": "",
+   "en": "Hurricane Curse Combo",
    "max": 12,
    "refs": [
     "ptr@800C2D3C",
@@ -2809,7 +2809,7 @@
   {
    "id": "KAKU@80093064",
    "jp": "吸魂死斬",
-   "en": "",
+   "en": "Soul-Draining Death Slash",
    "max": 12,
    "refs": [
     "ptr@800C2CFC",
@@ -2828,7 +2828,7 @@
   {
    "id": "KAKU@8009307C",
    "jp": "滅打矢打羅",
-   "en": "",
+   "en": "Helter-Skelter Smash",
    "max": 12,
    "refs": [
     "ptr@800C2CDC",
@@ -2847,7 +2847,7 @@
   {
    "id": "KAKU@80093094",
    "jp": "魔奴滅操戯獄",
-   "en": "",
+   "en": "Demon Puppet Hell",
    "max": 16,
    "refs": [
     "ptr@800C2CBC"
@@ -2865,7 +2865,7 @@
   {
    "id": "KAKU@800930AC",
    "jp": "起屍回生死霊放",
-   "en": "",
+   "en": "Corpse-Raising Spirit Release",
    "max": 16,
    "refs": [
     "ptr@800C2C9C"
@@ -2883,7 +2883,7 @@
   {
    "id": "KAKU@800930C4",
    "jp": "当勝闘鬼惨武斬",
-   "en": "",
+   "en": "Victorious Oni Carnage Slash",
    "max": 16,
    "refs": [
     "ptr@800C2C7C"
@@ -2901,7 +2901,7 @@
   {
    "id": "KAKU@800930DC",
    "jp": "槍震地雷爆",
-   "en": "",
+   "en": "Spear Quake Landmine Blast",
    "max": 12,
    "refs": [
     "ptr@800C2C5C"
@@ -2919,7 +2919,7 @@
   {
    "id": "KAKU@800930F0",
    "jp": "剣魂地氷塊",
-   "en": "",
+   "en": "Sword Soul Ice Quake",
    "max": 12,
    "refs": [
     "ptr@800C2C3C"
@@ -2937,7 +2937,7 @@
   {
    "id": "KAKU@80093104",
    "jp": "劇薬散布",
-   "en": "",
+   "en": "Poison Spray",
    "max": 12,
    "refs": [
     "ptr@800C2C1C"
@@ -2955,7 +2955,7 @@
   {
    "id": "KAKU@80093118",
    "jp": "右衛将飛天大太師",
-   "en": "",
+   "en": "Guard General's Heavenly Flight",
    "max": 20,
    "refs": [
     "ptr@800C2BFC"
@@ -2974,7 +2974,7 @@
   {
    "id": "KAKU@80093134",
    "jp": "重連槍、煌く",
-   "en": "",
+   "en": "Chain Spear, Gleaming!",
    "max": 16,
    "refs": [
     "ptr@800C2BDC"
@@ -2993,7 +2993,7 @@
   {
    "id": "KAKU@8009314C",
    "jp": "歯牙螺鬼",
-   "en": "",
+   "en": "Fang Spiral Fiend",
    "max": 12,
    "refs": [
     "ptr@800C2BBC",
@@ -3014,7 +3014,7 @@
   {
    "id": "KAKU@80093160",
    "jp": "鋭爪罵脚",
-   "en": "",
+   "en": "Razor Claw Rage Kick",
    "max": 12,
    "refs": [
     "ptr@800C2B9C",
@@ -3034,7 +3034,7 @@
   {
    "id": "KAKU@80093174",
    "jp": "凶骨無斬",
-   "en": "",
+   "en": "Merciless Bone Slash",
    "max": 12,
    "refs": [
     "ptr@800C2B7C",
@@ -3055,7 +3055,7 @@
   {
    "id": "KAKU@80093188",
    "jp": "冥斧魔導",
-   "en": "",
+   "en": "Hell Axe Sorcery",
    "max": 12,
    "refs": [
     "ptr@800C2B5C",
@@ -3075,7 +3075,7 @@
   {
    "id": "KAKU@8009319C",
    "jp": "槍軸旋襲",
-   "en": "",
+   "en": "Spear Pivot Whirlwind",
    "max": 12,
    "refs": [
     "ptr@800C2B3C",
@@ -3095,7 +3095,7 @@
   {
    "id": "KAKU@800931B0",
    "jp": "魔陣囚烈",
-   "en": "",
+   "en": "Demon Circle Prison",
    "max": 12,
    "refs": [
     "ptr@800C2B1C",
@@ -3116,7 +3116,7 @@
   {
    "id": "KAKU@800931C4",
    "jp": "炎舞火鞭",
-   "en": "",
+   "en": "Flame Dance Fire Whip",
    "max": 12,
    "refs": [
     "ptr@800C2AFC",
@@ -3136,7 +3136,7 @@
   {
    "id": "KAKU@800931D8",
    "jp": "鞭屠羅",
-   "en": "",
+   "en": "Butcher Whip",
    "max": 8,
    "refs": [
     "ptr@800C2ADC",
@@ -3156,7 +3156,7 @@
   {
    "id": "KAKU@800931E8",
    "jp": "艶月殺法飛蝶",
-   "en": "",
+   "en": "Siren Moon Art: Flying Butterfly",
    "max": 16,
    "refs": [
     "ptr@800C2ABC"
@@ -3174,7 +3174,7 @@
   {
    "id": "KAKU@80093200",
    "jp": "艶月殺法飛燕",
-   "en": "",
+   "en": "Siren Moon Art: Flying Swallow",
    "max": 16,
    "refs": [
     "ptr@800C2A9C"
@@ -3192,7 +3192,7 @@
   {
    "id": "KAKU@80093218",
    "jp": "拳圧風獄",
-   "en": "",
+   "en": "Fist Gale Hell",
    "max": 12,
    "refs": [
     "ptr@800C2A7C"
@@ -3210,7 +3210,7 @@
   {
    "id": "KAKU@8009322C",
    "jp": "自然気功破",
-   "en": "",
+   "en": "Nature Qigong Blast",
    "max": 12,
    "refs": [
     "ptr@800C2A5C"
@@ -3228,7 +3228,7 @@
   {
    "id": "KAKU@80093240",
    "jp": "薄刃蜻蛉",
-   "en": "",
+   "en": "Thin Blade Dragonfly",
    "max": 12,
    "refs": [
     "ptr@800C2A3C"
@@ -3246,7 +3246,7 @@
   {
    "id": "KAKU@80093254",
    "jp": "腹撃突尻",
-   "en": "",
+   "en": "Belly Blow Butt Bump",
    "max": 12,
    "refs": [
     "ptr@800C29FC"
@@ -3264,7 +3264,7 @@
   {
    "id": "KAKU@80093268",
    "jp": "王撃払魔刃",
-   "en": "",
+   "en": "Royal Demonbane Blade",
    "max": 12,
    "refs": [
     "ptr@800C29DC"
@@ -3282,7 +3282,7 @@
   {
    "id": "KAKU@8009327C",
    "jp": "飛旋縦横無刃",
-   "en": "",
+   "en": "Flying Spin Every-Way Blade",
    "max": 16,
    "refs": [
     "ptr@800C29BC"
@@ -3300,7 +3300,7 @@
   {
    "id": "KAKU@80093294",
    "jp": "覇刀怒雷武",
-   "en": "",
+   "en": "Conqueror Blade Thunder Drive",
    "max": 12,
    "refs": [
     "ptr@800C29AC"
@@ -3309,7 +3309,7 @@
   {
    "id": "KAKU@800932A0",
    "jp": "覇刀閃蹴斬",
-   "en": "",
+   "en": "Conqueror Blade Flash Kick Slash",
    "max": 12,
    "refs": [
     "ptr@800C29A4",
@@ -3319,7 +3319,7 @@
   {
    "id": "KAKU@800932AC",
    "jp": "覇刀九連斬",
-   "en": "",
+   "en": "Conqueror Blade Nine Slashes",
    "max": 12,
    "refs": [
     "ptr@800C299C",
@@ -3339,7 +3339,7 @@
   {
    "id": "KAKU@800932C0",
    "jp": "弓舞早乱れ",
-   "en": "",
+   "en": "Bow Dance Rapid Volley",
    "max": 12,
    "refs": [
     "ptr@800C297C"
@@ -3357,7 +3357,7 @@
   {
    "id": "KAKU@800932D4",
    "jp": "覇璃扇大梵天",
-   "en": "",
+   "en": "Smack Fan: Great Brahma",
    "max": 16,
    "refs": [
     "ptr@800C2964"
@@ -3366,7 +3366,7 @@
   {
    "id": "KAKU@800932E4",
    "jp": "覇璃扇阿修羅",
-   "en": "",
+   "en": "Smack Fan: Asura",
    "max": 16,
    "refs": [
     "ptr@800C295C"
@@ -3384,7 +3384,7 @@
   {
    "id": "KAKU@800932FC",
    "jp": "天地雷鳴掌",
-   "en": "",
+   "en": "Heaven and Earth Thunder Palm",
    "max": 12,
    "refs": [
     "ptr@800C294C"
@@ -3393,7 +3393,7 @@
   {
    "id": "KAKU@80093308",
    "jp": "天空鳳凰舞脚",
-   "en": "",
+   "en": "Sky Phoenix Dance Kick",
    "max": 16,
    "refs": [
     "ptr@800C2944"
@@ -3402,7 +3402,7 @@
   {
    "id": "KAKU@80093318",
    "jp": "両掌瞬連打突",
-   "en": "",
+   "en": "Twin Palm Flash Combo",
    "max": 16,
    "refs": [
     "ptr@800C293C"
@@ -3420,7 +3420,7 @@
   {
    "id": "KAKU@80093330",
    "jp": "召竜円空鞭",
-   "en": "",
+   "en": "Dragon-Call Circle Whip",
    "max": 12,
    "refs": [
     "ptr@800C2924"
@@ -3429,7 +3429,7 @@
   {
    "id": "KAKU@8009333C",
    "jp": "流麗百烈鞭",
-   "en": "",
+   "en": "Graceful Hundred-Lash Whip",
    "max": 12,
    "refs": [
     "ptr@800C291C"
@@ -3447,7 +3447,7 @@
   {
    "id": "KAKU@80093350",
    "jp": "激槍両断",
-   "en": "",
+   "en": "Fierce Spear Cleave",
    "max": 12,
    "refs": [
     "ptr@800C2904"
@@ -3456,7 +3456,7 @@
   {
    "id": "KAKU@8009335C",
    "jp": "激槍怒突",
-   "en": "",
+   "en": "Fierce Spear Fury Thrust",
    "max": 12,
    "refs": [
     "ptr@800C28FC"
@@ -3474,7 +3474,7 @@
   {
    "id": "KAKU@80093370",
    "jp": "瞬殺三乱斬",
-   "en": "",
+   "en": "Instant Kill Triple Slash",
    "max": 12,
    "refs": [
     "ptr@800C28E4"
@@ -3483,7 +3483,7 @@
   {
    "id": "KAKU@8009337C",
    "jp": "砕殺爆烈撃",
-   "en": "",
+   "en": "Crushing Burst Strike",
    "max": 12,
    "refs": [
     "ptr@800C28DC"
@@ -3501,7 +3501,7 @@
   {
    "id": "KAKU@80093390",
    "jp": "ミー君のお友だち",
-   "en": "",
+   "en": "Mii-kun's Friends",
    "max": 20,
    "refs": [
     "ptr@800C28C4"
@@ -3510,7 +3510,7 @@
   {
    "id": "KAKU@800933A4",
    "jp": "ミー君の毒霧",
-   "en": "",
+   "en": "Mii-kun's Poison Mist",
    "max": 16,
    "refs": [
     "ptr@800C28BC"
@@ -3528,7 +3528,7 @@
   {
    "id": "KAKU@800933BC",
    "jp": "銀次郎どっかーん",
-   "en": "",
+   "en": "Ginjiro Ka-BOOM!",
    "max": 20,
    "refs": [
     "ptr@800C28A4"
@@ -3537,7 +3537,7 @@
   {
    "id": "KAKU@800933D0",
    "jp": "銀次郎べろんちょ",
-   "en": "",
+   "en": "Ginjiro Big Slurp",
    "max": 20,
    "refs": [
     "ptr@800C289C"
@@ -3555,7 +3555,7 @@
   {
    "id": "KAKU@800933EC",
    "jp": "怒りの鉄槌",
-   "en": "",
+   "en": "Hammer of Wrath",
    "max": 12,
    "refs": [
     "ptr@800C2884"
@@ -3564,7 +3564,7 @@
   {
    "id": "KAKU@800933F8",
    "jp": "正義の鉄槌",
-   "en": "",
+   "en": "Hammer of Justice",
    "max": 12,
    "refs": [
     "ptr@800C287C"
@@ -3582,7 +3582,7 @@
   {
    "id": "KAKU@8009340C",
    "jp": "人喰いの樹",
-   "en": "",
+   "en": "Man-Eating Tree",
    "max": 12,
    "refs": [
     "ptr@800C2864"
@@ -3591,7 +3591,7 @@
   {
    "id": "KAKU@80093418",
    "jp": "筮竹放銃",
-   "en": "",
+   "en": "Fortune Stick Volley",
    "max": 12,
    "refs": [
     "ptr@800C285C"
@@ -3609,7 +3609,7 @@
   {
    "id": "KAKU@8009342C",
    "jp": "鳳凰の舞い",
-   "en": "",
+   "en": "Phoenix Dance",
    "max": 12,
    "refs": [
     "ptr@800C284C"
@@ -3618,7 +3618,7 @@
   {
    "id": "KAKU@80093438",
    "jp": "妖精の舞い",
-   "en": "",
+   "en": "Fairy Dance",
    "max": 12,
    "refs": [
     "ptr@800C2844"
@@ -3627,7 +3627,7 @@
   {
    "id": "KAKU@80093444",
    "jp": "蝶の舞い",
-   "en": "",
+   "en": "Butterfly Dance",
    "max": 12,
    "refs": [
     "ptr@800C283C"
@@ -3645,7 +3645,7 @@
   {
    "id": "KAKU@80093458",
    "jp": "空舞蹴激",
-   "en": "",
+   "en": "Sky Dance Kick Strike",
    "max": 12,
    "refs": [
     "ptr@800C2824"
@@ -3654,7 +3654,7 @@
   {
    "id": "KAKU@80093464",
    "jp": "鋭鋒打突",
-   "en": "",
+   "en": "Spearpoint Thrust",
    "max": 12,
    "refs": [
     "ptr@800C281C"
@@ -3672,7 +3672,7 @@
   {
    "id": "KAKU@80093478",
    "jp": "召喚・巨顎鮫",
-   "en": "",
+   "en": "Summon: Giant-Jaw Shark",
    "max": 16,
    "refs": [
     "ptr@800C280C"
@@ -3681,7 +3681,7 @@
   {
    "id": "KAKU@80093488",
    "jp": "召喚・灼熱鳥",
-   "en": "",
+   "en": "Summon: Blazing Bird",
    "max": 16,
    "refs": [
     "ptr@800C2804"
@@ -3690,7 +3690,7 @@
   {
    "id": "KAKU@80093498",
    "jp": "召喚・白狐妖",
-   "en": "",
+   "en": "Summon: White Fox Spirit",
    "max": 16,
    "refs": [
     "ptr@800C27FC"
@@ -3708,7 +3708,7 @@
   {
    "id": "KAKU@800934B0",
    "jp": "聖星参連光",
-   "en": "",
+   "en": "Holy Star Triple Light",
    "max": 12,
    "refs": [
     "ptr@800C27EC"
@@ -3717,7 +3717,7 @@
   {
    "id": "KAKU@800934BC",
    "jp": "聖拝巨烈光",
-   "en": "",
+   "en": "Holy Prayer Great Light",
    "max": 12,
    "refs": [
     "ptr@800C27E4"
@@ -3726,7 +3726,7 @@
   {
    "id": "KAKU@800934C8",
    "jp": "聖祝参弾光",
-   "en": "",
+   "en": "Holy Blessing Triple Shot",
    "max": 12,
    "refs": [
     "ptr@800C27DC"
@@ -3744,7 +3744,7 @@
   {
    "id": "KAKU@800934DC",
    "jp": "光速無尽斬",
-   "en": "",
+   "en": "Lightspeed Endless Slash",
    "max": 12,
    "refs": [
     "ptr@800C27CC"
@@ -3753,7 +3753,7 @@
   {
    "id": "KAKU@800934E8",
    "jp": "五閃斬導刃",
-   "en": "",
+   "en": "Five-Flash Guiding Blade",
    "max": 12,
    "refs": [
     "ptr@800C27C4"
@@ -3762,7 +3762,7 @@
   {
    "id": "KAKU@800934F4",
    "jp": "昇竜烈斬刃",
-   "en": "",
+   "en": "Rising Dragon Fury Blade",
    "max": 12,
    "refs": [
     "ptr@800C27BC"
@@ -3780,7 +3780,7 @@
   {
    "id": "KAKU@80093508",
    "jp": "漣槍千峰迅",
-   "en": "",
+   "en": "Ripple Spear Thousand Peaks",
    "max": 12,
    "refs": [
     "ptr@800C27A4"
@@ -3789,7 +3789,7 @@
   {
    "id": "KAKU@80093514",
    "jp": "疾風槍回転脚",
-   "en": "",
+   "en": "Gale Spear Spin Kick",
    "max": 16,
    "refs": [
     "ptr@800C279C"
@@ -3807,7 +3807,7 @@
   {
    "id": "KAKU@80093530",
    "jp": "必殺技3",
-   "en": "",
+   "en": "Special 3",
    "max": 8,
    "refs": [
     "ptr@800C276C"
@@ -3816,7 +3816,7 @@
   {
    "id": "KAKU@80093538",
    "jp": "必殺技2",
-   "en": "",
+   "en": "Special 2",
    "max": 8,
    "refs": [
     "ptr@800C2764"
@@ -3825,7 +3825,7 @@
   {
    "id": "KAKU@80093540",
    "jp": "必殺技1",
-   "en": "",
+   "en": "Special 1",
    "max": 8,
    "refs": [
     "ptr@800C275C"

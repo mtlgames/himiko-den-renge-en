@@ -109,7 +109,7 @@ be in the English, and nothing from the Avoid column may be.
 | 天魔鏡 | Tenmakyo | | the mirror that brought Kutani | |
 | 天空人 | Sky People | | | |
 | 魔兎族 | Demon Rabbit | | "the Demon Rabbit clan" | |
-| 方術 | sorcery | | | |
+| 方術 | sorcery / Cast | | "Cast" only as the 4-cell battle command | |
 | 方術士 | sorcerer | | | |
 | 左道士 | Sado sorcerer / Sado Mage | | Kukone's dark sorcerers; "Sado Mage" only in 12-cell name/class fields (ranks: 習 Sado Novice, 成 Sado Adept, 長 Sado Chief, 将 Sado General, 監補 Sub-Overseer) | |
 | 埴輪兵 | haniwa soldier | | clay soldiers | |
@@ -124,7 +124,7 @@ be in the English, and nothing from the Avoid column may be.
 | 人間界 | human world / human realm | | | |
 | 魔人 | demon | | | |
 | 飛竜 | wyvern | | | dragonfly |
-| 七支刀 | Seven-Branched Sword | | | |
+| 七支刀 | Seven-Branched Sword / Shichishito | | "Shichishito" only in 13-cell item fields | |
 | 紫香楽 | Shigaraki | | Kukone general | |
 | 帖佐 | Chosa | | | |
 | 東山 | Higashiyama | | | |
@@ -132,7 +132,7 @@ be in the English, and nothing from the Avoid column may be.
 | 時の御柱 | Pillar of Time | | | |
 | 副王 | viceroy | | Iga's former post | |
 | 倭 | Wa | | old name of Japan | |
-| 隠れ里 | hidden village | | | |
+| 隠れ里 | hidden village / Hideaway | | "Hideaway" as the map/menu place name (10-cell labels) | |
 | ミー君 | Mii-kun | | Atago's pet snake | Mee-kun |
 | 奴狼 | Doro | | | |
 | 相馬 | Soma | | | |
@@ -146,7 +146,7 @@ be in the English, and nothing from the Avoid column may be.
 | 討魔の鈴 | Demon-Quelling Bell | | | |
 | 火魅子の鈴 | Himiko's bell | | "the bell" for 鈴 alone | |
 | 竜人族 | dragonfolk | | | Dragon-folk |
-| 仙族 | Immortal clan | | the people who raised Fujina | |
+| 仙族 | Immortal clan / Immortal | | the people who raised Fujina; "Immortal" alone only in 13-cell item names (仙族の指輪 Immortal Ring) | |
 | 仙界 | Immortal Realm / Hermit | | "Hermit" only in short item names (仙界のお守り Hermit Charm, 13-cell list) | |
 | 宗像神社 | Munakata Shrine | | | |
 | 宗像三姉妹 | Munakata sisters | | | |

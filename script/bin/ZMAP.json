@@ -6,7 +6,7 @@
   {
    "id": "ZMAP@80091254",
    "jp": "探索",
-   "en": "",
+   "en": "Search",
    "max": 8,
    "refs": [
     "ptr@800BE27C"
@@ -15,7 +15,7 @@
   {
    "id": "ZMAP@8009125C",
    "jp": "攻撃",
-   "en": "",
+   "en": "Attack",
    "max": 8,
    "refs": [
     "ptr@800BE278"
@@ -24,7 +24,7 @@
   {
    "id": "ZMAP@80091264",
    "jp": "偵察",
-   "en": "",
+   "en": "Scout",
    "max": 8,
    "refs": [
     "ptr@800BE274"
@@ -33,7 +33,7 @@
   {
    "id": "ZMAP@8009126C",
    "jp": "練兵",
-   "en": "",
+   "en": "Train",
    "max": 8,
    "refs": [
     "ptr@800BE270"
@@ -42,7 +42,7 @@
   {
    "id": "ZMAP@80091274",
    "jp": "祈導",
-   "en": "",
+   "en": "Pray",
    "max": 8,
    "refs": [
     "ptr@800BE26C"
@@ -51,7 +51,7 @@
   {
    "id": "ZMAP@8009127C",
    "jp": "鍛冶",
-   "en": "",
+   "en": "Smith",
    "max": 8,
    "refs": [
     "ptr@800BE268"
@@ -60,7 +60,7 @@
   {
    "id": "ZMAP@80091284",
    "jp": "移動",
-   "en": "",
+   "en": "Move",
    "max": 8,
    "refs": [
     "ptr@800BE264"
@@ -69,7 +69,7 @@
   {
    "id": "ZMAP@8009128C",
    "jp": "誘い",
-   "en": "",
+   "en": "Invite",
    "max": 8,
    "refs": [
     "ptr@800BE260"
@@ -78,7 +78,7 @@
   {
    "id": "ZMAP@80091294",
    "jp": "編成",
-   "en": "",
+   "en": "Muster",
    "max": 8,
    "refs": [
     "ptr@800BE25C"
@@ -87,7 +87,7 @@
   {
    "id": "ZMAP@8009129C",
    "jp": "情報",
-   "en": "",
+   "en": "Info",
    "max": 8,
    "refs": [
     "ptr@800BE258"
@@ -96,7 +96,7 @@
   {
    "id": "ZMAP@800912C8",
    "jp": "Ｆ",
-   "en": "",
+   "en": "F",
    "max": 4,
    "refs": [
     "ptr@800912E4"
@@ -105,7 +105,7 @@
   {
    "id": "ZMAP@800912CC",
    "jp": "Ｅ",
-   "en": "",
+   "en": "E",
    "max": 4,
    "refs": [
     "ptr@800912E8"
@@ -114,7 +114,7 @@
   {
    "id": "ZMAP@800912D0",
    "jp": "Ｄ",
-   "en": "",
+   "en": "D",
    "max": 4,
    "refs": [
     "ptr@800912EC"
@@ -123,7 +123,7 @@
   {
    "id": "ZMAP@800912D4",
    "jp": "Ｃ",
-   "en": "",
+   "en": "C",
    "max": 4,
    "refs": [
     "ptr@800912F0"
@@ -132,7 +132,7 @@
   {
    "id": "ZMAP@800912D8",
    "jp": "Ｂ",
-   "en": "",
+   "en": "B",
    "max": 4,
    "refs": [
     "ptr@800912F4"
@@ -141,7 +141,7 @@
   {
    "id": "ZMAP@800912DC",
    "jp": "Ａ",
-   "en": "",
+   "en": "A",
    "max": 4,
    "refs": [
     "ptr@800912F8"
@@ -150,7 +150,7 @@
   {
    "id": "ZMAP@800912E0",
    "jp": "Ｓ",
-   "en": "",
+   "en": "S",
    "max": 4,
    "refs": [
     "ptr@800912FC"
@@ -159,7 +159,7 @@
   {
    "id": "ZMAP@80091318",
    "jp": "－－－－",
-   "en": "",
+   "en": "----",
    "max": 12,
    "refs": [
     "lui@80096CC0+80096CC4",
@@ -169,7 +169,7 @@
   {
    "id": "ZMAP@80091520",
    "jp": "%sを編成してください",
-   "en": "",
+   "en": "Please organize %s.",
    "max": 24,
    "refs": [
     "lui@800A0844+800A086C"
@@ -178,7 +178,7 @@
   {
    "id": "ZMAP@800915F0",
    "jp": "九峪様、会議のお時間です{wait}",
-   "en": "",
+   "en": "Kutani-sama, it's time for\nthe council.{wait}",
    "max": 28,
    "refs": [
     "lui@800A1EBC+800A1EC0",
@@ -189,7 +189,7 @@
   {
    "id": "ZMAP@80091660",
    "jp": "%sを編成してください{wait}",
-   "en": "",
+   "en": "Please organize %s.{wait}",
    "max": 24,
    "refs": [
     "lui@800A2450+800A248C"
@@ -225,7 +225,7 @@
   {
    "id": "ZMAP@800916D4",
    "jp": "%sを手に入れたぜ{wait}",
-   "en": "",
+   "en": "Got myself %s!{wait}",
    "max": 20,
    "refs": [
     "lui@800A2CD8+800A2CE0",
@@ -235,7 +235,7 @@
   {
    "id": "ZMAP@800916E8",
    "jp": "%sを入手しました{wait}",
-   "en": "",
+   "en": "Obtained %s.{wait}",
    "max": 20,
    "refs": [
     "lui@800A2CFC+800A2D00",
@@ -263,7 +263,7 @@
   {
    "id": "ZMAP@80091774",
    "jp": "まだまだ経験不足のようだな、\nここで少し鍛練していくのだな{wait}",
-   "en": "",
+   "en": "Still short on experience,\nI see. Train here a while.{wait}",
    "max": 60,
    "refs": [
     "lui@800A3374+800A3378"
@@ -272,7 +272,7 @@
   {
    "id": "ZMAP@800917B0",
    "jp": "%sの経験値が上がりました{wait}",
-   "en": "",
+   "en": "%s gained experience.{wait}",
    "max": 28,
    "refs": [
     "lui@800A34A8+800A34B4"
@@ -281,7 +281,7 @@
   {
    "id": "ZMAP@800917CC",
    "jp": "%sのレベルが上がりました{wait}",
-   "en": "",
+   "en": "%s leveled up!{wait}",
    "max": 28,
    "refs": [
     "lui@800A3520+800A352C"
@@ -290,7 +290,7 @@
   {
    "id": "ZMAP@800917E8",
    "jp": "相当な経験を積まれたようだな\nそろそろ新たな兵士を\n指揮してみてはどうだ？{wait}",
-   "en": "",
+   "en": "You've gained a great deal\nof experience. Perhaps it's\ntime to command new soldiers?{wait}",
    "max": 76,
    "refs": [
     "lui@800A3584+800A3588"
@@ -299,7 +299,7 @@
   {
    "id": "ZMAP@80091834",
    "jp": "わたしが教えられることは\nないようですな{wait}",
-   "en": "",
+   "en": "It seems there's nothing\nmore I can teach you.{wait}",
    "max": 44,
    "refs": [
     "lui@800A3944+800A3948"
@@ -308,7 +308,7 @@
   {
    "id": "ZMAP@800918A4",
    "jp": "ターン終了\n記録\n道具一覧",
-   "en": "",
+   "en": "End Turn\nSave\nItems",
    "max": 28,
    "refs": [
     "lui@800A3FC0+800A3FC4"
@@ -317,7 +317,7 @@
   {
    "id": "ZMAP@800918C0",
    "jp": "ターンを終了して会議にうつります\nよろしいですか？",
-   "en": "",
+   "en": "End the turn and move on to\nthe council. Are you sure?",
    "max": 52,
    "refs": [
     "lui@800A4128+800A412C"
@@ -335,7 +335,7 @@
   {
    "id": "ZMAP@80091948",
    "jp": "ほほ…\nかなり傷んでおられるようだ…\nしばしお待ちくだされ{wait}",
-   "en": "",
+   "en": "Hoho...\nThis is badly worn, I see...\nGive me a little while.{wait}",
    "max": 60,
    "refs": [
     "lui@800A4858+800A485C"
@@ -344,7 +344,7 @@
   {
    "id": "ZMAP@80091984",
    "jp": "お待たせしました、どうです\n%s様にぴったりのものに仕上がりました、どうぞお持ちください{wait}",
-   "en": "",
+   "en": "Sorry to keep you. How's this?\nMade to suit %s-sama\nperfectly. Please, take it.{wait}",
    "max": 88,
    "refs": [
     "lui@800A4948+800A4974"
@@ -353,7 +353,7 @@
   {
    "id": "ZMAP@800919DC",
    "jp": "武具のレベルがあがりました{wait}",
-   "en": "",
+   "en": "The gear's level went up!{wait}",
    "max": 28,
    "refs": [
     "lui@800A49BC+800A49C0"
@@ -362,7 +362,7 @@
   {
    "id": "ZMAP@800919F8",
    "jp": "わたしにできることは\nないようですな{wait}",
-   "en": "",
+   "en": "It seems there's nothing\nmore I can do for you.{wait}",
    "max": 40,
    "refs": [
     "lui@800A4A90+800A4A94"
@@ -371,7 +371,7 @@
   {
    "id": "ZMAP@80091A4C",
    "jp": "%s殿の軍団は\n次の会戦では",
-   "en": "",
+   "en": "%s-dono's army,\nin the next battle,",
    "max": 28,
    "refs": [
     "lui@800A4D1C+800A4D54"
@@ -380,7 +380,7 @@
   {
    "id": "ZMAP@80091A68",
    "jp": "\nより多くの経験を積めるじゃろう{wait}",
-   "en": "",
+   "en": "\nshould gain more experience.{wait}",
    "max": 36,
    "refs": [
     "lui@800A4DA4+800A4DAC"
@@ -389,7 +389,7 @@
   {
    "id": "ZMAP@80091A8C",
    "jp": "\n攻撃力が上がっているはずじゃ{wait}",
-   "en": "",
+   "en": "\nshould strike harder, eh?{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E08+800A4E10"
@@ -398,7 +398,7 @@
   {
    "id": "ZMAP@80091AAC",
    "jp": "攻撃力が\n下がっているはずじゃ{wait}",
-   "en": "",
+   "en": "\nshould strike weaker, eh?{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E20+800A4E28"
@@ -407,7 +407,7 @@
   {
    "id": "ZMAP@80091ACC",
    "jp": "\n俊敏性が上がっているはずじゃ{wait}",
-   "en": "",
+   "en": "\nshould move quicker, eh?{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E84+800A4E8C"
@@ -416,7 +416,7 @@
   {
    "id": "ZMAP@80091AEC",
    "jp": "俊敏性が\n下がっているはずじゃ{wait}",
-   "en": "",
+   "en": "\nshould move slower, eh?{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E9C+800A4EA4"
@@ -425,7 +425,7 @@
   {
    "id": "ZMAP@80091B0C",
    "jp": "ううむ、%s殿の軍団に\n凶運の兆しあり{wait}",
-   "en": "",
+   "en": "Hmm, %s-dono's army\nshows signs of ill fortune.{wait}",
    "max": 40,
    "refs": [
     "lui@800A4F14+800A4F1C"
@@ -434,7 +434,7 @@
   {
    "id": "ZMAP@80091B34",
    "jp": "今週はへたに動かぬことじゃ\nよいな{wait}",
-   "en": "",
+   "en": "Best not to move rashly\nthis week. Understood?{wait}",
    "max": 36,
    "refs": [
     "lui@800A4F28+800A4F2C"
@@ -443,7 +443,7 @@
   {
    "id": "ZMAP@80091B58",
    "jp": "おお、これは吉兆{wait}",
-   "en": "",
+   "en": "Oh, now this is a good omen!{wait}",
    "max": 20,
    "refs": [
     "lui@800A4FE0+800A4FE4"
@@ -452,7 +452,7 @@
   {
    "id": "ZMAP@80091B6C",
    "jp": "おお、これは凶兆{wait}",
-   "en": "",
+   "en": "Oh, now this is an ill omen...{wait}",
    "max": 20,
    "refs": [
     "lui@800A5048+800A504C"
@@ -461,7 +461,7 @@
   {
    "id": "ZMAP@80091B80",
    "jp": "体力",
-   "en": "",
+   "en": "Stamina",
    "max": 8,
    "refs": [
     "lui@800A5474+800A5478"
@@ -470,7 +470,7 @@
   {
    "id": "ZMAP@80091B88",
    "jp": "攻撃力",
-   "en": "",
+   "en": "Attack",
    "max": 8,
    "refs": [
     "lui@800A54A0+800A54A4"
@@ -479,7 +479,7 @@
   {
    "id": "ZMAP@80091B90",
    "jp": "防御力",
-   "en": "",
+   "en": "Defense",
    "max": 8,
    "refs": [
     "lui@800A54DC+800A54E0"
@@ -488,7 +488,7 @@
   {
    "id": "ZMAP@80091B98",
    "jp": "俊敏値",
-   "en": "",
+   "en": "Agility",
    "max": 8,
    "refs": [
     "lui@800A5518+800A551C"
@@ -497,7 +497,7 @@
   {
    "id": "ZMAP@80091BA0",
    "jp": "なんと、%s殿に\n天意が味方しておる{wait}",
-   "en": "",
+   "en": "My word, Heaven's will\nis on %s-dono's side!{wait}",
    "max": 36,
    "refs": [
     "lui@800A5244+800A524C"
@@ -506,7 +506,7 @@
   {
    "id": "ZMAP@80091BC4",
    "jp": "があがったようじゃ{wait}",
-   "en": "",
+   "en": "\nhas risen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5258+800A5260"
@@ -515,7 +515,7 @@
   {
    "id": "ZMAP@80091BD8",
    "jp": "なんと、%s殿の行いは\n天意にそむいておるぞ{wait}",
-   "en": "",
+   "en": "My word, %s-dono's deeds\ngo against Heaven's will!{wait}",
    "max": 44,
    "refs": [
     "lui@800A5570+800A5578"
@@ -524,7 +524,7 @@
   {
    "id": "ZMAP@80091C04",
    "jp": "がさがったようじゃ{wait}",
-   "en": "",
+   "en": "\nhas fallen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5580+800A5584"
@@ -533,7 +533,7 @@
   {
    "id": "ZMAP@80091C38",
    "jp": "喜ぶがいい\n天よりの授かりものじゃ{wait}",
-   "en": "",
+   "en": "Rejoice! A gift\nfrom the heavens!{wait}",
    "max": 36,
    "refs": [
     "lui@800A5664+800A5668"
@@ -542,7 +542,7 @@
   {
    "id": "ZMAP@80091C5C",
    "jp": "、",
-   "en": "",
+   "en": ",",
    "max": 4,
    "refs": [
     "lui@800A5774+800A577C"
@@ -551,7 +551,7 @@
   {
    "id": "ZMAP@80091C60",
    "jp": "、\n",
-   "en": "",
+   "en": ",\n",
    "max": 4,
    "refs": [
     "lui@800A57D8+800A57E0"
@@ -560,7 +560,7 @@
   {
    "id": "ZMAP@80091C64",
    "jp": "を\n持っていきなさい{wait}",
-   "en": "",
+   "en": ".\nTake them with you.{wait}",
    "max": 24,
    "refs": [
     "lui@800A5834+800A583C"
@@ -578,7 +578,7 @@
   {
    "id": "ZMAP@80091C90",
    "jp": "%s殿の民値が",
-   "en": "",
+   "en": "%s-dono's Popularity",
    "max": 16,
    "refs": [
     "lui@800A5990+800A599C"
@@ -587,7 +587,7 @@
   {
    "id": "ZMAP@80091CA0",
    "jp": "%s殿の愛しさが",
-   "en": "",
+   "en": "%s-dono's Affection",
    "max": 16,
    "refs": [
     "lui@800A5A84+800A5A8C"
@@ -596,7 +596,7 @@
   {
    "id": "ZMAP@80091CB0",
    "jp": "%s殿の親しさが",
-   "en": "",
+   "en": "%s-dono's Friendship",
    "max": 16,
    "refs": [
     "lui@800A5B4C+800A5B54"
@@ -605,7 +605,7 @@
   {
    "id": "ZMAP@80091CC0",
    "jp": "あがったようじゃ{wait}",
-   "en": "",
+   "en": "\nhas risen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5BF8+800A5C00"
@@ -614,7 +614,7 @@
   {
    "id": "ZMAP@80091CD4",
    "jp": "さがったようじゃ{wait}",
-   "en": "",
+   "en": "\nhas fallen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5C08+800A5C0C"
@@ -623,7 +623,7 @@
   {
    "id": "ZMAP@80091CE8",
    "jp": "では、占ってみるかのぉ……{wait}",
-   "en": "",
+   "en": "Well now, let's read the\nfortunes, shall we...{wait}",
    "max": 28,
    "refs": [
     "lui@800A5EC4+800A5EC8"
@@ -668,7 +668,7 @@
   {
    "id": "ZMAP@80091D80",
    "jp": "%sを攻めようと提案したのに\n九峪様は聞き入れてくれなかった\n……しかたない、私だけで攻めるわ{wait}",
-   "en": "",
+   "en": "I proposed attacking %s,\nyet Kutani-sama ignored me.\n...So be it. I shall go alone.{wait}",
    "max": 92,
    "refs": [
     "ptr@80091F90"
@@ -677,7 +677,7 @@
   {
    "id": "ZMAP@80091DDC",
    "jp": "%sを攻めようと提案したのに\n……九峪さまは聞いてくれない……\n……しかたない、わたしだけで……{wait}",
-   "en": "",
+   "en": "I said we should attack %s...\n...Kutani-sama won't listen...\n...Then I'll just go alone...{wait}",
    "max": 96,
    "refs": [
     "ptr@80091F94"
@@ -686,7 +686,7 @@
   {
    "id": "ZMAP@80091E3C",
    "jp": "%sを攻めようと提案したのに\n九峪様は聞き入れてくれなかった\nそれなら……私だけで攻めます{wait}",
-   "en": "",
+   "en": "I proposed attacking %s,\nbut Kutani-sama refused.\nThen... I will attack alone.{wait}",
    "max": 88,
    "refs": [
     "ptr@80091F98"
@@ -695,7 +695,7 @@
   {
    "id": "ZMAP@80091E94",
    "jp": "%sを攻めようと提案したのに\n九峪は聞き入れぬか……\nしかたない……あたしだけで攻める{wait}",
-   "en": "",
+   "en": "I said we should hit %s,\nbut Kutani won't hear of it...\nFine... I'll take it myself.{wait}",
    "max": 84,
    "refs": [
     "ptr@80091F9C"
@@ -704,7 +704,7 @@
   {
    "id": "ZMAP@80091EE8",
    "jp": "%s攻める、提案したのに\n九峪様、まだ攻め込まない……\nもう待てない、香蘭だけで戦う！{wait}",
-   "en": "",
+   "en": "I say attack %s, but\nKutani-sama still no attack...\nNo more wait! Kouran go alone!{wait}",
    "max": 84,
    "refs": [
     "ptr@80091FA0"
@@ -713,7 +713,7 @@
   {
    "id": "ZMAP@80091F3C",
    "jp": "%s攻めの提案……\n九峪はん、理解でけへんようや……\nほなしかたない、うちだけで……{wait}",
-   "en": "",
+   "en": "My plan to hit %s...\nKutani-han ain't gettin' it...\nOh well, I'll go it alone...{wait}",
    "max": 84,
    "refs": [
     "ptr@80091FA4"
@@ -722,7 +722,7 @@
   {
    "id": "ZMAP@8009208C",
    "jp": "紫香楽に挑む軍団長を選択してください",
-   "en": "",
+   "en": "Select the army leader to challenge Shigaraki",
    "max": 40,
    "refs": [
     "lui@800A75C8+800A75CC"
@@ -749,7 +749,7 @@
   {
    "id": "ZMAP@800920C4",
    "jp": "戦にのぞむ２軍団を選択してください",
-   "en": "",
+   "en": "Select two armies to send into battle",
    "max": 36,
    "refs": [
     "lui@800A776C+800A7774"
@@ -758,7 +758,7 @@
   {
    "id": "ZMAP@800921CC",
    "jp": "記録",
-   "en": "",
+   "en": "Save",
    "max": 8,
    "refs": [
     "lui@800A8AFC+800A8B00"
@@ -767,7 +767,7 @@
   {
    "id": "ZMAP@80092254",
    "jp": "%sを編成してください",
-   "en": "",
+   "en": "Please organize %s.",
    "max": 24,
    "refs": [
     "lui@800AA1CC+800AA1F4"
@@ -776,7 +776,7 @@
   {
    "id": "ZMAP@800922B8",
    "jp": "記録\n道具一覧",
-   "en": "",
+   "en": "Save\nItems",
    "max": 16,
    "refs": [
     "lui@800AAC08+800AAC0C"
@@ -785,7 +785,7 @@
   {
    "id": "ZMAP@800922F0",
    "jp": "%sを編成してください{wait}",
-   "en": "",
+   "en": "Please organize %s.{wait}",
    "max": 24,
    "refs": [
     "lui@800AAE0C+800AAE48"
@@ -794,7 +794,7 @@
   {
    "id": "ZMAP@80092398",
    "jp": "イガ",
-   "en": "",
+   "en": "Iga",
    "max": 8,
    "refs": [
     "ptr@800C926C"
@@ -812,7 +812,7 @@
   {
    "id": "ZMAP@800923A8",
    "jp": "タカトラ",
-   "en": "",
+   "en": "Suko",
    "max": 12,
    "refs": [
     "ptr@800C9260"
@@ -830,7 +830,7 @@
   {
    "id": "ZMAP@800923BC",
    "jp": "トベ",
-   "en": "",
+   "en": "Tobe",
    "max": 8,
    "refs": [
     "ptr@800C9254"
@@ -848,7 +848,7 @@
   {
    "id": "ZMAP@800923CC",
    "jp": "トカノ",
-   "en": "",
+   "en": "Tokano",
    "max": 8,
    "refs": [
     "ptr@800C9248"
@@ -866,7 +866,7 @@
   {
    "id": "ZMAP@800923DC",
    "jp": "トナミ",
-   "en": "",
+   "en": "Tonami",
    "max": 8,
    "refs": [
     "ptr@800C923C"
@@ -884,7 +884,7 @@
   {
    "id": "ZMAP@800923EC",
    "jp": "トネ",
-   "en": "",
+   "en": "Tone",
    "max": 8,
    "refs": [
     "ptr@800C9230"
@@ -902,7 +902,7 @@
   {
    "id": "ZMAP@800923FC",
    "jp": "キノセ",
-   "en": "",
+   "en": "Imase",
    "max": 8,
    "refs": [
     "ptr@800C9224"
@@ -920,7 +920,7 @@
   {
    "id": "ZMAP@8009240C",
    "jp": "コトウ",
-   "en": "",
+   "en": "Koto",
    "max": 8,
    "refs": [
     "ptr@800C9218"
@@ -938,7 +938,7 @@
   {
    "id": "ZMAP@8009241C",
    "jp": "ジュウゼン",
-   "en": "",
+   "en": "Shigenari",
    "max": 12,
    "refs": [
     "ptr@800C920C"
@@ -956,7 +956,7 @@
   {
    "id": "ZMAP@80092430",
    "jp": "コウギョク",
-   "en": "",
+   "en": "Kogyoku",
    "max": 12,
    "refs": [
     "ptr@800C9200"
@@ -974,7 +974,7 @@
   {
    "id": "ZMAP@80092444",
    "jp": "ネタロウ",
-   "en": "",
+   "en": "Netaro",
    "max": 12,
    "refs": [
     "ptr@800C91F4"
@@ -992,7 +992,7 @@
   {
    "id": "ZMAP@80092458",
    "jp": "カンヤ",
-   "en": "",
+   "en": "Shizutani",
    "max": 8,
    "refs": [
     "ptr@800C91E8"
@@ -1010,7 +1010,7 @@
   {
    "id": "ZMAP@80092468",
    "jp": "スズ",
-   "en": "",
+   "en": "Suzu",
    "max": 8,
    "refs": [
     "ptr@800C91DC"
@@ -1028,7 +1028,7 @@
   {
    "id": "ZMAP@80092478",
    "jp": "トキ",
-   "en": "",
+   "en": "Toki",
    "max": 8,
    "refs": [
     "ptr@800C91D0"
@@ -1046,7 +1046,7 @@
   {
    "id": "ZMAP@80092488",
    "jp": "エンシュウ",
-   "en": "",
+   "en": "Enshu",
    "max": 12,
    "refs": [
     "ptr@800C91C4"
@@ -1064,7 +1064,7 @@
   {
    "id": "ZMAP@8009249C",
    "jp": "エイラク",
-   "en": "",
+   "en": "Eiraku",
    "max": 12,
    "refs": [
     "ptr@800C91B8",
@@ -1084,7 +1084,7 @@
   {
    "id": "ZMAP@800924B0",
    "jp": "エイセン",
-   "en": "",
+   "en": "Eisen",
    "max": 12,
    "refs": [
     "ptr@800C91AC",
@@ -1104,7 +1104,7 @@
   {
    "id": "ZMAP@800924C4",
    "jp": "ミヅチ",
-   "en": "",
+   "en": "Mido",
    "max": 8,
    "refs": [
     "ptr@800C91A0"
@@ -1122,7 +1122,7 @@
   {
    "id": "ZMAP@800924D4",
    "jp": "アタゴ",
-   "en": "",
+   "en": "Atago",
    "max": 8,
    "refs": [
     "ptr@800C9194"
@@ -1140,7 +1140,7 @@
   {
    "id": "ZMAP@800924E4",
    "jp": "オトワ",
-   "en": "",
+   "en": "Otoha",
    "max": 8,
    "refs": [
     "ptr@800C9188"
@@ -1158,7 +1158,7 @@
   {
    "id": "ZMAP@800924F4",
    "jp": "オリベ",
-   "en": "",
+   "en": "Oribe",
    "max": 8,
    "refs": [
     "ptr@800C917C"
@@ -1176,7 +1176,7 @@
   {
    "id": "ZMAP@80092504",
    "jp": "ウエ",
-   "en": "",
+   "en": "Hae",
    "max": 8,
    "refs": [
     "ptr@800C9170"
@@ -1194,7 +1194,7 @@
   {
    "id": "ZMAP@80092514",
    "jp": "イオ",
-   "en": "",
+   "en": "Io",
    "max": 8,
    "refs": [
     "ptr@800C9164"
@@ -1212,7 +1212,7 @@
   {
    "id": "ZMAP@80092524",
    "jp": "アイ",
-   "en": "",
+   "en": "Ai",
    "max": 8,
    "refs": [
     "ptr@800C9158"
@@ -1230,7 +1230,7 @@
   {
    "id": "ZMAP@80092534",
    "jp": "アガノ",
-   "en": "",
+   "en": "Agano",
    "max": 8,
    "refs": [
     "ptr@800C914C"
@@ -1248,7 +1248,7 @@
   {
    "id": "ZMAP@80092544",
    "jp": "テンモク",
-   "en": "",
+   "en": "Tenmoku",
    "max": 12,
    "refs": [
     "ptr@800C9140"
@@ -1266,7 +1266,7 @@
   {
    "id": "ZMAP@80092558",
    "jp": "キヨミズ",
-   "en": "",
+   "en": "Kiyomizu",
    "max": 12,
    "refs": [
     "ptr@800C9134"
@@ -1284,7 +1284,7 @@
   {
    "id": "ZMAP@8009256C",
    "jp": "タダミ",
-   "en": "",
+   "en": "Tadami",
    "max": 8,
    "refs": [
     "ptr@800C9128"
@@ -1302,7 +1302,7 @@
   {
    "id": "ZMAP@8009257C",
    "jp": "コウラン",
-   "en": "",
+   "en": "Kouran",
    "max": 12,
    "refs": [
     "ptr@800C911C"
@@ -1320,7 +1320,7 @@
   {
    "id": "ZMAP@80092590",
    "jp": "フジナ",
-   "en": "",
+   "en": "Fujina",
    "max": 8,
    "refs": [
     "ptr@800C9110"
@@ -1338,7 +1338,7 @@
   {
    "id": "ZMAP@800925A0",
    "jp": "セイカ",
-   "en": "",
+   "en": "Seika",
    "max": 8,
    "refs": [
     "ptr@800C9104"
@@ -1356,7 +1356,7 @@
   {
    "id": "ZMAP@800925B0",
    "jp": "シノ",
-   "en": "",
+   "en": "Shino",
    "max": 8,
    "refs": [
     "ptr@800C90F8"
@@ -1374,7 +1374,7 @@
   {
    "id": "ZMAP@800925C0",
    "jp": "イマリ",
-   "en": "",
+   "en": "Imari",
    "max": 8,
    "refs": [
     "ptr@800C90EC"
@@ -1392,7 +1392,7 @@
   {
    "id": "ZMAP@800925D0",
    "jp": "クタニ",
-   "en": "",
+   "en": "Kutani",
    "max": 8,
    "refs": [
     "ptr@800C90E0"
@@ -1410,7 +1410,7 @@
   {
    "id": "ZMAP@800925E0",
    "jp": "ヤンバル",
-   "en": "",
+   "en": "Yanbaru",
    "max": 12,
    "refs": [
     "ptr@800C93EC"
@@ -1428,7 +1428,7 @@
   {
    "id": "ZMAP@800925F8",
    "jp": "ダザイ",
-   "en": "",
+   "en": "Dazai",
    "max": 8,
    "refs": [
     "ptr@800C93E0"
@@ -1437,7 +1437,7 @@
   {
    "id": "ZMAP@80092600",
    "jp": "陀斉城",
-   "en": "",
+   "en": "Dazai",
    "max": 8,
    "refs": [
     "ptr@800C93DC"
@@ -1446,7 +1446,7 @@
   {
    "id": "ZMAP@80092608",
    "jp": "セブリ",
-   "en": "",
+   "en": "Sefuri",
    "max": 8,
    "refs": [
     "ptr@800C93D4"
@@ -1455,7 +1455,7 @@
   {
    "id": "ZMAP@80092610",
    "jp": "世振城",
-   "en": "",
+   "en": "Sefuri",
    "max": 8,
    "refs": [
     "ptr@800C93D0"
@@ -1464,7 +1464,7 @@
   {
    "id": "ZMAP@80092618",
    "jp": "チクゴ",
-   "en": "",
+   "en": "Chikugo",
    "max": 8,
    "refs": [
     "ptr@800C93C8"
@@ -1473,7 +1473,7 @@
   {
    "id": "ZMAP@80092620",
    "jp": "筑護城",
-   "en": "",
+   "en": "Chikugo",
    "max": 8,
    "refs": [
     "ptr@800C93C4"
@@ -1482,7 +1482,7 @@
   {
    "id": "ZMAP@80092628",
    "jp": "ヒサカシマ",
-   "en": "",
+   "en": "Hisakajima",
    "max": 12,
    "refs": [
     "ptr@800C93BC"
@@ -1500,7 +1500,7 @@
   {
    "id": "ZMAP@80092640",
    "jp": "サセボ",
-   "en": "",
+   "en": "Sasebo",
    "max": 8,
    "refs": [
     "ptr@800C93B0"
@@ -1518,7 +1518,7 @@
   {
    "id": "ZMAP@80092654",
    "jp": "ノモザキ",
-   "en": "",
+   "en": "Nomozaki",
    "max": 12,
    "refs": [
     "ptr@800C93A4"
@@ -1536,7 +1536,7 @@
   {
    "id": "ZMAP@8009266C",
    "jp": "シマバラ",
-   "en": "",
+   "en": "Shimabara",
    "max": 12,
    "refs": [
     "ptr@800C9398"
@@ -1545,7 +1545,7 @@
   {
    "id": "ZMAP@80092678",
    "jp": "縞原城",
-   "en": "",
+   "en": "Shimabara",
    "max": 8,
    "refs": [
     "ptr@800C9394"
@@ -1554,7 +1554,7 @@
   {
    "id": "ZMAP@80092680",
    "jp": "ウエキ",
-   "en": "",
+   "en": "Ueki",
    "max": 8,
    "refs": [
     "ptr@800C938C"
@@ -1563,7 +1563,7 @@
   {
    "id": "ZMAP@80092688",
    "jp": "植生城",
-   "en": "",
+   "en": "Ueki",
    "max": 8,
    "refs": [
     "ptr@800C9388"
@@ -1572,7 +1572,7 @@
   {
    "id": "ZMAP@80092690",
    "jp": "ヒタ",
-   "en": "",
+   "en": "Hita",
    "max": 8,
    "refs": [
     "ptr@800C9380"
@@ -1581,7 +1581,7 @@
   {
    "id": "ZMAP@80092698",
    "jp": "飛田城",
-   "en": "",
+   "en": "Hita",
    "max": 8,
    "refs": [
     "ptr@800C937C"
@@ -1590,7 +1590,7 @@
   {
    "id": "ZMAP@800926A0",
    "jp": "アソ",
-   "en": "",
+   "en": "Aso",
    "max": 8,
    "refs": [
     "ptr@800C9374"
@@ -1599,7 +1599,7 @@
   {
    "id": "ZMAP@800926A8",
    "jp": "阿楚城",
-   "en": "",
+   "en": "Aso",
    "max": 8,
    "refs": [
     "ptr@800C9370"
@@ -1608,7 +1608,7 @@
   {
    "id": "ZMAP@800926B0",
    "jp": "クニサキ",
-   "en": "",
+   "en": "Kunisaki",
    "max": 12,
    "refs": [
     "ptr@800C9368"
@@ -1617,7 +1617,7 @@
   {
    "id": "ZMAP@800926BC",
    "jp": "国咲城",
-   "en": "",
+   "en": "Kunisaki",
    "max": 8,
    "refs": [
     "ptr@800C9364"
@@ -1626,7 +1626,7 @@
   {
    "id": "ZMAP@800926C4",
    "jp": "ユフ",
-   "en": "",
+   "en": "Yufu",
    "max": 8,
    "refs": [
     "ptr@800C935C"
@@ -1635,7 +1635,7 @@
   {
    "id": "ZMAP@800926CC",
    "jp": "油布城",
-   "en": "",
+   "en": "Yufu",
    "max": 8,
    "refs": [
     "ptr@800C9358"
@@ -1644,7 +1644,7 @@
   {
    "id": "ZMAP@800926D4",
    "jp": "サガセキ",
-   "en": "",
+   "en": "Sagaseki",
    "max": 12,
    "refs": [
     "ptr@800C9350"
@@ -1662,7 +1662,7 @@
   {
    "id": "ZMAP@800926EC",
    "jp": "シゲオカ",
-   "en": "",
+   "en": "Shigeoka",
    "max": 12,
    "refs": [
     "ptr@800C9344"
@@ -1671,7 +1671,7 @@
   {
    "id": "ZMAP@800926F8",
    "jp": "重丘城",
-   "en": "",
+   "en": "Shigeoka",
    "max": 8,
    "refs": [
     "ptr@800C9340"
@@ -1680,7 +1680,7 @@
   {
    "id": "ZMAP@80092700",
    "jp": "タカチホ",
-   "en": "",
+   "en": "Takachiho",
    "max": 12,
    "refs": [
     "ptr@800C9338"
@@ -1698,7 +1698,7 @@
   {
    "id": "ZMAP@80092718",
    "jp": "クニミ",
-   "en": "",
+   "en": "Kunimi",
    "max": 8,
    "refs": [
     "ptr@800C932C"
@@ -1707,7 +1707,7 @@
   {
    "id": "ZMAP@80092720",
    "jp": "邦見城",
-   "en": "",
+   "en": "Kunimi",
    "max": 8,
    "refs": [
     "ptr@800C9328"
@@ -1716,7 +1716,7 @@
   {
    "id": "ZMAP@80092728",
    "jp": "ヒナク",
-   "en": "",
+   "en": "Hinagu",
    "max": 8,
    "refs": [
     "ptr@800C9320"
@@ -1734,7 +1734,7 @@
   {
    "id": "ZMAP@8009273C",
    "jp": "アマクサ",
-   "en": "",
+   "en": "Amakusa",
    "max": 12,
    "refs": [
     "ptr@800C9314"
@@ -1743,7 +1743,7 @@
   {
    "id": "ZMAP@80092748",
    "jp": "雨草城",
-   "en": "",
+   "en": "Amakusa",
    "max": 8,
    "refs": [
     "ptr@800C9310"
@@ -1752,7 +1752,7 @@
   {
    "id": "ZMAP@80092750",
    "jp": "ワシオ",
-   "en": "",
+   "en": "Washio",
    "max": 8,
    "refs": [
     "ptr@800C9308"
@@ -1761,7 +1761,7 @@
   {
    "id": "ZMAP@80092758",
    "jp": "和潮城",
-   "en": "",
+   "en": "Washio",
    "max": 8,
    "refs": [
     "ptr@800C9304"
@@ -1770,7 +1770,7 @@
   {
    "id": "ZMAP@80092760",
    "jp": "タカナベ",
-   "en": "",
+   "en": "Takanabe",
    "max": 12,
    "refs": [
     "ptr@800C92FC"
@@ -1779,7 +1779,7 @@
   {
    "id": "ZMAP@8009276C",
    "jp": "鷹鍋城",
-   "en": "",
+   "en": "Takanabe",
    "max": 8,
    "refs": [
     "ptr@800C92F8"
@@ -1788,7 +1788,7 @@
   {
    "id": "ZMAP@80092774",
    "jp": "イチキ",
-   "en": "",
+   "en": "Iki",
    "max": 8,
    "refs": [
     "ptr@800C92F0"
@@ -1797,7 +1797,7 @@
   {
    "id": "ZMAP@8009277C",
    "jp": "壱来城",
-   "en": "",
+   "en": "Iki",
    "max": 8,
    "refs": [
     "ptr@800C92EC"
@@ -1806,7 +1806,7 @@
   {
    "id": "ZMAP@80092784",
    "jp": "メラ",
-   "en": "",
+   "en": "Mera",
    "max": 8,
    "refs": [
     "ptr@800C92E4"
@@ -1815,7 +1815,7 @@
   {
    "id": "ZMAP@8009278C",
    "jp": "米羅城",
-   "en": "",
+   "en": "Mera",
    "max": 8,
    "refs": [
     "ptr@800C92E0"
@@ -1824,7 +1824,7 @@
   {
    "id": "ZMAP@80092794",
    "jp": "シビ",
-   "en": "",
+   "en": "Shio",
    "max": 8,
    "refs": [
     "ptr@800C92D8"
@@ -1833,7 +1833,7 @@
   {
    "id": "ZMAP@8009279C",
    "jp": "四尾城",
-   "en": "",
+   "en": "Shio",
    "max": 8,
    "refs": [
     "ptr@800C92D4"
@@ -1842,7 +1842,7 @@
   {
    "id": "ZMAP@800927A4",
    "jp": "エビノ",
-   "en": "",
+   "en": "Ebino",
    "max": 8,
    "refs": [
     "ptr@800C92CC"
@@ -1860,7 +1860,7 @@
   {
    "id": "ZMAP@800927B8",
    "jp": "ワニヅカ",
-   "en": "",
+   "en": "Wanizuka",
    "max": 12,
    "refs": [
     "ptr@800C92C0"
@@ -1878,7 +1878,7 @@
   {
    "id": "ZMAP@800927D0",
    "jp": "クシマ",
-   "en": "",
+   "en": "Kushima",
    "max": 8,
    "refs": [
     "ptr@800C92B4"
@@ -1896,7 +1896,7 @@
   {
    "id": "ZMAP@800927E4",
    "jp": "カノヤ",
-   "en": "",
+   "en": "Kanoya",
    "max": 8,
    "refs": [
     "ptr@800C92A8"
@@ -1905,7 +1905,7 @@
   {
    "id": "ZMAP@800927EC",
    "jp": "鹿谷城",
-   "en": "",
+   "en": "Kanoya",
    "max": 8,
    "refs": [
     "ptr@800C92A4"
@@ -1914,7 +1914,7 @@
   {
    "id": "ZMAP@800927F4",
    "jp": "コクブ",
-   "en": "",
+   "en": "Kokubu",
    "max": 8,
    "refs": [
     "ptr@800C929C"
@@ -1923,7 +1923,7 @@
   {
    "id": "ZMAP@800927FC",
    "jp": "国府城",
-   "en": "",
+   "en": "Kokubu",
    "max": 8,
    "refs": [
     "ptr@800C9298",
@@ -1933,7 +1933,7 @@
   {
    "id": "ZMAP@80092808",
    "jp": "廃城",
-   "en": "",
+   "en": "Ruins",
    "max": 8,
    "refs": [
     "ptr@800C9454"
@@ -1942,7 +1942,7 @@
   {
    "id": "ZMAP@80092810",
    "jp": "河原",
-   "en": "",
+   "en": "Riverbank",
    "max": 8,
    "refs": [
     "ptr@800C9448"
@@ -1951,7 +1951,7 @@
   {
    "id": "ZMAP@80092818",
    "jp": "山人の里",
-   "en": "",
+   "en": "Hill Town",
    "max": 12,
    "refs": [
     "ptr@800C943C"
@@ -1960,7 +1960,7 @@
   {
    "id": "ZMAP@80092824",
    "jp": "神社",
-   "en": "",
+   "en": "Shrine",
    "max": 8,
    "refs": [
     "ptr@800C9424"
@@ -1969,7 +1969,7 @@
   {
    "id": "ZMAP@8009282C",
    "jp": "草原",
-   "en": "",
+   "en": "Plains",
    "max": 8,
    "refs": [
     "ptr@800C9418"
@@ -1978,7 +1978,7 @@
   {
    "id": "ZMAP@80092834",
    "jp": "隠れ里",
-   "en": "",
+   "en": "Hideaway",
    "max": 8,
    "refs": [
     "ptr@800C940C"
@@ -2404,7 +2404,7 @@
   {
    "id": "ZMAP@80092AB8",
    "jp": "耶牟原城を攻めてよろしいですか？ {12}はい {13}いいえ",
-   "en": "",
+   "en": "Attack Yanbaru Castle? {12}Yes {13}No",
    "max": 48,
    "refs": [
     "ptr@800C9574"
@@ -2413,7 +2413,7 @@
   {
    "id": "ZMAP@80092AE8",
    "jp": "終了してよろしいですか？ {12}はい {13}いいえ",
-   "en": "",
+   "en": "Really quit? {12}Yes {13}No",
    "max": 40,
    "refs": [
     "ptr@800C9570"
@@ -2422,7 +2422,7 @@
   {
    "id": "ZMAP@80092B10",
    "jp": "その城は偵察済みです",
-   "en": "",
+   "en": "That castle has already been scouted",
    "max": 24,
    "refs": [
     "ptr@800C956C"
@@ -2431,7 +2431,7 @@
   {
    "id": "ZMAP@80092B28",
    "jp": "偵察先を指定してください",
-   "en": "",
+   "en": "Select a target to scout",
    "max": 28,
    "refs": [
     "ptr@800C9568"
@@ -2440,7 +2440,7 @@
   {
    "id": "ZMAP@80092B44",
    "jp": "新しい兵士の組み合わせを選択してください",
-   "en": "",
+   "en": "Select a new soldier lineup",
    "max": 44,
    "refs": [
     "ptr@800C9564"
@@ -2449,7 +2449,7 @@
   {
    "id": "ZMAP@80092B70",
    "jp": "どの軍団を占いますか？",
-   "en": "",
+   "en": "Which army's fortune will you read?",
    "max": 24,
    "refs": [
     "ptr@800C9560"
@@ -2458,7 +2458,7 @@
   {
    "id": "ZMAP@80092B88",
    "jp": "どの軍団が鍛冶屋に行きますか？",
-   "en": "",
+   "en": "Which army will visit the smith?",
    "max": 32,
    "refs": [
     "ptr@800C955C"
@@ -2467,7 +2467,7 @@
   {
    "id": "ZMAP@80092BA8",
    "jp": "誰の武具を鍛えますか？",
-   "en": "",
+   "en": "Whose gear will you have forged?",
    "max": 24,
    "refs": [
     "ptr@800C9558"
@@ -2476,7 +2476,7 @@
   {
    "id": "ZMAP@80092BC0",
    "jp": "どの部隊が練兵しますか？",
-   "en": "",
+   "en": "Which unit will train?",
    "max": 28,
    "refs": [
     "ptr@800C9554"
@@ -2485,7 +2485,7 @@
   {
    "id": "ZMAP@80092BDC",
    "jp": "練兵する軍団を選択してください",
-   "en": "",
+   "en": "Select an army to train",
    "max": 32,
    "refs": [
     "ptr@800C9550"
@@ -2494,7 +2494,7 @@
   {
    "id": "ZMAP@80092BFC",
    "jp": "どの軍団が探索しますか？",
-   "en": "",
+   "en": "Which army will search?",
    "max": 28,
    "refs": [
     "ptr@800C954C"
@@ -2503,7 +2503,7 @@
   {
    "id": "ZMAP@80092C18",
    "jp": "誰を誘いますか？",
-   "en": "",
+   "en": "Who will you invite?",
    "max": 20,
    "refs": [
     "ptr@800C9548"
@@ -2512,7 +2512,7 @@
   {
    "id": "ZMAP@80092C2C",
    "jp": "{12}勝ち　{13}負け",
-   "en": "",
+   "en": "{12}Win {13}Lose",
    "max": 16,
    "refs": [
     "ptr@800C9544"
@@ -2521,7 +2521,7 @@
   {
    "id": "ZMAP@80092C3C",
    "jp": "よろしいですか？ {12}はい {13}いいえ",
-   "en": "",
+   "en": "Are you sure? {12}Yes {13}No",
    "max": 32,
    "refs": [
     "ptr@800C9540"
@@ -2530,7 +2530,7 @@
   {
    "id": "ZMAP@80092C5C",
    "jp": "どの軍団が攻撃しますか？{12}:選択/解除 START:決定 ",
-   "en": "",
+   "en": "Which armies will attack? {12}:Toggle START:Done",
    "max": 48,
    "refs": [
     "ptr@800C953C"
@@ -2539,7 +2539,7 @@
   {
    "id": "ZMAP@80092C8C",
    "jp": "攻撃先を指定してください",
-   "en": "",
+   "en": "Select a target to attack",
    "max": 28,
    "refs": [
     "ptr@800C9538"
@@ -2548,7 +2548,7 @@
   {
    "id": "ZMAP@80092CA8",
    "jp": "どの軍団を移動しますか？",
-   "en": "",
+   "en": "Which army will move?",
    "max": 28,
    "refs": [
     "ptr@800C9534"
@@ -2557,7 +2557,7 @@
   {
    "id": "ZMAP@80092CC4",
    "jp": "移動先を指定してください",
-   "en": "",
+   "en": "Select a destination",
    "max": 28,
    "refs": [
     "ptr@800C9530"
@@ -2566,7 +2566,7 @@
   {
    "id": "ZMAP@80092CE0",
    "jp": "防御力を下げる",
-   "en": "",
+   "en": "Lowers defense",
    "max": 16,
    "refs": [
     "ptr@800C95D4"
@@ -2575,7 +2575,7 @@
   {
    "id": "ZMAP@80092CF0",
    "jp": "防御力を上げる",
-   "en": "",
+   "en": "Raises defense",
    "max": 16,
    "refs": [
     "ptr@800C95D0"
@@ -2584,7 +2584,7 @@
   {
    "id": "ZMAP@80092D00",
    "jp": "攻撃力を下げる",
-   "en": "",
+   "en": "Lowers attack",
    "max": 16,
    "refs": [
     "ptr@800C95CC"
@@ -2593,7 +2593,7 @@
   {
    "id": "ZMAP@80092D10",
    "jp": "攻撃力を上げる",
-   "en": "",
+   "en": "Raises attack",
    "max": 16,
    "refs": [
     "ptr@800C95C8"
@@ -2602,7 +2602,7 @@
   {
    "id": "ZMAP@80092D20",
    "jp": "特殊攻撃のダメージを減らす",
-   "en": "",
+   "en": "Cuts special attack damage",
    "max": 28,
    "refs": [
     "ptr@800C95C4"
@@ -2611,7 +2611,7 @@
   {
    "id": "ZMAP@80092D3C",
    "jp": "気合の回復を遅くさせる",
-   "en": "",
+   "en": "Slows Spirit recovery",
    "max": 24,
    "refs": [
     "ptr@800C95C0"
@@ -2620,7 +2620,7 @@
   {
    "id": "ZMAP@80092D54",
    "jp": "気合の回復が早くなる",
-   "en": "",
+   "en": "Speeds Spirit recovery",
    "max": 24,
    "refs": [
     "ptr@800C95BC"
@@ -2629,7 +2629,7 @@
   {
    "id": "ZMAP@80092D6C",
    "jp": "ウェイトの減りを遅くさせる",
-   "en": "",
+   "en": "Slows the Wait gauge drain",
    "max": 28,
    "refs": [
     "ptr@800C95B8"
@@ -2638,7 +2638,7 @@
   {
    "id": "ZMAP@80092D88",
    "jp": "ウェイトの減りが早くなる",
-   "en": "",
+   "en": "Wait gauge drains faster",
    "max": 28,
    "refs": [
     "ptr@800C95B4"
@@ -2647,7 +2647,7 @@
   {
    "id": "ZMAP@80092DA4",
    "jp": "両部隊を離れた場所に飛ばす",
-   "en": "",
+   "en": "Sends both units far apart",
    "max": 28,
    "refs": [
     "ptr@800C95B0"
@@ -2656,7 +2656,7 @@
   {
    "id": "ZMAP@80092DC0",
    "jp": "ボツ",
-   "en": "",
+   "en": "Unused",
    "max": 8,
    "refs": [
     "ptr@800C95AC"
@@ -2665,7 +2665,7 @@
   {
    "id": "ZMAP@80092DC8",
    "jp": "両部隊の目的地を変更する",
-   "en": "",
+   "en": "Changes both units' goals",
    "max": 28,
    "refs": [
     "ptr@800C95A8"
@@ -2674,7 +2674,7 @@
   {
    "id": "ZMAP@80092DE4",
    "jp": "使用した部隊の隊長を複製する",
-   "en": "",
+   "en": "Clones the user's captain",
    "max": 32,
    "refs": [
     "ptr@800C95A4"
@@ -2683,7 +2683,7 @@
   {
    "id": "ZMAP@80092E04",
    "jp": "指定範囲を進入可能にする",
-   "en": "",
+   "en": "Makes the area passable",
    "max": 28,
    "refs": [
     "ptr@800C95A0"
@@ -2692,7 +2692,7 @@
   {
    "id": "ZMAP@80092E20",
    "jp": "両部隊を混乱させる",
-   "en": "",
+   "en": "Confuses both units",
    "max": 20,
    "refs": [
     "ptr@800C959C"
@@ -2701,7 +2701,7 @@
   {
    "id": "ZMAP@80092E34",
    "jp": "味方部隊の体力を回復する",
-   "en": "",
+   "en": "Heals allied units",
    "max": 28,
    "refs": [
     "ptr@800C9598"
@@ -2710,7 +2710,7 @@
   {
    "id": "ZMAP@80092E50",
    "jp": "両部隊に方術が効かなくなる",
-   "en": "",
+   "en": "Sorcery fails on both units",
    "max": 28,
    "refs": [
     "ptr@800C9594"
@@ -2719,7 +2719,7 @@
   {
    "id": "ZMAP@80092E6C",
    "jp": "両部隊の混乱を収める",
-   "en": "",
+   "en": "Ends both units' confusion",
    "max": 24,
    "refs": [
     "ptr@800C9590"
@@ -2728,7 +2728,7 @@
   {
    "id": "ZMAP@80092E84",
    "jp": "指定範囲内の部隊を誘導する",
-   "en": "",
+   "en": "Lures units in the area",
    "max": 28,
    "refs": [
     "ptr@800C958C"
@@ -2737,7 +2737,7 @@
   {
    "id": "ZMAP@80092EA0",
    "jp": "味方部隊の攻撃力が上がる",
-   "en": "",
+   "en": "Raises allied units' attack",
    "max": 28,
    "refs": [
     "ptr@800C9588"
@@ -2746,7 +2746,7 @@
   {
    "id": "ZMAP@80092EBC",
    "jp": "指定範囲を移動しやすくする",
-   "en": "",
+   "en": "Makes area easier to cross",
    "max": 28,
    "refs": [
     "ptr@800C9584"
@@ -2755,7 +2755,7 @@
   {
    "id": "ZMAP@80092ED8",
    "jp": "指定範囲を移動しにくくする",
-   "en": "",
+   "en": "Makes area harder to cross",
    "max": 28,
    "refs": [
     "ptr@800C9580"
@@ -2764,7 +2764,7 @@
   {
    "id": "ZMAP@80092EF4",
    "jp": "敵部隊の移動が遅くなる",
-   "en": "",
+   "en": "Enemy units move slower",
    "max": 24,
    "refs": [
     "ptr@800C957C"
@@ -2773,7 +2773,7 @@
   {
    "id": "ZMAP@80092F0C",
    "jp": "味方部隊の移動が速くなる",
-   "en": "",
+   "en": "Allied units move faster",
    "max": 25,
    "refs": [
     "ptr@800C9578"
@@ -2782,7 +2782,7 @@
   {
    "id": "ZMAP@80092F74",
    "jp": "Ｓ",
-   "en": "",
+   "en": "S",
    "max": 4,
    "refs": [
     "ptr@800C9638"
@@ -2791,7 +2791,7 @@
   {
    "id": "ZMAP@80092F78",
    "jp": "Ａ",
-   "en": "",
+   "en": "A",
    "max": 4,
    "refs": [
     "ptr@800C9634"
@@ -2800,7 +2800,7 @@
   {
    "id": "ZMAP@80092F7C",
    "jp": "Ｂ",
-   "en": "",
+   "en": "B",
    "max": 4,
    "refs": [
     "ptr@800C9630"
@@ -2809,7 +2809,7 @@
   {
    "id": "ZMAP@80092F80",
    "jp": "Ｃ",
-   "en": "",
+   "en": "C",
    "max": 4,
    "refs": [
     "ptr@800C962C"
@@ -2818,7 +2818,7 @@
   {
    "id": "ZMAP@80092F84",
    "jp": "Ｄ",
-   "en": "",
+   "en": "D",
    "max": 4,
    "refs": [
     "ptr@800C9628"
@@ -2827,7 +2827,7 @@
   {
    "id": "ZMAP@80092F88",
    "jp": "Ｅ",
-   "en": "",
+   "en": "E",
    "max": 4,
    "refs": [
     "ptr@800C9624"
@@ -2836,7 +2836,7 @@
   {
    "id": "ZMAP@80092F8C",
    "jp": "Ｆ",
-   "en": "",
+   "en": "F",
    "max": 4,
    "refs": [
     "ptr@800C9620"
@@ -2845,7 +2845,7 @@
   {
    "id": "ZMAP@80092F90",
    "jp": "火倶楽の太刀",
-   "en": "",
+   "en": "Kagura Tachi",
    "max": 16,
    "refs": [
     "ptr@800C96C0"
@@ -2854,7 +2854,7 @@
   {
    "id": "ZMAP@80092FA0",
    "jp": "内務刀",
-   "en": "",
+   "en": "Steward Sword",
    "max": 8,
    "refs": [
     "ptr@800C96BC"
@@ -2863,7 +2863,7 @@
   {
    "id": "ZMAP@80092FA8",
    "jp": "ヌンチャク",
-   "en": "",
+   "en": "Nunchaku",
    "max": 12,
    "refs": [
     "ptr@800C96B8"
@@ -2872,7 +2872,7 @@
   {
    "id": "ZMAP@80092FB4",
    "jp": "頭魔兎月霊槍",
-   "en": "",
+   "en": "Moonsoul Pike",
    "max": 16,
    "refs": [
     "ptr@800C96B4"
@@ -2881,7 +2881,7 @@
   {
    "id": "ZMAP@80092FC4",
    "jp": "魔兎鎌瞑栖",
-   "en": "",
+   "en": "Rabbit Scythe",
    "max": 12,
    "refs": [
     "ptr@800C96B0"
@@ -2890,7 +2890,7 @@
   {
    "id": "ZMAP@80092FD0",
    "jp": "魔兎烈環斬",
-   "en": "",
+   "en": "Ring Slasher",
    "max": 12,
    "refs": [
     "ptr@800C96AC"
@@ -2899,7 +2899,7 @@
   {
    "id": "ZMAP@80092FDC",
    "jp": "危ない実験具",
-   "en": "",
+   "en": "Risky Gadget",
    "max": 16,
    "refs": [
     "ptr@800C96A8"
@@ -2908,7 +2908,7 @@
   {
    "id": "ZMAP@80092FEC",
    "jp": "那須乃",
-   "en": "",
+   "en": "Nasuno",
    "max": 8,
    "refs": [
     "ptr@800C96A4"
@@ -2917,7 +2917,7 @@
   {
    "id": "ZMAP@80092FF4",
    "jp": "南夷激越斧",
-   "en": "",
+   "en": "Barbarian Axe",
    "max": 12,
    "refs": [
     "ptr@800C96A0"
@@ -2926,7 +2926,7 @@
   {
    "id": "ZMAP@80093000",
    "jp": "覇璃扇",
-   "en": "",
+   "en": "Slapstick Fan",
    "max": 8,
    "refs": [
     "ptr@800C969C"
@@ -2935,7 +2935,7 @@
   {
    "id": "ZMAP@80093008",
    "jp": "美杖夫",
-   "en": "",
+   "en": "Beauty Staff",
    "max": 8,
    "refs": [
     "ptr@800C9698"
@@ -2944,7 +2944,7 @@
   {
    "id": "ZMAP@80093010",
    "jp": "仙族の指輪",
-   "en": "",
+   "en": "Immortal Ring",
    "max": 12,
    "refs": [
     "ptr@800C9694"
@@ -2953,7 +2953,7 @@
   {
    "id": "ZMAP@8009301C",
    "jp": "典繕",
-   "en": "",
+   "en": "Tenzen",
    "max": 8,
    "refs": [
     "ptr@800C9690"
@@ -2962,7 +2962,7 @@
   {
    "id": "ZMAP@80093024",
    "jp": "自然の理",
-   "en": "",
+   "en": "Nature's Law",
    "max": 12,
    "refs": [
     "ptr@800C968C"
@@ -2971,7 +2971,7 @@
   {
    "id": "ZMAP@80093030",
    "jp": "連冠鎖刃",
-   "en": "",
+   "en": "Chain Blades",
    "max": 12,
    "refs": [
     "ptr@800C9688"
@@ -2980,7 +2980,7 @@
   {
    "id": "ZMAP@8009303C",
    "jp": "天空滅魔剣",
-   "en": "",
+   "en": "Sky Demonbane",
    "max": 12,
    "refs": [
     "ptr@800C9684",
@@ -2990,7 +2990,7 @@
   {
    "id": "ZMAP@80093048",
    "jp": "天空降魔刀",
-   "en": "",
+   "en": "Sky Subduer",
    "max": 12,
    "refs": [
     "ptr@800C9680",
@@ -3000,7 +3000,7 @@
   {
    "id": "ZMAP@80093054",
    "jp": "竜仙鞭",
-   "en": "",
+   "en": "Dragon Whip",
    "max": 8,
    "refs": [
     "ptr@800C967C"
@@ -3009,7 +3009,7 @@
   {
    "id": "ZMAP@8009305C",
    "jp": "ミー君",
-   "en": "",
+   "en": "Mii-kun",
    "max": 8,
    "refs": [
     "ptr@800C9678"
@@ -3018,7 +3018,7 @@
   {
    "id": "ZMAP@80093064",
    "jp": "激峨豪仁槍",
-   "en": "",
+   "en": "Titan Spear",
    "max": 12,
    "refs": [
     "ptr@800C9674"
@@ -3027,7 +3027,7 @@
   {
    "id": "ZMAP@80093070",
    "jp": "盗棍烈佃",
-   "en": "",
+   "en": "Thief's Staff",
    "max": 12,
    "refs": [
     "ptr@800C9670"
@@ -3036,7 +3036,7 @@
   {
    "id": "ZMAP@8009307C",
    "jp": "銀次郎",
-   "en": "",
+   "en": "Ginjiro",
    "max": 8,
    "refs": [
     "ptr@800C966C"
@@ -3045,7 +3045,7 @@
   {
    "id": "ZMAP@80093084",
    "jp": "巨豪槌",
-   "en": "",
+   "en": "Giant Hammer",
    "max": 8,
    "refs": [
     "ptr@800C9668"
@@ -3054,7 +3054,7 @@
   {
    "id": "ZMAP@8009308C",
    "jp": "破邪の筮竹",
-   "en": "",
+   "en": "Warding Rods",
    "max": 12,
    "refs": [
     "ptr@800C9664"
@@ -3063,7 +3063,7 @@
   {
    "id": "ZMAP@80093098",
    "jp": "男狩り",
-   "en": "",
+   "en": "Man Hunter",
    "max": 8,
    "refs": [
     "ptr@800C9660"
@@ -3072,7 +3072,7 @@
   {
    "id": "ZMAP@800930A0",
    "jp": "孔雀舞",
-   "en": "",
+   "en": "Peacock Dance",
    "max": 8,
    "refs": [
     "ptr@800C965C"
@@ -3081,7 +3081,7 @@
   {
    "id": "ZMAP@800930A8",
    "jp": "ニンジャ刀",
-   "en": "",
+   "en": "Ninja Sword",
    "max": 12,
    "refs": [
     "ptr@800C9658"
@@ -3090,7 +3090,7 @@
   {
    "id": "ZMAP@800930B4",
    "jp": "制銭砲",
-   "en": "",
+   "en": "Coin Cannon",
    "max": 8,
    "refs": [
     "ptr@800C9654"
@@ -3099,7 +3099,7 @@
   {
    "id": "ZMAP@800930BC",
    "jp": "流星の籠手",
-   "en": "",
+   "en": "Meteor Gloves",
    "max": 12,
    "refs": [
     "ptr@800C9650"
@@ -3108,7 +3108,7 @@
   {
    "id": "ZMAP@800930C8",
    "jp": "招魔の杯",
-   "en": "",
+   "en": "Demon Chalice",
    "max": 12,
    "refs": [
     "ptr@800C964C"
@@ -3117,7 +3117,7 @@
   {
    "id": "ZMAP@800930D4",
    "jp": "聖清の玉串",
-   "en": "",
+   "en": "Sacred Branch",
    "max": 12,
    "refs": [
     "ptr@800C9648"
@@ -3126,7 +3126,7 @@
   {
    "id": "ZMAP@800930E0",
    "jp": "舞踏の剣",
-   "en": "",
+   "en": "Dancing Sword",
    "max": 12,
    "refs": [
     "ptr@800C9644"
@@ -3135,7 +3135,7 @@
   {
    "id": "ZMAP@800930EC",
    "jp": "虞美刃",
-   "en": "",
+   "en": "Poppy Blade",
    "max": 8,
    "refs": [
     "ptr@800C9640"
@@ -3144,7 +3144,7 @@
   {
    "id": "ZMAP@800930F4",
    "jp": "刀",
-   "en": "",
+   "en": "Sword",
    "max": 4,
    "refs": [
     "ptr@800C963C"
@@ -3153,7 +3153,7 @@
   {
    "id": "ZMAP@800930F8",
    "jp": "伊雅の鎧",
-   "en": "",
+   "en": "Iga's Armor",
    "max": 12,
    "refs": [
     "ptr@800C9750"
@@ -3162,7 +3162,7 @@
   {
    "id": "ZMAP@80093104",
    "jp": "嵩虎の鎧",
-   "en": "",
+   "en": "Suko's Armor",
    "max": 12,
    "refs": [
     "ptr@800C974C"
@@ -3171,7 +3171,7 @@
   {
    "id": "ZMAP@80093110",
    "jp": "砥部の服",
-   "en": "",
+   "en": "Tobe's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9748"
@@ -3180,7 +3180,7 @@
   {
    "id": "ZMAP@8009311C",
    "jp": "兎華乃の服",
-   "en": "",
+   "en": "Tokano's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9744"
@@ -3189,7 +3189,7 @@
   {
    "id": "ZMAP@80093128",
    "jp": "兎奈美の服",
-   "en": "",
+   "en": "Tonami's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9740"
@@ -3198,7 +3198,7 @@
   {
    "id": "ZMAP@80093134",
    "jp": "兎音の服",
-   "en": "",
+   "en": "Tone's Garb",
    "max": 12,
    "refs": [
     "ptr@800C973C"
@@ -3207,7 +3207,7 @@
   {
    "id": "ZMAP@80093140",
    "jp": "忌瀬の服",
-   "en": "",
+   "en": "Imase's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9738"
@@ -3216,7 +3216,7 @@
   {
    "id": "ZMAP@8009314C",
    "jp": "虎桃の服",
-   "en": "",
+   "en": "Koto's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9734"
@@ -3225,7 +3225,7 @@
   {
    "id": "ZMAP@80093158",
    "jp": "重然の服",
-   "en": "",
+   "en": "Shigenari Kit",
    "max": 12,
    "refs": [
     "ptr@800C9730"
@@ -3234,7 +3234,7 @@
   {
    "id": "ZMAP@80093164",
    "jp": "紅玉のドレス",
-   "en": "",
+   "en": "Kogyoku Dress",
    "max": 16,
    "refs": [
     "ptr@800C972C"
@@ -3243,7 +3243,7 @@
   {
    "id": "ZMAP@80093174",
    "jp": "寝太郎の服",
-   "en": "",
+   "en": "Netaro's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9728"
@@ -3252,7 +3252,7 @@
   {
    "id": "ZMAP@80093180",
    "jp": "閑谷の服",
-   "en": "",
+   "en": "Shizutani Kit",
    "max": 12,
    "refs": [
     "ptr@800C9724"
@@ -3261,7 +3261,7 @@
   {
    "id": "ZMAP@8009318C",
    "jp": "典繕装甲",
-   "en": "",
+   "en": "Tenzen Armor",
    "max": 12,
    "refs": [
     "ptr@800C9720"
@@ -3270,7 +3270,7 @@
   {
    "id": "ZMAP@80093198",
    "jp": "土岐の服",
-   "en": "",
+   "en": "Toki's Garb",
    "max": 12,
    "refs": [
     "ptr@800C971C"
@@ -3279,7 +3279,7 @@
   {
    "id": "ZMAP@800931A4",
    "jp": "遠州の鎧",
-   "en": "",
+   "en": "Enshu's Armor",
    "max": 12,
    "refs": [
     "ptr@800C9718"
@@ -3288,7 +3288,7 @@
   {
    "id": "ZMAP@800931B0",
    "jp": "永楽の服",
-   "en": "",
+   "en": "Eiraku's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9714",
@@ -3298,7 +3298,7 @@
   {
    "id": "ZMAP@800931BC",
    "jp": "永閃の服",
-   "en": "",
+   "en": "Eisen's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9710",
@@ -3308,7 +3308,7 @@
   {
    "id": "ZMAP@800931C8",
    "jp": "魅土の服",
-   "en": "",
+   "en": "Mido's Garb",
    "max": 12,
    "refs": [
     "ptr@800C970C"
@@ -3317,7 +3317,7 @@
   {
    "id": "ZMAP@800931D4",
    "jp": "愛宕の服",
-   "en": "",
+   "en": "Atago's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9708"
@@ -3326,7 +3326,7 @@
   {
    "id": "ZMAP@800931E0",
    "jp": "音羽の鎧",
-   "en": "",
+   "en": "Otoha's Armor",
    "max": 12,
    "refs": [
     "ptr@800C9704"
@@ -3335,7 +3335,7 @@
   {
    "id": "ZMAP@800931EC",
    "jp": "織部の鎧",
-   "en": "",
+   "en": "Oribe's Armor",
    "max": 12,
    "refs": [
     "ptr@800C9700"
@@ -3344,7 +3344,7 @@
   {
    "id": "ZMAP@800931F8",
    "jp": "銀次郎装甲",
-   "en": "",
+   "en": "Ginjiro Armor",
    "max": 12,
    "refs": [
     "ptr@800C96FC"
@@ -3353,7 +3353,7 @@
   {
    "id": "ZMAP@80093204",
    "jp": "夷緒の服",
-   "en": "",
+   "en": "Io's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96F8"
@@ -3362,7 +3362,7 @@
   {
    "id": "ZMAP@80093210",
    "jp": "亜衣の服",
-   "en": "",
+   "en": "Ai's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96F4"
@@ -3371,7 +3371,7 @@
   {
    "id": "ZMAP@8009321C",
    "jp": "上乃の服",
-   "en": "",
+   "en": "Agano's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96F0"
@@ -3380,7 +3380,7 @@
   {
    "id": "ZMAP@80093228",
    "jp": "天目の鎧",
-   "en": "",
+   "en": "Tenmoku Armor",
    "max": 12,
    "refs": [
     "ptr@800C96EC"
@@ -3389,7 +3389,7 @@
   {
    "id": "ZMAP@80093234",
    "jp": "ニンジャ装束",
-   "en": "",
+   "en": "Ninja Garb",
    "max": 16,
    "refs": [
     "ptr@800C96E8"
@@ -3398,7 +3398,7 @@
   {
    "id": "ZMAP@80093244",
    "jp": "只深の服",
-   "en": "",
+   "en": "Tadami's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96E4"
@@ -3407,7 +3407,7 @@
   {
    "id": "ZMAP@80093250",
    "jp": "香蘭の拳法着",
-   "en": "",
+   "en": "Kouran's Gi",
    "max": 16,
    "refs": [
     "ptr@800C96E0"
@@ -3416,7 +3416,7 @@
   {
    "id": "ZMAP@80093260",
    "jp": "藤那の服",
-   "en": "",
+   "en": "Fujina's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96DC"
@@ -3425,7 +3425,7 @@
   {
    "id": "ZMAP@8009326C",
    "jp": "星華の服",
-   "en": "",
+   "en": "Seika's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96D8"
@@ -3434,7 +3434,7 @@
   {
    "id": "ZMAP@80093278",
    "jp": "志野の衣装",
-   "en": "",
+   "en": "Shino's Robes",
    "max": 12,
    "refs": [
     "ptr@800C96D4"
@@ -3443,7 +3443,7 @@
   {
    "id": "ZMAP@80093284",
    "jp": "伊万里の服",
-   "en": "",
+   "en": "Imari's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96D0"
@@ -3452,7 +3452,7 @@
   {
    "id": "ZMAP@80093290",
    "jp": "九峪の服",
-   "en": "",
+   "en": "Kutani's Garb",
    "max": 12,
    "refs": [
     "ptr@800C96CC"
@@ -3850,7 +3850,7 @@
   {
    "id": "ZMAP@80093498",
    "jp": "部隊を遠くに動かす",
-   "en": "",
+   "en": "Moves a unit far away",
    "max": 20,
    "refs": [
     "ptr@800C99C4"
@@ -3859,7 +3859,7 @@
   {
    "id": "ZMAP@800934AC",
    "jp": "天の磐舟",
-   "en": "",
+   "en": "Heaven's Ark",
    "max": 12,
    "refs": [
     "ptr@800C99C0"
@@ -3868,7 +3868,7 @@
   {
    "id": "ZMAP@800934B8",
    "jp": "誘偽甲",
-   "en": "",
+   "en": "Decoy Lure A",
    "max": 8,
    "refs": [
     "ptr@800C99B4"
@@ -3877,7 +3877,7 @@
   {
    "id": "ZMAP@800934C0",
    "jp": "おとりで敵を引き寄せる",
-   "en": "",
+   "en": "Decoy draws enemies",
    "max": 24,
    "refs": [
     "ptr@800C99AC",
@@ -3887,7 +3887,7 @@
   {
    "id": "ZMAP@800934D8",
    "jp": "誘偽乙",
-   "en": "",
+   "en": "Decoy Lure B",
    "max": 8,
    "refs": [
     "ptr@800C99A8"
@@ -3896,7 +3896,7 @@
   {
    "id": "ZMAP@800934E0",
    "jp": "華幻分身甲",
-   "en": "",
+   "en": "Twin Image A",
    "max": 12,
    "refs": [
     "ptr@800C999C"
@@ -3905,7 +3905,7 @@
   {
    "id": "ZMAP@800934EC",
    "jp": "術者の分身をつくる",
-   "en": "",
+   "en": "Clones the caster",
    "max": 20,
    "refs": [
     "ptr@800C9994",
@@ -3915,7 +3915,7 @@
   {
    "id": "ZMAP@80093500",
    "jp": "華幻分身乙",
-   "en": "",
+   "en": "Twin Image B",
    "max": 12,
    "refs": [
     "ptr@800C9990"
@@ -3924,7 +3924,7 @@
   {
    "id": "ZMAP@8009350C",
    "jp": "挑伝道甲",
-   "en": "",
+   "en": "Provoke A",
    "max": 12,
    "refs": [
     "ptr@800C9984"
@@ -3933,7 +3933,7 @@
   {
    "id": "ZMAP@80093518",
    "jp": "河や裂け目に道をつくる",
-   "en": "",
+   "en": "Bridges rivers, rifts",
    "max": 24,
    "refs": [
     "ptr@800C997C",
@@ -3943,7 +3943,7 @@
   {
    "id": "ZMAP@80093530",
    "jp": "挑伝道乙",
-   "en": "",
+   "en": "Provoke B",
    "max": 12,
    "refs": [
     "ptr@800C9978"
@@ -3952,7 +3952,7 @@
   {
    "id": "ZMAP@8009353C",
    "jp": "錯乱防甲",
-   "en": "",
+   "en": "Panic Ward A",
    "max": 12,
    "refs": [
     "ptr@800C996C"
@@ -3961,7 +3961,7 @@
   {
    "id": "ZMAP@80093548",
    "jp": "錯乱防乙",
-   "en": "",
+   "en": "Panic Ward B",
    "max": 12,
    "refs": [
     "ptr@800C9960"
@@ -3970,7 +3970,7 @@
   {
    "id": "ZMAP@80093554",
    "jp": "両部隊を混乱させる",
-   "en": "",
+   "en": "Confuses both units",
    "max": 20,
    "refs": [
     "ptr@800C9958",
@@ -3981,7 +3981,7 @@
   {
    "id": "ZMAP@80093568",
    "jp": "錯乱防丙",
-   "en": "",
+   "en": "Panic Ward C",
    "max": 12,
    "refs": [
     "ptr@800C9954"
@@ -3990,7 +3990,7 @@
   {
    "id": "ZMAP@80093574",
    "jp": "体育回甲",
-   "en": "",
+   "en": "Vigor Mend A",
    "max": 12,
    "refs": [
     "ptr@800C9948"
@@ -3999,7 +3999,7 @@
   {
    "id": "ZMAP@80093580",
    "jp": "体育回乙",
-   "en": "",
+   "en": "Vigor Mend B",
    "max": 12,
    "refs": [
     "ptr@800C993C"
@@ -4008,7 +4008,7 @@
   {
    "id": "ZMAP@8009358C",
    "jp": "味方の体力を回復させる",
-   "en": "",
+   "en": "Heals allies' Stamina",
    "max": 24,
    "refs": [
     "ptr@800C9934",
@@ -4019,7 +4019,7 @@
   {
    "id": "ZMAP@800935A4",
    "jp": "体育回丙",
-   "en": "",
+   "en": "Vigor Mend C",
    "max": 12,
    "refs": [
     "ptr@800C9930"
@@ -4028,7 +4028,7 @@
   {
    "id": "ZMAP@800935B0",
    "jp": "左封殺甲",
-   "en": "",
+   "en": "Sado Seal A",
    "max": 12,
    "refs": [
     "ptr@800C9924"
@@ -4037,7 +4037,7 @@
   {
    "id": "ZMAP@800935BC",
    "jp": "左封殺乙",
-   "en": "",
+   "en": "Sado Seal B",
    "max": 12,
    "refs": [
     "ptr@800C9918"
@@ -4046,7 +4046,7 @@
   {
    "id": "ZMAP@800935C8",
    "jp": "方術への抵抗力をつける",
-   "en": "",
+   "en": "Wards against sorcery",
    "max": 24,
    "refs": [
     "ptr@800C9910",
@@ -4057,7 +4057,7 @@
   {
    "id": "ZMAP@800935E0",
    "jp": "左封殺丙",
-   "en": "",
+   "en": "Sado Seal C",
    "max": 12,
    "refs": [
     "ptr@800C990C"
@@ -4066,7 +4066,7 @@
   {
    "id": "ZMAP@800935EC",
    "jp": "正幻防甲",
-   "en": "",
+   "en": "Veil Guard A",
    "max": 12,
    "refs": [
     "ptr@800C9900"
@@ -4075,7 +4075,7 @@
   {
    "id": "ZMAP@800935F8",
    "jp": "正幻防乙",
-   "en": "",
+   "en": "Veil Guard B",
    "max": 12,
    "refs": [
     "ptr@800C98F4"
@@ -4084,7 +4084,7 @@
   {
    "id": "ZMAP@80093604",
    "jp": "混乱から回復させる",
-   "en": "",
+   "en": "Cures confusion",
    "max": 20,
    "refs": [
     "ptr@800C98EC",
@@ -4095,7 +4095,7 @@
   {
    "id": "ZMAP@80093618",
    "jp": "正幻防丙",
-   "en": "",
+   "en": "Veil Guard C",
    "max": 12,
    "refs": [
     "ptr@800C98E8"
@@ -4104,7 +4104,7 @@
   {
    "id": "ZMAP@80093624",
    "jp": "虚ろ偽甲",
-   "en": "",
+   "en": "Empty Ruse A",
    "max": 12,
    "refs": [
     "ptr@800C98DC"
@@ -4113,7 +4113,7 @@
   {
    "id": "ZMAP@80093630",
    "jp": "虚ろ偽乙",
-   "en": "",
+   "en": "Empty Ruse B",
    "max": 12,
    "refs": [
     "ptr@800C98D0"
@@ -4122,7 +4122,7 @@
   {
    "id": "ZMAP@8009363C",
    "jp": "部隊の目標を変える",
-   "en": "",
+   "en": "Changes unit's target",
    "max": 20,
    "refs": [
     "ptr@800C98C8",
@@ -4133,7 +4133,7 @@
   {
    "id": "ZMAP@80093650",
    "jp": "虚ろ偽丙",
-   "en": "",
+   "en": "Empty Ruse C",
    "max": 12,
    "refs": [
     "ptr@800C98C4"
@@ -4142,7 +4142,7 @@
   {
    "id": "ZMAP@8009365C",
    "jp": "高攻勢甲",
-   "en": "",
+   "en": "Onslaught A",
    "max": 12,
    "refs": [
     "ptr@800C98B8"
@@ -4151,7 +4151,7 @@
   {
    "id": "ZMAP@80093668",
    "jp": "高攻勢乙",
-   "en": "",
+   "en": "Onslaught B",
    "max": 12,
    "refs": [
     "ptr@800C98AC"
@@ -4160,7 +4160,7 @@
   {
    "id": "ZMAP@80093674",
    "jp": "味方の攻撃力を上げる",
-   "en": "",
+   "en": "Raises allies' attack",
    "max": 24,
    "refs": [
     "ptr@800C98A4",
@@ -4171,7 +4171,7 @@
   {
    "id": "ZMAP@8009368C",
    "jp": "高攻勢丙",
-   "en": "",
+   "en": "Onslaught C",
    "max": 12,
    "refs": [
     "ptr@800C98A0"
@@ -4180,7 +4180,7 @@
   {
    "id": "ZMAP@80093698",
    "jp": "早速狼甲",
-   "en": "",
+   "en": "Swift Wolf A",
    "max": 12,
    "refs": [
     "ptr@800C9894"
@@ -4189,7 +4189,7 @@
   {
    "id": "ZMAP@800936A4",
    "jp": "早速狼乙",
-   "en": "",
+   "en": "Swift Wolf B",
    "max": 12,
    "refs": [
     "ptr@800C9888"
@@ -4198,7 +4198,7 @@
   {
    "id": "ZMAP@800936B0",
    "jp": "土地の通過を早くする",
-   "en": "",
+   "en": "Eases terrain crossing",
    "max": 24,
    "refs": [
     "ptr@800C9880",
@@ -4209,7 +4209,7 @@
   {
    "id": "ZMAP@800936C8",
    "jp": "早速狼丙",
-   "en": "",
+   "en": "Swift Wolf C",
    "max": 12,
    "refs": [
     "ptr@800C987C"
@@ -4218,7 +4218,7 @@
   {
    "id": "ZMAP@800936D4",
    "jp": "遅酷労甲",
-   "en": "",
+   "en": "Slowdown A",
    "max": 12,
    "refs": [
     "ptr@800C9870"
@@ -4227,7 +4227,7 @@
   {
    "id": "ZMAP@800936E0",
    "jp": "遅酷労乙",
-   "en": "",
+   "en": "Slowdown B",
    "max": 12,
    "refs": [
     "ptr@800C9864"
@@ -4236,7 +4236,7 @@
   {
    "id": "ZMAP@800936EC",
    "jp": "土地の通過を遅くする",
-   "en": "",
+   "en": "Slows terrain crossing",
    "max": 24,
    "refs": [
     "ptr@800C985C",
@@ -4247,7 +4247,7 @@
   {
    "id": "ZMAP@80093704",
    "jp": "遅酷労丙",
-   "en": "",
+   "en": "Slowdown C",
    "max": 12,
    "refs": [
     "ptr@800C9858"
@@ -4256,7 +4256,7 @@
   {
    "id": "ZMAP@80093710",
    "jp": "時滅期甲",
-   "en": "",
+   "en": "Time Drain A",
    "max": 12,
    "refs": [
     "ptr@800C984C"
@@ -4265,7 +4265,7 @@
   {
    "id": "ZMAP@8009371C",
    "jp": "時滅期乙",
-   "en": "",
+   "en": "Time Drain B",
    "max": 12,
    "refs": [
     "ptr@800C9840"
@@ -4274,7 +4274,7 @@
   {
    "id": "ZMAP@80093728",
    "jp": "敵の移動を遅くする",
-   "en": "",
+   "en": "Slows enemy movement",
    "max": 20,
    "refs": [
     "ptr@800C9838",
@@ -4285,7 +4285,7 @@
   {
    "id": "ZMAP@8009373C",
    "jp": "時滅期丙",
-   "en": "",
+   "en": "Time Drain C",
    "max": 12,
    "refs": [
     "ptr@800C9834"
@@ -4294,7 +4294,7 @@
   {
    "id": "ZMAP@80093748",
    "jp": "時増期甲",
-   "en": "",
+   "en": "Time Gain A",
    "max": 12,
    "refs": [
     "ptr@800C9828"
@@ -4303,7 +4303,7 @@
   {
    "id": "ZMAP@80093754",
    "jp": "時増期乙",
-   "en": "",
+   "en": "Time Gain B",
    "max": 12,
    "refs": [
     "ptr@800C981C"
@@ -4312,7 +4312,7 @@
   {
    "id": "ZMAP@80093760",
    "jp": "味方の移動を早くする",
-   "en": "",
+   "en": "Speeds ally movement",
    "max": 24,
    "refs": [
     "ptr@800C9814",
@@ -4323,7 +4323,7 @@
   {
    "id": "ZMAP@80093778",
    "jp": "時増期丙",
-   "en": "",
+   "en": "Time Gain C",
    "max": 12,
    "refs": [
     "ptr@800C9810"
@@ -4332,7 +4332,7 @@
   {
    "id": "ZMAP@80093784",
    "jp": "白虎を召喚する",
-   "en": "",
+   "en": "Summons Byakko",
    "max": 16,
    "refs": [
     "ptr@800C9A44",
@@ -4343,7 +4343,7 @@
   {
    "id": "ZMAP@80093794",
    "jp": "朱雀を召喚する",
-   "en": "",
+   "en": "Summons Suzaku",
    "max": 16,
    "refs": [
     "ptr@800C9A2C",
@@ -4354,7 +4354,7 @@
   {
    "id": "ZMAP@800937A4",
    "jp": "玄武を召喚する",
-   "en": "",
+   "en": "Summons Genbu",
    "max": 16,
    "refs": [
     "ptr@800C9A08",
@@ -4365,7 +4365,7 @@
   {
    "id": "ZMAP@800937B4",
    "jp": "青龍を召喚する",
-   "en": "",
+   "en": "Summons Seiryu",
    "max": 16,
    "refs": [
     "ptr@800C99E4",
@@ -4376,7 +4376,7 @@
   {
    "id": "ZMAP@800937C4",
    "jp": "ダメージを与える",
-   "en": "",
+   "en": "Deals damage",
    "max": 20,
    "refs": [
     "ptr@800C99CC",
@@ -4405,7 +4405,7 @@
   {
    "id": "ZMAP@800937E0",
    "jp": "戦術",
-   "en": "",
+   "en": "Fight",
    "max": 8,
    "refs": [
     "lui@800AF674+800AF678",
@@ -4415,7 +4415,7 @@
   {
    "id": "ZMAP@800937E8",
    "jp": "拡大",
-   "en": "",
+   "en": "Boost",
    "max": 8,
    "refs": [
     "lui@800AF7F0+800AF7F4",
@@ -4425,7 +4425,7 @@
   {
    "id": "ZMAP@800937F0",
    "jp": "－－－－－－",
-   "en": "",
+   "en": "------",
    "max": 16,
    "refs": [
     "lui@800AF8A8+800AF8AC",
@@ -4436,7 +4436,7 @@
   {
    "id": "ZMAP@80093804",
    "jp": "－－",
-   "en": "",
+   "en": "--",
    "max": 8,
    "refs": [
     "lui@800AF900+800AF904"
@@ -4445,7 +4445,7 @@
   {
    "id": "ZMAP@8009380C",
    "jp": "－－－－－－－－－－－",
-   "en": "",
+   "en": "-----------",
    "max": 24,
    "refs": [
     "lui@800AF92C+800AF930"
@@ -4454,7 +4454,7 @@
   {
    "id": "ZMAP@80093834",
    "jp": "七支刀",
-   "en": "",
+   "en": "Shichishito",
    "max": 8,
    "refs": [
     "lui@800B0258+800B025C"
@@ -4463,7 +4463,7 @@
   {
    "id": "ZMAP@80093844",
    "jp": "－－－－",
-   "en": "",
+   "en": "----",
    "max": 12,
    "refs": [
     "lui@800B0948+800B094C",
@@ -4475,7 +4475,7 @@
   {
    "id": "ZMAP@80093854",
    "jp": "%s  偵察結果",
-   "en": "",
+   "en": "%s  Scouted",
    "max": 16,
    "refs": [
     "lui@800B1F28+800B1F30"
@@ -4484,7 +4484,7 @@
   {
    "id": "ZMAP@80093864",
    "jp": "%s  未偵察",
-   "en": "",
+   "en": "%s  Unscouted",
    "max": 12,
    "refs": [
     "lui@800B1F44+800B1F48"
@@ -4493,7 +4493,7 @@
   {
    "id": "ZMAP@80093870",
    "jp": "敵部隊数",
-   "en": "",
+   "en": "Enemy Units",
    "max": 12,
    "refs": [
     "lui@800B2038+800B203C"
