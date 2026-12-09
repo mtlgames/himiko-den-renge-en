@@ -78,23 +78,59 @@ def marker_heads():
     return out
 
 
+def code_words():
+    """{binary: (base, file_offset, bytes)} of disc 1's EXE and overlays (code is in place in every build)."""
+    out = {}
+    for name, doc in insert.bin_docs():
+        rel = insert.EXE_NAME[1] if name == "EXE" else insert.BIN_FILES[name]
+        tree = ROOT / "work/build/disc1/tree"
+        if (tree / rel).exists():
+            out[name] = (int(doc["base"], 16), int(doc["file_offset"], 16), (tree / rel).read_bytes())
+    return out
+
+
+def code_owner(addr, call, words):
+    """`BIN:ADDR` for a return address: the binary whose instruction word at ADDR-8 is `call` (the overlays load at
+    the same addresses), `?:ADDR` when none or several match or the log has no word."""
+    owners = []
+    for name, (base, foff, data) in words.items():
+        o = int(addr, 16) - 8 - base + foff
+        if call and foff <= o <= len(data) - 4 and data[o:o + 4] == int(call, 16).to_bytes(4, "little"):
+            owners.append(name)
+    return f"{owners[0] if len(owners) == 1 else '?'}:{addr}"
+
+
 def read_logs(dirs):
-    """[(id, ra, scene)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's run): a read
-    counts for the string whose marker bytes (marker_heads) match the bytes logged, so another overlay's string at
-    the same address or a stray read of the Japanese build is never credited."""
-    heads = marker_heads()
+    """[(id, ra, scene, backtrace)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's
+    run): a read counts for the string whose marker bytes (marker_heads) match the bytes logged, so another overlay's
+    string at the same address or a stray read of the Japanese build is never credited. ra and the backtrace (the
+    probe's `bt=` return addresses, outermost last) as `BIN:ADDR` (code_owner)."""
+    heads, words = marker_heads(), code_words()
     out = []
     for d in dirs:
         for log in sorted(Path(d).rglob("log.txt")):
             for ln in log.read_text(encoding="utf-8", errors="replace").splitlines():
-                m = re.match(r"TEXT ([0-9A-F]{8}) pc=([0-9A-F]{8}) ra=([0-9A-F]{8}) f\d+ ([0-9A-F]*)", ln)
+                m = re.match(r"TEXT ([0-9A-F]{8}) pc=([0-9A-F]{8}) ra=([0-9A-F]{8}) f\d+ ([0-9A-F]*)"
+                             r"(?: bt=([0-9A-F,:]*))?(?: call=([0-9A-F]{8}))?", ln)
                 if not m:
                     continue
-                addr, ra, head = int(m.group(1), 16), m.group(3), bytes.fromhex(m.group(4))
+                addr, head = int(m.group(1), 16), bytes.fromhex(m.group(4))
                 cands = [eid for eid, want in heads.get(addr, []) if want and head[:len(want)] == want[:len(head)]]
-                for eid in cands if len(cands) == 1 else []:
-                    out.append((eid, ra, log.parent.name))
+                if len(cands) != 1:
+                    continue
+                ra = code_owner(m.group(3), m.group(6), words)
+                bt = tuple(code_owner(*(x.split(":") + [None])[:2], words) for x in (m.group(5) or "").split(",") if x)
+                out.append((cands[0], ra, log.parent.name, bt))
     return out
+
+
+def caller_key(ra, bt, names):
+    """The code a read stands for (`BIN:ADDR` keys): ra, or, when docs/bin_callers.tsv names ra `up` (a wrapper
+    around the draw routine, sprintf's %s copy), `ra>X` with X the first backtrace entry that is neither ra nor `up`
+    (`ra>?` with no backtrace: a log from before the probe had one)."""
+    if names.get(ra) != "up":
+        return ra
+    return f"{ra}>" + next((b for b in bt if b != ra and names.get(b) != "up"), "?")
 
 
 def load_groups():
@@ -104,7 +140,8 @@ def load_groups():
         for ln in GROUPS.read_text(encoding="utf-8").splitlines():
             if ln and not ln.startswith("#"):
                 eid, group = ln.split("\t")[:2]
-                out.setdefault(eid, []).append(group)
+                if group not in out.setdefault(eid, []):   # one TEXT row per box, however many callers drew it
+                    out[eid].append(group)
     return out
 
 
@@ -149,7 +186,8 @@ def cmd_groups(a):
                 c = ln.split("\t")
                 if c[2] == "hand" or not (a.fresh or c[2].startswith("table:")):   # table rows: re-derived
                     rows[(c[0], c[2])] = c
-    for eid, ra, scene in read_logs(a.logdir):
+    for eid, ra, scene, bt in read_logs(a.logdir):
+        ra = caller_key(ra, bt, names)
         if names.get(ra) == "skip":
             continue
         key = (eid, f"ra={ra}")
@@ -165,9 +203,9 @@ def cmd_groups(a):
         for eid in table:
             if eid in probed or not seeds:
                 continue
-            for seed in seeds:
+            for seed in seeds:   # one row per (string, group): the first seed in that group names it
                 for group, r in probed[seed].items():
-                    rows.setdefault((eid, f"table:{seed}:{group}"), [eid, group, f"table:{seed}", r[3]])
+                    rows.setdefault((eid, f"table:{group}"), [eid, group, f"table:{seed}", r[3]])
     head = ("# id\tgroup\thow\tscene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, "
             "reason in scene)\n")
     GROUPS.write_text(head + "".join("\t".join(r) + "\n" for _, r in sorted(rows.items())), encoding="utf-8")

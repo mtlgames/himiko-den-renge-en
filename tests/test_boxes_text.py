@@ -40,8 +40,28 @@ def test_read_logs_credits_only_matching_bytes(tmp_path):
     log.parent.mkdir()
     log.write_text(f"TEXT {shared:08X} pc=80010000 ra=80020000 f1 {want.hex().upper()}\n"
                    f"TEXT {shared:08X} pc=80010000 ra=80030000 f2 8EC08DDB0000\n", encoding="utf-8")
-    assert boxes_text.read_logs([tmp_path]) == [(eid, "80020000", "scene")]
+    assert boxes_text.read_logs([tmp_path]) == [(eid, "?:80020000", "scene", ())]
     assert other != eid
+
+
+def test_code_owner_tells_overlays_apart():
+    """The overlays load at the same addresses: the call word before a return address picks the binary."""
+    words = boxes_text.code_words()
+    if "ZMAP" not in words:
+        pytest.skip("work/build/disc1 not dumped")
+    base, foff, data = words["ZMAP"]
+    o = 0x8009CDD4 - base + foff   # ZMAP's draw wrapper: jal 0x8001CA44
+    call = f"{int.from_bytes(data[o:o + 4], 'little'):08X}"
+    assert boxes_text.code_owner("8009CDDC", call, words) == "ZMAP:8009CDDC"
+    assert boxes_text.code_owner("8009CDDC", None, words) == "?:8009CDDC"
+    assert boxes_text.code_owner("8009CDDC", "FFFFFFFF", words) == "?:8009CDDC"
+
+
+def test_caller_key_climbs_past_wrappers():
+    names = {"8009CDDC": "up", "800306D0": "up"}
+    assert boxes_text.caller_key("800A0000", ("80091234",), names) == "800A0000"
+    assert boxes_text.caller_key("8009CDDC", ("8009CDDC", "800306D0", "80091234"), names) == "8009CDDC>80091234"
+    assert boxes_text.caller_key("8009CDDC", (), names) == "8009CDDC>?"
 
 
 def test_ptr_tables_are_constant_stride_runs():
@@ -56,3 +76,18 @@ def test_ptr_tables_are_constant_stride_runs():
         assert len(t) >= 3 and len({where[i][0] for i in t}) == 1, t
     ring = next(t for t in tables if "ZMAP@80091254" in t)   # 探索 攻撃 偵察 練兵: ring labels, ptr@800BE270..
     assert {"ZMAP@8009125C", "ZMAP@80091264", "ZMAP@8009126C"} <= set(ring)
+
+
+def test_groups_give_a_table_member_one_row_per_group(tmp_path, monkeypatch):
+    """Two probed seeds of one table, two callers each: an unseen member gets one row per group, not per seed, and
+    its TEXT rows hold each group once."""
+    ring = next(t for t in boxes_text.ptr_tables() if "ZMAP@80091254" in t)
+    a, b = ring[:2]
+    reads = [(a, "80020000", "s", ()), (a, "80030000", "s", ()), (b, "80020000", "s", ()), (b, "80040000", "s", ())]
+    monkeypatch.setattr(boxes_text, "GROUPS", tmp_path / "groups.tsv")
+    monkeypatch.setattr(boxes_text, "read_logs", lambda dirs: reads)
+    boxes_text.cmd_groups(type("A", (), {"logdir": [], "fresh": True})())
+    rows = [ln.split("\t") for ln in (tmp_path / "groups.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+    other = [r for r in rows if r[0] == ring[2]]
+    assert sorted(r[1] for r in other) == ["ra:80020000", "ra:80030000", "ra:80040000"]
+    assert boxes_text.load_groups()[ring[2]] == ["ra:80020000", "ra:80030000", "ra:80040000"]
