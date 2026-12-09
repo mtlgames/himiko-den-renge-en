@@ -224,74 +224,48 @@ EVENT@80093334	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@80093340	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@8009334C	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@8009335C	gift_list	ra=EVENT:8009D7A0	menu_gift_list
-EVENT@80093370	gift_list	ra=EVENT:8009D7A0	evmode5
+EVENT@80093370	gift_empty	hand	empty gift list message (贈り物がありません, 18 cells): the gift list panel's own message, not a 16-cell list name (gift_list.png)
 EXE@8001033C	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
 EXE@80010378	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
 EXE@800103A4	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
 EXE@800105A8	tty	static:tty	every code ref is a printf argument
 EXE@800105B8	tty	static:tty	every code ref is a printf argument
 EXE@800106B8	menu_list	table:EXE@80010838	load2
-EXE@800106B8	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@800106C4	menu_list	table:EXE@80010850	load2
-EXE@800106C4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106D0	menu_title	table:EXE@80010868	load2
 EXE@800106DC	menu_list	table:EXE@80010838	load2
-EXE@800106DC	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@800106E8	menu_list	table:EXE@80010850	load2
-EXE@800106E8	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106F4	menu_title	table:EXE@80010868	load2
 EXE@80010700	menu_list	table:EXE@80010838	load2
-EXE@80010700	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@8001070C	menu_list	table:EXE@80010850	load2
-EXE@8001070C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010718	menu_title	table:EXE@80010868	load2
 EXE@80010724	menu_list	table:EXE@80010838	load2
-EXE@80010724	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@80010730	menu_list	table:EXE@80010850	load2
-EXE@80010730	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001073C	menu_title	table:EXE@80010868	load2
 EXE@80010748	menu_list	table:EXE@80010838	load2
-EXE@80010748	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@80010754	menu_list	table:EXE@80010850	load2
-EXE@80010754	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010760	menu_title	table:EXE@80010868	load2
 EXE@8001076C	menu_list	table:EXE@80010838	load2
-EXE@8001076C	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@80010778	menu_list	table:EXE@80010850	load2
-EXE@80010778	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010784	menu_title	table:EXE@80010868	load2
 EXE@80010790	menu_list	table:EXE@80010838	load2
-EXE@80010790	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@8001079C	menu_list	table:EXE@80010850	load2
-EXE@8001079C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107A8	menu_title	table:EXE@80010868	load2
 EXE@800107B4	menu_list	table:EXE@80010838	load2
-EXE@800107B4	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@800107C0	menu_list	table:EXE@80010850	load2
-EXE@800107C0	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107CC	menu_title	table:EXE@80010868	load2
 EXE@800107D8	menu_list	table:EXE@80010838	load2
-EXE@800107D8	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@800107E4	menu_list	table:EXE@80010850	load2
-EXE@800107E4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107F0	menu_title	table:EXE@80010868	load2
 EXE@800107FC	menu_list	table:EXE@80010838	load2
-EXE@800107FC	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@80010808	menu_list	table:EXE@80010850	load2
-EXE@80010808	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010814	menu_title	table:EXE@80010868	load2
 EXE@80010820	menu_list	table:EXE@80010838	load2
-EXE@80010820	ra:?:8001DDB0	table:EXE@80010838	e_00_h00
 EXE@8001082C	menu_list	table:EXE@80010850	load2
-EXE@8001082C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
-EXE@80010838	ra:?:8001DDB0	ra=?:8001DDB0	e_00_h00
 EXE@80010838	menu_list	ra=EXE:8001DDB0	load2
-EXE@80010850	ra:?:8001DDB0	ra=?:8001DDB0	e_00_h00
 EXE@80010850	menu_list	ra=EXE:8001DDB0	load2
 EXE@80010868	menu_title	ra=EXE:8001DD44	load2
-EXE@8001087C	ra:?:8001DD44	ra=?:8001DD44	e_00_h00
 EXE@8001087C	menu_title	ra=EXE:8001DD44	menu_save
-EXE@80010888	ra:?:8001DD44	ra=?:8001DD44	e_00_h00
 EXE@80010888	menu_title	ra=EXE:8001DD44	load2
 EXE@800108A8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@800108C4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
@@ -302,16 +276,12 @@ EXE@80010934	memcard_msg	range:800108A8	memory card and disc-swap messages (メ�
 EXE@80010954	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@80010968	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@80010994	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
-EXE@800109AC	ra:?:80025EB0	ra=?:80025EB0	e_00_h00
-EXE@800109AC	ra:?:80025F5C	ra=?:80025F5C	e_00_h00
 EXE@800109AC	card_msg	ra=EXE:8002567C	load2
 EXE@800109AC	card_msg	ra=EXE:80025728	load2
 EXE@800109AC	card_msg	ra=EXE:800259FC	load2
 EXE@800109AC	card_msg	ra=EXE:80025A98	load2
 EXE@800109AC	card_msg	ra=EXE:80025EB0	menu_save
 EXE@800109AC	card_msg	ra=EXE:80025F5C	menu_save
-EXE@800109D0	ra:?:80025EB0	ra=?:80025EB0	e_00_h00
-EXE@800109D0	ra:?:80025F5C	ra=?:80025F5C	e_00_h00
 EXE@800109D0	card_msg	ra=EXE:8002567C	load2
 EXE@800109D0	card_msg	ra=EXE:80025728	load2
 EXE@800109D0	card_msg	ra=EXE:80025EB0	menu_save
@@ -354,7 +324,6 @@ EXE@80010D84	memcard_msg	range:800108A8	memory card and disc-swap messages (メ�
 EXE@80010D9C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@80010DB8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@80010DE0	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
-EXE@80010E38	ra:?:80026A38	ra=?:80026A38	e_00_h00
 EXE@80010E38	card_slot	ra=EXE:80026A38	load2
 EXE@80010E8C	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
 EXE@80010EA4	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
@@ -372,9 +341,9 @@ EXE@80011250	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左
 EXE@8001125C	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@8001125C	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@80011268	info_class	table:EXE@8006024C	menu_map_info
+EXE@80011274	info_class	table:EXE@8006024C	menu_map_info
 EXE@80011274	tact_label	table:EXE@80060124	tact
 EXE@80011274	tty	table:EXE@80060124	tact_tut_menu
-EXE@80011274	info_class	table:EXE@8006024C	menu_map_info
 EXE@80011280	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
 EXE@8001128C	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@8001128C	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
@@ -1221,9 +1190,9 @@ KAKU@800912E0	debug	range:800912E0	データセーブ/データロード/メモ�
 KAKU@800912F0	debug	range:800912E0	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
 KAKU@80091300	debug	range:800912E0	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
 KAKU@80091340	nontext	range:80091340	kanji list (丼咬囃峪巫...): a glyph preload set for the KAKU font, not drawn as a line
-KAKU@80091460	kaku_debug	ra=KAKU:80094604	kaku
-KAKU@80091470	kaku_debug	ra=KAKU:8009462C	kaku
-KAKU@80091480	kaku_debug	ra=KAKU:8009465C	kaku
+KAKU@80091460	debug	ra=KAKU:80094604	kaku
+KAKU@80091470	debug	ra=KAKU:8009462C	kaku
+KAKU@80091480	debug	ra=KAKU:8009465C	kaku
 KAKU@80091574	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
 KAKU@8009157C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
 KAKU@80091584	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
@@ -1424,393 +1393,205 @@ KAKU@80092B44	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かな
 KAKU@80092B50	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
 KAKU@80092B5C	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
 KAKU@80092B64	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
-KAKU@80092CEC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092CEC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092CF4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092CF4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092CFC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092CFC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D04	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D04	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D0C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D0C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D14	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D14	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D20	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D20	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D2C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D2C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D38	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D38	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D48	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D48	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D50	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D50	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D68	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D68	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D74	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D74	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D80	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D80	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D88	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D88	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D94	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D94	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092D9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DAC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DAC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DB4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DB4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DBC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DBC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DCC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DCC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DD8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DD8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DE4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DE4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092DF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E00	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E00	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E08	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E08	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E10	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E10	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E18	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E18	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E20	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E20	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E2C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E2C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E34	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E34	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E4C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E4C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E6C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E6C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E74	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E74	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E7C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E7C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E84	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E84	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E8C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E8C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E94	kaku_callout	ra=KAKU:800A2D14	game_over
-KAKU@80092E94	kaku_callout	ra=KAKU:800A2D34	game_over
-KAKU@80092E9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092E9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EAC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EAC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EB4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EB4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092ED8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092ED8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EE4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EE4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092EF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F04	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F04	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F0C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F0C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F18	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F18	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F24	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F24	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F30	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F30	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F4C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F4C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F70	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F70	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F78	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F78	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F84	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F84	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F8C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F8C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092F9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FB0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FB0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FBC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FBC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FD0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FD0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FDC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FDC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FE8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FE8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80092FF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093004	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093004	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093010	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093010	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093018	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093018	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093020	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093020	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093028	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093028	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093038	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093038	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093040	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093040	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093048	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093048	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093054	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093054	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009305C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009305C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093064	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093064	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093070	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093070	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009307C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009307C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093088	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093088	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093094	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093094	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930A4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930A4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930AC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930AC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930C4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930C4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930D4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930D4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930DC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930DC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930E8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930E8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930F0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930F0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930FC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800930FC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093104	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093104	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093110	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093110	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093118	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093118	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009312C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009312C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093134	kaku_callout	ra=KAKU:800A2D14	kaku
-KAKU@80093134	kaku_callout	ra=KAKU:800A2D34	kaku
-KAKU@80093144	kaku_name	ra=KAKU:800A3EA4	kaku
-KAKU@80093144	kaku_name	ra=KAKU:800A3EC4	kaku
-KAKU@8009314C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009314C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093158	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093158	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093160	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093160	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009316C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009316C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093174	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093174	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093180	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093180	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093188	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093188	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093194	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093194	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009319C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009319C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931A8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931A8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931B0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931B0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931C4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931C4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931D0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931D0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931D8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931D8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931E0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931E0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931E8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931E8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931F8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800931F8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093200	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093200	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093210	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093210	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093218	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093218	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093224	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093224	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009322C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009322C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093238	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093238	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093240	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093240	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009324C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009324C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093254	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093254	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093260	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093260	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093268	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093268	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093274	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093274	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009327C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009327C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009328C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009328C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093294	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093294	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932A0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932A0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932AC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932AC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932B8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932B8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932C0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932C0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932CC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932CC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932D4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932D4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932E4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932E4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932F4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932F4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932FC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800932FC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093308	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093308	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093318	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093318	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093328	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093328	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093330	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093330	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009333C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009333C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093348	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093348	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093350	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093350	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009335C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009335C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093368	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093368	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093370	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093370	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009337C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009337C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093388	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093388	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093390	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093390	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933A4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933A4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933B4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933B4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933D0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933D0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933E4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933E4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933EC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933EC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933F8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@800933F8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093404	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093404	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009340C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009340C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093418	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093418	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093424	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093424	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009342C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@8009342C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093438	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093438	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093444	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093444	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093450	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093450	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093458	kaku_skill	table:KAKU@800934BC	kaku
-KAKU@80093464	kaku_skill	table:KAKU@800934C8	kaku
-KAKU@80093470	kaku_name	table:KAKU@800934D4	kaku
-KAKU@80093478	kaku_skill	table:KAKU@800934B0	kaku
-KAKU@80093488	kaku_skill	table:KAKU@800934BC	kaku
-KAKU@80093498	kaku_skill	table:KAKU@800934C8	kaku
-KAKU@800934A8	kaku_name	table:KAKU@800934D4	kaku
-KAKU@800934B0	kaku_skill	ra=KAKU:800A0EC0	kaku
-KAKU@800934B0	kaku_skill	ra=KAKU:800A0EE4	kaku
-KAKU@800934BC	kaku_skill	ra=KAKU:800A0EC0	kaku
-KAKU@800934BC	kaku_skill	ra=KAKU:800A0EE4	kaku
-KAKU@800934C8	kaku_skill	ra=KAKU:800A0EC0	kaku
-KAKU@800934C8	kaku_skill	ra=KAKU:800A0EE4	kaku
-KAKU@800934D4	kaku_name	ra=KAKU:800A3E54	kaku
-KAKU@800934D4	kaku_name	ra=KAKU:800A3E74	kaku
-KAKU@800934DC	kaku_skill	table:KAKU@800934B0	kaku
-KAKU@800934E8	kaku_skill	table:KAKU@800934BC	kaku
-KAKU@800934F4	kaku_skill	table:KAKU@800934C8	kaku
-KAKU@80093500	kaku_name	table:KAKU@800934D4	kaku
-KAKU@80093508	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093508	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093514	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093514	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093524	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093524	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093530	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093530	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093538	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-KAKU@80093538	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CEC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092CF4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092CFC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D04	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D0C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D14	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D20	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D2C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D38	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D40	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D48	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D50	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D58	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D60	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D68	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D74	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D80	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D88	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D94	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092D9C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DA4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DAC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DB4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DBC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DC4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DCC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DD8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DE4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DF0	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092DF8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E00	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E08	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E10	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E18	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E20	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E2C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E34	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E40	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E4C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E58	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E60	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E6C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E74	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E7C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E84	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E8C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E94	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092E9C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EA4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EAC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EB4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EC4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092ED8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EE4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EF0	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092EF8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F04	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F0C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F18	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F24	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F30	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F40	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F4C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F58	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F60	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F70	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F78	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F84	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F8C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092F9C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FA4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FB0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FBC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FC4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FD0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FDC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FE8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FF0	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80092FF8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093004	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093010	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093018	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093020	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093028	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093038	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093040	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093048	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093054	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009305C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093064	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093070	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009307C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093088	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093094	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930A4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930AC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930BC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930C4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930D4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930DC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930E8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930F0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800930FC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093104	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093110	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093118	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009312C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093134	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093144	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009314C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093158	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093160	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009316C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093174	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093180	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093188	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093194	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009319C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931A8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931B0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931BC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931C4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931D0	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931D8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931E0	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931E8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800931F8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093200	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093210	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093218	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093224	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009322C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093238	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093240	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009324C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093254	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093260	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093268	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093274	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009327C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009328C	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093294	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932A0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932AC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932B8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932C0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932CC	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932D4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932E4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932F4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800932FC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093308	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093318	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093328	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093330	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009333C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093348	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093350	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009335C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093368	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093370	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009337C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093388	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093390	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933A4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933B4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933BC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933D0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933E4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933EC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800933F8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093404	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009340C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093418	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093424	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@8009342C	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093438	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093444	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093450	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093458	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093464	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093470	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093478	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093488	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093498	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934A8	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934B0	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934BC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934C8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934D4	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934DC	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934E8	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@800934F4	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093500	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093508	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093514	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093524	kaku_name	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093530	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
+KAKU@80093538	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
 KAKU@80093540	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
 KAKU@80093540	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
 TACT@800911B0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
@@ -2036,7 +1817,7 @@ ZMAP@800917CC	map_message	range:800916E8	map message window lines (入手しま�
 ZMAP@800917E8	map_message	range:800916E8	map message window lines (入手しました, レベルが上がりました, 鍛冶 and 祈導 replies, stat names 体力/攻撃力 and 、 pieces spliced into them), ZMAP 0x800A2450..0x800A5EC4 next to the probed map_message callers
 ZMAP@80091834	map_message	range:800916E8	map message window lines (入手しました, レベルが上がりました, 鍛冶 and 祈導 replies, stat names 体力/攻撃力 and 、 pieces spliced into them), ZMAP 0x800A2450..0x800A5EC4 next to the probed map_message callers
 ZMAP@800918A4	map_menu	ra=ZMAP:800A7E14	menu_map
-ZMAP@800918C0	map_menu	ra=ZMAP:800A7E14	menu_map_turn
+ZMAP@800918C0	map_message	hand	end-turn confirm (ターンを終了して会議にうつります, 32 cells): drawn in the map message box (114..306 px, map_menu.png/map_turn_choice.png), not the auto-sized map menu list
 ZMAP@800918F4	choice_map	ra=ZMAP:800A41E8	menu_map_turn
 ZMAP@80091948	map_message	range:800916E8	map message window lines (入手しました, レベルが上がりました, 鍛冶 and 祈導 replies, stat names 体力/攻撃力 and 、 pieces spliced into them), ZMAP 0x800A2450..0x800A5EC4 next to the probed map_message callers
 ZMAP@80091984	map_message	range:800916E8	map message window lines (入手しました, レベルが上がりました, 鍛冶 and 祈導 replies, stat names 体力/攻撃力 and 、 pieces spliced into them), ZMAP 0x800A2450..0x800A5EC4 next to the probed map_message callers

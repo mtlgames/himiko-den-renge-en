@@ -337,6 +337,8 @@ def cmd_groups(a):
         if how.startswith("ra=") and r[1] != "skip":
             probed.setdefault(eid, {}).setdefault(r[1], r)
     hand = {r[0] for r in rows.values() if r[2] == "hand"}   # a hand row is the last word on its string
+    for key in [k for k, r in rows.items() if r[0] in hand and r[2] != "hand"]:
+        del rows[key]   # its probe rows still seeded `probed` above (tables), but no longer group the string
     for table in ptr_tables(positional=True):
         for eid, seeds in nearest_seeds(table, probed).items():
             if eid in hand:

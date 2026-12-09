@@ -157,3 +157,14 @@ def test_groups_give_a_table_member_one_row_per_group(tmp_path, monkeypatch):
     other = [r for r in rows if r[0] == ring[2]]
     assert sorted(r[1] for r in other) == ["ra:80020000", "ra:80030000", "ra:80040000"]
     assert boxes_text.load_groups()[ring[2]] == ["ra:80020000", "ra:80030000", "ra:80040000"]
+
+
+def test_a_hand_row_replaces_the_probe_rows_of_its_string(tmp_path, monkeypatch):
+    """A probed string with a hand row keeps only the hand group (one caller can draw several boxes)."""
+    ring = next(t for t in boxes_text.ptr_tables() if "ZMAP@80091254" in t)
+    a = ring[0]
+    (tmp_path / "groups.tsv").write_text(f"# head\n{a}\tmy_box\thand\twhy\n", encoding="utf-8")
+    monkeypatch.setattr(boxes_text, "GROUPS", tmp_path / "groups.tsv")
+    monkeypatch.setattr(boxes_text, "read_logs", lambda dirs: [(a, "80020000", "s", ())])
+    boxes_text.cmd_groups(type("A", (), {"logdir": [], "fresh": True})())
+    assert boxes_text.load_groups()[a] == ["my_box"]

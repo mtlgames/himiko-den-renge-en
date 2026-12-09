@@ -2,8 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 19: mixed table groups split; docs/boxes.tsv has 18 measured
-  groups, `boxes_text.py check` 30 problems left: 25 groups without a row + 5 `ra:?:` keys; next: measure the rest).
+- **Phase:** 5. Engine spike in progress (session 20: 31 measured groups in docs/boxes.tsv, `boxes_text.py check`
+  13 problems left, all "no box row": card_slot choice council_help equip_desc equip_item gift_name kaku_skill
+  memcard_msg save_slot spell_name tact_label tact_msg tact_result; next: measure those).
+- **Session 20:** e_00_h00 probe re-run to the end (no `ra:?:` keys left; `groups --fresh` 2,667 rows). `groups`:
+  a hand row is now really the last word: the string's probe rows are dropped too (test
+  `test_a_hand_row_replaces_the_probe_rows_of_its_string`). Hand rows: KAKU fighter table 80092CEC..80093540 split
+  by the record field that points at the string (pointer at +0x14 mod 0x20 = name -> kaku_name 106, any other =
+  skill -> kaku_skill 93; records 0x20 bytes at 800C27xx..800C3B94); ZMAP@800918C0 (end-turn confirm) ->
+  map_message; EVENT@80093370 (贈り物がありません) -> new gift_empty. KAKU debug menu callers -> `debug`.
+  Measured (shots in `docs/screenshots/phase5/`, from `warp.py SCENE --build --shot-every N --as m5_SCENE`, dirs
+  `work/qa/warp/m5_*`): council_msg = event window (self 32), kaku_help 45, kaku_name 12, kaku_callout 40 (free
+  text, now empty: callout strings are kaku_skill), map_menu 10 / choice_map 6 / map_castle 10 / map_castle_panel
+  14 (auto-sized plates, JP-width), map_pick_name 10 (untested growth), gift_list 16, gift_empty 18, equip_name 6.
+  Leads for the rest: tact_label mixes boxes (TACT caller 0x800B8614 draws unit names ~12 cells, the top-right
+  message bar 28 cells `T169` in `m5_tact/f010500.png`, command-cross plates, terrain/移動コスト/残り時間 panels):
+  split TACT@ strings off by hand like KAKU. kaku_skill: drawn by KAKU 0x800A0EC0 at f10886 in `kaku` (K404-406)
+  but not visible in `m5_kaku` f10880-10900 shots: find it (top bar?). equip_*: the 装備 screen lists are empty
+  with every save tried (edit_ok, edit_store: equipment is not the 道具一覧 store); find the equipment inventory in
+  RAM/save. card_slot/save_slot: the load list is never on screen in `load2` (route picks at once; `m5_load2b` has
+  10-frame shots to 2800, not yet read); try menu_save. choice (op 87): `m5_chr10b` (chr_10_1, mash 20, 20000 f,
+  not yet read) should reach CHR_10's choice after 8 lines.
 - **Session 19:** `boxes_text.py groups`: an unseen table member now takes the *nearest* probed member, in its own
   array (a run is cut where the pointed-to strings jump > 0x60 in the pool, `segments`), in phase with the record
   period (2-4, on the positional run: `period`); hand rows (`how = hand`) block table rows. Result: info_grade 179
@@ -123,9 +142,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  0. (session 19) Check `grep -c bt= work/qa/warp/e_00_h00/log.txt`; if 0, re-run e_00_h00 alone as below. Then
-     `groups --fresh $(cat work/qa/probe_dirs.txt)`: the five `ra:?:` groups should become menu_title/menu_list/
-     card_msg/card_slot. Remaining groups and where to measure them (probe scene in bin_groups.tsv col 4):
+  0. (session 20: done for e_00_h00; see Session 20 for the 13 groups left and their leads.) Older notes on
+     where to measure (probe scene in bin_groups.tsv col 4):
      equip_item/equip_desc/equip_name (evmode2 f9605: the list panels were empty in the 300-frame shots, so run
      with `--shot-every 10` around f9600 and open an item), gift_list/gift_name (menu_gift_list), card_slot/save_slot/
      memcard_msg (load2, menu_save: same auto-sized card box?), map_menu/choice_map (menu_map_turn f4765-4857:

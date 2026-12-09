@@ -40,9 +40,9 @@ KAKU:800A3E74	kaku_name	KAKU duel: fighter name
 KAKU:800A3EA4	kaku_name	KAKU duel: fighter name
 KAKU:800A3EC4	kaku_name	KAKU duel: fighter name
 KAKU:800A2C24	kaku_help	KAKU duel: help line (行動するｷｬﾗｸﾀを選択してください)
-KAKU:80094604	kaku_debug	KAKU debug menu value line (振動0 %03d)
-KAKU:8009462C	kaku_debug	KAKU debug menu value line
-KAKU:8009465C	kaku_debug	KAKU debug menu value line
+KAKU:80094604	debug	KAKU debug menu value line (振動0 %03d): the test menu only the overlay warp `kaku` reaches (kaku/after.png frame 2), never a real duel (battle_e_kaku)
+KAKU:8009462C	debug	KAKU debug menu value line
+KAKU:8009465C	debug	KAKU debug menu value line
 ZMAP:8009CDDC>ZMAP:800B015C	info_grade	情報 unit detail: grade letter
 ZMAP:8009CDDC>ZMAP:800B0194	info_grade	情報 unit detail: grade letter
 ZMAP:8009CDDC>ZMAP:800B02C8	info_equip	情報 unit detail: weapon
