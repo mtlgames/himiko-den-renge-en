@@ -21,3 +21,8 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] docs/reviews/b015.review.md Minors (b015-b017, 17)
 - [ ] docs/reviews/b018.review.md Minors (b018-b020, 36)
 - [ ] docs/reviews/b021.review.md Minors (b021, b024, b025, 16)
+
+## Wave 2 reviews
+- [ ] docs/reviews/b007.review.md Minors (b007, b011, b012, 22)
+- [ ] docs/reviews/b013.review.md Minors (b013, b022, b023, 44)
+- [ ] docs/reviews/b026.review.md Minors (b026-b028, 15)
