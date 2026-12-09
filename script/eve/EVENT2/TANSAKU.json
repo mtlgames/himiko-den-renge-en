@@ -639,7 +639,7 @@
    "id": "EVENT2/TANSAKU@0138E",
    "kind": "line",
    "jp": "は？{wait}",
-   "en": "",
+   "en": "Eh?{wait}",
    "spk": "17:FFFF"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/TANSAKU@01A62",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "08:0077"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT2/TANSAKU@02903",
    "kind": "line",
    "jp": "まあ！{wait}",
-   "en": "",
+   "en": "My!{wait}",
    "spk": "08:0078"
   },
   {
@@ -1948,7 +1948,7 @@
    "id": "EVENT2/TANSAKU@02F89",
    "kind": "line",
    "jp": "ああ、わかったよ{wait}",
-   "en": "",
+   "en": "Okay, okay, I get it.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2872,7 +2872,7 @@
    "id": "EVENT2/TANSAKU@0402F",
    "kind": "line",
    "jp": "ああ、そうみたいだね{wait}",
-   "en": "",
+   "en": "Yeah, looks that way.{wait}",
    "spk": "13:010A"
   },
   {

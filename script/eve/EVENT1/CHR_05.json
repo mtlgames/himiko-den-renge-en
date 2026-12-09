@@ -16,7 +16,7 @@
    "id": "EVENT1/CHR_05@004C4",
    "kind": "line",
    "jp": "こりゃまた\nずいぶんと水が引いてるなぁ{wait}",
-   "en": "",
+   "en": "Whoa, the tide's really gone way\nout.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -58,7 +58,7 @@
    "id": "EVENT1/CHR_05@005A3",
    "kind": "line",
    "jp": "どうした？{wait}",
-   "en": "",
+   "en": "What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -177,7 +177,7 @@
    "id": "EVENT1/CHR_05@00AA5",
    "kind": "line",
    "jp": "きれいだよなあ{wait}",
-   "en": "",
+   "en": "It's so beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/CHR_05@01414",
    "kind": "line",
    "jp": "あっ、九峪様{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT1/CHR_05@02D99",
    "kind": "line",
    "jp": "香蘭……{wait}",
-   "en": "",
+   "en": "Kouran...{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -9,25 +9,25 @@
    "id": "EVENT2/C_29@000C9",
    "kind": "line",
    "jp": "チェック中",
-   "en": ""
+   "en": "Checking"
   },
   {
    "id": "EVENT2/C_29@000DF",
    "kind": "line",
    "jp": "DISC 情報取得中",
-   "en": ""
+   "en": "Reading disc info"
   },
   {
    "id": "EVENT2/C_29@00101",
    "kind": "line",
    "jp": "DISC が違います",
-   "en": ""
+   "en": "Wrong disc"
   },
   {
    "id": "EVENT2/C_29@0011F",
    "kind": "line",
    "jp": "DISC が入っていません",
-   "en": ""
+   "en": "No disc inserted"
   },
   {
    "id": "EVENT2/C_29@0017C",
@@ -54,7 +54,7 @@
    "id": "EVENT2/C_29@001FA",
    "kind": "line",
    "jp": "ああ……{wait}",
-   "en": "",
+   "en": "Yeah...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -117,7 +117,7 @@
    "id": "EVENT2/C_29@0036B",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "",
+   "en": "What the...?{wait}",
    "spk": "13:011C"
   },
   {
@@ -152,7 +152,7 @@
    "id": "EVENT2/C_29@00401",
    "kind": "line",
    "jp": "ありがとう{wait}",
-   "en": "",
+   "en": "Thank you.{wait}",
    "spk": "25:0176"
   },
   {
@@ -481,7 +481,7 @@
    "id": "EVENT2/C_29@00C31",
    "kind": "line",
    "jp": "……九峪様{wait}",
-   "en": "",
+   "en": "...Kutani-sama.{wait}",
    "spk": "25:016A"
   },
   {

@@ -13,75 +13,75 @@
    "id": "EVENT0/OMAKE_15@00033",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@00039",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@0003F",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@00045",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@0004B",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@00051",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@00057",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@0005D",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@0009C",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_15@000C0",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:00B8"
   },
   {
    "id": "EVENT0/OMAKE_15@000C7",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:00C6"
   },
   {
    "id": "EVENT0/OMAKE_15@000CE",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:00CC"
   },
   {
@@ -137,7 +137,7 @@
    "id": "EVENT0/OMAKE_15@002FB",
    "kind": "line",
    "jp": "うん！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -298,7 +298,7 @@
    "id": "EVENT0/OMAKE_15@00935",
    "kind": "line",
    "jp": "うん！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -382,7 +382,7 @@
    "id": "EVENT0/OMAKE_15@00D75",
    "kind": "line",
    "jp": "ごめんなさ～い{wait}",
-   "en": "",
+   "en": "I'm sorryyy!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -438,7 +438,7 @@
    "id": "EVENT0/OMAKE_15@00F22",
    "kind": "line",
    "jp": "うん！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -571,7 +571,7 @@
    "id": "EVENT0/OMAKE_15@01664",
    "kind": "line",
    "jp": "あははは、それっ！{wait}",
-   "en": "",
+   "en": "Ahahaha, take that!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -613,7 +613,7 @@
    "id": "EVENT0/OMAKE_15@017C2",
    "kind": "line",
    "jp": "九峪サマ……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -669,7 +669,7 @@
    "id": "EVENT0/OMAKE_15@01B6E",
    "kind": "line",
    "jp": "ようし\nじゃ、オレも負けてられないな\n食べるぞ！{wait}",
-   "en": "",
+   "en": "All right! Then I can't lose to\nyou. Let's eat!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -683,7 +683,7 @@
    "id": "EVENT0/OMAKE_15@01BBC",
    "kind": "line",
    "jp": "だって食事は一人で食べたって\nおいしくないぜ{wait}",
-   "en": "",
+   "en": "Well, food doesn't taste good\nwhen you eat alone, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -984,7 +984,7 @@
    "id": "EVENT0/OMAKE_15@027D2",
    "kind": "line",
    "jp": "うん！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1222,7 +1222,7 @@
    "id": "EVENT0/OMAKE_15@032FD",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1285,7 +1285,7 @@
    "id": "EVENT0/OMAKE_15@03474",
    "kind": "line",
    "jp": "あ、流れ星！{wait}",
-   "en": "",
+   "en": "Ah, a shooting star!{wait}",
    "spk": "0C:FFFF"
   },
   {

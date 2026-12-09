@@ -807,7 +807,7 @@
    "id": "EVENT1/N0@012AB",
    "kind": "line",
    "jp": "まあ！{wait}",
-   "en": "",
+   "en": "My!{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -1003,7 +1003,7 @@
    "id": "EVENT1/N0@01632",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1164,7 +1164,7 @@
    "id": "EVENT1/N0@018ED",
    "kind": "line",
    "jp": "九峪様……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "16:012D"
   },
   {
@@ -1262,7 +1262,7 @@
    "id": "EVENT1/N0@01A91",
    "kind": "line",
    "jp": "は？{wait}",
-   "en": "",
+   "en": "Eh?{wait}",
    "spk": "13:010C"
   },
   {
@@ -1388,7 +1388,7 @@
    "id": "EVENT1/N0@01D23",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1731,7 +1731,7 @@
    "id": "EVENT1/N0@02352",
    "kind": "line",
    "jp": "わかりました{wait}",
-   "en": "",
+   "en": "Understood.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1815,7 +1815,7 @@
    "id": "EVENT1/N0@024EF",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1829,7 +1829,7 @@
    "id": "EVENT1/N0@02528",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "16:012D"
   },
   {
@@ -1857,14 +1857,14 @@
    "id": "EVENT1/N0@025B7",
    "kind": "line",
    "jp": "ああ……{wait}",
-   "en": "",
+   "en": "Yeah...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT1/N0@025D5",
    "kind": "line",
    "jp": "わかりました{wait}",
-   "en": "",
+   "en": "Understood.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1927,7 +1927,7 @@
    "id": "EVENT1/N0@0271A",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -2067,7 +2067,7 @@
    "id": "EVENT1/N0@02991",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "",
+   "en": "What the...?{wait}",
    "spk": "13:010A"
   },
   {
@@ -2158,7 +2158,7 @@
    "id": "EVENT1/N0@02B0C",
    "kind": "line",
    "jp": "は？{wait}",
-   "en": "",
+   "en": "Eh?{wait}",
    "spk": "13:011A"
   },
   {
@@ -2501,7 +2501,7 @@
    "id": "EVENT1/N0@03143",
    "kind": "line",
    "jp": "な、なんだよ？{wait}",
-   "en": "",
+   "en": "Wh-what?{wait}",
    "spk": "13:010C"
   },
   {
@@ -2557,7 +2557,7 @@
    "id": "EVENT1/N0@03282",
    "kind": "line",
    "jp": "でも……{wait}",
-   "en": "",
+   "en": "But...{wait}",
    "spk": "3B:01E6"
   },
   {
@@ -4349,7 +4349,7 @@
    "id": "EVENT1/N0@05AE5",
    "kind": "line",
    "jp": "なんだって!?{wait}",
-   "en": "",
+   "en": "What did you say!?{wait}",
    "spk": "13:010C"
   },
   {
@@ -4573,7 +4573,7 @@
    "id": "EVENT1/N0@05FED",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "13:010C"
   },
   {
@@ -4587,7 +4587,7 @@
    "id": "EVENT1/N0@0601F",
    "kind": "line",
    "jp": "は？{wait}",
-   "en": "",
+   "en": "Eh?{wait}",
    "spk": "13:011B"
   },
   {
@@ -4629,7 +4629,7 @@
    "id": "EVENT1/N0@060F2",
    "kind": "line",
    "jp": "ありがとう{wait}",
-   "en": "",
+   "en": "Thank you.{wait}",
    "spk": "3B:01E7"
   },
   {
@@ -7343,14 +7343,14 @@
    "id": "EVENT1/N0@0D9B2",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D9CD",
    "kind": "line",
    "jp": "そうですか……{wait}",
-   "en": "",
+   "en": "I see...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7511,7 +7511,7 @@
    "id": "EVENT1/N0@0DD71",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7532,7 +7532,7 @@
    "id": "EVENT1/N0@0DDEB",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "0C:FFFF"
   },
   {

@@ -13,25 +13,25 @@
    "id": "EVENT0/OMAKE@00D67",
    "kind": "line",
    "jp": "チェック中",
-   "en": ""
+   "en": "Checking"
   },
   {
    "id": "EVENT0/OMAKE@00D7D",
    "kind": "line",
    "jp": "DISC 情報取得中",
-   "en": ""
+   "en": "Reading disc info"
   },
   {
    "id": "EVENT0/OMAKE@00D9F",
    "kind": "line",
    "jp": "DISC が違います",
-   "en": ""
+   "en": "Wrong disc"
   },
   {
    "id": "EVENT0/OMAKE@00DBD",
    "kind": "line",
    "jp": "DISC が入っていません",
-   "en": ""
+   "en": "No disc inserted"
   }
  ]
 }

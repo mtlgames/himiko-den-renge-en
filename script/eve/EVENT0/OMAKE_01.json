@@ -13,409 +13,409 @@
    "id": "EVENT0/OMAKE_01@00033",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00039",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@0003F",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00045",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@0004B",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00051",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00057",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@0005D",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00063",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00069",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@0006F",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00075",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@0007B",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00081",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000C0",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000CD",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000D3",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000D9",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000DF",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000E5",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000EB",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000F1",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000F7",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@000FD",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00103",
    "kind": "line",
    "jp": "{wait}",
-   "en": ""
+   "en": "{wait}"
   },
   {
    "id": "EVENT0/OMAKE_01@00127",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:001A"
   },
   {
    "id": "EVENT0/OMAKE_01@0012E",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:0020"
   },
   {
    "id": "EVENT0/OMAKE_01@00135",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:0026"
   },
   {
    "id": "EVENT0/OMAKE_01@0013C",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:002F"
   },
   {
    "id": "EVENT0/OMAKE_01@00143",
    "kind": "line",
    "jp": "{wait}",
-   "en": "",
+   "en": "{wait}",
    "spk": "FF:0035"
   },
   {
    "id": "EVENT0/OMAKE_01@0038F",
    "kind": "line",
    "jp": "伊万里！{wait}",
-   "en": "",
+   "en": "Imari!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@003A3",
    "kind": "line",
    "jp": "九峪様！\n来ていただけたんですね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! You came!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@003C1",
    "kind": "line",
    "jp": "ああ、調子はどうだい？{wait}",
-   "en": "",
+   "en": "Yeah. How's it going?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@003E1",
    "kind": "line",
    "jp": "後は、一頭を残すのみなんですが\nその一頭というのが\nとても頭がよくて………{wait}",
-   "en": "",
+   "en": "There's only one left now, but\nthat one is really clever...{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0041F",
    "kind": "line",
    "jp": "よし！\nオレも手伝うよ{wait}",
-   "en": "",
+   "en": "All right! I'll help out too.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00442",
    "kind": "line",
    "jp": "わかりました\nでは、九峪様は\nわたしの反対側から回ってください{wait}",
-   "en": "",
+   "en": "Understood. Then, Kutani-sama,\nplease circle around from the\nopposite side.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00471",
    "kind": "line",
    "jp": "伊万里、行くぞ！{wait}",
-   "en": "",
+   "en": "Imari, let's go!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00497",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00535",
    "kind": "line",
    "jp": "九峪様！\n力を抜かないでください！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Don't ease up!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00569",
    "kind": "line",
    "jp": "わかってる……けど……{wait}",
-   "en": "",
+   "en": "I know... but...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0057D",
    "kind": "line",
    "jp": "うわわわわっ！{wait}",
-   "en": "",
+   "en": "Whoa-whoa-whoa!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0096D",
    "kind": "line",
    "jp": "やあ、伊万里！\n鷹狩りを見に来たよ{wait}",
-   "en": "",
+   "en": "Hey, Imari! I came to watch the\nfalconry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00991",
    "kind": "line",
    "jp": "あら、九峪様{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@009A3",
    "kind": "line",
    "jp": "残念ですけど\n今日は一羽も捕れません\nだから、もう終わりにしたんです{wait}",
-   "en": "",
+   "en": "I'm sorry, but we didn't catch a\nsingle bird today. So I've\ncalled it a day.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00A14",
    "kind": "line",
    "jp": "そうか………\nそれは残念だな{wait}",
-   "en": "",
+   "en": "I see... That's too bad.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00A37",
    "kind": "line",
    "jp": "鷹もなんだか疲れてしまって……\n気が荒くなってしまったんですよ{wait}",
-   "en": "",
+   "en": "The hawk seems tired somehow...\nIt's gotten really skittish.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00A75",
    "kind": "line",
    "jp": "へえー、どれどれ……{wait}",
-   "en": "",
+   "en": "Huh. Let's have a look...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00A92",
    "kind": "line",
    "jp": "あ、ダメ！\n手を出しちゃ！{wait}",
-   "en": "",
+   "en": "Ah, no! Don't touch it!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00B59",
    "kind": "line",
    "jp": "わあー！\nな、なんだよ！{wait}",
-   "en": "",
+   "en": "Whoa! Wh-what the heck!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00B78",
    "kind": "line",
    "jp": "だから言ったでしょ！\n気が荒くなってるって！{wait}",
-   "en": "",
+   "en": "I told you! I said it was\nskittish!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00BA0",
    "kind": "line",
    "jp": "なんとかしてよ、伊万里！{wait}",
-   "en": "",
+   "en": "Do something, Imari!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00BC2",
    "kind": "line",
    "jp": "逃げるしかないですね{wait}",
-   "en": "",
+   "en": "I'm afraid all we can do is run.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00BDC",
    "kind": "line",
    "jp": "そ、そんなあ！{wait}",
-   "en": "",
+   "en": "Y-you've gotta be kidding!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00C2D",
    "kind": "line",
    "jp": "早く逃げて！{wait}",
-   "en": "",
+   "en": "Run, quick!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00C3E",
    "kind": "line",
    "jp": "わあー！{wait}",
-   "en": "",
+   "en": "Waaah!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00D79",
    "kind": "line",
    "jp": "今日は九峪様が獲物か……\nふふふ{wait}",
-   "en": "",
+   "en": "So today Kutani-sama is the\nprey... Hehe.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00FBB",
    "kind": "line",
    "jp": "九峪様！\n静かに！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Quiet!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@00FE2",
    "kind": "line",
    "jp": "やあ……伊万里……鴨はいた？{wait}",
-   "en": "",
+   "en": "Hey... Imari... Any ducks?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01035",
    "kind": "line",
    "jp": "ええ　これから射抜くところです{wait}",
-   "en": "",
+   "en": "Yes. I'm just about to shoot\none.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0104F",
    "kind": "line",
    "jp": "射抜くって……その弓矢で？{wait}",
-   "en": "",
+   "en": "Shoot one... with that bow?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01076",
    "kind": "line",
    "jp": "わたしの腕を信じないんですか？{wait}",
-   "en": "",
+   "en": "Don't you trust my aim?{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01091",
    "kind": "line",
    "jp": "そうじゃなくて……\nしくじったら\n矢ガモになっちゃうよ{wait}",
-   "en": "",
+   "en": "It's not that...{wait}If you miss, the poor duck'll be\nwaddling around with an arrow\nstuck in it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -429,266 +429,266 @@
    "id": "EVENT0/OMAKE_01@010D5",
    "kind": "line",
    "jp": "それって可哀相じゃない？{wait}",
-   "en": "",
+   "en": "Isn't that kinda cruel?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01129",
    "kind": "line",
    "jp": "……鴨鍋\n食べたくないんですか？{wait}",
-   "en": "",
+   "en": "...So you don't want any duck\nstew?{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0115C",
    "kind": "line",
    "jp": "ううん……迷うな{wait}",
-   "en": "",
+   "en": "Hmmm... That's a tough one.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@013E1",
    "kind": "line",
    "jp": "伊万里、薪を集めるのはこの辺？{wait}",
-   "en": "",
+   "en": "Imari, is this where we gather\nfirewood?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01403",
    "kind": "line",
    "jp": "もっと奥に行ってもいいのですが\n……森の奥で\nわたしと二人だけになって……{wait}",
-   "en": "",
+   "en": "We could go deeper in, but...\ndeep in the woods... alone with\njust me...{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01440",
    "kind": "line",
    "jp": "な、なんだよ？{wait}",
-   "en": "",
+   "en": "Wh-what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0145A",
    "kind": "line",
    "jp": "わたしに\nなにかするつもりじゃあ……{wait}",
-   "en": "",
+   "en": "You're not planning... to do\nsomething to me, are you...?{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0147F",
    "kind": "line",
    "jp": "そ、そんな……誤解だよ！\nいやだな\nオレがなにをするって言うんだ？{wait}",
-   "en": "",
+   "en": "Wh-what...? You've got it all\nwrong! Come on, what would I\neven do?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@014B0",
    "kind": "line",
    "jp": "急に抱きついてくるとか……\n襲うとか……{wait}",
-   "en": "",
+   "en": "Suddenly hug me... or jump on\nme...{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01504",
    "kind": "line",
    "jp": "きゃああっ！{wait}",
-   "en": "",
+   "en": "Kyaaah!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01513",
    "kind": "line",
    "jp": "ど、どうしたの？！\n伊万里の方から\n抱きついてくるなんて？！{wait}",
-   "en": "",
+   "en": "Wh-what's wrong!? You're the one\nhugging me, Imari!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@0154F",
    "kind": "line",
    "jp": "へ、へび！{wait}",
-   "en": "",
+   "en": "A-a snake!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01597",
    "kind": "line",
    "jp": "蛇？\nああ……あれ？\n愛宕が飼ってるミー君じゃないか？{wait}",
-   "en": "",
+   "en": "A snake? Oh... huh? Isn't that\nMii-kun, Atago's pet?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@015D1",
    "kind": "line",
    "jp": "愛宕さんの？{wait}",
-   "en": "",
+   "en": "Atago-san's?{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@015E2",
    "kind": "line",
    "jp": "そうだよ\nて、ことは……\n愛宕が近くにいるのかな{wait}",
-   "en": "",
+   "en": "Yeah. Which means... Atago must\nbe somewhere nearby.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01616",
    "kind": "line",
    "jp": "！{wait}",
-   "en": "",
+   "en": "!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01650",
    "kind": "line",
    "jp": "なんで突き飛ばすんだよ！{wait}",
-   "en": "",
+   "en": "Why'd you shove me!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01671",
    "kind": "line",
    "jp": "他の人たちに\n誤解されたくないんです！{wait}",
-   "en": "",
+   "en": "I don't want the others to get\nthe wrong idea!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@016A0",
    "kind": "line",
    "jp": "ふーう\n女ってほんとに身勝手……{wait}",
-   "en": "",
+   "en": "Phew... Girls are so selfish...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01818",
    "kind": "line",
    "jp": "やあ、伊万里\nみんなは？{wait}",
-   "en": "",
+   "en": "Hey, Imari. Where is everybody?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01834",
    "kind": "line",
    "jp": "もう寝ちゃいました{wait}",
-   "en": "",
+   "en": "They've already gone to bed.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01853",
    "kind": "line",
    "jp": "そうか……\nおなかすいちゃったな\nごはん、なに？　まだある？{wait}",
-   "en": "",
+   "en": "I see... I'm starving. What's\nfor dinner? Is there any left?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01887",
    "kind": "line",
    "jp": "魚が沢山とれたんです\n残っているから食べますか？{wait}",
-   "en": "",
+   "en": "We caught lots of fish. There's\nsome left over. Want some?{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@018B4",
    "kind": "line",
    "jp": "うん！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@018C4",
    "kind": "line",
    "jp": "ここで話してると\n寝てる人に悪いから、\nあっちに行こうか{wait}",
-   "en": "",
+   "en": "We'll bother the people sleeping\nif we talk here. Let's go over\nthere.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01974",
    "kind": "line",
    "jp": "……静かだね{wait}",
-   "en": "",
+   "en": "...It's quiet, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01989",
    "kind": "line",
    "jp": "ええ　こうしていると\n戦争をしているのが\n嘘みたいですね{wait}",
-   "en": "",
+   "en": "Yes. Sitting like this, it's\nhard to believe we're at war.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@019FF",
    "kind": "line",
    "jp": "あ、流れ星！{wait}",
-   "en": "",
+   "en": "Ah, a shooting star!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01A45",
    "kind": "line",
    "jp": "え!?{wait}",
-   "en": "",
+   "en": "Huh!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01A4E",
    "kind": "line",
    "jp": "ちえっ、見逃したよ\nなにか、願い事した？{wait}",
-   "en": "",
+   "en": "Darn, I missed it. Did you make\na wish?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01A7B",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01A86",
    "kind": "line",
    "jp": "なに？{wait}",
-   "en": "",
+   "en": "What was it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01ABC",
    "kind": "line",
    "jp": "ふふふ、内緒です{wait}",
-   "en": "",
+   "en": "Hehe. It's a secret.{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01B13",
    "kind": "line",
    "jp": "教えてよ{wait}",
-   "en": "",
+   "en": "Aw, tell me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01B2D",
    "kind": "line",
    "jp": "だ～め！\n教えると願いが叶わないもの……{wait}",
-   "en": "",
+   "en": "Nooo way! If I tell you, my wish\nwon't come true...{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01E40",
    "kind": "line",
    "jp": "さぁ、みんな気をつけてね{wait}",
-   "en": "",
+   "en": "Okay, everyone, be careful!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01E64",
    "kind": "line",
    "jp": "よし、伊万里はあっち！{wait}",
-   "en": "",
+   "en": "Okay, Imari, you go that way!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@01E7B",
    "kind": "line",
    "jp": "上乃はそっち！{wait}",
-   "en": "",
+   "en": "Ueno, you go over there!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1409,7 +1409,7 @@
    "id": "EVENT0/OMAKE_01@046D4",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -1472,21 +1472,21 @@
    "id": "EVENT0/OMAKE_01@04BB6",
    "kind": "line",
    "jp": "さぁ、みんな気をつけてね{wait}",
-   "en": "",
+   "en": "Okay, everyone, be careful!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@04BDA",
    "kind": "line",
    "jp": "よし、伊万里はあっち！{wait}",
-   "en": "",
+   "en": "Okay, Imari, you go that way!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_01@04BF1",
    "kind": "line",
    "jp": "上乃はそっち！{wait}",
-   "en": "",
+   "en": "Ueno, you go over there!{wait}",
    "spk": "13:FFFF"
   },
   {

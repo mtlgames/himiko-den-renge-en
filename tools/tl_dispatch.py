@@ -9,6 +9,7 @@ whose .out.tsv already passes `batches.py check` is skipped. Reports: work/tl/re
 """
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -45,7 +46,8 @@ def run(group, model):
     exe = shutil.which("claude") or sys.exit("claude not on PATH")
     cmd = [exe, "-p", "--agents", str(REPORTS / "agents.json"), "--agent", "translator", "--model", model,
            # dontAsk: anything not allowed here is denied (no bypass); Bash only for the batch check/fit commands
-           "--permission-mode", "dontAsk", "--allowedTools", "Read", "Glob", "Grep", "Write(work/tl/**)",
+           # (Edit(path) rules cover Write too; Claude Code checks each subcommand of a compound command)
+           "--permission-mode", "dontAsk", "--allowedTools", "Read(./**)", "Glob(./**)", "Grep(./**)",
            "Edit(work/tl/**)", "Bash(python -X utf8 tools/batches.py check:*)",
            "Bash(python -X utf8 tools/batches.py fit:*)"]
     r = subprocess.run(cmd, input=prompt.encode("utf-8"), cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
@@ -63,6 +65,8 @@ def main():
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--model", default="opus")
     a = ap.parse_args()
+    if bad := [b for b in a.batches if not re.fullmatch(r"b\d{3}", b)]:
+        sys.exit(f"bad batch names {bad}")
     REPORTS.mkdir(parents=True, exist_ok=True)
     agent_file()
     todo = [b for b in a.batches if not passes(b)]

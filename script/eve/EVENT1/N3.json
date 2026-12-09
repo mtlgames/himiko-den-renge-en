@@ -37,7 +37,7 @@
    "id": "EVENT1/N3@000B4",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "16:FFFF"
   },
   {
@@ -275,7 +275,7 @@
    "id": "EVENT1/N3@004E8",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT1/N3@01010",
    "kind": "line",
    "jp": "ははっ{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "47:01F3"
   },
   {
@@ -1430,7 +1430,7 @@
    "id": "EVENT1/N3@0208F",
    "kind": "line",
    "jp": "ははっ{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "47:01F3"
   },
   {

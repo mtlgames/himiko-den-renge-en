@@ -16,7 +16,7 @@
    "id": "EVENT1/CHR_06@002AC",
    "kind": "line",
    "jp": "こりゃまた\nずいぶんと水が引いてるなぁ{wait}",
-   "en": "",
+   "en": "Whoa, the tide's really gone way\nout.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -100,7 +100,7 @@
    "id": "EVENT1/CHR_06@00435",
    "kind": "line",
    "jp": "そうかぁ？{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -198,7 +198,7 @@
    "id": "EVENT1/CHR_06@00785",
    "kind": "line",
    "jp": "きれいだよなあ{wait}",
-   "en": "",
+   "en": "It's so beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/CHR_06@008EA",
    "kind": "line",
    "jp": "只深……{wait}",
-   "en": "",
+   "en": "Tadami...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT1/CHR_06@02E18",
    "kind": "line",
    "jp": "九峪はん……{wait}",
-   "en": "",
+   "en": "Kutani-han...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1220,7 +1220,7 @@
    "id": "EVENT1/CHR_06@02ED1",
    "kind": "line",
    "jp": "九峪はん……{wait}",
-   "en": "",
+   "en": "Kutani-han...{wait}",
    "spk": "36:FFFF"
   },
   {

@@ -289,7 +289,7 @@
    "id": "EVENT1/FIE_C_08@008DC",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "25:0173"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT1/FIE_C_08@009B9",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT1/FIE_C_08@010CD",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "25:0178"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT1/FIE_C_08@0234A",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1710,7 +1710,7 @@
    "id": "EVENT1/FIE_C_08@02796",
    "kind": "line",
    "jp": "天目……{wait}",
-   "en": "",
+   "en": "Tenmoku...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1787,21 +1787,21 @@
    "id": "EVENT1/FIE_C_08@028E2",
    "kind": "line",
    "jp": "九峪様……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "25:017D"
   },
   {
    "id": "EVENT1/FIE_C_08@028F3",
    "kind": "line",
    "jp": "天目……{wait}",
-   "en": "",
+   "en": "Tenmoku...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_08@02900",
    "kind": "line",
    "jp": "九峪様……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "25:017D"
   },
   {
@@ -1948,7 +1948,7 @@
    "id": "EVENT1/FIE_C_08@02C3D",
    "kind": "line",
    "jp": "な、なんだよ？{wait}",
-   "en": "",
+   "en": "Wh-what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2235,7 +2235,7 @@
    "id": "EVENT1/FIE_C_08@030E0",
    "kind": "line",
    "jp": "はい……{wait}",
-   "en": "",
+   "en": "Yes...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2781,7 +2781,7 @@
    "id": "EVENT1/FIE_C_08@03BFA",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT1/FIE_C_08@03DBB",
    "kind": "line",
    "jp": "えっ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {

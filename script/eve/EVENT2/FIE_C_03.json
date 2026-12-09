@@ -226,7 +226,7 @@
    "id": "EVENT2/FIE_C_03@0099D",
    "kind": "line",
    "jp": "星華……{wait}",
-   "en": "",
+   "en": "Seika...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -289,7 +289,7 @@
    "id": "EVENT2/FIE_C_03@00AD8",
    "kind": "line",
    "jp": "星華……{wait}",
-   "en": "",
+   "en": "Seika...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/FIE_C_03@00BD1",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT2/FIE_C_03@00F03",
    "kind": "line",
    "jp": "ごめんなさ～い{wait}",
-   "en": "",
+   "en": "I'm sorryyy!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT2/FIE_C_03@01121",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "0A:0099"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT2/FIE_C_03@01474",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "03:003A"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT2/FIE_C_03@01620",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "03:0037"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/FIE_C_03@0174A",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0039"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT2/FIE_C_03@01834",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1192,7 +1192,7 @@
    "id": "EVENT2/FIE_C_03@02046",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0046"
   },
   {
@@ -1612,7 +1612,7 @@
    "id": "EVENT2/FIE_C_03@02A26",
    "kind": "line",
    "jp": "はい、九峪様{wait}",
-   "en": "",
+   "en": "Yes, Kutani-sama.{wait}",
    "spk": "03:0046"
   },
   {
@@ -1745,7 +1745,7 @@
    "id": "EVENT2/FIE_C_03@02C79",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama.{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT2/FIE_C_03@0307B",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0047"
   },
   {
@@ -1976,7 +1976,7 @@
    "id": "EVENT2/FIE_C_03@030A7",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0038"
   },
   {
@@ -2151,7 +2151,7 @@
    "id": "EVENT2/FIE_C_03@033CF",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0046"
   },
   {
@@ -2172,7 +2172,7 @@
    "id": "EVENT2/FIE_C_03@0341E",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:0046"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT2/FIE_C_03@03748",
    "kind": "line",
    "jp": "やあ、星華{wait}",
-   "en": "",
+   "en": "Hey, Seika.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT2/FIE_C_03@038A9",
    "kind": "line",
    "jp": "やあ、星華{wait}",
-   "en": "",
+   "en": "Hey, Seika.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2683,7 +2683,7 @@
    "id": "EVENT2/FIE_C_03@03DC6",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT2/FIE_C_03@03DFF",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -2718,7 +2718,7 @@
    "id": "EVENT2/FIE_C_03@03E45",
    "kind": "line",
    "jp": "……九峪様{wait}",
-   "en": "",
+   "en": "...Kutani-sama.{wait}",
    "spk": "03:003E"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT2/FIE_C_03@03FE3",
    "kind": "line",
    "jp": "なに？{wait}",
-   "en": "",
+   "en": "What was it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT2/FIE_C_03@0415B",
    "kind": "line",
    "jp": "失礼します{wait}",
-   "en": "",
+   "en": "Excuse me.{wait}",
    "spk": "03:004C"
   },
   {
@@ -2949,7 +2949,7 @@
    "id": "EVENT2/FIE_C_03@041B7",
    "kind": "line",
    "jp": "九峪様……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -2991,7 +2991,7 @@
    "id": "EVENT2/FIE_C_03@04248",
    "kind": "line",
    "jp": "え？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3047,14 +3047,14 @@
    "id": "EVENT2/FIE_C_03@0435F",
    "kind": "line",
    "jp": "……ありがとう、星華{wait}",
-   "en": "",
+   "en": "...Thanks, Seika.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_03@04378",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "",
+   "en": "...Yes, sir.{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -3152,7 +3152,7 @@
    "id": "EVENT2/FIE_C_03@045CE",
    "kind": "line",
    "jp": "……九峪様{wait}",
-   "en": "",
+   "en": "...Kutani-sama.{wait}",
    "spk": "03:003A"
   },
   {
@@ -3313,7 +3313,7 @@
    "id": "EVENT2/FIE_C_03@048FA",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "",
+   "en": "...Yes, sir.{wait}",
    "spk": "0A:009B"
   },
   {
@@ -3474,7 +3474,7 @@
    "id": "EVENT2/FIE_C_03@04C23",
    "kind": "line",
    "jp": "あら、九峪様{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama.{wait}",
    "spk": "03:0037"
   },
   {
@@ -3607,7 +3607,7 @@
    "id": "EVENT2/FIE_C_03@04EE4",
    "kind": "line",
    "jp": "ありがとう{wait}",
-   "en": "",
+   "en": "Thank you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3817,7 +3817,7 @@
    "id": "EVENT2/FIE_C_03@05311",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "03:003A"
   },
   {
@@ -3859,7 +3859,7 @@
    "id": "EVENT2/FIE_C_03@053D8",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "03:0037"
   },
   {
@@ -4097,7 +4097,7 @@
    "id": "EVENT2/FIE_C_03@0593F",
    "kind": "line",
    "jp": "まあ、九峪様ったら……{wait}",
-   "en": "",
+   "en": "Oh my, Kutani-sama...{wait}",
    "spk": "03:003C"
   },
   {
@@ -4251,7 +4251,7 @@
    "id": "EVENT2/FIE_C_03@05BEA",
    "kind": "line",
    "jp": "そうですね……{wait}",
-   "en": "",
+   "en": "Indeed...{wait}",
    "spk": "03:0038"
   },
   {
@@ -5105,7 +5105,7 @@
    "id": "EVENT2/FIE_C_03@06E44",
    "kind": "line",
    "jp": "はい……{wait}",
-   "en": "",
+   "en": "Yes...{wait}",
    "spk": "03:0037"
   },
   {
@@ -5203,7 +5203,7 @@
    "id": "EVENT2/FIE_C_03@07068",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "0A:0099"
   },
   {
@@ -5308,7 +5308,7 @@
    "id": "EVENT2/FIE_C_03@0727A",
    "kind": "line",
    "jp": "わかりました{wait}",
-   "en": "",
+   "en": "Understood.{wait}",
    "spk": "09:008C"
   },
   {
@@ -5427,7 +5427,7 @@
    "id": "EVENT2/FIE_C_03@07493",
    "kind": "line",
    "jp": "えっ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5574,7 +5574,7 @@
    "id": "EVENT2/FIE_C_03@077A1",
    "kind": "line",
    "jp": "きゃっ、つめたーい！{wait}",
-   "en": "",
+   "en": "Eek, that's cold!{wait}",
    "spk": "03:0038"
   },
   {
@@ -5609,14 +5609,14 @@
    "id": "EVENT2/FIE_C_03@07831",
    "kind": "line",
    "jp": "えっ!!{wait}",
-   "en": "",
+   "en": "Huh!!{wait}",
    "spk": "03:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_03@07860",
    "kind": "line",
    "jp": "九峪様……{wait}",
-   "en": "",
+   "en": "Kutani-sama...{wait}",
    "spk": "03:FFFF"
   },
   {

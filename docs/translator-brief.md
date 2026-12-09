@@ -60,7 +60,11 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - Repeated stock lines (greetings, "Kutani-sama...", "Yes.") stay identical every time they recur.
 
 ## Notes from earlier batches
-- (none yet)
+- b001: never trim meaning to fit three rows ("the royal girls" for 王家の血を引く娘): add a `{wait}` box instead,
+  and put it at a sentence break, not mid-sentence.
+- b001: drawn-out endings (ひみこぉ？, 野蛮なんだからぁ) are part of the beat: "Himikooo?", "such a bruuute...".
+- b001: Kutani's rough endings (ねえ/つかねえ/だろ) stay casual: "I've got no clue", not "I haven't the faintest".
+- b001: 火魅子 is one title: "the Himiko", never "these Himiko"; candidates are "Himiko candidates".
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

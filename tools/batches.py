@@ -413,6 +413,8 @@ def main(argv):
         return 1 if bad else 0
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
+    if bad := [b for b in names if not re.fullmatch(r"b\d{3}", b)]:
+        sys.exit(f"bad batch names {bad} (bNNN)")
     failed = 0
     for batch in names:
         bad, rows = check_batch(batch, entries, terms)

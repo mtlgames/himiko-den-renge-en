@@ -1,0 +1,15 @@
+# Polish pass
+
+Minor review findings, deferred to one pass at the end of phase 6 (`references/translation.md` §Review). Tick each
+`[x]`: fixed, or `waived: reason`. The release script refuses to run while a line is unticked.
+
+## b001 (review work/qa/review/b001.review.md)
+- [ ] EVENT0/A_00@00FB1 - "the royal girls" drops "blood"; split the box: "...you'll meet the girls of royal blood!"
+- [ ] EVENT0/A_00@010DB - "can become her" awkward; "Only an exceptional woman recognized by the gods of Yamatai can become the Himiko."
+- [ ] EVENT0/A_00@00C66 - ひみこぉ？ double take: "Himikooo?"
+- [ ] EVENT0/A_00@0141A - "shows up in me" vague: "if a girl's reflected in me"
+- [ ] EVENT0/A_00@012D7 - too formal for Kutani: "I've got no clue."
+- [ ] EVENT0/A_00@00515 - "This make" unnatural: "The craftsmanship, the design..."
+- [ ] EVENT0/A_00@00611 - insistence lost: "I-I told you! Something weird!"
+- [ ] EVENT0/A_00@00D54 - pouty stretch lost: "Geez, you're such a bruuute..."
+- [ ] EVENT0/A_00@0026D - "descended" missing: "a Messenger of the Gods, who descended from another world"

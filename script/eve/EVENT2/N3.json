@@ -37,7 +37,7 @@
    "id": "EVENT2/N3@000B4",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "",
+   "en": "Pardon?{wait}",
    "spk": "16:FFFF"
   },
   {
@@ -275,7 +275,7 @@
    "id": "EVENT2/N3@004E8",
    "kind": "line",
    "jp": "はい{wait}",
-   "en": "",
+   "en": "Yes.{wait}",
    "spk": "16:012D"
   },
   {
@@ -709,7 +709,7 @@
    "id": "EVENT2/N3@00F2F",
    "kind": "line",
    "jp": "わかりました{wait}",
-   "en": "",
+   "en": "Understood.{wait}",
    "spk": "47:01F3"
   },
   {
@@ -1311,7 +1311,7 @@
    "id": "EVENT2/N3@01F1F",
    "kind": "line",
    "jp": "ははっ{wait}",
-   "en": "",
+   "en": "Yes, sir!{wait}",
    "spk": "2A:018E"
   },
   {
@@ -2543,7 +2543,7 @@
    "id": "EVENT2/N3@04A05",
    "kind": "line",
    "jp": "ふん……{wait}",
-   "en": "",
+   "en": "Hmph...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2571,7 +2571,7 @@
    "id": "EVENT2/N3@04ADD",
    "kind": "line",
    "jp": "ふん……{wait}",
-   "en": "",
+   "en": "Hmph...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -3838,7 +3838,7 @@
    "id": "EVENT2/N3@077F9",
    "kind": "line",
    "jp": "ふん……{wait}",
-   "en": "",
+   "en": "Hmph...{wait}",
    "spk": "0D:00CE"
   },
   {
