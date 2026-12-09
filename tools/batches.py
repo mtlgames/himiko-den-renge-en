@@ -251,6 +251,8 @@ def problems(entry, en, terms):
     jp_plain = TOKEN.sub("", jp).replace("\n", "")
     en_terms = " ".join(TOKEN.sub(" ", en).split()).lower()
     for jps, ens, avoid in terms:
+        if is_bin(entry):  # castle names on the map and in menus have no room for "Castle" (map_castle: 10 cells)
+            ens = ens + [e.removesuffix(" Castle") for e in ens]
         if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]

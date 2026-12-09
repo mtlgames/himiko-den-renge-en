@@ -59,6 +59,18 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - Kutani's inner monologue (no portrait, thinking) stays first person, present-day teen voice.
 - Repeated stock lines (greetings, "Kutani-sama...", "Yes.") stay identical every time they recur.
 
+## `menu` batches (EXE/overlay strings)
+- The speaker column is the screen group (docs/boxes.tsv says where it is drawn: `info_class` = unit class on the
+  status screen, `map_castle` = castle name on the map, `kaku_skill` = duel skill, `council_msg` = council advice
+  box, `tact_*` = battle screens). The limit is in characters per line; `{0A}` and ` / ` break lines.
+- Names of people, castles and items must match the glossary. Castle names alone (陀斉城 on the map, 10 cells) drop
+  "Castle": "Dazai". In sentences, `%s城` is a castle name the game fills in without 城: write "%s Castle".
+- Fields are tight. Write the full English if it fits; if no full form fits, use the clearest short form that
+  keeps the meaning (no dotted abbreviations if a short word exists) and report `LONG: id - full form` so the field
+  can be widened in phase 7.
+- Enemy generals with ateji names (魔狼牙, 麗魅羅) are romanised from the reading (Marouga, Reimira); spells and
+  skills with set-phrase kanji names are translated ("凍てつく氷柱" -> "Freezing Icicles").
+
 ## Notes from earlier batches
 - b001: never trim meaning to fit three rows ("the royal girls" for 王家の血を引く娘): add a `{wait}` box instead,
   and put it at a sentence break, not mid-sentence.

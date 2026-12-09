@@ -2,7 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 28: event script 61/121 batches merged, wave 3 running).
+- **Phase:** 6. Translate in progress (session 28: event script 65/121 batches merged; 13,949 event lines
+  (7,151 distinct) and 1,558 EXE/overlay strings left).
+- **Session 28 stop (resume here):** Claude Code killed wave 3, the wave-2 reviews and the EXE batches for **low
+  host memory** (about 11 claude sessions at once: 6 translators + 3 reviewers + 2 EXE). Resume with fewer:
+  `tl_dispatch.py --jobs 3` and nothing else running.
+  - Translate: b063-b065 b067-b073 b075-b081 b083-b121 (event lines; merged so far: b001-b062, b066, b074, b082),
+    b122-b129 (EXE/overlay strings, `split --bin` done, terms written; brief has a `menu batches` section). A
+    batch with a stray `.out.tsv` is partial: tl_dispatch re-runs whatever doesn't pass the check.
+  - Reviews done: wave 1 (fixes merged) + wave 2's b007/b013/b026 groups (`docs/reviews/`, **not yet digested**:
+    `review_digest.py docs/reviews/b007.review.md b013... b026...`, fix Important). Still to review: b029-b061
+    (`review_dispatch.py b029 .. b061 --per 3 --jobs 2`), then every wave-3 and EXE batch.
+  - Story pass ready: `pairs.py chapters` (120 chapter files) and `review_dispatch.py --story --jobs 2`
+    (verdicts in `work/qa/story/verdicts/`, then `qa_gate.py init/check work/qa/story/manifest.tsv ...`). Run it
+    once all batches are merged and reviewed.
 - **Phase 6 pipeline (session 28):** `tools/batches.py` (split/check/merge/fit/status/terms): identical Japanese is
   batched once and merged into every copy; English is stored word-wrapped at 32 cells x 3 rows per box, extra
   `{wait}` boxes allowed (D13); lint = control codes, ASCII, glossary tables + Avoid, honorifics after Characters

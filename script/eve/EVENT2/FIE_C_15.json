@@ -2018,7 +2018,7 @@
    "id": "EVENT2/FIE_C_15@02FB6",
    "kind": "line",
    "jp": "ホントか？{wait}",
-   "en": "",
+   "en": "Really?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2858,7 +2858,7 @@
    "id": "EVENT2/FIE_C_15@0413C",
    "kind": "line",
    "jp": "はい、町の方へいかれました{wait}",
-   "en": "",
+   "en": "Yes, she went toward town.{wait}",
    "spk": "47:01F5"
   },
   {
