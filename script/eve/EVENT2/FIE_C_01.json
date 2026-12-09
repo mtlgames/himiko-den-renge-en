@@ -1570,7 +1570,7 @@
    "id": "EVENT2/FIE_C_01@0280C",
    "kind": "line",
    "jp": "がーん！{wait}",
-   "en": "*Gong!*{wait}",
+   "en": "*Crushed!*{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT2/FIE_C_01@028CA",
    "kind": "line",
    "jp": "あら、明日は雨かしら？{wait}",
-   "en": "My, is it going to rain\ntomorrow?{wait}",
+   "en": "My, will wonders never cease?{wait}",
    "spk": "02:001F"
   },
   {

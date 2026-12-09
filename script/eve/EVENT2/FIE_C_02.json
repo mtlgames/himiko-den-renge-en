@@ -3824,7 +3824,7 @@
    "id": "EVENT2/FIE_C_02@0522F",
    "kind": "line",
    "jp": "ちょっと……近寄りがたいです{wait}",
-   "en": "It's just... a little hard to\napproach.{wait}",
+   "en": "You seem... a little hard to\napproach now.{wait}",
    "spk": "08:007F"
   },
   {
@@ -3922,7 +3922,7 @@
    "id": "EVENT2/FIE_C_02@05411",
    "kind": "line",
    "jp": "がーん！{wait}",
-   "en": "*Gong!*{wait}",
+   "en": "*Crushed!*{wait}",
    "spk": "0C:00C5"
   },
   {

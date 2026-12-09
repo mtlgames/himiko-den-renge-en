@@ -26,3 +26,18 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] docs/reviews/b007.review.md Minors (b007, b011, b012, 22)
 - [ ] docs/reviews/b013.review.md Minors (b013, b022, b023, 44)
 - [ ] docs/reviews/b026.review.md Minors (b026-b028, 15)
+- [ ] docs/reviews/b029.review.md Minors (b029-b031, 27)
+- [ ] docs/reviews/b032.review.md Minors (b032-b034, 19)
+- [ ] docs/reviews/b035.review.md Minors (b035-b037, 20)
+- [ ] docs/reviews/b038.review.md Minors (b038-b040, 18)
+- [ ] docs/reviews/b041.review.md Minors (b041-b043, 15)
+- [ ] docs/reviews/b044.review.md Minors (b044-b046, 51)
+- [ ] docs/reviews/b047.review.md Minors (b047-b049, 17)
+- [ ] docs/reviews/b050.review.md Minors (b050-b052, 27)
+- [ ] docs/reviews/b053.review.md Minors (b053-b055, 11)
+- [ ] docs/reviews/b056.review.md Minors (b056-b058, 20)
+- [ ] docs/reviews/b059.review.md Minors (b059-b061, 56)
+
+## Sweeps
+- [ ] `~` for ～ (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
+  or nothing. `grep -c "~" work/tl/*.out.tsv` found ~100 lines in session 29; fix each, merge --overwrite.

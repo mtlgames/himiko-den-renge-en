@@ -2494,7 +2494,7 @@
    "id": "EVENT1/FIE_C_03@0390F",
    "kind": "line",
    "jp": "そうおっしゃるということは\nなにか身に覚えがあるのでしょうね{wait}",
-   "en": "If you say so, then you must\nhave a guilty conscience.{wait}",
+   "en": "The very fact that you ask\nsuggests a guilty conscience.{wait}",
    "spk": "03:0037"
   },
   {
@@ -2886,7 +2886,7 @@
    "id": "EVENT1/FIE_C_03@03FC2",
    "kind": "line",
    "jp": "うん\nどうも君のことが気になってね{wait}",
-   "en": "Yeah. I just can't stop thinking\nabout you.{wait}",
+   "en": "Yeah. I've just been kind of\nworried about you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3649,14 +3649,14 @@
    "id": "EVENT1/FIE_C_03@04E6F",
    "kind": "line",
    "jp": "亜衣姉ちゃん、ひどいよ{wait}",
-   "en": "Ai-neechan, that's meaaan!{wait}",
+   "en": "Big sis Ai, that's meaaan!{wait}",
    "spk": "0B:00AB"
   },
   {
    "id": "EVENT1/FIE_C_03@04E8A",
    "kind": "line",
    "jp": "亜衣姉さまだって\n変なシュミしてるじゃない{wait}",
-   "en": "Well, you've got some weird\nhobbies yourself, Ai-neesama!{wait}",
+   "en": "Well, you've got some weird\nhobbies yourself, Sister Ai!{wait}",
    "spk": "0A:009C"
   },
   {
@@ -3901,7 +3901,7 @@
    "id": "EVENT1/FIE_C_03@05372",
    "kind": "line",
    "jp": "ありゃ？\nオレってそういうキャラ？{wait}",
-   "en": "Whoa, what? Is that my type?{wait}",
+   "en": "Whoa, what? Is that the kind of\nguy I am?{wait}",
    "spk": "13:FFFF"
   },
   {
