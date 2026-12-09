@@ -254,7 +254,7 @@
    "id": "EVENT2/REN_C_04@0082F",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT2/REN_C_04@009B5",
    "kind": "line",
    "jp": "わかったよ{wait}",
-   "en": "",
+   "en": "Okay, got it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT2/REN_C_04@009D5",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {

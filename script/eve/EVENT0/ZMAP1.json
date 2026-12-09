@@ -9,39 +9,39 @@
    "id": "EVENT0/ZMAP1@00219",
    "kind": "line",
    "jp": "記録しますか？",
-   "en": ""
+   "en": "Save your progress?"
   },
   {
    "id": "EVENT0/ZMAP1@00224",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
    "id": "EVENT0/ZMAP1@002BF",
    "kind": "line",
    "jp": "記録しますか？",
-   "en": ""
+   "en": "Save your progress?"
   },
   {
    "id": "EVENT0/ZMAP1@002CA",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
    "id": "EVENT0/ZMAP1@0032D",
    "kind": "line",
    "jp": "記録しますか？",
-   "en": ""
+   "en": "Save your progress?"
   },
   {
    "id": "EVENT0/ZMAP1@00338",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -639,91 +639,91 @@
    "id": "EVENT0/ZMAP1@01024",
    "kind": "line",
    "jp": "では、訓練を始めますぞ{wait}",
-   "en": "",
+   "en": "Now then, let us begin your\ntraining.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@0103A",
    "kind": "line",
    "jp": "ああ、頼むよ{wait}",
-   "en": "",
+   "en": "Yeah, I'm counting on you.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@0104E",
    "kind": "line",
    "jp": "では清瑞\n説明して差し上げなさい{wait}",
-   "en": "",
+   "en": "Now then, Seizui. Explain things\nto Kutani-sama.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01071",
    "kind": "line",
    "jp": "イヤだ{wait}",
-   "en": "",
+   "en": "No.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01081",
    "kind": "line",
    "jp": "こ、こら、清瑞！\nなんということを{wait}",
-   "en": "",
+   "en": "H-hey, Seizui! What a thing to\nsay!{wait}",
    "spk": "15:0127"
   },
   {
    "id": "EVENT0/ZMAP1@010A1",
    "kind": "line",
    "jp": "めんどうくさい\nだってこいつ、いくら言っても\nちっとも覚えようとしないし{wait}",
-   "en": "",
+   "en": "Too much trouble. No matter how\noften I tell this guy, he never\neven tries to learn.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@010CE",
    "kind": "line",
    "jp": "お、おい\n神の遣いに向かって\n「こいつ」はないだろ！{wait}",
-   "en": "",
+   "en": "H-hey! You don't call the\nMessenger of the Gods \"this\nguy\"!{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@010F8",
    "kind": "line",
    "jp": "神の遣いというなら、もう少し\n物覚えがよくなってくれると\n助かるんだがな{wait}",
-   "en": "",
+   "en": "If you're the Messenger of the\nGods, it would help if you\nlearned a little faster.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01129",
    "kind": "line",
    "jp": "こっ、こんの野郎～～{wait}",
-   "en": "",
+   "en": "Wh-why, you son of a...!{wait}",
    "spk": "13:010D"
   },
   {
    "id": "EVENT0/ZMAP1@01144",
    "kind": "line",
    "jp": "わたしは女だ\n野郎ではない{wait}",
-   "en": "",
+   "en": "I'm a woman. I'm nobody's son.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01160",
    "kind": "line",
    "jp": "いいかげんにしないか、清瑞！{wait}",
-   "en": "",
+   "en": "That's quite enough, Seizui!{wait}",
    "spk": "15:0127"
   },
   {
    "id": "EVENT0/ZMAP1@0117D",
    "kind": "line",
    "jp": "申し訳ありません、九峪様\nあとできつく言っておきますから\n大目に見てもらえませんか？{wait}",
-   "en": "",
+   "en": "My apologies, Kutani-sama. I'll\ngive her a stern talking-to\nlater...{wait}So might you overlook it this\nonce?{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@011B6",
    "kind": "line",
    "jp": "……まあ、いいか\nあとで、きっちり叱っとけよ{wait}",
-   "en": "",
+   "en": "...Well, fine. But you'd better\nchew her out good later.{wait}",
    "spk": "13:0113"
   },
   {
@@ -737,112 +737,112 @@
    "id": "EVENT0/ZMAP1@011F2",
    "kind": "line",
    "jp": "さあ、清瑞\nちゃんと九峪様に説明するんだ{wait}",
-   "en": "",
+   "en": "Now, Seizui. Explain things\nproperly to Kutani-sama.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01214",
    "kind": "line",
    "jp": "……わかりました\nよいか、神の使い殿{wait}",
-   "en": "",
+   "en": "...Understood. Listen well,\nhonored Messenger of the Gods.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0122C",
    "kind": "line",
    "jp": "戦術の基本は\nどれだけ上手に\n部隊を動かせるかという事だ{wait}",
-   "en": "",
+   "en": "The basis of tactics is how well\nyou can move your units.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0125C",
    "kind": "line",
    "jp": "部隊は戦場に入ると\n各々の意志で目標を決め\nそこへ向かって動き始める{wait}",
-   "en": "",
+   "en": "Once units enter the field, each\npicks its own target and starts\nmoving toward it.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01290",
    "kind": "line",
    "jp": "その目標を変えさせたり\n方術や道具を使わせるには\n命令を与えなければならない{wait}",
-   "en": "",
+   "en": "To change that target, or have\nthem use sorcery or items, you\nmust give orders.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@012C4",
    "kind": "line",
    "jp": "しかし、命令を出すといっても\nいつでも出来るわけではない\n準備が整ってなければ駄目だ{wait}",
-   "en": "",
+   "en": "But you can't give orders\nwhenever you like. Not unless\nthey're ready.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01302",
    "kind": "line",
    "jp": "顔の横にゲージがあるだろう\nそのゲージが一杯にならなければ\n命令は出せない{wait}",
-   "en": "",
+   "en": "See the gauge beside each face?\nUntil it fills up, you can't\ngive an order.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01335",
    "kind": "line",
    "jp": "つまり準備をしている状態\nというわけだ{wait}",
-   "en": "",
+   "en": "In other words, it shows they're\ngetting ready.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01356",
    "kind": "line",
    "jp": "戦いの目的は\nそこにいる敵の大将を倒す事だ\nすべての敵を倒す必要はない{wait}",
-   "en": "",
+   "en": "Your goal is to defeat the enemy\ngeneral. You need not defeat\nevery enemy.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01389",
    "kind": "line",
    "jp": "戦場で注意すべきは\nまず第一に、地形の影響だ{wait}",
-   "en": "",
+   "en": "On the field, the first thing to\nwatch out for is the terrain.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@013AD",
    "kind": "line",
    "jp": "地形によって\n移動の速さが違ってくるし\n戦闘は有利にも不利にもなる{wait}",
-   "en": "",
+   "en": "Terrain changes how fast units\nmove, and can make a fight\neasier or harder.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@013DD",
    "kind": "line",
    "jp": "それから、敵味方の兵士の間には\n“相性”というものがある{wait}",
-   "en": "",
+   "en": "Next, soldiers on either side\nhave \"affinities\" with each\nother.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01406",
    "kind": "line",
    "jp": "得意な敵と戦えば有利だが\n苦手な敵と戦うことになれば\n損害は大きくなるだろう{wait}",
-   "en": "",
+   "en": "Fight a foe you're strong\nagainst and you have the edge. A\nbad matchup costs you dearly.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0143C",
    "kind": "line",
    "jp": "だから、どの敵と、どの場所で\n戦わせればよいのかをよく考え、\n命令を与えることが必要なのだ{wait}",
-   "en": "",
+   "en": "So think hard about which enemy\nto fight, and where, then give\nyour orders.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01476",
    "kind": "line",
    "jp": "おおざっぱに言えばこういう事だ\nあとは実戦で覚えていくしか\nないだろう{wait}",
-   "en": "",
+   "en": "That's the rough idea. The rest\nyou'll just have to learn in\nreal battle.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@014C4",
    "kind": "line",
    "jp": "まだまだですな{wait}",
-   "en": "",
+   "en": "Still a long way to go, eh?{wait}",
    "spk": "15:0126"
   },
   {
@@ -856,56 +856,56 @@
    "id": "EVENT0/ZMAP1@014E1",
    "kind": "line",
    "jp": "（この男、ほんとに\n　神の遣いなのか？）{wait}",
-   "en": "",
+   "en": "(Is this man really the\nMessenger of the Gods?){wait}",
    "spk": "0D:00D2"
   },
   {
    "id": "EVENT0/ZMAP1@01507",
    "kind": "line",
    "jp": "九峪様は、たまたま調子が\n出なかっただけだろう\n訓練は日を改めてすればいい{wait}",
-   "en": "",
+   "en": "Kutani-sama simply wasn't at his\nbest today. We can train again\nanother day.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@0153F",
    "kind": "line",
    "jp": "さあ、今日のところは\n里へ戻るとしましょう{wait}",
-   "en": "",
+   "en": "Come, let us head back to the\nvillage for today.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01568",
    "kind": "line",
    "jp": "うむ、その調子ですぞ{wait}",
-   "en": "",
+   "en": "Mm, that's the spirit!{wait}",
    "spk": "15:0128"
   },
   {
    "id": "EVENT0/ZMAP1@01582",
    "kind": "line",
    "jp": "このくらいやってもらわなくては\nこちらが困る{wait}",
-   "en": "",
+   "en": "If you couldn't manage at least\nthis much, we'd be in trouble.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@015A0",
    "kind": "line",
    "jp": "むっ{wait}",
-   "en": "",
+   "en": "Hmph.{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@015AF",
    "kind": "line",
    "jp": "さ、さあ、今日は\nこれぐらいにしておきましょう{wait}",
-   "en": "",
+   "en": "W-well then, let us call it a\nday here.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@015D0",
    "kind": "line",
    "jp": "ああ{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:0113"
   },
   {
@@ -919,385 +919,385 @@
    "id": "EVENT0/ZMAP1@015EA",
    "kind": "line",
    "jp": "では帰るとしますか{wait}",
-   "en": "",
+   "en": "Shall we head home, then?{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01627",
    "kind": "line",
    "jp": "見つけたぞ、耶麻台国の落人ども\nこんなところに\n隠れ住んでいたとはな{wait}",
-   "en": "",
+   "en": "Found you, you Yamatai\nstragglers. So this is where\nyou've been hiding.{wait}",
    "spk": "46:01FF"
   },
   {
    "id": "EVENT0/ZMAP1@0165F",
    "kind": "line",
    "jp": "いかがいたしますか？{wait}",
-   "en": "",
+   "en": "What are your orders?{wait}",
    "spk": "47:01F3"
   },
   {
    "id": "EVENT0/ZMAP1@01676",
    "kind": "line",
    "jp": "どうもこうもない\n見つけしだい殺せと言われておる{wait}",
-   "en": "",
+   "en": "Nothing to discuss. Our orders\nare to kill them on sight.{wait}",
    "spk": "46:01FF"
   },
   {
    "id": "EVENT0/ZMAP1@016BB",
    "kind": "line",
    "jp": "禍つ八嶋の暗き底より這い出よ\n魔界の獣ども{wait}",
-   "en": "",
+   "en": "Crawl forth from the dark depths\nof the Magatsu Yashima, beasts\nof the Demon World!{wait}",
    "spk": "46:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@016E3",
    "kind": "line",
    "jp": "我に与えよ\nその力{wait}",
-   "en": "",
+   "en": "Grant me... your power.{wait}",
    "spk": "46:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@016F8",
    "kind": "line",
    "jp": "さすれば我は与えん\n血と肉と骨{wait}",
-   "en": "",
+   "en": "And I shall grant you in\nreturn... blood, flesh, and\nbone.{wait}",
    "spk": "46:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01719",
    "kind": "line",
    "jp": "「奴狼！」{wait}",
-   "en": "",
+   "en": "\"Doro!\"{wait}",
    "spk": "46:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01732",
    "kind": "line",
    "jp": "ここは……神社……だよな\nずいぶんとボロいけど{wait}",
-   "en": "",
+   "en": "This is... a shrine... right?\nIt's pretty run-down, though.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@01759",
    "kind": "line",
    "jp": "……ええ……\nここも耶麻台国滅亡のおりに\n狗根国に襲撃され……{wait}",
-   "en": "",
+   "en": "...Yes... When Yamatai fell,\nthis place too was attacked by\nKukone...{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@0178C",
    "kind": "line",
    "jp": "無惨にも破壊されて\nしまったのです……{wait}",
-   "en": "",
+   "en": "...and cruelly destroyed...{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@017B3",
    "kind": "line",
    "jp": "かつてはここで子供たちに\n言葉や文字などを\n教えたりもしていたのですが{wait}",
-   "en": "",
+   "en": "Once, children were taught\nspeech and letters here.{wait}",
    "spk": "15:0127"
   },
   {
    "id": "EVENT0/ZMAP1@017E4",
    "kind": "line",
    "jp": "ああ、こっちの世界の\n学校ってことか……{wait}",
-   "en": "",
+   "en": "Oh, so it's like a school, in\nthis world...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@01809",
    "kind": "line",
    "jp": "がっこう……？{wait}",
-   "en": "",
+   "en": "School...?{wait}",
    "spk": "15:012C"
   },
   {
    "id": "EVENT0/ZMAP1@01817",
    "kind": "line",
    "jp": "そう、勉強するところさ\nオレも行ってたんだぜ{wait}",
-   "en": "",
+   "en": "Yeah, a place where you study. I\nused to go to one, y'know.{wait}",
    "spk": "13:0117"
   },
   {
    "id": "EVENT0/ZMAP1@0183E",
    "kind": "line",
    "jp": "ふーん\nおまえも勉強するのか{wait}",
-   "en": "",
+   "en": "Huh. So even you study.{wait}",
    "spk": "0D:00D2"
   },
   {
    "id": "EVENT0/ZMAP1@01855",
    "kind": "line",
    "jp": "え？　今、なにか言った？{wait}",
-   "en": "",
+   "en": "Huh? Did you say something just\nnow?{wait}",
    "spk": "13:0116"
   },
   {
    "id": "EVENT0/ZMAP1@01870",
    "kind": "line",
    "jp": "いいや、なにも{wait}",
-   "en": "",
+   "en": "No, nothing.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0187E",
    "kind": "line",
    "jp": "あ～あ……今頃、何時間目だろ？\nいつもなら、学食のカレーパン\n食ってる頃かもなあ{wait}",
-   "en": "",
+   "en": "Man... What period would it be\nright now? Normally I'd be\neating a cafeteria curry bun.{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT0/ZMAP1@018BB",
    "kind": "line",
    "jp": "（そう言えば、日魅子元気かな？\n　少しくらいはオレのこと心配して\n　くれてんだろーなあ？）{wait}",
-   "en": "",
+   "en": "(Come to think of it, is Himiko\ndoing okay?){wait}(She's gotta be at least a\nlittle worried about me...\nright?){wait}",
    "spk": "13:010E"
   },
   {
    "id": "EVENT0/ZMAP1@018FC",
    "kind": "line",
    "jp": "（オレが急にいなくなって、毎夜\n　枕を涙でぬらしたりしてるかも\n　……それはないか）{wait}",
-   "en": "",
+   "en": "(Maybe since I vanished, she's\nbeen crying into her pillow\nevery night... Yeah, right.){wait}",
    "spk": "13:0115"
   },
   {
    "id": "EVENT0/ZMAP1@01934",
    "kind": "line",
    "jp": "ま、悩んでてもしょーがない！\n早く女王を見つけないとな\nよっしゃ、がんばるぞ！{wait}",
-   "en": "",
+   "en": "Well, no use worrying! Gotta\nfind the queen fast. All right,\nlet's do this!{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT0/ZMAP1@0196C",
    "kind": "line",
    "jp": "頼もしいお言葉ですな\nその調子で、戦闘の訓練の方も\nよろしくお願いしますぞ{wait}",
-   "en": "",
+   "en": "Reassuring words indeed. Bring\nthat same spirit to your combat\ntraining, if you please.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01A19",
    "kind": "line",
    "jp": "こ、これは……{wait}",
-   "en": "",
+   "en": "Th-This is...{wait}",
    "spk": "15:012A"
   },
   {
    "id": "EVENT0/ZMAP1@01A2D",
    "kind": "line",
    "jp": "ふっふっふっ\n見張っていたかいが\nあったというものだ{wait}",
-   "en": "",
+   "en": "Heh heh heh... Keeping watch has\npaid off after all.{wait}",
    "spk": "46:01FF"
   },
   {
    "id": "EVENT0/ZMAP1@01A55",
    "kind": "line",
    "jp": "村を襲ったのは\nおまえたちか……{wait}",
-   "en": "",
+   "en": "So it was you who attacked the\nvillage...{wait}",
    "spk": "15:0127"
   },
   {
    "id": "EVENT0/ZMAP1@01A74",
    "kind": "line",
    "jp": "くっくくく、だとしたら？{wait}",
-   "en": "",
+   "en": "Heh heh heh... And what if it\nwas?{wait}",
    "spk": "46:01FF"
   },
   {
    "id": "EVENT0/ZMAP1@01A8D",
    "kind": "line",
    "jp": "……許さん!!{wait}",
-   "en": "",
+   "en": "...I won't forgive you!!{wait}",
    "spk": "15:012B"
   },
   {
    "id": "EVENT0/ZMAP1@01AA2",
    "kind": "line",
    "jp": "バカめ、許さんのはこちらだ\n耶麻台国の残党は\n一人も生かしてはおかん！{wait}",
-   "en": "",
+   "en": "Fool, it's I who won't forgive\nyou! Not one Yamatai straggler\nwill be left alive!{wait}",
    "spk": "46:01FF"
   },
   {
    "id": "EVENT0/ZMAP1@01AD6",
    "kind": "line",
    "jp": "え？　ちょ、ちょっと待て！\n皆殺しって、オレらを？{wait}",
-   "en": "",
+   "en": "Huh? W-wait a sec! Kill\neveryone... including us?{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@01AFF",
    "kind": "line",
    "jp": "いよいよ、あんたの訓練の成果を\n試すときが来たようだな{wait}",
-   "en": "",
+   "en": "Looks like it's finally time to\nput your training to the test.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01B27",
    "kind": "line",
    "jp": "恐ろしいことを冷静な顔で言うな！\n訓練と違って、切られたらホントに\n死ぬんだろっ!?{wait}",
-   "en": "",
+   "en": "Don't say scary stuff with a\nstraight face!{wait}This isn't training! If I get\ncut, I'll really die, won't I!?{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/ZMAP1@01B68",
    "kind": "line",
    "jp": "もちろんだ\n……油断するな！{wait}",
-   "en": "",
+   "en": "Of course. ...Stay sharp!{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01B90",
    "kind": "line",
    "jp": "誰かいる……{wait}",
-   "en": "",
+   "en": "Someone's here...{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01B9E",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/ZMAP1@01BB3",
    "kind": "line",
    "jp": "ほほお\nわしの気配に気づくとは{wait}",
-   "en": "",
+   "en": "Hoho... So you sensed my\npresence.{wait}",
    "spk": "04:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01BCD",
    "kind": "line",
    "jp": "誰だてめえ!?{wait}",
-   "en": "",
+   "en": "Who the hell are you!?{wait}",
    "spk": "13:0118"
   },
   {
    "id": "EVENT0/ZMAP1@01C58",
    "kind": "line",
    "jp": "わしは狗根国の左道士監・蛇渇{wait}",
-   "en": "",
+   "en": "I am Jakatsu, Overseer of\nKukone's Sado sorcerers.{wait}",
    "spk": "2B:018F"
   },
   {
    "id": "EVENT0/ZMAP1@01C78",
    "kind": "line",
    "jp": "おぬしら、何者だ\n部隊長、いや、軍団長にも\n匹敵する力量の持ち主と見た{wait}",
-   "en": "",
+   "en": "Who are you? Your strength\nrivals a unit captain's... no, a\nlegion commander's.{wait}",
    "spk": "2B:018F"
   },
   {
    "id": "EVENT0/ZMAP1@01CB2",
    "kind": "line",
    "jp": "……耶麻台国が滅亡した後も\n各地にその残党が潜み\nいまだに我らに抵抗しておる{wait}",
-   "en": "",
+   "en": "...Even after Yamatai fell, its\nremnants lurk all over and still\nresist us.{wait}",
    "spk": "2B:018F"
   },
   {
    "id": "EVENT0/ZMAP1@01CF0",
    "kind": "line",
    "jp": "殺さなくては……\nおぬしらのような者は\n抹殺せねばならない{wait}",
-   "en": "",
+   "en": "They must die... Those like you\nmust be wiped out.{wait}",
    "spk": "2B:018F"
   },
   {
    "id": "EVENT0/ZMAP1@01D1A",
    "kind": "line",
    "jp": "わしが見つけた以上\n逃がしはせんよ\n覚悟するがよい{wait}",
-   "en": "",
+   "en": "Now that I've found you, I won't\nlet you escape. Prepare\nyourselves.{wait}",
    "spk": "2B:018F"
   },
   {
    "id": "EVENT0/ZMAP1@01D50",
    "kind": "line",
    "jp": "お逃げ下さい……{wait}",
-   "en": "",
+   "en": "Please, flee...{wait}",
    "spk": "15:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01D61",
    "kind": "line",
    "jp": "おっさん！{wait}",
-   "en": "",
+   "en": "Old man!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01D73",
    "kind": "line",
    "jp": "行け、清瑞{wait}",
-   "en": "",
+   "en": "Go, Seizui.{wait}",
    "spk": "15:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01D8B",
    "kind": "line",
    "jp": "……おい、行くぞ{wait}",
-   "en": "",
+   "en": "...Hey, let's go.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01D9C",
    "kind": "line",
    "jp": "だってよ……{wait}",
-   "en": "",
+   "en": "But...{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@01DAF",
    "kind": "line",
    "jp": "いいから来るんだ!!{wait}",
-   "en": "",
+   "en": "Just come on!!{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@01DDA",
    "kind": "line",
    "jp": "ここいらへんが\n潮時というやつかもしれんな{wait}",
-   "en": "",
+   "en": "Perhaps this is where it ends\nfor me.{wait}",
    "spk": "15:0128"
   },
   {
    "id": "EVENT0/ZMAP1@01DFE",
    "kind": "line",
    "jp": "狗根国の左道士監が相手なら\n不足はない{wait}",
-   "en": "",
+   "en": "If my foe is Kukone's Overseer\nof Sado sorcerers, he's worthy\nenough.{wait}",
    "spk": "15:0126"
   },
   {
    "id": "EVENT0/ZMAP1@01E29",
    "kind": "line",
    "jp": "行くぞ！{wait}",
-   "en": "",
+   "en": "Here I come!{wait}",
    "spk": "15:0127"
   },
   {
    "id": "EVENT0/ZMAP1@01E71",
    "kind": "line",
    "jp": "消えた火魅子様を求め\n九洲各地を渡り歩いたが\nついに見つけることはできなかった{wait}",
-   "en": "",
+   "en": "I wandered all Kyushu seeking\nthe lost Himiko-sama, but never\ndid find her.{wait}",
    "spk": "15:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01EB5",
    "kind": "line",
    "jp": "早くに竜人族に引き取られた\n藤那様は、竜人族共々、狗根国の\n追及を逃れて姿を隠しておられる{wait}",
-   "en": "",
+   "en": "Fujina-sama, taken in early by\nthe dragonfolk, hides with them,\nevading Kukone's pursuit.{wait}",
    "spk": "15:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01F01",
    "kind": "line",
    "jp": "宗像神社に引き取られた星華様も\n神社が狗根国に取りつぶされて以来\n消息を聞かない{wait}",
-   "en": "",
+   "en": "Seika-sama was taken in by\nMunakata Shrine...{wait}...but since Kukone crushed the\nshrine, there's been no word of\nher.{wait}",
    "spk": "15:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01F4F",
    "kind": "line",
    "jp": "それ以外の王家の血を引く\n三人の赤子は落城のどさくさで\n行方知れずになっている……{wait}",
-   "en": "",
+   "en": "And the other three infants of\nroyal blood vanished in the\nchaos when the castle fell...{wait}",
    "spk": "15:FFFF"
   },
   {
@@ -2179,7 +2179,7 @@
    "id": "EVENT0/ZMAP1@0323F",
    "kind": "line",
    "jp": "そうそう{wait}",
-   "en": "",
+   "en": "Yep, yep.{wait}",
    "spk": "35:01BE"
   },
   {
@@ -2669,7 +2669,7 @@
    "id": "EVENT0/ZMAP1@03D87",
    "kind": "line",
    "jp": "蛇渇様！\nなぜこのようなところに？{wait}",
-   "en": "Dakatsu-sama! What brings you\nhere?{wait}",
+   "en": "Jakatsu-sama! What brings you\nhere?{wait}",
    "spk": "40:FFFF"
   },
   {
@@ -2725,7 +2725,7 @@
    "id": "EVENT0/ZMAP1@03F00",
    "kind": "line",
    "jp": "蛇渇様……そのお怪我は？\nまさか、そやつらに？{wait}",
-   "en": "Dakatsu-sama... That wound?\nDon't tell me they did that?{wait}",
+   "en": "Jakatsu-sama... That wound?\nDon't tell me they did that?{wait}",
    "spk": "40:01F1"
   },
   {
@@ -2760,7 +2760,7 @@
    "id": "EVENT0/ZMAP1@03FB1",
    "kind": "line",
    "jp": "はっ！　た、ただちに！\nところで、この娘たちの始末は\nどういたしましょう、蛇渇様？{wait}",
-   "en": "Yes, sir! A-at once! By the way,\nwhat shall we do with these\ngirls, Dakatsu-sama?{wait}",
+   "en": "Yes, sir! A-at once! By the way,\nwhat shall we do with these\ngirls, Jakatsu-sama?{wait}",
    "spk": "40:01F1"
   },
   {
@@ -2781,7 +2781,7 @@
    "id": "EVENT0/ZMAP1@0404E",
    "kind": "line",
    "jp": "蛇渇の奴！　自分で耶麻台国の者を\n取り逃しながら、その始末をわしに\n押しつけおって！　許せん!!{wait}",
-   "en": "That Dakatsu! He let the Yamatai\nlot slip away himself...{wait}...and then he dumps the cleanup\non me! Unforgivable!!{wait}",
+   "en": "That Jakatsu! He let the Yamatai\nlot slip away himself...{wait}...and then he dumps the cleanup\non me! Unforgivable!!{wait}",
    "spk": "40:01EF"
   },
   {
@@ -3523,35 +3523,35 @@
    "id": "EVENT0/ZMAP1@0503E",
    "kind": "line",
    "jp": "あん？\nなんか用か、清瑞？{wait}",
-   "en": "",
+   "en": "Huh? You want something, Seizui?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@0505B",
    "kind": "line",
    "jp": "用があるから呼んだんだ{wait}",
-   "en": "",
+   "en": "I called you because I want\nsomething.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0506F",
    "kind": "line",
    "jp": "むっ\nあのな「九峪」はないだろ\n清瑞{wait}",
-   "en": "",
+   "en": "Hey... Look, don't just call me\n\"Kutani,\" Seizui.{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@05092",
    "kind": "line",
    "jp": "では、なんと呼べばいい？{wait}",
-   "en": "",
+   "en": "Then what should I call you?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@050A7",
    "kind": "line",
    "jp": "まあ「九峪様」だろうな{wait}",
-   "en": "",
+   "en": "Well, \"Kutani-sama,\" I'd say.{wait}",
    "spk": "13:0117"
   },
   {
@@ -3565,231 +3565,231 @@
    "id": "EVENT0/ZMAP1@050D1",
    "kind": "line",
    "jp": "うんうん{wait}",
-   "en": "",
+   "en": "Yep, yep.{wait}",
    "spk": "13:0117"
   },
   {
    "id": "EVENT0/ZMAP1@050DC",
    "kind": "line",
    "jp": "で、なんだ？{wait}",
-   "en": "",
+   "en": "So, what is it?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@050EF",
    "kind": "line",
    "jp": "我々の挙兵に協力したいという\n武将が何人か城を\n訪ねてきているが会ってみるか？{wait}",
-   "en": "",
+   "en": "Some warriors who want to join\nour uprising have come to the\ncastle. Will you see them?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0512A",
    "kind": "line",
    "jp": "もちろんだとも\nすぐ行くよ{wait}",
-   "en": "",
+   "en": "Of course I will. I'll be right\nthere.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05154",
    "kind": "line",
    "jp": "訪ねてきたのは、この三人だ{wait}",
-   "en": "",
+   "en": "These are the three who came.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0516B",
    "kind": "line",
    "jp": "順番に話を聞こう\nまず、あんたは誰だい？{wait}",
-   "en": "",
+   "en": "Let's hear from you one at a\ntime. First, who are you?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05191",
    "kind": "line",
    "jp": "嵩虎と言います\n私の父は以前に耶麻台国で\n役人をしていました{wait}",
-   "en": "",
+   "en": "My name is Suko. My father was\nonce an official of Yamatai.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT0/ZMAP1@051C5",
    "kind": "line",
    "jp": "実はどちらかというと\n内政や実務の方が得意なんです{wait}",
-   "en": "",
+   "en": "To be honest, I'm better at\nadministration and practical\naffairs.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT0/ZMAP1@051EF",
    "kind": "line",
    "jp": "でも、耶麻台国復興にかける熱意は\n誰にも負けません{wait}",
-   "en": "",
+   "en": "But no one can match my passion\nfor restoring Yamatai.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT0/ZMAP1@05219",
    "kind": "line",
    "jp": "オレは九峪\nまあ、今後ともよろしく{wait}",
-   "en": "",
+   "en": "I'm Kutani. Well, glad to have\nyou aboard.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@0523B",
    "kind": "line",
    "jp": "よろしくお願いします{wait}",
-   "en": "",
+   "en": "The pleasure is mine.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT0/ZMAP1@0524D",
    "kind": "line",
    "jp": "次に……あんたは？{wait}",
-   "en": "",
+   "en": "Next... who are you?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05264",
    "kind": "line",
    "jp": "わしは砥部\n北の国から交易に来た{wait}",
-   "en": "",
+   "en": "Me Tobe. Come from north\ncountry, to trade.{wait}",
    "spk": "19:0133"
   },
   {
    "id": "EVENT0/ZMAP1@05284",
    "kind": "line",
    "jp": "わしらの船、途中で\n狗根国の奴らに襲われた{wait}",
-   "en": "",
+   "en": "Our ship, on the way, Kukone men\nattack it.{wait}",
    "spk": "19:0133"
   },
   {
    "id": "EVENT0/ZMAP1@052AA",
    "kind": "line",
    "jp": "仲間、大勢おぼれ死んだ\nわしはみなの仇、討ちたい\nどうだ、仲間にしてくれないか？{wait}",
-   "en": "",
+   "en": "Many friends, drown dead. I want\nrevenge for all. How about? You\ntake me in?{wait}",
    "spk": "19:0133"
   },
   {
    "id": "EVENT0/ZMAP1@052E3",
    "kind": "line",
    "jp": "いいともさ{wait}",
-   "en": "",
+   "en": "Sure thing.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@052EB",
    "kind": "line",
    "jp": "オレは、ここの総大将の九峪\n頼りにしてるぜ{wait}",
-   "en": "",
+   "en": "I'm Kutani, the commander here.\nI'm counting on you.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05314",
    "kind": "line",
    "jp": "まかせてくれ{wait}",
-   "en": "",
+   "en": "Leave to me.{wait}",
    "spk": "19:0133"
   },
   {
    "id": "EVENT0/ZMAP1@05321",
    "kind": "line",
    "jp": "えーっと、それから……{wait}",
-   "en": "",
+   "en": "Uh, and next...{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05339",
    "kind": "line",
    "jp": "はあい、虎桃でーす\nきっときっとお役に立ちますぅ\nねっ、仲間に入れて{wait}",
-   "en": "",
+   "en": "Hiii, I'm Kotooo! I'll be\nsuper-duper useful! C'mon, let\nme join~{wait}",
    "spk": "12:0107"
   },
   {
    "id": "EVENT0/ZMAP1@0536A",
    "kind": "line",
    "jp": "なんだか、ずいぶんと\n軽いやつだな\nだいじょうぶかな{wait}",
-   "en": "",
+   "en": "She's sure a flighty one... Is\nshe gonna be okay?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT0/ZMAP1@05395",
    "kind": "line",
    "jp": "あー、今\n変なこと考えたでしょ？{wait}",
-   "en": "",
+   "en": "Ah, you just thought something\nrude, didn't you?{wait}",
    "spk": "12:0109"
   },
   {
    "id": "EVENT0/ZMAP1@053AF",
    "kind": "line",
    "jp": "そ、そんなことないぞ{wait}",
-   "en": "",
+   "en": "N-no, I didn't!{wait}",
    "spk": "13:0111"
   },
   {
    "id": "EVENT0/ZMAP1@053C7",
    "kind": "line",
    "jp": "ほんと？{wait}",
-   "en": "",
+   "en": "Really?{wait}",
    "spk": "12:0106"
   },
   {
    "id": "EVENT0/ZMAP1@053D2",
    "kind": "line",
    "jp": "ほんと、ほんと{wait}",
-   "en": "",
+   "en": "Really, really.{wait}",
    "spk": "13:0111"
   },
   {
    "id": "EVENT0/ZMAP1@053E6",
    "kind": "line",
    "jp": "じゃあ、入れてくれる？{wait}",
-   "en": "",
+   "en": "So you'll let me join?{wait}",
    "spk": "12:0106"
   },
   {
    "id": "EVENT0/ZMAP1@053FA",
    "kind": "line",
    "jp": "あ……ああ{wait}",
-   "en": "",
+   "en": "Uh... yeah.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@0540C",
    "kind": "line",
    "jp": "ありがと\nあたしを仲間にしたら\nそのうちいいことがあるから{wait}",
-   "en": "",
+   "en": "Thanks! If you take me in,\nsomething nice'll happen for you\none of these days.{wait}",
    "spk": "12:0106"
   },
   {
    "id": "EVENT0/ZMAP1@05432",
    "kind": "line",
    "jp": "いいことって、なんだ？{wait}",
-   "en": "",
+   "en": "Something nice? Like what?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@0544A",
    "kind": "line",
    "jp": "バカね、そんなこと\n女に言わせるなんて{wait}",
-   "en": "",
+   "en": "Silly. Making a woman say that\nout loud...{wait}",
    "spk": "12:0108"
   },
   {
    "id": "EVENT0/ZMAP1@05467",
    "kind": "line",
    "jp": "（なに言ってるんだ、こいつ!?）{wait}",
-   "en": "",
+   "en": "(What is she even talking\nabout!?){wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@05481",
    "kind": "line",
    "jp": "と、ところで、どうして\nオレたちの仲間に\n加わろうと思ったんだ？{wait}",
-   "en": "",
+   "en": "S-so anyway, why'd you decide to\njoin up with us?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@054B2",
    "kind": "line",
    "jp": "あん、そんなこと、女の子に\n訊くもんじゃないわよ{wait}",
-   "en": "",
+   "en": "Oh, come on, that's not\nsomething you ask a girl.{wait}",
    "spk": "12:0108"
   },
   {
@@ -3803,14 +3803,14 @@
    "id": "EVENT0/ZMAP1@054E5",
    "kind": "line",
    "jp": "よ・ろ・し・く・ねっ{wait}",
-   "en": "",
+   "en": "Take. Good. Care. Of. Me~{wait}",
    "spk": "12:0108"
   },
   {
    "id": "EVENT0/ZMAP1@054F6",
    "kind": "line",
    "jp": "……なんだかわからない\nヤツもいるが、とりあえず\n三人とも頼むぜ！{wait}",
-   "en": "",
+   "en": "...One of you I can't figure\nout, but anyway, I'm counting on\nall three of you!{wait}",
    "spk": "13:010A"
   },
   {
@@ -3824,112 +3824,112 @@
    "id": "EVENT0/ZMAP1@05549",
    "kind": "line",
    "jp": "だから「九峪様」だろってば！{wait}",
-   "en": "",
+   "en": "I told you, it's \"Kutani-sama\"!{wait}",
    "spk": "13:0116"
   },
   {
    "id": "EVENT0/ZMAP1@05567",
    "kind": "line",
    "jp": "この世に二人といない\nすばらしく偉い神の遣いで\nあらせられる九峪様{wait}",
-   "en": "",
+   "en": "Kutani-sama, the one and only,\nthe most wondrously exalted\nMessenger of the Gods.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@05598",
    "kind": "line",
    "jp": "……わかった\nもう「九峪」でいいよ{wait}",
-   "en": "",
+   "en": "...Okay, fine. Just \"Kutani\" is\nfine.{wait}",
    "spk": "13:0111"
   },
   {
    "id": "EVENT0/ZMAP1@055B8",
    "kind": "line",
    "jp": "そうか\nそれならそう呼ばせてもらおう\n……九峪{wait}",
-   "en": "",
+   "en": "I see. Then that is what I'll\ncall you. ...Kutani.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@055D9",
    "kind": "line",
    "jp": "はいよ{wait}",
-   "en": "",
+   "en": "Yeah, yeah.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@055E9",
    "kind": "line",
    "jp": "我々の挙兵の知らせを聞きつけ\n近隣の村から一般兵の志願者が\n続々と集まってきているようだ{wait}",
-   "en": "",
+   "en": "Word of our uprising has spread.\nVolunteers from nearby villages\nkeep pouring in.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@0562E",
    "kind": "line",
    "jp": "そうか、そいつは助かる\n武将が増えて兵の補充が\n必要だったところだからな{wait}",
-   "en": "",
+   "en": "Really? That's a big help. With\nmore officers, we needed more\ntroops to go around.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@0565E",
    "kind": "line",
    "jp": "そっちの処理はたのんだぜ、清瑞{wait}",
-   "en": "",
+   "en": "I'll leave that side of things\nto you, Seizui.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05689",
    "kind": "line",
    "jp": "ねえねえ、九峪{wait}",
-   "en": "",
+   "en": "Hey, hey, Kutani.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@05699",
    "kind": "line",
    "jp": "なんだよ？{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@056AB",
    "kind": "line",
    "jp": "この先、いくつもの城を\n攻めたり守ったり\nしなけりゃいけなくなるから……{wait}",
-   "en": "",
+   "en": "From here on, you're gonna have\nto attack and defend a whole\nbunch of castles...{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@056DC",
    "kind": "line",
    "jp": "いくつか軍団を作っておいた方が\nいいと思うよ{wait}",
-   "en": "",
+   "en": "So I think you'd better set up a\nfew armies.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@056FE",
    "kind": "line",
    "jp": "そんなもんかな{wait}",
-   "en": "",
+   "en": "You think so?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@05712",
    "kind": "line",
    "jp": "じゃ、説明するね\nよく聞いてよ{wait}",
-   "en": "",
+   "en": "Okay, I'll explain. Listen up.{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@0572E",
    "kind": "line",
    "jp": "まず、九峪の率いる軍団を\n第一軍団としよう{wait}",
-   "en": "",
+   "en": "First, let's make the army\nKutani leads the First Army.{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@0575C",
    "kind": "line",
    "jp": "あとは、女王の資格のある娘を\nそれぞれ軍団長として\n互いに競わせるのがいいと思うな{wait}",
-   "en": "",
+   "en": "Then I think each girl who's fit\nto be queen should lead an army,\nand they can compete.{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -3943,98 +3943,98 @@
    "id": "EVENT0/ZMAP1@057A8",
    "kind": "line",
    "jp": "そう　耶麻台国復興の暁には\nあの中の誰かに女王になって\nもらわなくちゃいけないんだから{wait}",
-   "en": "",
+   "en": "Yeah. When Yamatai's restored,\none of them's gonna have to\nbecome queen, after all.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@057E4",
    "kind": "line",
    "jp": "そうだな　そうでないと\nオレは還れないんだものな{wait}",
-   "en": "",
+   "en": "Right. Otherwise I can never go\nhome.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@0580D",
    "kind": "line",
    "jp": "伊万里を第二軍団長としよう\n必然的に上乃は第二軍団所属ね{wait}",
-   "en": "",
+   "en": "Let's make Imari leader of the\nSecond Army. So naturally,\nUeno's in the Second Army too.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@0584C",
    "kind": "line",
    "jp": "お次が志野　彼女が第三軍団長で\n珠洲が同じく第三軍団所属さ{wait}",
-   "en": "",
+   "en": "Next up is Shino. She leads the\nThird Army, and Suzu's in the\nThird Army too.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05883",
    "kind": "line",
    "jp": "なるほど{wait}",
-   "en": "",
+   "en": "Got it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05894",
    "kind": "line",
    "jp": "あとは、今いる武将を\nどの軍団に振り分けるかだな{wait}",
-   "en": "",
+   "en": "All that's left is to split the\nofficers we've got between the\narmies.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@058C0",
    "kind": "line",
    "jp": "今後、行動は軍団単位で行うんだ{wait}",
-   "en": "",
+   "en": "From now on, you'll act army by\narmy.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@058DF",
    "kind": "line",
    "jp": "わかったよ{wait}",
-   "en": "",
+   "en": "Okay, got it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@058F4",
    "kind": "line",
    "jp": "いよいよだね{wait}",
-   "en": "",
+   "en": "This is it, huh?{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@05901",
    "kind": "line",
    "jp": "なにが？{wait}",
-   "en": "",
+   "en": "What is?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05912",
    "kind": "line",
    "jp": "なにがって、狗根国との\n本格的な戦いが\nいよいよ始まるってことだよ{wait}",
-   "en": "",
+   "en": "\"What is?\" I mean the real war\nwith Kukone is finally starting!{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@05942",
    "kind": "line",
    "jp": "ああ、そうか\nそうだよな{wait}",
-   "en": "",
+   "en": "Oh, right. Yeah, I guess so.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@0595B",
    "kind": "line",
    "jp": "なんか気のない返事{wait}",
-   "en": "",
+   "en": "Geez, what a halfhearted answer.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@05970",
    "kind": "line",
    "jp": "しっかりしてよね\n耶麻台国復興は九峪の肩に\nかかってるんだよ{wait}",
-   "en": "",
+   "en": "Get it together! Restoring\nYamatai is riding on your\nshoulders, Kutani!{wait}",
    "spk": "35:01B4"
   },
   {
@@ -4048,14 +4048,14 @@
    "id": "EVENT0/ZMAP1@059AF",
    "kind": "line",
    "jp": "あ、ちょっと、九峪\nどこ行くのさ？{wait}",
-   "en": "",
+   "en": "Hey, wait, Kutani! Where are you\ngoing?{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@059CA",
    "kind": "line",
    "jp": "ちょっと、な{wait}",
-   "en": "",
+   "en": "Just... somewhere.{wait}",
    "spk": "13:010A"
   },
   {

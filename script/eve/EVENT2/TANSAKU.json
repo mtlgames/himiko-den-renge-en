@@ -632,7 +632,7 @@
    "id": "EVENT2/TANSAKU@01377",
    "kind": "line",
    "jp": "ちぇ、つまんないな{wait}",
-   "en": "",
+   "en": "Tch, you're no fun.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT2/TANSAKU@01412",
    "kind": "line",
    "jp": "わっ！{wait}",
-   "en": "",
+   "en": "Whoa!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT2/TANSAKU@019DD",
    "kind": "line",
    "jp": "ありがとうございます！{wait}",
-   "en": "",
+   "en": "Thank you very much!{wait}",
    "spk": "02:001B"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT2/TANSAKU@02D9C",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT2/TANSAKU@02FB5",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2081,7 +2081,7 @@
    "id": "EVENT2/TANSAKU@031E3",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2137,7 +2137,7 @@
    "id": "EVENT2/TANSAKU@0333D",
    "kind": "line",
    "jp": "へえ……{wait}",
-   "en": "",
+   "en": "Wow...{wait}",
    "spk": "13:011B"
   },
   {
@@ -2165,7 +2165,7 @@
    "id": "EVENT2/TANSAKU@033A1",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2284,7 +2284,7 @@
    "id": "EVENT2/TANSAKU@035CE",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2382,7 +2382,7 @@
    "id": "EVENT2/TANSAKU@037C7",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2452,7 +2452,7 @@
    "id": "EVENT2/TANSAKU@03924",
    "kind": "line",
    "jp": "オレ？{wait}",
-   "en": "",
+   "en": "Me?{wait}",
    "spk": "13:0115"
   },
   {
@@ -2480,7 +2480,7 @@
    "id": "EVENT2/TANSAKU@0398E",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2606,7 +2606,7 @@
    "id": "EVENT2/TANSAKU@03BAD",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT2/TANSAKU@03D46",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT2/TANSAKU@03F0F",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2914,7 +2914,7 @@
    "id": "EVENT2/TANSAKU@040F8",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT2/TANSAKU@0428C",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -3068,7 +3068,7 @@
    "id": "EVENT2/TANSAKU@043CE",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -3180,7 +3180,7 @@
    "id": "EVENT2/TANSAKU@045FA",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {
@@ -3264,7 +3264,7 @@
    "id": "EVENT2/TANSAKU@047C1",
    "kind": "choice",
    "jp": "はい\nいいえ",
-   "en": "",
+   "en": "Yes\nNo",
    "wide": "0-1,3-5"
   },
   {

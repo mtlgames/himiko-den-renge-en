@@ -912,14 +912,14 @@
    "id": "EVENT0/OMAKE_07@02CAA",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@02CB8",
    "kind": "line",
    "jp": "さ、もう一本つけるよ{wait}",
-   "en": "",
+   "en": "Okay, I'll light another one.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1087,7 +1087,7 @@
    "id": "EVENT0/OMAKE_07@034F2",
    "kind": "line",
    "jp": "ワオオオオーン！{wait}",
-   "en": "",
+   "en": "Awoooooooo!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1129,21 +1129,21 @@
    "id": "EVENT0/OMAKE_07@03675",
    "kind": "line",
    "jp": "では、踊らせていただきます\nはい！{wait}",
-   "en": "",
+   "en": "Then allow us to dance for you.\nAnd... go!{wait}",
    "spk": "3B:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@036A6",
    "kind": "line",
    "jp": "って、こりゃ\nラインダンスじゃねーか！{wait}",
-   "en": "",
+   "en": "Wait, this is...\na chorus line!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@036C7",
    "kind": "line",
    "jp": "ま、サービス、サービス！{wait}",
-   "en": "",
+   "en": "Hey, it's on the house, on the\nhouse!{wait}",
    "spk": "3B:FFFF"
   },
   {
@@ -1423,7 +1423,7 @@
    "id": "EVENT0/OMAKE_07@04448",
    "kind": "line",
    "jp": "で、できるか！{wait}",
-   "en": "",
+   "en": "L-Like I could!{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -324,7 +324,7 @@
    "id": "EVENT1/CHR_13@0119D",
    "kind": "line",
    "jp": "打ち上げ花火？{wait}",
-   "en": "",
+   "en": "Skyrockets?{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -1120,28 +1120,28 @@
    "id": "EVENT1/CHR_13@03AC6",
    "kind": "line",
    "jp": "それにしてもいい食いっぷりだな{wait}",
-   "en": "",
+   "en": "Man, you really chow down, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@03AF0.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT1/CHR_13@03AF0.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT1/CHR_13@03AF0.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -1183,35 +1183,35 @@
    "id": "EVENT1/CHR_13@03C84",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@03CAA",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@03CBE",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "",
+   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@03CE1",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@03D15",
    "kind": "line",
    "jp": "もう、やめときなよ\nでないと太るぜ{wait}",
-   "en": "",
+   "en": "Come on, give it a rest. Or\nyou'll get fat.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1225,7 +1225,7 @@
    "id": "EVENT1/CHR_13@03D55",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1309,147 +1309,147 @@
    "id": "EVENT1/CHR_13@03FE3",
    "kind": "line",
    "jp": "やあ、織部\nちょっとつき合ってよ{wait}",
-   "en": "",
+   "en": "Hey, Oribe. Hang out with me for\na bit.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04055",
    "kind": "line",
    "jp": "なんだい？\n九峪はもっと硬派だと思ってたが\nとんだ、ナンパ野郎なんだな{wait}",
-   "en": "",
+   "en": "What's this? I figured you for a\nserious type, Kutani, but you're\na real skirt-chaser, huh?{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04089",
    "kind": "line",
    "jp": "まあまあ\n個人的にも、もっと織部のことを\n知っておく必要があるんでね{wait}",
-   "en": "",
+   "en": "Now, now. I just need to get to\nknow you better on a personal\nlevel too, Oribe.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@040C0",
    "kind": "line",
    "jp": "総大将の務めってヤツかい？{wait}",
-   "en": "",
+   "en": "One of them commander's duties,\nis it?{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@040DA",
    "kind": "line",
    "jp": "ま、そんなところだな\nちなみに織部は\n男嫌いってワケでもないんだろ？{wait}",
-   "en": "",
+   "en": "Yeah, something like that. By\nthe way, Oribe, it's not like\nyou hate guys, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@0410D",
    "kind": "line",
    "jp": "ああ、でも、ナヨナヨしたやつぁ\nあんまり好きじゃねえぜ{wait}",
-   "en": "",
+   "en": "Nah. But I ain't too fond of\nwimpy types.{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04135",
    "kind": "line",
    "jp": "あーあ、全然わかってねーな\nどんな男だっていざとなれば\n男らしくなるもんさ{wait}",
-   "en": "",
+   "en": "Aw, man, you don't get it at\nall. When it counts, any guy can\nman up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@0416C",
    "kind": "line",
    "jp": "そうかな？{wait}",
-   "en": "",
+   "en": "Ya think?{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@0417A",
    "kind": "line",
    "jp": "ま、オレだってこうやって\nフラフラしてるみたいだけど\n決めるときはビシッと決めるぜ{wait}",
-   "en": "",
+   "en": "I mean, I might look like I'm\njust goofing around, but when\nit's time to step up, I step up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@041B3",
    "kind": "line",
    "jp": "まあ、おれ自体があんまり男と\nつき合ったことがねえからな{wait}",
-   "en": "",
+   "en": "Well, I ain't really spent much\ntime around guys myself.{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@041DC",
    "kind": "line",
    "jp": "ああ、だからオレが\nまず、その手ほどきとでもいうか\n男のなんたるかを教えてやるよ{wait}",
-   "en": "",
+   "en": "Right, so first I'll give you\nsome lessons, so to speak,{wait}and teach you what a man's all\nabout.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04214",
    "kind": "line",
    "jp": "そうか\nまあ、ヒマなときくらいは\nつき合ってやるよ{wait}",
-   "en": "",
+   "en": "That so? Well, I'll hang out\nwith ya when I got nothin'\nbetter to do.{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04237",
    "kind": "line",
    "jp": "ああ、オレもヒマがあったら\nちょくちょく遊びに来るぜ{wait}",
-   "en": "",
+   "en": "Yeah, and I'll drop by and hang\nout whenever I've got free time\ntoo.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04262",
    "kind": "line",
    "jp": "おう！\n頼んだぜ{wait}",
-   "en": "",
+   "en": "Yeah! I'm countin' on ya!{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@042B8",
    "kind": "line",
    "jp": "突然、熊が襲いかかってきたぞ！\nここは男気をみせるチャンス！{wait}",
-   "en": "",
+   "en": "Suddenly, a bear attacks! Here's\nyour chance to show what a man\nyou are!{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@042E3",
    "kind": "line",
    "jp": "手が上がっている方向に十字キーを\n入れれば攻撃をかわせる{wait}",
-   "en": "",
+   "en": "Press the D-pad toward the\nraised paw to dodge its attack.{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@0430E",
    "kind": "line",
    "jp": "両手をあげている時が\n攻撃のチャンス！\n{12}ボタンで攻撃だ！{wait}",
-   "en": "",
+   "en": "When both paws are raised,\nthat's your chance to strike!\nPress {12} to attack!{wait}",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04403",
    "kind": "line",
    "jp": "３",
-   "en": "",
+   "en": "3",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04414",
    "kind": "line",
    "jp": "２",
-   "en": "",
+   "en": "2",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04425",
    "kind": "line",
    "jp": "１",
-   "en": "",
+   "en": "1",
    "spk": "07:FFFF"
   },
   {
    "id": "EVENT1/CHR_13@04436",
    "kind": "line",
    "jp": "Ｆｉｇｈｔ！",
-   "en": "",
+   "en": "Fight!",
    "spk": "07:FFFF"
   },
   {

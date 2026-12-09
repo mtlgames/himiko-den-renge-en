@@ -9,112 +9,112 @@
    "id": "EVENT2/FIE_C_04@004DA",
    "kind": "line",
    "jp": "あけましておめでとう\nきれいな初日の出だったね{wait}",
-   "en": "",
+   "en": "Happy New Year! That was a\nbeautiful first sunrise, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00501",
    "kind": "line",
    "jp": "ああ、今年もよろしくな{wait}",
-   "en": "",
+   "en": "Yeah, here's to another year\ntogether.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@0051B",
    "kind": "line",
    "jp": "しかし、朝の澄んだ空気の元で\n飲む酒は格別だな{wait}",
-   "en": "",
+   "en": "But man, sake hits different in\nthe clear morning air.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@00544",
    "kind": "line",
    "jp": "そうだよなぁ\nやっぱり最高だよなぁ{wait}",
-   "en": "",
+   "en": "Yeah, totally. It's the best,\nright?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00566",
    "kind": "line",
    "jp": "お、わかるようになったか\n九峪も{wait}",
-   "en": "",
+   "en": "Oh? So you finally get it too,\nKutani?{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@00581",
    "kind": "line",
    "jp": "全然{wait}",
-   "en": "",
+   "en": "Not at all.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00592",
    "kind": "line",
    "jp": "まったく……これなら\n九峪が早く成人するよう\n祈願するのだったな{wait}",
-   "en": "",
+   "en": "Honestly... Then I should've\nprayed for you to hurry up and\ngrow up, Kutani.{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@005C2",
    "kind": "line",
    "jp": "それはいくらなんでも無理だ{wait}",
-   "en": "",
+   "en": "That's asking way too much.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@005DE",
    "kind": "line",
    "jp": "ところで九峪はなにを願ったのだ？{wait}",
-   "en": "",
+   "en": "So, Kutani, what did you wish\nfor?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@005F4",
    "kind": "choice",
    "jp": "藤那とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
-   "en": "",
+   "en": "To get closer to Fujina\nThe restoration of Yamatai\nTo get close to other girls",
    "wide": "2-4,7,13,18-20,22,25-29"
   },
   {
    "id": "EVENT2/FIE_C_04@00648",
    "kind": "line",
    "jp": "そ、その……\n藤那の無病息災をさ\n祈ってたんだ{wait}",
-   "en": "",
+   "en": "W-well... I was, uh, praying for\nyour good health, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00673",
    "kind": "line",
    "jp": "あたしにはこいつがあるからな\n酒は百薬の長というではないか{wait}",
-   "en": "",
+   "en": "Hah, I've got this stuff for\nthat. Don't they say sake's the\nbest of all medicines?{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@0069D",
    "kind": "line",
    "jp": "それは、適度に飲んだ場合だろ{wait}",
-   "en": "",
+   "en": "That's if you drink in\nmoderation.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@006BD",
    "kind": "line",
    "jp": "まぁ、あたしには適度な量だから\n気にするな{wait}",
-   "en": "",
+   "en": "Well, this is moderation for me,\nso don't sweat it.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@006E0",
    "kind": "line",
    "jp": "気にするよ……{wait}",
-   "en": "",
+   "en": "I will sweat it...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@006F5",
    "kind": "line",
    "jp": "……すまないな\n心配してもらって{wait}",
-   "en": "",
+   "en": "...Sorry. Thanks for worrying\nabout me.{wait}",
    "spk": "06:005E"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/FIE_C_04@0071A",
    "kind": "line",
    "jp": "って、寝るなよ、おい\nいくら、朝早いったってなぁ……{wait}",
-   "en": "",
+   "en": "Hey, don't fall asleep on me! I\nknow it's early, but come on...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -142,70 +142,70 @@
    "id": "EVENT2/FIE_C_04@00758",
    "kind": "line",
    "jp": "酒……{wait}",
-   "en": "",
+   "en": "Sake...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00763",
    "kind": "line",
    "jp": "ったく、なんだろうなぁ{wait}",
-   "en": "",
+   "en": "Geez, what is with her...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0077C",
    "kind": "line",
    "jp": "早く……\nいっしょに、飲みたいぞぉ……{wait}",
-   "en": "",
+   "en": "Hurry... I wanna drink with you,\nalready...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@007A4",
    "kind": "line",
    "jp": "藤那は、今年も相変わらずかぁ\nきっと来年も……{wait}",
-   "en": "",
+   "en": "Same old Fujina this year too,\nhuh. And next year, I bet...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@007C7",
    "kind": "line",
    "jp": "来年かぁ……{wait}",
-   "en": "",
+   "en": "Next year, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@007F5",
    "kind": "line",
    "jp": "やはり、耶麻台国の復興が\n気になるのか{wait}",
-   "en": "",
+   "en": "So the restoration of Yamatai's\non your mind after all.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@00818",
    "kind": "line",
    "jp": "ああ、一応オレは総大将だからな\nそれにオレは\n戦勝祈願でここに来たんだもの{wait}",
-   "en": "",
+   "en": "Yeah, I am the commander,\ntechnically. Besides, I came\nhere to pray for victory.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00854",
    "kind": "line",
    "jp": "九峪は、耶麻台国が復興したら\n自分の世界に戻るのだろう？{wait}",
-   "en": "",
+   "en": "Kutani, once Yamatai is\nrestored, you'll go back to your\nown world, won't you?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@00886",
    "kind": "line",
    "jp": "そうなるのかな……{wait}",
-   "en": "",
+   "en": "I guess that's how it'll go...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0089C",
    "kind": "line",
    "jp": "つまらんな……\n実につまらん{wait}",
-   "en": "",
+   "en": "That's no fun... No fun at all.{wait}",
    "spk": "06:0064"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT2/FIE_C_04@008C7",
    "kind": "line",
    "jp": "あたしが女王になったら\n晩酌の相手でもさせてやろう\nと思っていたのに…{wait}",
-   "en": "",
+   "en": "And here I was thinking that\nonce I'm queen, I'd make you my\nevening drinking buddy...{wait}",
    "spk": "06:0064"
   },
   {
@@ -233,14 +233,14 @@
    "id": "EVENT2/FIE_C_04@00912",
    "kind": "line",
    "jp": "まぁ、いい\nそれが星の巡りというのなら\nいたしかたない{wait}",
-   "en": "",
+   "en": "Ah, well. If that's how the\nstars turn, nothing to be done.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@00939",
    "kind": "line",
    "jp": "つまらないことを言った\n気にしないでくれよ{wait}",
-   "en": "",
+   "en": "Forget I said anything. Don't\nlet it bug you.{wait}",
    "spk": "06:005D"
   },
   {
@@ -254,525 +254,525 @@
    "id": "EVENT2/FIE_C_04@00990",
    "kind": "line",
    "jp": "なるほど、そういうことか……{wait}",
-   "en": "",
+   "en": "I see. So that's how it is...{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@009A7",
    "kind": "line",
    "jp": "いや、いまのは口が滑って……{wait}",
-   "en": "",
+   "en": "N-no, that was just a slip of\nthe tongue...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@009C4",
    "kind": "line",
    "jp": "……問答無用！{wait}",
-   "en": "",
+   "en": "...Not another word!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@009EB",
    "kind": "line",
    "jp": "いてて、ちょっとまずかったな{wait}",
-   "en": "",
+   "en": "Ow, ow... That was kind of a\nmistake.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00A26",
    "kind": "line",
    "jp": "九峪！\nよく来たな{wait}",
-   "en": "",
+   "en": "Kutani! Glad you made it!{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@00A3B",
    "kind": "line",
    "jp": "やあ、藤那に閑谷{wait}",
-   "en": "",
+   "en": "Hey, Fujina, Shizutani.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00A4C",
    "kind": "line",
    "jp": "……ほんとにきれいだね{wait}",
-   "en": "",
+   "en": "...It's really beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00A64",
    "kind": "line",
    "jp": "ああ、やはり花見酒は格別だ\nなんだかんだいっても\n春といえば桜だな{wait}",
-   "en": "",
+   "en": "Ah, sake under the blossoms\nreally is something else.{wait}Say what you like, spring means\ncherry blossoms.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@00A98",
    "kind": "line",
    "jp": "こんなにきれいなのに\nすぐ散ってしまうなんて\nもったいないよね{wait}",
-   "en": "",
+   "en": "They're so pretty, but they fall\nso soon. What a waste, huh?{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@00AC2",
    "kind": "line",
    "jp": "いいや、すぐ散ってしまうからこそ\nきれいなんじゃないかな{wait}",
-   "en": "",
+   "en": "Nah, isn't it because they fall\nso soon that they're pretty?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00AEE",
    "kind": "line",
    "jp": "……どっちでもいいではないか\nあたしにとっちゃ\nうまい酒が飲めればいいのさ{wait}",
-   "en": "",
+   "en": "...Who cares either way? As long\nas I get to drink good sake, I'm\nhappy.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@00B1E",
    "kind": "line",
    "jp": "藤那にとってはそうだろうな{wait}",
-   "en": "",
+   "en": "For you, Fujina, I bet that's\ntrue.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00B3A",
    "kind": "line",
    "jp": "そうさ\nほら、飲みなよ{wait}",
-   "en": "",
+   "en": "Damn right. C'mon, drink up!{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@00B53",
    "kind": "line",
    "jp": "……ボクは飲めませんって{wait}",
-   "en": "",
+   "en": "...I keep telling you, I can't\ndrink.{wait}",
    "spk": "34:01B3"
   },
   {
    "id": "EVENT2/FIE_C_04@00B69",
    "kind": "line",
    "jp": "閑谷\nあきらめて飲んじゃえよ{wait}",
-   "en": "",
+   "en": "Shizutani, just give up and\ndrink it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00B88",
    "kind": "line",
    "jp": "く、九峪様まで……{wait}",
-   "en": "",
+   "en": "K-Kutani-sama, you too...{wait}",
    "spk": "34:01B1"
   },
   {
    "id": "EVENT2/FIE_C_04@00BA1",
    "kind": "line",
    "jp": "えーいっ！{wait}",
-   "en": "",
+   "en": "Here goes!{wait}",
    "spk": "34:01AC"
   },
   {
    "id": "EVENT2/FIE_C_04@00BB3",
    "kind": "line",
    "jp": "おーっ！\nいい呑みっぷりじゃねえか！{wait}",
-   "en": "",
+   "en": "Whoa! Now that's how you knock\n'em back!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00BD5",
    "kind": "line",
    "jp": "じ、地面がまわるぅ～～{wait}",
-   "en": "",
+   "en": "Th-the ground's spinniiing...{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@00BF3",
    "kind": "line",
    "jp": "はははははは……{wait}",
-   "en": "",
+   "en": "Hahahahaha...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00C3A",
    "kind": "line",
    "jp": "おっ、九峪\nやっぱり来たか{wait}",
-   "en": "",
+   "en": "Oh, Kutani. Knew you'd show up.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@00C53",
    "kind": "line",
    "jp": "ああ、なんとかね{wait}",
-   "en": "",
+   "en": "Yeah, I managed.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00C68",
    "kind": "line",
    "jp": "それにしてもこのにぎわい……\n人々は収穫を喜んでいるのだな{wait}",
-   "en": "",
+   "en": "Still, what a crowd... The\npeople sure are happy about the\nharvest.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@00C93",
    "kind": "line",
    "jp": "そうだな……\nでも本当の平和が来なければ\n心からは祝えないよな……{wait}",
-   "en": "",
+   "en": "Yeah... But until real peace\ncomes, nobody can celebrate from\nthe heart...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00CC8",
    "kind": "line",
    "jp": "そうだったな\nそのためにも\nあたしたちもがんばらないとな{wait}",
-   "en": "",
+   "en": "Right. So we'd better give it\nour all to get there.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@00CF1",
    "kind": "line",
    "jp": "がんばるんだったら\nたまには最後まで\n禁酒をがんばってみたらどう？{wait}",
-   "en": "",
+   "en": "If you're giving it your all,\nhow about giving staying off the\nsake your all, for once?{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@00D39",
    "kind": "line",
    "jp": "……よけいなお世話だ{wait}",
-   "en": "",
+   "en": "...Mind your own business.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@00D52",
    "kind": "line",
    "jp": "うう、ひどいよ！{wait}",
-   "en": "",
+   "en": "Ow! That's so mean!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@00D63",
    "kind": "line",
    "jp": "さて、せっかく来たんだから\n藤那、一緒に踊ろうぜ{wait}",
-   "en": "",
+   "en": "Well, since we came all this\nway... Fujina, let's dance!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00D8F",
    "kind": "line",
    "jp": "あ、ああ……\nそうだな{wait}",
-   "en": "",
+   "en": "Oh, uh... Sure.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@00DB7",
    "kind": "line",
    "jp": "やあ、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00DCB",
    "kind": "line",
    "jp": "九峪も来たのか！\nよーし、今日も盛り上がるぞ！{wait}",
-   "en": "",
+   "en": "You came too, Kutani! All right,\nlet's liven things up today too!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00DF3",
    "kind": "line",
    "jp": "盛り上がる？\nどういうことだ？{wait}",
-   "en": "",
+   "en": "Liven things up? What do you\nmean?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00E11",
    "kind": "line",
    "jp": "いいから、早く来いよ！{wait}",
-   "en": "",
+   "en": "Never mind, just hurry up and\ncome!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00E2B",
    "kind": "line",
    "jp": "お年寄りを孤独から救うのはまず\n心のこもった会話だ！\nそして……{wait}",
-   "en": "",
+   "en": "The first thing that saves old\nfolks from loneliness is\nheartfelt conversation!{wait}And then...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00E5C",
    "kind": "line",
    "jp": "寂しい心から真実の言葉を\n引き出すためには……\nうまい酒だ！{wait}",
-   "en": "",
+   "en": "To draw true words out of a\nlonely heart... you need good\nsake!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00E8C",
    "kind": "line",
    "jp": "やっぱし……{wait}",
-   "en": "",
+   "en": "Knew it...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00E9F",
    "kind": "line",
    "jp": "ああ、うまいな\n酒は……{wait}",
-   "en": "",
+   "en": "Ahh, it's good... Sake...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@00EB5",
    "kind": "line",
    "jp": "結局、このパターンか……{wait}",
-   "en": "",
+   "en": "So it ends up like this again...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00EE1",
    "kind": "line",
    "jp": "よう、藤那\n例の痴漢退治に行くか！{wait}",
-   "en": "",
+   "en": "Yo, Fujina. Ready to go catch\nthat groper?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00F07",
    "kind": "line",
    "jp": "協力してくれるのか！\nありがたい、早速行こう！{wait}",
-   "en": "",
+   "en": "You'll help me out? Thanks!\nLet's go right now!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@00F35",
    "kind": "line",
    "jp": "この辺りらしいが……{wait}",
-   "en": "",
+   "en": "Word is he hangs around here...{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@00F49",
    "kind": "line",
    "jp": "よし、張り込むぞ！{wait}",
-   "en": "",
+   "en": "Okay, let's stake the place out!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00F58",
    "kind": "line",
    "jp": "……ん？　あいつ……\n怪しいぞ……近づいてみよう……\n藤那は危ないから下がっててくれ{wait}",
-   "en": "",
+   "en": "...Hm? That guy... He looks\nsuspicious... I'll get closer...{wait}Fujina, it's dangerous, so stay\nback.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00F9B",
    "kind": "line",
    "jp": "うわーっ\nやめ、やめ、やめてくれーっ！\nふ、藤那、助けてぇー！{wait}",
-   "en": "",
+   "en": "Waaagh! Stop, stop, stop it!\nF-Fujina, heeelp!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00FCA",
    "kind": "line",
    "jp": "はぁ……はぁ……ふぅ……\nひどい目にあった……\n男を専門におそう痴漢だとは……{wait}",
-   "en": "",
+   "en": "Huff... huff... phew... That was\nawful... A groper who only goes\nafter guys...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@00FFD",
    "kind": "line",
    "jp": "……もしや藤那……\n知ってたな……？{wait}",
-   "en": "",
+   "en": "...Wait, Fujina... You knew,\ndidn't you...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0101F",
    "kind": "line",
    "jp": "あれ？\nあたしは言ったよな？\n女のあたしじゃダメだと……{wait}",
-   "en": "",
+   "en": "Huh? I told you, didn't I? That\na woman like me wouldn't do the\ntrick...{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@01046",
    "kind": "line",
    "jp": "……やっぱり知ってたのぉ……\nひどいわ……{wait}",
-   "en": "",
+   "en": "...So you did knooow... How\ncruel of you...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01078",
    "kind": "line",
    "jp": "やあ、藤那！\n約束通り来たよ{wait}",
-   "en": "",
+   "en": "Hey, Fujina! I came, like I\npromised.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01099",
    "kind": "line",
    "jp": "そうか、すまんな{wait}",
-   "en": "",
+   "en": "Right. Thanks for that.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@010AA",
    "kind": "line",
    "jp": "それで、なんの相談なんだい？{wait}",
-   "en": "",
+   "en": "So, what did you want to talk\nabout?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@010C7",
    "kind": "line",
    "jp": "それが……このところの戦闘で\n兵たちがひどく疲れているんだ\n……特別に配給を頼めないか？{wait}",
-   "en": "",
+   "en": "Well... with all the fighting\nlately, the troops are worn out.{wait}...Could you arrange a special\nration for them?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@01105",
    "kind": "line",
    "jp": "そんなことか\nおやすいご用だ\nすぐ手配するよ{wait}",
-   "en": "",
+   "en": "Is that all? No problem. I'll\nset it up right away.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0112C",
    "kind": "line",
    "jp": "いやいや\nさすがは九峪だな\n兵たちも大喜びしてくれるハズだ{wait}",
-   "en": "",
+   "en": "Hey, hey! That's our Kutani! The\ntroops are gonna be thrilled.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@01159",
    "kind": "line",
    "jp": "藤那、あんまり乗せるなよ{wait}",
-   "en": "",
+   "en": "Fujina, don't butter me up too\nmuch.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01175",
    "kind": "line",
    "jp": "ところで……{wait}",
-   "en": "",
+   "en": "By the way...{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@01184",
    "kind": "line",
    "jp": "ところで？{wait}",
-   "en": "",
+   "en": "By the way?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01196",
    "kind": "line",
    "jp": "……配給には\n酒もたっぷり入れてくれよな{wait}",
-   "en": "",
+   "en": "...Make sure you put plenty of\nsake in those rations, yeah?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@011B8",
    "kind": "line",
    "jp": "……ホントは藤那の酒が\n足りなくなっただけ\nみたいだな……{wait}",
-   "en": "",
+   "en": "...Looks like the real problem\nis that Fujina's sake ran low...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@011FC",
    "kind": "line",
    "jp": "やあ、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01210",
    "kind": "line",
    "jp": "九峪か\n九峪の世界の遊びは思い出したか？{wait}",
-   "en": "",
+   "en": "Kutani, eh? So, remember any\ngames from your world yet?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01237",
    "kind": "line",
    "jp": "あ、ああ……\n子供向けだと\nかくれんぼ、鬼ごっこ……{wait}",
-   "en": "",
+   "en": "Oh, uh, yeah... For kids,\nthere's hide-and-seek, tag...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0125B",
    "kind": "line",
    "jp": "オレくらいのトシだと\nカラオケとか山手線ゲーム……\n王様ゲーム……{wait}",
-   "en": "",
+   "en": "For guys my age, karaoke,\ncategory games... the King\nGame...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01290",
    "kind": "line",
    "jp": "王様？\n心引かれるその響き……{wait}",
-   "en": "",
+   "en": "King? Now that has an alluring\nring to it...{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@012B1",
    "kind": "line",
    "jp": "よし九峪！\nその王様ゲームというものを\n教えてくれないか！{wait}",
-   "en": "",
+   "en": "All right, Kutani! Teach me this\nKing Game, will you!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@012DD",
    "kind": "line",
    "jp": "あ……ああ{wait}",
-   "en": "",
+   "en": "Uh... yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@012E7",
    "kind": "line",
    "jp": "じゃ、説明するよ……\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "",
+   "en": "Okay, here's how it goes...{wait}You make lots, and write \"King\"\non one and a number on each of\nthe rest.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01326",
    "kind": "line",
    "jp": "ふむ{wait}",
-   "en": "",
+   "en": "Hm.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@01331",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "",
+   "en": "Then everyone there draws a lot.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0135B",
    "kind": "line",
    "jp": "む……まず九峪……\n……それからあたしだ……{wait}",
-   "en": "",
+   "en": "Mm... Kutani goes first...\n...and then me...{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@0137C",
    "kind": "line",
    "jp": "うん\nで、王様のくじを引いた人が……{wait}",
-   "en": "",
+   "en": "Right. And whoever draws the\nKing...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@013A0",
    "kind": "line",
    "jp": "おお！\nあたしが王様だ！{wait}",
-   "en": "",
+   "en": "Oho! I'm the King!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@013B7",
    "kind": "line",
    "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
-   "en": "",
+   "en": "...gets to give orders to the\nnumbers. Anything goes, as long\nas it's doable.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@013EE",
    "kind": "line",
    "jp": "では、九峪……\nあたしにキスしろ！{wait}",
-   "en": "",
+   "en": "Now then, Kutani... Kiss me!{wait}",
    "spk": "06:005A"
   },
   {
@@ -786,238 +786,238 @@
    "id": "EVENT2/FIE_C_04@01437",
    "kind": "line",
    "jp": "さあ……{wait}",
-   "en": "",
+   "en": "Well...?{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01456",
    "kind": "line",
    "jp": "やあ藤那\n今日は誕生日なんだって？{wait}",
-   "en": "",
+   "en": "Hey, Fujina. I hear it's your\nbirthday today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0147B",
    "kind": "line",
    "jp": "おお、よく知っていたな\nま、人気者はつらいな{wait}",
-   "en": "",
+   "en": "Oh, you knew? Well, it's tough\nbeing so popular.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0149E",
    "kind": "line",
    "jp": "ははは{wait}",
-   "en": "",
+   "en": "Hahaha.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@014A6",
    "kind": "line",
    "jp": "そうそう、これ、プレゼント！\n開けてみてくれよ{wait}",
-   "en": "",
+   "en": "Oh yeah, here, a present! Go on,\nopen it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@014D1",
    "kind": "line",
    "jp": "どれどれ……\nほう、とっくりか\nへぇー、なかなかいい色合いだな！{wait}",
-   "en": "",
+   "en": "Let's see... Oh, a sake flask!\nWhoa, that's a pretty nice\ncolor!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@014FB",
    "kind": "line",
    "jp": "よかった、気に入ってくれるか\nちょっと心配してたんだ{wait}",
-   "en": "",
+   "en": "Phew. I was kinda worried\nwhether you'd like it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01526",
    "kind": "line",
    "jp": "いやいや！\nなかなかの心遣いではないか！\n感心したぞ{wait}",
-   "en": "",
+   "en": "Well, well! Now that's real\nthoughtful of you! I'm\nimpressed.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0154C",
    "kind": "line",
    "jp": "どういたしまして\n喜んでもらえて\nオレもうれしいよ{wait}",
-   "en": "",
+   "en": "You're welcome. I'm glad you\nlike it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01569",
    "kind": "line",
    "jp": "藤那にはいつも\nお世話になってるからね{wait}",
-   "en": "",
+   "en": "You're always looking out for\nme, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0158D",
    "kind": "line",
    "jp": "ん、そうか？\nわるいな{wait}",
-   "en": "",
+   "en": "Hm, am I? Thanks, then.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@015B3",
    "kind": "line",
    "jp": "やあ藤那\n誕生日、今日だったよな{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Your birthday's\ntoday, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@015D7",
    "kind": "line",
    "jp": "ほう、よく憶えていたな{wait}",
-   "en": "",
+   "en": "Oh, you remembered.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@015EC",
    "kind": "line",
    "jp": "そりゃ当然さ\nはいこれ、プレゼント！\nこのあいだ見つけてきたんだ{wait}",
-   "en": "",
+   "en": "Well, of course! Here, a\npresent! I found it the other\nday.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01621",
    "kind": "line",
    "jp": "おっ、すまないな\nほう、これは、透明な器か!?\nなかなかきれいだな……{wait}",
-   "en": "",
+   "en": "Oh, thanks. Hoh, what's this, a\nsee-through cup!? Pretty\nnice-looking...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0164E",
    "kind": "line",
    "jp": "ワイングラスっていうんだ\n酒の入れ物の一種だよ{wait}",
-   "en": "",
+   "en": "It's called a wine glass. It's a\nkind of cup for drinking.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01678",
    "kind": "line",
    "jp": "ふむ、しゃれてるじゃないか\nありがたくちょうだいするぞ{wait}",
-   "en": "",
+   "en": "Hm, now that's classy. I'll\ngladly take it.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0169C",
    "kind": "line",
    "jp": "どういたしまして\n趣味に合ったみたいでよかったよ{wait}",
-   "en": "",
+   "en": "You're welcome. Glad it's your\nstyle.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@016C4",
    "kind": "line",
    "jp": "うむ\nあたしを満足させられるとは\nなかなかのもんだぞ{wait}",
-   "en": "",
+   "en": "Mm. You managed to satisfy me.\nNot bad at all.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@016E8",
    "kind": "line",
    "jp": "藤那が喜んでくれて\nオレは大満足さ{wait}",
-   "en": "",
+   "en": "If you're happy, Fujina, I'm\ntotally satisfied.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0170C",
    "kind": "line",
    "jp": "そうか？\nわるいな、九峪！{wait}",
-   "en": "",
+   "en": "Yeah? Thanks, Kutani!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01734",
    "kind": "line",
    "jp": "やあ、藤那\nちょっといいかな？{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01752",
    "kind": "line",
    "jp": "よう、九峪\nなにか用か？{wait}",
-   "en": "",
+   "en": "Yo, Kutani. Need something?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0176A",
    "kind": "line",
    "jp": "うん、天気もいいし\n今からどこかに遊びに行かないか？{wait}",
-   "en": "",
+   "en": "Yeah. The weather's nice, so\nwant to go have some fun\nsomewhere?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@017B7",
    "kind": "line",
    "jp": "ああ\n今日は特になにもないから\nかまわないが{wait}",
-   "en": "",
+   "en": "Sure. I've got nothing in\nparticular going on today, so\nwhy not.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@017D9",
    "kind": "line",
    "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
-   "en": "",
+   "en": "Great. I was worried what I'd do\nif you turned me down.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@017FD",
    "kind": "line",
    "jp": "で、どこに行くんだ？{wait}",
-   "en": "",
+   "en": "So, where are we going?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01B78",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01B8D",
    "kind": "line",
    "jp": "ああ{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01B98",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Alright, today let's really kick\nback and relax.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01BBB",
    "kind": "line",
    "jp": "そうだな{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@01BD5",
    "kind": "line",
    "jp": "今日は楽しかったな、九峪\nさあ、帰るか{wait}",
-   "en": "",
+   "en": "Today was fun, Kutani. Well,\nlet's head back.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@01BF7",
    "kind": "line",
    "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah. (Looks like she had a\ndecent time, at least.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01C3E",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1031,49 +1031,49 @@
    "id": "EVENT2/FIE_C_04@01C5A",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "",
+   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01C97",
    "kind": "line",
    "jp": "……ふん{wait}",
-   "en": "",
+   "en": "...Hmph.{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@01CB1",
    "kind": "line",
    "jp": "……\nもう帰るぞ、九峪……{wait}",
-   "en": "",
+   "en": "... I'm going back now,\nKutani...{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@01CCB",
    "kind": "line",
    "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
-   "en": "",
+   "en": "Yeah, got it... (Hmm, guess she\nwasn't too fond of this place.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01D4A",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01D5F",
    "kind": "line",
    "jp": "ああ\n実はあたしさ……\nここが結構、気に入ってるんだよな{wait}",
-   "en": "",
+   "en": "Yeah. Truth is... I really kinda\nlike this place.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@01D89",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1087,231 +1087,231 @@
    "id": "EVENT2/FIE_C_04@01DD6",
    "kind": "line",
    "jp": "今日は楽しかったな、九峪\nまた誘ってくれよ{wait}",
-   "en": "",
+   "en": "Today was fun, Kutani. Invite me\nagain sometime.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@01DFA",
    "kind": "line",
    "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah, of course. (Looks like she\nreally enjoyed it.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01E61",
    "kind": "line",
    "jp": "わるいな\nこれから訓練があるんだ……{wait}",
-   "en": "",
+   "en": "Sorry. I've got training coming\nup...{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@01E81",
    "kind": "line",
    "jp": "わるいな\nこれから会議があるんだ……{wait}",
-   "en": "",
+   "en": "Sorry. I've got a meeting coming\nup...{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@01E9E",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "",
+   "en": "I see. Well, can't be helped,\nthen.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01EBD",
    "kind": "line",
    "jp": "またヒマがあるときに\n声をかけてくれよ{wait}",
-   "en": "",
+   "en": "Give me a shout when I'm free\nsometime.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@01F04",
    "kind": "line",
    "jp": "なあ、藤那\nちょっといいかな？{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01F22",
    "kind": "line",
    "jp": "今はヒマだからな\n話をしてやってもいいぞ{wait}",
-   "en": "",
+   "en": "I've got time right now, so I\nsuppose I'll talk with you.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01F42",
    "kind": "line",
    "jp": "そりゃ、どうも{wait}",
-   "en": "",
+   "en": "Gee, thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01F56",
    "kind": "line",
    "jp": "そう言えば、九峪\nひとつ聞きたかったのだが{wait}",
-   "en": "",
+   "en": "Come to think of it, Kutani,\nthere's something I've been\nmeaning to ask.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01F78",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01F8A",
    "kind": "line",
    "jp": "九峪は神の遣いだそうだな{wait}",
-   "en": "",
+   "en": "They say you're the Messenger of\nthe Gods, Kutani.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@01FA3",
    "kind": "line",
    "jp": "ああ、そうだけど{wait}",
-   "en": "",
+   "en": "Yeah, that's right.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@01FB8",
    "kind": "line",
    "jp": "ということは、今でこそ\n穏やかにしているが、ひとたび\nその怒りに触れたら……{wait}",
-   "en": "",
+   "en": "So that means, calm as you are\nnow, once someone provokes your\nwrath...{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@01FEC",
    "kind": "line",
    "jp": "恐ろしい鬼神にでも変身して\n人々に神罰を下すのか？{wait}",
-   "en": "",
+   "en": "You'll turn into some terrifying\ndemon god and rain divine\npunishment on people?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@02018",
    "kind": "line",
    "jp": "ははは……神の遣いと言ったって\nそんなことはできないし\nオレのことは怖がらなくていいよ{wait}",
-   "en": "",
+   "en": "Hahaha... I may be the Messenger\nof the Gods, but I can't do\nanything like that.{wait}So you don't have to be scared\nof me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02054",
    "kind": "line",
    "jp": "またまた\nそれでは、普通の人間と\n変わらんではないか{wait}",
-   "en": "",
+   "en": "Oh, come on. Then you're no\ndifferent from an ordinary\nhuman.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@0207C",
    "kind": "line",
    "jp": "いいや、普通の人間の気持ちも\nわからないと神をあがめる人間に\n申し訳ないだろう{wait}",
-   "en": "",
+   "en": "Nope. If I didn't understand how\nordinary people feel...{wait}that'd be unfair to the people\nwho worship the gods.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@020BB",
    "kind": "line",
    "jp": "なるほど\nあがめる人間の気持ちも\nわからねばならんわけか{wait}",
-   "en": "",
+   "en": "I see. So you've gotta\nunderstand how the worshippers\nfeel too, huh.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@020E4",
    "kind": "line",
    "jp": "藤那も女王になるつもりなら\nいばってばかりじゃなくて\nそういうことにも気を向けろよ{wait}",
-   "en": "",
+   "en": "If you plan to be queen, Fujina,\ndon't just throw your weight\naround.{wait}Pay attention to stuff like that\ntoo.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02120",
    "kind": "line",
    "jp": "ああ、大丈夫だ\n逆らうやつは\nただではおかないからな{wait}",
-   "en": "",
+   "en": "Yeah, no worries. Anybody who\ndefies me won't get off easy.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@02147",
    "kind": "line",
    "jp": "だから\nそれじゃだめなんだって{wait}",
-   "en": "",
+   "en": "Like I said, that's exactly what\nyou shouldn't do.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02167",
    "kind": "line",
    "jp": "ねえ、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0217B",
    "kind": "line",
    "jp": "九峪ではないか\nなにか用か？{wait}",
-   "en": "",
+   "en": "Well, if it isn't Kutani. Need\nsomething?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@02195",
    "kind": "line",
    "jp": "藤那は普段なにをして\n過ごしてるんだい？{wait}",
-   "en": "",
+   "en": "What do you usually do with your\ntime, Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@021BB",
    "kind": "line",
    "jp": "それは聞くだけムダな質問ですね{wait}",
-   "en": "",
+   "en": "That's a question not even worth\nasking.{wait}",
    "spk": "34:01AE"
   },
   {
    "id": "EVENT2/FIE_C_04@021D6",
    "kind": "line",
    "jp": "閑谷か\nそうだな\nどうせ酒びたりなんだろうからな{wait}",
-   "en": "",
+   "en": "Oh, Shizutani. Yeah, you're\nright. She's probably soaked in\nsake all day anyway.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@021FF",
    "kind": "line",
    "jp": "おまえはだまってろ、閑谷\nそれにいつもそうだとは\n限らないぞ{wait}",
-   "en": "",
+   "en": "You keep quiet, Shizutani.\nBesides, I'm not always like\nthat.{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@0222A",
    "kind": "line",
    "jp": "じゃあ、なにやってるんだ？{wait}",
-   "en": "",
+   "en": "Then what do you do?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02245",
    "kind": "line",
    "jp": "ああ、朝早く起きて\n漬け物を漬けたり\n水を汲みに行ったりするぞ{wait}",
-   "en": "",
+   "en": "Well, I get up early, pickle\nvegetables, go fetch water...{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@02277",
    "kind": "line",
    "jp": "へえ\n案外、まめなんだな{wait}",
-   "en": "",
+   "en": "Huh. You're more hardworking\nthan I thought.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02292",
    "kind": "line",
    "jp": "ああ、それから\n野山に出て散策もする{wait}",
-   "en": "",
+   "en": "Yeah, and I go out for walks in\nthe hills and fields, too.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@022B6",
    "kind": "line",
    "jp": "でも実は漬け物も水汲みも\nみんな酒のツマミを\nボクに作らせるためなんです{wait}",
-   "en": "",
+   "en": "But actually, the pickles and\nthe water...{wait}are all just so she can make me\ncook snacks to go with her sake.{wait}",
    "spk": "34:01AC"
   },
   {
@@ -1325,826 +1325,826 @@
    "id": "EVENT2/FIE_C_04@02311",
    "kind": "line",
    "jp": "余計なことをいうんじゃない{wait}",
-   "en": "",
+   "en": "Don't go running your mouth.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0232A",
    "kind": "line",
    "jp": "まあ、酒飲みに\n酒以外の話題を聞く方が\nヤボかも知れないな{wait}",
-   "en": "",
+   "en": "Well, asking a drinker about\nanything other than drinking is\nprobably pointless.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0235E",
    "kind": "line",
    "jp": "ああ、だが野山の散策くらいは\nまともだろ{wait}",
-   "en": "",
+   "en": "Yeah, but at least my walks in\nthe hills are respectable,\nright?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@02383",
    "kind": "line",
    "jp": "そう言いながらも\n果実酒の原料を探して……{wait}",
-   "en": "",
+   "en": "Even though she says that, she's\nreally hunting for fruit to make\nfruit wine...{wait}",
    "spk": "34:01B1"
   },
   {
    "id": "EVENT2/FIE_C_04@023C2",
    "kind": "line",
    "jp": "痛いってば\nほんとのことなのに\nひ、ひどいよぉ藤那{wait}",
-   "en": "",
+   "en": "Ow, that hurts! It's the truth!\nTh-that's so mean, Fujinaaa!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@023EC",
    "kind": "line",
    "jp": "まあ、そういう風情のある\n趣味をもっているのだ\nおわかりかな？{wait}",
-   "en": "",
+   "en": "Anyway, I have hobbies with a\ncertain refined charm. Got that?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@02418",
    "kind": "line",
    "jp": "……ああ、よくわかったよ{wait}",
-   "en": "",
+   "en": "...Yeah, I got it loud and\nclear.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02434",
    "kind": "line",
    "jp": "よお、藤那{wait}",
-   "en": "",
+   "en": "Yo, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02448",
    "kind": "line",
    "jp": "おや、九峪\nよくきたな{wait}",
-   "en": "",
+   "en": "Well, Kutani. Glad you stopped\nby.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0245E",
    "kind": "line",
    "jp": "今日は、えらくごきげんだね\nまた昼間から飲んでるのか{wait}",
-   "en": "",
+   "en": "You're in an awfully good mood\ntoday. Drinking in broad\ndaylight again?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0248A",
    "kind": "line",
    "jp": "昼間だろうが、夜明けだろうが……\nときと場所を選ばずに\n飲みたいときに飲むのだ{wait}",
-   "en": "",
+   "en": "Broad daylight, the crack of\ndawn...{wait}I don't pick a time or place. I\ndrink when I wanna drink.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@024C3",
    "kind": "line",
    "jp": "それがあたしの流儀なのだ\nどうだ？　九峪もあたしの\n流儀に習ってみないか？{wait}",
-   "en": "",
+   "en": "That's my way. How about it?\nWanna try doing things my way\ntoo, Kutani?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@024F8",
    "kind": "line",
    "jp": "あはは、遠慮しとくよ\nでも藤那、酒もほどほどに\nしておかないと周りがうるさいぞ{wait}",
-   "en": "",
+   "en": "Ahaha, I'll pass. But Fujina, if\nyou don't go easy on the sake,\npeople are gonna nag you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02533",
    "kind": "line",
    "jp": "九峪はどう思ってるのだ？{wait}",
-   "en": "",
+   "en": "And what do you think, Kutani?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0254B",
    "kind": "line",
    "jp": "オレはたまには藤那と\n外で食事でもしたいと思ってるんだ{wait}",
-   "en": "",
+   "en": "Me? I'd like to go out for a\nmeal with you once in a while,\nFujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02579",
    "kind": "line",
    "jp": "えっ、それを早く言ってくれ\nよーし、とことんつきあうぞ{wait}",
-   "en": "",
+   "en": "Whoa, you should've said so\nsooner! All right, I'll keep you\ncompany all the way!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@025A7",
    "kind": "line",
    "jp": "なかなか楽しかったぞ{wait}",
-   "en": "",
+   "en": "That was pretty fun!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@025BC",
    "kind": "line",
    "jp": "な、楽しいだろ{wait}",
-   "en": "",
+   "en": "See? Fun, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@025D1",
    "kind": "line",
    "jp": "九峪はなかなか\n遊びのコツを知っているぞ\nまた、誘ってくれないか{wait}",
-   "en": "",
+   "en": "You really know how to have a\ngood time, Kutani. Invite me out\nagain, will you?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@02601",
    "kind": "line",
    "jp": "おまえが嫌なら酒だって控えよう{wait}",
-   "en": "",
+   "en": "If you don't like it, I'll even\ncut back on the sake.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@0261C",
    "kind": "line",
    "jp": "いいのかい？\nお酒を控えちゃって{wait}",
-   "en": "",
+   "en": "You sure? Cutting back on sake?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0263B",
    "kind": "line",
    "jp": "ああ、九峪が望むならそうしよう{wait}",
-   "en": "",
+   "en": "Yeah. If that's what you want,\nKutani, I'll do it.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@02656",
    "kind": "line",
    "jp": "まあ、あまり無理はするなよ\nでもその気持ちだけは\n大事にするよ{wait}",
-   "en": "",
+   "en": "Well, don't push yourself too\nhard. But I'll treasure the\nthought.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0268B",
    "kind": "line",
    "jp": "あれ、藤那？{wait}",
-   "en": "",
+   "en": "Huh, Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0269A",
    "kind": "line",
    "jp": "おや、九峪\nこんなところで会うとはな{wait}",
-   "en": "",
+   "en": "Well, Kutani. Fancy meeting you\nin a place like this.{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@026B8",
    "kind": "line",
    "jp": "こんなところでフラフラしてたら\n危ないじゃないか\nまた飲んでるな、昼間から{wait}",
-   "en": "",
+   "en": "Wandering around a place like\nthis is dangerous!{wait}You're drinking again, in broad\ndaylight!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@026E9",
    "kind": "line",
    "jp": "九峪、またお説教か？\nよしてくれないか\nせっかくの酒がまずくなるから{wait}",
-   "en": "",
+   "en": "Another lecture, Kutani? Knock\nit off, will you? You'll make my\ngood sake taste bad.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@02719",
    "kind": "line",
    "jp": "飲み過ぎると身体に毒だぜ\nそれに、昼間っから酔っぱらってる\nなんてみっともないぞ{wait}",
-   "en": "",
+   "en": "Drinking too much is poison for\nyour body.{wait}Besides, being drunk in the\nmiddle of the day is\nembarrassing!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02752",
    "kind": "line",
    "jp": "誰が酔っぱらってるって？\nこの藤那、酒は飲んでも\n酒に飲まれたことはないぞ！{wait}",
-   "en": "",
+   "en": "Who're you calling drunk? I,\nFujina, may drink sake, but the\nsake has never drunk me!{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@0278A",
    "kind": "line",
    "jp": "いや、つまり、その……{wait}",
-   "en": "",
+   "en": "No, I mean, uh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0279C",
    "kind": "line",
    "jp": "不愉快だ\n酒がまずくなるから\nあっちで飲むぞ{wait}",
-   "en": "",
+   "en": "You're spoiling my mood. You're\nmaking my sake taste bad, so\nI'll drink over there.{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@027C1",
    "kind": "line",
    "jp": "わかったわかった\n今日のところはオレが退散するよ{wait}",
-   "en": "",
+   "en": "Okay, okay. I'll be the one to\nclear out, for today.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@027E9",
    "kind": "line",
    "jp": "藤那はどこだ？{wait}",
-   "en": "",
+   "en": "Where's Fujina?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@027F9",
    "kind": "line",
    "jp": "はっ、おそらくは……{wait}",
-   "en": "",
+   "en": "Sir, most likely...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@0280A",
    "kind": "line",
    "jp": "また酒場かい？{wait}",
-   "en": "",
+   "en": "The tavern again?{wait}",
    "spk": "13:0110"
   },
   {
    "id": "EVENT2/FIE_C_04@0281A",
    "kind": "line",
    "jp": "ははっ、申し訳ありません{wait}",
-   "en": "",
+   "en": "Y-yes, sir, I'm terribly sorry.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@0282F",
    "kind": "line",
    "jp": "……わかった\n酒場に行ってみるよ{wait}",
-   "en": "",
+   "en": "...Got it. I'll try the tavern.{wait}",
    "spk": "13:0110"
   },
   {
    "id": "EVENT2/FIE_C_04@0284E",
    "kind": "line",
    "jp": "やあ、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0285C",
    "kind": "line",
    "jp": "おや……九峪様\nど、どうですか、お調子は？{wait}",
-   "en": "",
+   "en": "Oh... Kutani-sama. H-how are\nyou, um, doing?{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@0287F",
    "kind": "line",
    "jp": "……藤那\n今日の藤那はいつもと違うよ\nなんかあったの？{wait}",
-   "en": "",
+   "en": "...Fujina, you're not yourself\ntoday. Did something happen?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@028A8",
    "kind": "line",
    "jp": "い、いつもと\n……違うでしょうか？{wait}",
-   "en": "",
+   "en": "N-not myself... you think?{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@028C3",
    "kind": "line",
    "jp": "なんかこう、後ろめたそうな……\nそれに……それに……\n空いてる徳利が少ない！{wait}",
-   "en": "",
+   "en": "You look kinda guilty... And...\nand... there are hardly any\nempty sake flasks!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@028F5",
    "kind": "line",
    "jp": "おおげさだな\nあたしだってひかえるときはある\nとくに、こんなゴニョゴニョ……{wait}",
-   "en": "",
+   "en": "You're exaggerating. Even I hold\nback sometimes. Especially at a\ntime like this, mumble mumble...{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@02926",
    "kind": "line",
    "jp": "なにをゴニョゴニョ言ってるの？{wait}",
-   "en": "",
+   "en": "What are you mumbling about?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0293F",
    "kind": "line",
    "jp": "ゴニョゴニョ……{wait}",
-   "en": "",
+   "en": "Mumble mumble...{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@02952",
    "kind": "line",
    "jp": "だから、ゴニョゴニョ言ってないで\nいいたいことがあったら\nハッキリ話してくれないかな{wait}",
-   "en": "",
+   "en": "Like I said, quit mumbling. If\nyou've got something to say,\ncould you just say it straight?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02987",
    "kind": "line",
    "jp": "すまん！\nあたしは、大事な軍資金で\nお酒を飲んでしまったのだーっ！{wait}",
-   "en": "",
+   "en": "I'm sorry! I... I spent our\nprecious war funds on sake!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@029B8",
    "kind": "line",
    "jp": "なにーっ！\n軍資金を横領して\n酒代にしたあーっ!?{wait}",
-   "en": "",
+   "en": "Whaaat!? You embezzled the war\nfunds to pay for booze!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@029DF",
    "kind": "line",
    "jp": "そんなに大声で言わなくても\n聞こえてるぞ\nもしかして怒ってるのか？{wait}",
-   "en": "",
+   "en": "You don't have to yell, I can\nhear you. Are you... angry,\nmaybe?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@02A0F",
    "kind": "line",
    "jp": "ヤレヤレ\n仕方ないな{wait}",
-   "en": "",
+   "en": "Good grief. Can't be helped.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02A22",
    "kind": "line",
    "jp": "すまん、九峪\n許してくれ{wait}",
-   "en": "",
+   "en": "Sorry, Kutani. Forgive me.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@02A3A",
    "kind": "line",
    "jp": "ちぇ、これじゃ\nデートうんぬん以前の問題だな{wait}",
-   "en": "",
+   "en": "Tch. This is way past worrying\nabout a date.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02A5E",
    "kind": "line",
    "jp": "で、なんとかしてくれるか？\n九峪・さ・ま！{wait}",
-   "en": "",
+   "en": "So, you'll take care of it for\nme? Kutani-sa-ma!{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02A7E",
    "kind": "line",
    "jp": "ダーメ！{wait}",
-   "en": "",
+   "en": "Nooope!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02A98",
    "kind": "line",
    "jp": "あーらららら、九峪～ぃ！\nいいところで会っちゃったぁ{wait}",
-   "en": "",
+   "en": "Oh my, oh my, Kutaniii! What\nperfect timing, running into\nyouuu!{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02AC1",
    "kind": "line",
    "jp": "エラくごきげんだね、ってことは\n飲んでるんだね、今日も{wait}",
-   "en": "",
+   "en": "You're in a fine mood, which\nmeans... you're drinking again\ntoday, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02AEC",
    "kind": "line",
    "jp": "気分は最高！　この気持ち\n九峪にも分けてあげたい\nさ、さ、飲んだ、飲んだ！{wait}",
-   "en": "",
+   "en": "I feel fantastic! I wanna share\nthis feeling with you too,\nKutani!{wait}C'mon, c'mon, drink up, drink\nup!{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02B25",
    "kind": "line",
    "jp": "だからオレは飲めないんだよ{wait}",
-   "en": "",
+   "en": "Like I keep saying, I can't\ndrink.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02B40",
    "kind": "line",
    "jp": "九峪、なんだ！\nその酔っぱらいを\n見るような目つきは！{wait}",
-   "en": "",
+   "en": "Kutani, what's with that look!\nLike you're looking at some\ndrunk!{wait}",
    "spk": "06:0060"
   },
   {
    "id": "EVENT2/FIE_C_04@02B68",
    "kind": "line",
    "jp": "だって\n酔っぱらいを見てるんだもん{wait}",
-   "en": "",
+   "en": "Well, I am looking at a drunk.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02B87",
    "kind": "line",
    "jp": "九峪には、この恋する乙女の\n胸の高鳴りがわからないというのか\nこの胸の！{wait}",
-   "en": "",
+   "en": "Kutani, don't you understand how\nthis maiden's heart pounds with\nlove? This heart right here!{wait}",
    "spk": "06:0060"
   },
   {
    "id": "EVENT2/FIE_C_04@02BC1",
    "kind": "line",
    "jp": "うわっぷ、お、おい、\n胸を顔に押しつけてなにを!?{wait}",
-   "en": "",
+   "en": "Mmph! H-hey, what're you doing,\nshoving your chest in my face!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02BEB",
    "kind": "line",
    "jp": "決まってるじゃないか\n乙女の胸の高鳴りをじかに\n聴いてもらうのだ！{wait}",
-   "en": "",
+   "en": "Isn't it obvious? I'm letting\nyou hear a maiden's pounding\nheart up close!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02C1B",
    "kind": "line",
    "jp": "よっ、よせ！　息苦しいだろ\n（完全にできあがってるよ……\n　でも……ラッキー！）{wait}",
-   "en": "",
+   "en": "Q-quit it! I can't breathe!\n(She's totally plastered...\nbut... lucky me!){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02C57",
    "kind": "line",
    "jp": "やあ、藤那\n町を歩かないかい？{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Wanna take a walk\naround town?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02C77",
    "kind": "line",
    "jp": "ああ、悪くないな{wait}",
-   "en": "",
+   "en": "Sure, sounds good.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@02C92",
    "kind": "line",
    "jp": "九峪\n今日は楽しいねぇ{wait}",
-   "en": "",
+   "en": "Kutani... Today's sooo much fun.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02CAC",
    "kind": "line",
    "jp": "やあ、藤那\nキミのほうは……\n今日も、ごきげんだね{wait}",
-   "en": "",
+   "en": "Hey, Fujina. And you're... in a\ngood mood again today, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02CD6",
    "kind": "line",
    "jp": "ふふふ……{wait}",
-   "en": "",
+   "en": "Heh heh heh...{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02CE4",
    "kind": "line",
    "jp": "どうしたんだ？\n急に思い出し笑いなんかして{wait}",
-   "en": "",
+   "en": "What's up? Laughing to yourself\nall of a sudden.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02D0A",
    "kind": "line",
    "jp": "別に{wait}",
-   "en": "",
+   "en": "Nothing.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02D16",
    "kind": "line",
    "jp": "言えよ\n隠しごとなんか無しだよ{wait}",
-   "en": "",
+   "en": "Tell me. No secrets, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02D35",
    "kind": "line",
    "jp": "この頃、感じるのだ{wait}",
-   "en": "",
+   "en": "Lately, I can feel it.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02D4A",
    "kind": "line",
    "jp": "感じる？\nなにを？{wait}",
-   "en": "",
+   "en": "Feel it? Feel what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02D62",
    "kind": "line",
    "jp": "九峪が、あたしの大切さに\n気づいていることを……{wait}",
-   "en": "",
+   "en": "That you've realised how\nprecious I am to you, Kutani...{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02D89",
    "kind": "line",
    "jp": "えっ？\nまるで、オレの心の中が\n見えるような言いぐさじゃないか{wait}",
-   "en": "",
+   "en": "Huh? You talk like you can see\nright into my heart.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02DBA",
    "kind": "line",
    "jp": "うふふふ……隠したってダメさ\n九峪のまなざしを見ているだけで\nあたしにはわかるのだ{wait}",
-   "en": "",
+   "en": "Heh heh heh... No use hiding it.\nJust looking at your eyes,\nKutani, I can tell.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02DF0",
    "kind": "line",
    "jp": "（ヤレヤレ\n　どこから来るのこの自信？）{wait}",
-   "en": "",
+   "en": "(Good grief. Where does all this\nconfidence come from?){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02E16",
    "kind": "line",
    "jp": "さ、今日はパーッと行こう\nパーッと！{wait}",
-   "en": "",
+   "en": "C'mon, let's go wild today! All\nout!{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@02E36",
    "kind": "line",
    "jp": "わ、わからん……\nでも楽しそうだし、いいか{wait}",
-   "en": "",
+   "en": "I d-don't get it... But she\nlooks like she's having fun, so\nwhatever.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02E58",
    "kind": "line",
    "jp": "やあ、藤那は……\nどうせ酒場だよな？{wait}",
-   "en": "",
+   "en": "Hey. Fujina's... at the tavern\nas usual, right?{wait}",
    "spk": "13:0110"
   },
   {
    "id": "EVENT2/FIE_C_04@02E7B",
    "kind": "line",
    "jp": "いえ、今日は違います\n部屋にいらっしゃいます{wait}",
-   "en": "",
+   "en": "No, not today. She's in her\nroom.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@02E9D",
    "kind": "line",
    "jp": "そうか……明日は雨だな\nま、ちょっと覗いてみるか{wait}",
-   "en": "",
+   "en": "Really... Guess it'll rain\ntomorrow. Well, I'll take a\npeek.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/FIE_C_04@02ECF",
    "kind": "line",
    "jp": "九峪ではないか\nなにしに来たんだ？{wait}",
-   "en": "",
+   "en": "Well, if it isn't Kutani. What\nbrings you here?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@02EEC",
    "kind": "line",
    "jp": "やあ、藤那\nちょっと会いたいと\n思ってね{wait}",
-   "en": "",
+   "en": "Hey, Fujina. I just kinda wanted\nto see you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02F11",
    "kind": "line",
    "jp": "九峪……\nやっと二人きりになれたな……{wait}",
-   "en": "",
+   "en": "Kutani... We're finally alone\ntogether...{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@02F31",
    "kind": "line",
    "jp": "き、急になにを\n言い出すんだよ！{wait}",
-   "en": "",
+   "en": "Wh-where's this coming from all\nof a sudden!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02F51",
    "kind": "line",
    "jp": "震えてるのか？\n怖がらなくてもいいじゃないか\nふふふ……かわいい{wait}",
-   "en": "",
+   "en": "Are you trembling? No need to be\nscared. Heh heh... how cute.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@02F7D",
    "kind": "line",
    "jp": "オレを子どもあつかいする気か？\n酔ってる女の子に迫られてもね……{wait}",
-   "en": "",
+   "en": "You trying to treat me like a\nkid? Getting hit on by a drunk\ngirl, though...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02FAF",
    "kind": "line",
    "jp": "酔ってたらなんなのだ？{wait}",
-   "en": "",
+   "en": "So what if I'm drunk?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@02FC4",
    "kind": "line",
    "jp": "反則試合みたいで\nその気になれないんだよ{wait}",
-   "en": "",
+   "en": "It feels like a foul play, so I\ncan't get into it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@02FEA",
    "kind": "line",
    "jp": "酔ってようが、シラフだろうが\n女には寂しいとき\n男に甘えたいときがあるのだ{wait}",
-   "en": "",
+   "en": "Drunk or sober, a woman has\ntimes when she's lonely, when\nshe wants to lean on a man.{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@0301C",
    "kind": "line",
    "jp": "そんなこともわからず\nいい人ぶる九峪なんて\nつまらんぞ！{wait}",
-   "en": "",
+   "en": "A Kutani who can't even\nunderstand that and plays the\nnice guy is no fun at all!{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@03046",
    "kind": "line",
    "jp": "……わかったよ\nこっちへおいで{wait}",
-   "en": "",
+   "en": "...All right. Come here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03065",
    "kind": "line",
    "jp": "藤那、また飲んでるのかい？{wait}",
-   "en": "",
+   "en": "Fujina, you're drinking again?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0307C",
    "kind": "line",
    "jp": "おい、コラ、九峪！{wait}",
-   "en": "",
+   "en": "Hey, you! Kutani!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@03090",
    "kind": "line",
    "jp": "なんだよ\nヘベレケになって\nうわっ、酒くさいなぁ！{wait}",
-   "en": "",
+   "en": "What? You're totally smashed...\nUgh, you reek of sake!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@030B2",
    "kind": "line",
    "jp": "最近\nちょっと調子こいてるんじゃ\nないかってんだよ{wait}",
-   "en": "",
+   "en": "I'm sayin' you've been gettin'\nkinda full of yourself lately,\ny'hear?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@030D9",
    "kind": "line",
    "jp": "ガラも悪いし{wait}",
-   "en": "",
+   "en": "And she's getting rowdy...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@030E8",
    "kind": "line",
    "jp": "そんな不景気な顔してないで\n一杯つきあえ！{wait}",
-   "en": "",
+   "en": "Quit makin' that gloomy face and\nhave a drink with me!{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@0310C",
    "kind": "line",
    "jp": "飲まないって言ってるだろ{wait}",
-   "en": "",
+   "en": "I told you, I don't drink.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03121",
    "kind": "line",
    "jp": "あたしの酒が飲めないって!?{wait}",
-   "en": "",
+   "en": "You sayin' you won't drink MY\nsake!?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@0313A",
    "kind": "line",
    "jp": "誰の酒かは問題じゃないの！{wait}",
-   "en": "",
+   "en": "It doesn't matter whose sake it\nis!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03153",
    "kind": "line",
    "jp": "そうか\nしょせん、そういう関係でしか\nなかったってことだな{wait}",
-   "en": "",
+   "en": "I see. So in the end, that's all\nwe ever were to each other.{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@0317B",
    "kind": "line",
    "jp": "どういう関係だよ{wait}",
-   "en": "",
+   "en": "All we ever were what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0318C",
    "kind": "line",
    "jp": "しょうがない\nまた、一人で\nかなしい酒をやるとするか{wait}",
-   "en": "",
+   "en": "Can't be helped. Guess I'll go\ndrown my sorrows alone again.{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@031B2",
    "kind": "line",
    "jp": "（あー、このパターン、なんとか\n　しないといかんなあ）{wait}",
-   "en": "",
+   "en": "(Ugh, I've gotta do something\nabout this pattern...){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@031E0",
    "kind": "line",
    "jp": "藤那はいるかい？\n会いに来たんだけど{wait}",
-   "en": "",
+   "en": "Is Fujina here? I came to see\nher.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@031FD",
    "kind": "line",
    "jp": "これは、九峪様\nこんにちは{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama. Good afternoon.{wait}",
    "spk": "34:01AA"
   },
   {
    "id": "EVENT2/FIE_C_04@03216",
    "kind": "line",
    "jp": "閑谷しかいないの？\n藤那は？{wait}",
-   "en": "",
+   "en": "Just you, Shizutani? Where's\nFujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0322F",
    "kind": "line",
    "jp": "あいにく、今日はボクを相手に\nとことん飲むのだと申しております\nお引き取り下さい{wait}",
-   "en": "",
+   "en": "Unfortunately, she says she's\ngoing to drink all day with me\ntoday. Please go home.{wait}",
    "spk": "34:01AA"
   },
   {
    "id": "EVENT2/FIE_C_04@03269",
    "kind": "line",
    "jp": "どうしても\nダメなのか{wait}",
-   "en": "",
+   "en": "No way at all, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0327B",
    "kind": "line",
    "jp": "こう言っちゃなんですが\n最近、藤那は九峪様を\n避けているような気がします{wait}",
-   "en": "",
+   "en": "I hate to say it, but lately I\nget the feeling Fujina's been\navoiding you, Kutani-sama.{wait}",
    "spk": "34:01AF"
   },
   {
    "id": "EVENT2/FIE_C_04@032AC",
    "kind": "line",
    "jp": "今日のところは、おとなしく\nお引き取りになった方が\n賢明かと……{wait}",
-   "en": "",
+   "en": "For today, I think it'd be wise\nto quietly head home...{wait}",
    "spk": "34:01AF"
   },
   {
    "id": "EVENT2/FIE_C_04@032DC",
    "kind": "line",
    "jp": "じゃあ、おとなしく帰るとするか{wait}",
-   "en": "",
+   "en": "Guess I'll quietly head home,\nthen.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@032FD",
    "kind": "line",
    "jp": "藤那、ちょっといいかな？{wait}",
-   "en": "",
+   "en": "Fujina, got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03312",
    "kind": "line",
    "jp": "九峪か\nあたしになんの用だ？{wait}",
-   "en": "",
+   "en": "Kutani, eh? What do you want\nwith me?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0332C",
    "kind": "line",
    "jp": "ねえ、藤那\nキミとは、いつも\n酒のことしか話してないよね{wait}",
-   "en": "",
+   "en": "Hey, Fujina. All we ever talk\nabout is sake, y'know?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2158,147 +2158,147 @@
    "id": "EVENT2/FIE_C_04@03360",
    "kind": "line",
    "jp": "けど、たまにはどこかで\nゆっくり、普通の男と女が\nするような話をしてみないか{wait}",
-   "en": "",
+   "en": "But once in a while, how about\nwe go somewhere...{wait}and have a relaxed talk, like a\nnormal guy and girl would?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03391",
    "kind": "line",
    "jp": "……なんだと？{wait}",
-   "en": "",
+   "en": "...What did you say?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@033A1",
    "kind": "line",
    "jp": "なんだよ{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@033AC",
    "kind": "line",
    "jp": "よくもおめおめと\nこのあたしを誘えるものだな！\nあたしはそんな女ではないぞ！{wait}",
-   "en": "",
+   "en": "How dare you have the nerve to\nask me out like that! I'm not\nthat kind of woman!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@033DD",
    "kind": "line",
    "jp": "どんな女だっていうんだよ\nそれに、なに、怒ってんだよ{wait}",
-   "en": "",
+   "en": "What kind of woman are you\ntalking about? And what are you\nso mad about?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@033FF",
    "kind": "line",
    "jp": "九峪は女心というものが\nちっともわかってない！{wait}",
-   "en": "",
+   "en": "Kutani, you don't understand a\nwoman's heart one bit!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@03422",
    "kind": "line",
    "jp": "そ、そうか？\nただ、藤那にきらわれてる\nだけじゃないのか{wait}",
-   "en": "",
+   "en": "R-really? Isn't it just that you\ndon't like me, Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03448",
    "kind": "line",
    "jp": "いいや、あたしの心こそ\nまことの女心というものだ{wait}",
-   "en": "",
+   "en": "No way. My heart is the true\nheart of a woman.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0346B",
    "kind": "line",
    "jp": "あちゃあ、藤那節がはじまった\n今日のところは\n退散しよう{wait}",
-   "en": "",
+   "en": "Uh-oh, Fujina's off on one of\nher speeches. I'll clear out for\ntoday.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0349F",
    "kind": "line",
    "jp": "よお、藤那{wait}",
-   "en": "",
+   "en": "Yo, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@034AD",
    "kind": "line",
    "jp": "なんだ、九峪{wait}",
-   "en": "",
+   "en": "What is it, Kutani?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@034BE",
    "kind": "line",
    "jp": "藤那、今日は馬で\nどこかへ出かけないか{wait}",
-   "en": "",
+   "en": "Fujina, wanna go out somewhere\non horseback today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@034DE",
    "kind": "line",
    "jp": "実は、ちょっと\n困ったことになっていてね\n遊んでる場合じゃないんだ{wait}",
-   "en": "",
+   "en": "Actually, I've gotten myself\ninto a bit of a fix. This is no\ntime to be playing around.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@0350E",
    "kind": "line",
    "jp": "どうしたんだい{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0351C",
    "kind": "line",
    "jp": "最近、他の連中が\n口うるさくてかなわない{wait}",
-   "en": "",
+   "en": "The others have been nagging me\nnonstop lately. I can't stand\nit.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@03539",
    "kind": "line",
    "jp": "あたしが酒ばかり飲んで\n務めを果たしてないとか{wait}",
-   "en": "",
+   "en": "Saying I just drink all the time\nand don't do my duties.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@0355D",
    "kind": "line",
    "jp": "なるほど{wait}",
-   "en": "",
+   "en": "Got it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03568",
    "kind": "line",
    "jp": "だから、九峪\n言ってやってくれないか{wait}",
-   "en": "",
+   "en": "So, Kutani, could you set them\nstraight for me?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@03586",
    "kind": "line",
    "jp": "なんて？{wait}",
-   "en": "",
+   "en": "Say what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03591",
    "kind": "line",
    "jp": "「藤那はなかなかよくやってる」\nとかなんとか適当に……\n悪いウワサを打ち消してくれ{wait}",
-   "en": "",
+   "en": "\"Fujina's doing a pretty good\njob,\" or something like that...{wait}Squash those nasty rumors for\nme.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@035CA",
    "kind": "line",
    "jp": "あのね……{wait}",
-   "en": "",
+   "en": "Look...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2312,315 +2312,315 @@
    "id": "EVENT2/FIE_C_04@035E3",
    "kind": "line",
    "jp": "いいや　わかったよ\nみんなにはよく言い聞かせておくよ{wait}",
-   "en": "",
+   "en": "Never mind. Fine. I'll have a\ngood talk with everybody.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0360F",
    "kind": "line",
    "jp": "やあ、藤那……\nなにを考え込んでいるんだい？\n藤那らしくないね{wait}",
-   "en": "",
+   "en": "Hey, Fujina... What are you\nbrooding about? That's not like\nyou.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0363B",
    "kind": "line",
    "jp": "九峪は神の遣いだと言ってたな？{wait}",
-   "en": "",
+   "en": "Kutani, you said you're the\nMessenger of the Gods, right?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03658",
    "kind": "line",
    "jp": "あ？　うん\nそうだけど{wait}",
-   "en": "",
+   "en": "Huh? Yeah, that's right.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0366A",
    "kind": "line",
    "jp": "であれば、候補の中で誰が女王に\nなるか、託宣を下すことも\nできるのではないか？{wait}",
-   "en": "",
+   "en": "Then can't you hand down an\noracle on which of the\ncandidates will become queen?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@036A2",
    "kind": "line",
    "jp": "タクセン？　なんだそれ\n指名できるかってことかい？{wait}",
-   "en": "",
+   "en": "Hand down a what? You mean, can\nI just pick one?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@036C4",
    "kind": "line",
    "jp": "それとも、神の言葉に頼らずに\n自分の運命は自分で\n切り開けと思っているのか？{wait}",
-   "en": "",
+   "en": "Or do you think we should carve\nout our own fate, without\nrelying on the word of the gods?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@036FA",
    "kind": "line",
    "jp": "そうだ\nきっとそうに違いない\n九峪　そなたはまさに神の遣い{wait}",
-   "en": "",
+   "en": "Yes, that's it. It must be!\nKutani, you truly are the\nMessenger of the Gods.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03725",
    "kind": "line",
    "jp": "なんだよ、今日はやけに\nテンション高いな{wait}",
-   "en": "",
+   "en": "What's with you today? You're\nawfully worked up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03743",
    "kind": "line",
    "jp": "よし　あたしも、そろそろ本気で\nことにのぞまなくてはならない\n時期が来たようだ{wait}",
-   "en": "",
+   "en": "Right. It seems the time has\ncome for me, too, to take this\nmatter seriously.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@03779",
    "kind": "line",
    "jp": "ようするに、ちょっと\n本気出そうってことだな\nでも相変わらず誘いにくいヤツだな{wait}",
-   "en": "",
+   "en": "So basically, she's getting a\nbit serious. Still, she's as\nhard to ask out as ever.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@037B6",
    "kind": "line",
    "jp": "よう、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@037C4",
    "kind": "line",
    "jp": "九峪か{wait}",
-   "en": "",
+   "en": "Kutani.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@037D2",
    "kind": "line",
    "jp": "元気そうだね、藤那は{wait}",
-   "en": "",
+   "en": "You look well, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@037E7",
    "kind": "line",
    "jp": "九峪　顔に疲れが見えるぞ\nまあ、このところの\n戦いの連続ではムリもないが{wait}",
-   "en": "",
+   "en": "Kutani, I see fatigue on your\nface. Well, no wonder, with\nbattle after battle lately.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0381C",
    "kind": "line",
    "jp": "なあに、これくらい大丈夫さ{wait}",
-   "en": "",
+   "en": "Nah, I'm fine. This is nothing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03833",
    "kind": "line",
    "jp": "どうだ\n一仕事終えたところで一杯？\n疲れなど吹き飛んでしまうぞ{wait}",
-   "en": "",
+   "en": "How about a drink, now that the\nwork's done? It'll blow your\nfatigue away.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@03865",
    "kind": "line",
    "jp": "結局は、それかい\nオレは飲めないって\n藤那一人で飲んでくれ{wait}",
-   "en": "",
+   "en": "Always comes down to that, huh.\nI can't drink, remember? Have it\nall yourself, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0389A",
    "kind": "line",
    "jp": "グビグビグビ……ふぁーっ！\nこの旨さを知らずに\nあたら若い命を戦いに投じるとは{wait}",
-   "en": "",
+   "en": "*Glug glug glug*... Fwaah!\nWasting a young life on war\nwithout ever tasting this...{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@038D5",
    "kind": "line",
    "jp": "しかしオレたちって\n全然、恋を語り合える\n感じじゃないな{wait}",
-   "en": "",
+   "en": "Still, we're not exactly the\ntype to sit around talking about\nlove.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03900",
    "kind": "line",
    "jp": "まあ、仕方ないな\n九峪はミセイネンだからな{wait}",
-   "en": "",
+   "en": "Well, can't be helped. You ARE a\nminor, Kutani.{wait}",
    "spk": "06:0060"
   },
   {
    "id": "EVENT2/FIE_C_04@03922",
    "kind": "line",
    "jp": "それだけじゃないと思うけどな{wait}",
-   "en": "",
+   "en": "I don't think that's the only\nreason...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0393E",
    "kind": "line",
    "jp": "あれ？　藤那は{wait}",
-   "en": "",
+   "en": "Huh? Where's Fujina?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@03954",
    "kind": "line",
    "jp": "あ、九峪様\n今はお部屋の方だと思いますが{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama. I believe she's\nin her room right now.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@03982",
    "kind": "line",
    "jp": "やはり西の空に……凶星が\nおそらくは九峪の身になにか\n大変な災いが起こるに違いない{wait}",
-   "en": "",
+   "en": "As I feared... an ill star in\nthe west. Some great calamity\nmust await Kutani.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@039C0",
    "kind": "line",
    "jp": "藤那、どうしたんだ？\n深刻な顔して{wait}",
-   "en": "",
+   "en": "Fujina, what's wrong? You look\nso serious.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@039E3",
    "kind": "line",
    "jp": "いいや、なんでもない\n九峪……一人で飲みたいのだ\nそっとしておいてくれ{wait}",
-   "en": "",
+   "en": "No, it's nothing. Kutani... I\nwant to drink alone. Leave me\nbe.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03A14",
    "kind": "line",
    "jp": "えっ、ああ、わかったよ\n藤那も酒ばかり飲んでないで\nとっとと寝るんだぞ{wait}",
-   "en": "",
+   "en": "Huh? Oh, okay. And don't just\ndrink all night, Fujina. Get to\nbed already.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03A7E",
    "kind": "line",
    "jp": "仙界で教わった願掛けがあったが\n失敗すればあたしは死ぬかも……{wait}",
-   "en": "",
+   "en": "There's a prayer rite I learned\nin the Immortal Realm... but if\nit fails, I might die...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03AAE",
    "kind": "line",
    "jp": "ふふ、不器用な女だな、あたしは！{wait}",
-   "en": "",
+   "en": "Heh. What a clumsy woman I am!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03AFB",
    "kind": "line",
    "jp": "……さま……九峪様！{wait}",
-   "en": "",
+   "en": "...-sama... Kutani-sama!{wait}",
    "spk": "34:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03B11",
    "kind": "line",
    "jp": "なんだよ？こんな夜更けに{wait}",
-   "en": "",
+   "en": "What is it? This late at night?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03B2C",
    "kind": "line",
    "jp": "藤那が……\n藤那が……{wait}",
-   "en": "",
+   "en": "Fujina...\nFujina...{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@03B44",
    "kind": "line",
    "jp": "藤那がどうしたんだ？{wait}",
-   "en": "",
+   "en": "What happened to Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03B5D",
    "kind": "line",
    "jp": "……九峪様の運命にカゲを\nおとす凶星を見つけたと言って\nムチャな願掛けをしたんです……{wait}",
-   "en": "",
+   "en": "...She said she'd found an ill\nstar casting a shadow on your\nfate, Kutani-sama...{wait}...and she made a reckless\nvow...{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@03B9C",
    "kind": "line",
    "jp": "それも、体力の続くかぎり……\nそのせいで……\n意識が戻らないんです{wait}",
-   "en": "",
+   "en": "She kept it up until her\nstrength gave out... and now...\nshe won't come to.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@03BCC",
    "kind": "line",
    "jp": "そんな……オレのために？\nわかった、すぐ行く{wait}",
-   "en": "",
+   "en": "No way... She did it for me? Got\nit, I'll be right there.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03BF6",
    "kind": "line",
    "jp": "藤那、しっかりしてくれ\n目を覚ましてくれよ、藤那！{wait}",
-   "en": "",
+   "en": "Fujina, hang in there! Wake up,\nFujina!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03C18",
    "kind": "line",
    "jp": "藤那、なんでオレに\n話してくれなかったんだ\nあいかわらず、意地っ張りだな{wait}",
-   "en": "",
+   "en": "Fujina, why didn't you tell me?\nStubborn as ever, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03C56",
    "kind": "line",
    "jp": "……く……た……に{wait}",
-   "en": "",
+   "en": "...Ku...ta...ni...{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@03C68",
    "kind": "line",
    "jp": "ふ、藤那！\n気がついたのか!?{wait}",
-   "en": "",
+   "en": "F-Fujina! You're awake!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03C87",
    "kind": "line",
    "jp": "ああ……もう、大丈夫だ{wait}",
-   "en": "",
+   "en": "Yeah... I'm all right now.{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@03C9E",
    "kind": "line",
    "jp": "オレ、なんて言えばいいんだよ！{wait}",
-   "en": "",
+   "en": "I don't even know what to say to\nyou!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03CBB",
    "kind": "line",
    "jp": "くた……に\nもう、大丈夫だ\n凶兆は消えたぞ{wait}",
-   "en": "",
+   "en": "Kuta...ni... I'm all right now.\nThe ill omen is gone.{wait}",
    "spk": "06:0061"
   },
   {
    "id": "EVENT2/FIE_C_04@03CE0",
    "kind": "line",
    "jp": "ああ、わかった\nだからゆっくり休みな{wait}",
-   "en": "",
+   "en": "Yeah, I get it. So just rest,\nokay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2634,133 +2634,133 @@
    "id": "EVENT2/FIE_C_04@03D14",
    "kind": "line",
    "jp": "こんなところにいたのか、藤那\n探したよ{wait}",
-   "en": "",
+   "en": "So this is where you were,\nFujina. I've been looking for\nyou.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03D31",
    "kind": "line",
    "jp": "九峪、いまさらどのツラ下げて\nあたしに会いに来るんだ？{wait}",
-   "en": "",
+   "en": "Kutani, how do you have the\nnerve to show your face to me\nnow?{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@03D5A",
    "kind": "line",
    "jp": "まあ、そう言うなよ{wait}",
-   "en": "",
+   "en": "Aw, don't be like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03D6B",
    "kind": "line",
    "jp": "ハン、前からその酔っぱらいを\n見るような目が\n気にくわなかったんだ{wait}",
-   "en": "",
+   "en": "Hah! I've always hated the way\nyou look at me, like I'm some\ndrunk.{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@03D99",
    "kind": "line",
    "jp": "……絡まないでくれよ、藤那{wait}",
-   "en": "",
+   "en": "...Quit picking on me, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03DB0",
    "kind": "line",
    "jp": "だまれ！\n絡まれたくなければもう\n会いになどくるな！{wait}",
-   "en": "",
+   "en": "Shut up! If you don't want me\npicking on you, then stop coming\nto see me!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@03DCF",
    "kind": "line",
    "jp": "これからは耶麻台国の\n復興のこと以外話題にするな！\nいいな!!{wait}",
-   "en": "",
+   "en": "From now on, don't talk to me\nabout anything but restoring\nYamatai! Got it!?{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@03E01",
    "kind": "line",
    "jp": "ああ……わかった\nオレはもう総大将としてしか\nおまえには接しないよ{wait}",
-   "en": "",
+   "en": "Yeah... fine. From now on, I'll\ndeal with you only as your\ncommander.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03E36",
    "kind": "line",
    "jp": "そう言えばあまり\n藤那との仲は進展しなかったな\n……やあ、藤那{wait}",
-   "en": "",
+   "en": "Come to think of it, things with\nFujina never really went\nanywhere... Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03E64",
    "kind": "line",
    "jp": "おや、九峪か{wait}",
-   "en": "",
+   "en": "Oh, Kutani.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03E75",
    "kind": "line",
    "jp": "あれ、藤那\nどうかしたの？{wait}",
-   "en": "",
+   "en": "Huh, Fujina? Something up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03E8B",
    "kind": "line",
    "jp": "え？\nどうもしていないが……？{wait}",
-   "en": "",
+   "en": "Eh? Nothing's up...?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03EA3",
    "kind": "line",
    "jp": "今日はシラフじゃないか！\n驚いたよ{wait}",
-   "en": "",
+   "en": "You're sober today! I'm amazed.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03EBF",
    "kind": "line",
    "jp": "気がついたか、やはり\n決戦も間近に迫ったことだし\n酒を断つ誓いを立てたのだ{wait}",
-   "en": "",
+   "en": "So you noticed. Well, with the\nfinal battle drawing near, I've\nsworn off drink.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03EF7",
    "kind": "line",
    "jp": "それはまた見上げた心がけだ{wait}",
-   "en": "",
+   "en": "Now that's an admirable\nattitude.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03F0D",
    "kind": "line",
    "jp": "今度こそいいところを見せなければ\nもう後がないからな{wait}",
-   "en": "",
+   "en": "This time I must show you my\nbest side. I've got no more\nchances.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@03F31",
    "kind": "line",
    "jp": "どうせすぐ挫折するけどね{wait}",
-   "en": "",
+   "en": "She'll just give up soon anyway,\nthough.{wait}",
    "spk": "34:01A8"
   },
   {
    "id": "EVENT2/FIE_C_04@03F5D",
    "kind": "line",
    "jp": "うう、ひどいよ藤那{wait}",
-   "en": "",
+   "en": "Ow... that's mean, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@03F6F",
    "kind": "line",
    "jp": "それと九峪に相談なんだが{wait}",
-   "en": "",
+   "en": "And there's something I want to\ndiscuss with you, Kutani.{wait}",
    "spk": "06:005D"
   },
   {
@@ -2774,210 +2774,210 @@
    "id": "EVENT2/FIE_C_04@03F96",
    "kind": "line",
    "jp": "できれば今後は戦いに集中したい\nだから、もう会いに来るのは\nよしてくれ{wait}",
-   "en": "",
+   "en": "If possible, I'd like to focus\non the fighting from now on. So\nquit coming to see me.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@03FC9",
    "kind": "line",
    "jp": "どうしてだい？{wait}",
-   "en": "",
+   "en": "How come?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@03FD7",
    "kind": "line",
    "jp": "九峪を見るとどうも\n酒を飲みたくなるんだ{wait}",
-   "en": "",
+   "en": "Whenever I see you, Kutani, I\njust want a drink.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@03FF8",
    "kind": "line",
    "jp": "まあ、この大事なときに\nフラフラできないからな\nわかったよ{wait}",
-   "en": "",
+   "en": "Well, I guess we can't afford to\nslack off at a time like this.\nAll right.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0401E",
    "kind": "line",
    "jp": "では今後は、耶麻台国の\n一軍団長として接してもらう\nいいな{wait}",
-   "en": "",
+   "en": "Then from now on, treat me as\none of Yamatai's division\ncommanders. Understood?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@0404F",
    "kind": "line",
    "jp": "……ああ、わかったよ{wait}",
-   "en": "",
+   "en": "...Yeah, got it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04069",
    "kind": "line",
    "jp": "藤那、話があるんだ\n……えっ？\n藤那が閑谷をひざまくらしてる！{wait}",
-   "en": "",
+   "en": "Fujina, I wanted to talk...\nHuh!? Shizutani's resting his\nhead on Fujina's lap!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04093",
    "kind": "line",
    "jp": "ふ、藤那……{wait}",
-   "en": "",
+   "en": "F-Fujina...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@040A2",
    "kind": "line",
    "jp": "九峪もヤボだな\n見てわからんか？　ただいま\nと・り・こ・み・ち・ゅ・う！{wait}",
-   "en": "",
+   "en": "You're such a killjoy, Kutani.\nCan't you see? I'm b-u-s-y at\nthe moment!{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@040CF",
    "kind": "line",
    "jp": "ボ、ボク、うれしいよ\n藤那{wait}",
-   "en": "",
+   "en": "I-I'm so happy, Fujina.{wait}",
    "spk": "34:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@040E7",
    "kind": "line",
    "jp": "おまえ、いつから藤那のネコに\nなったんだ！{wait}",
-   "en": "",
+   "en": "Since when are you Fujina's lap\ncat!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04105",
    "kind": "line",
    "jp": "お～や、九峪\nそこで焼いているのは\nや・き・も・ち？{wait}",
-   "en": "",
+   "en": "Oh-ho, Kutani. Something's\nburning over there... is that\nj-e-a-l-o-u-s-y?{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@0412C",
    "kind": "line",
    "jp": "べ、別にそんなつもりはないよ{wait}",
-   "en": "",
+   "en": "I-It's not like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04143",
    "kind": "line",
    "jp": "素直じゃないな、九峪は\nそれにくらべて、閑谷はカワイイ！\nほらほら{wait}",
-   "en": "",
+   "en": "You're not very honest, Kutani.\nShizutani, now, is adorable!\nThere, there.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@04173",
    "kind": "line",
    "jp": "あはは、藤那、やめてよ{wait}",
-   "en": "",
+   "en": "Ahaha, Fujina, stop it!{wait}",
    "spk": "34:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04189",
    "kind": "line",
    "jp": "ハイ、ハイ\nごちそうさま{wait}",
-   "en": "",
+   "en": "Okay, okay. Spare me the mush.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0419C",
    "kind": "line",
    "jp": "と言うことで今後\nあたしに会いに来てもムダだ\nま、あきらめるんだね{wait}",
-   "en": "",
+   "en": "So, from now on it's no use\ncoming to see me. Just give up,\nokay?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@041CB",
    "kind": "line",
    "jp": "あーあ、藤那は閑谷のものか\nま、これからも耶麻台国復興には\n協力してくれよ{wait}",
-   "en": "",
+   "en": "Man, so Fujina belongs to\nShizutani. Still, keep helping\nus restore Yamatai.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04203",
    "kind": "line",
    "jp": "ああ、それは約束してやるよ{wait}",
-   "en": "",
+   "en": "Yeah, that much I'll promise\nyou.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@04219",
    "kind": "line",
    "jp": "ごめんなさい、九峪様{wait}",
-   "en": "",
+   "en": "I'm sorry, Kutani-sama.{wait}",
    "spk": "34:01AE"
   },
   {
    "id": "EVENT2/FIE_C_04@0422F",
    "kind": "line",
    "jp": "……\n（あーあ、閑谷に同情されるとは）{wait}",
-   "en": "",
+   "en": "...\n(Great, now Shizutani's feeling\nsorry for me.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04258",
    "kind": "line",
    "jp": "藤那、もうだいじょうぶかい？{wait}",
-   "en": "",
+   "en": "Fujina, are you feeling better\nnow?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0427A",
    "kind": "line",
    "jp": "……九峪……{wait}",
-   "en": "",
+   "en": "...Kutani...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04289",
    "kind": "line",
    "jp": "なんだい、藤那\nずいぶんと、あらたまって{wait}",
-   "en": "",
+   "en": "What is it, Fujina? You're being\nawfully formal.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@042AD",
    "kind": "line",
    "jp": "一言、礼が言いたくてな{wait}",
-   "en": "",
+   "en": "I just wanted to say thank you.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@042C3",
    "kind": "line",
    "jp": "礼って？{wait}",
-   "en": "",
+   "en": "Thank me for what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@042D5",
    "kind": "line",
    "jp": "あたしが床に伏せている間\nずっと耳もとで名前を\n呼び続けてくれたこと……{wait}",
-   "en": "",
+   "en": "While I lay sick in bed, you\nkept calling my name right by my\near, the whole time...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0430B",
    "kind": "line",
    "jp": "あたしは九峪のやさしさが\n死ぬほど嬉しかった{wait}",
-   "en": "",
+   "en": "Your kindness made me so happy I\ncould die, Kutani.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0432C",
    "kind": "line",
    "jp": "こっちこそ、閑谷から聞いて\n驚いたよ　藤那が命がけで\nオレを守ってくれたんだってね{wait}",
-   "en": "",
+   "en": "Same here, Fujina. Shizutani\ntold me you risked your life to\nprotect me. I was stunned.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0436A",
    "kind": "line",
    "jp": "あたし、決めた！{wait}",
-   "en": "",
+   "en": "I've made up my mind!{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -2991,266 +2991,266 @@
    "id": "EVENT2/FIE_C_04@0438B",
    "kind": "line",
    "jp": "これから、なにがあっても\n九峪のもとをはなれない！{wait}",
-   "en": "",
+   "en": "From now on, no matter what\nhappens, I'm never leaving your\nside, Kutani!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@043AD",
    "kind": "line",
    "jp": "おいおい！{wait}",
-   "en": "",
+   "en": "Whoa, whoa!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@043BF",
    "kind": "line",
    "jp": "そうだ、女王になろうがなるまいが\nそんなことは問題ではない！\nあたしはただ……{wait}",
-   "en": "",
+   "en": "That's right! Whether I become\nqueen or not, that doesn't\nmatter! I just...{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@043F2",
    "kind": "line",
    "jp": "自分の中に育ってきた\n九峪への気持ちに\n正直に生きたいだけなのだ！{wait}",
-   "en": "",
+   "en": "...want to live true to the\nfeelings for you that have grown\ninside me, Kutani!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04425",
    "kind": "line",
    "jp": "藤那……\nありがとう……{wait}",
-   "en": "",
+   "en": "Fujina...\nThank you...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04458",
    "kind": "line",
    "jp": "さて、今日は藤那を誘ってみよう\n藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Okay, I think I'll ask Fujina\nout today. Where could she be?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@04489",
    "kind": "line",
    "jp": "くぉーらぁー閑谷ぁ！\nこのあたしを待たせるなんて\nずいぶんといい度胸だね{wait}",
-   "en": "",
+   "en": "Oiii, Shizutaniii! Keeping ME\nwaiting? You've got some nerve!{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@044C3",
    "kind": "line",
    "jp": "ご、ごめんよ、藤那{wait}",
-   "en": "",
+   "en": "S-Sorry, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@044D7",
    "kind": "line",
    "jp": "……頼まれてたお酒なんだけど\n売り切れてて、遠くまで\n買いに行ってたんだ{wait}",
-   "en": "",
+   "en": "...The sake you asked for was\nsold out, so I had to go a long\nway to buy it.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@0450F",
    "kind": "line",
    "jp": "いいわけ無用！{wait}",
-   "en": "",
+   "en": "No excuses!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@04521",
    "kind": "line",
    "jp": "おい、藤那\nあいかわらずだな\nあんまり閑谷をこき使うなよ{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Same as always,\nhuh? Don't work Shizutani so\nhard.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04547",
    "kind": "line",
    "jp": "だいたい藤那は閑谷のこと\nどう思ってるんだ？{wait}",
-   "en": "",
+   "en": "Anyway, Fujina, how do you feel\nabout Shizutani?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0456F",
    "kind": "line",
    "jp": "これはまた、ずいぶん唐突だな\nそういう九峪は、あたしに\nどんな答えを望んでる？{wait}",
-   "en": "",
+   "en": "My, that's awfully sudden. And\nwhat answer are you hoping I'll\ngive, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@045A0",
    "kind": "choice",
    "jp": "姉弟の関係だ\n恋人のように思っている\n一方的に慕われてるだけだ",
-   "en": "",
+   "en": "You're like a sister and brother\nYou think of him as a lover\nIt's all one-sided on his end",
    "wide": "2,5,9-12,14-17,22,24-30"
   },
   {
    "id": "EVENT2/FIE_C_04@045FA",
    "kind": "line",
    "jp": "ま、そんなところだな{wait}",
-   "en": "",
+   "en": "Well, that's about the size of\nit.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0460D",
    "kind": "line",
    "jp": "だったらもっと優しくしてやれよ{wait}",
-   "en": "",
+   "en": "Then be nicer to him.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0462A",
    "kind": "line",
    "jp": "弟と思えばこそ\nいろいろ使ってやっているのだ\n閑谷も喜んでいるはずさ{wait}",
-   "en": "",
+   "en": "I work him hard BECAUSE he's\nlike a little brother. Shizutani\nloves it, I'm sure.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0465B",
    "kind": "line",
    "jp": "そうかなぁ\n閑谷……\nかわいそう……{wait}",
-   "en": "",
+   "en": "You think so...?\nShizutani...\nPoor guy...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0468A",
    "kind": "line",
    "jp": "あはははは\n……ようするにそれは九峪が\nあたしをあきらめるってことだな{wait}",
-   "en": "",
+   "en": "Ahahahaha... So in other words,\nKutani, you're giving up on me.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@046B8",
    "kind": "line",
    "jp": "あ、いや、そういう意味では……{wait}",
-   "en": "",
+   "en": "Ah, no, that's not what I\nmeant...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@046D6",
    "kind": "line",
    "jp": "さっき、あたしはどんな答えを\n望んでると訊いたはずだ\nその答えが、九峪の望みなんだろ{wait}",
-   "en": "",
+   "en": "Didn't I just ask what answer\nyou were hoping for? That answer\nis what you want, Kutani.{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@04710",
    "kind": "line",
    "jp": "そ、それは……{wait}",
-   "en": "",
+   "en": "W-Well, that's...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0473E",
    "kind": "line",
    "jp": "ま、そういうことだな{wait}",
-   "en": "",
+   "en": "Well, that's how it is.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04755",
    "kind": "line",
    "jp": "ひ、ひどいよ！\n藤那!!{wait}",
-   "en": "",
+   "en": "Th-That's so mean!\nFujina!!{wait}",
    "spk": "34:01AC"
   },
   {
    "id": "EVENT2/FIE_C_04@0476C",
    "kind": "line",
    "jp": "まあ、閑谷もただ藤那に\n使われてるだけじゃだめだぜ\n使うくらいにならないとな{wait}",
-   "en": "",
+   "en": "Well, Shizutani, you can't just\nlet Fujina use you. You've gotta\nuse her back.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@047A7",
    "kind": "line",
    "jp": "九峪も閑谷のように使ってやろうか{wait}",
-   "en": "",
+   "en": "How about I use you like\nShizutani too, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@047C5",
    "kind": "line",
    "jp": "……それは遠慮しておくよ{wait}",
-   "en": "",
+   "en": "...I'll pass, thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@047F0",
    "kind": "line",
    "jp": "さて、藤那はどこにいるのかな？{wait}",
-   "en": "",
+   "en": "Now, where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0480E",
    "kind": "line",
    "jp": "おい、九峪\nあたしになにか用か？{wait}",
-   "en": "",
+   "en": "Hey, Kutani. You want something\nwith me?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@0482A",
    "kind": "line",
    "jp": "（げ、こいつ酔ってるな）\n……ああ、藤那\n一緒に食事でもどうかなと思って{wait}",
-   "en": "",
+   "en": "(Ugh, she's drunk.) ...Oh,\nFujina. I was wondering if you'd\nlike to grab a meal with me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04865",
    "kind": "line",
    "jp": "ふん！\n「どうかな」とはずいぶんと\n弱腰だな{wait}",
-   "en": "",
+   "en": "Hmph! \"Wondering\"? That's pretty\nspineless.{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@04887",
    "kind": "line",
    "jp": "どうしてこう最近の男は\nだらしないんだろうね！{wait}",
-   "en": "",
+   "en": "Why are men these days so\npathetic!?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@048A4",
    "kind": "choice",
    "jp": "それはお互いさまさ\n男運悪いんじゃないの？\n藤那の言う通りだ！",
-   "en": "",
+   "en": "Same goes for you\nJust bad luck with men, maybe?\nYou're so right, Fujina!",
    "wide": "0-3,5-8,13-14,16-20,24,26,28-30"
   },
   {
    "id": "EVENT2/FIE_C_04@048FE",
    "kind": "line",
    "jp": "なにがお互いさまなんだい？{wait}",
-   "en": "",
+   "en": "What do you mean, \"same goes for\nme\"?{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@04915",
    "kind": "line",
    "jp": "誰にだって欠点はあるだろ？{wait}",
-   "en": "",
+   "en": "Everyone's got their flaws,\nright?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04932",
    "kind": "line",
    "jp": "ふん、それを認めたら\n人間、向上しないぞ！{wait}",
-   "en": "",
+   "en": "Hmph! Accept that, and nobody\never improves!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@04956",
    "kind": "line",
    "jp": "酔っぱらいがよくいうよ{wait}",
-   "en": "",
+   "en": "Big words from a drunk.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0496F",
    "kind": "line",
    "jp": "なにっ！{wait}",
-   "en": "",
+   "en": "What!?{wait}",
    "spk": "06:005B"
   },
   {
@@ -3264,28 +3264,28 @@
    "id": "EVENT2/FIE_C_04@049AC",
    "kind": "line",
    "jp": "あー、そうさ！\nどうしてあたしは、こんなに\n男運がないんだろうな{wait}",
-   "en": "",
+   "en": "Ahh, that's right! Why am I so\nunlucky with men?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@049D7",
    "kind": "line",
    "jp": "運を引き寄せるには\n日頃の行いから正さないと……{wait}",
-   "en": "",
+   "en": "If you want good luck, you've\ngotta fix your everyday behavior\nfirst...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04A03",
    "kind": "line",
    "jp": "なんか、言ったか？{wait}",
-   "en": "",
+   "en": "You say something?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@04A16",
    "kind": "line",
    "jp": "いいや、別に{wait}",
-   "en": "",
+   "en": "Nope, nothing.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3299,280 +3299,280 @@
    "id": "EVENT2/FIE_C_04@04A53",
    "kind": "line",
    "jp": "だろ！\n男ならはっきり誘え！{wait}",
-   "en": "",
+   "en": "Right!? If you're a man, ask me\nout properly!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04A6C",
    "kind": "line",
    "jp": "そうだ、オレが間違っていた！\n藤那！\nオレとメシを食え！{wait}",
-   "en": "",
+   "en": "You're right, I was wrong!\nFujina! Eat with me!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04A9A",
    "kind": "line",
    "jp": "あはははは{wait}",
-   "en": "",
+   "en": "Ahahahaha!{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT2/FIE_C_04@04AAC",
    "kind": "line",
    "jp": "よしよしいいぞ！\nでは、メシを食おう{wait}",
-   "en": "",
+   "en": "Good, good! Then let's eat.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04AC9",
    "kind": "line",
    "jp": "って、食べて\nまだ、酒飲むわけかい{wait}",
-   "en": "",
+   "en": "Wait, after eating you're still\ngonna drink?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04AEB",
    "kind": "line",
    "jp": "おい\n誘ってるのか誘ってないのか\nどっちだ？{wait}",
-   "en": "",
+   "en": "Hey, are you asking me out or\nnot? Which is it?{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@04B0C",
    "kind": "line",
    "jp": "誘ってるんだよ、藤那\nこれからもこうやって\nつきあってくれよ{wait}",
-   "en": "",
+   "en": "I'm asking you out, Fujina. Keep\nhanging out with me like this,\nokay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04B3A",
    "kind": "line",
    "jp": "……まあな{wait}",
-   "en": "",
+   "en": "...I suppose.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@04B62",
    "kind": "line",
    "jp": "おや、九峪\nこんなところでどうしたのだ？{wait}",
-   "en": "",
+   "en": "Oh, Kutani. What are you doing\nhere?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@04B81",
    "kind": "line",
    "jp": "ああ、藤那\n藤那ってなんでそんなに\n酒が強いんだい？{wait}",
-   "en": "",
+   "en": "Oh, Fujina. How come you can\nhold your liquor so well?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04BAE",
    "kind": "line",
    "jp": "ははは{wait}",
-   "en": "",
+   "en": "Hahaha.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@04BBE",
    "kind": "line",
    "jp": "なぜだと思う？{wait}",
-   "en": "",
+   "en": "Why do you think?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@04BCA",
    "kind": "choice",
    "jp": "天性のものだ\n仙界で、強くなった\n飲めるよう努力した",
-   "en": "",
+   "en": "You were born with it\nThe Immortal Realm toughened you\nYou trained yourself to drink",
    "wide": "2-5,9-10,12-15,18-21,24-25"
   },
   {
    "id": "EVENT2/FIE_C_04@04C1A",
    "kind": "line",
    "jp": "あははは{wait}",
-   "en": "",
+   "en": "Ahahaha!{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT2/FIE_C_04@04C2B",
    "kind": "line",
    "jp": "たしかに天性の強さはあるだろうな{wait}",
-   "en": "",
+   "en": "I suppose I do have some natural\nstrength, yes.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04C47",
    "kind": "line",
    "jp": "ああ{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04C56",
    "kind": "line",
    "jp": "あたしにとって酒は水と同じ\n日常に必要不可欠なものなのさ{wait}",
-   "en": "",
+   "en": "To me, sake is just like water:\nan everyday necessity.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@04C86",
    "kind": "line",
    "jp": "なるほどね{wait}",
-   "en": "",
+   "en": "I see.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04CB2",
    "kind": "line",
    "jp": "ああ、なぜか仙界にいたら\n強くなってたんだ{wait}",
-   "en": "",
+   "en": "Yeah, somehow I got stronger\nwhile I was in the Immortal\nRealm.{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@04CD4",
    "kind": "line",
    "jp": "それって仙界の力ってやつか？{wait}",
-   "en": "",
+   "en": "You mean, like, the power of the\nImmortal Realm?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04CF2",
    "kind": "line",
    "jp": "そうでもないぞ\nようするに、仙界は酒飲みが多くて\nそれに感化されたのだ{wait}",
-   "en": "",
+   "en": "Not quite. The Immortal Realm is\njust full of drinkers, and they\nrubbed off on me.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04D26",
    "kind": "line",
    "jp": "なるほど、そうだったのか{wait}",
-   "en": "",
+   "en": "Ah, so that's how it was.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04D3F",
    "kind": "line",
    "jp": "よし\nあたしの秘密を知ったところで\n大いに飲むぞ！{wait}",
-   "en": "",
+   "en": "Right! Now that you know my\nsecret, let's drink up!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04D67",
    "kind": "line",
    "jp": "九峪、付き合うか？{wait}",
-   "en": "",
+   "en": "Kutani, will you join me?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@04D7D",
    "kind": "line",
    "jp": "オレは水にしておくよ……{wait}",
-   "en": "",
+   "en": "I'll stick with water...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04DB1",
    "kind": "line",
    "jp": "残念だね\nあたしは努力をするのが嫌いでね{wait}",
-   "en": "",
+   "en": "Too bad. I hate making an\neffort, you see.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@04DD3",
    "kind": "line",
    "jp": "なるほど……{wait}",
-   "en": "",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04DE6",
    "kind": "line",
    "jp": "おい、納得するなよ！{wait}",
-   "en": "",
+   "en": "Hey, don't agree with that!{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@04DFB",
    "kind": "line",
    "jp": "あっ、ごめん{wait}",
-   "en": "",
+   "en": "Oh, sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04E0F",
    "kind": "line",
    "jp": "よし、今日は藤那を誘おう{wait}",
-   "en": "",
+   "en": "Okay, I'll ask Fujina out today.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@04E2C",
    "kind": "line",
    "jp": "よう、藤那{wait}",
-   "en": "",
+   "en": "Hey, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04E40",
    "kind": "line",
    "jp": "おや、九峪{wait}",
-   "en": "",
+   "en": "Oh, Kutani.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04E4E",
    "kind": "line",
    "jp": "こんなところでなにしてたんだ？{wait}",
-   "en": "",
+   "en": "What are you doing out here?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04E6A",
    "kind": "line",
    "jp": "いや、別に\n川を見てただけだ{wait}",
-   "en": "",
+   "en": "Nothing much. Just watching the\nriver.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04E81",
    "kind": "choice",
    "jp": "魚がきれいだしね\nオレたちが映ってるね\n水が酒ならいいのにな",
-   "en": "",
+   "en": "The fish are pretty, huh\nWe're reflected in it\nWish the water was sake",
    "wide": "1-7,9-13,15-18,21,23-29"
   },
   {
    "id": "EVENT2/FIE_C_04@04ED9",
    "kind": "line",
    "jp": "ふん、そんなことどうでもいいね\nどうせなら酒のサカナが\nほしいもんだ{wait}",
-   "en": "",
+   "en": "Hmph, who cares about that. If\nthere's fish, I'd rather have it\nas a snack with my sake.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@04F05",
    "kind": "line",
    "jp": "ははは、藤那らしいね{wait}",
-   "en": "",
+   "en": "Hahaha, that's just like you,\nFujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04F1E",
    "kind": "line",
    "jp": "藤那らしいか……\nあたしらしいって、九峪に\n決められたくないね{wait}",
-   "en": "",
+   "en": "\"Just like Fujina,\" huh... I\ndon't need you deciding what I'm\nlike, Kutani.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@04F4B",
    "kind": "line",
    "jp": "いや、そういうつもりじゃ{wait}",
-   "en": "",
+   "en": "No, I didn't mean it like\nthat...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04F65",
    "kind": "line",
    "jp": "あたしだって川を見て\n考えごとすることだってあるさ\n似合わないかも知れないけどね{wait}",
-   "en": "",
+   "en": "Even I sometimes watch the river\nand think things over. Maybe it\ndoesn't suit me, though.{wait}",
    "spk": "06:005C"
   },
   {
@@ -3586,7 +3586,7 @@
    "id": "EVENT2/FIE_C_04@04FC4",
    "kind": "line",
    "jp": "ほう、それにしても\n相変わらずあたしは品のある\n顔立ちだな{wait}",
-   "en": "",
+   "en": "Well now. My face is as refined\nas ever, I see.{wait}",
    "spk": "06:005A"
   },
   {
@@ -3600,245 +3600,245 @@
    "id": "EVENT2/FIE_C_04@04FFE",
    "kind": "line",
    "jp": "なぜそこで、急にだまるんだ？{wait}",
-   "en": "",
+   "en": "Why'd you suddenly go quiet just\nnow?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05017",
    "kind": "line",
    "jp": "……なるほど{wait}",
-   "en": "",
+   "en": "...Now I get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0502A",
    "kind": "line",
    "jp": "なにがなるほどなんだ？{wait}",
-   "en": "",
+   "en": "Get what?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@0503E",
    "kind": "line",
    "jp": "今日は酔ってないから\n違和感があったんだ{wait}",
-   "en": "",
+   "en": "You're not drunk today, so\nsomething looked off.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05065",
    "kind": "line",
    "jp": "こらっ！{wait}",
-   "en": "",
+   "en": "Why you...!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@05072",
    "kind": "line",
    "jp": "なあ、藤那\n今日はここでゆっくりしないか{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Why don't we just\ntake it easy here today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05097",
    "kind": "line",
    "jp": "あ、ああ……そうだな{wait}",
-   "en": "",
+   "en": "Oh, y-yeah... I suppose so.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@050AA",
    "kind": "line",
    "jp": "九峪……\nこういうつき合いも\nたまにはいいもんだな{wait}",
-   "en": "",
+   "en": "Kutani... Spending time like\nthis is nice once in a while.{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@050ED",
    "kind": "line",
    "jp": "ははは、ともかくここでじっと\nしてても酒は歩いてこないからな\n九峪、一杯どうだい？{wait}",
-   "en": "",
+   "en": "Hahaha! Anyway, sitting here\nwon't make the sake walk over to\nus. Kutani, how about a drink?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@05126",
    "kind": "line",
    "jp": "えっ？　オレは飲めないよ{wait}",
-   "en": "",
+   "en": "Huh? I can't drink, remember?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05140",
    "kind": "line",
    "jp": "なに、言ってるんだ\nあたしに酒の話を持ちかけたのは\n九峪じゃないか{wait}",
-   "en": "",
+   "en": "What are you talking about?\nYou're the one who brought up\nsake, Kutani.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@05171",
    "kind": "line",
    "jp": "い、いや\nそれは話の成り行きで……{wait}",
-   "en": "",
+   "en": "W-Well, that just came up in\nconversation...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05192",
    "kind": "line",
    "jp": "ふん、つまらんな……{wait}",
-   "en": "",
+   "en": "Hmph. You're no fun...{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT2/FIE_C_04@051AC",
    "kind": "line",
    "jp": "藤那はどこだろう？{wait}",
-   "en": "",
+   "en": "Where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@051C4",
    "kind": "line",
    "jp": "よいしょ、よいしょっと{wait}",
-   "en": "",
+   "en": "Hup, hup... heave-ho.{wait}",
    "spk": "34:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@051DC",
    "kind": "line",
    "jp": "ふー{wait}",
-   "en": "",
+   "en": "Phew.{wait}",
    "spk": "34:01A8"
   },
   {
    "id": "EVENT2/FIE_C_04@051EB",
    "kind": "line",
    "jp": "あ、九峪様\nどうも！{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama! Hello!{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@05201",
    "kind": "line",
    "jp": "なんだ閑谷、また酒の買い出しか？{wait}",
-   "en": "",
+   "en": "Hey, Shizutani. Out buying sake\nagain?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05223",
    "kind": "line",
    "jp": "ええ、これも藤那のためですから{wait}",
-   "en": "",
+   "en": "Yes. It's all for Fujina, after\nall.{wait}",
    "spk": "34:01AE"
   },
   {
    "id": "EVENT2/FIE_C_04@05241",
    "kind": "line",
    "jp": "おっ、九峪\nこんなところでどうしたんだ？{wait}",
-   "en": "",
+   "en": "Oh, Kutani. What brings you\nhere?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@05260",
    "kind": "line",
    "jp": "藤那、いつもいつも閑谷に\nこんなことさせて\nかわいそうじゃないか{wait}",
-   "en": "",
+   "en": "Fujina, you always make\nShizutani do this stuff. Don't\nyou feel sorry for him?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05292",
    "kind": "line",
    "jp": "ふん、どうせ閑谷だ\nいいじゃないか{wait}",
-   "en": "",
+   "en": "Hmph. It's only Shizutani.\nWhat's the harm?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@052AF",
    "kind": "line",
    "jp": "そういうわけにもいかないだろ{wait}",
-   "en": "",
+   "en": "That's no excuse.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@052C0",
    "kind": "choice",
    "jp": "閑谷を鍛えてるとでも言うのか？\n閑谷を手伝ってやろうか？\n閑谷がかわいそうじゃないか",
-   "en": "",
+   "en": "Toughening Shizutani up, huh?\nShould I help Shizutani out?\nPoor Shizutani, don't you think?",
    "wide": "2,4-9,11-14,18,21-27,31-36,38-41"
   },
   {
    "id": "EVENT2/FIE_C_04@05330",
    "kind": "line",
    "jp": "よくわかったな　九峪\n閑谷は自分一人じゃ\nなにもできないからな{wait}",
-   "en": "",
+   "en": "Sharp of you, Kutani. Shizutani\ncan't do a thing on his own.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05361",
    "kind": "line",
    "jp": "あたしが閑谷を鍛えて\n独り立ちできるように\nしてるのさ{wait}",
-   "en": "",
+   "en": "I'm toughening Shizutani up so\nhe can stand on his own two\nfeet.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0538A",
    "kind": "line",
    "jp": "なるほど、確かに\n閑谷は藤那に寄りかかってるよな{wait}",
-   "en": "",
+   "en": "I see. Shizutani does lean on\nyou a lot, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@053AD",
    "kind": "line",
    "jp": "でも、手加減も必要だよ\nでないと、逆に「いじめて君」\nになっちゃうぞ！{wait}",
-   "en": "",
+   "en": "But you've gotta go easy too.\nOtherwise he'll end up a \"please\nbully me\" kid!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@053E6",
    "kind": "line",
    "jp": "ふん\nそうなったらそうなっただ\nもっと便利に使えるではないか{wait}",
-   "en": "",
+   "en": "Hmph. If that happens, so be it.\nHe'd be even handier to use\nthen.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05414",
    "kind": "line",
    "jp": "九峪様も藤那もひどいよ！{wait}",
-   "en": "",
+   "en": "You're both so mean,\nKutani-sama, Fujina!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@0544C",
    "kind": "line",
    "jp": "ふん、閑谷がやりたいと言うのだ\nやらせておけばいいではないか{wait}",
-   "en": "",
+   "en": "Hmph. Shizutani says he wants to\ndo it. Why not let him?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05476",
    "kind": "line",
    "jp": "そう言われても\n閑谷が一人で苦労してるように\n見えてしまうからな{wait}",
-   "en": "",
+   "en": "Even so, it just looks like\nShizutani's struggling all by\nhimself.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@054AA",
    "kind": "line",
    "jp": "それは違う{wait}",
-   "en": "",
+   "en": "That's not it.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@054B9",
    "kind": "line",
    "jp": "そうなのか{wait}",
-   "en": "",
+   "en": "It isn't?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@054CB",
    "kind": "line",
    "jp": "実際に苦労させているのだ\n閑谷を鍛えるためにな{wait}",
-   "en": "",
+   "en": "I'm actually MAKING him\nstruggle. To toughen Shizutani\nup.{wait}",
    "spk": "06:005C"
   },
   {
@@ -3852,7 +3852,7 @@
    "id": "EVENT2/FIE_C_04@05513",
    "kind": "line",
    "jp": "九峪にはそう見えるのかもしれんな\nだが、ほんとうに九峪は\n閑谷のことを思っているのか{wait}",
-   "en": "",
+   "en": "Maybe that's how it looks to\nyou, Kutani. But do you truly\ncare about Shizutani?{wait}",
    "spk": "06:005C"
   },
   {
@@ -3866,21 +3866,21 @@
    "id": "EVENT2/FIE_C_04@05562",
    "kind": "line",
    "jp": "酒を調達してくるというのは\n閑谷があたしに約束したことだ{wait}",
-   "en": "",
+   "en": "Getting the sake is something\nShizutani promised me.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@0558E",
    "kind": "line",
    "jp": "自分が人に約束したことを\n自分でやりきることは\n大切なことだろう？{wait}",
-   "en": "",
+   "en": "Seeing through what you've\npromised someone is important,\nisn't it?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@055C1",
    "kind": "line",
    "jp": "そのために苦労してるのを\n同情するのは\nかえって閑谷に悪くないか？{wait}",
-   "en": "",
+   "en": "If you pity him for struggling\nto do that, isn't that actually\nunfair to Shizutani?{wait}",
    "spk": "06:005C"
   },
   {
@@ -3894,154 +3894,154 @@
    "id": "EVENT2/FIE_C_04@05601",
    "kind": "line",
    "jp": "あたしだって\nただ横暴なわけではない\n表面だけ見て言わないでくれ{wait}",
-   "en": "",
+   "en": "I'm not just being a tyrant, you\nknow. Don't judge me by\nappearances.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@0562F",
    "kind": "line",
    "jp": "……悪かったよ、藤那{wait}",
-   "en": "",
+   "en": "...Sorry, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05659",
    "kind": "line",
    "jp": "さて、今日は藤那を誘おうかな\nあれ、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Now, I think I'll ask Fujina out\ntoday. Huh, where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05687",
    "kind": "line",
    "jp": "あっ、九峪\nこんなところでどうしたんだ？{wait}",
-   "en": "",
+   "en": "Oh, Kutani. What brings you\nhere?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@056A6",
    "kind": "line",
    "jp": "ああ、藤那\n今日は町をぶらぶらしないか{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Wanna wander around\ntown today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@056CD",
    "kind": "line",
    "jp": "ふむ、まあ悪くないな\nつきあってやるよ{wait}",
-   "en": "",
+   "en": "Hmm, not a bad idea. I'll keep\nyou company.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@056EE",
    "kind": "line",
    "jp": "あっ、九峪様に藤那！\nずるいよ、ボクを置いて行くなんて{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama and Fujina! No\nfair, leaving me behind!{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@05719",
    "kind": "line",
    "jp": "いや別に\nそういうつもりじゃないんだ{wait}",
-   "en": "",
+   "en": "No, it's not like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0573A",
    "kind": "line",
    "jp": "じゃあ、ボクもまぜてください\nいいでしょ{wait}",
-   "en": "",
+   "en": "Then let me come too, please!\nOkay?{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@05759",
    "kind": "line",
    "jp": "ああ、オレはいいけど{wait}",
-   "en": "",
+   "en": "Sure, fine by me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05770",
    "kind": "line",
    "jp": "じゃまにならない程度にな{wait}",
-   "en": "",
+   "en": "As long as you don't get in the\nway.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0578C",
    "kind": "line",
    "jp": "やったぁ！{wait}",
-   "en": "",
+   "en": "Yaaay!{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@0579F",
    "kind": "line",
    "jp": "ところで九峪様は、藤那を\nどんなつもりで誘ってるんですか？{wait}",
-   "en": "",
+   "en": "By the way, Kutani-sama, what\nare your intentions in asking\nFujina out?{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@057C5",
    "kind": "choice",
    "jp": "藤那は大事な戦力だよ\n藤那は性別を越えた遊び友達だ\n藤那はオレにとって大事な仲間だ",
-   "en": "",
+   "en": "Fujina's a vital fighting asset\nFujina's my pal, gender aside\nFujina's a dear comrade to me",
    "wide": "2,5,8-9,13,16,18-19,24,28-34,37,40"
   },
   {
    "id": "EVENT2/FIE_C_04@05833",
    "kind": "line",
    "jp": "ちょっと待った！\nそれってあたしを戦争の道具と\n思ってるんじゃないのかい？{wait}",
-   "en": "",
+   "en": "Hold it right there! Doesn't\nthat mean you see me as a tool\nof war?{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@05868",
    "kind": "line",
    "jp": "いや、そんなことじゃなくて……{wait}",
-   "en": "",
+   "en": "No, that's not what I meant...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05885",
    "kind": "line",
    "jp": "ふん、その程度か\n閑谷、行くぞ！{wait}",
-   "en": "",
+   "en": "Hmph. So that's all I am.\nShizutani, we're going!{wait}",
    "spk": "06:0064"
   },
   {
    "id": "EVENT2/FIE_C_04@058A8",
    "kind": "line",
    "jp": "あっ、待ってよ\n藤那……{wait}",
-   "en": "",
+   "en": "Ah, wait for me, Fujina...{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@058BF",
    "kind": "line",
    "jp": "まずい、怒らせちゃったかな{wait}",
-   "en": "",
+   "en": "Crap, I think I made her mad.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@058F4",
    "kind": "line",
    "jp": "ふーん\n結局はそういうことかい\nじゃあな、九峪{wait}",
-   "en": "",
+   "en": "Hmph. So that's what it comes\ndown to. See you, Kutani.{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@05919",
    "kind": "line",
    "jp": "え、行かないのか？{wait}",
-   "en": "",
+   "en": "Huh, you're not coming?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05930",
    "kind": "line",
    "jp": "ああ、あたしも忙しいんだ{wait}",
-   "en": "",
+   "en": "Nope. I'm busy too.{wait}",
    "spk": "06:004F"
   },
   {
@@ -4055,357 +4055,357 @@
    "id": "EVENT2/FIE_C_04@0595A",
    "kind": "line",
    "jp": "待ってよ、藤那{wait}",
-   "en": "",
+   "en": "Wait up, Fujina!{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@0596C",
    "kind": "line",
    "jp": "……友達じゃ、まずかったかなぁ{wait}",
-   "en": "",
+   "en": "...Maybe calling her a friend\nwas a bad idea...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@059AD",
    "kind": "line",
    "jp": "ははは、うまいこと\n言ってくれるではないか{wait}",
-   "en": "",
+   "en": "Hahaha! You sure know how to say\nthe right thing.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@059CC",
    "kind": "line",
    "jp": "いいや、冗談じゃなくそう思うよ{wait}",
-   "en": "",
+   "en": "No, I'm not kidding. I mean it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@059EC",
    "kind": "line",
    "jp": "よしてくれよ\nなんか照れるではないか{wait}",
-   "en": "",
+   "en": "Cut it out. That's kind of\nembarrassing.{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@05A08",
    "kind": "line",
    "jp": "……とにかく\n大切に思ってるってことさ{wait}",
-   "en": "",
+   "en": "...Anyway, I'm saying you're\nimportant to me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05A2B",
    "kind": "line",
    "jp": "……そうか\nじゃあ、町に行くか{wait}",
-   "en": "",
+   "en": "...I see. Well then, shall we\nhead into town?{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@05A4A",
    "kind": "line",
    "jp": "……なんかいい雰囲気……\n……あ、待ってよ、藤那ぁ～{wait}",
-   "en": "",
+   "en": "...What a nice mood... ...Ah,\nwait up, Fujinaaa!{wait}",
    "spk": "34:01A8"
   },
   {
    "id": "EVENT2/FIE_C_04@05A85",
    "kind": "line",
    "jp": "よーし、今日は藤那を誘うぞ！\nあれ、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "All right, I'm asking Fujina out\ntoday! Huh, where's Fujina?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@05AAA",
    "kind": "line",
    "jp": "おい\n藤那を知らないか？{wait}",
-   "en": "",
+   "en": "Hey, have you seen Fujina?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@05AC6",
    "kind": "line",
    "jp": "藤那様でしたら町の方へ\n行かれましたが{wait}",
-   "en": "",
+   "en": "If it's Fujina-sama you want,\nshe headed into town.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@05AE6",
    "kind": "line",
    "jp": "そうか、わかった\nよし、町へ行ってみるか{wait}",
-   "en": "",
+   "en": "Okay, got it. Guess I'll try the\ntown.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@05B08",
    "kind": "line",
    "jp": "おや、あれは藤那じゃないか!?{wait}",
-   "en": "",
+   "en": "Hey, isn't that Fujina!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05B37",
    "kind": "line",
    "jp": "おーい、藤那！{wait}",
-   "en": "",
+   "en": "Heeey, Fujina!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05B4D",
    "kind": "line",
    "jp": "げっ！　九峪\nこんなところでどうしたんだ？{wait}",
-   "en": "",
+   "en": "Ack! Kutani! What are you doing\nhere?{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05B6F",
    "kind": "line",
    "jp": "どうしたも、こうしたもないよ\nその子猫は？{wait}",
-   "en": "",
+   "en": "Never mind what I'm doing.\nWhat's with that kitten?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05B93",
    "kind": "line",
    "jp": "べ、別に！\nコイツは捨ててあったのだ{wait}",
-   "en": "",
+   "en": "N-Nothing! Someone abandoned it,\nthat's all.{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@05BAB",
    "kind": "choice",
    "jp": "いじめがいのありそうな子猫だな\n藤那って本当は優しいんだな",
-   "en": "",
+   "en": "A kitten that'd be fun to tease\nYou're actually kind, Fujina",
    "wide": "0,2-10,13-14,18-19,22,24-28"
   },
   {
    "id": "EVENT2/FIE_C_04@05C02",
    "kind": "line",
    "jp": "ふん、そうだな\nだが、このままでは\nいじめられないからな{wait}",
-   "en": "",
+   "en": "Hmph, that's right. But I can't\ntease it the way it is now.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@05C28",
    "kind": "line",
    "jp": "まずはいじめられるように\n面倒をみてやろうと思ったのだ{wait}",
-   "en": "",
+   "en": "So I figured I'd take care of it\nfirst, until it's fit to be\nteased.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@05C50",
    "kind": "line",
    "jp": "はは{wait}",
-   "en": "",
+   "en": "Heh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05C57",
    "kind": "line",
    "jp": "本当はいじめるつもりなんか\nないくせに……{wait}",
-   "en": "",
+   "en": "Like you ever planned to tease\nit...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05C7C",
    "kind": "line",
    "jp": "う、うるさい!!\n九峪、こんなときにからかうと\n本気で怒るぞ！{wait}",
-   "en": "",
+   "en": "Sh-Shut up!! Kutani, if you mock\nme right now, I'll get mad for\nreal!{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@05CAA",
    "kind": "line",
    "jp": "わっ、ゴ、ゴメン！{wait}",
-   "en": "",
+   "en": "Whoa, s-sorry!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05CC2",
    "kind": "line",
    "jp": "あたしはこいつの面倒を見るから\n今日はちょっとつきあえないぞ\n一人にしてくれ{wait}",
-   "en": "",
+   "en": "I'm taking care of this one, so\nI can't hang out today. Leave me\nalone.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@05CF8",
    "kind": "line",
    "jp": "わかったよ、藤那{wait}",
-   "en": "",
+   "en": "Got it, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05D29",
    "kind": "line",
    "jp": "な、な、なにを言ってる!!{wait}",
-   "en": "",
+   "en": "Wh-wh-what are you saying!?{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@05D40",
    "kind": "line",
    "jp": "ほら、さわぐから子猫が\nおびえてるよ{wait}",
-   "en": "",
+   "en": "See, you're scaring the kitten\nwith all that fuss.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05D63",
    "kind": "line",
    "jp": "えっ？\n……あ、ごめんな！\n……心配いらないぞ{wait}",
-   "en": "",
+   "en": "Huh? ...Oh, sorry! ...There's\nnothing to be scared of.{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@05D86",
    "kind": "line",
    "jp": "ふーん、やっぱり藤那も\n優しい女の子なんだね{wait}",
-   "en": "",
+   "en": "Hmm. So you really are a sweet\ngirl after all, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05DAD",
    "kind": "line",
    "jp": "えっ！　じょ、冗談を言うな\n捨て猫をからかってやろうと\n思っただけだ！{wait}",
-   "en": "",
+   "en": "Wha!? D-Don't joke around! I\njust thought I'd tease a stray\ncat, that's all!{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@05DE0",
    "kind": "line",
    "jp": "もういいよ、藤那\nさ、ミルクでも買ってきてやるよ{wait}",
-   "en": "",
+   "en": "Okay, okay, Fujina. Here, I'll\ngo buy it some milk.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05E08",
    "kind": "line",
    "jp": "あ、す、すまないな{wait}",
-   "en": "",
+   "en": "Oh, I-I owe you one.{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@05E1A",
    "kind": "line",
    "jp": "藤那、てれなくてもいいぜ！{wait}",
-   "en": "",
+   "en": "No need to be embarrassed,\nFujina!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05E37",
    "kind": "line",
    "jp": "……早く行ってこい{wait}",
-   "en": "",
+   "en": "...Just hurry up and go.{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@05E4B",
    "kind": "line",
    "jp": "はい、はい{wait}",
-   "en": "",
+   "en": "Yeah, yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05E6D",
    "kind": "line",
    "jp": "今日のターゲットは藤那だ！\n藤那、藤那？\nあれ、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Today's target: Fujina! Fujina?\nFujina? Huh, where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05EA5",
    "kind": "line",
    "jp": "……ですから、藤那様\n身分の違いなど\n私には関係ありません!!{wait}",
-   "en": "",
+   "en": "...And so, Fujina-sama,\ndifferences in rank mean nothing\nto me!!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@05ED6",
    "kind": "line",
    "jp": "どうか、この私と\nつきあってください!!{wait}",
-   "en": "",
+   "en": "Please, I beg you, go out with\nme!!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@05EF4",
    "kind": "line",
    "jp": "げっ！\nあいつ、ナンパされてるぞ!!\nおーい！　藤那{wait}",
-   "en": "",
+   "en": "Whoa! Someone's hitting on her!!\nHey! Fujina!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05F1F",
    "kind": "line",
    "jp": "あっ、九峪！\nこれはいいところを\n見られてしまったな{wait}",
-   "en": "",
+   "en": "Oh, Kutani! Look what you've\nwalked in on.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05F44",
    "kind": "line",
    "jp": "って、てめえ！\nオレが藤那を誘おうと\nしてたんだぞ{wait}",
-   "en": "",
+   "en": "Hey, you jerk! I was gonna ask\nFujina out!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05F6E",
    "kind": "line",
    "jp": "こ、これは九峪様！\nしかし、私は藤那様が……{wait}",
-   "en": "",
+   "en": "Wh-why, Kutani-sama! But I...\nFujina-sama is...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@05F8E",
    "kind": "choice",
    "jp": "もっと女王候補らしくしろ！\n藤那、あんなのほっとこうぜ\n閑谷一人で十分だろ？",
-   "en": "",
+   "en": "Act more like a queen candidate!\nFujina, never mind that one\nIsn't Shizutani enough for you?",
    "wide": "0-3,7-12,16-25,32,35-37"
   },
   {
    "id": "EVENT2/FIE_C_04@05FF6",
    "kind": "line",
    "jp": "な、なんでそうくる？{wait}",
-   "en": "",
+   "en": "Wh-why would you say that?{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@06009",
    "kind": "line",
    "jp": "うるさい！\nおまえは普段からあちこちに\n誘いをかけてるんじゃないのか？{wait}",
-   "en": "",
+   "en": "Quiet! Don't you go around\nflirting with people all over\nthe place?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0603D",
    "kind": "line",
    "jp": "なんだと！\n冗談もやすみやすみ言ってくれ！\nせっかく、いい感じだったのに{wait}",
-   "en": "",
+   "en": "What!? Don't be ridiculous! And\nhere things were going so\nnicely.{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@0606F",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06082",
    "kind": "line",
    "jp": "あーあ、もういいよ\n城に戻る！{wait}",
-   "en": "",
+   "en": "Ugh, forget it. I'm going back\nto the castle!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@060A0",
    "kind": "line",
    "jp": "あっ！　藤那様\n私の気持ちは……{wait}",
-   "en": "",
+   "en": "Ah! Fujina-sama, my feelings...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@060C3",
    "kind": "line",
    "jp": "知らん！{wait}",
-   "en": "",
+   "en": "Not my problem!{wait}",
    "spk": "06:0058"
   },
   {
@@ -4419,28 +4419,28 @@
    "id": "EVENT2/FIE_C_04@060DB",
    "kind": "line",
    "jp": "あーあ、藤那、怒っちゃった\nやっぱ、マズかったかも……{wait}",
-   "en": "",
+   "en": "Aw man, Fujina got mad. Maybe\nthat was a bad move after all...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06121",
    "kind": "line",
    "jp": "あんなの？{wait}",
-   "en": "",
+   "en": "\"That one\"?{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@0612F",
    "kind": "line",
    "jp": "ああ、ほっといていいから\n向こうへ行こうぜ{wait}",
-   "en": "",
+   "en": "Yeah, just leave him be. Let's\ngo over there.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06154",
    "kind": "line",
    "jp": "人をあんなのと呼ぶのは\n気にくわないね\n呼ばれた方の身になってみろよ{wait}",
-   "en": "",
+   "en": "I don't like hearing a person\ncalled \"that one.\" Try putting\nyourself in his shoes.{wait}",
    "spk": "06:005A"
   },
   {
@@ -4454,210 +4454,210 @@
    "id": "EVENT2/FIE_C_04@06195",
    "kind": "line",
    "jp": "藤那様……{wait}",
-   "en": "",
+   "en": "Fujina-sama...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@061AA",
    "kind": "line",
    "jp": "よし、今日は\nおまえにつきあってやるよ{wait}",
-   "en": "",
+   "en": "All right. Today, I'll keep YOU\ncompany.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@061CC",
    "kind": "line",
    "jp": "ほ、本当ですか？\nありがとうございますっ！{wait}",
-   "en": "",
+   "en": "R-Really? Thank you so much!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@061F1",
    "kind": "line",
    "jp": "あんなのほっといて行こうぜ{wait}",
-   "en": "",
+   "en": "Let's leave that one and go.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@06208",
    "kind": "line",
    "jp": "確かにムカつくかもしれない……{wait}",
-   "en": "",
+   "en": "Okay, I can see how that'd be\nannoying...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0623F",
    "kind": "line",
    "jp": "いやいや、閑谷一人じゃ\n手が足りない部分もあるからな{wait}",
-   "en": "",
+   "en": "No, no. There are some things\nShizutani can't handle alone.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0626B",
    "kind": "line",
    "jp": "ということは\nやっぱりそのつもりだったか……{wait}",
-   "en": "",
+   "en": "Meaning... that was your plan\nall along...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0628E",
    "kind": "line",
    "jp": "あたしに言い寄って来るってことは\n覚悟はできてるんだろうな{wait}",
-   "en": "",
+   "en": "If you're coming on to me, I\nhope you're prepared.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@062BD",
    "kind": "line",
    "jp": "……覚悟、ですか？{wait}",
-   "en": "",
+   "en": "...Prepared?{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@062D5",
    "kind": "line",
    "jp": "覚悟がないなら帰りな！\nあたしは\nそんなヤツはいらないぞ{wait}",
-   "en": "",
+   "en": "If you're not, go home! I've got\nno use for that sort!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@062FE",
    "kind": "line",
    "jp": "こうしてみると\n閑谷って実は被害者かもしれない{wait}",
-   "en": "",
+   "en": "Seeing this, maybe Shizutani's\nactually the victim here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06328",
    "kind": "line",
    "jp": "なんか言ったかい？{wait}",
-   "en": "",
+   "en": "You say something?{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT2/FIE_C_04@0633B",
    "kind": "line",
    "jp": "い、いや、なにも……{wait}",
-   "en": "",
+   "en": "N-No, nothing...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06362",
    "kind": "line",
    "jp": "さて、今日は藤那を誘うか\n……藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Now, think I'll ask Fujina out\ntoday. ...Where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0638D",
    "kind": "line",
    "jp": "九峪様ーっ！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa!{wait}",
    "spk": "34:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0639F",
    "kind": "line",
    "jp": "なんだ閑谷か{wait}",
-   "en": "",
+   "en": "Oh, it's just you, Shizutani.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@063B4",
    "kind": "line",
    "jp": "九峪様にお願いがあります！\nなんとか藤那の評判を上げて\n女王にすることはできませんか？{wait}",
-   "en": "",
+   "en": "I have a favor to ask you,\nKutani-sama!{wait}Is there any way you could raise\nFujina's reputation and make her\nqueen?{wait}",
    "spk": "34:01AA"
   },
   {
    "id": "EVENT2/FIE_C_04@063F2",
    "kind": "line",
    "jp": "それは、藤那に言われたのかい？{wait}",
-   "en": "",
+   "en": "Did Fujina put you up to this?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06411",
    "kind": "line",
    "jp": "いいえ\nこれはボク個人のお願いです{wait}",
-   "en": "",
+   "en": "No. This is my own personal\nrequest.{wait}",
    "spk": "34:01A9"
   },
   {
    "id": "EVENT2/FIE_C_04@0642E",
    "kind": "line",
    "jp": "オレのできることなんて\n限られてるけど……{wait}",
-   "en": "",
+   "en": "There's only so much I can do,\nbut...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06451",
    "kind": "line",
    "jp": "かまいません！\n藤那が酒飲みだってことで\n評判が悪いのが悔しいんです{wait}",
-   "en": "",
+   "en": "That's fine! It just frustrates\nme that Fujina's got a bad name\nbecause she drinks.{wait}",
    "spk": "34:01AC"
   },
   {
    "id": "EVENT2/FIE_C_04@0647E",
    "kind": "choice",
    "jp": "いや、藤那のことは閑谷にまかす\n藤那の努力は公表されるべきだ\n藤那だけをひいきできないよ",
-   "en": "",
+   "en": "Nah, she's your job, Shizutani\nFujina's efforts should be known\nI can't favor just Fujina",
    "wide": "0-2,5-8,11-14,18,21,24-26,28-29,33-43"
   },
   {
    "id": "EVENT2/FIE_C_04@064F2",
    "kind": "line",
    "jp": "そ、そんな{wait}",
-   "en": "",
+   "en": "B-But...{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@06500",
    "kind": "line",
    "jp": "いや、閑谷だからこそできるんだ\nあくまでもオレは総大将だからな{wait}",
-   "en": "",
+   "en": "No, it's something only you can\ndo, Shizutani. I'm the\ncommander, after all.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06531",
    "kind": "line",
    "jp": "閑谷がどうかしたのかい？{wait}",
-   "en": "",
+   "en": "What's up with Shizutani?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@06548",
    "kind": "line",
    "jp": "あ、藤那\nい、いや、ちょっと……{wait}",
-   "en": "",
+   "en": "Oh, Fujina. N-Nothing, just...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06567",
    "kind": "line",
    "jp": "九峪様がね、藤那の悪い評判を\n消すのを手伝わないって言うんだ{wait}",
-   "en": "",
+   "en": "Kutani-sama says he won't help\nclear up your bad reputation,\nFujina.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@0659E",
    "kind": "line",
    "jp": "ふーん、余計なお世話ではあるが\n九峪との関係は\nそんなもんだったのだな{wait}",
-   "en": "",
+   "en": "Hmm. Not that I asked for it,\nbut so that's all you and I are,\nKutani.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@065D2",
    "kind": "line",
    "jp": "えっ？\nどういう意味？{wait}",
-   "en": "",
+   "en": "Huh? What do you mean?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@065EC",
    "kind": "line",
    "jp": "お互いに干渉しない\nその程度の関係なのかもな{wait}",
-   "en": "",
+   "en": "We don't meddle in each other's\nbusiness. Maybe that's all we\nare to each other.{wait}",
    "spk": "06:005A"
   },
   {
@@ -4671,168 +4671,168 @@
    "id": "EVENT2/FIE_C_04@0663B",
    "kind": "line",
    "jp": "本当ですか？\nありがとうございます！{wait}",
-   "en": "",
+   "en": "Really? Thank you!{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@0665D",
    "kind": "line",
    "jp": "どうかしたのか？{wait}",
-   "en": "",
+   "en": "Something going on?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0666E",
    "kind": "line",
    "jp": "あ、藤那{wait}",
-   "en": "",
+   "en": "Oh, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06681",
    "kind": "line",
    "jp": "九峪様がね\n藤那の日頃の努力を\nみんなに知らせてくれるって{wait}",
-   "en": "",
+   "en": "Kutani-sama says he'll let\neveryone know how hard you work\nevery day, Fujina!{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@066B5",
    "kind": "line",
    "jp": "ふん、閑谷が頼んだのか……{wait}",
-   "en": "",
+   "en": "Hmph. Shizutani asked you to,\ndid he...{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@066D2",
    "kind": "line",
    "jp": "そんなことしなくても\n九峪はあたしの普段の努力は\n十分わかってるよな{wait}",
-   "en": "",
+   "en": "You don't need to do that. You\nalready know how hard I work,\ndon't you, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@06705",
    "kind": "line",
    "jp": "あ、ああ……{wait}",
-   "en": "",
+   "en": "Y-Yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06718",
    "kind": "line",
    "jp": "まあ九峪、しっかり頼んだぞ{wait}",
-   "en": "",
+   "en": "Well, I'm counting on you,\nKutani.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@06732",
    "kind": "line",
    "jp": "わ、わかった……{wait}",
-   "en": "",
+   "en": "G-Got it...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06761",
    "kind": "line",
    "jp": "どうしてですか？{wait}",
-   "en": "",
+   "en": "Why not?{wait}",
    "spk": "34:01A9"
   },
   {
    "id": "EVENT2/FIE_C_04@06772",
    "kind": "line",
    "jp": "オレは総大将だからさ\n特定の女王候補に\n肩入れできないんだよ{wait}",
-   "en": "",
+   "en": "I'm the commander, see. I can't\nside with any one queen\ncandidate.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@067A7",
    "kind": "line",
    "jp": "……うるさいなぁ\nなにかあったのか？{wait}",
-   "en": "",
+   "en": "...Such a racket. Something\nhappen?{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@067C7",
    "kind": "line",
    "jp": "あっ藤那\n九峪様がね、藤那の悪い評判を\n消すのを手伝わないって言うんだ{wait}",
-   "en": "",
+   "en": "Ah, Fujina! Kutani-sama says he\nwon't help clear up your bad\nreputation!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06801",
    "kind": "line",
    "jp": "そ、そんなこと\n言ってないじゃないか……{wait}",
-   "en": "",
+   "en": "I-I never said that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06824",
    "kind": "line",
    "jp": "ふーん、九峪の気持ちはわかったよ{wait}",
-   "en": "",
+   "en": "Hmm. Now I know how you really\nfeel, Kutani.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@06841",
    "kind": "line",
    "jp": "だから、そんなこと\n言ってないって……{wait}",
-   "en": "",
+   "en": "Like I said, I never said\nthat...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06862",
    "kind": "line",
    "jp": "藤那だってがんばってるのにね{wait}",
-   "en": "",
+   "en": "And you try so hard too, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@0687F",
    "kind": "line",
    "jp": "ああ、ちょっぴり残念だな\nま、あたしらは\nその程度の関係なわけだ{wait}",
-   "en": "",
+   "en": "Yeah, it's a little\ndisappointing. Well, I guess\nthat's all we are to each other.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@068AF",
    "kind": "line",
    "jp": "閑谷……\n藤那に誤解されちゃった\nじゃないか……{wait}",
-   "en": "",
+   "en": "Shizutani... Now Fujina's got\nthe wrong idea...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@068E9",
    "kind": "line",
    "jp": "さて、今日は藤那を誘おうかな\nあれ、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Now, I think I'll ask Fujina out\ntoday. Huh, where's Fujina?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_04@06916",
    "kind": "line",
    "jp": "ふーん、ここにはいないな{wait}",
-   "en": "",
+   "en": "Hmm, she's not here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06933",
    "kind": "line",
    "jp": "あ、九峪様{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama.{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@06944",
    "kind": "line",
    "jp": "よう、閑谷\n藤那を見なかったかい？{wait}",
-   "en": "",
+   "en": "Hey, Shizutani. Seen Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06966",
    "kind": "line",
    "jp": "ああ、藤那ならさっき\n一人で飲んでいました\nそっとしてほしいって{wait}",
-   "en": "",
+   "en": "Oh, Fujina was drinking alone a\nlittle while ago. She said she\nwanted to be left alone.{wait}",
    "spk": "34:01A7"
   },
   {
@@ -4846,217 +4846,217 @@
    "id": "EVENT2/FIE_C_04@069A9",
    "kind": "line",
    "jp": "あっ、九峪\n悪いが今日は\n一人にしておいてくれ{wait}",
-   "en": "",
+   "en": "Oh, Kutani. Sorry, but leave me\nalone today.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@069D0",
    "kind": "line",
    "jp": "なあ、藤那\nなにがあったかは聞かないけど\n一人で飲んでちゃさみしいよ{wait}",
-   "en": "",
+   "en": "Hey, Fujina. I won't ask what\nhappened, but drinking alone is\nlonely.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@069FD",
    "kind": "line",
    "jp": "美人も台無しだしね{wait}",
-   "en": "",
+   "en": "It doesn't do that pretty face\nany favors, either.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06A17",
    "kind": "line",
    "jp": "……一人で飲みたいときも\nあるんだよ{wait}",
-   "en": "",
+   "en": "...Sometimes a person just wants\nto drink alone.{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@06A2F",
    "kind": "choice",
    "jp": "オレがしてやれることはあるか？\nいいかげんにしろ！\nしょうがない　ほどほどにしろよ",
-   "en": "",
+   "en": "Anything I can do for you?\nKnock it off already!\nFine. Just don't overdo it.",
    "wide": "0-14,16-24,26-40"
   },
   {
    "id": "EVENT2/FIE_C_04@06A9D",
    "kind": "line",
    "jp": "してやれること？\nそうだね\n肩でも抱いてくれるかい？{wait}",
-   "en": "",
+   "en": "Something you can do? Let's\nsee... How about putting your\narm around my shoulders?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@06AC2",
    "kind": "line",
    "jp": "こうか？{wait}",
-   "en": "",
+   "en": "Like this?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06AD3",
    "kind": "line",
    "jp": "………うむ、ほっとするな\n優しい気持ちが伝わってくるよ{wait}",
-   "en": "",
+   "en": "...Mm. That's soothing. I can\nfeel your kindness.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@06AFB",
    "kind": "line",
    "jp": "おいおい、大丈夫か？{wait}",
-   "en": "",
+   "en": "Hey, hey, you okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06B15",
    "kind": "line",
    "jp": "ああ、でももう少しここにいてくれ{wait}",
-   "en": "",
+   "en": "Yeah. But stay here a little\nlonger.{wait}",
    "spk": "06:0055"
   },
   {
    "id": "EVENT2/FIE_C_04@06B2F",
    "kind": "line",
    "jp": "ああ、藤那の気のすむまでね{wait}",
-   "en": "",
+   "en": "Sure, for as long as you want,\nFujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06B66",
    "kind": "line",
    "jp": "あたしだってこんなまずい酒\n飲みたくないんだよ！{wait}",
-   "en": "",
+   "en": "You think I WANT to drink this\nlousy sake!?{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@06B8D",
    "kind": "line",
    "jp": "しょうがないじゃないか{wait}",
-   "en": "",
+   "en": "I can't help it!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@06BA2",
    "kind": "line",
    "jp": "藤那は甘えてるよ！\nそんなのでいいのか!?{wait}",
-   "en": "",
+   "en": "You're going easy on yourself,\nFujina! Are you really fine with\nthis!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06BC7",
    "kind": "line",
    "jp": "ええい、うるさいな、グチグチと！\n説教するぐらいなら\nかまわないでくれ{wait}",
-   "en": "",
+   "en": "Argh, shut up with your nagging!\nIf you're gonna lecture me,\nleave me alone!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@06BF8",
    "kind": "line",
    "jp": "いや、別に\nそんなつもりじゃないけど……{wait}",
-   "en": "",
+   "en": "N-No, I didn't mean it like\nthat...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06C1B",
    "kind": "line",
    "jp": "一人にしてくれ！{wait}",
-   "en": "",
+   "en": "Leave me alone!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@06C2E",
    "kind": "line",
    "jp": "あ……ああ、わかったよ{wait}",
-   "en": "",
+   "en": "Oh... okay, got it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06C60",
    "kind": "line",
    "jp": "ああ、すまないな{wait}",
-   "en": "",
+   "en": "Yeah. Sorry about this.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@06C71",
    "kind": "line",
    "jp": "じゃ、オレは行くよ{wait}",
-   "en": "",
+   "en": "Well, I'll get going.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06C89",
    "kind": "line",
    "jp": "藤那、元気出してね{wait}",
-   "en": "",
+   "en": "Cheer up, Fujina.{wait}",
    "spk": "34:01B0"
   },
   {
    "id": "EVENT2/FIE_C_04@06CA4",
    "kind": "line",
    "jp": "……お、そうだ、閑谷！{wait}",
-   "en": "",
+   "en": "...Oh, right, Shizutani!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@06CBE",
    "kind": "line",
    "jp": "え、え、なあに？\nボクならいくらでもつきあうよ！{wait}",
-   "en": "",
+   "en": "Huh, huh, what is it? I'll keep\nyou company as long as you want!{wait}",
    "spk": "34:01A7"
   },
   {
    "id": "EVENT2/FIE_C_04@06CE3",
    "kind": "line",
    "jp": "そうか、それはありがたいな……{wait}",
-   "en": "",
+   "en": "Really? That's good of you...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@06CFF",
    "kind": "line",
    "jp": "……じゃあ、酒のツマミ\n買ってきておくれ{wait}",
-   "en": "",
+   "en": "...Then go buy me some snacks to\ngo with my sake.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@06D23",
    "kind": "line",
    "jp": "あれ、結局ボクはお使いなの\nひどいや、藤那！{wait}",
-   "en": "",
+   "en": "Huh? So I'm just the errand boy\nafter all? That's mean, Fujina!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06D47",
    "kind": "line",
    "jp": "……がんばれよ、閑谷{wait}",
-   "en": "",
+   "en": "...Hang in there, Shizutani.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06D6E",
    "kind": "line",
    "jp": "よし、藤那に会いに行くぞ！\nさて、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "All right, I'm going to see\nFujina! Now, where could she be?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06DA0",
    "kind": "line",
    "jp": "バカにするなー!!{wait}",
-   "en": "",
+   "en": "Don't you dare mock her!!{wait}",
    "spk": "34:01AC"
   },
   {
    "id": "EVENT2/FIE_C_04@06DB2",
    "kind": "line",
    "jp": "わっ！　なんだ!?{wait}",
-   "en": "",
+   "en": "Whoa! What the!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06DC0",
    "kind": "line",
    "jp": "どうしたんだ閑谷\n大声出したりなんかして？{wait}",
-   "en": "",
+   "en": "What's wrong, Shizutani? What's\nwith all the yelling?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5070,147 +5070,147 @@
    "id": "EVENT2/FIE_C_04@06DF9",
    "kind": "line",
    "jp": "実はこの兵隊さんたち\nひどいんですよ\n藤那が酒を独占してる、って……{wait}",
-   "en": "",
+   "en": "Well, these soldiers are being\nawful. They're saying Fujina's\nhogging all the sake...{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06E30",
    "kind": "line",
    "jp": "ひどいもなにも\n事実じゃないか{wait}",
-   "en": "",
+   "en": "Awful nothing. It's the truth,\nisn't it?{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@06E4F",
    "kind": "line",
    "jp": "九峪様はどう思いますか？{wait}",
-   "en": "",
+   "en": "What do you think, Kutani-sama?{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06E62",
    "kind": "choice",
    "jp": "それは兵士が正しいだろ\n言い分は閑谷にあるな\n閑谷、おまえはだまってろ！",
-   "en": "",
+   "en": "The soldiers have a point\nShizutani's in the right here\nShizutani, you keep quiet!",
    "wide": "0-2,5,7-10,13,15,18-21,25-35"
   },
   {
    "id": "EVENT2/FIE_C_04@06EC6",
    "kind": "line",
    "jp": "そんな、ひどいじゃないですか{wait}",
-   "en": "",
+   "en": "What? That's so mean!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06EE2",
    "kind": "line",
    "jp": "やかましいな\nなんのさわぎだ、こりゃ{wait}",
-   "en": "",
+   "en": "Such a racket. What's all this\nfuss?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@06F01",
    "kind": "line",
    "jp": "あ、藤那……{wait}",
-   "en": "",
+   "en": "Ah, Fujina...{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@06F12",
    "kind": "line",
    "jp": "あ、藤那か\n今、兵士から聞いたんだが\n酒を独占してるんだって？{wait}",
-   "en": "",
+   "en": "Oh, Fujina. I just heard from\nthe soldiers that you're hogging\nthe sake?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06F47",
    "kind": "line",
    "jp": "ま、そう言われれば、そうかもな\nあれっぽっちじゃ\nぜんぜん足りんが……{wait}",
-   "en": "",
+   "en": "Well, now that you mention it,\nmaybe. Though that measly amount\nisn't nearly enough...{wait}",
    "spk": "06:0057"
   },
   {
    "id": "EVENT2/FIE_C_04@06F79",
    "kind": "line",
    "jp": "兵士たちにも\nちゃんと酒を分けてやるんだ\nいいな？{wait}",
-   "en": "",
+   "en": "Share the sake with the soldiers\nproperly too. Got it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06FA3",
    "kind": "line",
    "jp": "……そうだな\nわかった、今後はそうするよ{wait}",
-   "en": "",
+   "en": "...Fine. I'll do that from now\non.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@06FC6",
    "kind": "line",
    "jp": "ありがとうございますっ{wait}",
-   "en": "",
+   "en": "Thank you very much!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@06FF9",
    "kind": "line",
    "jp": "あ、ありがとうございます\n九峪様{wait}",
-   "en": "",
+   "en": "Th-Thank you, Kutani-sama.{wait}",
    "spk": "34:01A8"
   },
   {
    "id": "EVENT2/FIE_C_04@0701A",
    "kind": "line",
    "jp": "やかましいな\nなんのさわぎだ、こりゃ{wait}",
-   "en": "",
+   "en": "Such a racket. What's all this\nfuss?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@07035",
    "kind": "line",
    "jp": "ああ\n藤那に不満を持っている兵士たちを\n一喝したところさ{wait}",
-   "en": "",
+   "en": "Yeah. I just chewed out some\nsoldiers who had complaints\nabout Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07067",
    "kind": "line",
    "jp": "……九峪も余計なことを\nしてくれるもんだな{wait}",
-   "en": "",
+   "en": "...You sure like to stick your\nnose in, Kutani.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@07089",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07098",
    "kind": "line",
    "jp": "ああ、これでますます\nあたしの評判が悪くなるよ\nまあ、気にしないけどな{wait}",
-   "en": "",
+   "en": "Ugh, now my reputation's only\ngoing to get worse. Not that I\ncare, though.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@070CC",
    "kind": "line",
    "jp": "……ボクが悪いんだ\nごめんよ、藤那{wait}",
-   "en": "",
+   "en": "...It's my fault. Sorry, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@070ED",
    "kind": "line",
    "jp": "まあ、いいさ{wait}",
-   "en": "",
+   "en": "Eh, it's fine.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT2/FIE_C_04@07100",
    "kind": "line",
    "jp": "おい、おまえら、酒が飲みたいなら\nあたしのとこに来な\nあるだけなら飲ませてやるよ{wait}",
-   "en": "",
+   "en": "Hey, you lot. If you want sake,\ncome to my place. I'll let you\ndrink whatever there is.{wait}",
    "spk": "06:0053"
   },
   {
@@ -5224,77 +5224,77 @@
    "id": "EVENT2/FIE_C_04@0715E",
    "kind": "line",
    "jp": "でも、藤那の悪口は許せないよ{wait}",
-   "en": "",
+   "en": "But I won't stand for anyone\nbadmouthing Fujina!{wait}",
    "spk": "34:01AC"
   },
   {
    "id": "EVENT2/FIE_C_04@0717A",
    "kind": "line",
    "jp": "わかった\nそれはオレから兵士に言っておく{wait}",
-   "en": "",
+   "en": "Got it. I'll tell the soldiers\nthat myself.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0719E",
    "kind": "line",
    "jp": "やかましいね\nなんのさわぎだい、こりゃ{wait}",
-   "en": "",
+   "en": "So noisy. What's all this\nruckus, huh?{wait}",
    "spk": "06:005B"
   },
   {
    "id": "EVENT2/FIE_C_04@071BA",
    "kind": "line",
    "jp": "あ、藤那か……{wait}",
-   "en": "",
+   "en": "Oh, Fujina...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@071C8",
    "kind": "line",
    "jp": "今、酒でごちゃごちゃしてたから\n静かにしろって\n怒ったところなんだ{wait}",
-   "en": "",
+   "en": "Everyone was squabbling over\nsake, so I just yelled at them\nto keep it down.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@071FA",
    "kind": "line",
    "jp": "ひどいよ、兵隊さんたちから\n藤那をかばってくれないんだよ{wait}",
-   "en": "",
+   "en": "It's awful! He won't stand up\nfor you against the soldiers,\nFujina!{wait}",
    "spk": "34:01AB"
   },
   {
    "id": "EVENT2/FIE_C_04@07227",
    "kind": "line",
    "jp": "かばってもらう必要はないが\n女王候補のメンツは考えて欲しいな{wait}",
-   "en": "",
+   "en": "I don't need defending, but\nthink of a queen candidate's\npride, will you?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07255",
    "kind": "line",
    "jp": "あ、ああ\nそう言われれば確かに……{wait}",
-   "en": "",
+   "en": "Oh, y-yeah... Now that you\nmention it...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07275",
    "kind": "line",
    "jp": "藤那様\n我々にも酒を回してください{wait}",
-   "en": "",
+   "en": "Fujina-sama, please pass some\nsake our way too.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@0729A",
    "kind": "line",
    "jp": "ま、酒で起こったゴタゴタは\n酒で解決するのが一番だな{wait}",
-   "en": "",
+   "en": "Well, trouble that starts with\nsake is best settled with sake.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@072CA",
    "kind": "line",
    "jp": "しょうがないね\nついて来な\n酒を分けてやるぞ{wait}",
-   "en": "",
+   "en": "Can't be helped. Follow me. I'll\nshare some sake.{wait}",
    "spk": "06:004E"
   },
   {
@@ -5308,238 +5308,238 @@
    "id": "EVENT2/FIE_C_04@07319",
    "kind": "line",
    "jp": "さて、今日は藤那を誘おうかな\nあれ、藤那はどこかな？{wait}",
-   "en": "",
+   "en": "Now, I think I'll ask Fujina out\ntoday. Huh, where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07347",
    "kind": "line",
    "jp": "いいかげんにしろ！{wait}",
-   "en": "",
+   "en": "That's enough!{wait}",
    "spk": "18:0132"
   },
   {
    "id": "EVENT2/FIE_C_04@07359",
    "kind": "line",
    "jp": "なんだ？\n土岐の声がするぞ{wait}",
-   "en": "",
+   "en": "What? That's Toki's voice.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07374",
    "kind": "line",
    "jp": "どうしたんだい？{wait}",
-   "en": "",
+   "en": "What's going on?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07389",
    "kind": "line",
    "jp": "む、九峪様か\n最近の藤那は酒ばかり飲んで\nちっとも仕事をしていない{wait}",
-   "en": "",
+   "en": "Hm, Kutani-sama. Lately Fujina\ndoes nothing but drink and\ndoesn't do a lick of work.{wait}",
    "spk": "18:0132"
   },
   {
    "id": "EVENT2/FIE_C_04@073BE",
    "kind": "line",
    "jp": "これでは藤那を育てた仙族の\n評価がさがるというものだ{wait}",
-   "en": "",
+   "en": "At this rate, it will lower the\nstanding of the Immortal clan\nthat raised Fujina.{wait}",
    "spk": "18:0132"
   },
   {
    "id": "EVENT2/FIE_C_04@073EC",
    "kind": "line",
    "jp": "九峪\nあんたはそうは思わないだろ？{wait}",
-   "en": "",
+   "en": "Kutani, YOU don't think so,\nright?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@07403",
    "kind": "choice",
    "jp": "藤那はよくやってるよ\nその辺でカンベンしてやってくれ\n藤那にはいい薬だな",
-   "en": "",
+   "en": "Fujina's doing a fine job\nLet her off the hook already\nThat'll teach Fujina a lesson",
    "wide": "2-9,11-12,14-25,29-32,34-35"
   },
   {
    "id": "EVENT2/FIE_C_04@07463",
    "kind": "line",
    "jp": "いや、藤那はここ一番で\nがんばるからいいのさ{wait}",
-   "en": "",
+   "en": "Nah, Fujina's fine. She comes\nthrough when it counts.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0748A",
    "kind": "line",
    "jp": "そうだよ、そうだよ{wait}",
-   "en": "",
+   "en": "That's right, that's right!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@074A0",
    "kind": "line",
    "jp": "ふむ\n九峪様がそう言うなら\n許すとするか{wait}",
-   "en": "",
+   "en": "Hm. If Kutani-sama says so, I\nsuppose I'll let it go.{wait}",
    "spk": "18:0130"
   },
   {
    "id": "EVENT2/FIE_C_04@074C6",
    "kind": "line",
    "jp": "やったぁ！\n九峪、えらいっ!!\nさあ、じゃんじゃん飲もう！{wait}",
-   "en": "",
+   "en": "Yay! Kutani, you're the best!!\nCome on, let's guzzle away!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@074F2",
    "kind": "line",
    "jp": "おいおい、今はヤバイよ{wait}",
-   "en": "",
+   "en": "Hey, hey, that's a bad idea\nright now.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0750B",
    "kind": "line",
    "jp": "やはり、おしおきが必要かな{wait}",
-   "en": "",
+   "en": "Perhaps punishment is needed\nafter all.{wait}",
    "spk": "18:0130"
   },
   {
    "id": "EVENT2/FIE_C_04@07527",
    "kind": "line",
    "jp": "いや……\nお茶でも飲もうよって\n思ったんだ{wait}",
-   "en": "",
+   "en": "No... I meant, let's have some\ntea.{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@07548",
    "kind": "line",
    "jp": "お茶をじゃんじゃん飲むんかい!!{wait}",
-   "en": "",
+   "en": "You're gonna guzzle TEA!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07583",
    "kind": "line",
    "jp": "ああ、あたしだって好きで\n酒飲みになったんじゃないんだ{wait}",
-   "en": "",
+   "en": "Yeah... it's not like I chose to\nbecome a drinker.{wait}",
    "spk": "06:0054"
   },
   {
    "id": "EVENT2/FIE_C_04@075AF",
    "kind": "line",
    "jp": "……ふむ、わかった\n今日は九峪様に免じて……\n大いに飲め！{wait}",
-   "en": "",
+   "en": "...Hm, very well. Today, out of\nrespect for Kutani-sama... drink\nyour fill!{wait}",
    "spk": "18:0130"
   },
   {
    "id": "EVENT2/FIE_C_04@075E2",
    "kind": "line",
    "jp": "えっ？　本当かい？\nやったぁ！\n閑谷ぁ、酒もってこい！{wait}",
-   "en": "",
+   "en": "Huh? Really? Yay! Shizutaniii,\nbring the sake!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/FIE_C_04@07611",
    "kind": "line",
    "jp": "……やはり、反省がたりんな{wait}",
-   "en": "",
+   "en": "...Clearly not sorry enough.{wait}",
    "spk": "18:0132"
   },
   {
    "id": "EVENT2/FIE_C_04@0762D",
    "kind": "line",
    "jp": "しまった……{wait}",
-   "en": "",
+   "en": "Dang it...{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@0763C",
    "kind": "line",
    "jp": "……おしおきされた方が\nいいかもね……{wait}",
-   "en": "",
+   "en": "...Maybe getting punished would\ndo you some good...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07677",
    "kind": "line",
    "jp": "くーっ、ひどい！\n九峪、あたしを見捨てるとは！{wait}",
-   "en": "",
+   "en": "Ngh, how cruel! Kutani,\nabandoning me like this!{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT2/FIE_C_04@0769E",
    "kind": "line",
    "jp": "覚悟はよいな！{wait}",
-   "en": "",
+   "en": "Prepare yourself!{wait}",
    "spk": "18:0132"
   },
   {
    "id": "EVENT2/FIE_C_04@076B4",
    "kind": "line",
    "jp": "ひ、ひえええ！{wait}",
-   "en": "",
+   "en": "Eeeeek!{wait}",
    "spk": "06:0050"
   },
   {
    "id": "EVENT2/FIE_C_04@076C3",
    "kind": "line",
    "jp": "……ちょっぴり\nいじわるだったかな{wait}",
-   "en": "",
+   "en": "...Maybe that was a little mean\nof me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@076F1",
    "kind": "line",
    "jp": "よし、今日は藤那を誘おう！{wait}",
-   "en": "",
+   "en": "All right, I'll ask Fujina out\ntoday!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07708",
    "kind": "line",
    "jp": "よう藤那\nいま空いてるかな{wait}",
-   "en": "",
+   "en": "Hey, Fujina. Free right now?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07725",
    "kind": "line",
    "jp": "ああ、大丈夫だが{wait}",
-   "en": "",
+   "en": "Yeah, I'm free. Why?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@07739",
    "kind": "line",
    "jp": "じゃあ\nちょっと町を散歩しないか？{wait}",
-   "en": "",
+   "en": "Then how about a little walk\naround town?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0775B",
    "kind": "line",
    "jp": "ああ、かまわんぞ\nつき合ってやろう{wait}",
-   "en": "",
+   "en": "Sure, why not. I'll come along.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0777E",
    "kind": "line",
    "jp": "……ってわけ{wait}",
-   "en": "",
+   "en": "...So that's the story.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07791",
    "kind": "line",
    "jp": "あはは！{wait}",
-   "en": "",
+   "en": "Ahaha!{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT2/FIE_C_04@077A2",
    "kind": "line",
    "jp": "あれ？\nあの兄ちゃん\nまた別の女、連れてる！{wait}",
-   "en": "",
+   "en": "Huh? That guy's got a different\ngirl with him again!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -5553,280 +5553,280 @@
    "id": "EVENT2/FIE_C_04@077D4",
    "kind": "line",
    "jp": "そういえばこの前も\n別の女の人を\n連れてたような気がするぞ！{wait}",
-   "en": "",
+   "en": "Come to think of it, I'm pretty\nsure he had another lady with\nhim the other day too!{wait}",
    "spk": "4D:0208"
   },
   {
    "id": "EVENT2/FIE_C_04@07801",
    "kind": "line",
    "jp": "わ、デ、デタラメ言うな！{wait}",
-   "en": "",
+   "en": "Wh-don't make stuff up!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@0781D",
    "kind": "line",
    "jp": "ああいうのを\nじごろって言うんだぜ!!{wait}",
-   "en": "",
+   "en": "Guys like that are what you call\na gigolo!!{wait}",
    "spk": "4D:0208"
   },
   {
    "id": "EVENT2/FIE_C_04@07840",
    "kind": "line",
    "jp": "おい！\nちょっと聞き捨てならんな……{wait}",
-   "en": "",
+   "en": "Hey! I can't let that slide...{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT2/FIE_C_04@0785D",
    "kind": "line",
    "jp": "わっ、そ、そんな……\nこんな子供の言うことなんか\n聞かなくていいよ！{wait}",
-   "en": "",
+   "en": "Wha-- n-no way... You don't have\nto listen to what some little\nkid says!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07890",
    "kind": "line",
    "jp": "やい！　じごろの兄ちゃん\nその姉ちゃんも\n泣かすつもりなんでしょ{wait}",
-   "en": "",
+   "en": "Hey! Mister Gigolo! You're gonna\nmake that lady cry too, huh?{wait}",
    "spk": "4D:0208"
   },
   {
    "id": "EVENT2/FIE_C_04@078C1",
    "kind": "line",
    "jp": "どうなんだ！{wait}",
-   "en": "",
+   "en": "Well, which is it!?{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@078D0",
    "kind": "line",
    "jp": "そ、そ、そんなこと\nあるわけないだろ！{wait}",
-   "en": "",
+   "en": "Th-th-there's no way that's\ntrue!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@078F0",
    "kind": "line",
    "jp": "なにを動揺してるんだ!?{wait}",
-   "en": "",
+   "en": "What are you so flustered for!?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0790B",
    "kind": "line",
    "jp": "姉ちゃん\nそいつ本当のこと言われて\nビビってるんだぜ！{wait}",
-   "en": "",
+   "en": "Lady, he's scared 'cause\nsomebody told the truth about\nhim!{wait}",
    "spk": "4D:0208"
   },
   {
    "id": "EVENT2/FIE_C_04@07938",
    "kind": "line",
    "jp": "なに！\n……そんなに女たらしだったとは！{wait}",
-   "en": "",
+   "en": "What! ...I never knew you were\nsuch a womanizer!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07955",
    "kind": "line",
    "jp": "わっ、わっ！\nちょ、ちょっと待ってくれ！\nうわぁー!!{wait}",
-   "en": "",
+   "en": "Whoa, whoa! W-wait a sec!\nWaaaah!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@079A7",
    "kind": "line",
    "jp": "さて、藤那を誘おうかな\nでもこの前は\n機嫌を悪くしちゃったからな……{wait}",
-   "en": "",
+   "en": "Now, maybe I'll ask Fujina out.\nBut I put her in a bad mood last\ntime...{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT2/FIE_C_04@079E2",
    "kind": "line",
    "jp": "……どうして\nすぐに買いに行かなかったんだ！{wait}",
-   "en": "",
+   "en": "...Why didn't you go buy it\nright away!?{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@07A08",
    "kind": "line",
    "jp": "ご、ごめんなさいっ！{wait}",
-   "en": "",
+   "en": "I-I'm sorry!{wait}",
    "spk": "34:01B1"
   },
   {
    "id": "EVENT2/FIE_C_04@07A1B",
    "kind": "line",
    "jp": "どうしたんだ？{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07A2F",
    "kind": "line",
    "jp": "あたしの酒が切れそうなことを\n知ってたのに\n買いに行ってなかったのさ{wait}",
-   "en": "",
+   "en": "He knew I was about to run out\nof sake, and he still hadn't\ngone to buy more.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07A5F",
    "kind": "line",
    "jp": "なんだ、酒の話か……{wait}",
-   "en": "",
+   "en": "What, it's just about sake...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07A78",
    "kind": "line",
    "jp": "なんだとはなんだ！\n酒の話は、あたしにとって\n重要な話だぞ！{wait}",
-   "en": "",
+   "en": "What do you mean, \"just\"!? Sake\nis a serious matter to me!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@07AA5",
    "kind": "line",
    "jp": "と、とにかく……{wait}",
-   "en": "",
+   "en": "A-anyway...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07AB0",
    "kind": "choice",
    "jp": "藤那も機嫌をなおせよ\nそうだ！　閑谷もマジメにやれ！\n当たり散らすのはやめろよ",
-   "en": "",
+   "en": "Fujina, don't be so grumpy\nYeah! Shizutani, shape up!\nQuit taking it out on him",
    "wide": "2,5-9,11-15,18-19,21-25,28-29,31-38"
   },
   {
    "id": "EVENT2/FIE_C_04@07B1A",
    "kind": "line",
    "jp": "そういう言い方をしたら\nあたしが閑谷を\nいじめているみたいじゃないか！{wait}",
-   "en": "",
+   "en": "Talking like that makes it sound\nlike I'm bullying Shizutani!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@07B4C",
    "kind": "line",
    "jp": "そ、そういうつもりで\n言ったんじゃないよ！{wait}",
-   "en": "",
+   "en": "Th-that's not what I meant!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07B70",
    "kind": "line",
    "jp": "なら、黙ってろ！{wait}",
-   "en": "",
+   "en": "Then keep quiet!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@07B82",
    "kind": "line",
    "jp": "わ、わかった！\n（だめだ　完全に怒ってる）{wait}",
-   "en": "",
+   "en": "O-okay! (It's no use. She's\ntotally mad.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07BB6",
    "kind": "line",
    "jp": "とにかく今後は\nそういうことはちゃんと言え！{wait}",
-   "en": "",
+   "en": "Anyway, from now on, tell me\nabout things like that properly!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@07BD8",
    "kind": "line",
    "jp": "そうだ、そうだ！{wait}",
-   "en": "",
+   "en": "Yeah, yeah, that's right!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07BED",
    "kind": "line",
    "jp": "じゃあ、気をつけるんだぞ！{wait}",
-   "en": "",
+   "en": "Now, be careful, got it!?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@07C06",
    "kind": "line",
    "jp": "ああ、もういいぞ！{wait}",
-   "en": "",
+   "en": "Okay, you can go now!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07C1D",
    "kind": "line",
    "jp": "九峪！\nさっきからやかましいぞ！\nすこし黙っててくれないか！{wait}",
-   "en": "",
+   "en": "Kutani! You've been noisy this\nwhole time! Could you keep quiet\nfor a bit!?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07C48",
    "kind": "line",
    "jp": "え？\nあ、はい！{wait}",
-   "en": "",
+   "en": "Huh? Oh, yes!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07C5D",
    "kind": "line",
    "jp": "そういえば\nおまえにも言っておくことが\n山ほどあったな！{wait}",
-   "en": "",
+   "en": "Come to think of it, there's a\nmountain of things I've been\nmeaning to tell you, too!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07C84",
    "kind": "line",
    "jp": "そ、そんな\nそれはまた今度にしようぜ……{wait}",
-   "en": "",
+   "en": "Wh-what? Let's save that for\nanother time...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07CA8",
    "kind": "line",
    "jp": "まったく！{wait}",
-   "en": "",
+   "en": "Honestly!{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@07CC7",
    "kind": "line",
    "jp": "誰が当たり散らしてるんだ！\nあたしは注意してるんだぞ！{wait}",
-   "en": "",
+   "en": "Who's taking anything out on\nanyone!? I'm giving him a\nwarning!{wait}",
    "spk": "06:0058"
   },
   {
    "id": "EVENT2/FIE_C_04@07CF1",
    "kind": "line",
    "jp": "それより気晴らしに\n今度、酒場にでも行かないか？{wait}",
-   "en": "",
+   "en": "Anyway, for a change of pace,\nwanna go to a tavern sometime?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07D1D",
    "kind": "line",
    "jp": "酒場か……\n行ってもいいが……\n九峪も酒を飲むんだろうな！{wait}",
-   "en": "",
+   "en": "A tavern... I might go... but\nyou'll be drinking too, Kutani,\nwon't you!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@07D4A",
    "kind": "line",
    "jp": "そ、それは無理だけど……\nおごってやるからさ\n機嫌をなおせよ{wait}",
-   "en": "",
+   "en": "W-Well, I can't do that... but\nI'll treat you, so cheer up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@07D79",
    "kind": "line",
    "jp": "……まあ、いいか{wait}",
-   "en": "",
+   "en": "...Well, fine.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@07D8A",
    "kind": "line",
    "jp": "……ふう\nやっと機嫌なおしてくれたよ{wait}",
-   "en": "",
+   "en": "...Phew. She's finally in a\nbetter mood.{wait}",
    "spk": "13:FFFF"
   }
  ]

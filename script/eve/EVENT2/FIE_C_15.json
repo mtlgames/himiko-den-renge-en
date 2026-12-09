@@ -212,7 +212,7 @@
    "id": "EVENT2/FIE_C_15@0080F",
    "kind": "line",
    "jp": "ちょっと、まずかったな{wait}",
-   "en": "",
+   "en": "That was kind of a bad move.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -226,7 +226,7 @@
    "id": "EVENT2/FIE_C_15@0085F",
    "kind": "line",
    "jp": "ああ\n……ほんとにきれいだね{wait}",
-   "en": "",
+   "en": "Yeah... It's really beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT2/FIE_C_15@0099D",
    "kind": "line",
    "jp": "ああ、なんとかね{wait}",
-   "en": "",
+   "en": "Yeah, I managed.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -296,14 +296,14 @@
    "id": "EVENT2/FIE_C_15@009D4",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "",
+   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_15@00A09",
    "kind": "line",
    "jp": "そうだね{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT2/FIE_C_15@00AF4",
    "kind": "line",
    "jp": "それで？{wait}",
-   "en": "",
+   "en": "And?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT2/FIE_C_15@00DB3",
    "kind": "line",
    "jp": "あ、ああ……\n子供向けだと、かくれんぼとか\n鬼ごっことか……{wait}",
-   "en": "",
+   "en": "Y-Yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -548,14 +548,14 @@
    "id": "EVENT2/FIE_C_15@00E86",
    "kind": "line",
    "jp": "うん{wait}",
-   "en": "",
+   "en": "Mm-hm.{wait}",
    "spk": "0C:00CC"
   },
   {
    "id": "EVENT2/FIE_C_15@00E91",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "",
+   "en": "Then everyone there draws a lot.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT2/FIE_C_15@00ED8",
    "kind": "line",
    "jp": "うん\nで、王様のくじを引いた人が……{wait}",
-   "en": "",
+   "en": "Right. And whoever draws the\nKing...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/FIE_C_15@00F17",
    "kind": "line",
    "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
-   "en": "",
+   "en": "...gets to give orders to the\nnumbers. Anything goes, as long\nas it's doable.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -639,7 +639,7 @@
    "id": "EVENT2/FIE_C_15@01056",
    "kind": "line",
    "jp": "どういたしまして\n喜んでもらえて\nオレもうれしいよ{wait}",
-   "en": "",
+   "en": "You're welcome. I'm glad you\nlike it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT2/FIE_C_15@0119B",
    "kind": "line",
    "jp": "ははは{wait}",
-   "en": "",
+   "en": "Hahaha.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -730,7 +730,7 @@
    "id": "EVENT2/FIE_C_15@01214",
    "kind": "line",
    "jp": "うん、天気もいいし\n今からどこかに遊びに行かないか？{wait}",
-   "en": "",
+   "en": "Yeah. The weather's nice, so\nwant to go have some fun\nsomewhere?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT2/FIE_C_15@0127A",
    "kind": "line",
    "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
-   "en": "",
+   "en": "Great. I was worried what I'd do\nif you turned me down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -765,21 +765,21 @@
    "id": "EVENT2/FIE_C_15@01626",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_15@0163B",
    "kind": "line",
    "jp": "うん{wait}",
-   "en": "",
+   "en": "Mm-hm.{wait}",
    "spk": "0C:00C6"
   },
   {
    "id": "EVENT2/FIE_C_15@01646",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Alright, today let's really kick\nback and relax.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -800,14 +800,14 @@
    "id": "EVENT2/FIE_C_15@016AD",
    "kind": "line",
    "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah. (Looks like she had a\ndecent time, at least.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_15@016F4",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT2/FIE_C_15@01710",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "",
+   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,14 +842,14 @@
    "id": "EVENT2/FIE_C_15@0178A",
    "kind": "line",
    "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
-   "en": "",
+   "en": "Yeah, got it... (Hmm, guess she\nwasn't too fond of this place.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_15@01809",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/FIE_C_15@01843",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT2/FIE_C_15@018BB",
    "kind": "line",
    "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah, of course. (Looks like she\nreally enjoyed it.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT2/FIE_C_15@01979",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "",
+   "en": "I see. Well, can't be helped,\nthen.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT2/FIE_C_15@01C75",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "",
+   "en": "Yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1115,7 +1115,7 @@
    "id": "EVENT2/FIE_C_15@01D74",
    "kind": "line",
    "jp": "ああ、いいよ{wait}",
-   "en": "",
+   "en": "Yeah, sure.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1136,7 +1136,7 @@
    "id": "EVENT2/FIE_C_15@01DA2",
    "kind": "line",
    "jp": "ううん、なんでもない{wait}",
-   "en": "",
+   "en": "Nope, nothing.{wait}",
    "spk": "0C:00CA"
   },
   {
@@ -1178,7 +1178,7 @@
    "id": "EVENT2/FIE_C_15@01E5B",
    "kind": "line",
    "jp": "うん……{wait}",
-   "en": "",
+   "en": "Okay...{wait}",
    "spk": "0C:00CA"
   },
   {
@@ -1304,7 +1304,7 @@
    "id": "EVENT2/FIE_C_15@020C9",
    "kind": "line",
    "jp": "……うん{wait}",
-   "en": "",
+   "en": "...Yeah.{wait}",
    "spk": "0C:00B8"
   },
   {
@@ -1374,7 +1374,7 @@
    "id": "EVENT2/FIE_C_15@0226F",
    "kind": "line",
    "jp": "ああ、頼むよ{wait}",
-   "en": "",
+   "en": "Yeah, I'm counting on you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1465,7 +1465,7 @@
    "id": "EVENT2/FIE_C_15@02474",
    "kind": "line",
    "jp": "そうだよな……{wait}",
-   "en": "",
+   "en": "Yeah, I guess...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1563,7 +1563,7 @@
    "id": "EVENT2/FIE_C_15@0260E",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1773,7 +1773,7 @@
    "id": "EVENT2/FIE_C_15@02A7F",
    "kind": "line",
    "jp": "ああ、いいよ{wait}",
-   "en": "",
+   "en": "Yeah, sure.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1794,7 +1794,7 @@
    "id": "EVENT2/FIE_C_15@02AC7",
    "kind": "line",
    "jp": "い、いや……{wait}",
-   "en": "",
+   "en": "N-no, I...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2179,7 +2179,7 @@
    "id": "EVENT2/FIE_C_15@032DF",
    "kind": "line",
    "jp": "……ごめんなさい{wait}",
-   "en": "",
+   "en": "...I'm sorry.{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -2627,7 +2627,7 @@
    "id": "EVENT2/FIE_C_15@03C74",
    "kind": "line",
    "jp": "わかったよ{wait}",
-   "en": "",
+   "en": "Okay, got it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2886,7 +2886,7 @@
    "id": "EVENT2/FIE_C_15@041F0",
    "kind": "line",
    "jp": "やっぱりそうか\nじゃどうすればいいんだ……{wait}",
-   "en": "",
+   "en": "Figured as much. So what do I do\nnow...?{wait}",
    "spk": "13:010B"
   },
   {
@@ -2900,7 +2900,7 @@
    "id": "EVENT2/FIE_C_15@04260",
    "kind": "line",
    "jp": "しかたない\nしばらくほうっておこう……{wait}",
-   "en": "",
+   "en": "Can't be helped. I'll leave her\nbe for a while...{wait}",
    "spk": "13:010B"
   },
   {

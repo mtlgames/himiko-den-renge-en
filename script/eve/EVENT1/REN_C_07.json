@@ -261,7 +261,7 @@
    "id": "EVENT1/REN_C_07@008C7",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -380,7 +380,7 @@
    "id": "EVENT1/REN_C_07@00AFF",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -723,7 +723,7 @@
    "id": "EVENT1/REN_C_07@010F3",
    "kind": "line",
    "jp": "それで？{wait}",
-   "en": "",
+   "en": "And?{wait}",
    "spk": "13:FFFF"
   },
   {

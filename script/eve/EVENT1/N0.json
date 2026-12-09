@@ -275,7 +275,7 @@
    "id": "EVENT1/N0@007B5",
    "kind": "line",
    "jp": "やあ{wait}",
-   "en": "",
+   "en": "Hey.{wait}",
    "spk": "13:010A"
   },
   {
@@ -562,7 +562,7 @@
    "id": "EVENT1/N0@00DF3",
    "kind": "line",
    "jp": "ほんとか？{wait}",
-   "en": "",
+   "en": "Seriously?{wait}",
    "spk": "13:0110"
   },
   {
@@ -1066,7 +1066,7 @@
    "id": "EVENT1/N0@0177C",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:010C"
   },
   {
@@ -1094,7 +1094,7 @@
    "id": "EVENT1/N0@01809",
    "kind": "line",
    "jp": "あ、ああ……{wait}",
-   "en": "",
+   "en": "Y-Yeah...{wait}",
    "spk": "13:010C"
   },
   {
@@ -1136,7 +1136,7 @@
    "id": "EVENT1/N0@01889",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:010C"
   },
   {
@@ -1213,7 +1213,7 @@
    "id": "EVENT1/N0@019AA",
    "kind": "line",
    "jp": "そう言われれば……{wait}",
-   "en": "",
+   "en": "Now that you mention it...{wait}",
    "spk": "16:012D"
   },
   {
@@ -1325,7 +1325,7 @@
    "id": "EVENT1/N0@01BE1",
    "kind": "line",
    "jp": "は～い{wait}",
-   "en": "",
+   "en": "Okaaay.{wait}",
    "spk": "1B:013B"
   },
   {
@@ -1402,7 +1402,7 @@
    "id": "EVENT1/N0@01D5F",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:010B"
   },
   {
@@ -1493,7 +1493,7 @@
    "id": "EVENT1/N0@01ED8",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:010B"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT1/N0@01FC5",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "",
+   "en": "Yeah...{wait}",
    "spk": "13:010B"
   },
   {
@@ -1703,7 +1703,7 @@
    "id": "EVENT1/N0@022BD",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "",
+   "en": "Yeah...{wait}",
    "spk": "13:0110"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT1/N0@022FE",
    "kind": "line",
    "jp": "わかったよ{wait}",
-   "en": "",
+   "en": "Okay, got it.{wait}",
    "spk": "13:0110"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "EVENT1/N0@02BC6",
    "kind": "line",
    "jp": "は、はい……{wait}",
-   "en": "",
+   "en": "Y-yes...{wait}",
    "spk": "13:010C"
   },
   {
@@ -2396,7 +2396,7 @@
    "id": "EVENT1/N0@02F42",
    "kind": "line",
    "jp": "？{wait}",
-   "en": "",
+   "en": "?{wait}",
    "spk": "13:010C"
   },
   {
@@ -2564,7 +2564,7 @@
    "id": "EVENT1/N0@0328D",
    "kind": "line",
    "jp": "でも？{wait}",
-   "en": "",
+   "en": "But?{wait}",
    "spk": "13:010B"
   },
   {
@@ -2711,21 +2711,21 @@
    "id": "EVENT1/N0@035FE",
    "kind": "line",
    "jp": "初めまして　私は花火と申します\nあなたがたは狗根国を倒すために\n戦われていると聞きましたが……{wait}",
-   "en": "",
+   "en": "How do you do. My name is\nHanabi. I've heard you are\nfighting to defeat Kukone...{wait}",
    "spk": "05:0044"
   },
   {
    "id": "EVENT1/N0@0363F",
    "kind": "line",
    "jp": "ああ、そうだけど{wait}",
-   "en": "",
+   "en": "Yeah, that's right.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@03654",
    "kind": "line",
    "jp": "……私たちは\nあなたがたに協力したいのです{wait}",
-   "en": "",
+   "en": "...We wish to aid you.{wait}",
    "spk": "05:0044"
   },
   {
@@ -2753,77 +2753,77 @@
    "id": "EVENT1/N0@03700",
    "kind": "line",
    "jp": "ちょっ、ちょっと\nオレを買いかぶりすぎじゃ……{wait}",
-   "en": "",
+   "en": "Wh-whoa, wait, aren't you\noverrating me a bit...?{wait}",
    "spk": "13:0111"
   },
   {
    "id": "EVENT1/N0@03727",
    "kind": "line",
    "jp": "あなたは神の遣いであると\n聞きました{wait}",
-   "en": "",
+   "en": "I have heard that you are the\nMessenger of the Gods.{wait}",
    "spk": "05:0044"
   },
   {
    "id": "EVENT1/N0@03745",
    "kind": "line",
    "jp": "私たちの力をぜひ\n狗根国打倒のために\n役立てていただきたいのです{wait}",
-   "en": "",
+   "en": "We would truly like you to put\nour strength to use in\noverthrowing Kukone.{wait}",
    "spk": "05:0044"
   },
   {
    "id": "EVENT1/N0@03776",
    "kind": "line",
    "jp": "……はあ{wait}",
-   "en": "",
+   "en": "...Uh-huh.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@0379A",
    "kind": "line",
    "jp": "ねえねえ、九峪！　このお姉ちゃん\nおいらに映してみてよ{wait}",
-   "en": "",
+   "en": "Hey, hey, Kutani! Let me get a\nlook at this lady in the mirror!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT1/N0@037D9",
    "kind": "line",
    "jp": "い、今、鏡から\nなにか出ませんでした？{wait}",
-   "en": "",
+   "en": "D-did something just come out of\nthat mirror?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@037F6",
    "kind": "line",
    "jp": "説明はあとあと\nちょっとこれを見てくれないか？{wait}",
-   "en": "",
+   "en": "I'll explain later. Could you\ntake a look at this for a sec?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@0381C",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "05:0044"
   },
   {
    "id": "EVENT1/N0@0384C",
    "kind": "line",
    "jp": "やっぱりね、にらんだとおりだ\nこのお姉ちゃんも\n耶麻台王家の血筋だよ{wait}",
-   "en": "",
+   "en": "Just like I figured! This lady's\nof the Yamatai royal bloodline\ntoo!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT1/N0@03892",
    "kind": "line",
    "jp": "ど、どうしてそれを!?{wait}",
-   "en": "",
+   "en": "H-how do you know that!?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@038AA",
    "kind": "line",
    "jp": "おいらはね、耶麻台国の神器の\n「天魔鏡」の精なんだ{wait}",
-   "en": "",
+   "en": "Me, I'm the spirit of the\nTenmakyo, Yamatai's sacred\nmirror!{wait}",
    "spk": "35:01B9"
   },
   {
@@ -2837,21 +2837,21 @@
    "id": "EVENT1/N0@038EC",
    "kind": "line",
    "jp": "で、こっちが九峪、知っての通り\n耶麻台国の守り神の遣いだ{wait}",
-   "en": "",
+   "en": "And this here's Kutani. Like you\nknow, he's the Messenger of the\nGods who protect Yamatai.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N0@0391A",
    "kind": "line",
    "jp": "てことで、よろしく{wait}",
-   "en": "",
+   "en": "So, yeah. Nice to meet you.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@03930",
    "kind": "line",
    "jp": "え、ええ、こちらこそ\nよろしくお願いするわ{wait}",
-   "en": "",
+   "en": "Y-yes, the pleasure is mine.{wait}",
    "spk": "05:0037"
   },
   {
@@ -2865,42 +2865,42 @@
    "id": "EVENT1/N0@0398C",
    "kind": "line",
    "jp": "伊万里です\nよろしくお願いします{wait}",
-   "en": "",
+   "en": "I'm Imari. Pleased to meet you.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N0@039AD",
    "kind": "line",
    "jp": "志野と申します\nよろしくお願いいたします{wait}",
-   "en": "",
+   "en": "My name is Shino. It's a\npleasure to meet you.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N0@039D2",
    "kind": "line",
    "jp": "そう……\nよろしく{wait}",
-   "en": "",
+   "en": "I see... Likewise.{wait}",
    "spk": "05:0037"
   },
   {
    "id": "EVENT1/N0@039E6",
    "kind": "line",
    "jp": "で、そっちの無愛想なのが清瑞\n元耶麻台国副王伊雅に仕えていた\n忍者さ{wait}",
-   "en": "",
+   "en": "And the sullen one there is\nSeizui, a ninja who served Iga,\nYamatai's former viceroy.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@03A26",
    "kind": "line",
    "jp": "まあ、伊雅様の!?\nで、伊雅様は今、どちらに？{wait}",
-   "en": "",
+   "en": "Oh my, Iga-sama's!? Then where\nis Iga-sama now?{wait}",
    "spk": "05:0039"
   },
   {
    "id": "EVENT1/N0@03A4B",
    "kind": "line",
    "jp": "いや、それが……{wait}",
-   "en": "",
+   "en": "Well, about that...{wait}",
    "spk": "13:011C"
   },
   {
@@ -2914,77 +2914,77 @@
    "id": "EVENT1/N0@03A6B",
    "kind": "line",
    "jp": "まさか!?{wait}",
-   "en": "",
+   "en": "Surely not!?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@03A77",
    "kind": "line",
    "jp": "この間、狗根国の奴に\n襲われたときに……{wait}",
-   "en": "",
+   "en": "The other day, when Kukone's men\nattacked us...{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT1/N0@03A9E",
    "kind": "line",
    "jp": "……そうだったの……幼い頃\n伊雅様にはよく遊んでもらったわ{wait}",
-   "en": "",
+   "en": "...I see... When I was little,\nIga-sama often played with me.{wait}",
    "spk": "05:003E"
   },
   {
    "id": "EVENT1/N0@03ACE",
    "kind": "line",
    "jp": "……もしやあなたは……宗像神社に\nあずけられた星華様では？{wait}",
-   "en": "",
+   "en": "...Could you be... Seika-sama,\nwho was entrusted to Munakata\nShrine?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N0@03AFF",
    "kind": "line",
    "jp": "その名をご存じとは！{wait}",
-   "en": "",
+   "en": "You know that name!{wait}",
    "spk": "03:0044"
   },
   {
    "id": "EVENT1/N0@03B15",
    "kind": "line",
    "jp": "耶麻台国王家の者であることを\n狗根国に知られたくなかったので\n今は花火と名乗っているのです{wait}",
-   "en": "",
+   "en": "I did not wish Kukone to learn I\nwas of Yamatai's royal house, so\nI now call myself Hanabi.{wait}",
    "spk": "03:0044"
   },
   {
    "id": "EVENT1/N0@03B5F",
    "kind": "line",
    "jp": "では、本当に星華様ですね？\n伊雅様は、よく、あなたのことを\n心配なさってました{wait}",
-   "en": "",
+   "en": "Then you truly are Seika-sama?\nIga-sama often worried about\nyou.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N0@03B9D",
    "kind": "line",
    "jp": "そう……伊雅様が……{wait}",
-   "en": "",
+   "en": "I see... Iga-sama did...{wait}",
    "spk": "03:003E"
   },
   {
    "id": "EVENT1/N0@03BB7",
    "kind": "line",
    "jp": "あ、あのさあのさ、じゃ\nさっきの話通り\nキミもおいらたちに協力してよ{wait}",
-   "en": "",
+   "en": "S-so, um, um, like we were\nsaying, you'll help us out too,\nright?{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N0@03BEB",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "03:0045"
   },
   {
    "id": "EVENT1/N0@03BF8",
    "kind": "line",
    "jp": "私は方術を使えますし\n各地の仲間から情報を集められます\n少しはお役に立てるでしょう{wait}",
-   "en": "",
+   "en": "I can use sorcery and gather\nword from allies everywhere. I\nshall be of some use.{wait}",
    "spk": "03:0045"
   },
   {
@@ -3012,7 +3012,7 @@
    "id": "EVENT1/N0@03CCD",
    "kind": "line",
    "jp": "女王候補・星華が仲間になった{wait}",
-   "en": "",
+   "en": "Seika, candidate for queen, has\njoined!{wait}",
    "spk": "13:010A"
   },
   {
@@ -3061,28 +3061,28 @@
    "id": "EVENT1/N0@03E15",
    "kind": "line",
    "jp": "それは、もちろん！\n言うまでもありません{wait}",
-   "en": "",
+   "en": "But of course! That goes without\nsaying.{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N0@03E37",
    "kind": "line",
    "jp": "みなで力を合わせて狗根国を\n九洲から追い出しましょう{wait}",
-   "en": "",
+   "en": "Let's join forces and drive\nKukone out of Kyushu!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N0@03E61",
    "kind": "line",
    "jp": "じゃ、みんなよろしくな{wait}",
-   "en": "",
+   "en": "All right, I'm counting on you\nall.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@03E7A",
    "kind": "line",
    "jp": "う～ん、燃え燃え～！{wait}",
-   "en": "",
+   "en": "Mmm, I'm all fired uuup!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -3110,49 +3110,49 @@
    "id": "EVENT1/N0@03F13",
    "kind": "line",
    "jp": "ねえねえ、九峪！　このお姉ちゃん\nおいらに映してみてよ{wait}",
-   "en": "",
+   "en": "Hey, hey, Kutani! Let me get a\nlook at this lady in the mirror!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT1/N0@03F52",
    "kind": "line",
    "jp": "い、今、鏡から\nなにか出ませんでした？{wait}",
-   "en": "",
+   "en": "D-did something just come out of\nthat mirror?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@03F6F",
    "kind": "line",
    "jp": "説明はあとあと\nちょっとこれを見てくれないか？{wait}",
-   "en": "",
+   "en": "I'll explain later. Could you\ntake a look at this for a sec?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@03F95",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "05:0044"
   },
   {
    "id": "EVENT1/N0@03FC5",
    "kind": "line",
    "jp": "やっぱりね、にらんだとおりだ\nこのお姉ちゃんも\n耶麻台王家の血筋だよ{wait}",
-   "en": "",
+   "en": "Just like I figured! This lady's\nof the Yamatai royal bloodline\ntoo!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT1/N0@0400B",
    "kind": "line",
    "jp": "ど、どうしてそれを!?{wait}",
-   "en": "",
+   "en": "H-how do you know that!?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@04023",
    "kind": "line",
    "jp": "おいらはね、耶麻台国の神器の\n「天魔鏡」の精なんだ{wait}",
-   "en": "",
+   "en": "Me, I'm the spirit of the\nTenmakyo, Yamatai's sacred\nmirror!{wait}",
    "spk": "35:01B9"
   },
   {
@@ -3180,7 +3180,7 @@
    "id": "EVENT1/N0@04099",
    "kind": "line",
    "jp": "え、ええ、こちらこそ\nよろしくお願いするわ{wait}",
-   "en": "",
+   "en": "Y-yes, the pleasure is mine.{wait}",
    "spk": "05:0037"
   },
   {
@@ -3194,42 +3194,42 @@
    "id": "EVENT1/N0@040F5",
    "kind": "line",
    "jp": "伊万里です\nよろしくお願いします{wait}",
-   "en": "",
+   "en": "I'm Imari. Pleased to meet you.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N0@04116",
    "kind": "line",
    "jp": "志野と申します\nよろしくお願いいたします{wait}",
-   "en": "",
+   "en": "My name is Shino. It's a\npleasure to meet you.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N0@0413B",
    "kind": "line",
    "jp": "そう……\nよろしく{wait}",
-   "en": "",
+   "en": "I see... Likewise.{wait}",
    "spk": "05:0037"
   },
   {
    "id": "EVENT1/N0@0414B",
    "kind": "line",
    "jp": "で、そっちの無愛想なのが清瑞\n元耶麻台国副王伊雅に仕えていた\n忍者さ{wait}",
-   "en": "",
+   "en": "And the sullen one there is\nSeizui, a ninja who served Iga,\nYamatai's former viceroy.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N0@0418B",
    "kind": "line",
    "jp": "まあ、伊雅様の!?\nで、伊雅様は今、どちらに？{wait}",
-   "en": "",
+   "en": "Oh my, Iga-sama's!? Then where\nis Iga-sama now?{wait}",
    "spk": "05:0039"
   },
   {
    "id": "EVENT1/N0@041B0",
    "kind": "line",
    "jp": "いや、それが……{wait}",
-   "en": "",
+   "en": "Well, about that...{wait}",
    "spk": "13:011C"
   },
   {
@@ -3243,42 +3243,42 @@
    "id": "EVENT1/N0@041D0",
    "kind": "line",
    "jp": "まさか!?{wait}",
-   "en": "",
+   "en": "Surely not!?{wait}",
    "spk": "05:003C"
   },
   {
    "id": "EVENT1/N0@041DC",
    "kind": "line",
    "jp": "この間、狗根国の奴に\n襲われたときに……{wait}",
-   "en": "",
+   "en": "The other day, when Kukone's men\nattacked us...{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT1/N0@04203",
    "kind": "line",
    "jp": "……そうだったの……幼い頃\n伊雅様にはよく遊んでもらったわ{wait}",
-   "en": "",
+   "en": "...I see... When I was little,\nIga-sama often played with me.{wait}",
    "spk": "05:003E"
   },
   {
    "id": "EVENT1/N0@04233",
    "kind": "line",
    "jp": "……もしやあなたは……宗像神社に\nあずけられた星華様では？{wait}",
-   "en": "",
+   "en": "...Could you be... Seika-sama,\nwho was entrusted to Munakata\nShrine?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N0@04264",
    "kind": "line",
    "jp": "その名をご存じとは！{wait}",
-   "en": "",
+   "en": "You know that name!{wait}",
    "spk": "03:0044"
   },
   {
    "id": "EVENT1/N0@0427A",
    "kind": "line",
    "jp": "耶麻台国王家の者であることを\n狗根国に知られたくなかったので\n今は花火と名乗っているのです{wait}",
-   "en": "",
+   "en": "I did not wish Kukone to learn I\nwas of Yamatai's royal house, so\nI now call myself Hanabi.{wait}",
    "spk": "03:0044"
   },
   {
@@ -3292,28 +3292,28 @@
    "id": "EVENT1/N0@04303",
    "kind": "line",
    "jp": "そう……伊雅様が……{wait}",
-   "en": "",
+   "en": "I see... Iga-sama did...{wait}",
    "spk": "03:003E"
   },
   {
    "id": "EVENT1/N0@0431D",
    "kind": "line",
    "jp": "あ、あのさあのさ、じゃ\nさっきの話通り\nキミもおいらたちに協力してよ{wait}",
-   "en": "",
+   "en": "S-so, um, um, like we were\nsaying, you'll help us out too,\nright?{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N0@04351",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "03:0045"
   },
   {
    "id": "EVENT1/N0@0435E",
    "kind": "line",
    "jp": "私は方術を使えますし\n各地の仲間から情報を集められます\n少しはお役に立てるでしょう{wait}",
-   "en": "",
+   "en": "I can use sorcery and gather\nword from allies everywhere. I\nshall be of some use.{wait}",
    "spk": "03:0045"
   },
   {
@@ -3327,21 +3327,21 @@
    "id": "EVENT1/N0@043C8",
    "kind": "line",
    "jp": "みなで力を合わせて狗根国を\n九洲から追い出しましょう{wait}",
-   "en": "",
+   "en": "Let's join forces and drive\nKukone out of Kyushu!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N0@043F8",
    "kind": "line",
    "jp": "う～ん、燃え燃え～！{wait}",
-   "en": "",
+   "en": "Mmm, I'm all fired uuup!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N0@0441F",
    "kind": "line",
    "jp": "女王候補・星華が仲間になった{wait}",
-   "en": "",
+   "en": "Seika, candidate for queen, has\njoined!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -3845,7 +3845,7 @@
    "id": "EVENT1/N0@04F18",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "36:01C1"
   },
   {
@@ -4328,7 +4328,7 @@
    "id": "EVENT1/N0@05A64",
    "kind": "line",
    "jp": "うふふ……{wait}",
-   "en": "",
+   "en": "Hehe...{wait}",
    "spk": "26:0184"
   },
   {
@@ -4636,7 +4636,7 @@
    "id": "EVENT1/N0@06104",
    "kind": "line",
    "jp": "ありがとうございます！{wait}",
-   "en": "",
+   "en": "Thank you very much!{wait}",
    "spk": "1B:013B"
   },
   {
@@ -4671,7 +4671,7 @@
    "id": "EVENT1/N0@061B4",
    "kind": "line",
    "jp": "ありがとうございます……{wait}",
-   "en": "",
+   "en": "Thank you...{wait}",
    "spk": "1B:013C"
   },
   {
@@ -4692,7 +4692,7 @@
    "id": "EVENT1/N0@061F7",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:010C"
   },
   {
@@ -7329,7 +7329,7 @@
    "id": "EVENT1/N0@0D959",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7434,7 +7434,7 @@
    "id": "EVENT1/N0@0DBAF",
    "kind": "line",
    "jp": "そんなぁ……{wait}",
-   "en": "",
+   "en": "Aw, come on...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7539,7 +7539,7 @@
    "id": "EVENT1/N0@0DE06",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7553,7 +7553,7 @@
    "id": "EVENT1/N0@0DE69",
    "kind": "line",
    "jp": "やったぁ！{wait}",
-   "en": "",
+   "en": "Yaaay!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7581,7 +7581,7 @@
    "id": "EVENT1/N0@0DEF7",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "0C:FFFF"
   },
   {

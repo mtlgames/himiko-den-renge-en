@@ -576,14 +576,14 @@
    "id": "EVENT2/CHR_07@0181C",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@0182A",
    "kind": "line",
    "jp": "さ、もう一本つけるよ{wait}",
-   "en": "",
+   "en": "Okay, I'll light another one.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT2/CHR_07@01D90",
    "kind": "line",
    "jp": "ワオオオオーン！{wait}",
-   "en": "",
+   "en": "Awoooooooo!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -737,21 +737,21 @@
    "id": "EVENT2/CHR_07@01F13",
    "kind": "line",
    "jp": "では、踊らせていただきます\nはい！{wait}",
-   "en": "",
+   "en": "Then allow us to dance for you.\nAnd... go!{wait}",
    "spk": "3B:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@01F44",
    "kind": "line",
    "jp": "って、こりゃ\nラインダンスじゃねーか！{wait}",
-   "en": "",
+   "en": "Wait, this is...\na chorus line!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@01F65",
    "kind": "line",
    "jp": "ま、サービス、サービス！{wait}",
-   "en": "",
+   "en": "Hey, it's on the house, on the\nhouse!{wait}",
    "spk": "3B:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/CHR_07@028A7",
    "kind": "line",
    "jp": "で、できるか！{wait}",
-   "en": "",
+   "en": "L-Like I could!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1633,161 +1633,161 @@
    "id": "EVENT2/CHR_07@050CD",
    "kind": "line",
    "jp": "清瑞はどこだろう？{wait}",
-   "en": "",
+   "en": "Where's Seizui, I wonder?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05140",
    "kind": "line",
    "jp": "……ここだ{wait}",
-   "en": "",
+   "en": "...Here.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@0514E",
    "kind": "line",
    "jp": "うわぁっ\nびっくりするな\n急に出てくるなよ{wait}",
-   "en": "",
+   "en": "Whoa! You scared me! Don't just\npop out like that!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05174",
    "kind": "line",
    "jp": "……私はおまえの護衛をしている\n近くにいるのはあたりまえだ{wait}",
-   "en": "",
+   "en": "...I'm your bodyguard. Of course\nI'm close by.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@0519E",
    "kind": "line",
    "jp": "……そ、そうか……\nちょっと出かけようと思うんだけど\nつき合ってくれないか{wait}",
-   "en": "",
+   "en": "...R-right... I was thinking of\nheading out for a bit. Wanna\ncome with me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@051D3",
    "kind": "line",
    "jp": "おまえの道楽に\nつき合ってられるか{wait}",
-   "en": "",
+   "en": "I don't have time for your\namusements.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@051F0",
    "kind": "line",
    "jp": "なんだと！\n護衛ともあろう者が職務怠慢だぞ{wait}",
-   "en": "",
+   "en": "What!? That's dereliction of\nduty, coming from a bodyguard!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@0521A",
    "kind": "line",
    "jp": "子供のお守りじゃないんだ{wait}",
-   "en": "",
+   "en": "I'm not a babysitter.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@05233",
    "kind": "line",
    "jp": "じゃあ、こう言おう\n見回りをするから\n護衛に付き合え！{wait}",
-   "en": "",
+   "en": "Then let me put it this way. I'm\ngoing on patrol, so come guard\nme!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05262",
    "kind": "line",
    "jp": "仕方ないやつだな\nまじめに見回るんだぞ{wait}",
-   "en": "",
+   "en": "You're hopeless. Patrol\nproperly, then.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@05283",
    "kind": "line",
    "jp": "ああ、もちろんだ{wait}",
-   "en": "",
+   "en": "Yeah, of course.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05295",
    "kind": "line",
    "jp": "いやあ、なにごともなかったな\n……これから町へ出ないか？\nそろそろメシにしようよ{wait}",
-   "en": "",
+   "en": "Well, nothing happened, huh?\n...Wanna head into town? It's\nabout time we grabbed some food.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@052CC",
    "kind": "line",
    "jp": "見回りが終わったんだろ\n城に戻るぞ{wait}",
-   "en": "",
+   "en": "The patrol's over, isn't it?\nWe're going back to the castle.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@052EB",
    "kind": "line",
    "jp": "清瑞、どうしてすぐそんなふうに\nオレと民との交流を\n妨げようとするんだ{wait}",
-   "en": "",
+   "en": "Seizui, why are you always\ntrying to get in the way of me\nbonding with the people?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05322",
    "kind": "line",
    "jp": "ああ、聞こえん！\nほら帰った、帰った{wait}",
-   "en": "",
+   "en": "Ah, I can't hear you! Come on,\nback you go, back you go.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/CHR_07@05340",
    "kind": "line",
    "jp": "ちぇっ！{wait}",
-   "en": "",
+   "en": "Tch!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@05391",
    "kind": "line",
    "jp": "突然、熊が襲いかかってきたぞ！\nここは男気をみせるチャンス！{wait}",
-   "en": "",
+   "en": "Suddenly, a bear attacks! Here's\nyour chance to show what a man\nyou are!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@053BC",
    "kind": "line",
    "jp": "手が上がっている方向に十字キーを\n入れれば攻撃をかわせる{wait}",
-   "en": "",
+   "en": "Press the D-pad toward the\nraised paw to dodge its attack.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@053E7",
    "kind": "line",
    "jp": "両手をあげている時が\n攻撃のチャンス！\n{12}ボタンで攻撃だ！{wait}",
-   "en": "",
+   "en": "When both paws are raised,\nthat's your chance to strike!\nPress {12} to attack!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@054DC",
    "kind": "line",
    "jp": "３",
-   "en": "",
+   "en": "3",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@054ED",
    "kind": "line",
    "jp": "２",
-   "en": "",
+   "en": "2",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@054FE",
    "kind": "line",
    "jp": "１",
-   "en": "",
+   "en": "1",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@0550F",
    "kind": "line",
    "jp": "Ｆｉｇｈｔ！",
-   "en": "",
+   "en": "Fight!",
    "spk": "13:FFFF"
   },
   {

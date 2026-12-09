@@ -79,7 +79,7 @@
    "id": "EVENT1/FIE_C_14@004DB",
    "kind": "line",
    "jp": "わかったよ\nオレは……{wait}",
-   "en": "",
+   "en": "Okay, okay. I prayed...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT1/FIE_C_14@005CE",
    "kind": "line",
    "jp": "そうでしたっけ？{wait}",
-   "en": "",
+   "en": "Did we?{wait}",
    "spk": "0E:00E1"
   },
   {
@@ -261,7 +261,7 @@
    "id": "EVENT1/FIE_C_14@008A6",
    "kind": "line",
    "jp": "そうなる……かな{wait}",
-   "en": "",
+   "en": "I guess... I will.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -345,14 +345,14 @@
    "id": "EVENT1/FIE_C_14@00A58",
    "kind": "line",
    "jp": "すみません\n気分がすぐれないので\n今日は失礼します……{wait}",
-   "en": "",
+   "en": "I'm sorry. I'm not feeling well,\nso I'll take my leave for\ntoday...{wait}",
    "spk": "0E:00E4"
   },
   {
    "id": "EVENT1/FIE_C_14@00A84",
    "kind": "line",
    "jp": "帰る、か……{wait}",
-   "en": "",
+   "en": "Going home, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT1/FIE_C_14@00B64",
    "kind": "line",
    "jp": "ちょっと、まずかったかな{wait}",
-   "en": "",
+   "en": "Uh-oh, maybe that was a bad\nmove.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT1/FIE_C_14@00BB7",
    "kind": "line",
    "jp": "ああ\n……ほんとにきれいだね{wait}",
-   "en": "",
+   "en": "Yeah... It's really beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -429,7 +429,7 @@
    "id": "EVENT1/FIE_C_14@00C20",
    "kind": "line",
    "jp": "いいや、すぐ散ってしまうからこそ\nたまにしか見られないからこそ……\nきれいなんじゃないかな{wait}",
-   "en": "",
+   "en": "Nah. It's because they fall so\nfast... because you rarely see\nthem... that they're so pretty.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/FIE_C_14@00C78",
    "kind": "line",
    "jp": "そう？{wait}",
-   "en": "",
+   "en": "Yeah?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/FIE_C_14@00D11",
    "kind": "line",
    "jp": "そうですか？{wait}",
-   "en": "",
+   "en": "Does it?{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -499,14 +499,14 @@
    "id": "EVENT1/FIE_C_14@00DA9",
    "kind": "line",
    "jp": "あっ、九峪様\n来て下さったんですね{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama! You came!{wait}",
    "spk": "0E:00E0"
   },
   {
    "id": "EVENT1/FIE_C_14@00DC8",
    "kind": "line",
    "jp": "ああ、なんとかね{wait}",
-   "en": "",
+   "en": "Yeah, I managed.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/FIE_C_14@00E04",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "",
+   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT1/FIE_C_14@01213",
    "kind": "line",
    "jp": "それに……{wait}",
-   "en": "",
+   "en": "And besides...{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/FIE_C_14@01248",
    "kind": "line",
    "jp": "やあ{wait}",
-   "en": "",
+   "en": "Hey.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT1/FIE_C_14@01343",
    "kind": "line",
    "jp": "あ、ああ……\n子供向けだと、かくれんぼとか\n鬼ごっことか……{wait}",
-   "en": "",
+   "en": "Y-Yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -800,14 +800,14 @@
    "id": "EVENT1/FIE_C_14@01416",
    "kind": "line",
    "jp": "あ……ああ{wait}",
-   "en": "",
+   "en": "Uh... yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01420",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "",
+   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT1/FIE_C_14@01462",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "",
+   "en": "Then everyone there draws a lot.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT1/FIE_C_14@014AF",
    "kind": "line",
    "jp": "うん\nで、王様のくじを引いた人が……{wait}",
-   "en": "",
+   "en": "Right. And whoever draws the\nKing...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT1/FIE_C_14@014EB",
    "kind": "line",
    "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
-   "en": "",
+   "en": "...gets to give orders to the\nnumbers. Anything goes, as long\nas it's doable.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT1/FIE_C_14@01572",
    "kind": "line",
    "jp": "さあ……{wait}",
-   "en": "",
+   "en": "Well...?{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT1/FIE_C_14@015B8",
    "kind": "line",
    "jp": "えっ、よくご存じですね{wait}",
-   "en": "",
+   "en": "Oh, you know about that?{wait}",
    "spk": "0E:00E1"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT1/FIE_C_14@01616",
    "kind": "line",
    "jp": "どういたしまして\nそうやって喜んでもらえると\nオレもうれしいよ{wait}",
-   "en": "",
+   "en": "You're welcome. Seeing you this\nhappy makes me happy too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -989,14 +989,14 @@
    "id": "EVENT1/FIE_C_14@017E9",
    "kind": "line",
    "jp": "あら、九峪様\nなにかご用ですか？{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama. Is there\nsomething you need?{wait}",
    "spk": "0E:00E0"
   },
   {
    "id": "EVENT1/FIE_C_14@01806",
    "kind": "line",
    "jp": "うん、天気もいいし\n今からどこかに遊びに行かないか？{wait}",
-   "en": "",
+   "en": "Yeah. The weather's nice, so\nwant to go have some fun\nsomewhere?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1010,7 +1010,7 @@
    "id": "EVENT1/FIE_C_14@01876",
    "kind": "line",
    "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
-   "en": "",
+   "en": "Great. I was worried what I'd do\nif you turned me down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT1/FIE_C_14@01C1B",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1038,14 +1038,14 @@
    "id": "EVENT1/FIE_C_14@01C3B",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Alright, today let's really kick\nback and relax.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01C5E",
    "kind": "line",
    "jp": "そうね{wait}",
-   "en": "",
+   "en": "Yes, true.{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -1059,14 +1059,14 @@
    "id": "EVENT1/FIE_C_14@01C99",
    "kind": "line",
    "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah. (Looks like she had a\ndecent time, at least.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01CE0",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1080,14 +1080,14 @@
    "id": "EVENT1/FIE_C_14@01CFC",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "",
+   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01D39",
    "kind": "line",
    "jp": "……ええ{wait}",
-   "en": "",
+   "en": "...Yes.{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -1101,14 +1101,14 @@
    "id": "EVENT1/FIE_C_14@01D81",
    "kind": "line",
    "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
-   "en": "",
+   "en": "Yeah, got it... (Hmm, guess she\nwasn't too fond of this place.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01E00",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1122,14 +1122,14 @@
    "id": "EVENT1/FIE_C_14@01E3B",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01E6D",
    "kind": "line",
    "jp": "そうね{wait}",
-   "en": "",
+   "en": "Yes, true.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -1143,7 +1143,7 @@
    "id": "EVENT1/FIE_C_14@01EB0",
    "kind": "line",
    "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah, of course. (Looks like she\nreally enjoyed it.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1164,14 +1164,14 @@
    "id": "EVENT1/FIE_C_14@01F5A",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "",
+   "en": "I see. Well, can't be helped,\nthen.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@01F79",
    "kind": "line",
    "jp": "またお時間があるときに\n声をかけて下さいね{wait}",
-   "en": "",
+   "en": "Please ask me again when I have\ntime.{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT1/FIE_C_14@022BA",
    "kind": "line",
    "jp": "ええ！{wait}",
-   "en": "",
+   "en": "Yes!{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -1647,7 +1647,7 @@
    "id": "EVENT1/FIE_C_14@02A28",
    "kind": "line",
    "jp": "ごめんなさい{wait}",
-   "en": "",
+   "en": "I'm sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1696,7 +1696,7 @@
    "id": "EVENT1/FIE_C_14@02B0A",
    "kind": "line",
    "jp": "どうしたの？{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1766,7 +1766,7 @@
    "id": "EVENT1/FIE_C_14@02CB8",
    "kind": "line",
    "jp": "……わかったよ{wait}",
-   "en": "",
+   "en": "...Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1815,7 +1815,7 @@
    "id": "EVENT1/FIE_C_14@02DDD",
    "kind": "line",
    "jp": "そうなのか{wait}",
-   "en": "",
+   "en": "It isn't?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1871,7 +1871,7 @@
    "id": "EVENT1/FIE_C_14@02EC2",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -2095,7 +2095,7 @@
    "id": "EVENT1/FIE_C_14@032F9",
    "kind": "line",
    "jp": "まあ、そうなるな{wait}",
-   "en": "",
+   "en": "Well, I guess that's what this\nis.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2326,7 +2326,7 @@
    "id": "EVENT1/FIE_C_14@0377D",
    "kind": "line",
    "jp": "……ええ{wait}",
-   "en": "",
+   "en": "...Yes.{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -2473,7 +2473,7 @@
    "id": "EVENT1/FIE_C_14@03A48",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "",
+   "en": "Is that so?{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -2494,7 +2494,7 @@
    "id": "EVENT1/FIE_C_14@03A92",
    "kind": "line",
    "jp": "……え？{wait}",
-   "en": "",
+   "en": "...Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2557,7 +2557,7 @@
    "id": "EVENT1/FIE_C_14@03BB7",
    "kind": "line",
    "jp": "ええ！{wait}",
-   "en": "",
+   "en": "Yes!{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -2837,7 +2837,7 @@
    "id": "EVENT1/FIE_C_14@04160",
    "kind": "line",
    "jp": "どうしたんだ？{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:010B"
   },
   {
@@ -2977,7 +2977,7 @@
    "id": "EVENT1/FIE_C_14@044DA",
    "kind": "line",
    "jp": "……ありがとう{wait}",
-   "en": "",
+   "en": "...Thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3117,7 +3117,7 @@
    "id": "EVENT1/FIE_C_14@04766",
    "kind": "line",
    "jp": "なるほどね{wait}",
-   "en": "",
+   "en": "I see.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3418,7 +3418,7 @@
    "id": "EVENT1/FIE_C_14@04D60",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "",
+   "en": "Ehehe.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -3642,7 +3642,7 @@
    "id": "EVENT1/FIE_C_14@051E2",
    "kind": "line",
    "jp": "そうなの？{wait}",
-   "en": "",
+   "en": "Really?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3656,7 +3656,7 @@
    "id": "EVENT1/FIE_C_14@05221",
    "kind": "line",
    "jp": "……ごめんなさい{wait}",
-   "en": "",
+   "en": "...I'm sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3880,7 +3880,7 @@
    "id": "EVENT1/FIE_C_14@05679",
    "kind": "line",
    "jp": "あれ、こなかったっけ？{wait}",
-   "en": "",
+   "en": "Huh, didn't we?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3999,7 +3999,7 @@
    "id": "EVENT1/FIE_C_14@0589B",
    "kind": "line",
    "jp": "九峪様、どうかなされましたか？{wait}",
-   "en": "",
+   "en": "Kutani-sama, is something the\nmatter?{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4041,28 +4041,28 @@
    "id": "EVENT1/FIE_C_14@05940",
    "kind": "line",
    "jp": "あっ、九峪様……{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama...{wait}",
    "spk": "0E:00E4"
   },
   {
    "id": "EVENT1/FIE_C_14@05954",
    "kind": "line",
    "jp": "一人でなにしてるんだい？{wait}",
-   "en": "",
+   "en": "What are you doing out here\nalone?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@0596F",
    "kind": "line",
    "jp": "いいえ、別に{wait}",
-   "en": "",
+   "en": "Oh, nothing.{wait}",
    "spk": "0E:00E4"
   },
   {
    "id": "EVENT1/FIE_C_14@05979",
    "kind": "choice",
    "jp": "みんなのところに行こうよ\n花でも見に行こうよ\n横に寝ころんでいいかい？",
-   "en": "",
+   "en": "Let's go join everyone.\nWanna go look at some flowers?\nMind if I lie down next to you?",
    "wide": "0-7,9-11,14-17,19-21,24,26-34"
   },
   {
@@ -4097,7 +4097,7 @@
    "id": "EVENT1/FIE_C_14@05A73",
    "kind": "line",
    "jp": "わかってます……{wait}",
-   "en": "",
+   "en": "I know...{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -4111,14 +4111,14 @@
    "id": "EVENT1/FIE_C_14@05AA6",
    "kind": "line",
    "jp": "いいから行こうぜ{wait}",
-   "en": "",
+   "en": "Never mind that, come on.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@05ABA",
    "kind": "line",
    "jp": "な、きれいだろ{wait}",
-   "en": "",
+   "en": "See? Pretty, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4139,7 +4139,7 @@
    "id": "EVENT1/FIE_C_14@05AF2",
    "kind": "line",
    "jp": "いまはどうしても\n楽しい気分になれないんです……{wait}",
-   "en": "",
+   "en": "Right now, I just can't make\nmyself feel happy...{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -4153,14 +4153,14 @@
    "id": "EVENT1/FIE_C_14@05B31",
    "kind": "line",
    "jp": "……わかったよ{wait}",
-   "en": "",
+   "en": "...Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@05B41",
    "kind": "line",
    "jp": "（なかなか立ち直ってくれないな）{wait}",
-   "en": "",
+   "en": "(She's really not bouncing\nback...){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4174,7 +4174,7 @@
    "id": "EVENT1/FIE_C_14@05B84",
    "kind": "line",
    "jp": "じゃあ、遠慮なく{wait}",
-   "en": "",
+   "en": "Then don't mind if I do.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4195,14 +4195,14 @@
    "id": "EVENT1/FIE_C_14@05BEA",
    "kind": "line",
    "jp": "そうなんです\nなんだか疲れちゃって……{wait}",
-   "en": "",
+   "en": "It's true. I'm just... tired,\nsomehow...{wait}",
    "spk": "0E:00E4"
   },
   {
    "id": "EVENT1/FIE_C_14@05C07",
    "kind": "line",
    "jp": "そんなときはためこまないで\nどんどん話してくれよ\nグチだって悪口だってかまわないよ{wait}",
-   "en": "",
+   "en": "At times like that, don't bottle\nit up. Talk to me as much as you\nwant.{wait}Complaining, badmouthing,\nwhatever.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4216,14 +4216,14 @@
    "id": "EVENT1/FIE_C_14@05C66",
    "kind": "line",
    "jp": "そうか　よかったよ……\n少し落ち込んでたみたいだったから{wait}",
-   "en": "",
+   "en": "Yeah? Glad to hear it... You\nseemed kinda down.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_14@05C92",
    "kind": "line",
    "jp": "ええ、ありがとうございます{wait}",
-   "en": "",
+   "en": "Yes. Thank you very much.{wait}",
    "spk": "0E:00E0"
   },
   {

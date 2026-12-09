@@ -133,3 +133,32 @@ be in the English, and nothing from the Avoid column may be.
 | 副王 | viceroy | | Iga's former post | |
 | 倭 | Wa | | old name of Japan | |
 | 隠れ里 | hidden village | | | |
+| ミー君 | Mii-kun | | Atago's pet snake | Mee-kun |
+| 奴狼 | Doro | | | |
+| 相馬 | Soma | | | |
+| 蛇渇 | Jakatsu | | Kukone general | Dakatsu |
+| 趙次郎 | Chojiro | | | |
+| 平八郎 | Heihachiro | | | |
+| 鋼雷 | Korai | | | |
+| 雲母 | Kirara | | | |
+| 石川島源三 | Genzo Ishikawajima | | Oribe's late "old man", head of her thief gang | |
+| 花火様 | Hanabi | | Seika's alias, Hanabi-sama (花火 alone is usually "fireworks") | |
+| 討魔の鈴 | Demon-Quelling Bell | | | |
+| 火魅子の鈴 | Himiko's bell | | "the bell" for 鈴 alone | |
+| 竜人族 | dragonfolk | | | Dragon-folk |
+| 仙族 | Immortal clan | | the people who raised Fujina | |
+| 仙界 | Immortal Realm | | | |
+| 宗像神社 | Munakata Shrine | | | |
+| 宗像三姉妹 | Munakata sisters | | | |
+| 禍つ八嶋 | Magatsu Yashima | | | Cursed Eight Isles |
+| 左道士監 | Overseer | | "Overseer of the Sado sorcerers" | |
+| 天界の扉 | Gate of Heaven | | | |
+| 機動要塞 | Mobile Fortress | | the Mobile Fortress 'Biwajima' | |
+| 九峪王国 | Kingdom of Kutani | | | |
+| 白拍子 | dancer | | | |
+| 人形使い | puppeteer | | | |
+| 勾玉 | magatama | | | |
+| 総司令官 | supreme commander | | | |
+| 親衛隊 | personal guard | | | |
+| 第十三代火魅子 | thirteenth Himiko | | | |
+| 耶牟原神殿 | Yanbaru temple | | | |

@@ -275,7 +275,7 @@
    "id": "EVENT2/N0@0072F",
    "kind": "line",
    "jp": "やあ{wait}",
-   "en": "",
+   "en": "Hey.{wait}",
    "spk": "13:010A"
   },
   {
@@ -562,7 +562,7 @@
    "id": "EVENT2/N0@00D6D",
    "kind": "line",
    "jp": "ほんとか？{wait}",
-   "en": "",
+   "en": "Seriously?{wait}",
    "spk": "13:0110"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT2/N0@0386D",
    "kind": "line",
    "jp": "まさか!?{wait}",
-   "en": "",
+   "en": "Surely not!?{wait}",
    "spk": "33:01A5"
   },
   {
@@ -3537,7 +3537,7 @@
    "id": "EVENT2/N0@0502F",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3649,7 +3649,7 @@
    "id": "EVENT2/N0@052F3",
    "kind": "line",
    "jp": "……わかったよ{wait}",
-   "en": "",
+   "en": "...Okay.{wait}",
    "spk": "13:010B"
   },
   {
@@ -6272,7 +6272,7 @@
    "id": "EVENT2/N0@0CA4E",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6377,7 +6377,7 @@
    "id": "EVENT2/N0@0CCA4",
    "kind": "line",
    "jp": "そんなぁ……{wait}",
-   "en": "",
+   "en": "Aw, come on...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6482,7 +6482,7 @@
    "id": "EVENT2/N0@0CEFB",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6496,7 +6496,7 @@
    "id": "EVENT2/N0@0CF5E",
    "kind": "line",
    "jp": "やったぁ！{wait}",
-   "en": "",
+   "en": "Yaaay!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6524,7 +6524,7 @@
    "id": "EVENT2/N0@0CFEC",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "0C:FFFF"
   },
   {

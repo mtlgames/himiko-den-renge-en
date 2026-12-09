@@ -9,7 +9,7 @@
    "id": "EVENT1/CHR_03@00209",
    "kind": "line",
    "jp": "あ、九峪様\n来て下さったんですね{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama.\nYou came!{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -856,63 +856,63 @@
    "id": "EVENT1/CHR_03@02C46",
    "kind": "line",
    "jp": "星華、今日は一緒に食事でも\nしないか？{wait}",
-   "en": "",
+   "en": "Seika, how about having a meal\nwith me today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@02C77",
    "kind": "line",
    "jp": "まあ、九峪様、それは\nどういうおつもりですか{wait}",
-   "en": "",
+   "en": "My, Kutani-sama, and what\nexactly do you intend by that?{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/CHR_03@02C99",
    "kind": "line",
    "jp": "リラックスした状態で\n話し合うことも必要だろ\nいい案はそういうときに出るもんさ{wait}",
-   "en": "",
+   "en": "Sometimes we need to talk things\nover when we're relaxed. That's\nwhen the good ideas come out.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@02CD5",
    "kind": "line",
    "jp": "つまり話し合いの場を\n持ちたいわけですね\nしかしなぜ会議ではだめなのですか{wait}",
-   "en": "",
+   "en": "In other words, you wish to hold\na discussion. But why will a\ncouncil meeting not do?{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/CHR_03@02D0A",
    "kind": "line",
    "jp": "そうだな　星華の軍団のことや\n個人的な相談に、わざわざ他の人を\n交えることもないだろ？{wait}",
-   "en": "",
+   "en": "Well, for stuff about your\ntroops, Seika, or personal\nmatters,{wait}there's no need to go dragging\nother people in, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@02D50",
    "kind": "line",
    "jp": "それもそうですね{wait}",
-   "en": "",
+   "en": "I suppose that is true.{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/CHR_03@02D61",
    "kind": "line",
    "jp": "それに食事をする手間も省けて\n時間のムダもなくなるしね\nなかなか便利だと思うよ{wait}",
-   "en": "",
+   "en": "Plus, we take care of eating at\nthe same time, so there's no\nwasted time.{wait}Pretty handy, I think.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@02D9F",
    "kind": "line",
    "jp": "なるほど　聡明な判断ですね\nかしこまりました\nでは、食事にいかせていただきます{wait}",
-   "en": "",
+   "en": "I see. A wise judgment. Very\nwell. Then I shall join you for\nthe meal.{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/CHR_03@02DD5",
    "kind": "line",
    "jp": "よし、なんとか食事には誘えたな{wait}",
-   "en": "",
+   "en": "All right, I somehow managed to\nask her to dinner.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -926,14 +926,14 @@
    "id": "EVENT1/CHR_03@02E04",
    "kind": "line",
    "jp": "いやいや、なんでもないよ{wait}",
-   "en": "",
+   "en": "No, no, it's nothing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@02E20",
    "kind": "line",
    "jp": "こういうのも確かに\n悪くありませんね{wait}",
-   "en": "",
+   "en": "I must admit, this sort of thing\nis not so bad.{wait}",
    "spk": "03:0038"
   },
   {
@@ -947,14 +947,14 @@
    "id": "EVENT1/CHR_03@02E4D",
    "kind": "line",
    "jp": "今日は有意義な時間を\n過ごせたと思います\nありがとうございました{wait}",
-   "en": "",
+   "en": "I believe today was time well\nspent. Thank you very much.{wait}",
    "spk": "03:0046"
   },
   {
    "id": "EVENT1/CHR_03@02E80",
    "kind": "line",
    "jp": "いやいや、オレも楽しかったよ{wait}",
-   "en": "",
+   "en": "No, no, I had fun too.{wait}",
    "spk": "13:FFFF"
   }
  ]

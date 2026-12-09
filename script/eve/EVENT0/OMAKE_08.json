@@ -223,21 +223,21 @@
    "id": "EVENT0/OMAKE_08@00494.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT0/OMAKE_08@00494.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT0/OMAKE_08@00494.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -279,14 +279,14 @@
    "id": "EVENT0/OMAKE_08@0062A",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_08@00650",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -300,7 +300,7 @@
    "id": "EVENT0/OMAKE_08@00689",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -321,7 +321,7 @@
    "id": "EVENT0/OMAKE_08@00719",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -447,7 +447,7 @@
    "id": "EVENT0/OMAKE_08@00DAA",
    "kind": "line",
    "jp": "打ち上げ花火？{wait}",
-   "en": "",
+   "en": "Skyrockets?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -468,7 +468,7 @@
    "id": "EVENT0/OMAKE_08@00E0A",
    "kind": "line",
    "jp": "ほら、あがるよ！{wait}",
-   "en": "",
+   "en": "Look, there it goes!{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -541,28 +541,28 @@
    "id": "EVENT0/OMAKE_13@01636",
    "kind": "line",
    "jp": "それにしてもいい食いっぷりだな{wait}",
-   "en": "",
+   "en": "Man, you really chow down, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_13@01660.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT0/OMAKE_13@01660.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT0/OMAKE_13@01660.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -604,35 +604,35 @@
    "id": "EVENT0/OMAKE_13@017F4",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_13@0181A",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_13@0182E",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "",
+   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_13@01851",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_13@01885",
    "kind": "line",
    "jp": "もう、やめときなよ\nでないと太るぜ{wait}",
-   "en": "",
+   "en": "Come on, give it a rest. Or\nyou'll get fat.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -646,7 +646,7 @@
    "id": "EVENT0/OMAKE_13@018C5",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT0/OMAKE_13@01EC6",
    "kind": "line",
    "jp": "打ち上げ花火？{wait}",
-   "en": "",
+   "en": "Skyrockets?{wait}",
    "spk": "07:FFFF"
   },
   {

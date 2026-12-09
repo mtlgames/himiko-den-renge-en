@@ -44,7 +44,7 @@
    "id": "EVENT2/CHR_09@00400",
    "kind": "line",
    "jp": "こういう日はあぶないって……{wait}",
-   "en": "",
+   "en": "That it's dangerous on days like\nthis...{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/CHR_09@011B0",
    "kind": "line",
    "jp": "九峪様ーっ!!{wait}",
-   "en": "",
+   "en": "Kutani-samaaa!!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -884,28 +884,28 @@
    "id": "EVENT2/CHR_09@02AB2",
    "kind": "line",
    "jp": "それにしてもいい食いっぷりだな{wait}",
-   "en": "",
+   "en": "Man, you really chow down, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@02ADC.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT2/CHR_09@02ADC.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT2/CHR_09@02ADC.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -947,14 +947,14 @@
    "id": "EVENT2/CHR_09@02C95",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@02CBB",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -968,14 +968,14 @@
    "id": "EVENT2/CHR_09@02CF1",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@02D25",
    "kind": "line",
    "jp": "もう、やめときなよ\nでないと太るぜ{wait}",
-   "en": "",
+   "en": "Come on, give it a rest. Or\nyou'll get fat.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -989,7 +989,7 @@
    "id": "EVENT2/CHR_09@02D67",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1003,7 +1003,7 @@
    "id": "EVENT2/CHR_09@02DC0",
    "kind": "line",
    "jp": "いや\n気が済むまで食べてていいけど……\n歩けないなんてことになるなよ{wait}",
-   "en": "",
+   "en": "No... You can eat till you're\nsatisfied, but... don't stuff\nyourself so much you can't walk.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT2/CHR_09@02E4C",
    "kind": "line",
    "jp": "わかった、わかった\n今日はオレのおごりで\n心ゆくまで食べてくれ！{wait}",
-   "en": "",
+   "en": "Okay, okay. Today's on me, so\neat to your heart's content!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT2/CHR_09@02EB7",
    "kind": "line",
    "jp": "ああ、まあね\nなんか、悪いなぁ～って{wait}",
-   "en": "",
+   "en": "Yeah, well...\nI kinda feel bad, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1066,35 +1066,35 @@
    "id": "EVENT2/CHR_09@02FA9",
    "kind": "line",
    "jp": "やあ、上乃{wait}",
-   "en": "",
+   "en": "Hey, Ueno.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@02FBD",
    "kind": "line",
    "jp": "あっ、九峪様\n今、伊万里は出かけてるよ{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama. Imari's out\nright now.{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/CHR_09@02FE1",
    "kind": "line",
    "jp": "今日は伊万里じゃなくて\n上乃を誘いに来たんだ{wait}",
-   "en": "",
+   "en": "Today I came to ask you out,\nUeno, not Imari.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03060",
    "kind": "line",
    "jp": "え……うそ～？\nふ～ん……{wait}",
-   "en": "",
+   "en": "Huh... no waaay? Hmmm...{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03078",
    "kind": "line",
    "jp": "なんだよ、ジロジロと{wait}",
-   "en": "",
+   "en": "What? Quit staring.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1108,91 +1108,91 @@
    "id": "EVENT2/CHR_09@0309E",
    "kind": "line",
    "jp": "オレの回りをウロウロするなよ！{wait}",
-   "en": "",
+   "en": "Stop circling around me!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@030BB",
    "kind": "line",
    "jp": "まあ、合格かな{wait}",
-   "en": "",
+   "en": "Well, I guess you pass.{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@030CD",
    "kind": "line",
    "jp": "な、なんだよ、まあ合格って？{wait}",
-   "en": "",
+   "en": "Wh-what do you mean, \"I guess\nyou pass\"?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@030EA",
    "kind": "line",
    "jp": "顔もス・タ・イ・ルも\nあたしって美形じゃなきゃ\nつきあわないの{wait}",
-   "en": "",
+   "en": "Face and fi-gure, both--I only\ngo out with guys who are\ngood-looking.{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03116",
    "kind": "line",
    "jp": "じゃあね！{wait}",
-   "en": "",
+   "en": "See ya!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@0313C",
    "kind": "line",
    "jp": "あ、待てよ！\n……てことは\n……次も誘っていいんだよね!?{wait}",
-   "en": "",
+   "en": "Hey, wait! ...So that means... I\ncan ask you out again, right!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@031A8",
    "kind": "line",
    "jp": "突然、熊が襲いかかってきたぞ！\nここは男気をみせるチャンス！{wait}",
-   "en": "",
+   "en": "Suddenly, a bear attacks! Here's\nyour chance to show what a man\nyou are!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@031D3",
    "kind": "line",
    "jp": "手が上がっている方向に十字キーを\n入れれば攻撃をかわせる{wait}",
-   "en": "",
+   "en": "Press the D-pad toward the\nraised paw to dodge its attack.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@031FE",
    "kind": "line",
    "jp": "両手をあげている時が\n攻撃のチャンス！\n{12}ボタンで攻撃だ！{wait}",
-   "en": "",
+   "en": "When both paws are raised,\nthat's your chance to strike!\nPress {12} to attack!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@032F3",
    "kind": "line",
    "jp": "３",
-   "en": "",
+   "en": "3",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03304",
    "kind": "line",
    "jp": "２",
-   "en": "",
+   "en": "2",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03315",
    "kind": "line",
    "jp": "１",
-   "en": "",
+   "en": "1",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_09@03326",
    "kind": "line",
    "jp": "Ｆｉｇｈｔ！",
-   "en": "",
+   "en": "Fight!",
    "spk": "13:FFFF"
   },
   {

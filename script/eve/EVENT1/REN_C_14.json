@@ -247,7 +247,7 @@
    "id": "EVENT1/REN_C_14@00834",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -366,7 +366,7 @@
    "id": "EVENT1/REN_C_14@00A3E",
    "kind": "line",
    "jp": "そうだね{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT1/REN_C_14@00BC9",
    "kind": "line",
    "jp": "どれどれ……{wait}",
-   "en": "",
+   "en": "Let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT1/REN_C_14@012B9",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {

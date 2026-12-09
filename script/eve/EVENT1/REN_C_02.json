@@ -275,7 +275,7 @@
    "id": "EVENT1/REN_C_02@008FF",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "",
+   "en": "All right...{wait}",
    "spk": "08:0080"
   },
   {
@@ -800,7 +800,7 @@
    "id": "EVENT1/REN_C_02@01289",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT1/REN_C_02@01361",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT1/REN_C_02@01411",
    "kind": "line",
    "jp": "どうしたの？{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {

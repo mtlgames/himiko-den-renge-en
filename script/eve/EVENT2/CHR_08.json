@@ -247,7 +247,7 @@
    "id": "EVENT2/CHR_08@00F0F",
    "kind": "line",
    "jp": "打ち上げ花火？{wait}",
-   "en": "",
+   "en": "Skyrockets?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/CHR_08@00F6F",
    "kind": "line",
    "jp": "ほら、あがるよ！{wait}",
-   "en": "",
+   "en": "Look, there it goes!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -436,21 +436,21 @@
    "id": "EVENT2/CHR_08@02241.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT2/CHR_08@02241.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT2/CHR_08@02241.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -492,14 +492,14 @@
    "id": "EVENT2/CHR_08@023D7",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@023FD",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT2/CHR_08@02436",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT2/CHR_08@024C6",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -611,56 +611,56 @@
    "id": "EVENT2/CHR_08@027A3",
    "kind": "line",
    "jp": "あーら\nなにが無謀なんですの？{wait}",
-   "en": "",
+   "en": "Well, well! And what is so\nreckless, pray tell?{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@027BD",
    "kind": "line",
    "jp": "げっ、て、天目!?{wait}",
-   "en": "",
+   "en": "Gah! T-Tenmoku!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@027D5",
    "kind": "line",
    "jp": "おほほほほ{wait}",
-   "en": "",
+   "en": "Ohohohoho!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@027E3",
    "kind": "line",
    "jp": "まあ、確かに\nあたくしをデートに誘うなんて\n身の程を知らないやからでしょうね{wait}",
-   "en": "",
+   "en": "Well, it is true. Only someone\nwho does not know his place\nwould ask me out on a date.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@02818",
    "kind": "line",
    "jp": "……でも、たで食う虫も好きずき\nと言うじゃないか\n恐いモノ見たさとか……{wait}",
-   "en": "",
+   "en": "...But hey, there's no\naccounting for taste, right? Or\nmaybe it's morbid curiosity...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@0284F",
    "kind": "line",
    "jp": "おほほほほほ{wait}",
-   "en": "",
+   "en": "Ohohohohoho!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@0285E",
    "kind": "line",
    "jp": "そうかしら\nまあ、それほどでもないわよ\nでも諦めずに、またいらっしゃいね{wait}",
-   "en": "",
+   "en": "Do you think so? Oh, it is\nnothing, really. But do not give\nup--come again, won't you?{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/CHR_08@0288C",
    "kind": "line",
    "jp": "ほめた覚えはないんだけどな\nまあ、いいか{wait}",
-   "en": "",
+   "en": "I don't remember complimenting\nher... Oh well, whatever.{wait}",
    "spk": "13:FFFF"
   }
  ]

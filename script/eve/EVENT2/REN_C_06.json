@@ -289,7 +289,7 @@
    "id": "EVENT2/REN_C_06@008D2",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -401,7 +401,7 @@
    "id": "EVENT2/REN_C_06@00AAA",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT2/REN_C_06@01277",
    "kind": "line",
    "jp": "なんだ{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/REN_C_06@0133A",
    "kind": "line",
    "jp": "どうしたの？{wait}",
-   "en": "",
+   "en": "What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {

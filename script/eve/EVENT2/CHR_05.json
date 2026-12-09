@@ -9,7 +9,7 @@
    "id": "EVENT2/CHR_05@0047B",
    "kind": "line",
    "jp": "あ、九峪様\n来てくれたね{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama!\nYou come!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -23,35 +23,35 @@
    "id": "EVENT2/CHR_05@004E8",
    "kind": "line",
    "jp": "おかげで大漁ね{wait}",
-   "en": "",
+   "en": "Thanks to you, big catch!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0050C",
    "kind": "line",
    "jp": "しかし、他には誰も\nいないみたいだな{wait}",
-   "en": "",
+   "en": "Still, looks like nobody else is\nhere.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0052D",
    "kind": "line",
    "jp": "おかしね\n皆、アサリいらないのこと？{wait}",
-   "en": "",
+   "en": "Is strange.\nNobody want clams?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00549",
    "kind": "line",
    "jp": "まさか、そんなことないだろ\nま、気にしない、気にしない{wait}",
-   "en": "",
+   "en": "Nah, that can't be it. Eh, don't\nsweat it, don't sweat it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00589",
    "kind": "line",
    "jp": "そいえば、九峪様{wait}",
-   "en": "",
+   "en": "Oh yes, Kutani-sama.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -65,112 +65,112 @@
    "id": "EVENT2/CHR_05@005B5",
    "kind": "line",
    "jp": "香蘭、近くの人、言われた\n砂浜、行かない方がいい\nどして？{wait}",
-   "en": "",
+   "en": "People nearby tell Kouran,\nbetter not go to beach.\nWhy?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@005E4",
    "kind": "line",
    "jp": "地元の人がかぁ？\nきっと、あんまり\n捕られたくないからじゃないか{wait}",
-   "en": "",
+   "en": "The locals said that? Probably\n'cause they don't want their\nclams getting taken, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00617",
    "kind": "line",
    "jp": "こういう日\nあぶない、言てた\nなぜ？{wait}",
-   "en": "",
+   "en": "They say on day like this,\nis dangerous.\nWhy?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0063C",
    "kind": "line",
    "jp": "あぶないかぁ……\n地元の人がねぇ{wait}",
-   "en": "",
+   "en": "Dangerous, huh...\nThe locals said that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00698",
    "kind": "line",
    "jp": "なぁ……香蘭\nなんか沖のほうが\n妙にもりあがってないか？{wait}",
-   "en": "",
+   "en": "Hey... Kouran, isn't the sea\nkind of weirdly swelling up out\nthere?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@006D2",
    "kind": "line",
    "jp": "あいや～\nすごい大き波ね{wait}",
-   "en": "",
+   "en": "Aiyaa~\nVery big wave!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@006F9",
    "kind": "line",
    "jp": "って！　馬鹿!!\nありゃ、津波だーっ!!\n逃げるぞ!!{wait}",
-   "en": "",
+   "en": "Wait! You idiot!!\nThat's a tsunamiii!!\nRun!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0073C",
    "kind": "line",
    "jp": "心配ないね\n香蘭にまかせるね{wait}",
-   "en": "",
+   "en": "No worry.\nLeave to Kouran.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00761",
    "kind": "line",
    "jp": "はぁ～{wait}",
-   "en": "",
+   "en": "Haaa...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00775",
    "kind": "line",
    "jp": "なにやってるんだ、香蘭！\n早く逃げないと……{wait}",
-   "en": "",
+   "en": "What are you doing, Kouran?!\nWe gotta run, now...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0079C",
    "kind": "line",
    "jp": "はぁ～{wait}",
-   "en": "",
+   "en": "Haaa...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@007D0",
    "kind": "line",
    "jp": "あわわ……\nもうダメだぁ～！{wait}",
-   "en": "",
+   "en": "Aaah...\nWe're done fooor!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00905",
    "kind": "line",
    "jp": "はぁ……はぁ……\nやた……ね……{wait}",
-   "en": "",
+   "en": "Haa... haa...\nKouran... did it...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00920",
    "kind": "line",
    "jp": "す、すごいぞ、香蘭\n東洋の神秘だぜ……{wait}",
-   "en": "",
+   "en": "Th-That's amazing, Kouran.\nThe mysteries of the Orient...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00948",
    "kind": "line",
    "jp": "でも、すごく疲れるね\nこの技……{wait}",
-   "en": "",
+   "en": "But this technique...\nmake very tired...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00994",
    "kind": "line",
    "jp": "まったく、無茶するなぁ{wait}",
-   "en": "",
+   "en": "Geez, you're so reckless.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -184,259 +184,259 @@
    "id": "EVENT2/CHR_05@00AB9",
    "kind": "line",
    "jp": "そうねぇ{wait}",
-   "en": "",
+   "en": "Is so~{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00AD0",
    "kind": "line",
    "jp": "話はかわるけど\n香蘭、星座って知ってる？{wait}",
-   "en": "",
+   "en": "Changing the subject, Kouran, do\nyou know about constellations?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00AF7",
    "kind": "line",
    "jp": "もちろん、知てるね{wait}",
-   "en": "",
+   "en": "Of course Kouran know!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00B28",
    "kind": "line",
    "jp": "あれが、熊座",
-   "en": "",
+   "en": "That one, Bear Star.",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00B35",
    "kind": "line",
    "jp": "こちが虎座",
-   "en": "",
+   "en": "This one, Tiger Star.",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00B4D",
    "kind": "line",
    "jp": "それから鮫座{wait}",
-   "en": "",
+   "en": "And then Shark Star.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00B69",
    "kind": "line",
    "jp": "ニシキヘビ座もあるね{wait}",
-   "en": "",
+   "en": "There is Python Star too.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00B86",
    "kind": "line",
    "jp": "それって、危険な野生動物\nばかりなような、気がするぞ\nしかも、ニシキヘビ座ってなんだ？{wait}",
-   "en": "",
+   "en": "Feels like those are all\ndangerous wild animals...{wait}And what's a \"Python Star\"\nsupposed to be?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00BD0",
    "kind": "line",
    "jp": "みな、香蘭の修行の相手ある{wait}",
-   "en": "",
+   "en": "All is Kouran training partner.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00BF5",
    "kind": "line",
    "jp": "修行の相手って……\n鮫とかニシキヘビがか……{wait}",
-   "en": "",
+   "en": "Training partners...\nSharks and pythons...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00C26",
    "kind": "line",
    "jp": "そうね\nみな手ごわかった{wait}",
-   "en": "",
+   "en": "Yes.\nAll very tough.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00C48",
    "kind": "line",
    "jp": "紅玉さんって\n自分の娘に\nすごい修行させてるんだなぁ{wait}",
-   "en": "",
+   "en": "Man, Kogyoku-san puts her own\ndaughter through some crazy\ntraining...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00C7F",
    "kind": "line",
    "jp": "あのさ、香蘭……\nまさか、みんな\n星になったなんて言うんじゃ……{wait}",
-   "en": "",
+   "en": "Um, Kouran... You're not gonna\ntell me they all became stars,\nare you...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00CBD",
    "kind": "line",
    "jp": "星なてない\nみんな、生きてるよ\n香蘭のトモダチね{wait}",
-   "en": "",
+   "en": "No become star.\nAll still alive.\nIs Kouran friends.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00CE2",
    "kind": "line",
    "jp": "香蘭、みんな、とても好き\nだから、星座にしたね\nそうすれば、いつでも会える{wait}",
-   "en": "",
+   "en": "Kouran like all very much. So\nmake into constellation. Then\ncan see anytime.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00D1F",
    "kind": "line",
    "jp": "香蘭らしいな{wait}",
-   "en": "",
+   "en": "That's so you, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00D3D",
    "kind": "line",
    "jp": "そう、九峪様\nいつかみんなと修行する！\n楽しいよ{wait}",
-   "en": "",
+   "en": "Yes, Kutani-sama!\nSomeday, train with them!\nIs fun!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00D6D",
    "kind": "line",
    "jp": "え、遠慮しとくって{wait}",
-   "en": "",
+   "en": "I-I'll pass, thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00D85",
    "kind": "line",
    "jp": "遠慮いらない\n九峪様もみんなと\nクンフーつむよろし{wait}",
-   "en": "",
+   "en": "No need be shy.\nKutani-sama build kung fu\nwith them too, good.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00DD1",
    "kind": "line",
    "jp": "こうやって見てると\n香蘭も、ただの\nかわいい女の子なんだけどなぁ{wait}",
-   "en": "",
+   "en": "Looking at her like this,\nKouran's just a cute girl,\nthough...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00E02",
    "kind": "line",
    "jp": "どかしたか、九峪様？\n香蘭、顔になにかあるか{wait}",
-   "en": "",
+   "en": "What wrong, Kutani-sama?\nSomething on Kouran face?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00E27",
    "kind": "line",
    "jp": "い、いや\nなんでもない{wait}",
-   "en": "",
+   "en": "N-No,\nit's nothing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00E3F",
    "kind": "line",
    "jp": "九峪さま\nおかしいね{wait}",
-   "en": "",
+   "en": "Kutani-sama\nis funny.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00E54",
    "kind": "line",
    "jp": "きれいだなって、さ{wait}",
-   "en": "",
+   "en": "I was just thinking how\npretty...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@00E6A",
    "kind": "line",
    "jp": "そうあるねぇ\n星、きれいね{wait}",
-   "en": "",
+   "en": "Is so~\nStars very pretty.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01088",
    "kind": "line",
    "jp": "あはは、九峪様ーっ\n冷たいね！{wait}",
-   "en": "",
+   "en": "Ahaha, Kutani-samaaa!\nIs cold!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@010FE",
    "kind": "line",
    "jp": "アイヤー\nやてしまたね\n技でてしまた{wait}",
-   "en": "",
+   "en": "Aiyaa...\nKouran do it now...\nTechnique come out by itself.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01144",
    "kind": "line",
    "jp": "ははは、こいつぅ{wait}",
-   "en": "",
+   "en": "Hahaha, why, you little...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0115F",
    "kind": "line",
    "jp": "九峪様、すごいね\n香蘭の技、効いてないのこと{wait}",
-   "en": "",
+   "en": "Kutani-sama amazing!\nKouran technique no work on you!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01191",
    "kind": "line",
    "jp": "向こうにいってみようぜ{wait}",
-   "en": "",
+   "en": "Let's go check out over there.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@011AB",
    "kind": "line",
    "jp": "わ、わかたね\n行くのこと{wait}",
-   "en": "",
+   "en": "O-Okay.\nWe go.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@011DD",
    "kind": "line",
    "jp": "あっ！\n九峪様\nそこクラゲいぱいいるね！{wait}",
-   "en": "",
+   "en": "Ah!\nKutani-sama,\nlots of jellyfish there!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01207",
    "kind": "line",
    "jp": "ク、クラゲ？{wait}",
-   "en": "",
+   "en": "J-Jellyfish?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01221",
    "kind": "line",
    "jp": "うそある\nひかかったね！{wait}",
-   "en": "",
+   "en": "Is lie!\nYou fall for it!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0123F",
    "kind": "line",
    "jp": "そうか……よかった{wait}",
-   "en": "",
+   "en": "Oh... phew.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01272",
    "kind": "line",
    "jp": "……って\nホントにいるじゃねえか！{wait}",
-   "en": "",
+   "en": "...Wait.\nThere really ARE some!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@012B2",
    "kind": "line",
    "jp": "アイヤー\nしびれクラゲね！{wait}",
-   "en": "",
+   "en": "Aiyaa!\nIs stinging jellyfish!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -450,483 +450,483 @@
    "id": "EVENT2/CHR_05@0142C",
    "kind": "line",
    "jp": "やあ、香蘭\nみごとな名月だね\n心が洗われるよ{wait}",
-   "en": "",
+   "en": "Hey, Kouran.\nWhat a gorgeous moon.\nIt really cleanses the heart.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01455",
    "kind": "line",
    "jp": "洗うは川で洗濯ね{wait}",
-   "en": "",
+   "en": "Cleanse is laundry, in river.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@014A7",
    "kind": "line",
    "jp": "ちょっと違うぞ、香蘭\n月を見て\nいい気分になるってことさ……{wait}",
-   "en": "",
+   "en": "Not quite, Kouran. I mean\nlooking at the moon puts you in\na good mood...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@014D9",
    "kind": "line",
    "jp": "そうかぁ\n九峪様って知人ね{wait}",
-   "en": "",
+   "en": "I see~\nKutani-sama is a pet.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@014FE",
    "kind": "line",
    "jp": "それは詩人だ{wait}",
-   "en": "",
+   "en": "That's \"poet.\"{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01523",
    "kind": "line",
    "jp": "香蘭、修行してるとき\nやぱり、月、出てた{wait}",
-   "en": "",
+   "en": "When Kouran training,\nmoon come out then too.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01546",
    "kind": "line",
    "jp": "香蘭の生まれた国でか……{wait}",
-   "en": "",
+   "en": "Back in the country Kouran was\nborn in, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01563",
    "kind": "line",
    "jp": "香蘭、クンフーの技\nうまくできなかたね{wait}",
-   "en": "",
+   "en": "Kouran could not do\nkung fu technique good.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01582",
    "kind": "line",
    "jp": "うまくできるまで\n母上、ずっと修行させた{wait}",
-   "en": "",
+   "en": "Until Kouran do it good,\nMother make Kouran train and\ntrain.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@015AC",
    "kind": "line",
    "jp": "紅玉さんが……{wait}",
-   "en": "",
+   "en": "Kogyoku-san did...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@015C2",
    "kind": "line",
    "jp": "夜、香蘭、修行疲れて\n母上、恨んで泣いてた{wait}",
-   "en": "",
+   "en": "At night, Kouran tired from\ntraining,\nhate Mother and cry.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@015EA",
    "kind": "line",
    "jp": "香蘭、空見たら\nおおきなお月様出てた{wait}",
-   "en": "",
+   "en": "Kouran look at sky,\nbig moon is there.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0160B",
    "kind": "line",
    "jp": "ずと見てた\n香蘭、ただ見てた……{wait}",
-   "en": "",
+   "en": "Kouran look and look.\nKouran just look...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01626",
    "kind": "line",
    "jp": "そしたら、香蘭\n父上、見てる思った\nお月様、父上……見えた{wait}",
-   "en": "",
+   "en": "Then Kouran think\nFather watching.\nMoon look like... Father.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01655",
    "kind": "line",
    "jp": "父上、見てる\nだから、香蘭、がんばた\n技できた{wait}",
-   "en": "",
+   "en": "Father watching.\nSo Kouran try hard.\nTechnique work.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01699",
    "kind": "line",
    "jp": "母上、ほめてくれた\n技できたて、ほめてくれた{wait}",
-   "en": "",
+   "en": "Mother praise Kouran.\nSay technique work, and praise\nKouran.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@016BB",
    "kind": "line",
    "jp": "でも、父上の話したら\n母上泣いてた\n香蘭も泣いたよ……{wait}",
-   "en": "",
+   "en": "But Kouran talk of Father,\nMother cry.\nKouran cry too...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@016EC",
    "kind": "line",
    "jp": "ここの月も同じある\n香蘭、がんばれ言てる\n香蘭、月見て、がんばる{wait}",
-   "en": "",
+   "en": "Moon here same moon.\nIt say, \"Kouran, try hard.\"\nKouran look at moon, try hard.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0171E",
    "kind": "line",
    "jp": "そうだよな\n香蘭を見てくれてるんだよな{wait}",
-   "en": "",
+   "en": "Yeah, that's right.\nHe's watching over you, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01749",
    "kind": "line",
    "jp": "そう、ある{wait}",
-   "en": "",
+   "en": "Yes, is so.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0177A",
    "kind": "line",
    "jp": "九峪様は、月、なに見るか{wait}",
-   "en": "",
+   "en": "Kutani-sama, what you see in\nmoon?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@017A8",
    "kind": "line",
    "jp": "香蘭、かな……{wait}",
-   "en": "",
+   "en": "You, maybe, Kouran...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@017DD",
    "kind": "line",
    "jp": "むぅ～\n香蘭、あなにまるくない{wait}",
-   "en": "",
+   "en": "Muuu~\nKouran not THAT round!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01802",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01811",
    "kind": "line",
    "jp": "もと、やせてるね{wait}",
-   "en": "",
+   "en": "Kouran more skinny!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0182E",
    "kind": "line",
    "jp": "あはは、たしかに\n香蘭はあんなにまるくないよな{wait}",
-   "en": "",
+   "en": "Ahaha, that's true.\nKouran's not THAT round.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01854",
    "kind": "line",
    "jp": "そうね\n失礼のこと……{wait}",
-   "en": "",
+   "en": "That's right.\nVery rude...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@018CD",
    "kind": "line",
    "jp": "あ～ら、九峪様\n私たちにだまって月見とは\nずいぶんつれないわね{wait}",
-   "en": "",
+   "en": "Oh my, Kutani-sama. Moon-viewing\nwithout telling us? How very\ncold of you.{wait}",
    "spk": "3B:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01906",
    "kind": "line",
    "jp": "そうそう\n今夜は魔兎族にとって神聖な夜！{wait}",
-   "en": "",
+   "en": "That's right! Tonight is a\nsacred night for the Demon\nRabbit clan!{wait}",
    "spk": "1B:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0192F",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "",
+   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
    "spk": "1A:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0195E",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "",
+   "en": "O-Oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0199C",
    "kind": "line",
    "jp": "では、踊らせていただきます\nはい！{wait}",
-   "en": "",
+   "en": "Then allow us to dance for you.\nAnd... go!{wait}",
    "spk": "3B:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@019CE",
    "kind": "line",
    "jp": "って、こりゃ\nラインダンスじゃねーか！{wait}",
-   "en": "",
+   "en": "Wait, this is...\na chorus line!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@019EF",
    "kind": "line",
    "jp": "ま、サービス、サービス！{wait}",
-   "en": "",
+   "en": "Hey, it's on the house, on the\nhouse!{wait}",
    "spk": "3B:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01F3F",
    "kind": "line",
    "jp": "う～、寒いぃ\nそういえば、香蘭はどこかなぁ{wait}",
-   "en": "",
+   "en": "Brrr, it's freezing...\nNow where's Kouran?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@01F82",
    "kind": "line",
    "jp": "九峪様ぁ\nこっちね！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa!\nOver here!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@022AA",
    "kind": "line",
    "jp": "お、香蘭\n遊びに来たぜ{wait}",
-   "en": "",
+   "en": "Hey, Kouran.\nI came to play.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@022BE",
    "kind": "line",
    "jp": "って、なんだ!?\n氷柱割り……\nそれって、本当に雪遊びなのか？{wait}",
-   "en": "",
+   "en": "Wait, what the?! Icicle\nbreaking... Does that really\ncount as playing in the snow?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@022FB",
    "kind": "line",
    "jp": "そうね\n香蘭の国ではみんなやってるね{wait}",
-   "en": "",
+   "en": "Yes.\nIn Kouran country, everybody do.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02322",
    "kind": "line",
    "jp": "おいおい……\nやってないって、絶対{wait}",
-   "en": "",
+   "en": "Come on...\nThere's no way they do.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02348",
    "kind": "line",
    "jp": "ぜひ\n九峪様もいっしょに遊ぶね{wait}",
-   "en": "",
+   "en": "Please,\nKutani-sama play together too!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0236F",
    "kind": "line",
    "jp": "できないって！{wait}",
-   "en": "",
+   "en": "I can't do that!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02383",
    "kind": "line",
    "jp": "香蘭の記録、十本ね\n九峪様、挑戦するね{wait}",
-   "en": "",
+   "en": "Kouran record is ten.\nKutani-sama, you try.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@023AA",
    "kind": "line",
    "jp": "お～い\n聞いてるか、人の話？{wait}",
-   "en": "",
+   "en": "Hellooo?\nAre you even listening to me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@023C9",
    "kind": "line",
    "jp": "見てるね{wait}",
-   "en": "",
+   "en": "You watch.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@023EC",
    "kind": "line",
    "jp": "はぁ～{wait}",
-   "en": "",
+   "en": "Haaa...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0244A",
    "kind": "line",
    "jp": "あちょぉ～{wait}",
-   "en": "",
+   "en": "Hwaaataaa~!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@024EB",
    "kind": "line",
    "jp": "簡単ね\nさぁ、やってみるね{wait}",
-   "en": "",
+   "en": "Is easy.\nNow, you try.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0250A",
    "kind": "line",
    "jp": "で、できるか！{wait}",
-   "en": "",
+   "en": "L-Like I could!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02762",
    "kind": "line",
    "jp": "しかし、香蘭と乾布摩擦だなんて\nちょっとうれし恥ずかしって\n感じだよな{wait}",
-   "en": "",
+   "en": "Still, dry-towel rubbing with\nKouran... that's kind of\nexciting and embarrassing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@027EB",
    "kind": "line",
    "jp": "よぉ香蘭{wait}",
-   "en": "",
+   "en": "Hey, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0280B",
    "kind": "line",
    "jp": "よかった、九峪様！\n今、始またばかりある{wait}",
-   "en": "",
+   "en": "Good, Kutani-sama!\nWe only just start!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0282D",
    "kind": "line",
    "jp": "って、香蘭は準備しないのか？{wait}",
-   "en": "",
+   "en": "Wait, you're not getting ready,\nKouran?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02855",
    "kind": "line",
    "jp": "香蘭、まったく準備いらない\nもう、みんな準備よろしある{wait}",
-   "en": "",
+   "en": "Kouran need no getting ready.\nEverybody already all ready,\nyes.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@028A9",
    "kind": "line",
    "jp": "みんなって……{wait}",
-   "en": "",
+   "en": "Everybody...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@028C3",
    "kind": "line",
    "jp": "寒風摩擦、開始ね{wait}",
-   "en": "",
+   "en": "Cold-wind rubbing, begin!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@028F9",
    "kind": "line",
    "jp": "な、なんだ\nなんなんだ、いったい{wait}",
-   "en": "",
+   "en": "Wh-What the...\nWhat the heck is this?!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02947",
    "kind": "line",
    "jp": "九峪様も早く始めるね\n寒風摩擦、肌と肌のつきあい\n友情、深まるあるよ{wait}",
-   "en": "",
+   "en": "Kutani-sama start quick too!\nCold-wind rubbing, skin with\nskin, make friendship deep!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02980",
    "kind": "line",
    "jp": "ちょ、ちょっと待てよ\n友情なんていらないぞ\nオレは……{wait}",
-   "en": "",
+   "en": "H-Hold it! I don't need any\nfriendship! Not me...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@029E0",
    "kind": "line",
    "jp": "遠慮よくない\n仲よきこと、よきこと{wait}",
-   "en": "",
+   "en": "Shy no good.\nGet along, good thing, good\nthing.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02A2E",
    "kind": "line",
    "jp": "はいぃ～{wait}",
-   "en": "",
+   "en": "Hyaaa~{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02A42",
    "kind": "line",
    "jp": "助けてくれ～\nこのままじゃ、ハダカのつきあいに\nなっちまうぞぉ{wait}",
-   "en": "",
+   "en": "Somebody help meee! At this rate\nit's gonna turn into naked\nbonding!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02C00",
    "kind": "line",
    "jp": "覚えてるのこと～\n来週はかならず\nやっつけるのこと～{wait}",
-   "en": "",
+   "en": "You remember this~!\nNext week, for sure\nI beat you~!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02C5C",
    "kind": "line",
    "jp": "どこで、覚えてくるんだ\nそんなもん……{wait}",
-   "en": "",
+   "en": "Where does she pick up stuff\nlike that...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02CEB",
    "kind": "line",
    "jp": "負けちまったな……{wait}",
-   "en": "",
+   "en": "We lost, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02D02",
    "kind": "line",
    "jp": "気にするなって\n次は勝てるさ{wait}",
-   "en": "",
+   "en": "Don't let it get to you. You'll\nwin next time.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02D29",
    "kind": "line",
    "jp": "香蘭……母上以外……\n負けたことなかた……\n……自信あったある{wait}",
-   "en": "",
+   "en": "Kouran... except Mother...\nnever lose before...\n...Kouran was confident.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02D5A",
    "kind": "line",
    "jp": "勝負は時の運って言うだろ？{wait}",
-   "en": "",
+   "en": "Winning's half luck, y'know?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02D79",
    "kind": "line",
    "jp": "でも……\n香蘭……一番……強かたはず{wait}",
-   "en": "",
+   "en": "But...\nKouran... should be...\nstrongest.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -940,651 +940,651 @@
    "id": "EVENT2/CHR_05@02DB5",
    "kind": "line",
    "jp": "香蘭……いぱい……修行つんだ\nなのに……{wait}",
-   "en": "",
+   "en": "Kouran... train so, so much...\nAnd still...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02DD6",
    "kind": "line",
    "jp": "相手が、あの怪力の夷緒じゃなぁ{wait}",
-   "en": "",
+   "en": "Well, you were up against Io and\nher monster strength...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02DFA",
    "kind": "line",
    "jp": "香蘭……技出す前に負けた\nクンフーより……馬力か？\n力が……正義あるか？{wait}",
-   "en": "",
+   "en": "Kouran lose before use\ntechnique... Horsepower beat\nkung fu? Strength... is justice?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02E32",
    "kind": "line",
    "jp": "そんなことないって\n柔よく剛を制すってな{wait}",
-   "en": "",
+   "en": "No way. \"Yielding overcomes\nstrength,\" as they say.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02E4C",
    "kind": "line",
    "jp": "どんな小さな人間も\n技を磨けば、でっかいヤツも\n倒せるんだって{wait}",
-   "en": "",
+   "en": "Even the smallest person can\ntake down a big guy if they\npolish their technique.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02E74",
    "kind": "line",
    "jp": "日本の柔道の格言だ{wait}",
-   "en": "",
+   "en": "It's a Japanese judo saying.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02E99",
    "kind": "line",
    "jp": "でも……香蘭、拳法家ね\n柔道ない{wait}",
-   "en": "",
+   "en": "But... Kouran is kung fu\nfighter.\nNot judo.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02EBF",
    "kind": "line",
    "jp": "だから、たとえでさ……{wait}",
-   "en": "",
+   "en": "I mean, it's just a figure of\nspeech...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02EF3",
    "kind": "line",
    "jp": "わかた　九峪様\n香蘭、お稽古足りなかったね\nもっと、もっとクンフーつむね{wait}",
-   "en": "",
+   "en": "Kouran understand, Kutani-sama.\nKouran not practice enough.\nKouran build more, more kung fu!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02F2E",
    "kind": "line",
    "jp": "そうだ、香蘭{wait}",
-   "en": "",
+   "en": "That's the spirit, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02F63",
    "kind": "line",
    "jp": "ありがと、九峪様\n香蘭、明日からもガンバル{wait}",
-   "en": "",
+   "en": "Thank you, Kutani-sama!\nKouran try hard again from\ntomorrow!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02F93",
    "kind": "line",
    "jp": "ちなみに、柔よくだぞ\n重力じゃないからな……{wait}",
-   "en": "",
+   "en": "By the way, that's \"yielding.\"\nNot \"wielding\"...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@02FBB",
    "kind": "line",
    "jp": "あいやー\nそうだたあるか……{wait}",
-   "en": "",
+   "en": "Aiyaa...\nIs that so...?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03134",
    "kind": "line",
    "jp": "お、香蘭やってるな\nって……{wait}",
-   "en": "",
+   "en": "Oh, Kouran's at it.\nWait...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03151",
    "kind": "line",
    "jp": "あちょぉ～～{wait}",
-   "en": "",
+   "en": "Hwaaataaa~~!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0323B",
    "kind": "line",
    "jp": "九峪様\n大丈夫か？{wait}",
-   "en": "",
+   "en": "Kutani-sama,\nyou okay?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03253",
    "kind": "line",
    "jp": "ここは、オレ？\nどこは、誰？{wait}",
-   "en": "",
+   "en": "Here is... me?\nWhere is... who?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0326F",
    "kind": "line",
    "jp": "九峪様、混乱してるのこと……\n気合入れるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama is all confuse...\nKouran wake you up!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@032C5",
    "kind": "line",
    "jp": "だぁ～\nやめろよ、香蘭{wait}",
-   "en": "",
+   "en": "Gaaah!\nCut it out, Kouran!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@032EA",
    "kind": "line",
    "jp": "よかた\n九峪様、元気そうね{wait}",
-   "en": "",
+   "en": "Good!\nKutani-sama look fine!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03305",
    "kind": "line",
    "jp": "なんとか……な{wait}",
-   "en": "",
+   "en": "More or less...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03322",
    "kind": "line",
    "jp": "香蘭、注意足りなかた\nゴメンある{wait}",
-   "en": "",
+   "en": "Kouran not careful enough.\nSorry, yes.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03347",
    "kind": "line",
    "jp": "まぁ、いいって\nいつものことだ、気にするなよ{wait}",
-   "en": "",
+   "en": "Eh, it's fine. Happens all the\ntime, don't worry about it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03372",
    "kind": "line",
    "jp": "許してもらてるか？\nそれとも、怒られてるか？{wait}",
-   "en": "",
+   "en": "You forgive Kouran?\nOr you angry at Kouran?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03393",
    "kind": "line",
    "jp": "まぁ、気にするなって{wait}",
-   "en": "",
+   "en": "Like I said, don't worry about\nit.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@035F3",
    "kind": "line",
    "jp": "やぁ香蘭\nしっかし、ほんとに満開だよなぁ{wait}",
-   "en": "",
+   "en": "Hey, Kouran. Man, they're really\nin full bloom, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0361B",
    "kind": "line",
    "jp": "九峪様、よく来た{wait}",
-   "en": "",
+   "en": "Kutani-sama, welcome!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03634",
    "kind": "line",
    "jp": "それより酒は\n持て来たか、九峪様？{wait}",
-   "en": "",
+   "en": "More important, you bring sake,\nKutani-sama?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0365A",
    "kind": "line",
    "jp": "香蘭にもオレにも\nお酒はまだ早いんじゃない？{wait}",
-   "en": "",
+   "en": "Isn't it a little early for you\nor me to be drinking, Kouran?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03682",
    "kind": "line",
    "jp": "酒は百薬の長と言うよ？{wait}",
-   "en": "",
+   "en": "Sake is best of hundred\nmedicines, they say?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@036A1",
    "kind": "line",
    "jp": "……何で間違えないんだ{wait}",
-   "en": "",
+   "en": "...How come she gets THAT one\nright?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@036C2",
    "kind": "line",
    "jp": "酒は飲むとも飲まれるな！{wait}",
-   "en": "",
+   "en": "Drink sake, but no let sake\ndrink you!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@036E0",
    "kind": "line",
    "jp": "くっ\nまた正解だ！{wait}",
-   "en": "",
+   "en": "Argh!\nRight again!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@036FE",
    "kind": "line",
    "jp": "酒なくて、なんの己が桜かな！{wait}",
-   "en": "",
+   "en": "No sake, what is point of cherry\nblossom?!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0371E",
    "kind": "line",
    "jp": "……あってる\nでも、ここじゃ桃だよな{wait}",
-   "en": "",
+   "en": "...That's right too.\nBut here, they're peach\nblossoms.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03748",
    "kind": "line",
    "jp": "固いことはぬきにするね！\nさ、乾杯！{wait}",
-   "en": "",
+   "en": "No be so stiff!\nNow, cheers!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0376C",
    "kind": "line",
    "jp": "まぁ、未成年のオレたちは\nお茶で乾杯だな{wait}",
-   "en": "",
+   "en": "Well, since we're underage,\nwe'll toast with tea.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0379A",
    "kind": "line",
    "jp": "うぅ～\nしかたないある{wait}",
-   "en": "",
+   "en": "Uuu~\nNo choice, then.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@037B0",
    "kind": "line",
    "jp": "まぁ、そのうち\n何年かしたらほんとのお酒でな……{wait}",
-   "en": "",
+   "en": "Well, someday... in a few years,\nwe'll do it with the real\nstuff...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03815",
    "kind": "line",
    "jp": "始めるね{wait}",
-   "en": "",
+   "en": "We begin.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03827",
    "kind": "line",
    "jp": "たとえ、我ら三人\n生まれたときは違っても……{wait}",
-   "en": "",
+   "en": "Though we three\nborn on different days...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@03851",
    "kind": "line",
    "jp": "三人いねぇって\nしかも、そりゃ三国志だ{wait}",
-   "en": "",
+   "en": "There aren't three of us. And\nthat's Three Kingdoms!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0387D",
    "kind": "line",
    "jp": "ダメあるか？{wait}",
-   "en": "",
+   "en": "Is no good?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0388C",
    "kind": "line",
    "jp": "ああ、ダメ{wait}",
-   "en": "",
+   "en": "Yeah, no good.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0389E",
    "kind": "line",
    "jp": "桃園の誓い……{wait}",
-   "en": "",
+   "en": "Oath of the Peach Garden...{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@038B7",
    "kind": "line",
    "jp": "わけわかんないよ、香蘭{wait}",
-   "en": "",
+   "en": "You're making no sense, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04035",
    "kind": "line",
    "jp": "どれきるあるか？\n（{12}ボタンで決定）",
-   "en": "",
+   "en": "Which one you discard?\n({12} button to confirm)",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@041F2",
    "kind": "line",
    "jp": "その通りね！\n九峪様、なかなかよいよいね{wait}",
-   "en": "",
+   "en": "Is right!\nKutani-sama, very good good!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04227",
    "kind": "line",
    "jp": "う～ん、九峪様ねらいすぎよくない\nテンパイできる時\n確実安心安全ね{wait}",
-   "en": "",
+   "en": "Hmm, Kutani-sama aim too high,\nno good. When can make tenpai,\nsure and safe is best.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04271",
    "kind": "line",
    "jp": "テンパイだけど\n大きく勝てるときは\nねらうよろし{wait}",
-   "en": "",
+   "en": "Is tenpai, but when can win big,\ngo for it, good.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04292",
    "kind": "line",
    "jp": "あいやぁ～\n九峪様、修行ぶそくね！\nねぎカモねぎカモ{wait}",
-   "en": "",
+   "en": "Aiyaa~ Kutani-sama need more\ntraining! Lamb to slaughter,\nlamb to slaughter!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@046A0",
    "kind": "line",
    "jp": "香蘭、麻雀しに来たぞ{wait}",
-   "en": "",
+   "en": "Kouran, I came to play mahjong.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@046BD",
    "kind": "line",
    "jp": "おお、飛んで来る来る夏の虫！{wait}",
-   "en": "",
+   "en": "Ooh! Moth come flying to...\nsummer!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@046DF",
    "kind": "line",
    "jp": "そりゃ、火に入るだ{wait}",
-   "en": "",
+   "en": "It's \"moth to a FLAME.\"{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@046F7",
    "kind": "line",
    "jp": "ネギが鴨、しょって来たね！{wait}",
-   "en": "",
+   "en": "Slaughter come walking to the\nlamb!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04710",
    "kind": "line",
    "jp": "そりゃ、逆だ！{wait}",
-   "en": "",
+   "en": "That's backwards!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04725",
    "kind": "line",
    "jp": "倭の言葉むずかしね{wait}",
-   "en": "",
+   "en": "Wa words very difficult.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04743",
    "kind": "line",
    "jp": "って、他のメンツは？{wait}",
-   "en": "",
+   "en": "Wait, where are the other\nplayers?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0475B",
    "kind": "line",
    "jp": "いないね{wait}",
-   "en": "",
+   "en": "There is none.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0476E",
    "kind": "line",
    "jp": "麻雀って四人でやるもんだろ？{wait}",
-   "en": "",
+   "en": "Isn't mahjong a four-player\ngame?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0478D",
    "kind": "line",
    "jp": "なに言てる\n麻雀、二人でやるもの{wait}",
-   "en": "",
+   "en": "What you saying?\nMahjong is game for two.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@047B1",
    "kind": "line",
    "jp": "それは、なにかよからぬ麻雀では……まさか、オレが勝ったら\n香蘭が脱いでいくという……{wait}",
-   "en": "",
+   "en": "That sounds like some kind of\nshady mahjong... Don't tell\nme...{wait}every time I win, Kouran takes\noff a piece of clothing...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@047F4",
    "kind": "line",
    "jp": "違うね！{wait}",
-   "en": "",
+   "en": "Is NOT!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0480C",
    "kind": "line",
    "jp": "香蘭、母上に教わた\n二人で麻雀、練習したね{wait}",
-   "en": "",
+   "en": "Mother teach Kouran.\nWe two practice mahjong\ntogether.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0483B",
    "kind": "line",
    "jp": "そっかぁ\n香蘭と紅玉さん二人か……{wait}",
-   "en": "",
+   "en": "I see...\nJust Kouran and Kogyoku-san,\nhuh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04860",
    "kind": "line",
    "jp": "とにかく、弟子！\n今日は勉強、勉強{wait}",
-   "en": "",
+   "en": "Anyway, student!\nToday is study, study!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04888",
    "kind": "line",
    "jp": "おお！\nかかってこい{wait}",
-   "en": "",
+   "en": "Yeah!\nBring it on!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0489F",
    "kind": "line",
    "jp": "返り討ちね！{wait}",
-   "en": "",
+   "en": "Kouran beat you back!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@048FD",
    "kind": "line",
    "jp": "あいやー\n正解ね{wait}",
-   "en": "",
+   "en": "Aiyaa...\nIs correct.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04916",
    "kind": "line",
    "jp": "どうだ\nこれがオレの実力だ{wait}",
-   "en": "",
+   "en": "How about that?\nThat's my real skill!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04938",
    "kind": "line",
    "jp": "九峪様、なかなかやるね{wait}",
-   "en": "",
+   "en": "Kutani-sama, not bad.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0494F",
    "kind": "line",
    "jp": "ちゃんと、予習してきたからな{wait}",
-   "en": "",
+   "en": "I did my homework, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@0496C",
    "kind": "line",
    "jp": "なら、香蘭と勝負ね{wait}",
-   "en": "",
+   "en": "Then, you fight Kouran!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@049A8",
    "kind": "line",
    "jp": "アイヤー\nこんな問題もわからないのこと！{wait}",
-   "en": "",
+   "en": "Aiyaa!\nYou no understand even this\nquestion!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@049CD",
    "kind": "line",
    "jp": "オレはしろうとだぞ\nこんな問題がわかるか！{wait}",
-   "en": "",
+   "en": "I'm a total beginner!\nHow'm I supposed to know that?!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@049F8",
    "kind": "line",
    "jp": "ぬぅ、師匠に逆らう、大罪あるね\nちょと、懲らしめるのこと\nかかってくるね！{wait}",
-   "en": "",
+   "en": "Nnn, defy master is great crime!\nKouran punish you little bit!\nCome at me!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04A2D",
    "kind": "line",
    "jp": "よし、やってやるぜ{wait}",
-   "en": "",
+   "en": "All right, let's do this!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04A8C",
    "kind": "line",
    "jp": "緑一色ね{wait}",
-   "en": "",
+   "en": "All Green.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04AA2",
    "kind": "line",
    "jp": "りゅ、りゅ～い～そぉ～!?{wait}",
-   "en": "",
+   "en": "A-A-All Greeeen?!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04AC6",
    "kind": "line",
    "jp": "九峪様の大敗ね{wait}",
-   "en": "",
+   "en": "Kutani-sama lose big!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04AE1",
    "kind": "line",
    "jp": "なんてこった……\n一回も勝てなかった……{wait}",
-   "en": "",
+   "en": "Unbelievable...\nI didn't win a single time...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04B0E",
    "kind": "line",
    "jp": "修行が足りん{wait}",
-   "en": "",
+   "en": "Training not enough.{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04B4C",
    "kind": "line",
    "jp": "やあ、香蘭！\nそういえば、二人だけで会うのは\n初めてだよな{wait}",
-   "en": "",
+   "en": "Hey, Kouran! Come to think of\nit, this is the first time we've\nmet just the two of us, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04BCE",
    "kind": "line",
    "jp": "九峪様\n二人だけというの、どういうこと？{wait}",
-   "en": "",
+   "en": "Kutani-sama, \"just two of us\",\nwhat is meaning?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04BF0",
    "kind": "line",
    "jp": "今日は二人で遊ぼうよ{wait}",
-   "en": "",
+   "en": "Let's hang out today, just us\ntwo.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04C0D",
    "kind": "line",
    "jp": "倭の国では\n二人でする遊び、ある？{wait}",
-   "en": "",
+   "en": "In land of Wa, there is game for\ntwo people?{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04C2D",
    "kind": "line",
    "jp": "今日は香蘭のやりたいことを\nいっしょにやろうよ{wait}",
-   "en": "",
+   "en": "Today, let's do whatever you\nwant to do, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04C5E",
    "kind": "line",
    "jp": "じゃ、九峪様、こち向く{wait}",
-   "en": "",
+   "en": "Then, Kutani-sama, face this\nway.{wait}",
    "spk": "10:0100"
   },
   {
    "id": "EVENT2/CHR_05@04C77",
    "kind": "line",
    "jp": "は？\nあ、はいはい{wait}",
-   "en": "",
+   "en": "Huh? Oh, sure, sure.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04C8D",
    "kind": "line",
    "jp": "礼{wait}",
-   "en": "",
+   "en": "Bow.{wait}",
    "spk": "10:0100"
   },
   {
    "id": "EVENT2/CHR_05@04C98",
    "kind": "line",
    "jp": "……礼？{wait}",
-   "en": "",
+   "en": "...Bow?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04CB1",
    "kind": "line",
    "jp": "キエーッ{wait}",
-   "en": "",
+   "en": "Kiyaaah!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT2/CHR_05@04CCE",
    "kind": "line",
    "jp": "ま、待てっ、ちがう\nちがうって香蘭！{wait}",
-   "en": "",
+   "en": "W-wait! Not that! That's not\nwhat I meant, Kouran!{wait}",
    "spk": "13:FFFF"
   }
  ]

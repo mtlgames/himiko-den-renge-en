@@ -289,7 +289,7 @@
    "id": "EVENT2/REN_C_15@0091F",
    "kind": "line",
    "jp": "そうだね{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -401,7 +401,7 @@
    "id": "EVENT2/REN_C_15@00B15",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/REN_C_15@00C61",
    "kind": "line",
    "jp": "ああ、そうだね{wait}",
-   "en": "",
+   "en": "Yeah, that's right.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT2/REN_C_15@0146E",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "",
+   "en": "I see.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT2/REN_C_15@014C7",
    "kind": "line",
    "jp": "そう？{wait}",
-   "en": "",
+   "en": "Yeah?{wait}",
    "spk": "0C:00C6"
   },
   {

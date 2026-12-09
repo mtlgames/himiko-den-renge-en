@@ -570,28 +570,28 @@
    "id": "EVENT0/OMAKE_09@014BF",
    "kind": "line",
    "jp": "それにしてもいい食いっぷりだな{wait}",
-   "en": "",
+   "en": "Man, you really chow down, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@014E9.0",
    "kind": "choice",
    "jp": "オレも対抗して食べよう",
-   "en": "",
+   "en": "Match her bite for bite",
    "wide": "0-2,5-6,9-10"
   },
   {
    "id": "EVENT0/OMAKE_09@014E9.1",
    "kind": "choice",
    "jp": "とめる！",
-   "en": "",
+   "en": "Stop her!",
    "wide": "0-3"
   },
   {
    "id": "EVENT0/OMAKE_09@014E9.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "",
+   "en": "Treat her, for now",
    "wide": "0-7"
   },
   {
@@ -633,14 +633,14 @@
    "id": "EVENT0/OMAKE_09@016A2",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "",
+   "en": "Excuse me, are you with that\ncustomer?{wait}",
    "spk": "4A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@016C8",
    "kind": "line",
    "jp": "え？\nええ……{wait}",
-   "en": "",
+   "en": "Huh?\nUh, yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -654,14 +654,14 @@
    "id": "EVENT0/OMAKE_09@016FE",
    "kind": "line",
    "jp": "へ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@01732",
    "kind": "line",
    "jp": "もう、やめときなよ\nでないと太るぜ{wait}",
-   "en": "",
+   "en": "Come on, give it a rest. Or\nyou'll get fat.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -675,7 +675,7 @@
    "id": "EVENT0/OMAKE_09@01774",
    "kind": "line",
    "jp": "そんなに怒らないでくれよ{wait}",
-   "en": "",
+   "en": "Don't be so mad at me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -689,7 +689,7 @@
    "id": "EVENT0/OMAKE_09@017CD",
    "kind": "line",
    "jp": "いや\n気が済むまで食べてていいけど……\n歩けないなんてことになるなよ{wait}",
-   "en": "",
+   "en": "No... You can eat till you're\nsatisfied, but... don't stuff\nyourself so much you can't walk.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -703,7 +703,7 @@
    "id": "EVENT0/OMAKE_09@01859",
    "kind": "line",
    "jp": "わかった、わかった\n今日はオレのおごりで\n心ゆくまで食べてくれ！{wait}",
-   "en": "",
+   "en": "Okay, okay. Today's on me, so\neat to your heart's content!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -717,7 +717,7 @@
    "id": "EVENT0/OMAKE_09@018C4",
    "kind": "line",
    "jp": "ああ、まあね\nなんか、悪いなぁ～って{wait}",
-   "en": "",
+   "en": "Yeah, well...\nI kinda feel bad, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -976,7 +976,7 @@
    "id": "EVENT0/OMAKE_09@0249D",
    "kind": "line",
    "jp": "九峪様ーっ!!{wait}",
-   "en": "",
+   "en": "Kutani-samaaa!!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -1088,7 +1088,7 @@
    "id": "EVENT0/OMAKE_09@02D15",
    "kind": "line",
    "jp": "こういう日はあぶないって……{wait}",
-   "en": "",
+   "en": "That it's dangerous on days like\nthis...{wait}",
    "spk": "01:FFFF"
   },
   {

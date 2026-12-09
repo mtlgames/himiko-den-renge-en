@@ -32,7 +32,7 @@ TOKEN = re.compile(r"\{[^{}\n]*\}")  # control codes ({wait}, {12}, {0A} ...); m
 FREE = {"{wait}"}  # box ends: the English may add boxes (ending rule in problems)
 VARIABLE = r"%[-0-9]*[sd]"  # printf conversions in EXE strings
 HONORIFICS = {r"(?:様|さま|サマ)": "-sama", "さん": "-san", "はん": "-han", r"(?:くん|君)": "-kun",
-              "ちゃん": "-chan", "殿": "-dono"}  # after a Characters-table name (glossary ruling: kept, hyphenated)
+              "ちゃん(?!と)": "-chan", "殿": "-dono"}  # ちゃんと = "properly"  # after a Characters-table name (glossary ruling: kept, hyphenated)
 BOX_CELLS, BOX_ROWS = 32, 3  # event window 2 (docs/boxes.tsv `event`)
 CHOICE_CELLS, PLATE_CELLS = 32, 23  # op 87 options, op C0 plates (docs/boxes.tsv)
 ICON = re.compile(r"\{1[0-3]\}")  # pad-button icons draw one full-width cell
@@ -313,7 +313,6 @@ def split(size, kinds):
         last_file = f
     if cur:
         batches.append(cur)
-    terms = glossary()
     for batch in batches:
         n += 1
         name = f"b{n:03d}"
@@ -322,11 +321,17 @@ def split(size, kinds):
             sys.exit(f"{path} already exists")
         rows = [f"{entry_key(e)}\t{speaker(e)}\t{form_of(e)}\t{limit_label(e)}\t{shown(e['jp'])}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-        jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
-        used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
-        (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
-                                                      or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+        write_terms(name)
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
+
+
+def write_terms(name):
+    """build/terms_<batch>.txt: the glossary rows (JP, every EN form) whose JP is in the batch. Re-run after a
+    glossary change: `batches.py terms bNNN ...`."""
+    jps = " ".join(TOKEN.sub("", r[4]) for r in read_tsv(TL / f"{name}.tsv"))
+    used = [(j, " / ".join(ens)) for jpl, ens, _ in glossary() for j in jpl if has_term(jps, j)]
+    (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
+                                                  or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
 
 
 def check_batch(batch, entries, terms):
@@ -395,6 +400,11 @@ def main(argv):
         return split(size, ("bin",) if "--bin" in args else ("eve",))
     if cmd == "status":
         return status()
+    if cmd == "terms":
+        for name in args:
+            if re.fullmatch(r"b\d{3}", name):
+                write_terms(name)
+        return 0
     if cmd == "fit":
         form = args[args.index("--form") + 1] if "--form" in args else "dlg"
         fake = {"id": "X/fit@0" + (".0" if form == "plate" else ""), "jp": "", "kind": "line" if form == "dlg"

@@ -9,140 +9,140 @@
    "id": "EVENT1/FIE_C_06@004CA",
    "kind": "line",
    "jp": "あけましておめでとう\nきれいな初日の出だったな{wait}",
-   "en": "",
+   "en": "Happy New Year! That was a\nbeautiful first sunrise, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@004F1",
    "kind": "line",
    "jp": "おめでとさん\n今年もよろしゅうな{wait}",
-   "en": "",
+   "en": "Happy New Year to ya! Look after\nme this year too, 'kay?{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@0050C",
    "kind": "line",
    "jp": "いやいや、こちらこそ……\n丁寧なご挨拶、いたみいります\n昨年中はなにかと……{wait}",
-   "en": "",
+   "en": "No, no, the honor is mine... I\nam humbled by your courteous\ngreeting.{wait}For all your kindness last\nyear...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00546",
    "kind": "line",
    "jp": "似合わんて、九峪はん{wait}",
-   "en": "",
+   "en": "Doesn't suit ya, Kutani-han.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@0055D",
    "kind": "line",
    "jp": "やっぱりな\nまぁ、よろしくってことだな{wait}",
-   "en": "",
+   "en": "Figured. Well, anyway, here's to\nanother year.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0057E",
    "kind": "line",
    "jp": "ご利益あるとええな、九峪はん{wait}",
-   "en": "",
+   "en": "Hope ya get some blessin's outta\nit, Kutani-han.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@00599",
    "kind": "line",
    "jp": "そうだな{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@005A2",
    "kind": "line",
    "jp": "ところで、只深のお願いってなに？{wait}",
-   "en": "",
+   "en": "By the way, what did you wish\nfor, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@005C2",
    "kind": "line",
    "jp": "いやぁ、内緒ですわ\nそういう九峪はんは\nなにを祈らはったんですか？{wait}",
-   "en": "",
+   "en": "Ah, that's a secret. What about\nyou, Kutani-han? What'd ya pray\nfor?{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@005EC",
    "kind": "choice",
    "jp": "只深とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
-   "en": "",
+   "en": "To get closer to Tadami\nThe restoration of Yamatai\nTo get closer to other girls",
    "wide": "2-4,7,13,18-20,22,25-29"
   },
   {
    "id": "EVENT1/FIE_C_06@00640",
    "kind": "line",
    "jp": "只深のことをね\nいろいろと……{wait}",
-   "en": "",
+   "en": "About you, Tadami... All sorts\nof stuff...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0065E",
    "kind": "line",
    "jp": "なんや、いろいろって\n変なこと考えてへんか？{wait}",
-   "en": "",
+   "en": "Whaddya mean, all sorts? Ya\nain't thinkin' somethin' weird,\nare ya?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0067F",
    "kind": "line",
    "jp": "ケガをしないように、とか\nサイフをなくさないように、とか\nまぁ、細かいことをいっぱいな{wait}",
-   "en": "",
+   "en": "Like, that you don't get hurt,\nthat you don't lose your\nwallet...{wait}Lots of little stuff like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@006BA",
    "kind": "line",
    "jp": "うちはサイフはなくさへんで\nいのちより大事なもんや{wait}",
-   "en": "",
+   "en": "I ain't ever losin' my wallet.\nIt's worth more'n my life.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@006DE",
    "kind": "line",
    "jp": "そういや、そうだな\nそんなわけないか{wait}",
-   "en": "",
+   "en": "Oh yeah, good point. Guess\nthat'd never happen.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@006FD",
    "kind": "line",
    "jp": "でも、ありがとうな\n心配してもろうて……{wait}",
-   "en": "",
+   "en": "But thanks, y'know... for\nworryin' about me...{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0071C",
    "kind": "line",
    "jp": "当然のことさ\nところで……{wait}",
-   "en": "",
+   "en": "Of course. So, anyway...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00738",
    "kind": "line",
    "jp": "せやから\nうちの願いごとは言わへんて\n秘密や！{wait}",
-   "en": "",
+   "en": "Like I said, I ain't tellin' ya\nmy wish! It's a secret!{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0075C",
    "kind": "line",
    "jp": "う～、気になるぞ{wait}",
-   "en": "",
+   "en": "Ugh, now I'm curious.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00774",
    "kind": "line",
    "jp": "言うてしもうて\nかなわんかったら恥ずかしいやろ{wait}",
-   "en": "",
+   "en": "If I said it and it didn't come\ntrue, that'd be embarrassin',\nright?{wait}",
    "spk": "36:01D2"
   },
   {
@@ -156,105 +156,105 @@
    "id": "EVENT1/FIE_C_06@007AC",
    "kind": "line",
    "jp": "そんなもんや{wait}",
-   "en": "",
+   "en": "That's just how it is.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@007BF",
    "kind": "line",
    "jp": "まったく九峪はんは\nよう気がつかへんなぁ{wait}",
-   "en": "",
+   "en": "Honestly, Kutani-han, ya never\nnotice a thing, do ya?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@007E0",
    "kind": "line",
    "jp": "なんで、初日の出\n一緒に見にきてんねん\nほんま、鈍感やなぁ{wait}",
-   "en": "",
+   "en": "Why d'ya think I came to see the\nfirst sunrise with ya? You're so\ndense, I swear...{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0080E",
    "kind": "line",
    "jp": "なにか言ったか？{wait}",
-   "en": "",
+   "en": "Did you say something?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00824",
    "kind": "line",
    "jp": "ううん、なんでもないのぉ\n行きましょ、九峪さま……{wait}",
-   "en": "",
+   "en": "Nooo, nothin' at all~ Let's go,\nKutani-sama...{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@0084A",
    "kind": "line",
    "jp": "あのな……\n似合わないって、そういうの{wait}",
-   "en": "",
+   "en": "Look... That kind of thing\ndoesn't suit you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0086C",
    "kind": "line",
    "jp": "あ～　失礼でっせ\nうちだって、女の子やのにぃ{wait}",
-   "en": "",
+   "en": "Hey~ That's rude! I'm a girl\ntoo, y'know~{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00890",
    "kind": "line",
    "jp": "いつもの只深でいいって\nいつもの……{wait}",
-   "en": "",
+   "en": "The usual Tadami is fine. The\nusual...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@008B1",
    "kind": "line",
    "jp": "ははは、そやな\nほな、行きまっか{wait}",
-   "en": "",
+   "en": "Hahaha, fair enough. Well then,\nshall we get goin'?{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@008E7",
    "kind": "line",
    "jp": "そやなぁ\n耶麻台国の復興が\n九峪はんの使命ですもんなぁ{wait}",
-   "en": "",
+   "en": "Right... Restorin' Yamatai is\nyour mission, ain't it,\nKutani-han?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@00917",
    "kind": "line",
    "jp": "ああ{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00926",
    "kind": "line",
    "jp": "あのな、九峪はん\nもし、耶麻台国が復興したらな\n九峪はん、どうするん？{wait}",
-   "en": "",
+   "en": "Hey, Kutani-han... If Yamatai\ngets restored... what're ya\ngonna do?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@0095C",
    "kind": "line",
    "jp": "自分の世界に戻るんか？{wait}",
-   "en": "",
+   "en": "Ya goin' back to your own world?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@00975",
    "kind": "line",
    "jp": "そうなるのかな……{wait}",
-   "en": "",
+   "en": "I guess that's how it'll go...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0098B",
    "kind": "line",
    "jp": "つれないなぁ{wait}",
-   "en": "",
+   "en": "Ain't that cold.{wait}",
    "spk": "36:01D4"
   },
   {
@@ -268,63 +268,63 @@
    "id": "EVENT1/FIE_C_06@009AE",
    "kind": "line",
    "jp": "耶麻台国が復興したかて\nまだ、ぎょうさん仕事は\n残ってるんやで{wait}",
-   "en": "",
+   "en": "Even if Yamatai's restored,\nthere's still a heap o' work\nleft, y'know.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@009DF",
    "kind": "line",
    "jp": "戦争で壊れた建物なおしたり\n治水したり、法律や制度も\n改めなならん{wait}",
-   "en": "",
+   "en": "Fixin' buildings wrecked in the\nwar, flood control...{wait}The laws and systems gotta be\nreworked too.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00A15",
    "kind": "line",
    "jp": "ぎょうさん、金もかかるし\n書類も書かなならん\nほんま、大忙しや{wait}",
-   "en": "",
+   "en": "It's gonna cost a heap o' money,\nand there's paperwork to write.\nWe'll be busy, busy, for real.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00A43",
    "kind": "line",
    "jp": "そうだよな……{wait}",
-   "en": "",
+   "en": "Yeah, I guess...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00A57",
    "kind": "line",
    "jp": "わかってるんやったら\nなんで、うちらを置いて\nいってしまうねん{wait}",
-   "en": "",
+   "en": "If ya get that, then why're ya\ngoin' off and leavin' us behind?{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00A80",
    "kind": "line",
    "jp": "九峪はんを、みんな頼りに\nしてるんやで{wait}",
-   "en": "",
+   "en": "Everybody's countin' on ya,\nKutani-han.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00A9F",
    "kind": "line",
    "jp": "ここまでこれたんは\n九峪はんのおかげや\nみんなそう思っとる{wait}",
-   "en": "",
+   "en": "We only got this far 'cause of\nyou, Kutani-han. Everybody\nthinks so.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00AC8",
    "kind": "line",
    "jp": "オレの力だけじゃない\nここまでこれたのは\nみんなの力があったからだ{wait}",
-   "en": "",
+   "en": "It wasn't just me. We got this\nfar because of everyone's\nstrength.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00AF9",
    "kind": "line",
    "jp": "かっこつけんといて！{wait}",
-   "en": "",
+   "en": "Don't go actin' all cool!{wait}",
    "spk": "36:01D7"
   },
   {
@@ -338,140 +338,140 @@
    "id": "EVENT1/FIE_C_06@00B1F",
    "kind": "line",
    "jp": "わかっとる\n九峪はんに頼ったらあかんて！\nみんなで力をあわせるんやて！{wait}",
-   "en": "",
+   "en": "I know! We can't just lean on\nyou, Kutani-han! We gotta all\npull together!{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00B4F",
    "kind": "line",
    "jp": "うちがわがまま言うとるって！\nみんなわかっとるんや……\nでもな……{wait}",
-   "en": "",
+   "en": "I know I'm bein' selfish! I know\nall that... But still...{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00B7E",
    "kind": "line",
    "jp": "さみしいんや……{wait}",
-   "en": "",
+   "en": "I'm lonely...{wait}",
    "spk": "36:01D3"
   },
   {
    "id": "EVENT1/FIE_C_06@00B8F",
    "kind": "line",
    "jp": "うち、ほんまはさみしいんや{wait}",
-   "en": "",
+   "en": "Truth is, I'm lonely.{wait}",
    "spk": "36:01D3"
   },
   {
    "id": "EVENT1/FIE_C_06@00BB9",
    "kind": "line",
    "jp": "待てよ！　只深！{wait}",
-   "en": "",
+   "en": "Wait! Tadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00BD1",
    "kind": "line",
    "jp": "すんまへん\n今は、ほっといてんか{wait}",
-   "en": "",
+   "en": "Sorry. Just leave me be for now.{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@00BED",
    "kind": "line",
    "jp": "帰る……か{wait}",
-   "en": "",
+   "en": "Going home... huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00C24",
    "kind": "line",
    "jp": "なに言うてんねん{wait}",
-   "en": "",
+   "en": "What're ya sayin'?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00C36",
    "kind": "line",
    "jp": "た、只深……{wait}",
-   "en": "",
+   "en": "T-Tadami...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00C4B",
    "kind": "line",
    "jp": "なに言うてんのや\nこの女ったらし！{wait}",
-   "en": "",
+   "en": "What're ya sayin', ya womanizer!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00C6A",
    "kind": "line",
    "jp": "だったら\nなんでうちとこんなとこにおるんや\nその娘と仲良くやっとき！{wait}",
-   "en": "",
+   "en": "Then why're ya out here with\nme!? Go get cozy with that girl!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00C98",
    "kind": "line",
    "jp": "ま、まぁ\n落ち付けよ只深{wait}",
-   "en": "",
+   "en": "N-now, now. Calm down, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00CB6",
    "kind": "line",
    "jp": "ほんま、なに考えとんや！{wait}",
-   "en": "",
+   "en": "Seriously, what're ya thinkin'!?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00CCC",
    "kind": "line",
    "jp": "ご、誤解なんだって{wait}",
-   "en": "",
+   "en": "I-it's a misunderstanding!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00CE4",
    "kind": "line",
    "jp": "かぁ～\nまだ言い訳するんかいな\n腹立つぅ～{wait}",
-   "en": "",
+   "en": "Gaaah~ Still makin' excuses!?\nThat burns me up~!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@00D20",
    "kind": "line",
    "jp": "ちょっと、まずかったな{wait}",
-   "en": "",
+   "en": "That was kind of a bad move.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00D58",
    "kind": "line",
    "jp": "九峪はん！\n来てくれたんか{wait}",
-   "en": "",
+   "en": "Kutani-han! Ya came!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@00D71",
    "kind": "line",
    "jp": "ああ\n……ほんとにきれいだね{wait}",
-   "en": "",
+   "en": "Yeah... It's really beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00D8C",
    "kind": "line",
    "jp": "うん、でもただでこんな\nいいもん見れるなんて{wait}",
-   "en": "",
+   "en": "Yeah. And to think ya get to see\nsomethin' this good for free.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@00DAB",
    "kind": "line",
    "jp": "只深……\nこういうときはお金のことは\n忘れろよ{wait}",
-   "en": "",
+   "en": "Tadami... At times like this,\nforget about money.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -485,91 +485,91 @@
    "id": "EVENT1/FIE_C_06@00E34",
    "kind": "line",
    "jp": "あっ、九峪はん\n来てくれはったんですね{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han, ya came!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@00E53",
    "kind": "line",
    "jp": "ああ、なんとかね{wait}",
-   "en": "",
+   "en": "Yeah, I managed.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00E68",
    "kind": "line",
    "jp": "それにしてもこのにぎわい\n人々は収穫を喜んではりますね{wait}",
-   "en": "",
+   "en": "Look at this crowd, though.\nFolks sure are happy about the\nharvest.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@00E91",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "",
+   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00EC6",
    "kind": "line",
    "jp": "そうやね……\nそのためにも\nうちら、がんばらんと{wait}",
-   "en": "",
+   "en": "Right... For their sake too, we\ngotta keep workin' hard.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@00EE7",
    "kind": "line",
    "jp": "ああ、そうだな\nさあ、せっかく来たんだから\n只深、一緒に踊ろうぜ{wait}",
-   "en": "",
+   "en": "Yeah, you're right. Well, since\nwe came all this way, Tadami,\nlet's dance!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00F1B",
    "kind": "line",
    "jp": "えっ？\n……はい、九峪はん{wait}",
-   "en": "",
+   "en": "Huh? ...Okay, Kutani-han.{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@00F49",
    "kind": "line",
    "jp": "早起きって\n案外、気持ちのいいもんだな{wait}",
-   "en": "",
+   "en": "Getting up early is actually\npretty nice.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00F6F",
    "kind": "line",
    "jp": "それに、けっこうな掘り出し物を\n見つけるときもありまっせ{wait}",
-   "en": "",
+   "en": "Plus, sometimes ya find some\nreal bargains.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@00F97",
    "kind": "line",
    "jp": "たしかに、いろんなもん\n売ってるよなぁ{wait}",
-   "en": "",
+   "en": "Yeah, they sure sell all kinds\nof stuff.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@00FB9",
    "kind": "line",
    "jp": "そやろ？\n乳母車から棺桶まで\nなんでもそろってるんや{wait}",
-   "en": "",
+   "en": "Right? Everythin' from baby\ncarriages to coffins, they got\nit all.{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@00FE1",
    "kind": "line",
    "jp": "棺桶って……\n朝市ってそういうもんなのかぁ？{wait}",
-   "en": "",
+   "en": "Coffins...? Is that really what\na morning market is like?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01009",
    "kind": "line",
    "jp": "ま、まぁ、棺桶は冗談としても\nほんとになんでもありまっせ{wait}",
-   "en": "",
+   "en": "W-well, the coffins was a joke,\nbut they really do got\neverythin'.{wait}",
    "spk": "36:01CA"
   },
   {
@@ -583,336 +583,336 @@
    "id": "EVENT1/FIE_C_06@0103C",
    "kind": "line",
    "jp": "ん？　あれは……{wait}",
-   "en": "",
+   "en": "Hm? What's that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01049",
    "kind": "line",
    "jp": "こ、これは！{wait}",
-   "en": "",
+   "en": "Wh-whoa, these are...!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0105C",
    "kind": "line",
    "jp": "あちゃぁ～{wait}",
-   "en": "",
+   "en": "Uh-ohhh~{wait}",
    "spk": "36:01CB"
   },
   {
    "id": "EVENT1/FIE_C_06@0106C",
    "kind": "line",
    "jp": "これは、伊万里、星華、それに志野\nこっちには香蘭……{wait}",
-   "en": "",
+   "en": "This is Imari, Seika, and\nShino... And over here,\nKouran...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0109C",
    "kind": "line",
    "jp": "九峪はん、九峪はん\nほらあっちに、めっちゃ\nおもろいもんがありまっせ{wait}",
-   "en": "",
+   "en": "Kutani-han, Kutani-han, look\nover there! There's somethin'\nreal interestin'!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@010CB",
    "kind": "line",
    "jp": "只深ぃ\nさては、なにかごまかそうと\nしてるな？{wait}",
-   "en": "",
+   "en": "Tadamiii... You're trying to\ncover something up, aren't you?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@010EA",
    "kind": "line",
    "jp": "ははぁ\nなんとなくわかったぞ……{wait}",
-   "en": "",
+   "en": "Ahaaa... I think I get it now...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01109",
    "kind": "line",
    "jp": "堪忍や　九峪はん\n魔が差したんや{wait}",
-   "en": "",
+   "en": "Forgive me, Kutani-han. The\ndevil got into me.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@01128",
    "kind": "line",
    "jp": "只深は、これで商売してんだな？{wait}",
-   "en": "",
+   "en": "So you're running a business\nwith these, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01148",
    "kind": "line",
    "jp": "耶麻台国軍の女将軍さんたちの\n人気はうなぎ上りなんや\nそれでな……{wait}",
-   "en": "",
+   "en": "The lady generals of the Yamatai\narmy are gettin' more popular by\nthe day. So...{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@0117C",
    "kind": "line",
    "jp": "それで……{wait}",
-   "en": "",
+   "en": "So...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0118E",
    "kind": "line",
    "jp": "肖像画なんか\n売ったらもうかるんやないか\n思ったんや{wait}",
-   "en": "",
+   "en": "I figured sellin' portraits of\n'em might rake in some money.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@011B6",
    "kind": "line",
    "jp": "ほんのちょっと……\n刺激的なやつをな{wait}",
-   "en": "",
+   "en": "Just a lil'... spicy ones.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@011D4",
    "kind": "line",
    "jp": "なるほどぉ{wait}",
-   "en": "",
+   "en": "I seeee...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@011E7",
    "kind": "line",
    "jp": "どや、なかなかやろ\n九峪はんも一枚どうや？{wait}",
-   "en": "",
+   "en": "Whaddya think, pretty good, huh?\nWant one, Kutani-han?{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@01209",
    "kind": "line",
    "jp": "只深ぃ{wait}",
-   "en": "",
+   "en": "Tadamiii...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0121C",
    "kind": "line",
    "jp": "はいな{wait}",
-   "en": "",
+   "en": "Yup?{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@01228",
    "kind": "line",
    "jp": "只深のがないぞぉ{wait}",
-   "en": "",
+   "en": "There isn't one of you,\nTadamiii...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01241",
    "kind": "line",
    "jp": "はぁ？{wait}",
-   "en": "",
+   "en": "Huh?{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@01268",
    "kind": "line",
    "jp": "いらっしゃい、九峪はん\n見に来はったん？{wait}",
-   "en": "",
+   "en": "Welcome, Kutani-han. Ya came to\nlook?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@01288",
    "kind": "line",
    "jp": "自分で誘ったんじゃないか{wait}",
-   "en": "",
+   "en": "You're the one who invited me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@012A5",
    "kind": "line",
    "jp": "ははは……\nそ、そうでしたな\nすんません{wait}",
-   "en": "",
+   "en": "Hahaha... R-right, so I did.\nSorry 'bout that.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@012C6",
    "kind": "line",
    "jp": "ところで、どないです？\nなんぞ、めぼしいモン\n見つけはりました？{wait}",
-   "en": "",
+   "en": "So, how is it? Find anythin'\nworth a look?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@012F1",
    "kind": "line",
    "jp": "めぼしいものはないね\nだいたいこんなガラクタ\n見ても時間のムダじゃないか{wait}",
-   "en": "",
+   "en": "Nothing worth it. Besides, isn't\nlooking at junk like this a\nwaste of time?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01327",
    "kind": "line",
    "jp": "なに、言うてますねん！\nこういうところでええモンを\n見つける目をつくらな！{wait}",
-   "en": "",
+   "en": "What're ya talkin' about! Ya\ngotta train your eye to spot the\ngood stuff in places like this!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0135B",
    "kind": "line",
    "jp": "いいでっか？\n九峪はんはいつも戦場でお宝の山を\n前にしてはんのや{wait}",
-   "en": "",
+   "en": "Listen up.{wait}Kutani-han, on the battlefield\nyou're always standin' in front\nof a mountain of treasure.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0138B",
    "kind": "line",
    "jp": "そら、中には箸にも棒にも\nかからんもんもあります{wait}",
-   "en": "",
+   "en": "Sure, some of it ain't worth a\nlick.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@013AF",
    "kind": "line",
    "jp": "しかしでんな\nときにはごっつい値打ちもんも\nありますねん{wait}",
-   "en": "",
+   "en": "But, y'see, sometimes there's\nsomethin' worth a whole fortune\nin there.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@013D6",
    "kind": "line",
    "jp": "九峪はんは\nそれを見逃してしまっとるんや{wait}",
-   "en": "",
+   "en": "And you, Kutani-han, are just\nlettin' it slip on by.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@013F6",
    "kind": "line",
    "jp": "いくさに勝つだけではあかん！\n軍隊をきりもりせな！{wait}",
-   "en": "",
+   "en": "Winnin' battles ain't enough! Ya\ngotta keep the army runnin' too!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0141B",
    "kind": "line",
    "jp": "そうか、只深\nわかったよ{wait}",
-   "en": "",
+   "en": "I see, Tadami. I get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01436",
    "kind": "line",
    "jp": "そうでっしゃろ\nいやぁ、九峪はんならわかって\nもらえると思いましたわ{wait}",
-   "en": "",
+   "en": "Right? I just knew you'd\nunderstand, Kutani-han.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@01469",
    "kind": "line",
    "jp": "というわけで\nなんぞ買うてもらえまへんか？{wait}",
-   "en": "",
+   "en": "So... how 'bout buyin' somethin'\noff me?{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@01489",
    "kind": "line",
    "jp": "って？{wait}",
-   "en": "",
+   "en": "Wait, what?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01499",
    "kind": "line",
    "jp": "いやぁ、なかなか\n商品の価値のわかるお客が\nおらへんのですわ{wait}",
-   "en": "",
+   "en": "Well, y'see, there ain't many\ncustomers who get the value of\nmy goods.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@014C6",
    "kind": "line",
    "jp": "……\nオレにもわからないかも……{wait}",
-   "en": "",
+   "en": "... I might not get it either...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@014F9",
    "kind": "line",
    "jp": "九峪はん\n思い出してくれはったん？{wait}",
-   "en": "",
+   "en": "Kutani-han, ya thought of\nsomethin'?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01517",
    "kind": "line",
    "jp": "そうだな……\nカラオケとか山手線ゲーム……\nそれから、王様ゲームなんてどう{wait}",
-   "en": "",
+   "en": "Let's see... Karaoke, category\ngames... Oh, and how about the\nKing Game?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01550",
    "kind": "line",
    "jp": "王様ゲーム？　おもしろそやな\n王様ゲームというものを\n教えてくれへんか？{wait}",
-   "en": "",
+   "en": "The King Game? Sounds fun. Will\nya teach me this King Game\nthing?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@01584",
    "kind": "line",
    "jp": "あ……ああ{wait}",
-   "en": "",
+   "en": "Uh... yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0158E",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "",
+   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@015C5",
    "kind": "line",
    "jp": "はいな{wait}",
-   "en": "",
+   "en": "Yup?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@015D1",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "",
+   "en": "Then everyone there draws a lot.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@015FB",
    "kind": "line",
    "jp": "はい、九峪はん\n……それからうちも……{wait}",
-   "en": "",
+   "en": "Here ya go, Kutani-han... And\none for me too...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@01619",
    "kind": "line",
    "jp": "うん\nで、王様のくじを引いた人が……{wait}",
-   "en": "",
+   "en": "Right. And whoever draws the\nKing...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0163D",
    "kind": "line",
    "jp": "おおっ！\nうちが王様や！{wait}",
-   "en": "",
+   "en": "Ooh! I'm the King!{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@01654",
    "kind": "line",
    "jp": "数字の人に命令できるんだ\nできそうなことだったら\nなんでも大丈夫だよ{wait}",
-   "en": "",
+   "en": "...gets to give orders to the\nnumbers. Anything goes, as long\nas it's doable.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0168E",
    "kind": "line",
    "jp": "じゃあ、九峪はん……\nうちにキスしてんか？{wait}",
-   "en": "",
+   "en": "So, Kutani-han... kiss me, will\nya?{wait}",
    "spk": "36:01D5"
   },
   {
@@ -926,189 +926,189 @@
    "id": "EVENT1/FIE_C_06@016DF",
    "kind": "line",
    "jp": "さあ……{wait}",
-   "en": "",
+   "en": "Well...?{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@016FE",
    "kind": "line",
    "jp": "やあ只深\n誕生日おめでとう！{wait}",
-   "en": "",
+   "en": "Hey, Tadami! Happy birthday!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0171E",
    "kind": "line",
    "jp": "ありがとな！\nでも、どうしてわかったん？{wait}",
-   "en": "",
+   "en": "Thanks! But how'd ya know?{wait}",
    "spk": "36:01D2"
   },
   {
    "id": "EVENT1/FIE_C_06@0173B",
    "kind": "line",
    "jp": "ふふ、チェックは当然してるさ\nはい、プレゼント！\n開けてみてくれよ{wait}",
-   "en": "",
+   "en": "Heh, of course I kept track.\nHere, a present! Go on, open it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01773",
    "kind": "line",
    "jp": "おおきに！\nわ、どえらい上物の指輪やな！\n宝もんにしますわ！{wait}",
-   "en": "",
+   "en": "Thank ya kindly! Whoa, that's\none heck of a fancy ring! I'll\ntreasure it!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0179D",
    "kind": "line",
    "jp": "よかった、気に入ってくれるか\nちょっと心配してたんだ{wait}",
-   "en": "",
+   "en": "Phew. I was kinda worried\nwhether you'd like it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@017C8",
    "kind": "line",
    "jp": "いえいえ！\nほんまにおおきに!!\nごっつう感謝しますわ！{wait}",
-   "en": "",
+   "en": "No, no! Really, thanks a bunch!!\nI'm grateful somethin' fierce!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@017ED",
    "kind": "line",
    "jp": "どういたしまして\nそうやって喜んでもらえると\nオレもうれしいよ{wait}",
-   "en": "",
+   "en": "You're welcome. Seeing you this\nhappy makes me happy too.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01810",
    "kind": "line",
    "jp": "只深にはいつもお世話に\nなってるからね{wait}",
-   "en": "",
+   "en": "You're always helping me out,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01834",
    "kind": "line",
    "jp": "うふふ、そうやね……\nでも、ほんまおおきにな！{wait}",
-   "en": "",
+   "en": "Hehe, I s'pose that's true...\nBut really, thanks a bunch!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01866",
    "kind": "line",
    "jp": "やあ只深\n誕生日、今日だったよな{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Your birthday's\ntoday, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0188A",
    "kind": "line",
    "jp": "で、なんですそれ？{wait}",
-   "en": "",
+   "en": "So, what's that you got there?{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0189C",
    "kind": "line",
    "jp": "さすが目ざといな！\n只深へのプレゼントだよ\nこのあいだ見つけてきたんだ{wait}",
-   "en": "",
+   "en": "Sharp-eyed as ever! It's a\npresent for you, Tadami. I found\nit the other day.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@018D6",
    "kind": "line",
    "jp": "うわ、めっちゃかわいい\n財布やないんか！\nええんか、こんなんもろて{wait}",
-   "en": "",
+   "en": "Whoa, ain't this a real cute\npurse! You sure it's okay for me\nto take somethin' like this?{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01900",
    "kind": "line",
    "jp": "もちろんさ！\nよかった、気に入ってくれた\nみたいだね{wait}",
-   "en": "",
+   "en": "Of course! Great, looks like you\nlike it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01929",
    "kind": "line",
    "jp": "いや～！　ほんまに\nありがとな!!\n大事に使わしてもらいますわ{wait}",
-   "en": "",
+   "en": "Oh, wow! Really, thanks a\nbunch!! I'll use it with care,\ny'know.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01953",
    "kind": "line",
    "jp": "どういたしまして\n趣味に合ったみたいだね{wait}",
-   "en": "",
+   "en": "You're welcome. Looks like it\nsuits your taste.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01977",
    "kind": "line",
    "jp": "こんなええもん、もろたからには\nうちもなんかお返しせえへんとな{wait}",
-   "en": "",
+   "en": "Now that I got somethin' this\nnice, I gotta give ya somethin'\nback.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0199E",
    "kind": "line",
    "jp": "いやいや、いいんだよ\n只深が喜んでくれただけで\nオレは満足さ{wait}",
-   "en": "",
+   "en": "No, no, it's fine. Seeing you\nhappy, Tadami, is all I need.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@019CE",
    "kind": "line",
    "jp": "さすが九峪はん\nなかなかうまいこと言いはるね\nでも、ほんまにおおきにな！{wait}",
-   "en": "",
+   "en": "That's Kutani-han for ya, always\nknowin' the smooth thing to say.\nBut really, thanks a bunch!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01A0C",
    "kind": "line",
    "jp": "やあ、只深\nちょっといいかな？{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01A2A",
    "kind": "line",
    "jp": "あら、九峪はん{wait}",
-   "en": "",
+   "en": "Oh, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01A3C",
    "kind": "line",
    "jp": "今日は天気もいいし\n今からどこかに遊びに行かないか？{wait}",
-   "en": "",
+   "en": "The weather's nice today. Wanna\ngo somewhere and have some fun?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01A8B",
    "kind": "line",
    "jp": "今日は特になんもないし……\nええですよ{wait}",
-   "en": "",
+   "en": "I ain't got nothin' special on\ntoday... Sure, why not.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01AAA",
    "kind": "line",
    "jp": "よかった\n断られたらどうしようかと思ったよ{wait}",
-   "en": "",
+   "en": "Great. I was worried what I'd do\nif you turned me down.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01ACE",
    "kind": "line",
    "jp": "それでは九峪はん\nどこに行きますの？{wait}",
-   "en": "",
+   "en": "So then, Kutani-han, where we\nheaded?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01E53",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1122,35 +1122,35 @@
    "id": "EVENT1/FIE_C_06@01E75",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Alright, today let's really kick\nback and relax.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01E98",
    "kind": "line",
    "jp": "そやね{wait}",
-   "en": "",
+   "en": "Yeah, s'pose so.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01EB1",
    "kind": "line",
    "jp": "今日はまあまあでしたな\nほな、帰りますか、九峪はん{wait}",
-   "en": "",
+   "en": "Today was so-so, I'd say. Well\nthen, shall we head back,\nKutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@01ED8",
    "kind": "line",
    "jp": "ああ\n（なんとか楽しんでは\n　くれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah. (Looks like she had a\ndecent time, at least.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01F1F",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1164,448 +1164,448 @@
    "id": "EVENT1/FIE_C_06@01F3B",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "",
+   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@01F78",
    "kind": "line",
    "jp": "……そやな……{wait}",
-   "en": "",
+   "en": "...Yeah, s'pose so...{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@01F95",
    "kind": "line",
    "jp": "……\nもう帰りまへんか、九峪はん……{wait}",
-   "en": "",
+   "en": "... Can't we go back now,\nKutani-han...?{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@01FB3",
    "kind": "line",
    "jp": "ああ、わかった……\n（うーん、この場所は\nあまり好きじゃなかったみたいだ）{wait}",
-   "en": "",
+   "en": "Yeah, got it... (Hmm, guess she\nwasn't too fond of this place.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02032",
    "kind": "line",
    "jp": "やっと着いたね{wait}",
-   "en": "",
+   "en": "We finally made it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02047",
    "kind": "line",
    "jp": "……はい\n実はうち……\nここ結構、気に入ってるんですわ{wait}",
-   "en": "",
+   "en": "...Yeah. Truth is... I'm real\nfond of this place.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@02070",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "",
+   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@020A2",
    "kind": "line",
    "jp": "……そうやね！{wait}",
-   "en": "",
+   "en": "...Yeah, ain't that right!{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@020BF",
    "kind": "line",
    "jp": "今日はえらい楽しかったわぁ……\nまた誘ってえな、九峪はん{wait}",
-   "en": "",
+   "en": "Today was a whole lotta fun...\nAsk me out again, Kutani-han.{wait}",
    "spk": "36:01D2"
   },
   {
    "id": "EVENT1/FIE_C_06@020EB",
    "kind": "line",
    "jp": "ああ、もちろんだよ\n（かなり喜んでくれたようだな）{wait}",
-   "en": "",
+   "en": "Yeah, of course. (Looks like she\nreally enjoyed it.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02152",
    "kind": "line",
    "jp": "すんまへんなぁ\nこれから訓練があるんですわ……{wait}",
-   "en": "",
+   "en": "Sorry 'bout this. I got trainin'\ncomin' up...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02178",
    "kind": "line",
    "jp": "すんまへんなぁ\nこれから会議があるんですわ……{wait}",
-   "en": "",
+   "en": "Sorry 'bout this. I got a\nmeetin' comin' up...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0219B",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "",
+   "en": "I see. Well, can't be helped,\nthen.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@021BA",
    "kind": "line",
    "jp": "またヒマがあるときに\n声かけてぇな{wait}",
-   "en": "",
+   "en": "Give me a holler next time you\ngot some free time, y'know.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02200",
    "kind": "line",
    "jp": "やあ、只深\n……どうしたんだ？\nまじまじと人の顔を見たりして{wait}",
-   "en": "",
+   "en": "Hey, Tadami. ...What's up? Why\nare you staring at my face like\nthat?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02231",
    "kind": "line",
    "jp": "九峪はんは神の遣いなんやろ？\nうち、前からひとつ聞いてみたい\nことがあったんやけど{wait}",
-   "en": "",
+   "en": "Kutani-han, you're the Messenger\nof the Gods, ain'tcha?{wait}There's somethin' I been meanin'\nto ask ya for a while now.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02269",
    "kind": "line",
    "jp": "ふーん？\nいいよ、なんでも聞きなよ{wait}",
-   "en": "",
+   "en": "Hm? Sure, ask me anything.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02288",
    "kind": "line",
    "jp": "ほな、九峪はん！\n商売で成功するコツを\n教えてもらえんやろか？{wait}",
-   "en": "",
+   "en": "Well then, Kutani-han! Would ya\nteach me the secret to makin' it\nbig in business?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@022B7",
    "kind": "line",
    "jp": "え？　商売で儲けるコツ？\nそれは専門外だなあ……そんなのが\nあったら、こっちが教えて欲しいよ{wait}",
-   "en": "",
+   "en": "Huh? The secret to making money\nin business? That's not really\nmy field...{wait}If there were such a thing, I'd\nwant someone to teach me!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@022FA",
    "kind": "line",
    "jp": "はあ……、神の遣いの九峪はんでも\n商売には暗いんでっか\nこれは意外でんなあ{wait}",
-   "en": "",
+   "en": "Huh... So even Kutani-han, the\nMessenger of the Gods, don't\nknow beans about business.{wait}Now that's a surprise.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02331",
    "kind": "line",
    "jp": "ねえ、只深\nもっと、他のことは訊かないの？\n趣味とか、好きな食べ物とかさ{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Don't you want to\nask about anything else? Like my\nhobbies, or my favorite food?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0236C",
    "kind": "line",
    "jp": "他のことでっか？\n興味がないことは\n訊こうとは思わんわ{wait}",
-   "en": "",
+   "en": "Somethin' else? I ain't gonna\nask about stuff I got no\ninterest in.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@02395",
    "kind": "line",
    "jp": "只深……まさかとは思うけど\n商売のことしか興味ないの？{wait}",
-   "en": "",
+   "en": "Tadami... don't tell me...\nBusiness is the only thing you\ncare about?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@023C4",
    "kind": "line",
    "jp": "せやな！\n商売人たるもの、と～ぜんですがな{wait}",
-   "en": "",
+   "en": "Yup! For a merchant, that's only\nna-tu-ral, y'know!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@023E7",
    "kind": "line",
    "jp": "そ、そうか、ははは……はは……\nうーん……只深がそれでいいなら\n止めやしないけどね{wait}",
-   "en": "",
+   "en": "R-right, hahaha... ha... Hmm...\nIf that's how you want it,\nTadami, I won't stop you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02418",
    "kind": "line",
    "jp": "でも、前途多難な感じ……\nはあ……{wait}",
-   "en": "",
+   "en": "Still, this looks like an uphill\nroad... Sigh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0243B",
    "kind": "line",
    "jp": "只深、もうかってるかい？{wait}",
-   "en": "",
+   "en": "Tadami, making a killing?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02456",
    "kind": "line",
    "jp": "ぼちぼちでんな{wait}",
-   "en": "",
+   "en": "Gettin' by, gettin' by.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@02468",
    "kind": "line",
    "jp": "今日、これからつき合わないか？{wait}",
-   "en": "",
+   "en": "Wanna hang out with me today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02487",
    "kind": "line",
    "jp": "ええ、いいですよ\nうちもひまですさかい{wait}",
-   "en": "",
+   "en": "Sure, fine by me. I got nothin'\nto do anyhow.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@024A6",
    "kind": "line",
    "jp": "そういえば只深は\nどんな生活をしてたんだい？{wait}",
-   "en": "",
+   "en": "Come to think of it, Tadami,\nwhat kind of life did you have\nbefore?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@024CD",
    "kind": "line",
    "jp": "そうでんなぁ……幼いころから\n商売人の養父と行商をしとったん\n旅から旅への毎日ですわ{wait}",
-   "en": "",
+   "en": "Lemme see... Ever since I was\nlittle, I went peddlin' with my\nfoster pa, a merchant.{wait}Every day was one trip after\nanother.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0250D",
    "kind": "line",
    "jp": "同じ年ごろの子と話すことが\n少なかったから、ずいぶん\nさみしい思いもしたっけ……{wait}",
-   "en": "",
+   "en": "I hardly ever got to talk to\nkids my own age, so I was pretty\nlonely sometimes...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02546",
    "kind": "line",
    "jp": "そっかあ……\nいつの世でも、転勤族は\n大変なんだなあ{wait}",
-   "en": "",
+   "en": "I see... I guess being a rolling\nstone is rough in any era.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02573",
    "kind": "line",
    "jp": "なんですのん？\n天……金属って？\nそれ、金目のもんでっか？{wait}",
-   "en": "",
+   "en": "Whazzat? A rollin'... stone? Is\nit a precious stone? Worth some\nmoney?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0259E",
    "kind": "line",
    "jp": "あ、ええと、金属じゃなくて……\n働く場所がすぐに変わる人のことを\n言うんだよ{wait}",
-   "en": "",
+   "en": "Uh, um, not that kind of\nstone... It means someone whose\nworkplace keeps changing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@025D3",
    "kind": "line",
    "jp": "でも、意外だなあ\n只深なら、だれとでもすぐに\n仲良くなれそうだけど{wait}",
-   "en": "",
+   "en": "But that's surprising. I'd have\nfigured you could make friends\nwith anyone in no time, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02608",
    "kind": "line",
    "jp": "そうでっしゃろか？\n同じ年ごろの子とは話題が\n合わへんもんやから……{wait}",
-   "en": "",
+   "en": "Ya think so? Kids my age and me\njust never had much to talk\nabout...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0263A",
    "kind": "line",
    "jp": "おっちゃんやおばちゃんとは\nすぐに仲良くなれるんやけど……{wait}",
-   "en": "",
+   "en": "Now, old fellas and old ladies,\nthem I can make friends with\nright off, but...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02663",
    "kind": "line",
    "jp": "はははっ\nそうか、よかった\nちょっと、心配しちゃったよ{wait}",
-   "en": "",
+   "en": "Hahaha! Okay, good. You had me a\nlittle worried there.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0268D",
    "kind": "line",
    "jp": "そりゃ、だてに長いこと商売人を\nやってるわけやおまへんで{wait}",
-   "en": "",
+   "en": "Well, I ain't been a merchant\nall these years for nothin',\ny'know.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@026B6",
    "kind": "line",
    "jp": "うちは、ひとりだけでも\n世の中わたってけますさかい\n心配せんでも大丈夫ですがな！{wait}",
-   "en": "",
+   "en": "I can get by in this world all\non my own, so don't you go\nworryin' 'bout me!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@026EE",
    "kind": "line",
    "jp": "そうかい\nまあ、オレもグチのひとつや\nふたつは聞いてやれるからさ{wait}",
-   "en": "",
+   "en": "Is that so? Well, I can at least\nlisten to you gripe once or\ntwice.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0271D",
    "kind": "line",
    "jp": "ええ、そのときはまた\nよろしゅうお願いします{wait}",
-   "en": "",
+   "en": "Sure, I'll be countin' on ya\nwhen that time comes.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@02744",
    "kind": "line",
    "jp": "あ、いたいた！　只深\nよかったら、少し話し相手に\nなってくれないか{wait}",
-   "en": "",
+   "en": "Ah, there you are! Tadami, if\nyou don't mind, could you keep\nme company for a bit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02778",
    "kind": "line",
    "jp": "はいな！\nそれくらい、お安い御用でんがな{wait}",
-   "en": "",
+   "en": "You betcha! That's no trouble at\nall, y'know!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@02798",
    "kind": "line",
    "jp": "「でんがな、まんがな」\nこっちへ来て、こんなひびきの\n言葉を聞くとは思わなかったな{wait}",
-   "en": "",
+   "en": "\"Ain't it, y'know, ain'tcha\"...{wait}Never thought I'd hear talk that\nsounds like that after coming\nhere.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@027D4",
    "kind": "line",
    "jp": "うちの言葉遣い\nそんなにヘンやろか？{wait}",
-   "en": "",
+   "en": "Is the way I talk really that\nweird?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@027F2",
    "kind": "line",
    "jp": "ヘンだとは思わないよ\nオレのいた世界にも\n只深と同じ口調の人はいるからね{wait}",
-   "en": "",
+   "en": "I don't think it's weird. There\nare people back in my world who\ntalk just like you, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0282D",
    "kind": "line",
    "jp": "へーえ、神の遣いさんの中にも\nうちと同じ言葉をしゃべる人が\nいてはるとは驚きやわ{wait}",
-   "en": "",
+   "en": "Whoa, so even among you\nMessengers of the Gods there's\nfolks talkin' like me?{wait}Now that's a shocker.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@02868",
    "kind": "line",
    "jp": "あ、ええと、それは……\nまあ、いろんなヤツがいるからね{wait}",
-   "en": "",
+   "en": "Ah, um, well, that's... Let's\njust say there are all kinds of\npeople.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02890",
    "kind": "line",
    "jp": "ふうん、そうでっか\nでも、九峪はん……お友だちと\n離れ離れでさみしくありまへんの？{wait}",
-   "en": "",
+   "en": "Huh, that so? But Kutani-han...\nDon't ya get lonely, bein' so\nfar from your friends?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@028C7",
    "kind": "line",
    "jp": "ん？　大丈夫だよ\nオレはひとりじゃない\nみんながいるからね{wait}",
-   "en": "",
+   "en": "Hm? I'm fine. I'm not alone.\nI've got everyone here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@028ED",
    "kind": "line",
    "jp": "それに、気がめいってるときでも\n只深と話してると、いつの間にか\n楽しくなってくるんだ{wait}",
-   "en": "",
+   "en": "Besides, even when I'm feeling\ndown, talking with you, Tadami,\ncheers me up before I know it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0292A",
    "kind": "line",
    "jp": "そやけど、楽しいちゅうことは\nおもろいってことやろ？{wait}",
-   "en": "",
+   "en": "Yeah, but \"cheers you up\" means\nI'm a laugh, right?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0294E",
    "kind": "line",
    "jp": "うちの話し方って\n色気がないんとちゃいますの？{wait}",
-   "en": "",
+   "en": "Ain't the way I talk just... not\nsexy at all?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02972",
    "kind": "line",
    "jp": "ちゃうちゃう！\nあっ、移っちゃったよ{wait}",
-   "en": "",
+   "en": "Nah, nah, it ain't! Ah, it\nrubbed off on me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02992",
    "kind": "line",
    "jp": "んなもん、伝染しまっかいな{wait}",
-   "en": "",
+   "en": "Get outta here, it ain't\ncatchin'!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@029AA",
    "kind": "line",
    "jp": "でも、その言葉遣いが\n只深のかわいらしさを\n引き立ててるんだよ{wait}",
-   "en": "",
+   "en": "But the way you talk really\nbrings out how cute you are,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@029DD",
    "kind": "line",
    "jp": "うちが、かわいい？　ホンマ？{wait}",
-   "en": "",
+   "en": "Me, cute? For real?{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@029F4",
    "kind": "line",
    "jp": "こんな純情な乙女になにいいますの\nうれしいこと言うてくれはって{wait}",
-   "en": "",
+   "en": "What're ya sayin' to an innocent\nmaiden like me? Sayin' such\nsweet things...{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@02A20",
    "kind": "line",
    "jp": "はは、でもこうやってると\nマンザイやってるみたいで\n楽しいよ{wait}",
-   "en": "",
+   "en": "Haha, but going back and forth\nlike this feels like we're doing\na comedy act. It's fun.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02A4D",
    "kind": "line",
    "jp": "まあ、うちも楽しいです{wait}",
-   "en": "",
+   "en": "Well, I'm havin' fun too.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@02A62",
    "kind": "line",
    "jp": "じゃあ、またつき合ってよ{wait}",
-   "en": "",
+   "en": "Then hang out with me again\nsometime.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1619,532 +1619,532 @@
    "id": "EVENT1/FIE_C_06@02A8F",
    "kind": "line",
    "jp": "やあ、只深……あれっ\n今日はなんだかごきげんななめだね\nどうかしたの？{wait}",
-   "en": "",
+   "en": "Hey, Tadami... Huh? You seem\nkind of grumpy today. Something\nwrong?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02ABD",
    "kind": "line",
    "jp": "どうもこうもありまっかいな！\n九峪はん、このごろムダな出費が\n多すぎまへんか{wait}",
-   "en": "",
+   "en": "\"Something wrong,\" he says!{wait}Kutani-han, ain't ya been\nwastin' way too much money\nlately?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@02AF1",
    "kind": "line",
    "jp": "ムダな出費？\nオレ、なんか大きな買い物したかな{wait}",
-   "en": "",
+   "en": "Wasting money? Did I make some\nbig purchase?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02B14",
    "kind": "line",
    "jp": "女の子を誘っては\n金を使いまくってるやないですか{wait}",
-   "en": "",
+   "en": "You're always askin' girls out\nand throwin' money around,\nain'tcha!{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@02B39",
    "kind": "line",
    "jp": "ああ、そのこと\nそれは、みんなの士気を\n高めるためだからな{wait}",
-   "en": "",
+   "en": "Oh, that. That's to raise\neveryone's morale.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02B5E",
    "kind": "line",
    "jp": "しょうがないでしょ\nなんとか処理しといてよ{wait}",
-   "en": "",
+   "en": "Can't be helped, right? Just\nsort it out somehow.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02B7C",
    "kind": "line",
    "jp": "んなこというて、九峪はんは\nうちと出かけるときは、そんなお金\n使おうともしないやないの！{wait}",
-   "en": "",
+   "en": "Don't gimme that!{wait}Kutani-han, when you go out with\nme, you don't even try to spend\nthat kinda money!{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@02BB6",
    "kind": "line",
    "jp": "だって、使おうとすると\nいつも怒るじゃないか！{wait}",
-   "en": "",
+   "en": "But whenever I try, you always\nget mad!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02BD7",
    "kind": "line",
    "jp": "使い道がまともなら\nなにも文句はおまへん{wait}",
-   "en": "",
+   "en": "If you spent it on somethin'\nsensible, I wouldn't have no\ncomplaints.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@02BF8",
    "kind": "line",
    "jp": "じゃあ、今度、二人で\n温泉にでも行って、豪遊する？{wait}",
-   "en": "",
+   "en": "Then next time, wanna go to a\nhot spring, just us two, and\nlive it up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02C22",
    "kind": "line",
    "jp": "それもいいけど……\nそんなお金があるんやったら\n現金でくれはる？{wait}",
-   "en": "",
+   "en": "That'd be nice, but... If ya got\nthat kinda money, how 'bout just\ngivin' me the cash?{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@02C4E",
    "kind": "line",
    "jp": "そ、それはダメ{wait}",
-   "en": "",
+   "en": "N-no, that's off the table.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02C65",
    "kind": "line",
    "jp": "なあ、只深{wait}",
-   "en": "",
+   "en": "Hey, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02C73",
    "kind": "line",
    "jp": "なんでっしゃろか？\n九峪はん{wait}",
-   "en": "",
+   "en": "What's that, Kutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02C8C",
    "kind": "line",
    "jp": "只深は趣味……\nいや……特技とかあるの？{wait}",
-   "en": "",
+   "en": "Tadami, do you have any\nhobbies... I mean... any special\nskills?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02CAD",
    "kind": "line",
    "jp": "一応、商売に必要なことは\n学んできたつもりですけど\n……そろばんとか……{wait}",
-   "en": "",
+   "en": "Well, I reckon I learned what a\nbody needs for business...\n...like the abacus and such...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02CE1",
    "kind": "line",
    "jp": "へえ……只深はこんな世の中でも\n習いごとをしてきてるんだね{wait}",
-   "en": "",
+   "en": "Huh... So even in a world like\nthis, you've been learning\nskills, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02D0A",
    "kind": "line",
    "jp": "こんな時代やさかい、生き残る\nためには、取り柄がなければ\nあかんのとちゃいまっか{wait}",
-   "en": "",
+   "en": "It's 'cause times are like this.{wait}If ya wanna survive, ya gotta\nhave some talent, ain't that\nright?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02D3B",
    "kind": "line",
    "jp": "なにか人より抜きんでてなければ\nさっさと戦いに狩り出されて\n犬死にするしかないんやもん{wait}",
-   "en": "",
+   "en": "If you ain't better than other\nfolks at somethin',{wait}they'll haul ya off to fight\nfirst thing, and you'll die for\nnothin'.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02D70",
    "kind": "line",
    "jp": "うちは商人だった養父に\n商売の心得を教わりましたがな\nそれこそ必死で{wait}",
-   "en": "",
+   "en": "My foster pa was a merchant, and\nhe taught me the ways of\nbusiness.{wait}I learned 'em like my life\ndepended on it.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02DA6",
    "kind": "line",
    "jp": "……女の子なのにそんな心配を\nしなきゃならないとはね{wait}",
-   "en": "",
+   "en": "...To think a girl has to worry\nabout stuff like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02DCA",
    "kind": "line",
    "jp": "んなこと、男やろうが女やろうが\n関係ないと思いますけど{wait}",
-   "en": "",
+   "en": "I don't reckon it matters one\nbit whether you're a man or a\nwoman.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@02DF2",
    "kind": "line",
    "jp": "そうなのかな{wait}",
-   "en": "",
+   "en": "I guess so.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02E04",
    "kind": "line",
    "jp": "只深、もうかってるかい？{wait}",
-   "en": "",
+   "en": "Tadami, making a killing?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02E19",
    "kind": "line",
    "jp": "ま、ぼちぼちでんな……\nで、今日はなんですか？{wait}",
-   "en": "",
+   "en": "Well, gettin' by, gettin' by...\nSo, what's up today?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02E3D",
    "kind": "line",
    "jp": "ちょっと二人でくつろがないか{wait}",
-   "en": "",
+   "en": "Wanna just kick back together\nfor a bit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02E54",
    "kind": "line",
    "jp": "ほなそうしまひょか{wait}",
-   "en": "",
+   "en": "Sure, let's do that.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02E69",
    "kind": "line",
    "jp": "そういえばちょっと聞きたいことが\nあったんですわ{wait}",
-   "en": "",
+   "en": "Come to think of it, there was\nsomethin' I wanted to ask ya.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02E8B",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02E97",
    "kind": "line",
    "jp": "うちて、みんなに、がめついと\n思われてるのとちゃうやろか？{wait}",
-   "en": "",
+   "en": "Ya don't think everybody sees me\nas greedy, do ya?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@02EBE",
    "kind": "line",
    "jp": "いや、それはそうだけど\nオレは見方を変えて\n堅実ということだと思ってるよ{wait}",
-   "en": "",
+   "en": "Well, they do, but I look at it\ndifferently. I think of it as\nbeing sensible.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02EEE",
    "kind": "line",
    "jp": "ホンマに？\nホンマにそう思いまっか？{wait}",
-   "en": "",
+   "en": "Honest? Ya honestly think so?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02F0A",
    "kind": "line",
    "jp": "男はね、華やかな女の子と\n遊び回るのも好きだけど\n一緒に暮らすということになれば…{wait}",
-   "en": "",
+   "en": "See, guys like running around\nwith flashy girls, but when it\ncomes to living together...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02F42",
    "kind": "line",
    "jp": "安心して家計を任せられる\nシッカリ者の奥さんを選ぶ\n……ものじゃないかな{wait}",
-   "en": "",
+   "en": "they pick a level-headed wife\nthey can trust with the money...\n...don't you think?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02F77",
    "kind": "line",
    "jp": "ふうん……そんなもんかいな？\nホンマにそうなら嬉しいんやけど{wait}",
-   "en": "",
+   "en": "Hmm... That how it works? If\nit's really so, I'd be real\nhappy.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@02F9F",
    "kind": "line",
    "jp": "それに……女王になれる人物ならば\nフツーの人とはどっか違う\nフシギな一面があるもんさ{wait}",
-   "en": "",
+   "en": "Besides... anyone who can become\nqueen{wait}is bound to have some strange\nside that sets her apart from\nordinary people.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@02FD8",
    "kind": "line",
    "jp": "さっすが、九峪はん！\n総大将たる人の言うことは\n他の人とはちゃいまんなあ{wait}",
-   "en": "",
+   "en": "That's Kutani-han for ya! What a\ncommander says sure ain't like\nwhat other folks say!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@03008",
    "kind": "line",
    "jp": "こないして九峪はんと話してると\nこんな自分にも自信が持てるような\n気がしてくるわ{wait}",
-   "en": "",
+   "en": "Talkin' with you like this,\nKutani-han,{wait}I start feelin' like even\nsomeone like me can have some\nconfidence.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@0303C",
    "kind": "line",
    "jp": "九峪はんには女をそんな気にさせる\n力があるのかもしれへんな{wait}",
-   "en": "",
+   "en": "Maybe you got some kinda power,\nKutani-han, that makes a girl\nfeel that way.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@03066",
    "kind": "line",
    "jp": "そういう只深だって\nオレをリッパな男みたいな気に\nさせてくれてるよ{wait}",
-   "en": "",
+   "en": "Look who's talking, Tadami. You\nmake me feel like I'm some kind\nof great guy.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03093",
    "kind": "line",
    "jp": "そうか、なんか九峪はんとは\nホンマにウマがあいそうやな\nそれに……{wait}",
-   "en": "",
+   "en": "Is that so? Seems you and me\nreally hit it off, Kutani-han.\nAnd besides...{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@030BF",
    "kind": "line",
    "jp": "それに？{wait}",
-   "en": "",
+   "en": "Besides?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@030CA",
    "kind": "line",
    "jp": "……うふふ\nないしょや！{wait}",
-   "en": "",
+   "en": "...Hehe. That's a secret!{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@030E6",
    "kind": "line",
    "jp": "只深、また金を数えてるのか{wait}",
-   "en": "",
+   "en": "Tadami, counting money again?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@030FE",
    "kind": "line",
    "jp": "……九峪はんは、どうしてうちが\nお金の勘定ばかりしてると\n思います？{wait}",
-   "en": "",
+   "en": "...Kutani-han, why d'ya think\nI'm always countin' money?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0312F",
    "kind": "line",
    "jp": "さあ、どうしてかな{wait}",
-   "en": "",
+   "en": "Hmm, I wonder why.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0313F",
    "kind": "line",
    "jp": "うち、怖いんです{wait}",
-   "en": "",
+   "en": "I'm scared, y'see.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@03151",
    "kind": "line",
    "jp": "怖い？{wait}",
-   "en": "",
+   "en": "Scared?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0315C",
    "kind": "line",
    "jp": "人が殺し合うのが\n怖いんです{wait}",
-   "en": "",
+   "en": "Scared of people killin' each\nother.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@03171",
    "kind": "line",
    "jp": "こうしてお金を数えてるときだけ\n怖さを忘れることができますねん\nうち、臆病なんやね{wait}",
-   "en": "",
+   "en": "Only when I'm countin' money\nlike this can I forget how\nscared I am.{wait}I'm a real coward, ain't I.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@031A9",
    "kind": "line",
    "jp": "そんなことはない\nオレだって戦いが怖いときもあるさ\nでも、安心したよ……{wait}",
-   "en": "",
+   "en": "That's not true. I get scared of\nbattle sometimes too. But I'm\nrelieved...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@031D6",
    "kind": "line",
    "jp": "只深にも女の子らしいところが\nあって{wait}",
-   "en": "",
+   "en": "...to see you've got a girlish\nside too, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@031F2",
    "kind": "line",
    "jp": "それ、どういう意味やの{wait}",
-   "en": "",
+   "en": "Now what's that supposed to\nmean?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@03208",
    "kind": "line",
    "jp": "だって、お金ばかり数えてると\n守銭奴みたいに思われがちだろ？{wait}",
-   "en": "",
+   "en": "Well, if you're always counting\nmoney, people tend to take you\nfor a miser, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03233",
    "kind": "line",
    "jp": "そうですな　なかなかうちを\nわかってくれるお人はおりまへん\nでも、九峪はんは別や{wait}",
-   "en": "",
+   "en": "S'pose so. Hardly anybody really\ngets me. But you're different,\nKutani-han.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@03268",
    "kind": "line",
    "jp": "オレは別かい？{wait}",
-   "en": "",
+   "en": "I'm different?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03277",
    "kind": "line",
    "jp": "ええ、うちをようわかってはる\nちょっと怖いくらいやわ{wait}",
-   "en": "",
+   "en": "Yeah, ya understand me real\nwell. It's almost a little\nscary.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0329B",
    "kind": "line",
    "jp": "怖がらなくてもいいじゃないか{wait}",
-   "en": "",
+   "en": "There's no need to be scared, is\nthere?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@032B2",
    "kind": "line",
    "jp": "ううん、そうやな……\n九峪はんは、うちを裏切るような\nお人やないよね？{wait}",
-   "en": "",
+   "en": "Mm, s'pose so... Kutani-han, you\nain't the type to betray me, are\nya?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@032E3",
    "kind": "line",
    "jp": "えっ？\nああ、そうだよ{wait}",
-   "en": "",
+   "en": "Huh? Oh, yeah, that's right.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@032F5",
    "kind": "line",
    "jp": "今日は楽しかったわ、おおきに\nまた会いに来てください{wait}",
-   "en": "",
+   "en": "I had fun today, thanks a bunch.\nCome see me again, y'hear?{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0331D",
    "kind": "line",
    "jp": "ああ、そうするよ{wait}",
-   "en": "",
+   "en": "Yeah, I will.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03331",
    "kind": "line",
    "jp": "さて只深はどこかな？{wait}",
-   "en": "",
+   "en": "Now, where's Tadami?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@03344",
    "kind": "line",
    "jp": "只深様は倉庫に\nいらっしゃいました{wait}",
-   "en": "",
+   "en": "Tadami-sama was in the\nstorehouse.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@03361",
    "kind": "line",
    "jp": "なるほど倉庫ね{wait}",
-   "en": "",
+   "en": "The storehouse, huh.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@03376",
    "kind": "line",
    "jp": "よっ、只深\nむずかしい顔して、仕事中かい{wait}",
-   "en": "",
+   "en": "Yo, Tadami. Serious face... You\nworking?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03397",
    "kind": "line",
    "jp": "九峪はん\n気が散るから、少しの間\nそっとしといてくれまへんか？{wait}",
-   "en": "",
+   "en": "Kutani-han, you're distractin'\nme. Could ya leave me be for a\nbit?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@033C5",
    "kind": "line",
    "jp": "ソロバンをはじいてる人を見ると\n横から玉をつつきたくなるんだ\nツン！　なんちゃって{wait}",
-   "en": "",
+   "en": "Whenever I see someone using an\nabacus, I wanna poke the beads.\n*Poke!*{wait}Just kidding.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@033F9",
    "kind": "line",
    "jp": "もう、しゃあないお人やわ\nわかりました\nうちも、ちょっと息抜きしますわ{wait}",
-   "en": "",
+   "en": "Honestly, you're hopeless. Fine.\nI'll take a little breather too.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03428",
    "kind": "line",
    "jp": "ああ、ごめんね\nジャマしちゃって{wait}",
-   "en": "",
+   "en": "Ah, sorry. I got in your way.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03440",
    "kind": "line",
    "jp": "いえいえ{wait}",
-   "en": "",
+   "en": "Nah, nah.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0344D",
    "kind": "line",
    "jp": "へえ、そろばんか\nなつかしいな{wait}",
-   "en": "",
+   "en": "Huh, an abacus. Brings back\nmemories.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03463",
    "kind": "line",
    "jp": "九峪はんもやったことあるんですか{wait}",
-   "en": "",
+   "en": "You done this before too,\nKutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0347E",
    "kind": "line",
    "jp": "ああ、子供の頃、少し習わされたよ\nどれどれ……{wait}",
-   "en": "",
+   "en": "Yeah, they made me take lessons\nas a kid. Let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@034A4",
    "kind": "line",
    "jp": "あっ、九峪はん……{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han...{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@034B8",
    "kind": "line",
    "jp": "これ苦手だったんだよな{wait}",
-   "en": "",
+   "en": "I was always bad at this.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2158,308 +2158,308 @@
    "id": "EVENT1/FIE_C_06@034D9",
    "kind": "line",
    "jp": "どうしたの只深？{wait}",
-   "en": "",
+   "en": "What's wrong, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@034EA",
    "kind": "line",
    "jp": "えっ？\nあっ、うち\nそろそろもどらんと{wait}",
-   "en": "",
+   "en": "Huh? Ah, I... I oughta be\ngettin' back.{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@03506",
    "kind": "line",
    "jp": "あっ、ごめんね{wait}",
-   "en": "",
+   "en": "Ah, sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03514",
    "kind": "line",
    "jp": "九峪はん……\n今日は来てくれはっておおきに\nまた来て下さいね{wait}",
-   "en": "",
+   "en": "Kutani-han... Thanks a bunch for\ncomin' today. Come again,\ny'hear?{wait}",
    "spk": "36:01D2"
   },
   {
    "id": "EVENT1/FIE_C_06@03542",
    "kind": "line",
    "jp": "ああ{wait}",
-   "en": "",
+   "en": "Yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03550",
    "kind": "line",
    "jp": "只深、いるかい{wait}",
-   "en": "",
+   "en": "Tadami, you here?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@03560",
    "kind": "line",
    "jp": "只深様はおでかけに\nなられました{wait}",
-   "en": "",
+   "en": "Tadami-sama has gone out.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@0357A",
    "kind": "line",
    "jp": "そうか、ありがとう{wait}",
-   "en": "",
+   "en": "I see. Thanks.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@0358F",
    "kind": "line",
    "jp": "あれ只深のようだけど\nずいぶん機嫌が悪そうだな{wait}",
-   "en": "",
+   "en": "Isn't that Tadami? She looks\nlike she's in a really bad mood.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@035B3",
    "kind": "line",
    "jp": "これは九峪はん\nええとこでお会いしましたわ{wait}",
-   "en": "",
+   "en": "Well, Kutani-han. Ain't this\ngood timin'.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@035D4",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@035E0",
    "kind": "line",
    "jp": "こんなところで\nなに、油売っとるんや！{wait}",
-   "en": "",
+   "en": "What're ya doin' loafin' around\nin a place like this!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@035FE",
    "kind": "line",
    "jp": "ちがうよ！\n只深を探しに来たんだよ{wait}",
-   "en": "",
+   "en": "I'm not! I came looking for you,\nTadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0361A",
    "kind": "line",
    "jp": "そんなノンキなこと言うとる場合と\nちゃいまんがな\n台所が火の車やっちゅうのに……{wait}",
-   "en": "",
+   "en": "This ain't the time to be so\ncarefree!{wait}Our coffers are burnin' up as it\nis...{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@0364C",
    "kind": "line",
    "jp": "どこぞの城でも攻め落として\nなんぼか稼いできて欲しいわ{wait}",
-   "en": "",
+   "en": "I wish you'd go take some castle\nand bring back a bit of money.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@03677",
    "kind": "line",
    "jp": "わ、わかったよ\nよし、城攻めにがんばるか{wait}",
-   "en": "",
+   "en": "O-okay, I get it. Right, time to\ngo storm a castle.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03694",
    "kind": "line",
    "jp": "ぶつぶつ……{wait}",
-   "en": "",
+   "en": "*Grumble, grumble*...{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@036A4",
    "kind": "line",
    "jp": "ふう、只深は機嫌が悪いときは\nうるさいな{wait}",
-   "en": "",
+   "en": "Phew, Tadami sure nags when\nshe's in a bad mood.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@036CD",
    "kind": "line",
    "jp": "只深！\nちょうどいいところで会ったよ{wait}",
-   "en": "",
+   "en": "Tadami! Great timing.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@036E5",
    "kind": "line",
    "jp": "オレ、なんだか腹が\nへっちゃってさ……\nなにか食べさせてくれない？{wait}",
-   "en": "",
+   "en": "I'm kinda starving here... Could\nyou get me something to eat?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03710",
    "kind": "line",
    "jp": "なにをおっしゃいますやら\nロクに働かないモンに食わせる\nメシなどありまへんで！{wait}",
-   "en": "",
+   "en": "What're ya sayin'? There ain't\nno food for folks who don't do a\nlick of work!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03742",
    "kind": "line",
    "jp": "なんだよ、その言い方！{wait}",
-   "en": "",
+   "en": "Hey, what's with that tone!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03756",
    "kind": "line",
    "jp": "女の子の尻を追いかけるばかりで\nなに一つご自分の務めを\n果たそうともしてへんやないの{wait}",
-   "en": "",
+   "en": "All you do is chase girls'\nbehinds!{wait}You ain't even tryin' to do one\nbit of your own job!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03791",
    "kind": "line",
    "jp": "オレが？　いつ、さぼったって？\nオレは、いたってマジメに……{wait}",
-   "en": "",
+   "en": "Me? When did I ever slack off?\nI'm totally serious about--{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@037B8",
    "kind": "line",
    "jp": "マジメに、他の女の子を口説いて\nはるってこと？\nそうやろとは思っとったけど……{wait}",
-   "en": "",
+   "en": "Serious about sweet-talkin'\nother girls, ya mean? I figured\nas much...{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@037EE",
    "kind": "line",
    "jp": "そんな、そういう意味じゃないよ！\nたまには息抜きだって必要だろ？\nしょうがないじゃんか{wait}",
-   "en": "",
+   "en": "Come on, that's not what I\nmeant! Everyone needs a breather\nnow and then, right?{wait}It can't be helped!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03828",
    "kind": "line",
    "jp": "そうやって言い訳しはるんか\nこれ以上、なまける気なら\n夕飯も抜きにしまっせ！{wait}",
-   "en": "",
+   "en": "So that's your excuse, huh? If\nyou're gonna slack off any more,{wait}ya can forget about supper too!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03873",
    "kind": "line",
    "jp": "只深の機嫌しだいで飯抜きに\nされちゃ、たまらんな{wait}",
-   "en": "",
+   "en": "Skipping meals whenever Tadami's\nin a mood? I can't take that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@038A1",
    "kind": "line",
    "jp": "只深\n一働きしてきたぜ{wait}",
-   "en": "",
+   "en": "Tadami, I just put in some real\nwork.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@038B8",
    "kind": "line",
    "jp": "ほんで、ぶっちゃけた話\nなんぼ稼いできてくれましたん？{wait}",
-   "en": "",
+   "en": "So, let's talk straight. How\nmuch did ya bring in?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@038E0",
    "kind": "line",
    "jp": "おいおい、戦利品を気にかける前に\nこっちが生きて戻ったことを\n喜んでくれてもいいんじゃないか{wait}",
-   "en": "",
+   "en": "Hey, hey, before you fuss over\nthe loot,{wait}couldn't you at least be glad I\nmade it back alive?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0391E",
    "kind": "line",
    "jp": "そないなこと、見ればわかります\nそれより、金目のモノ\nありましたんかいな{wait}",
-   "en": "",
+   "en": "I can see that just fine by\nlookin'. More to the point, find\nanything valuable?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03947",
    "kind": "line",
    "jp": "戦いをしかけるのにも元手が\nかかってますんやで{wait}",
-   "en": "",
+   "en": "Pickin' a fight costs money too,\ny'know.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03964",
    "kind": "line",
    "jp": "まさか……\n手ぶらで戻って来たんや\nないでっしゃろな{wait}",
-   "en": "",
+   "en": "Don't tell me... ya came back\nempty-handed?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@0398B",
    "kind": "line",
    "jp": "あ、ああ\nそれは後で報告するよ{wait}",
-   "en": "",
+   "en": "Uh, y-yeah. I'll report on that\nlater.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@039A4",
    "kind": "line",
    "jp": "しっかり頼むで！{wait}",
-   "en": "",
+   "en": "I'm countin' on ya!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@039B6",
    "kind": "line",
    "jp": "ああ\n（こりゃ口説くどころじゃないな）{wait}",
-   "en": "",
+   "en": "Yeah. (Hitting on her is out of\nthe question here.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@039DE",
    "kind": "line",
    "jp": "只深、ちょっといいかな{wait}",
-   "en": "",
+   "en": "Tadami, got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@039F2",
    "kind": "line",
    "jp": "ああ、そういえば\n九峪はんにひとつ訊いておきたい\nことがあるんやけど{wait}",
-   "en": "",
+   "en": "Oh, come to think of it, there's\nsomethin' I been wantin' to ask\nya, Kutani-han.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@03A20",
    "kind": "line",
    "jp": "なんだい、あらたまって{wait}",
-   "en": "",
+   "en": "What is it? You're being awfully\nformal.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03A32",
    "kind": "line",
    "jp": "九峪はんが一番大事にしてる\n宝ってなんですの？{wait}",
-   "en": "",
+   "en": "What's the treasure you hold\ndearest, Kutani-han?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@03A59",
    "kind": "line",
    "jp": "オレの宝？{wait}",
-   "en": "",
+   "en": "My treasure?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03A66",
    "kind": "line",
    "jp": "心の中の宝物でもいいですわ……{wait}",
-   "en": "",
+   "en": "Could be a treasure in your\nheart, too...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@03A82",
    "kind": "line",
    "jp": "そうだな\nそういう意味じゃ只深も\nオレの宝だな{wait}",
-   "en": "",
+   "en": "Let's see... In that sense,\nyou're one of my treasures,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2473,203 +2473,203 @@
    "id": "EVENT1/FIE_C_06@03AB2",
    "kind": "line",
    "jp": "オレの下で戦ってくれる\n兵士の一人一人が宝なんだ\nだから誰一人、失いたくないんだよ{wait}",
-   "en": "",
+   "en": "Every single soldier fighting\nunder me is a treasure.{wait}That's why I don't want to lose\neven one of them.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03AEF",
    "kind": "line",
    "jp": "……九峪はん、うちは、うちは今\nモーレツに感動してまっせ\n九峪はんはやっぱり神の遣いや{wait}",
-   "en": "",
+   "en": "...Kutani-han, I... I'm moved\nsomethin' fierce right now.{wait}You really are the Messenger of\nthe Gods.{wait}",
    "spk": "36:01C9"
   },
   {
    "id": "EVENT1/FIE_C_06@03B2A",
    "kind": "line",
    "jp": "よっ、憎いお方や！{wait}",
-   "en": "",
+   "en": "Oh, you smooth devil, you!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@03B3E",
    "kind": "line",
    "jp": "そんなにヨイショしても\nなにも出ないぞ！{wait}",
-   "en": "",
+   "en": "Butter me up all you want,\nyou're not getting anything!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03B5B",
    "kind": "line",
    "jp": "あっ、やっぱり？{wait}",
-   "en": "",
+   "en": "Aw, figured as much?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03B73",
    "kind": "line",
    "jp": "やあ、只深\nこんなところにいたのか{wait}",
-   "en": "",
+   "en": "Hey, Tadami. So this is where\nyou were.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03B89",
    "kind": "line",
    "jp": "……いつも、思うんだけど\nその服、似合ってるね{wait}",
-   "en": "",
+   "en": "...I always think this, but\nthose clothes look good on you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03BAB",
    "kind": "line",
    "jp": "そりゃ、どうも\n九峪はんも、あいかわらず\n口がお上手でんな{wait}",
-   "en": "",
+   "en": "Well, thanks. Smooth-talkin' as\never, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@03BD6",
    "kind": "line",
    "jp": "その服を着て\nこうして庭で花を眺めてる只深って\nなんかすごくはまってるなあ{wait}",
-   "en": "",
+   "en": "Tadami in those clothes, looking\nat the flowers in the garden\nlike this...{wait}It just really suits you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03C09",
    "kind": "line",
    "jp": "まさか、それって……\nうちがガキっぽいって\nいう意味ですのん？{wait}",
-   "en": "",
+   "en": "Don't tell me... you're sayin' I\nlook like a little kid?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03C2F",
    "kind": "line",
    "jp": "それは女心を踏みにじるような\nもの言いでっせ！{wait}",
-   "en": "",
+   "en": "That kinda talk tramples all\nover a girl's heart, y'know!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03C53",
    "kind": "line",
    "jp": "そんな！\nオレはそんな只深の\nあどけない顔が好きだから……{wait}",
-   "en": "",
+   "en": "No way! It's 'cause I like that\ninnocent face of yours,\nTadami...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03C7B",
    "kind": "line",
    "jp": "九峪はん　うちは背も低いし\n子供みたいな顔かもしれん\nそやけど、そやけど……{wait}",
-   "en": "",
+   "en": "Kutani-han, I may be short, and\nI may have a face like a kid's.{wait}But... but...{wait}",
    "spk": "36:01C5"
   },
   {
    "id": "EVENT1/FIE_C_06@03CAB",
    "kind": "line",
    "jp": "恋の苦しみも哀しみも\n知ってる、大人の女です{wait}",
-   "en": "",
+   "en": "I'm a grown woman who knows the\npain and sorrow of love!{wait}",
    "spk": "36:01C5"
   },
   {
    "id": "EVENT1/FIE_C_06@03CD0",
    "kind": "line",
    "jp": "大ゲサだなあ\nもう……悪かった！\nオレが悪かったよ{wait}",
-   "en": "",
+   "en": "You're overdoing it... Okay,\nokay... I'm sorry! My bad!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03CF4",
    "kind": "line",
    "jp": "あやまってもろても\n仕方ありまへん\nここは現金で話つけましょか{wait}",
-   "en": "",
+   "en": "Apologies won't do me no good.\nHow 'bout we settle this in\ncash?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03D21",
    "kind": "line",
    "jp": "こら、調子に乗るなよ{wait}",
-   "en": "",
+   "en": "Hey, don't push your luck.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03D35",
    "kind": "line",
    "jp": "ちぇ、あかんかったか{wait}",
-   "en": "",
+   "en": "Tch, no dice, huh.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03D49",
    "kind": "line",
    "jp": "まったく、只深は……{wait}",
-   "en": "",
+   "en": "Geez, Tadami...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03D65",
    "kind": "line",
    "jp": "只深、いつも暗い部屋で\n金ばかり数えてると\nまいっちゃうぜ{wait}",
-   "en": "",
+   "en": "Tadami, always counting money in\na dark room like that'll wear\nyou down.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03D8D",
    "kind": "line",
    "jp": "たまには外へ\nいい空気吸いに\n行かないか？{wait}",
-   "en": "",
+   "en": "Wanna go outside for some fresh\nair once in a while?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03DAE",
    "kind": "line",
    "jp": "はいはい\nそのうちおつきあいします{wait}",
-   "en": "",
+   "en": "Yeah, yeah. I'll go with ya one\nof these days.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@03DC2",
    "kind": "line",
    "jp": "けど、今はそれどころか\n数える金も満足にないんや{wait}",
-   "en": "",
+   "en": "But right now, I ain't even got\nenough money to count.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@03DE8",
    "kind": "line",
    "jp": "金なら後でなんとかするからさ\nどっか行こうよ{wait}",
-   "en": "",
+   "en": "I'll figure out the money later.\nLet's go somewhere.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03E08",
    "kind": "line",
    "jp": "んなこと言うて、金がなんとか\nなったためしはおまへん\nこれでは戦いにも勝てまへんで{wait}",
-   "en": "",
+   "en": "Ya say that, but the money ain't\nnever once worked itself out.{wait}At this rate we won't win no\nbattles either.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03E3E",
    "kind": "line",
    "jp": "ちぇ、イヤだね、貧乏は\n女の子とデートもできないんだから{wait}",
-   "en": "",
+   "en": "Tch, being broke stinks. I can't\neven take a girl on a date.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03E66",
    "kind": "line",
    "jp": "そう思たら\nどこぞで一稼ぎして\n来たらどないです{wait}",
-   "en": "",
+   "en": "If that's how ya feel, why not\ngo earn a bit somewhere?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@03E8C",
    "kind": "line",
    "jp": "……\n（かわいくないヤツ）{wait}",
-   "en": "",
+   "en": "... (What a brat.){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03EA7",
    "kind": "line",
    "jp": "さてと、今日も只深のところに\n行ってみるか{wait}",
-   "en": "",
+   "en": "Okay, guess I'll drop by\nTadami's place again today.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2683,105 +2683,105 @@
    "id": "EVENT1/FIE_C_06@03ED1",
    "kind": "line",
    "jp": "炊事場から火が出たぞ！\nこのままでは倉庫に燃え移るぞ！{wait}",
-   "en": "",
+   "en": "Fire in the kitchen! At this\nrate it'll spread to the\nstorehouse!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@03F01",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT1/FIE_C_06@03F17",
    "kind": "line",
    "jp": "みんな無事か？{wait}",
-   "en": "",
+   "en": "Is everyone okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03F27",
    "kind": "line",
    "jp": "はい、しかし只深様が\n倉庫の中に取り残されております{wait}",
-   "en": "",
+   "en": "Yes, but Tadami-sama is trapped\ninside the storehouse!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@03F52",
    "kind": "line",
    "jp": "只深が!?\nちょっと待て！{wait}",
-   "en": "",
+   "en": "Tadami!? Hang on!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03F69",
    "kind": "line",
    "jp": "あっ、九峪様、危険です！{wait}",
-   "en": "",
+   "en": "Ah, Kutani-sama, it's dangerous!{wait}",
    "spk": "47:01F6"
   },
   {
    "id": "EVENT1/FIE_C_06@03F88",
    "kind": "line",
    "jp": "あかん　蔵が燃えたら\n貴重な物資が灰になってしまう\n早う火を消さんと！{wait}",
-   "en": "",
+   "en": "Oh no, if the storehouse burns,\nall our precious supplies'll go\nup in ash!{wait}Gotta put the fire out quick!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03FBE",
    "kind": "line",
    "jp": "ゴホッゴホッゴホッ……\n只深ぃー！　ただみーぃ！{wait}",
-   "en": "",
+   "en": "*Cough, cough, cough*...\nTadamiii! Tadamiiii!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@03FE4",
    "kind": "line",
    "jp": "アカン、九峪はんの声がしてきた\nもううちも終わりやな{wait}",
-   "en": "",
+   "en": "Oh no, I'm hearin' Kutani-han's\nvoice. I'm done for, ain't I...{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0400B",
    "kind": "line",
    "jp": "只深！　無事か？{wait}",
-   "en": "",
+   "en": "Tadami! Are you okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0401E",
    "kind": "line",
    "jp": "えっ、九峪はん？\nホンマもんか\nよかった……{wait}",
-   "en": "",
+   "en": "Huh? Kutani-han? The real you?\nThank goodness...{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0403F",
    "kind": "line",
    "jp": "只深、しっかりしろ！\nほら、逃げるぞ{wait}",
-   "en": "",
+   "en": "Tadami, hang in there! Come on,\nwe're getting out!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04069",
    "kind": "line",
    "jp": "もう、大丈夫だ、只深{wait}",
-   "en": "",
+   "en": "You're safe now, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0407F",
    "kind": "line",
    "jp": "……ああ、倉庫が焼けてしもた{wait}",
-   "en": "",
+   "en": "...Oh, the storehouse burned\ndown.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04099",
    "kind": "line",
    "jp": "なに、言ってるんだよ\n倉庫なんてどうでもいいだろ！\nそれより只深、無事でよかった{wait}",
-   "en": "",
+   "en": "What are you saying? Who cares\nabout the storehouse!{wait}What matters is you're safe,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2795,154 +2795,154 @@
    "id": "EVENT1/FIE_C_06@040E7",
    "kind": "line",
    "jp": "どうしたんだい、只深\n不景気な顔して{wait}",
-   "en": "",
+   "en": "What's wrong, Tadami? You look\nlike business is bad.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04106",
    "kind": "line",
    "jp": "不景気な顔にしたのは\nどこのお人や？{wait}",
-   "en": "",
+   "en": "And who d'ya think made business\nbad?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@04126",
    "kind": "line",
    "jp": "そう、つっかかるなよ{wait}",
-   "en": "",
+   "en": "Don't snap at me like that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04137",
    "kind": "line",
    "jp": "こんなお人に尽くしてきたうちは\nなんて不幸な女やろか{wait}",
-   "en": "",
+   "en": "What a miserable woman I am,\nslavin' away for someone like\nyou.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@0415E",
    "kind": "line",
    "jp": "それはオレのせいなのか？{wait}",
-   "en": "",
+   "en": "That's my fault?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04171",
    "kind": "line",
    "jp": "こりゃ、あきれたお人やこと{wait}",
-   "en": "",
+   "en": "Well, if you ain't a piece of\nwork.{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@04182",
    "kind": "line",
    "jp": "だいたい甲斐性もないくせに\nやたら女の子を誘いまくり\nうちにまで誘いをかけるやなんて{wait}",
-   "en": "",
+   "en": "You ain't got no means to speak\nof, yet you go askin' girls out\nleft and right,{wait}and you even try it on me!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@041B5",
    "kind": "line",
    "jp": "九峪はん！\nもうアンタとはやってられんわ\n今後、二度と誘わんといて下さい{wait}",
-   "en": "",
+   "en": "Kutani-han! I can't put up with\nyou no more!{wait}Don't you ever ask me out again!{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@041EA",
    "kind": "line",
    "jp": "わかったよ……\nこれからは総大将として\n只深に協力をお願いするよ{wait}",
-   "en": "",
+   "en": "Got it... From now on, I'll just\nask for your help as commander,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04222",
    "kind": "line",
    "jp": "只深、今はひまかな？{wait}",
-   "en": "",
+   "en": "Tadami, you free right now?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04236",
    "kind": "line",
    "jp": "どないしました？{wait}",
-   "en": "",
+   "en": "What's up?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04247",
    "kind": "line",
    "jp": "ちょっと遊びに行かないか？{wait}",
-   "en": "",
+   "en": "Wanna go have some fun?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0425E",
    "kind": "line",
    "jp": "ああ、その話はやめにしましょ{wait}",
-   "en": "",
+   "en": "Ah, let's drop that subject.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04276",
    "kind": "line",
    "jp": "えっ、どうしてだい？{wait}",
-   "en": "",
+   "en": "Huh? Why?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04287",
    "kind": "line",
    "jp": "今はそんなことやっとる場合ですか\nうちは耶麻台国の\n復興しか考えてまへん{wait}",
-   "en": "",
+   "en": "Is this really the time for\nthat?{wait}All I'm thinkin' about is\nrestorin' Yamatai.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@042BE",
    "kind": "line",
    "jp": "確かにそうだけど……{wait}",
-   "en": "",
+   "en": "That's true, but...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@042D0",
    "kind": "line",
    "jp": "くどい！\nもうやめにしてください{wait}",
-   "en": "",
+   "en": "Enough! Please, just drop it.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@042E3",
    "kind": "line",
    "jp": "まあ、うちは九峪はんの仲間\nこれでええやないですか？{wait}",
-   "en": "",
+   "en": "Look, I'm your comrade,\nKutani-han. Ain't that good\nenough?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0430A",
    "kind": "line",
    "jp": "わかった\nこれからはそうしよう\n協力を頼むよ{wait}",
-   "en": "",
+   "en": "Got it. That's how it'll be from\nnow on. I'm counting on your\nhelp.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0432A",
    "kind": "line",
    "jp": "おおきに{wait}",
-   "en": "",
+   "en": "Thanks a bunch.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0433E",
    "kind": "line",
    "jp": "やあ、只深\nなんだ、嵩虎も一緒かい？{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Huh, Suko's with\nyou too?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0435D",
    "kind": "line",
    "jp": "実は、九峪はんに\nお伝えしておきたいことが\nありまして{wait}",
-   "en": "",
+   "en": "Truth is, there's somethin' I\nwanted to tell ya, Kutani-han.{wait}",
    "spk": "36:01C3"
   },
   {
@@ -2956,126 +2956,126 @@
    "id": "EVENT1/FIE_C_06@0438E",
    "kind": "line",
    "jp": "恥ずかしながら\nそういうことになりました{wait}",
-   "en": "",
+   "en": "Embarrassing as it is... that's\nhow things turned out.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@043AA",
    "kind": "line",
    "jp": "うち、今日からこの嵩虎はんと\nおつきあいさせてもらいます{wait}",
-   "en": "",
+   "en": "Startin' today, I'm goin' steady\nwith Suko-han here.{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@043D3",
    "kind": "line",
    "jp": "あ……そう{wait}",
-   "en": "",
+   "en": "Oh... I see.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@043DF",
    "kind": "line",
    "jp": "嵩虎はんは優しくて、金回りも\nよさそうやし……この人こそ\nうちが求めてた人やったんです{wait}",
-   "en": "",
+   "en": "Suko-han is kind, and looks like\nhe's got money to spare...{wait}He's just the man I been lookin'\nfor.{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@04419",
    "kind": "line",
    "jp": "いやぁ……{wait}",
-   "en": "",
+   "en": "Oh, well...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@04426",
    "kind": "line",
    "jp": "なあ、嵩虎はん？{wait}",
-   "en": "",
+   "en": "Ain't that right, Suko-han?{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@04437",
    "kind": "line",
    "jp": "いやはや……{wait}",
-   "en": "",
+   "en": "Well, well...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@04446",
    "kind": "line",
    "jp": "……そうか\nじゃあ、お幸せに{wait}",
-   "en": "",
+   "en": "...I see. Well, be happy, you\ntwo.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04466",
    "kind": "line",
    "jp": "やあ、只深\nどうしたんだ、ぼーっとして{wait}",
-   "en": "",
+   "en": "Hey, Tadami. What's up? You're\nspacing out.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04483",
    "kind": "line",
    "jp": "ああ、九峪はん\nこの前の火事のこと\n思い出してたんや{wait}",
-   "en": "",
+   "en": "Oh, Kutani-han. I was just\nthinkin' back on that fire the\nother day.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@044AD",
    "kind": "line",
    "jp": "……どうしてあのとき\n逃げようとしなかったんだ{wait}",
-   "en": "",
+   "en": "...Why didn't you try to get out\nback then?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@044CC",
    "kind": "line",
    "jp": "逃げられへん\n大事な物資があるのに……{wait}",
-   "en": "",
+   "en": "I couldn't run, not with all\nthem precious supplies in\nthere...{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@044ED",
    "kind": "line",
    "jp": "只深は、誰よりも責任感が\n強いんだなって思うよ……{wait}",
-   "en": "",
+   "en": "You've got a stronger sense of\nduty than anyone, Tadami...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04515",
    "kind": "line",
    "jp": "そないなことあらへん\nでもな、九峪はん……{wait}",
-   "en": "",
+   "en": "Nah, that ain't so. But y'know,\nKutani-han...{wait}",
    "spk": "36:01D4"
   },
   {
    "id": "EVENT1/FIE_C_06@04533",
    "kind": "line",
    "jp": "九峪はんが燃える倉庫の中から\n助けてくれはったとき\nホンマ、かっこよかったで{wait}",
-   "en": "",
+   "en": "When you pulled me outta that\nburnin' storehouse, Kutani-han,{wait}you were real cool, honest.{wait}",
    "spk": "36:01D5"
   },
   {
    "id": "EVENT1/FIE_C_06@04569",
    "kind": "line",
    "jp": "そんなに持ち上げても\nなにも出ないぞ{wait}",
-   "en": "",
+   "en": "Flatter me all you want, you're\nnot getting anything.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04586",
    "kind": "line",
    "jp": "ううん、そんなもん、いらへん！\nうちが欲しいのは……\n九峪はんだけや{wait}",
-   "en": "",
+   "en": "Nah, I don't need nothin' like\nthat! What I want is... just\nyou, Kutani-han.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@045AE",
    "kind": "line",
    "jp": "……うち、もうなにがあっても\n九峪はんのそばをはなれへん！\n……おおきにな{wait}",
-   "en": "",
+   "en": "...No matter what happens, I\nain't ever leavin' your side,\nKutani-han!{wait}...Thanks a bunch.{wait}",
    "spk": "36:01D6"
   },
   {
@@ -3089,553 +3089,553 @@
    "id": "EVENT1/FIE_C_06@04607",
    "kind": "line",
    "jp": "さて、今日は只深を誘おうかな\n只深はどこかな？{wait}",
-   "en": "",
+   "en": "Okay, think I'll ask Tadami out\ntoday. Where's Tadami?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@04637",
    "kind": "line",
    "jp": "あっ、九峪はん\nちょっと見て下さい{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han! Take a look at\nthis.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@04654",
    "kind": "line",
    "jp": "あ、只深　一緒に食事でもしようと\n思ってたんだけど……\nどうかしたのかい？{wait}",
-   "en": "",
+   "en": "Ah, Tadami. I was thinking we\ncould grab a bite together...\nWhat's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0468D",
    "kind": "line",
    "jp": "ふふふ、よくぞ聞いてくれました\n実は幻の宝石と呼ばれる\n黒いメノウを手にいれたんや{wait}",
-   "en": "",
+   "en": "Hehehe, glad ya asked!{wait}I got my hands on a black agate,\nwhat they call a phantom gem!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@046C8",
    "kind": "line",
    "jp": "やけに、気味の悪い宝石だな{wait}",
-   "en": "",
+   "en": "That's a seriously\ncreepy-looking gem.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@046E7",
    "kind": "line",
    "jp": "ええ、なんでもこの宝石\n聞くところによると\n持ち主に災いをもたらすそうですわ{wait}",
-   "en": "",
+   "en": "Yeah, from what I hear, this gem\nbrings disaster on whoever owns\nit.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0471C",
    "kind": "line",
    "jp": "まさか、そんなことあるわけ\nないと思いません？{wait}",
-   "en": "",
+   "en": "But there ain't no way that's\ntrue, don'tcha think?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@04737",
    "kind": "choice",
    "jp": "売っちゃえ\n捨てちゃえよ\n呪いの宝石の話をしようか？",
-   "en": "",
+   "en": "Sell it!\nJust throw it away!\nWanna hear about cursed gems?",
    "wide": "1-4,7-11,14-15,18,20-25"
   },
   {
    "id": "EVENT1/FIE_C_06@04787",
    "kind": "line",
    "jp": "そんなもったいない！{wait}",
-   "en": "",
+   "en": "That'd be such a waste!{wait}",
    "spk": "36:01C5"
   },
   {
    "id": "EVENT1/FIE_C_06@0479A",
    "kind": "line",
    "jp": "バカ！\n見るからに怪しいだろ、この宝石\n只深に災いが降りかかるぞ{wait}",
-   "en": "",
+   "en": "Idiot! This gem looks shady as\nheck! Disaster's gonna fall on\nyou, Tadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@047CF",
    "kind": "line",
    "jp": "九峪はん、そんなん迷信やて{wait}",
-   "en": "",
+   "en": "Kutani-han, that's just\nsuperstition.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@047E9",
    "kind": "line",
    "jp": "だめだ、おおげさなようだけど\n魔界のものかもしれないだろ？{wait}",
-   "en": "",
+   "en": "No way. I know I'm overreacting,\nbut it could be something from\nthe Demon World, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04815",
    "kind": "line",
    "jp": "そうかな\nちぇ、もったいない……{wait}",
-   "en": "",
+   "en": "Ya think so? Tch, what a\nwaste...{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@04852",
    "kind": "line",
    "jp": "捨てるんかいな！{wait}",
-   "en": "",
+   "en": "Throw it away!?{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@04864",
    "kind": "line",
    "jp": "ああ、こんなものは\n捨てるにかぎる{wait}",
-   "en": "",
+   "en": "Yeah. With stuff like this,\nthrowing it out is the only\noption.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04883",
    "kind": "line",
    "jp": "そんなぁ\nもったいないなぁ{wait}",
-   "en": "",
+   "en": "Aw, c'mon... What a waste...{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@0489B",
    "kind": "line",
    "jp": "オレは別にいいんだぜ\n只深に呪いがかかったところで\n痛くもかゆくもない{wait}",
-   "en": "",
+   "en": "Hey, it's no skin off my back.\nIf you get cursed, Tadami, it\ndoesn't hurt me one bit.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@048D1",
    "kind": "line",
    "jp": "わ、わかりましたわ\n捨てます……{wait}",
-   "en": "",
+   "en": "O-okay, I get it. I'll throw it\nout...{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@04916",
    "kind": "line",
    "jp": "の、呪いの宝石？{wait}",
-   "en": "",
+   "en": "C-cursed gems?{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@0492A",
    "kind": "line",
    "jp": "ああ、オレがいた世界にも\n「呪いの宝石」って\n話があってな{wait}",
-   "en": "",
+   "en": "Yeah. Back in my world, there\nare stories about \"cursed gems\"\ntoo.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0495A",
    "kind": "line",
    "jp": "どないな話なんです？{wait}",
-   "en": "",
+   "en": "What kinda stories?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0496E",
    "kind": "line",
    "jp": "やっぱり持ってるだけで\n不幸になるんだ{wait}",
-   "en": "",
+   "en": "Same deal: just owning one\nbrings you misfortune.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04989",
    "kind": "line",
    "jp": "病気になったり\n全財産をなくしたり……{wait}",
-   "en": "",
+   "en": "You get sick, or lose everything\nyou own...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@049AE",
    "kind": "line",
    "jp": "そ、その全財産を\nなくしてしまうというのは\nこまりますわな……{wait}",
-   "en": "",
+   "en": "L-losin' everything I own...\nThat'd be a real problem...{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@049D9",
    "kind": "line",
    "jp": "そう思うなら\nその宝石をどうにかするんだな{wait}",
-   "en": "",
+   "en": "If that's how you feel, you'd\nbetter do something about that\ngem.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@049FE",
    "kind": "line",
    "jp": "そうしますわ……{wait}",
-   "en": "",
+   "en": "I'll do just that...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@04A1F",
    "kind": "line",
    "jp": "さて、今日は只深を誘おうかな{wait}",
-   "en": "",
+   "en": "Okay, think I'll ask Tadami out\ntoday.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@04A3E",
    "kind": "line",
    "jp": "只深はどこかな？{wait}",
-   "en": "",
+   "en": "Where's Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04A55",
    "kind": "line",
    "jp": "あっ、九峪はん\nこんなところでどうしたん？{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han. What're ya doin'\nin a place like this?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04A75",
    "kind": "line",
    "jp": "ああ、只深\n今日は一緒に食事でもしないか{wait}",
-   "en": "",
+   "en": "Ah, Tadami. Wanna grab a bite\ntogether today?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04A9E",
    "kind": "line",
    "jp": "ああ、うちもひましてるんで\nいいですよ{wait}",
-   "en": "",
+   "en": "Sure, I got nothin' to do\nanyhow, so why not.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04ABA",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "",
+   "en": "I see.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04ACA",
    "kind": "line",
    "jp": "……そういえば\n九峪はんの行ってた学校て\nどんなとこやったんです？{wait}",
-   "en": "",
+   "en": "...Come to think of it,\nKutani-han, what was that school\nya went to like?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@04AF3",
    "kind": "choice",
    "jp": "市場みたいなところだよ\n勉強するところに決まってるだろ\nひまつぶしに行くところだったな",
-   "en": "",
+   "en": "Kind of like a marketplace.\nA place to study, obviously.\nA place to kill time, really.",
    "wide": "2-10,14-19,21-26,28-30,32-33,35-42"
   },
   {
    "id": "EVENT1/FIE_C_06@04B65",
    "kind": "line",
    "jp": "なんやそれ？\n九峪はんて商売人とちゃうくせに\nそんなとこ行く必要ないやん{wait}",
-   "en": "",
+   "en": "What's that s'posed to mean?\nKutani-han, you ain't even a\nmerchant.{wait}Ya got no reason to go somewhere\nlike that.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04B9A",
    "kind": "line",
    "jp": "ははは、ばれた？{wait}",
-   "en": "",
+   "en": "Hahaha, you caught me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04BAF",
    "kind": "line",
    "jp": "もう、人をかろこうて\n九峪はんもいじわるやな{wait}",
-   "en": "",
+   "en": "Honestly, pullin' my leg like\nthat... You're a meanie,\nKutani-han.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@04BD2",
    "kind": "line",
    "jp": "ごめん、ごめん{wait}",
-   "en": "",
+   "en": "Sorry, sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04BE6",
    "kind": "line",
    "jp": "でもそんなようすやと\nあんまり勉強してへんでしょ{wait}",
-   "en": "",
+   "en": "But the way you're actin', I bet\nya didn't study much.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04C09",
    "kind": "line",
    "jp": "どきっ！\nそ、そ、そんなことないよ{wait}",
-   "en": "",
+   "en": "*Gulp!* Th-th-that's not true!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04C27",
    "kind": "line",
    "jp": "……ばればれですわ{wait}",
-   "en": "",
+   "en": "...It's written all over your\nface.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04C57",
    "kind": "line",
    "jp": "へえ、どんな勉強をするの？{wait}",
-   "en": "",
+   "en": "Huh, what kinda stuff do ya\nstudy?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04C6F",
    "kind": "line",
    "jp": "それが、国語、数学、理科、社会\nその他いろいろ勉強させられるんだ{wait}",
-   "en": "",
+   "en": "Well, they make you study\nJapanese, math, science, social\nstudies...{wait}and all kinds of other stuff.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04CA7",
    "kind": "line",
    "jp": "うわあ、そんなに勉強するんですか\n九峪はん、じゃあ物知りなんやな{wait}",
-   "en": "",
+   "en": "Whoa, ya study all that? Then\nyou must know a whole lot,\nKutani-han.{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@04CD7",
    "kind": "line",
    "jp": "ははは……{wait}",
-   "en": "",
+   "en": "Hahaha...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04CE5",
    "kind": "line",
    "jp": "いっぺんにそんなに憶えられないし\nたいていは、忘れてしまうな{wait}",
-   "en": "",
+   "en": "You can't remember that much all\nat once. Mostly I just forget\nit.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04D13",
    "kind": "line",
    "jp": "ふうん……\nでも学校っておもろいん？{wait}",
-   "en": "",
+   "en": "Huh... But is school any fun?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04D30",
    "kind": "line",
    "jp": "そうだな\n友達とかできるし……\nけっこう、楽しいぜ{wait}",
-   "en": "",
+   "en": "Let's see... You make friends\nand stuff... It's pretty fun.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04D5A",
    "kind": "line",
    "jp": "へえー\nうちも行ってみたいなぁ{wait}",
-   "en": "",
+   "en": "Wow... I'd sure like to go too.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@04D92",
    "kind": "line",
    "jp": "なんや、そんなところ\n行く必要あるんか？{wait}",
-   "en": "",
+   "en": "Huh? Why would ya need to go\nsomewhere like that?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04DB2",
    "kind": "line",
    "jp": "いや退屈なんだよ、これが{wait}",
-   "en": "",
+   "en": "Nah, it's boring. Seriously\nboring.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04DCD",
    "kind": "line",
    "jp": "でも、ふだんは\nそこで、なにしてはったの？{wait}",
-   "en": "",
+   "en": "But what did ya usually do\nthere?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04DEB",
    "kind": "line",
    "jp": "まあほんとうは勉強しに\n行くところなんだけどね{wait}",
-   "en": "",
+   "en": "Well, technically it's a place\nyou go to study.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04E12",
    "kind": "line",
    "jp": "なんや、九峪はんも\nその世界では\n怠けてはったんやね！{wait}",
-   "en": "",
+   "en": "Ha! So you were slackin' off\nback in that world too,\nKutani-han!{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04E3B",
    "kind": "line",
    "jp": "い、いや\nそんなこともなかったぞ！{wait}",
-   "en": "",
+   "en": "N-no, I wasn't like that at all!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04E5A",
    "kind": "line",
    "jp": "……ばればれやね{wait}",
-   "en": "",
+   "en": "...Yup, it's written all over\nya.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@04E6B",
    "kind": "line",
    "jp": "ちぇ、ウソでも\n勉強するところって\n言っとけばよかったな{wait}",
-   "en": "",
+   "en": "Tch, I should've just said it\nwas a place to study, even if it\nwas a lie.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04EA4",
    "kind": "line",
    "jp": "さて、今日は只深を誘おうかな{wait}",
-   "en": "",
+   "en": "Okay, think I'll ask Tadami out\ntoday.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04EBA",
    "kind": "line",
    "jp": "やあ、只深\nひまなら、ちょっとつきあわないか{wait}",
-   "en": "",
+   "en": "Hey, Tadami. If you're free,\nwanna hang out for a bit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04EDF",
    "kind": "line",
    "jp": "ええ、どうせうちは\nひましてましたんで{wait}",
-   "en": "",
+   "en": "Sure, I wasn't doin' nothin'\nanyhow.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04F04",
    "kind": "line",
    "jp": "突然ですんまへんけど\n九峪はんが、男として\n大事にしてることってなんです？{wait}",
-   "en": "",
+   "en": "Sorry for askin' outta nowhere,\nbut Kutani-han,{wait}what's the thing ya value most\nas a man?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@04F39",
    "kind": "line",
    "jp": "えっ？\n確かに唐突な質問だね\nそうだな……{wait}",
-   "en": "",
+   "en": "Huh? That sure is out of\nnowhere. Let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@04F56",
    "kind": "choice",
    "jp": "出世することだな\n金もうけすることだろ\n愛する人を守りきることだな",
-   "en": "",
+   "en": "Getting ahead in the world.\nMaking money, obviously.\nProtecting the ones I love.",
    "wide": "2-7,10-18,21-22,24,26-32"
   },
   {
    "id": "EVENT1/FIE_C_06@04FB4",
    "kind": "line",
    "jp": "ふーん、確かに出世欲とか\n野心とかある男の人は多いなあ{wait}",
-   "en": "",
+   "en": "Hmm, sure, lots of men got\nambition and wanna get ahead.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@04FE1",
    "kind": "line",
    "jp": "ああ、少年よ大志を抱けさ！{wait}",
-   "en": "",
+   "en": "Yep! Boys, be ambitious!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05000",
    "kind": "line",
    "jp": "でも、出世しても\n最低なヤツおるで{wait}",
-   "en": "",
+   "en": "But there's plenty of rotten\nfolks who got ahead, too.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@0501E",
    "kind": "line",
    "jp": "そうだな……\nまあ、その人間次第なんだろうね{wait}",
-   "en": "",
+   "en": "True... I guess it depends on\nthe person.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05045",
    "kind": "line",
    "jp": "ふうーん、九峪はんは出世しても\n最低の人間にならない自信が\nあるんですの？{wait}",
-   "en": "",
+   "en": "Hmm, so Kutani-han, you're sure\nyou won't turn rotten once you\nget ahead?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@0507D",
    "kind": "line",
    "jp": "う、うーん\n……難しい問題だなぁ\nじゃ、また今度ね、只深！{wait}",
-   "en": "",
+   "en": "Uh, umm... ...That's a tough\none. Well, see you next time,\nTadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@050C3",
    "kind": "line",
    "jp": "あっ、逃げはった！{wait}",
-   "en": "",
+   "en": "Ah, he ran off!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@050F4",
    "kind": "line",
    "jp": "なるほどなあ\n確かにお金は大事やね{wait}",
-   "en": "",
+   "en": "I see... Money sure is\nimportant.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@05112",
    "kind": "line",
    "jp": "ああ、だってそれが\n一番、大事なことだろ{wait}",
-   "en": "",
+   "en": "Yeah, 'cause that's the most\nimportant thing, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05137",
    "kind": "line",
    "jp": "いやいや、そうでもあらへん\n金だけっていうのもさみしいやろ{wait}",
-   "en": "",
+   "en": "Nah, nah, not really. Money and\nnothin' else is kinda lonely,\nain't it?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0515E",
    "kind": "line",
    "jp": "まあ、そうかもな\n只深は違ったのかい？{wait}",
-   "en": "",
+   "en": "Well, maybe so. You don't think\nthat way, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05181",
    "kind": "line",
    "jp": "それは失礼やわ！{wait}",
-   "en": "",
+   "en": "Now that's just rude!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05194",
    "kind": "line",
    "jp": "あ、ごめん！\nなんかそんなイメージがあって{wait}",
-   "en": "",
+   "en": "Ah, sorry! I just kinda had that\nimage of you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@051B7",
    "kind": "line",
    "jp": "まあ、よくそう思われるけど\n九峪はんにはわかってほしいわ{wait}",
-   "en": "",
+   "en": "Well, folks think that a lot,\nbut I'd like you to understand,\nKutani-han.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@051DF",
    "kind": "line",
    "jp": "ごめん、気をつけるよ{wait}",
-   "en": "",
+   "en": "Sorry, I'll be more careful.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@051F7",
    "kind": "line",
    "jp": "人は外見だけで判断でけへんよ\n九峪はんって軽率やな{wait}",
-   "en": "",
+   "en": "Ya can't judge folks just by how\nthey look. You're real careless,\nKutani-han.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -3649,343 +3649,343 @@
    "id": "EVENT1/FIE_C_06@0524A",
    "kind": "line",
    "jp": "うんうん、そうや！\nうちもそう思うんや{wait}",
-   "en": "",
+   "en": "Yeah, yeah, that's it! That's\nhow I see it too.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@05267",
    "kind": "line",
    "jp": "結局、そのためにお金ためたり\n出世しようとしたり\nするんと違うのかなって{wait}",
-   "en": "",
+   "en": "In the end, ain't that why folks\nsave money or try to get ahead?{wait}That's what I figure.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@0529A",
    "kind": "line",
    "jp": "そうだな\nそれを忘れると大変だよな{wait}",
-   "en": "",
+   "en": "Right. Forget that and you're in\nreal trouble.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@052BB",
    "kind": "line",
    "jp": "ちなみに\n九峪はんの守りたい人って誰なん？{wait}",
-   "en": "",
+   "en": "By the way, Kutani-han, who's\nthis person ya wanna protect?{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@052DE",
    "kind": "line",
    "jp": "そうだな、とりあえずは\n秘密にしておくけど\n只深もその一人だよ{wait}",
-   "en": "",
+   "en": "Well, I'll keep that a secret\nfor now, but you're one of them,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05310",
    "kind": "line",
    "jp": "なんや、ちょっぴり恥ずかしいな\nでもうれしいわ\nおおきに！{wait}",
-   "en": "",
+   "en": "Aw, that's a little\nembarrassin'. But I'm happy.\nThanks a bunch!{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@05348",
    "kind": "line",
    "jp": "今日は只深を誘いたいな\nさて、只深はどこかな？{wait}",
-   "en": "",
+   "en": "I'd like to ask Tadami out\ntoday. Now, where's Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0536D",
    "kind": "line",
    "jp": "あっ、九峪はん\nこんなところで\nどないしたんですか？{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han. What're ya doin'\nin a place like this?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@05392",
    "kind": "line",
    "jp": "ああ、只深\nちょっと町の外に出てみないか{wait}",
-   "en": "",
+   "en": "Ah, Tadami. Wanna head outside\ntown for a bit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@053B2",
    "kind": "line",
    "jp": "へえ、それもいいですね{wait}",
-   "en": "",
+   "en": "Ooh, that sounds nice.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@053C9",
    "kind": "line",
    "jp": "九峪はん……\nとらぬタヌキの皮算用ですけど\nうちが女王になったら……{wait}",
-   "en": "",
+   "en": "Kutani-han... I know I'm\ncountin' my chickens before they\nhatch, but if I became queen...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@053F4",
    "kind": "line",
    "jp": "耶麻台国を立派で豊かな国に\nしたいなあっておもてます{wait}",
-   "en": "",
+   "en": "I'd wanna make Yamatai a fine,\nprosperous country.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@05419",
    "kind": "line",
    "jp": "貧しい人にも\nきちんと目が届いて\n誰も貧乏に苦しまへん国にしたい{wait}",
-   "en": "",
+   "en": "A country that looks out for\npoor folks properly, where\nnobody suffers from bein' poor.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0544B",
    "kind": "line",
    "jp": "へえー、それは素晴らしいね\nそうだな\nもしオレなら……{wait}",
-   "en": "",
+   "en": "Wow, that's wonderful. Let's\nsee... If it were me...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0546B",
    "kind": "choice",
    "jp": "税金を高くしてやるっ\n海外貿易をしよう\n国土開発をしてみるか",
-   "en": "",
+   "en": "I'd jack up the taxes!\nLet's trade overseas.\nMaybe develop the land.",
    "wide": "2,4-9,15-18,24-29"
   },
   {
    "id": "EVENT1/FIE_C_06@054BD",
    "kind": "line",
    "jp": "そりゃ、なかなかの暴君に\nなれそうやな{wait}",
-   "en": "",
+   "en": "Well, you'd make a fine tyrant.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@054DB",
    "kind": "line",
    "jp": "そうそう！\nで、逆らう者には\n厳しい罰が待っている……{wait}",
-   "en": "",
+   "en": "Exactly! And anyone who defies\nme gets harsh punishment...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05502",
    "kind": "line",
    "jp": "冷酷無比な王様とよばれるわけやな{wait}",
-   "en": "",
+   "en": "So they'd call ya the cold,\nheartless king.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@05521",
    "kind": "line",
    "jp": "そうそう！\nで、それから……\n可愛い女の子をいっぱい後宮に！{wait}",
-   "en": "",
+   "en": "Exactly! And then... I fill the\nharem with tons of cute girls!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0554B",
    "kind": "line",
    "jp": "これでスケベ大王としても\n歴史に残るわな！{wait}",
-   "en": "",
+   "en": "And with that, you'd go down in\nhistory as the Great Pervert\nKing too!{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@0556E",
    "kind": "line",
    "jp": "そうそう！{wait}",
-   "en": "",
+   "en": "Exactly!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0557A",
    "kind": "line",
    "jp": "それで、九峪王国は革命により\nわずか数年で滅び去った……\nってなりたいの？{wait}",
-   "en": "",
+   "en": "And then the Kingdom of Kutani\nfell to a revolution in just a\nfew years...{wait}That what ya want?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@055B3",
    "kind": "line",
    "jp": "そうそう！\nって、え？{wait}",
-   "en": "",
+   "en": "Exactly! ...Wait, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@055C5",
    "kind": "line",
    "jp": "アホやな……{wait}",
-   "en": "",
+   "en": "You're a dope...{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@055EC",
    "kind": "line",
    "jp": "ふうーん\n確かにそれは魅力的やな{wait}",
-   "en": "",
+   "en": "Hmm... That sure sounds\nappealing.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@05609",
    "kind": "line",
    "jp": "この国は狭すぎるんだ\nあの海の向こうでは、広い大陸に\n大勢の人々がすんでいるんだよ{wait}",
-   "en": "",
+   "en": "This country's too small.{wait}Across that sea there's a huge\ncontinent where tons of people\nlive.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05642",
    "kind": "line",
    "jp": "その人たちと交流したいと\n思わないか？{wait}",
-   "en": "",
+   "en": "Don't you want to get to know\nthose people?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05660",
    "kind": "line",
    "jp": "へえ、なんか夢があるなあ{wait}",
-   "en": "",
+   "en": "Wow, that's some dream.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@05676",
    "kind": "line",
    "jp": "だろ！{wait}",
-   "en": "",
+   "en": "Right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0567E",
    "kind": "line",
    "jp": "でも、オレがこの国を治めるのは\n女王と結婚でもしない限り\nありえないからな{wait}",
-   "en": "",
+   "en": "But there's no way I'd ever rule\nthis country unless I married\nthe queen or something.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@056B0",
    "kind": "line",
    "jp": "てことは……\n九峪はんとうちが結婚……\nいやーん、恥ずかしい！{wait}",
-   "en": "",
+   "en": "Which means... Kutani-han and me\ngettin' married... Eek, how\nembarrassin'!{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@056DD",
    "kind": "line",
    "jp": "ま、まだ先の話さ\nお互いにがんばろうよ{wait}",
-   "en": "",
+   "en": "Th-that's a long way off. Let's\nboth do our best.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@056FA",
    "kind": "line",
    "jp": "……そやな{wait}",
-   "en": "",
+   "en": "...Yeah.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@05720",
    "kind": "line",
    "jp": "国土開発？\nそれって、どないなことしますの？{wait}",
-   "en": "",
+   "en": "Develop the land? What's that\nmean ya'd do?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@05743",
    "kind": "line",
    "jp": "まず、木を切り払って\n山を崩すよな？{wait}",
-   "en": "",
+   "en": "First, you clear-cut the trees\nand level the mountains, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05761",
    "kind": "line",
    "jp": "ふんふん{wait}",
-   "en": "",
+   "en": "Uh-huh.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0576E",
    "kind": "line",
    "jp": "それから\nそのあたりに遊び場をつくるんだよ{wait}",
-   "en": "",
+   "en": "Then you build an amusement park\naround there.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0578D",
    "kind": "line",
    "jp": "そないなところに遊び場をつくって\nどないしますの？{wait}",
-   "en": "",
+   "en": "And what'd ya do with an\namusement park in a place like\nthat?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@057B2",
    "kind": "line",
    "jp": "広い土地全部が遊び場なんだぜ\nそしたら人が集まるじゃないか{wait}",
-   "en": "",
+   "en": "The whole huge area's one big\nplayground. So people will flock\nthere, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@057E2",
    "kind": "line",
    "jp": "……そうやろか{wait}",
-   "en": "",
+   "en": "...Ya think so?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@057F2",
    "kind": "line",
    "jp": "そしたらそこで売ってるもの全部を\n他より何割か高い値段で売るんだよ{wait}",
-   "en": "",
+   "en": "Then you sell everything there\nat a markup way above everywhere\nelse.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05824",
    "kind": "line",
    "jp": "……あくどいことしまんな{wait}",
-   "en": "",
+   "en": "...That's a crooked scheme.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@05839",
    "kind": "line",
    "jp": "まあまあ\nでもって、儲かった金は\n次の開発に回すんだ{wait}",
-   "en": "",
+   "en": "Now, now. And then the profits\ngo into the next development.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05860",
    "kind": "line",
    "jp": "でも、そないなことしたら\n土地が足りなくなりまへんか？{wait}",
-   "en": "",
+   "en": "But if ya do that, won't ya run\noutta land?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@05887",
    "kind": "line",
    "jp": "山を崩したろ？\nその土で、海を埋め立てるんだよ{wait}",
-   "en": "",
+   "en": "We leveled the mountains, right?\nYou use that dirt to fill in the\nsea.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@058AB",
    "kind": "line",
    "jp": "おおっ！{wait}",
-   "en": "",
+   "en": "Ooh!{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@058B8",
    "kind": "line",
    "jp": "そして\n全ての土地が平らになったところで\n津波が来て海の底にしずむ……{wait}",
-   "en": "",
+   "en": "And then, once all the land is\nnice and flat...{wait}a tsunami hits and it sinks to\nthe bottom of the sea...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@058EB",
    "kind": "line",
    "jp": "……つきあったうちが\nアホでしたわ{wait}",
-   "en": "",
+   "en": "...I was a dope for playin'\nalong.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@05915",
    "kind": "line",
    "jp": "さあ、今日も\n只深にアタックするぞ！{wait}",
-   "en": "",
+   "en": "Alright, time to make a move on\nTadami again today!{wait}",
    "spk": "13:0118"
   },
   {
@@ -3999,413 +3999,413 @@
    "id": "EVENT1/FIE_C_06@05945",
    "kind": "line",
    "jp": "あっ、いたいた\nおーい、只深{wait}",
-   "en": "",
+   "en": "Ah, there she is. Hey, Tadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0595C",
    "kind": "line",
    "jp": "あっ、九峪はん\nどないしはったんですか？{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han. What's up?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0597B",
    "kind": "line",
    "jp": "只深を探してたんだよ\nどうしたの？\n川をのぞき込んだりして……{wait}",
-   "en": "",
+   "en": "I was looking for you, Tadami.\nWhat's going on? Peering into\nthe river like that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@059A7",
    "kind": "line",
    "jp": "いや\nちょっと考えごとしてたんや{wait}",
-   "en": "",
+   "en": "Oh, I was just thinkin' about\nsomethin'.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@059C1",
    "kind": "line",
    "jp": "そうだ\nじゃオレが只深の考えてること\n言い当ててやるよ{wait}",
-   "en": "",
+   "en": "I know! I'll guess what you're\nthinking about, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@059E9",
    "kind": "line",
    "jp": "ふーん、どうぞ{wait}",
-   "en": "",
+   "en": "Hmm, go ahead.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@059FA",
    "kind": "line",
    "jp": "そうだな、只深が考えてるのは……{wait}",
-   "en": "",
+   "en": "Let's see, what Tadami's\nthinking about is...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05A10",
    "kind": "choice",
    "jp": "晩ごはんのメニューだな\n財テクについてだろ？\n戦争が終わったらどうするか",
-   "en": "",
+   "en": "What's for dinner.\nMoney-making schemes, right?\nWhat to do after the war.",
    "wide": "1-10,13-21,25,27-35"
   },
   {
    "id": "EVENT1/FIE_C_06@05A6E",
    "kind": "line",
    "jp": "そやな、おなかもすいてきたし\n……って川のぞきながら\n考える人なんておらへんよ{wait}",
-   "en": "",
+   "en": "Yeah, I'm gettin' kinda\nhungry...{wait}Hey! Nobody thinks about that\nwhile starin' at a river!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05AA2",
    "kind": "line",
    "jp": "でも、例えば魚を見ちゃったら\nおいしそうとか考えない？{wait}",
-   "en": "",
+   "en": "But, say, if you spot a fish,\ndon't you think \"that looks\ntasty\"?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05AC7",
    "kind": "line",
    "jp": "考えませんて！\n九峪はん\nよっぽど飢えてるんとちゃうか？{wait}",
-   "en": "",
+   "en": "I do not! Kutani-han, ain't ya\njust starvin' or somethin'?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05AFC",
    "kind": "line",
    "jp": "なあ、なんで川の流れを\nもくもくと見ながら\nそんなこと考えるん？{wait}",
-   "en": "",
+   "en": "C'mon, why would ya think about\nthat while quietly watchin' the\nriver flow?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@05B28",
    "kind": "line",
    "jp": "それも、そうだな{wait}",
-   "en": "",
+   "en": "Good point.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05B37",
    "kind": "line",
    "jp": "人が川を見てるときって\nもっといろいろ考えるやろ{wait}",
-   "en": "",
+   "en": "When folks look at a river, they\nthink about lots more than that.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05B5B",
    "kind": "line",
    "jp": "じゃあ、流しそうめんのことか？{wait}",
-   "en": "",
+   "en": "Then is it flowing noodles?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05B73",
    "kind": "line",
    "jp": "なんで流しそうめんやねん！\nだいたい、流しそうめんで\nなに考えるんや？{wait}",
-   "en": "",
+   "en": "Why flowin' noodles!? And what's\nthere to think about with\nflowin' noodles anyway?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05BA2",
    "kind": "line",
    "jp": "いや、流しかたとか\n受け取り方のテクニックとかさ……{wait}",
-   "en": "",
+   "en": "Well, like how to send them\ndown, or techniques for catching\nthem...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05BC7",
    "kind": "line",
    "jp": "ええかげんにしなさい！{wait}",
-   "en": "",
+   "en": "Knock it off already!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05BF3",
    "kind": "line",
    "jp": "そうやな\n今はせいいっぱいやっとるけど\n戦争がおわったら、なにしよか……{wait}",
-   "en": "",
+   "en": "Yeah... I'm givin' it my all\nright now, but once the war's\nover, what'll I do...{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@05C23",
    "kind": "line",
    "jp": "やることは、山ほどあるぜ！{wait}",
-   "en": "",
+   "en": "There's a mountain of stuff to\ndo!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05C37",
    "kind": "line",
    "jp": "戦争で荒れ果てたこの国を\n豊かにするまでが\nオレたちの役目だからね{wait}",
-   "en": "",
+   "en": "Our job isn't done till this\nwar-torn country is prosperous\nagain.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05C67",
    "kind": "line",
    "jp": "……そうやったな\nさすがは九峪はんや！\nちょっと惚れ直したで！{wait}",
-   "en": "",
+   "en": "...That's right. That's\nKutani-han for ya! I'm fallin'\nfor ya all over again!{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@05C93",
    "kind": "line",
    "jp": "ははは、照れるな{wait}",
-   "en": "",
+   "en": "Hahaha, you're making me blush.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05CB5",
    "kind": "line",
    "jp": "あれ、只深を知らないか？{wait}",
-   "en": "",
+   "en": "Hey, have you seen Tadami?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT1/FIE_C_06@05CD1",
    "kind": "line",
    "jp": "はい\nさきほど庭園でお見かけしましたが{wait}",
-   "en": "",
+   "en": "Yes, I saw her in the garden a\nlittle while ago.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@05CED",
    "kind": "line",
    "jp": "よし、行ってみるよ{wait}",
-   "en": "",
+   "en": "Great, I'll go take a look.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@05D03",
    "kind": "line",
    "jp": "……やあ只深、そいつは？{wait}",
-   "en": "",
+   "en": "...Hey, Tadami. Who's that?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05D1E",
    "kind": "line",
    "jp": "ああ、九峪はん\n昔の行商仲間ですわ{wait}",
-   "en": "",
+   "en": "Oh, Kutani-han. He's an old\npeddlin' buddy of mine.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@05D43",
    "kind": "line",
    "jp": "これは、これは\n耶麻台国の総大将さま！\nなにかお買い求めいただけませんか{wait}",
-   "en": "",
+   "en": "Well, well, if it isn't\nYamatai's commander-sama! Won't\nyou buy a little somethin'?{wait}",
    "spk": "4B:020C"
   },
   {
    "id": "EVENT1/FIE_C_06@05D7D",
    "kind": "line",
    "jp": "昔の知り合いとはいえ\nここで行商されるのは困るんや{wait}",
-   "en": "",
+   "en": "Old friend or not, I can't have\nya peddlin' here.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05DA9",
    "kind": "line",
    "jp": "いやいや\nこれは総大将様に\nお聞きしてるんだよ{wait}",
-   "en": "",
+   "en": "Now, now, I'm askin' the\ncommander here.{wait}",
    "spk": "4B:020C"
   },
   {
    "id": "EVENT1/FIE_C_06@05DD2",
    "kind": "line",
    "jp": "……どないします？{wait}",
-   "en": "",
+   "en": "...What'll ya do?{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@05DDE",
    "kind": "choice",
    "jp": "この場からおっぱらえ！\nしょうがない　義理で買ってやるか\n狗根国へ追いやってしまえ！",
-   "en": "",
+   "en": "Get him out of here!\nFine, I'll buy out of courtesy.\nRun him off to Kukone!",
    "wide": "0-1,3-10,12-18,21,23-27,32,34-41"
   },
   {
    "id": "EVENT1/FIE_C_06@05E4E",
    "kind": "line",
    "jp": "ちっ、旧知を頼った\nおれがバカだったな{wait}",
-   "en": "",
+   "en": "Tch, I was a fool to count on an\nold pal.{wait}",
    "spk": "4B:020C"
   },
   {
    "id": "EVENT1/FIE_C_06@05E71",
    "kind": "line",
    "jp": "さすがは九峪はん\nしっかり断りますな！{wait}",
-   "en": "",
+   "en": "That's Kutani-han for ya. Turned\nhim down flat!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@05E90",
    "kind": "line",
    "jp": "しかし\nあんなやつとつき合いがあったのか{wait}",
-   "en": "",
+   "en": "Still, you actually hung around\nwith a guy like that?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05EB2",
    "kind": "line",
    "jp": "ううん、顔見知りなだけや\nまあ、行商の世界でも\nあいつは嫌なやつやったんや{wait}",
-   "en": "",
+   "en": "Nah, I just know his face. Even\namong peddlers, he was a nasty\npiece of work.{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@05EE7",
    "kind": "line",
    "jp": "でも、さすが九峪はんや\nかっこよかったで！{wait}",
-   "en": "",
+   "en": "But that's Kutani-han for ya.\nYou were real cool!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@05F07",
    "kind": "line",
    "jp": "ははは、ありがと！{wait}",
-   "en": "",
+   "en": "Hahaha, thanks!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05F37",
    "kind": "line",
    "jp": "おおきに！{wait}",
-   "en": "",
+   "en": "Much obliged!{wait}",
    "spk": "4B:020C"
   },
   {
    "id": "EVENT1/FIE_C_06@05F49",
    "kind": "line",
    "jp": "ほんま、九峪はんも甘いな\nなにも買わんでよかったのに\nしかも、あないな高いモン……{wait}",
-   "en": "",
+   "en": "Honestly, Kutani-han, you're\nsuch a softie. Ya didn't have to\nbuy nothin'.{wait}And somethin' that pricey,\ntoo...{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@05F80",
    "kind": "line",
    "jp": "だって、せっかく来たんだろ\n買ってやってもいいじゃないか{wait}",
-   "en": "",
+   "en": "Well, he came all this way,\nright? What's wrong with buying\nsomething?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05FAC",
    "kind": "line",
    "jp": "そんなんやったら、これからも\n要らんもん、山ほど買わされるで{wait}",
-   "en": "",
+   "en": "Keep that up and folks'll make\nya buy mountains of junk ya\ndon't need.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@05FD6",
    "kind": "line",
    "jp": "わかったよ\n気をつけるからさ{wait}",
-   "en": "",
+   "en": "Okay, okay. I'll be careful.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05FF2",
    "kind": "line",
    "jp": "だらしないなー{wait}",
-   "en": "",
+   "en": "You're such a pushover.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06002",
    "kind": "line",
    "jp": "そ、そうかな？{wait}",
-   "en": "",
+   "en": "Y-you think so?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06036",
    "kind": "line",
    "jp": "うわ、なにをするんですか！{wait}",
-   "en": "",
+   "en": "Whoa, what are you doing!?{wait}",
    "spk": "4B:020C"
   },
   {
    "id": "EVENT1/FIE_C_06@06050",
    "kind": "line",
    "jp": "あちゃー、ずいぶんとカゲキやな{wait}",
-   "en": "",
+   "en": "Yikes, that was pretty extreme.{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@0606A",
    "kind": "line",
    "jp": "あたりまえだ\nあんなやつに\nでかい面されてたまるか！{wait}",
-   "en": "",
+   "en": "Of course! I'm not letting a guy\nlike that throw his weight\naround!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06092",
    "kind": "line",
    "jp": "でも、あいつは口が悪いさかい\n行商の間で耶麻台国の評判が\n下がってしまわへんやろうか？{wait}",
-   "en": "",
+   "en": "But he's got a nasty mouth on\nhim.{wait}Won't Yamatai's reputation go\ndown among the peddlers?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@060D2",
    "kind": "line",
    "jp": "あっ、そうか\nそういう考え方もあるか……{wait}",
-   "en": "",
+   "en": "Ah, right. I guess you could\nlook at it that way...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@060F5",
    "kind": "line",
    "jp": "もう、九峪はん\nなんも考えてへんなぁ{wait}",
-   "en": "",
+   "en": "Honestly, Kutani-han, ya don't\nthink about nothin', do ya.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@06124",
    "kind": "line",
    "jp": "よう只深{wait}",
-   "en": "",
+   "en": "Yo, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06137",
    "kind": "line",
    "jp": "あ、九峪はん{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06148",
    "kind": "line",
    "jp": "一緒に町でも歩かないか{wait}",
-   "en": "",
+   "en": "Wanna take a walk around town\ntogether?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06164",
    "kind": "line",
    "jp": "ああ、いいですね\nうちもそうしたい思てたんですわ{wait}",
-   "en": "",
+   "en": "Ooh, sounds nice. I was thinkin'\nI'd like to do that too.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06186",
    "kind": "line",
    "jp": "よし、じゃあ行こうぜ{wait}",
-   "en": "",
+   "en": "Alright, let's go.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@061A5",
    "kind": "line",
    "jp": "……お城はきゅうくつでかなわんね\n町ではほんとに羽根が伸ばせるわ{wait}",
-   "en": "",
+   "en": "...The castle's so cramped I\ncan't stand it. In town I can\nreally stretch my wings.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@061D7",
    "kind": "line",
    "jp": "す、すみません\nちょっといいですか？{wait}",
-   "en": "",
+   "en": "Ex-excuse me. Do you have a\nmoment?{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4419,168 +4419,168 @@
    "id": "EVENT1/FIE_C_06@06203",
    "kind": "line",
    "jp": "実は私の母が重病で……\n私には用意できないほどの\n大金が必要なのです……{wait}",
-   "en": "",
+   "en": "The truth is, my mother is\ngravely ill...{wait}I need more money than I could\never come up with...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@0623C",
    "kind": "line",
    "jp": "先ほど、只深様をお見かけして\n声をかけるべきか\n迷ったのですが……{wait}",
-   "en": "",
+   "en": "I saw Tadami-sama earlier, and I\nwasn't sure whether I should\nspeak up...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@06271",
    "kind": "line",
    "jp": "そりゃ、えらいこっちゃな\n九峪はん、どうしましょ？{wait}",
-   "en": "",
+   "en": "Well, that's a real fix.\nKutani-han, what should we do?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@0628F",
    "kind": "choice",
    "jp": "よし、金を貸してやろう\nだれでも、優遇はできないよ\n只深、貸してあげてよ",
-   "en": "",
+   "en": "Okay, I'll lend you the money.\nI can't play favorites.\nTadami, lend him the money.",
    "wide": "0-2,4,6-10,12-16,19-24,28,30-35"
   },
   {
    "id": "EVENT1/FIE_C_06@062F3",
    "kind": "line",
    "jp": "ちょっと待って、九峪はん……\nせめて一度\nみんなと相談せんとあきませんて！{wait}",
-   "en": "",
+   "en": "Hold on, Kutani-han... We gotta\nat least talk it over with\neverybody once!{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@06328",
    "kind": "line",
    "jp": "なあに、こんなときは\n迷わず助けてやることが\n大事なんだ{wait}",
-   "en": "",
+   "en": "Nah, at times like this, what\nmatters is helping without\nhesitating.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06355",
    "kind": "line",
    "jp": "もうしわけありません！{wait}",
-   "en": "",
+   "en": "I'm so sorry for the trouble!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@06369",
    "kind": "line",
    "jp": "いいってことさ{wait}",
-   "en": "",
+   "en": "Don't mention it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0637D",
    "kind": "line",
    "jp": "……九峪はん\nさっきのことなんですけど……{wait}",
-   "en": "",
+   "en": "...Kutani-han, about what\nhappened just now...{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0639D",
    "kind": "line",
    "jp": "ああ、どうかしたのかい？{wait}",
-   "en": "",
+   "en": "Yeah, what's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@063B6",
    "kind": "line",
    "jp": "勝手にお金を貸したこと\nやっぱり問題やと思うんです{wait}",
-   "en": "",
+   "en": "Lendin' money on your own like\nthat... I really think it's a\nproblem.{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@063DF",
    "kind": "line",
    "jp": "だって、あれはしょうがないだろ{wait}",
-   "en": "",
+   "en": "Come on, it couldn't be helped.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@063FB",
    "kind": "line",
    "jp": "でもみんなに\nひとこと相談してからでも\n遅くなかったんやないやろか{wait}",
-   "en": "",
+   "en": "But it wouldn't have been too\nlate to say a word to everybody\nfirst, would it?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@06428",
    "kind": "line",
    "jp": "なんだよ、良心でやったのに{wait}",
-   "en": "",
+   "en": "Geez, I did it out of the\ngoodness of my heart.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06444",
    "kind": "line",
    "jp": "財政を預かる身としては\n気をつけて欲しいですわ{wait}",
-   "en": "",
+   "en": "As the one in charge of the\ntreasury, I'd like ya to be\ncareful.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/FIE_C_06@0646A",
    "kind": "line",
    "jp": "ちぇ……{wait}",
-   "en": "",
+   "en": "Tch...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0647C",
    "kind": "line",
    "jp": "まあ、でも本音言うと\nちょっと見直しましたで\n九峪はん{wait}",
-   "en": "",
+   "en": "Well, but to be honest, I think\na little better of ya now,\nKutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@064A6",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "",
+   "en": "Is it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0650A",
    "kind": "line",
    "jp": "すまないが\nきみ一人だけを例外として\nあつかえないんだ{wait}",
-   "en": "",
+   "en": "Sorry, but I can't make an\nexception just for you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0652E",
    "kind": "line",
    "jp": "でないと、次々と\nお金を借りに来る人が\n出てくるだろう{wait}",
-   "en": "",
+   "en": "Otherwise, people would come to\nborrow money one after another.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0655D",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "",
+   "en": "Wh-What...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@06571",
    "kind": "line",
    "jp": "ちょっと待って！\nわかった\nうちがなんとかするわ{wait}",
-   "en": "",
+   "en": "Hold on! Fine, I'll take care of\nit.{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT1/FIE_C_06@06597",
    "kind": "line",
    "jp": "ほ、ほんとうですか？{wait}",
-   "en": "",
+   "en": "R-really?{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@065AE",
    "kind": "line",
    "jp": "あとで、うちのところに来てえな\nお金はそこで渡すさかい……{wait}",
-   "en": "",
+   "en": "Come by my place later. I'll\nhand ya the money there...{wait}",
    "spk": "36:01C0"
   },
   {
@@ -4594,168 +4594,168 @@
    "id": "EVENT1/FIE_C_06@065F3",
    "kind": "line",
    "jp": "……それにしても九峪はんは\n融通がきかへんな{wait}",
-   "en": "",
+   "en": "...Still, Kutani-han, you sure\nare stiff.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@06616",
    "kind": "line",
    "jp": "わ、悪かったな！{wait}",
-   "en": "",
+   "en": "W-well, excuse me!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0662C",
    "kind": "line",
    "jp": "誘ってくれはるのもええけど\nもうちょい気配りもできんと……\nもてへんで{wait}",
-   "en": "",
+   "en": "Askin' me out is nice and all,\nbut if ya can't be a bit more\nconsiderate...{wait}you ain't gonna be popular.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@0665B",
    "kind": "line",
    "jp": "わ、わかったよ{wait}",
-   "en": "",
+   "en": "O-okay, I get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06689",
    "kind": "line",
    "jp": "兵隊さん、今日はついてたな\nうちが聞いたからには大丈夫や\nあとでうちのところ、きたってや{wait}",
-   "en": "",
+   "en": "Lucky day for you, soldier. Now\nthat I've heard, you're in good\nhands.{wait}Come by my place later, y'hear?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@066D0",
    "kind": "line",
    "jp": "九峪はん、さっきのことやけど{wait}",
-   "en": "",
+   "en": "Kutani-han, about what happened\njust now...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@066E9",
    "kind": "line",
    "jp": "なんだい？{wait}",
-   "en": "",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@066FB",
    "kind": "line",
    "jp": "うちに頼んでくれたこと……\nうれしかったで{wait}",
-   "en": "",
+   "en": "You askin' me to handle it...\nThat made me happy.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0671A",
    "kind": "line",
    "jp": "人それぞれ得意なことは違うからね\nお金のことは只深に頼むのが一番さ{wait}",
-   "en": "",
+   "en": "Everyone's good at different\nthings. When it comes to money,\nTadami's the one to ask.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06753",
    "kind": "line",
    "jp": "えへへ、おおきに{wait}",
-   "en": "",
+   "en": "Ehehe, thanks a bunch.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@06768",
    "kind": "line",
    "jp": "でもそれがわかってるちゅうことは\n九峪はんが、立派な大将てことやね{wait}",
-   "en": "",
+   "en": "But if ya understand that,\nKutani-han, that means you're a\nfine general.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@06798",
    "kind": "line",
    "jp": "あはは、ありがとよ{wait}",
-   "en": "",
+   "en": "Ahaha, thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@067BE",
    "kind": "line",
    "jp": "おや、今日は只深\n楽しそうだな{wait}",
-   "en": "",
+   "en": "Oh? Tadami, you look happy\ntoday.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@067D9",
    "kind": "line",
    "jp": "うん\nじつは女王になるお人のために\n衣裳を調達したんや{wait}",
-   "en": "",
+   "en": "Yup. Truth is, I got hold of\nsome robes for whoever becomes\nqueen.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@06804",
    "kind": "line",
    "jp": "どれどれ……{wait}",
-   "en": "",
+   "en": "Let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0680F",
    "kind": "line",
    "jp": "へえ、きれいだね\nでもこれ……{wait}",
-   "en": "",
+   "en": "Wow, they're beautiful. But\nthese...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06821",
    "kind": "choice",
    "jp": "自分が着るつもり？\nみんな似合いそうだね\nお金がもったいないな",
-   "en": "",
+   "en": "You plan to wear them yourself?\nThey'd suit everyone.\nWhat a waste of money.",
    "wide": "2,4-8,10-12,15-19,21,23-30"
   },
   {
    "id": "EVENT1/FIE_C_06@06875",
    "kind": "line",
    "jp": "そこまで、がめつうないわ{wait}",
-   "en": "",
+   "en": "I ain't that greedy!{wait}",
    "spk": "36:01C5"
   },
   {
    "id": "EVENT1/FIE_C_06@0688A",
    "kind": "line",
    "jp": "いや、そんな意味じゃ\nなかったんだけど……{wait}",
-   "en": "",
+   "en": "No, that's not what I meant...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@068A9",
    "kind": "line",
    "jp": "もちろん、そうやろうけど\nそういう質問は失礼やで{wait}",
-   "en": "",
+   "en": "Sure, I figured, but askin' that\nkinda question is rude.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@068CE",
    "kind": "line",
    "jp": "あ、ああ\n……ごめん{wait}",
-   "en": "",
+   "en": "Ah, r-right... ...Sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@068DF",
    "kind": "line",
    "jp": "こういうときは\n素直にきれいな服をほめるもんや{wait}",
-   "en": "",
+   "en": "At times like this, you just\npraise the pretty clothes, plain\nand simple.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06902",
    "kind": "line",
    "jp": "わかったよ\nなんか只深には\n教わることが多いね{wait}",
-   "en": "",
+   "en": "Got it. Seems like I've got a\nlot to learn from you, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06924",
    "kind": "line",
    "jp": "いいや、こういうのは\n気持ちの問題なんや{wait}",
-   "en": "",
+   "en": "Nah, this kinda thing is all\nabout the feelin'.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -4769,112 +4769,112 @@
    "id": "EVENT1/FIE_C_06@0696A",
    "kind": "line",
    "jp": "うん、うちもそう思う！\n女王が一人だけっていうのが\nほんとにもったいないわ{wait}",
-   "en": "",
+   "en": "Yeah, I think so too! It's a\nreal shame there's only gonna be\none queen.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0699C",
    "kind": "line",
    "jp": "でも、只深も気がきくね\nもちろん、耶麻台国が\n復興されないとダメだけどね{wait}",
-   "en": "",
+   "en": "Still, that was thoughtful of\nyou, Tadami. Of course, Yamatai\nhas to be restored first.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@069D0",
    "kind": "line",
    "jp": "そうやな……\nこの服がムダにならへんように\nがんばらんとな{wait}",
-   "en": "",
+   "en": "That's right... We gotta work\nhard so these clothes don't go\nto waste.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@069F7",
    "kind": "line",
    "jp": "ああでもこの服は\n只深が着れるように\nがんばってほしいな{wait}",
-   "en": "",
+   "en": "Yeah, but I hope you work hard\nso that you get to wear them,\nTadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06A1E",
    "kind": "line",
    "jp": "九峪はん、ええんやで\nそんなこといわんでも{wait}",
-   "en": "",
+   "en": "Kutani-han, it's okay. Ya don't\nhave to say that.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06A3E",
    "kind": "line",
    "jp": "いいや\nせっかく只深が頼んだものなんだ\n只深に着て欲しいんだよ{wait}",
-   "en": "",
+   "en": "No. These are what you ordered,\nTadami. I want you to wear them.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06A6B",
    "kind": "line",
    "jp": "うふふ、おおきに{wait}",
-   "en": "",
+   "en": "Hehe, thanks a bunch.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@06A94",
    "kind": "line",
    "jp": "もう……九峪はんは\n女の子の気持ちちゅうもんが\nわかってへんな{wait}",
-   "en": "",
+   "en": "Honestly... Kutani-han, you just\ndon't get how a girl feels.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06AC1",
    "kind": "line",
    "jp": "でもこんなことに\n使えるお金があったのか？{wait}",
-   "en": "",
+   "en": "But did we really have money to\nspend on this?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06ADF",
    "kind": "line",
    "jp": "もちろん、ケチなうちが\nちゃんと考えてるんやもの\nそれは大丈夫や！{wait}",
-   "en": "",
+   "en": "Course! A tightwad like me\nthought it through proper, so\ndon't worry 'bout that!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06B07",
    "kind": "line",
    "jp": "それよりも\n女の子にはおしゃれしたいときが\nあるんやで{wait}",
-   "en": "",
+   "en": "More to the point, there are\ntimes a girl wants to dress up,\ny'know.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06B2C",
    "kind": "line",
    "jp": "そういえば、よく女の子は\n洋服とか買いこんでるもんな{wait}",
-   "en": "",
+   "en": "Come to think of it, girls do\nbuy lots of clothes and stuff.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06B51",
    "kind": "line",
    "jp": "そういうことや！\nだから女の子には、たまには\nきれいな服を買ってあげる{wait}",
-   "en": "",
+   "en": "That's just it! So once in a\nwhile, ya buy a girl some pretty\nclothes.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06B7A",
    "kind": "line",
    "jp": "そういう気配りが必要なんや\nみんなも、それでこそやる気に\nなるっていうもんや{wait}",
-   "en": "",
+   "en": "That kinda thoughtfulness is\nwhat's needed. That's what gets\neverybody fired up.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06BAE",
    "kind": "line",
    "jp": "なるほど……{wait}",
-   "en": "",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06BBB",
    "kind": "line",
    "jp": "まあ、がんばってな{wait}",
-   "en": "",
+   "en": "Well, give it your best.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -4888,707 +4888,707 @@
    "id": "EVENT1/FIE_C_06@06BF2",
    "kind": "line",
    "jp": "よっ、只深！{wait}",
-   "en": "",
+   "en": "Yo, Tadami!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06C07",
    "kind": "line",
    "jp": "あ、九峪はん{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06C18",
    "kind": "line",
    "jp": "……川を見てるんだね{wait}",
-   "en": "",
+   "en": "...Watching the river, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06C30",
    "kind": "line",
    "jp": "うん……他の女王候補と違うて\nお供してくれる人がいないんで\nけっこう、ひまなんですわ{wait}",
-   "en": "",
+   "en": "Yeah... Unlike the other\ncandidates, I got nobody waitin'\non me,{wait}so I got a lotta free time.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06C6A",
    "kind": "line",
    "jp": "たしかに伊万里には妹みたいな上乃\n星華には宗像三姉妹\n志野には珠洲がいるし……{wait}",
-   "en": "",
+   "en": "True. Imari has Ueno, who's like\na little sister, Seika has the\nthree Munakata sisters,{wait}and Shino has Suzu...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06CA7",
    "kind": "line",
    "jp": "藤那には弟みたいな閑谷\n香蘭にも優しい紅玉さんがいるな{wait}",
-   "en": "",
+   "en": "Fujina has Shizutani, who's like\na little brother, and Kouran has\nkind Kogyoku-san.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06CD9",
    "kind": "line",
    "jp": "うん、うちだけ一人でしょ\nちょっぴりさみしいですわ{wait}",
-   "en": "",
+   "en": "Yeah, I'm the only one on my\nown. It's a bit lonely.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@06CFE",
    "kind": "line",
    "jp": "大丈夫だよ{wait}",
-   "en": "",
+   "en": "It's okay.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06D09",
    "kind": "choice",
    "jp": "人それぞれなんだから\n只深は一人でも十分ににぎやかだよ\nご飯でも食べに行こう",
-   "en": "",
+   "en": "Everyone's different.\nTadami's lively enough alone!\nLet's go get something to eat.",
    "wide": "1-2,4-9,13,16-17,20-26,28,30-31,34,36-37"
   },
   {
    "id": "EVENT1/FIE_C_06@06D71",
    "kind": "line",
    "jp": "う……ん\nまあ、そうなんやけど……{wait}",
-   "en": "",
+   "en": "Mm... Well, I s'pose so, but...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@06D8B",
    "kind": "line",
    "jp": "それにさみしくなったら\nオレのところに来ればいい{wait}",
-   "en": "",
+   "en": "Besides, if you get lonely, you\ncan just come see me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06DB1",
    "kind": "line",
    "jp": "ホンマですか？\nうるさいとか、ジャマやとか\n言いまへんか？{wait}",
-   "en": "",
+   "en": "Honest? Ya won't say I'm noisy,\nor in the way?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@06DD9",
    "kind": "line",
    "jp": "ああ、大丈夫だよ{wait}",
-   "en": "",
+   "en": "Yeah, it's fine.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06DF1",
    "kind": "line",
    "jp": "九峪はん、ありがとうございます\n気が楽になりましたわ{wait}",
-   "en": "",
+   "en": "Kutani-han, thank ya kindly.\nThat takes a load off my mind.{wait}",
    "spk": "36:01D2"
   },
   {
    "id": "EVENT1/FIE_C_06@06E37",
    "kind": "line",
    "jp": "なんや、それって\nうちが一人で\nバカ騒ぎしてるみたいやないの！{wait}",
-   "en": "",
+   "en": "What's that? You're makin' it\nsound like I'm raisin' a ruckus\nall by myself!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06E62",
    "kind": "line",
    "jp": "あれ、そう？\nそんなつもりじゃ……{wait}",
-   "en": "",
+   "en": "Huh, really? That's not what I\nmeant...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06E81",
    "kind": "line",
    "jp": "そんなもこんなもありまっかいな{wait}",
-   "en": "",
+   "en": "Don't you \"that's not what I\nmeant\" me!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06E99",
    "kind": "line",
    "jp": "一人でも十分にぎやか、ってことは\nバカ騒ぎしとる言うてるんでっせ{wait}",
-   "en": "",
+   "en": "\"Lively enough alone\" means\nyou're sayin' I'm raisin' a\nruckus!{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@06EC8",
    "kind": "line",
    "jp": "あ、そうか……\nごめん、言い過ぎたよ{wait}",
-   "en": "",
+   "en": "Ah, I see... Sorry, I went too\nfar.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06EE9",
    "kind": "line",
    "jp": "あきまへん\nうちの心は傷つきましたわ{wait}",
-   "en": "",
+   "en": "That won't cut it. My heart's\nbeen wounded.{wait}",
    "spk": "36:01C2"
   },
   {
    "id": "EVENT1/FIE_C_06@06F06",
    "kind": "line",
    "jp": "オレ、どうすれば……{wait}",
-   "en": "",
+   "en": "What am I supposed to do...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06F1D",
    "kind": "line",
    "jp": "治療費、高うつきまっせ！{wait}",
-   "en": "",
+   "en": "The treatment's gonna cost ya\nplenty!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/FIE_C_06@06F36",
    "kind": "line",
    "jp": "また金の話かい！{wait}",
-   "en": "",
+   "en": "Money again!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06F67",
    "kind": "line",
    "jp": "はあー\nなんか九峪はんて\nええ性格してるわ{wait}",
-   "en": "",
+   "en": "Sigh... Kutani-han, you sure got\nsome nerve.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@06F89",
    "kind": "line",
    "jp": "そういわずに食べに行こうぜ{wait}",
-   "en": "",
+   "en": "Don't be like that. Let's go\neat.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06FA7",
    "kind": "line",
    "jp": "あーあ、気が重いわ{wait}",
-   "en": "",
+   "en": "Ugh, I feel so down.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@06FC2",
    "kind": "line",
    "jp": "いやー、うまいわ\nやっぱり、こういうときは\nうまいものに限るな{wait}",
-   "en": "",
+   "en": "Mmm, this is tasty! At times\nlike this, good food's the only\ncure.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@06FEC",
    "kind": "line",
    "jp": "て、さっきまでさんざん\n気が重いとか言ってたのに{wait}",
-   "en": "",
+   "en": "Hey, just a minute ago you kept\nsaying how down you felt.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07015",
    "kind": "line",
    "jp": "やっぱりこもってたら\nあかんな{wait}",
-   "en": "",
+   "en": "Guess shuttin' myself in is no\ngood after all.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0702D",
    "kind": "line",
    "jp": "でも只深、元気になってよかったよ{wait}",
-   "en": "",
+   "en": "Still, Tadami, I'm glad you\ncheered up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0704E",
    "kind": "line",
    "jp": "おおきに\nよかったら、また誘ってな{wait}",
-   "en": "",
+   "en": "Thanks a bunch. If ya like, ask\nme out again.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@07069",
    "kind": "line",
    "jp": "ああ、只深が元気になるんなら\nいつでもいいぜ{wait}",
-   "en": "",
+   "en": "Sure. If it cheers you up,\nTadami, anytime.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07091",
    "kind": "line",
    "jp": "九峪はん、ほんまにありがとうな\n……うち、やっぱり一人やない！\nだって九峪はんがいるもん{wait}",
-   "en": "",
+   "en": "Kutani-han, thanks, really. ...I\nain't alone after all!{wait}'Cause I got you, Kutani-han.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@070CC",
    "kind": "line",
    "jp": "って……うち\n変なこと言うてしもたかな{wait}",
-   "en": "",
+   "en": "Wait... Did I just say somethin'\nweird?{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@070EA",
    "kind": "line",
    "jp": "いいや\nオレもそう思ってるよ{wait}",
-   "en": "",
+   "en": "Nope. I feel the same way.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07112",
    "kind": "line",
    "jp": "さて只深に会いに行くか{wait}",
-   "en": "",
+   "en": "Okay, time to go see Tadami.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@07133",
    "kind": "line",
    "jp": "あ、九峪はん{wait}",
-   "en": "",
+   "en": "Ah, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@07144",
    "kind": "line",
    "jp": "やあ、只深\nん？\nなんかいいにおい……{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Hm? Something\nsmells good...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07166",
    "kind": "line",
    "jp": "うちこれから\nごはんにしようと\n思うてたんですけど……{wait}",
-   "en": "",
+   "en": "I was just about to have my\nsupper, but...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0718B",
    "kind": "line",
    "jp": "うーん\nオレも腹減ってきた……\nごちそうしてくれない？{wait}",
-   "en": "",
+   "en": "Mmm... I'm getting hungry too...\nWanna treat me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@071B5",
    "kind": "line",
    "jp": "……しゃあないな\nほな、食べてかれます？{wait}",
-   "en": "",
+   "en": "...Can't be helped. Well then,\nya wanna eat here?{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@071D4",
    "kind": "line",
    "jp": "あ、ありがとう{wait}",
-   "en": "",
+   "en": "Th-thanks.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@071E5",
    "kind": "line",
    "jp": "な、なんでこんなに貧相なの？{wait}",
-   "en": "",
+   "en": "Wh-why is this so skimpy?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07202",
    "kind": "line",
    "jp": "すんまへん\n今月は厳しいんですわ{wait}",
-   "en": "",
+   "en": "Sorry 'bout that. Things are\ntight this month.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0721C",
    "kind": "line",
    "jp": "世帯じみてるな{wait}",
-   "en": "",
+   "en": "Wow, you're such a housewife.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07229",
    "kind": "choice",
    "jp": "今度おごってやるよ\n只深の手料理はおいしいなあ\nもう少し、おかずをつけろよ",
-   "en": "",
+   "en": "I'll treat you next time.\nTadami, your cooking's great!\nAdd a few more side dishes.",
    "wide": "2-8,12,16-22,24-25,27-36"
   },
   {
    "id": "EVENT1/FIE_C_06@07292",
    "kind": "line",
    "jp": "えーっ！\nやったーぁ!!\nねね、どこ行こか{wait}",
-   "en": "",
+   "en": "Whaaat! Yaaay!! Hey, hey, where\nwe goin'?{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@072B2",
    "kind": "line",
    "jp": "まあ、まあ\nそうあせるなよ\n今度だって、言ったろ{wait}",
-   "en": "",
+   "en": "Whoa, whoa, don't rush. I said\nnext time, remember?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@072DA",
    "kind": "line",
    "jp": "……そうやな{wait}",
-   "en": "",
+   "en": "...Yeah, right.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@072E9",
    "kind": "line",
    "jp": "でも\n只深の作ったご飯もおいしいね\nいい奥さんになれるぜ{wait}",
-   "en": "",
+   "en": "But the food you make is good\ntoo, Tadami. You'd make a great\nwife.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07318",
    "kind": "line",
    "jp": "またまたー\n九峪はんも優しいだんなはんに\nなりそうやね{wait}",
-   "en": "",
+   "en": "Oh, stop it! Kutani-han, you'd\nmake a kind husband yourself.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT1/FIE_C_06@0733F",
    "kind": "line",
    "jp": "えっ？　そうかい\nなはははは\nいやあ、このたくあん、おいしいな{wait}",
-   "en": "",
+   "en": "Huh? You think so? Nahahaha!\nMan, these pickles sure are\ntasty.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07385",
    "kind": "line",
    "jp": "つくづく貧乏性やな\n九峪はんて{wait}",
-   "en": "",
+   "en": "You really got a cheapskate's\ntongue, Kutani-han.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@073A1",
    "kind": "line",
    "jp": "そうかい？\nオレは只深のご飯\nおいしいと思うよ{wait}",
-   "en": "",
+   "en": "You think? I think your\ncooking's good, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@073C9",
    "kind": "line",
    "jp": "なんでもほめりゃええって\nいうもんでもないで{wait}",
-   "en": "",
+   "en": "Praisin' everything don't make\nit all okay, y'know.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@073E6",
    "kind": "line",
    "jp": "そうかい？{wait}",
-   "en": "",
+   "en": "Doesn't it?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@073F8",
    "kind": "line",
    "jp": "ニブイなぁ\n来月はぜいたくしようねとか\n言うてくれると張り合いも出るのに{wait}",
-   "en": "",
+   "en": "You're so dense. If ya said,\n\"Let's splurge next month,\" it'd\ngive me somethin' to work for.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0742B",
    "kind": "line",
    "jp": "ぜいたくは敵だ！{wait}",
-   "en": "",
+   "en": "Luxury is the enemy!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07442",
    "kind": "line",
    "jp": "はいはい\nじゃ、九峪はんだけ\n毎日、お新香ね{wait}",
-   "en": "",
+   "en": "Yeah, yeah. Then it's just\npickles for you every day,\nKutani-han.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07466",
    "kind": "line",
    "jp": "もしもし？{wait}",
-   "en": "",
+   "en": "Hello? Anyone home?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07492",
    "kind": "line",
    "jp": "なに言わはるんですか\n九峪はんが来たせいで\nただでさえ予定外の出費やいうのに{wait}",
-   "en": "",
+   "en": "What're ya sayin'? You showin'\nup is already an expense I\ndidn't plan for, Kutani-han!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@074C8",
    "kind": "line",
    "jp": "そんなこと言われても\nやっぱりこれじゃさみしいよ{wait}",
-   "en": "",
+   "en": "Even so, this is still pretty\nsad.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@074EF",
    "kind": "line",
    "jp": "でも、やっぱり無理ですわ\n九峪はんが\nもっと稼いでくれればねぇ……{wait}",
-   "en": "",
+   "en": "But it just ain't possible. If\nonly you'd bring in more money,\nKutani-han...{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0751D",
    "kind": "line",
    "jp": "そ、そうか……\nわかった\n我慢するよ{wait}",
-   "en": "",
+   "en": "R-right... Got it. I'll put up\nwith it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0753E",
    "kind": "line",
    "jp": "それから\n請求書は回しときますさかいな{wait}",
-   "en": "",
+   "en": "Oh, and I'll be sendin' ya the\nbill.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0755C",
    "kind": "line",
    "jp": "金まで取るのかよ……{wait}",
-   "en": "",
+   "en": "You're even charging me for\nit...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07585",
    "kind": "line",
    "jp": "さて、只深はどこかな？{wait}",
-   "en": "",
+   "en": "Now, where's Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0759F",
    "kind": "line",
    "jp": "あら、九峪はん{wait}",
-   "en": "",
+   "en": "Oh, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@075B1",
    "kind": "line",
    "jp": "やあ只深\nこれからちょっとつき合わないか？{wait}",
-   "en": "",
+   "en": "Hey, Tadami. Wanna hang out for\na bit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@075D6",
    "kind": "line",
    "jp": "へへぇ、誘ってるんですか？{wait}",
-   "en": "",
+   "en": "Heheh, you askin' me out?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@075EE",
    "kind": "line",
    "jp": "まあ、そうなるな{wait}",
-   "en": "",
+   "en": "Well, I guess that's what this\nis.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07603",
    "kind": "line",
    "jp": "ほな、買い物でも行きまへんか？{wait}",
-   "en": "",
+   "en": "Then how 'bout we go shoppin'?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@0761E",
    "kind": "line",
    "jp": "へえ、只深が\n買い物に誘うなんて珍しいな{wait}",
-   "en": "",
+   "en": "Huh, that's rare. Tadami asking\nme to go shopping?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07645",
    "kind": "line",
    "jp": "欲しいものがありますねん\nいけまへんか？{wait}",
-   "en": "",
+   "en": "There's somethin' I want. That a\nproblem?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@07663",
    "kind": "line",
    "jp": "いけなくはないよ\n買い物に行こう{wait}",
-   "en": "",
+   "en": "Not a problem at all. Let's go\nshopping.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07686",
    "kind": "line",
    "jp": "今日は、九峪はんに\nええモノ、買うたげます{wait}",
-   "en": "",
+   "en": "Today I'm gonna buy you\nsomethin' real nice, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@076A9",
    "kind": "line",
    "jp": "ほんと？{wait}",
-   "en": "",
+   "en": "Really?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@076BA",
    "kind": "line",
    "jp": "いつもお世話になってますさかいな{wait}",
-   "en": "",
+   "en": "Seein' as you're always lookin'\nout for me, y'know.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@076D5",
    "kind": "line",
    "jp": "なんか悪いな{wait}",
-   "en": "",
+   "en": "I kinda feel bad about this.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@076E9",
    "kind": "line",
    "jp": "この服なんか\nどうですやろ？{wait}",
-   "en": "",
+   "en": "How 'bout these clothes, then?{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/FIE_C_06@07701",
    "kind": "line",
    "jp": "いいのかい？{wait}",
-   "en": "",
+   "en": "You sure?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0770A",
    "kind": "choice",
    "jp": "気を使わなくていいよ\n大事にするよ！\n現金にして欲しいな",
-   "en": "",
+   "en": "You don't have to do this.\nI'll treasure them!\nI'd rather have the cash.",
    "wide": "1,3-9,13-17,21-23,25-27"
   },
   {
    "id": "EVENT1/FIE_C_06@0775E",
    "kind": "line",
    "jp": "え？　そうかな\nうち、喜んでもらえると\n思とったのに{wait}",
-   "en": "",
+   "en": "Huh? You think so? I figured\nyou'd be happy about it...{wait}",
    "spk": "36:01CE"
   },
   {
    "id": "EVENT1/FIE_C_06@07783",
    "kind": "line",
    "jp": "確かにうれしいけど\n別にそこまで気を使ってくれる\n必要はないよ{wait}",
-   "en": "",
+   "en": "I am happy, but you don't have\nto go that far for me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@077B5",
    "kind": "line",
    "jp": "そう？\nなーんか、思いっきり\n張り合いなくしてしもたわ{wait}",
-   "en": "",
+   "en": "That so? Well, that sure took\nthe wind right outta my sails.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@077DC",
    "kind": "line",
    "jp": "だって\nオレはどう言えばいいんだよ{wait}",
-   "en": "",
+   "en": "Come on, what am I supposed to\nsay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@077FB",
    "kind": "line",
    "jp": "こういうときは\n素直にありがとうって\n受け取って欲しいもんや{wait}",
-   "en": "",
+   "en": "At times like this, I'd like ya\nto just say \"thank you\" and take\nit.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@07827",
    "kind": "line",
    "jp": "わかったよ、ありがとう{wait}",
-   "en": "",
+   "en": "Okay, okay. Thank you.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0783F",
    "kind": "line",
    "jp": "どういたしまして\n……でもちょっと\n言うのが遅いわ{wait}",
-   "en": "",
+   "en": "You're welcome... ...Bit late\nsayin' it, though.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@07881",
    "kind": "line",
    "jp": "うん、よろこんでもろて\nうちもうれしいわ！{wait}",
-   "en": "",
+   "en": "Yeah, seein' you happy makes me\nhappy too!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/FIE_C_06@0789F",
    "kind": "line",
    "jp": "只深がいいもの\nプレゼントしてくれたからね{wait}",
-   "en": "",
+   "en": "Well, you got me something\nreally nice, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@078C5",
    "kind": "line",
    "jp": "……なんやすごい\nドキドキしてるんやで{wait}",
-   "en": "",
+   "en": "...My heart's poundin' somethin'\nfierce, y'know.{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@078E3",
    "kind": "line",
    "jp": "……只深の気持ちが\nこもってるのがよくわかるよ{wait}",
-   "en": "",
+   "en": "...I can really tell how much\nyou put into this, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0790B",
    "kind": "line",
    "jp": "そう？{wait}",
-   "en": "",
+   "en": "Yeah?{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@07917",
    "kind": "line",
    "jp": "只深\nお礼は必ずさせてもらうよ{wait}",
-   "en": "",
+   "en": "Tadami, I'm definitely gonna pay\nyou back for this.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07937",
    "kind": "line",
    "jp": "いいですわ\n九峪はんの気持ちだけ\nもらっときます！{wait}",
-   "en": "",
+   "en": "Don't worry 'bout it. I'll just\ntake the thought, Kutani-han!{wait}",
    "spk": "36:01C3"
   },
   {
    "id": "EVENT1/FIE_C_06@0797B",
    "kind": "line",
    "jp": "えらい冷めたお人やな{wait}",
-   "en": "",
+   "en": "Ain't you a cold fish.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT1/FIE_C_06@07990",
    "kind": "line",
    "jp": "だって現金が一番\n使い勝手がいいじゃん{wait}",
-   "en": "",
+   "en": "Well, cash is the most useful\nthing there is.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@079B8",
    "kind": "line",
    "jp": "……九峪はんに贈るんは\nこの服やない\nうちの気持ちがはじめにあるんよ{wait}",
-   "en": "",
+   "en": "...What I'm givin' you ain't\nthese clothes, Kutani-han. It's\nmy feelings that come first.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@079EA",
    "kind": "line",
    "jp": "その気持ちはお金では\n買えへんもんです{wait}",
-   "en": "",
+   "en": "And feelings like that ain't\nsomethin' money can buy.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@07A0A",
    "kind": "line",
    "jp": "……ということで\n九峪はんもまだまだやね{wait}",
-   "en": "",
+   "en": "...So, Kutani-han, you've still\ngot a ways to go.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -5602,105 +5602,105 @@
    "id": "EVENT1/FIE_C_06@07A42",
    "kind": "line",
    "jp": "さて、只深を海にでも誘おうか{wait}",
-   "en": "",
+   "en": "Okay, maybe I'll ask Tadami to\nthe beach.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07A61",
    "kind": "line",
    "jp": "あっ、九峪はん\nこんなところでどないしはったん？{wait}",
-   "en": "",
+   "en": "Oh, Kutani-han! What're you\ndoin' out here?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@07A84",
    "kind": "line",
    "jp": "おっ只深、ちょうどよかった\n一緒に海へ行かないか{wait}",
-   "en": "",
+   "en": "Oh, Tadami, perfect timing.\nWanna go to the beach with me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07AAF",
    "kind": "line",
    "jp": "海ですか、いいでんなぁ\nちょうどうちも\nそう思っとったんや{wait}",
-   "en": "",
+   "en": "The beach? Sounds great! I was\njust thinkin' the same thing.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/FIE_C_06@07AD8",
    "kind": "line",
    "jp": "よし決まった\nそれじゃ、いこうぜ\nオレたちの青春の海へ！{wait}",
-   "en": "",
+   "en": "All right, it's settled! Let's\ngo, to the sea of our youth!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07B10",
    "kind": "line",
    "jp": "そういえばこのあいだも\n只深と海に来たよな{wait}",
-   "en": "",
+   "en": "Come to think of it, Tadami and\nI came to the beach just the\nother day, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07B36",
    "kind": "line",
    "jp": "あれ、そうやった？{wait}",
-   "en": "",
+   "en": "Huh, did we?{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@07B48",
    "kind": "line",
    "jp": "あれ、こなかったっけ？{wait}",
-   "en": "",
+   "en": "Huh, didn't we?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07B60",
    "kind": "line",
    "jp": "九峪はん……\nそれって誰かとうちとを\n勘違いしてはりません？{wait}",
-   "en": "",
+   "en": "Kutani-han... Ain't you mixin'\nme up with somebody else?{wait}",
    "spk": "36:01D0"
   },
   {
    "id": "EVENT1/FIE_C_06@07B8C",
    "kind": "line",
    "jp": "あ！{wait}",
-   "en": "",
+   "en": "Oh!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07B9B",
    "kind": "line",
    "jp": "まったく、失礼な話やなぁ\n九峪はんには記憶力ってもんが\nありまへんのんか？{wait}",
-   "en": "",
+   "en": "Honestly, how rude! Ain't you\ngot any memory at all,\nKutani-han?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@07BD2",
    "kind": "line",
    "jp": "いいやぁ、ごめん\nそ、その……たんなる勘違いでさ{wait}",
-   "en": "",
+   "en": "Nooo, sorry! I-it was... just a\nsimple mix-up, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07BFA",
    "kind": "line",
    "jp": "たんなるやてぇ？{wait}",
-   "en": "",
+   "en": "\"Just a simple\" one!?{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/FIE_C_06@07C0C",
    "kind": "line",
    "jp": "ご、ごめん\nなんでもするからさ\n機嫌直してくれよ　な、只深{wait}",
-   "en": "",
+   "en": "S-sorry! I'll do anything, so\ncheer up, okay? Please, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07C3B",
    "kind": "line",
    "jp": "ほんまやな\nほんまに、なんでもやな{wait}",
-   "en": "",
+   "en": "You mean it? Really anything?{wait}",
    "spk": "36:01D7"
   },
   {
@@ -5714,161 +5714,161 @@
    "id": "EVENT1/FIE_C_06@07C66",
    "kind": "line",
    "jp": "そやったら\nまず……{wait}",
-   "en": "",
+   "en": "Well then, first off...{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@07C98",
    "kind": "line",
    "jp": "財布もほしぃなあ\nそれから、靴も……{wait}",
-   "en": "",
+   "en": "I'd like a purse too... And then\nsome shoes...{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@07CB7",
    "kind": "line",
    "jp": "助けてくれぇ{wait}",
-   "en": "",
+   "en": "Somebody help meee...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07CCC",
    "kind": "line",
    "jp": "まぁ、いい機会やから\nいじめといたろ……\n楽しいなぁ　ふふふ{wait}",
-   "en": "",
+   "en": "Well, it's a good chance, so\nI'll give him a little grief...\nThis is fun. Heheheh.{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/FIE_C_06@07D09",
    "kind": "line",
    "jp": "最近の只深、なんか怒ってるよなぁ\nなんとか、機嫌を\n直してもらわないとなぁ……{wait}",
-   "en": "",
+   "en": "Tadami's seemed kinda mad\nlately. I've gotta find some way\nto cheer her up...{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@07D3D",
    "kind": "line",
    "jp": "お、噂をすれば……{wait}",
-   "en": "",
+   "en": "Oh, speak of the devil...{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_06@07D55",
    "kind": "line",
    "jp": "只深は元気がないよな\n誘っても大丈夫かな……\nとりあえず、行くだけ行ってみるか{wait}",
-   "en": "",
+   "en": "Tadami's been pretty down. Would\nit be okay to ask her out...?\nWell, I'll at least go try.{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT1/FIE_C_06@07D93",
    "kind": "line",
    "jp": "九峪様、それはお待ち下さい\n只深様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
-   "en": "",
+   "en": "Kutani-sama, please wait.{wait}Tadami-sama is feeling unwell\nand has shut herself in her\nroom.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@07DD2",
    "kind": "line",
    "jp": "やっぱりそうか\nじゃどうすればいいんだ……{wait}",
-   "en": "",
+   "en": "Figured as much. So what do I do\nnow...?{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT1/FIE_C_06@07DEB",
    "kind": "choice",
    "jp": "あきらめて他の女の子を誘うか\n嵩虎にはげましてもらおう",
-   "en": "",
+   "en": "Give up and ask another girl\nHave Suko cheer her up",
    "wide": "0-4,6-8,10,12-13,17-26"
   },
   {
    "id": "EVENT1/FIE_C_06@07E3A",
    "kind": "line",
    "jp": "しかたない\nしばらくほうっておこう……{wait}",
-   "en": "",
+   "en": "Can't be helped. I'll leave her\nbe for a while...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07E72",
    "kind": "line",
    "jp": "はい\n嵩虎様をお呼びします{wait}",
-   "en": "",
+   "en": "Yes. I shall call Suko-sama.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT1/FIE_C_06@07E95",
    "kind": "line",
    "jp": "九峪様\nいったいなにが……{wait}",
-   "en": "",
+   "en": "Kutani-sama, what on earth is...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07EAE",
    "kind": "line",
    "jp": "実は只深に元気がないんだ\nで、おまえから励ましてやって\nもらいたいんだ{wait}",
-   "en": "",
+   "en": "See, Tadami's been feeling down,\nso I want you to cheer her up.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@07EE4",
    "kind": "line",
    "jp": "は、はあ{wait}",
-   "en": "",
+   "en": "Uh, um, very well.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07EFA",
    "kind": "line",
    "jp": "只深様、嵩虎ですが……{wait}",
-   "en": "",
+   "en": "Tadami-sama, it's Suko...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07F17",
    "kind": "line",
    "jp": "なんの用です？{wait}",
-   "en": "",
+   "en": "Whaddya want?{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT1/FIE_C_06@07F2C",
    "kind": "line",
    "jp": "只深様、近頃お元気がないと\n聞きまして……{wait}",
-   "en": "",
+   "en": "Tadami-sama, I heard you haven't\nbeen yourself lately...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07F56",
    "kind": "line",
    "jp": "そうでっか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@07F6A",
    "kind": "line",
    "jp": "……早く元気になって下さい{wait}",
-   "en": "",
+   "en": "...Please get well soon.{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07F88",
    "kind": "line",
    "jp": "……もう大丈夫やで\n嵩虎はんのおかげで\n元気出てきたわ　おおきにな{wait}",
-   "en": "",
+   "en": "...I'm fine now. Thanks to you,\nSuko-han, I'm feelin' better.\nMuch obliged.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@07FBE",
    "kind": "line",
    "jp": "お礼なら、九峪様に……{wait}",
-   "en": "",
+   "en": "If you wish to thank someone,\nthank Kutani-sama...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@07FD6",
    "kind": "line",
    "jp": "……やあ{wait}",
-   "en": "",
+   "en": "...Hey.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5882,35 +5882,35 @@
    "id": "EVENT1/FIE_C_06@07FFC",
    "kind": "line",
    "jp": "只深様に元気がないので\n私に励ますようにと……{wait}",
-   "en": "",
+   "en": "He said Tadami-sama was feeling\ndown, and asked me to cheer her\nup...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@08027",
    "kind": "line",
    "jp": "そうでっか……{wait}",
-   "en": "",
+   "en": "Is that so...{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT1/FIE_C_06@0803B",
    "kind": "line",
    "jp": "では私はこれで……{wait}",
-   "en": "",
+   "en": "Well then, I shall take my\nleave...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/FIE_C_06@0804E",
    "kind": "line",
    "jp": "お、オレも行くよ\n……只深、元気出せよ{wait}",
-   "en": "",
+   "en": "I-I'll get going too. ...Cheer\nup, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@08074",
    "kind": "line",
    "jp": "九峪はん\nおおきに……{wait}",
-   "en": "",
+   "en": "Kutani-han... Much obliged...{wait}",
    "spk": "36:01C3"
   }
  ]
