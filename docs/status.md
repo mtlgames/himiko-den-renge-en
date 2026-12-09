@@ -2,17 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 28: event script 65/121 batches merged; 13,949 event lines
-  (7,151 distinct) and 1,558 EXE/overlay strings left).
-- **Session 28 stop (resume here):** Claude Code killed wave 3, the wave-2 reviews and the EXE batches for **low
-  host memory** (about 11 claude sessions at once: 6 translators + 3 reviewers + 2 EXE). Resume with fewer:
-  `tl_dispatch.py --jobs 3` and nothing else running.
-  - Translate: b063-b065 b067-b073 b075-b081 b083-b121 (event lines; merged so far: b001-b062, b066, b074, b082),
-    b122-b129 (EXE/overlay strings, `split --bin` done, terms written; brief has a `menu batches` section). A
-    batch with a stray `.out.tsv` is partial: tl_dispatch re-runs whatever doesn't pass the check.
-  - Reviews done: wave 1 (fixes merged) + wave 2's b007/b013/b026 groups (`docs/reviews/`, **not yet digested**:
-    `review_digest.py docs/reviews/b007.review.md b013... b026...`, fix Important). Still to review: b029-b061
-    (`review_dispatch.py b029 .. b061 --per 3 --jobs 2`), then every wave-3 and EXE batch.
+- **Phase:** 6. Translate in progress (session 29: event script 120/121 batches merged; 130 event lines (b117)
+  and 1,558 EXE/overlay strings (b122-b129) left).
+- **Session 29 stop (resume here):** the translator run (`tl_dispatch.py --jobs 3`, plus 2 reviewers for a while)
+  was again **killed by Claude Code for low host memory** near its end (16 GB host, ~3.5 GB free with 3 agents).
+  Everything that passed the check was merged; b068-b071, b089, b108 were fixed by hand and merged.
+  - Translate: b117 (no .out.tsv), b122-b129 (EXE/overlay strings; no passing output). Run with `--jobs 2`.
+  - Reviews: wave 1 and wave 2 (b001-b061) all digested, Important fixes merged, Minors listed in `docs/polish.md`.
+    Still to review: wave 3 `review_dispatch.py b062 .. b121 --per 3 --jobs 2` (b066/b074/b082 included), then
+    b117 and b122-b129. Run reviews only when no translator run is going.
+  - **Names renamed (D14):** 上乃 Ueno -> **Agano**, 清瑞 Seizui -> **Kiyomizu** (the game's own kana; glossary Avoid
+    column now flags the old names; `batches.py` SPEAKERS updated). b117/b122-b129 batch files were split before
+    the rename: their speaker column may still say Ueno/Seizui (the lint rejects those in output).
+  - Polish has a sweep item: `~` used for ～ in ~100 lines (only ♪ may become `~`).
   - Story pass ready: `pairs.py chapters` (120 chapter files) and `review_dispatch.py --story --jobs 2`
     (verdicts in `work/qa/story/verdicts/`, then `qa_gate.py init/check work/qa/story/manifest.tsv ...`). Run it
     once all batches are merged and reviewed.

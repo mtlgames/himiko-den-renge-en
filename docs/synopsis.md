@@ -17,11 +17,11 @@ Whom he grows close to decides which candidate becomes queen and which ending he
 
 ## Who is who (speaker ids in batches; `?` = a guess from context)
 - **Himiko candidates and their circles:** Imari (伊万里, a sword-fighter raised among mountain folk, her friends
-  Ueno 上乃 and Ninsei 仁清); Seika (星華, proud princess, served by the sisters Ai 亜衣 (the strategist), Io 夷緒
+  Agano 上乃 and Ninsei 仁清); Seika (星華, proud princess, served by the sisters Ai 亜衣 (the strategist), Io 夷緒
   (the warrior) and Hae 羽江 (the youngest, a cheerful inventor)); Fujina (藤那, sorceress, with her retainer
   Shizutani 閑谷); Shino (志野, a travelling dancer, with the young Suzu 珠洲 and Oribe 織部); Kouran (香蘭, a
   martial artist from the continent who speaks broken, cute Japanese; her mother Kogyoku 紅玉).
-- **Allies:** Tadami (只深, merchant, Kansai speech: うち, はん, や, まいど), Seizui (清瑞, curt ninja), Iga (伊雅,
+- **Allies:** Tadami (只深, merchant, Kansai speech: うち, はん, や, まいど), Kiyomizu (清瑞, curt ninja), Iga (伊雅,
   an old Yamatai general), Tenmoku (天目), Imase (忌瀬, herbalist), Atago (愛宕) and Otoha (音羽), the Sky People
   (天空人), the Demon Rabbit clan (魔兎族: queen Tokano 兎華乃, Tonami 兎奈美, Tone 兎音), the dragon-folk Mido
   (魅土).

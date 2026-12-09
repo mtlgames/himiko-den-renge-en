@@ -1955,7 +1955,7 @@
    "id": "EVENT0/E_00@02719",
    "kind": "line",
    "jp": "清瑞\nどうして、ここに!?{wait}",
-   "en": "Seizui! What are you doing\nhere!?{wait}",
+   "en": "Kiyomizu! What are you doing\nhere!?{wait}",
    "spk": "13:010E"
   },
   {
@@ -1990,7 +1990,7 @@
    "id": "EVENT0/E_00@027B4",
    "kind": "line",
    "jp": "……ありがとう、清瑞{wait}",
-   "en": "...Thanks, Seizui.{wait}",
+   "en": "...Thanks, Kiyomizu.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2053,14 +2053,14 @@
    "id": "EVENT0/E_00@028C4",
    "kind": "line",
    "jp": "ちょ、ちょっと待て\n清瑞っ！{wait}",
-   "en": "W-wait a sec, Seizui!{wait}",
+   "en": "W-wait a sec, Kiyomizu!{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/E_00@028DC",
    "kind": "line",
    "jp": "どうして逃げる、清瑞？{wait}",
-   "en": "Why are you running, Seizui?{wait}",
+   "en": "Why are you running, Kiyomizu?{wait}",
    "spk": "13:011C"
   },
   {
@@ -2095,7 +2095,7 @@
    "id": "EVENT0/E_00@0297E",
    "kind": "line",
    "jp": "清瑞……{wait}",
-   "en": "Seizui...{wait}",
+   "en": "Kiyomizu...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2256,7 +2256,7 @@
    "id": "EVENT0/E_00@02C40",
    "kind": "line",
    "jp": "上乃\nどうして、ここに!?{wait}",
-   "en": "Ueno! What are you doing here!?{wait}",
+   "en": "Agano! What are you doing here!?{wait}",
    "spk": "13:010E"
   },
   {
@@ -2291,7 +2291,7 @@
    "id": "EVENT0/E_00@02CFB",
    "kind": "line",
    "jp": "……ありがとう、上乃{wait}",
-   "en": "...Thanks, Ueno.{wait}",
+   "en": "...Thanks, Agano.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2340,14 +2340,14 @@
    "id": "EVENT0/E_00@02DD3",
    "kind": "line",
    "jp": "ちょ、ちょっと待て\n上乃っ！{wait}",
-   "en": "W-wait a sec, Ueno!{wait}",
+   "en": "W-wait a sec, Agano!{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/E_00@02DEB",
    "kind": "line",
    "jp": "どうして逃げる、上乃？{wait}",
-   "en": "Why are you running, Ueno?{wait}",
+   "en": "Why are you running, Agano?{wait}",
    "spk": "13:011C"
   },
   {
@@ -2396,7 +2396,7 @@
    "id": "EVENT0/E_00@02EA4",
    "kind": "line",
    "jp": "上乃……{wait}",
-   "en": "Ueno...{wait}",
+   "en": "Agano...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4755,7 +4755,7 @@
    "id": "EVENT0/E_00@05DAB",
    "kind": "line",
    "jp": "……清瑞……{wait}",
-   "en": "...Seizui...{wait}",
+   "en": "...Kiyomizu...{wait}",
    "spk": "13:011C"
   },
   {
@@ -4811,7 +4811,7 @@
    "id": "EVENT0/E_00@05E7B",
    "kind": "line",
    "jp": "……上乃……{wait}",
-   "en": "...Ueno...{wait}",
+   "en": "...Agano...{wait}",
    "spk": "13:011C"
   },
   {
@@ -5378,7 +5378,7 @@
    "id": "EVENT0/E_00@0699C",
    "kind": "line",
    "jp": "ああ、還れないさ\nところで、清瑞\nバカな奴でもついて来てくれるかい{wait}",
-   "en": "Yeah, I can't go back. By the\nway, Seizui... will you still\nfollow an idiot like me?{wait}",
+   "en": "Yeah, I can't go back. By the\nway, Kiyomizu... will you still\nfollow an idiot like me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5455,7 +5455,7 @@
    "id": "EVENT0/E_00@06B96",
    "kind": "line",
    "jp": "上乃がいない世界なんて\n今のオレには考えられないんだって{wait}",
-   "en": "I just can't imagine a world\nwithout you in it anymore, Ueno.{wait}",
+   "en": "I just can't imagine a world\nwithout you in it anymore,\nAgano.{wait}",
    "spk": "13:FFFF"
   },
   {

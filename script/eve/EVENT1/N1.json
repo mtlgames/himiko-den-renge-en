@@ -9,21 +9,21 @@
    "id": "EVENT1/N1@0014D",
    "kind": "line",
    "jp": "これで報告は終わりかな\nさてと、持ち場に戻るとするか{wait}",
-   "en": "",
+   "en": "I guess that's all the reports.\nWell, back to my post, then.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@0019D",
    "kind": "line",
    "jp": "ありがとうございます！\n一生大切にします{wait}",
-   "en": "",
+   "en": "Thank you so much! I'll treasure\nit forever.{wait}",
    "spk": "02:0031"
   },
   {
    "id": "EVENT1/N1@001D0",
    "kind": "line",
    "jp": "どうもありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "02:0030"
   },
   {
@@ -37,28 +37,28 @@
    "id": "EVENT1/N1@0021D",
    "kind": "line",
    "jp": "これはどうも{wait}",
-   "en": "",
+   "en": "Ah, thanks.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@0023D",
    "kind": "line",
    "jp": "あ、ありがとうございます！\n大切に使わせていただきます{wait}",
-   "en": "",
+   "en": "Oh, th-thank you! I'll use it\nwith care.{wait}",
    "spk": "02:0035"
   },
   {
    "id": "EVENT1/N1@00283",
    "kind": "line",
    "jp": "……ありがとうございます！\n一生……大切にします……{wait}",
-   "en": "",
+   "en": "...Thank you so much! I'll\ntreasure it... forever...{wait}",
    "spk": "08:008A"
   },
   {
    "id": "EVENT1/N1@002BC",
    "kind": "line",
    "jp": "……どうもありがとうございます{wait}",
-   "en": "",
+   "en": "...Thank you very much.{wait}",
    "spk": "08:0085"
   },
   {
@@ -72,28 +72,28 @@
    "id": "EVENT1/N1@0030D",
    "kind": "line",
    "jp": "……どうも{wait}",
-   "en": "",
+   "en": "...Thanks.{wait}",
    "spk": "08:0078"
   },
   {
    "id": "EVENT1/N1@0032C",
    "kind": "line",
    "jp": "……あ、ありがとうございます！\n……大切に使わせてもらいます……{wait}",
-   "en": "",
+   "en": "...Oh, th-thank you! ...I'll use\nit with care...{wait}",
    "spk": "08:008A"
   },
   {
    "id": "EVENT1/N1@00377",
    "kind": "line",
    "jp": "ありがとうございます！\n一生大切にします！{wait}",
-   "en": "",
+   "en": "Thank you so much! I shall\ntreasure it forever!{wait}",
    "spk": "03:004C"
   },
   {
    "id": "EVENT1/N1@003AB",
    "kind": "line",
    "jp": "どうもありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "03:0046"
   },
   {
@@ -107,98 +107,98 @@
    "id": "EVENT1/N1@003F8",
    "kind": "line",
    "jp": "これはどうも……{wait}",
-   "en": "",
+   "en": "How kind of you...{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/N1@0041A",
    "kind": "line",
    "jp": "あ、ありがとうございます！\n大切に使わせてもらいます！{wait}",
-   "en": "",
+   "en": "Oh, th-thank you! I shall use it\nwith care!{wait}",
    "spk": "03:0040"
   },
   {
    "id": "EVENT1/N1@00460",
    "kind": "line",
    "jp": "これはありがたい……\n大切にさせてもらうぞ{wait}",
-   "en": "",
+   "en": "Now this I appreciate... I'll\ntake good care of it.{wait}",
    "spk": "06:0063"
   },
   {
    "id": "EVENT1/N1@00492",
    "kind": "line",
    "jp": "これはうれしいな……{wait}",
-   "en": "",
+   "en": "Now this makes me happy...{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT1/N1@004B6",
    "kind": "line",
    "jp": "わるいな……{wait}",
-   "en": "",
+   "en": "Much obliged...{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/N1@004D6",
    "kind": "line",
    "jp": "ふん、もらっておくよ{wait}",
-   "en": "",
+   "en": "Hmph, I'll take it.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/N1@004FA",
    "kind": "line",
    "jp": "あ、ありがたい！\n大切に使わせてもらうぞ！{wait}",
-   "en": "",
+   "en": "Wh-why, thanks! I'll use it with\ncare!{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/N1@0053A",
    "kind": "line",
    "jp": "謝々、九峪様！\nとてもとても大切にするある！{wait}",
-   "en": "",
+   "en": "Xie xie, Kutani-sama! I keep\nvery, very precious!{wait}",
    "spk": "10:00FE"
   },
   {
    "id": "EVENT1/N1@00571",
    "kind": "line",
    "jp": "謝々、九峪様！{wait}",
-   "en": "",
+   "en": "Xie xie, Kutani-sama!{wait}",
    "spk": "10:00FA"
   },
   {
    "id": "EVENT1/N1@00597",
    "kind": "line",
    "jp": "ありがとね{wait}",
-   "en": "",
+   "en": "Thanks, yes.{wait}",
    "spk": "10:00F9"
   },
   {
    "id": "EVENT1/N1@005B6",
    "kind": "line",
    "jp": "ありがと……{wait}",
-   "en": "",
+   "en": "Thanks...{wait}",
    "spk": "10:00F4"
   },
   {
    "id": "EVENT1/N1@005D6",
    "kind": "line",
    "jp": "九峪様、とても、ありがとね！\nこれ、大切に使う！{wait}",
-   "en": "",
+   "en": "Kutani-sama, very, very thank\nyou! I use this with care!{wait}",
    "spk": "10:00FE"
   },
   {
    "id": "EVENT1/N1@0061B",
    "kind": "line",
    "jp": "おおきにな！\nこれは一生大切にするで……{wait}",
-   "en": "",
+   "en": "Much obliged! I'll treasure this\nforever...{wait}",
    "spk": "36:01D2"
   },
   {
    "id": "EVENT1/N1@0064D",
    "kind": "line",
    "jp": "おおきにな！{wait}",
-   "en": "",
+   "en": "Much obliged!{wait}",
    "spk": "36:01D1"
   },
   {
@@ -212,112 +212,112 @@
    "id": "EVENT1/N1@0068B",
    "kind": "line",
    "jp": "ま、一応もろうときますわ……{wait}",
-   "en": "",
+   "en": "Well, I'll take it, I guess...{wait}",
    "spk": "36:01D7"
   },
   {
    "id": "EVENT1/N1@006B5",
    "kind": "line",
    "jp": "お、おおきにな……！\n……大切に使わせてもらいます……{wait}",
-   "en": "",
+   "en": "M-much obliged...! ...I'll use\nit with care...{wait}",
    "spk": "36:01D6"
   },
   {
    "id": "EVENT1/N1@006FA",
    "kind": "line",
    "jp": "ありがたい……\n大切にするぞ{wait}",
-   "en": "",
+   "en": "I'm grateful... I'll take care\nof it.{wait}",
    "spk": "0D:00D7"
   },
   {
    "id": "EVENT1/N1@00725",
    "kind": "line",
    "jp": "わるいな……{wait}",
-   "en": "",
+   "en": "Much obliged...{wait}",
    "spk": "0D:00D6"
   },
   {
    "id": "EVENT1/N1@00745",
    "kind": "line",
    "jp": "わるいな{wait}",
-   "en": "",
+   "en": "Appreciated.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT1/N1@00763",
    "kind": "line",
    "jp": "ふん、こんなものどうするのだ{wait}",
-   "en": "",
+   "en": "Hmph, what am I supposed to do\nwith this?{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT1/N1@00798",
    "kind": "line",
    "jp": "あ～ら、九峪様\nありがとうございます！\n一生大切にしてあげますわ！{wait}",
-   "en": "",
+   "en": "Ohh my, Kutani-sama! Thank you!\nI'll treasure it forever, as a\nfavor to you!{wait}",
    "spk": "25:017D"
   },
   {
    "id": "EVENT1/N1@007DC",
    "kind": "line",
    "jp": "まあ、九峪様……\nうれしいですわ{wait}",
-   "en": "",
+   "en": "Oh my, Kutani-sama... how\ndelightful.{wait}",
    "spk": "25:017E"
   },
   {
    "id": "EVENT1/N1@00809",
    "kind": "line",
    "jp": "うれしいですわ{wait}",
-   "en": "",
+   "en": "How delightful.{wait}",
    "spk": "25:0178"
   },
   {
    "id": "EVENT1/N1@0082A",
    "kind": "line",
    "jp": "……一応、もらっておきますわ{wait}",
-   "en": "",
+   "en": "...I suppose I'll accept it.{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@00861",
    "kind": "line",
    "jp": "え～っ！\nホントにくれるの？\nありがと、一生大切にするね！{wait}",
-   "en": "",
+   "en": "Whaaat! You're really giving me\nthis? Thanks, I'll treasure it\nforever!{wait}",
    "spk": "01:0013"
   },
   {
    "id": "EVENT1/N1@0089D",
    "kind": "line",
    "jp": "ありがとね！{wait}",
-   "en": "",
+   "en": "Thanks a lot!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT1/N1@008BD",
    "kind": "line",
    "jp": "ありがと{wait}",
-   "en": "",
+   "en": "Thanks.{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT1/N1@008DB",
    "kind": "line",
    "jp": "え～っ！\nなにこれ～！\nいちおうもらっとくけどぉ{wait}",
-   "en": "",
+   "en": "Whaaat! What is this~? I'll take\nit, I guess...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT1/N1@0091D",
    "kind": "line",
    "jp": "ありがとうございます！\n一生大切にしますわ{wait}",
-   "en": "",
+   "en": "Thank you very much! I shall\ntreasure it always.{wait}",
    "spk": "09:0093"
   },
   {
    "id": "EVENT1/N1@00951",
    "kind": "line",
    "jp": "どうもありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "09:0092"
   },
   {
@@ -331,21 +331,21 @@
    "id": "EVENT1/N1@0099E",
    "kind": "line",
    "jp": "……ありがとう……ございます{wait}",
-   "en": "",
+   "en": "...Thank... you...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@009D4",
    "kind": "line",
    "jp": "きゃー、ありがとうございます！\n一生大切にしますっ！{wait}",
-   "en": "",
+   "en": "Eeek, thank you so much! I'll\ntreasure it forever!{wait}",
    "spk": "0A:00A0"
   },
   {
    "id": "EVENT1/N1@00A0D",
    "kind": "line",
    "jp": "どうもありがとうございます！{wait}",
-   "en": "",
+   "en": "Thank you very much!{wait}",
    "spk": "0A:009F"
   },
   {
@@ -359,77 +359,77 @@
    "id": "EVENT1/N1@00A5C",
    "kind": "line",
    "jp": "え、こんなもの……\nもらっても……{wait}",
-   "en": "",
+   "en": "Huh, something like this... I\ndon't really...{wait}",
    "spk": "0A:00A2"
   },
   {
    "id": "EVENT1/N1@00A94",
    "kind": "line",
    "jp": "わーい、ありがとう！\n一生大切にするね！{wait}",
-   "en": "",
+   "en": "Yaaay, thank you! I'll treasure\nit forever!{wait}",
    "spk": "0B:00B2"
   },
   {
    "id": "EVENT1/N1@00AC6",
    "kind": "line",
    "jp": "わーい、ありがとう！{wait}",
-   "en": "",
+   "en": "Yaaay, thank you!{wait}",
    "spk": "0B:00B6"
   },
   {
    "id": "EVENT1/N1@00AEA",
    "kind": "line",
    "jp": "ありがとね{wait}",
-   "en": "",
+   "en": "Thanks, yes.{wait}",
    "spk": "0B:00B0"
   },
   {
    "id": "EVENT1/N1@00B09",
    "kind": "line",
    "jp": "え～、なにこれ{wait}",
-   "en": "",
+   "en": "Ehh, what's this?{wait}",
    "spk": "0B:00AA"
   },
   {
    "id": "EVENT1/N1@00B38",
    "kind": "line",
    "jp": "おっ、すまないな！\n大切にするぜ！{wait}",
-   "en": "",
+   "en": "Oh, thanks a bunch! I'll take\ngood care of it!{wait}",
    "spk": "07:0073"
   },
   {
    "id": "EVENT1/N1@00B66",
    "kind": "line",
    "jp": "ありがとよ！{wait}",
-   "en": "",
+   "en": "Thanks, pal!{wait}",
    "spk": "07:0070"
   },
   {
    "id": "EVENT1/N1@00B86",
    "kind": "line",
    "jp": "すまないな{wait}",
-   "en": "",
+   "en": "Appreciate it.{wait}",
    "spk": "07:006F"
   },
   {
    "id": "EVENT1/N1@00BA5",
    "kind": "line",
    "jp": "ああ……もらっとくよ{wait}",
-   "en": "",
+   "en": "Yeah... I'll take it.{wait}",
    "spk": "07:0065"
   },
   {
    "id": "EVENT1/N1@00BD6",
    "kind": "line",
    "jp": "ありがとうございます！\n一生大切にしますよ{wait}",
-   "en": "",
+   "en": "Thank you so much! I'll treasure\nit always.{wait}",
    "spk": "0E:00E5"
   },
   {
    "id": "EVENT1/N1@00C0A",
    "kind": "line",
    "jp": "どうもありがとうございます{wait}",
-   "en": "",
+   "en": "Thank you very much.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -450,1183 +450,1183 @@
    "id": "EVENT1/N1@00C8B",
    "kind": "line",
    "jp": "ありがとね！\n一生大切にするよ！{wait}",
-   "en": "",
+   "en": "Thanks! I'll treasure it\nforever!{wait}",
    "spk": "0C:00C8"
   },
   {
    "id": "EVENT1/N1@00CB9",
    "kind": "line",
    "jp": "どうもありがとね！{wait}",
-   "en": "",
+   "en": "Thanks a bunch!{wait}",
    "spk": "0C:00CC"
   },
   {
    "id": "EVENT1/N1@00CDC",
    "kind": "line",
    "jp": "ありがとね！{wait}",
-   "en": "",
+   "en": "Thanks a lot!{wait}",
    "spk": "0C:00C6"
   },
   {
    "id": "EVENT1/N1@00CFC",
    "kind": "line",
    "jp": "え～、こんなのいらないけど……{wait}",
-   "en": "",
+   "en": "Ehh, I don't really want this,\nbut...{wait}",
    "spk": "0C:00CA"
   },
   {
    "id": "EVENT1/N1@00DA3",
    "kind": "line",
    "jp": "九峪様\nみんなが気軽に公園に来て\n楽しんでくれています！{wait}",
-   "en": "",
+   "en": "Kutani-sama, everyone's dropping\nby the park and enjoying\nthemselves!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00DDC",
    "kind": "line",
    "jp": "九峪様\n庭園は兵士たちの休憩の場として\nとても喜ばれています{wait}",
-   "en": "",
+   "en": "Kutani-sama, the soldiers love\nthe garden as a place to rest.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00E19",
    "kind": "line",
    "jp": "ご許可いただいた施設で\n苦しんでいた子供たちがのびのびと\n生活できるようになりました{wait}",
-   "en": "",
+   "en": "Thanks to the facility you\napproved, children who were\nsuffering can now live carefree.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00E62",
    "kind": "line",
    "jp": "井戸からは予想以上の量の水が\n出ましたので\n農業用水にも回すことにしました{wait}",
-   "en": "",
+   "en": "The well yielded more water than\nwe expected, so some will go to\nthe farms too.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00EA9",
    "kind": "line",
    "jp": "動物園は好評のようで\n家族連れなどでにぎわっています！{wait}",
-   "en": "",
+   "en": "The zoo seems popular! It's\nbustling with families and such!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00EE0",
    "kind": "line",
    "jp": "九峪様！　展望台が\n設置できたおかげで\n恋人たちが喜んで集まっています{wait}",
-   "en": "",
+   "en": "Kutani-sama! Thanks to the\nobservation tower, couples are\nflocking there happily.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00F23",
    "kind": "line",
    "jp": "九峪様！\n貯水用の池が完成しました\nこれで天災などにも対応できます{wait}",
-   "en": "",
+   "en": "Kutani-sama! The reservoir is\nfinished. Now we can handle\ndisasters too.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@00F78",
    "kind": "line",
    "jp": "兵士たちは久しぶりの休みで\n思う存分羽が伸ばせたようです{wait}",
-   "en": "",
+   "en": "With their first leave in ages,\nthe soldiers really got to\nstretch their wings.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@00FB8",
    "kind": "line",
    "jp": "九峪様がお休みを下さったおかげで\n兵士たちから疲労が消えました{wait}",
-   "en": "",
+   "en": "Thanks to the leave you gave\nthem, Kutani-sama, the soldiers'\nfatigue is gone.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01005",
    "kind": "line",
    "jp": "乗馬教室は大好評！\n兵士から町の人まで\nいろんな方が参加してくれました{wait}",
-   "en": "",
+   "en": "The riding class was a huge hit!\nAll sorts of people joined, from\nsoldiers to townsfolk.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01053",
    "kind": "line",
    "jp": "九峪様！\nおかげで競馬大会は\nとても盛り上がりました！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Thanks to you, the\nhorse race was really exciting!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@0107E",
    "kind": "line",
    "jp": "ところで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "By the way, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@010A2",
    "kind": "line",
    "jp": "それはもちろん……{wait}",
-   "en": "",
+   "en": "Why, of course...{wait}",
    "spk": "02:0024"
   },
   {
    "id": "EVENT1/N1@010B2",
    "kind": "line",
    "jp": "わたしに\n決まってるじゃないですか{wait}",
-   "en": "",
+   "en": "It was me, obviously!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@010CF",
    "kind": "line",
    "jp": "優勝したのは……この人です{wait}",
-   "en": "",
+   "en": "The winner was... this person.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@01128",
    "kind": "line",
    "jp": "自警団が結成されたおかげで\n町の人たちは安心して\n生活ができると喜んでいます！{wait}",
-   "en": "",
+   "en": "Thanks to the neighborhood\nwatch, the townsfolk are glad\nthey can live in peace!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@0116F",
    "kind": "line",
    "jp": "橋を補修したおかげで\n人々がまた安心して渡れるように\nなりました{wait}",
-   "en": "",
+   "en": "Thanks to the bridge repairs,\npeople can cross safely again.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@011AB",
    "kind": "line",
    "jp": "おかげで弓道教室は\n大成功でした{wait}",
-   "en": "",
+   "en": "Thanks to you, the archery class\nwas a great success.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@011DF",
    "kind": "line",
    "jp": "九峪様\n弓道大会は大成功でした{wait}",
-   "en": "",
+   "en": "Kutani-sama, the archery\ntournament was a great success.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@011FF",
    "kind": "line",
    "jp": "ところで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "By the way, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@01223",
    "kind": "line",
    "jp": "それはもちろん……{wait}",
-   "en": "",
+   "en": "Why, of course...{wait}",
    "spk": "02:0024"
   },
   {
    "id": "EVENT1/N1@01233",
    "kind": "line",
    "jp": "わたしに\n決まってるじゃないですか{wait}",
-   "en": "",
+   "en": "It was me, obviously!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01250",
    "kind": "line",
    "jp": "優勝したのは……この人です{wait}",
-   "en": "",
+   "en": "The winner was... this person.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@012B2",
    "kind": "line",
    "jp": "狩猟大会は大成功でした\n獲物もたくさん！\nみんな楽しんでいたようです{wait}",
-   "en": "",
+   "en": "The hunting contest was a great\nsuccess. Lots of game, too!\nEveryone seemed to enjoy it.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@012E5",
    "kind": "line",
    "jp": "で、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "So, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@01306",
    "kind": "line",
    "jp": "それはもちろん……{wait}",
-   "en": "",
+   "en": "Why, of course...{wait}",
    "spk": "02:0024"
   },
   {
    "id": "EVENT1/N1@01316",
    "kind": "line",
    "jp": "わたしに決まってるじゃないですか\nほら、金メダル！{wait}",
-   "en": "",
+   "en": "Me, obviously! Look, a gold\nmedal!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@0133C",
    "kind": "line",
    "jp": "優勝したのは……この人です{wait}",
-   "en": "",
+   "en": "The winner was... this person.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@01395",
    "kind": "line",
    "jp": "野生の馬を多数捕獲しました\n気性は荒いですが\n徐々に飼い慣らしていきます{wait}",
-   "en": "",
+   "en": "We captured lots of wild horses.\nThey're bad-tempered, but we'll\ntame them bit by bit.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@013EE",
    "kind": "line",
    "jp": "九峪様！\n運動会は、すっご～く\n盛り上がりましたよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The sports day was\nsooo exciting!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01418",
    "kind": "line",
    "jp": "へえ……\nところで、誰が勝ったの？{wait}",
-   "en": "",
+   "en": "Huh... So who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@0143F",
    "kind": "line",
    "jp": "それは……{wait}",
-   "en": "",
+   "en": "Well...{wait}",
    "spk": "02:0024"
   },
   {
    "id": "EVENT1/N1@0144B",
    "kind": "line",
    "jp": "もちろん\nわたしの組に決まってます！{wait}",
-   "en": "",
+   "en": "My team, of course!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01469",
    "kind": "line",
    "jp": "優勝したのは\nこの人の組です{wait}",
-   "en": "",
+   "en": "The winner was... this person's\nteam.{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/N1@014A6",
    "kind": "line",
    "jp": "九峪様\nキャンプ大会は大成功です\n子どもたちも大喜びでした{wait}",
-   "en": "",
+   "en": "Kutani-sama, the camping trip\nwas a great success. The\nchildren loved it!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@014E4",
    "kind": "line",
    "jp": "雪合戦大会は大好評でした\n子どもたちが遊んでいるのを見て\n町の人たちも喜んでいましたよ{wait}",
-   "en": "",
+   "en": "The snowball fight was a huge\nhit! The townsfolk were happy\nwatching the children play.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01530",
    "kind": "line",
    "jp": "紅葉狩りは楽しかったですよ\n兵士たちもたまっていた疲れが\n吹き飛んだようです{wait}",
-   "en": "",
+   "en": "The autumn leaf viewing was fun!\nIt seems to have blown away the\nsoldiers' pent-up fatigue.{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@01593",
    "kind": "line",
    "jp": "九峪さま\nいろんな方が参加して下さって\n踊りの教室はとても盛況でした{wait}",
-   "en": "",
+   "en": "Kutani-sama, so many people took\npart, the dance class was a\ngreat success.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@015DA",
    "kind": "line",
    "jp": "九峪さま、踊りの大会ですが\nみなさん、今回も\nとても喜んでくださいました{wait}",
-   "en": "",
+   "en": "Kutani-sama, about the dance\ncontest... everyone was\ndelighted again this time.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@0162A",
    "kind": "line",
    "jp": "九峪さま\nダンスパーティに参加して下さった\nみなさんに楽しんでいただけました{wait}",
-   "en": "",
+   "en": "Kutani-sama, everyone who came\nto the dance party had a lovely\ntime.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@0166C",
    "kind": "line",
    "jp": "九峪さま\n幼児をあずかる新施設は\n忙しいご両親に好評のようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the new daycare\nseems popular with busy parents.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@016AB",
    "kind": "line",
    "jp": "九峪さま\nプールは大好評で\nみなさん遊びに来てくださいます{wait}",
-   "en": "",
+   "en": "Kutani-sama, the pool is very\npopular. People keep coming to\nplay.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@016E5",
    "kind": "line",
    "jp": "九峪さま\nおかげさまでパーティは大成功\n兵士たちは楽しんでいたようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to you the\nparty was a great success. The\nsoldiers seemed to enjoy it.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01726",
    "kind": "line",
    "jp": "九峪さま……\n兵士たちはそれぞれお休みを\n有意義に過ごしたようです{wait}",
-   "en": "",
+   "en": "Kutani-sama... the soldiers each\nseem to have spent their leave\nwell.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@01765",
    "kind": "line",
    "jp": "九峪さま\n芝居小屋は連日満員\n大好評のようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the playhouse is\nfull every day. It seems very\npopular.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@0179D",
    "kind": "line",
    "jp": "九峪さま\n手品のショウは大盛況で\nみなさん楽しんでいたそうです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the magic show drew\na big crowd. I hear everyone\nenjoyed it.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@017D8",
    "kind": "line",
    "jp": "九峪さま　貯水池ができましたので\n天災による水不足などに\n対応できます{wait}",
-   "en": "",
+   "en": "Kutani-sama, the reservoir is\ndone, so we can cope with water\nshortages from disasters.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@0181B",
    "kind": "line",
    "jp": "ご許可いただいた施設で\n苦しんでいた子供たちがのびのびと\n生活できるようになりました{wait}",
-   "en": "",
+   "en": "Thanks to the facility you\napproved, children who were\nsuffering can now live carefree.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01864",
    "kind": "line",
    "jp": "九峪さま\nいろんな方が参加して下さって\n音楽教室は大盛況でした{wait}",
-   "en": "",
+   "en": "Kutani-sama, so many people took\npart, the music class was a\ngreat success.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@018A4",
    "kind": "line",
    "jp": "九峪さま……\n町の大掃除は\nみなさんに大好評でした{wait}",
-   "en": "",
+   "en": "Kutani-sama... the town cleanup\nwas very well received.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@018DA",
    "kind": "line",
    "jp": "九峪さま　大掃除をしていたら\nこんなものを発見しました\nお使い下さい{wait}",
-   "en": "",
+   "en": "Kutani-sama, during the cleanup\nI found this. Please, use it.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@0191D",
    "kind": "line",
    "jp": "九峪さま……\n遊歩道はとても人気が出て\nみんな喜んでいます{wait}",
-   "en": "",
+   "en": "Kutani-sama... the promenade has\nbecome very popular. Everyone\nloves it.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01957",
    "kind": "line",
    "jp": "九峪さま\n兵士たちみんなが遠出を\n心から楽しんでいたようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the soldiers all\nseem to have truly enjoyed the\nouting.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01991",
    "kind": "line",
    "jp": "素晴らしい舞台ができました\nわたしも精進して、みなさんの\n心をいやせる踊りを披露しますね{wait}",
-   "en": "",
+   "en": "A wonderful stage has been\nbuilt.{wait}I'll keep practicing, too, so my\ndances can soothe everyone's\nhearts.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@019DB",
    "kind": "line",
    "jp": "九峪さま\nスケートリンクは大好評で\n町の人でいつもにぎわっています{wait}",
-   "en": "",
+   "en": "Kutani-sama, the skating rink is\nvery popular. It's always busy\nwith townsfolk.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01A20",
    "kind": "line",
    "jp": "九峪さま……\nのど自慢大会は町の人も参加して\nとても盛り上がりましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama... townsfolk joined\nthe singing contest too, and it\nwas very lively.{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT1/N1@01A56",
    "kind": "line",
    "jp": "ところで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "By the way, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@01A7A",
    "kind": "line",
    "jp": "あの……それは……\nわたしが優勝しちゃいました{wait}",
-   "en": "",
+   "en": "Um... well... I'm afraid I won\nit.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@01A9D",
    "kind": "line",
    "jp": "優勝したのは……この方です{wait}",
-   "en": "",
+   "en": "The winner is... this person\nhere.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@01AF6",
    "kind": "line",
    "jp": "九峪さま……\n建設した公園ではみんなが集まって\nのんびりくつろいでいるようです{wait}",
-   "en": "",
+   "en": "Kutani-sama... everyone gathers\nat the new park to relax.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@01B39",
    "kind": "line",
    "jp": "九峪さま……\n保養所では集中的に休めるので\n病気やケガの治りも早いようです{wait}",
-   "en": "",
+   "en": "Kutani-sama... at the rest home,\npeople can rest properly, so\nillness and wounds heal faster.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/N1@01B8D",
    "kind": "line",
    "jp": "九峪様\n新しく造った公園は\n町のみなさんに大好評です！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the new park is a\ngreat hit with the townsfolk!{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/N1@01BC7",
    "kind": "line",
    "jp": "九峪様\n学校が造られて、子どもたちは\n毎日楽しく勉強しているようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, with the school\nbuilt, the children seem to\nenjoy studying every day.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01C09",
    "kind": "line",
    "jp": "九峪様、町の人たちは\n積極的に図書館を利用して\n知識を深めているようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the townsfolk are\nmaking eager use of the library\nto deepen their knowledge.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01C51",
    "kind": "line",
    "jp": "九峪様！\n保養所は病気やケガの治りが早く\n大好評のようです{wait}",
-   "en": "",
+   "en": "Kutani-sama! The rest home is\nhighly praised; illnesses and\nwounds heal quickly there.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01C90",
    "kind": "line",
    "jp": "九峪様\nお茶会を催したおかげで\n私たちの結束がさらに深まりました{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the tea\nparty, our bonds have grown even\nstronger.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01CCE",
    "kind": "line",
    "jp": "九峪様、相談所ができて公平に\n争いごとを解決してくれるので\nみんな喜んでいます{wait}",
-   "en": "",
+   "en": "Kutani-sama, the advice office\nsettles disputes fairly, and\neveryone is pleased.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01D15",
    "kind": "line",
    "jp": "九峪様、大掃除のおかげで\n町内すっかりきれいになりました\nみなさん、喜んでくれています{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the\ncleanup, the whole town is\nspotless. Everyone is delighted.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01D5D",
    "kind": "line",
    "jp": "九峪様\n農地の開墾により\nより多くの作物が期待できそうです{wait}",
-   "en": "",
+   "en": "Kutani-sama, with the new\nfarmland cleared, we can expect\nfar larger harvests.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01D9A",
    "kind": "line",
    "jp": "九峪様　用水路の整備は大成功で\nどんな大雨が降っても\nあふれることはなくなりました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the canal repairs\nwere a triumph. However hard it\nrains, they no longer overflow.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01DE5",
    "kind": "line",
    "jp": "九峪様　病院ができて\n病気やケガに困っていたみなさんが\n大変喜んでくれていますよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the hospital is\nbuilt, and the sick and injured\nare truly delighted.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01E2D",
    "kind": "line",
    "jp": "九峪様、道案内の設置により\n道に迷うことがなくなったと\n町の人が喜んでいます{wait}",
-   "en": "",
+   "en": "Kutani-sama, the townsfolk are\nglad the signposts mean no one\ngets lost anymore.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01E74",
    "kind": "line",
    "jp": "九峪様　町の人たちは\n交番ができて安心して暮らせると\n大変喜んでいます{wait}",
-   "en": "",
+   "en": "Kutani-sama, the townsfolk are\ndelighted that the police box\nlets them live in peace.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01EB8",
    "kind": "line",
    "jp": "九峪様　瓦版の発行によって\n町の人たちにも正確な情報が\n伝わるようになりました{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the\nbroadsheet, accurate news now\nreaches the townsfolk too.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01F01",
    "kind": "line",
    "jp": "九峪様　子どもたちのための\n施設を造ったおかげで、子どもに\nようやく笑顔が戻ってきました{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the\nchildren's home, the children\nare finally smiling again.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01F4C",
    "kind": "line",
    "jp": "九峪様\n裁縫教室は大好評で\nたくさんの人が参加してくれました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the sewing class\nwas a hit. Many people took\npart.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/N1@01F8B",
    "kind": "line",
    "jp": "九峪様、橋の修理により\n町の人たちも安心して\n渡れるようになったと大好評です{wait}",
-   "en": "",
+   "en": "Kutani-sama, the bridge repairs\nare a hit; the townsfolk can\ncross safely again.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@01FD3",
    "kind": "line",
    "jp": "九峪様　道路整備の結果\n人や荷物の往来が盛んになって\nいろんな人が喜んでくれています{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the road\nworks, people and goods flow\nfreely, and many are pleased.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@02035",
    "kind": "line",
    "jp": "九峪様、星見の宴は大好評でした\n参加者はみな風流を\n感じてくださったようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the stargazing\nbanquet was a great success. All\nwho came felt its elegance.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@02084",
    "kind": "line",
    "jp": "九峪様\n今回の星見の宴も大好評でした\n星はいつ見てもきれいですよね{wait}",
-   "en": "",
+   "en": "Kutani-sama, this stargazing\nbanquet was a hit too. The stars\nare always lovely, aren't they?{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@020D4",
    "kind": "line",
    "jp": "九峪様\n貯水池が完成しました\nこれで日照りにも苦しみませんね{wait}",
-   "en": "",
+   "en": "Kutani-sama, the reservoir is\ncomplete. Droughts will trouble\nus no more.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@02111",
    "kind": "line",
    "jp": "九峪様\n集会にはたくさんの人が集まり\n多くの貴重な意見をいただきました{wait}",
-   "en": "",
+   "en": "Kutani-sama, many people came to\nthe meeting, and we received\nmany valuable opinions.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@02160",
    "kind": "line",
    "jp": "九峪！\n新しく造った酒蔵は大評判だぞ\n心なしか酒もうまくなったしな……{wait}",
-   "en": "",
+   "en": "Kutani! The new brewery's a big\nhit! The sake even seems to\ntaste better...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@021A3",
    "kind": "line",
    "jp": "九峪！\n料理教室は大成功だったぞ！\nうまい酒が飲めて最高だ！{wait}",
-   "en": "",
+   "en": "Kutani! The cooking class was a\nsmash! Good sake to drink, too.\nPerfect!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@021EC",
    "kind": "line",
    "jp": "九峪！\n美人コンテストの会場は\n超満員の大盛況だったぞ！{wait}",
-   "en": "",
+   "en": "Kutani! The beauty contest venue\nwas packed to bursting!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@0221C",
    "kind": "line",
    "jp": "へえ……誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "Huh... so who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@02240",
    "kind": "line",
    "jp": "あたしに決まってるじゃないか！{wait}",
-   "en": "",
+   "en": "Me, obviously!{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@0225B",
    "kind": "line",
    "jp": "悔しいのだが……\n優勝したのは……こいつだ{wait}",
-   "en": "",
+   "en": "It galls me, but... the winner\nwas... this one.{wait}",
    "spk": "06:0054"
   },
   {
    "id": "EVENT1/N1@022BC",
    "kind": "line",
    "jp": "九峪、酒屋を造ったおかげで\nうまい酒が簡単に手に入るように\nなったぞ……{wait}",
-   "en": "",
+   "en": "Kutani, thanks to the liquor\nshop, good sake is easy to come\nby now...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@022FF",
    "kind": "line",
    "jp": "九峪！\n展望台は大好評だぞ！\n民は喜ぶ、酒は進む……すばらしい{wait}",
-   "en": "",
+   "en": "Kutani! The observation tower is\na big hit! People are happy, the\nsake flows... splendid.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@02340",
    "kind": "line",
    "jp": "九峪！\n新しい井戸で水の確保は完璧だ\n井戸から酒が出たら最高なんだが{wait}",
-   "en": "",
+   "en": "Kutani! The new well has our\nwater secured. If only sake came\nout of it...{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@02386",
    "kind": "line",
    "jp": "九峪！　新しくできた米は\n味もよく、うまい酒も造れる……\nいいことづくめだな……{wait}",
-   "en": "",
+   "en": "Kutani! The new rice tastes good\nand makes good sake... nothing\nbut upsides...{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@023CA",
    "kind": "line",
    "jp": "九峪！　酒宴に出た連中は\nみんな大喜びしていたぞ！\nあたしもうまい酒が飲めて満足だ{wait}",
-   "en": "",
+   "en": "Kutani! Everyone at the drinking\nparty loved it! I got good sake\ntoo, so I'm satisfied.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@02416",
    "kind": "line",
    "jp": "九峪！\n敬老の酒宴は大好評だったぞ！\nみんな心から楽しんでいたようだ{wait}",
-   "en": "",
+   "en": "Kutani! The elders' drinking\nparty was a hit! Everyone seemed\nto enjoy it from the heart.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@0246B",
    "kind": "line",
    "jp": "九峪！\n利き酒会だが……\nいっや～、酒好きが集まって\n盛り上がった盛り上がった……{wait}",
-   "en": "",
+   "en": "Kutani! About the sake\ntasting...{wait}Whooo, the sake lovers all came\ntogether, and what a party it\nwas, what a party...{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@024BB",
    "kind": "line",
    "jp": "九峪！　利き酒大会だが……\nやはり、酒はいいな！\nみんな盛り上がってくれたぞ{wait}",
-   "en": "",
+   "en": "Kutani! The sake-tasting\ncontest... Hah, sake really is\nthe best! Everyone had a blast!{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/N1@0250F",
    "kind": "line",
    "jp": "九峪！\n焼き物教室ではみんな思い通りの\nものができて、満足していたぞ！{wait}",
-   "en": "",
+   "en": "Kutani! At the pottery class,\neveryone made just what they\nwanted. They went home happy!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@02551",
    "kind": "line",
    "jp": "九峪！　新しく造った公園で\nみんなくつろいでいるぞ\nあたしのもくろみは正解だったな{wait}",
-   "en": "",
+   "en": "Kutani! Everyone's lounging\naround in the new park. Hah, my\nplan was right on the money!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@02597",
    "kind": "line",
    "jp": "九峪！　道路を整備したおかげで\nうまい酒や、ツマミが\nどんどん入ってくるようになったぞ{wait}",
-   "en": "",
+   "en": "Kutani! Thanks to the new roads,\ngood sake and snacks to go with\nit are pouring in!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@025DF",
    "kind": "line",
    "jp": "九峪……城内の大掃除、助かったぞ\n実はまわりの連中から部屋を\n片づけるよう言われていたのだ……{wait}",
-   "en": "",
+   "en": "Kutani... thanks for the big\ncastle cleanup.{wait}Truth is, the others kept\nnagging me to tidy up my room...{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@0263C",
    "kind": "line",
    "jp": "九峪！　釣り大会だが……\nいやぁ、釣れた釣れた！\nみんな大喜びだったぞ！{wait}",
-   "en": "",
+   "en": "Kutani! About the fishing\ncontest... Man, the fish just\nkept biting! Everyone loved it!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@02673",
    "kind": "line",
    "jp": "へえ、誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "Huh. So who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@02696",
    "kind": "line",
    "jp": "あたしに決まってるじゃないか！{wait}",
-   "en": "",
+   "en": "Me, obviously!{wait}",
    "spk": "06:004F"
   },
   {
    "id": "EVENT1/N1@026B1",
    "kind": "line",
    "jp": "悔しいのだが……\n優勝したのは……こいつだ{wait}",
-   "en": "",
+   "en": "It galls me, but... the winner\nwas... this one.{wait}",
    "spk": "06:0054"
   },
   {
    "id": "EVENT1/N1@02712",
    "kind": "line",
    "jp": "九峪！\n山菜は、気持ちいいくらい採れたぞ\n一緒に行った連中も大満足だ{wait}",
-   "en": "",
+   "en": "Kutani! We picked so many wild\ngreens it felt great! Everyone\nwho came along was thrilled.{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@02758",
    "kind": "line",
    "jp": "九峪！\n空き地が農地として生まれ変わり\n町の連中は大喜びしているぞ！{wait}",
-   "en": "",
+   "en": "Kutani! The empty lots have been\nreborn as farmland, and the\ntownsfolk are overjoyed!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@0279D",
    "kind": "line",
    "jp": "九峪\nあたしの出した料理屋だが……\n大好評で町の連中が押し寄せてるぞ{wait}",
-   "en": "",
+   "en": "Kutani, that restaurant I\nopened... it's a smash hit! The\ntownsfolk are flocking to it.{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@027E2",
    "kind": "line",
    "jp": "九峪！\nキャンプは盛り上がったぞ\n酒もうまかったしな！{wait}",
-   "en": "",
+   "en": "Kutani! The camping trip was a\nblast! And the sake was great,\ntoo!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@02818",
    "kind": "line",
    "jp": "九峪！\n戦災者のための住宅は大好評だ\n他の住民も手伝ってくれているぞ！{wait}",
-   "en": "",
+   "en": "Kutani! The housing for the war\nvictims is a big hit!{wait}The other residents are pitching\nin to help, too!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/N1@0286C",
    "kind": "line",
    "jp": "九峪様！　図書館できた！\n香蘭、倭の言葉、いぱいいぱい\n勉強するのこと！　ありがとね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Library done!\nKouran study Wa language lots\nand lots! Thank you!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@028B8",
    "kind": "line",
    "jp": "九峪様！　学校、完成したのこと！\n香蘭、いろいろなこと、覚えた！\nみなも、喜んでるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! School is finish!\nKouran learn many, many thing!\nEveryone happy too!{wait}",
    "spk": "10:00EB"
   },
   {
    "id": "EVENT1/N1@02902",
    "kind": "line",
    "jp": "九峪様！\n広いお風呂気持ちいい！\nみな、喜んでるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Big bath feel so\ngood! Everyone happy!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02939",
    "kind": "line",
    "jp": "九峪様！\n迷惑な動物、退治したね！\nみな、安心してる！{wait}",
-   "en": "",
+   "en": "Kutani-sama! We beat pest\nanimal! Everyone feel safe now!{wait}",
    "spk": "10:00EB"
   },
   {
    "id": "EVENT1/N1@02973",
    "kind": "line",
    "jp": "九峪様！　山に遠足、行て来た！\nみな、楽しかたて喜んでる！\n香蘭もうれしね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! We go on outing to\nmountain! Everyone say fun, very\nhappy! Kouran happy too!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@029CC",
    "kind": "line",
    "jp": "九峪様！　クンフー教室、大好評！\nみな、香蘭の強さの秘密つかんだ！\nもう大丈夫ね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Kung fu class big\nhit! Everyone get secret of\nKouran strong! Now all okay!{wait}",
    "spk": "10:00ED"
   },
   {
    "id": "EVENT1/N1@02A1F",
    "kind": "line",
    "jp": "九峪様！\nクンフー教室で\nみな、ますます強くなったのこと！{wait}",
-   "en": "",
+   "en": "Kutani-sama! At kung fu class,\neveryone get more and more\nstrong!{wait}",
    "spk": "10:00ED"
   },
   {
    "id": "EVENT1/N1@02A66",
    "kind": "line",
    "jp": "九峪様！　町の人、雑技\nいぱい見たのこと！\nみな、大興奮ね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Town people see\nlots and lots acrobat show!\nEveryone so excited!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02AA2",
    "kind": "line",
    "jp": "九峪様！\nマジックショウは大成功ね！\nみな、目が丸くなてたね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Magic show big\nsuccess! Everyone eyes go round!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02ADE",
    "kind": "line",
    "jp": "九峪様！　病院できた！\nみんな、元気に帰ていくね！\n香蘭、うれし！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Hospital done!\nEveryone go home healthy! Kouran\nso happy!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02B1D",
    "kind": "line",
    "jp": "九峪様！　大道芸、大成功！\n見る方もやる方も\nいぱい喜んでた！　よかたね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Street show big\nsuccess!{wait}People who watch, people who do,\nall very happy! Is good!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02B6B",
    "kind": "line",
    "jp": "九峪様！\n運動会、楽しかたね！\n町の人たくさん集また！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Sports day so fun!\nMany town people come!{wait}",
    "spk": "10:00EB"
   },
   {
    "id": "EVENT1/N1@02B97",
    "kind": "line",
    "jp": "で、誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@02BB9",
    "kind": "line",
    "jp": "もちろん、香蘭の組ね！{wait}",
-   "en": "",
+   "en": "Of course, Kouran team!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02BD1",
    "kind": "line",
    "jp": "優勝したのはこの人の組ね{wait}",
-   "en": "",
+   "en": "Winner is this person team!{wait}",
    "spk": "10:00EE"
   },
   {
    "id": "EVENT1/N1@02C16",
    "kind": "line",
    "jp": "九峪様！　みなで訓練したね！\nクンフーの修行したみたいに\n丈夫になたよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Everyone train\ntogether! Like kung fu training,\neveryone get tough!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02C57",
    "kind": "line",
    "jp": "九峪様！　香蘭の国の言葉、教えた\nみな、香蘭の言葉、少しだけ\nわかるようになた　香蘭、うれし！{wait}",
-   "en": "",
+   "en": "Kutani-sama! I teach language of\nKouran country!{wait}Now everyone understand Kouran\nwords little bit. Kouran so\nhappy!{wait}",
    "spk": "10:00ED"
   },
   {
    "id": "EVENT1/N1@02CB4",
    "kind": "line",
    "jp": "九峪様！\n果物、とてもおいしね！\n香蘭だけでなく、みな喜んでるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Fruit very tasty!\nNot only Kouran, everyone happy!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02CF1",
    "kind": "line",
    "jp": "九峪様！　農地の開拓、できた！\nみな次の収穫、期待してるね！\nご飯いぱい食べられる、楽しみね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Farmland clearing\ndone! Everyone wait for next\nharvest!{wait}Can eat lots rice, Kouran can't\nwait!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02D44",
    "kind": "line",
    "jp": "九峪様！　針とお灸、教えた！\nいろんな病気、治て\n町の人、喜んでるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! I teach needle and\nmoxa! Cure many sickness, town\npeople happy!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02D87",
    "kind": "line",
    "jp": "九峪様！\n子どもが雪合戦で遊ぶの見て\n町の人、喜んでるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Town people see\nchildren play snowball fight,\nthey happy!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02DC4",
    "kind": "line",
    "jp": "九峪様！　プールできたのこと！\n町のみな、喜んでプール来てる！\n香蘭、毎日いるからよくわかるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Pool is done! Town\npeople come to pool happy!{wait}Kouran there every day, so I\nknow!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02E1D",
    "kind": "line",
    "jp": "九峪様！　釣り大会\nたくさんの人が参加して\nたくさん盛り上がたのこと！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Fishing contest,\nmany many people join, very\nexciting!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02E52",
    "kind": "line",
    "jp": "で、誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@02E74",
    "kind": "line",
    "jp": "もちろん、香蘭のことね！{wait}",
-   "en": "",
+   "en": "Of course, is Kouran!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@02E8C",
    "kind": "line",
    "jp": "優勝したのはこの人の組ね{wait}",
-   "en": "",
+   "en": "Winner is this person team!{wait}",
    "spk": "10:00EE"
   },
   {
    "id": "EVENT1/N1@02EEF",
    "kind": "line",
    "jp": "九峪様\n町の人、動物園喜んでるね！\n香蘭も、うれしいのこと！{wait}",
-   "en": "",
+   "en": "Kutani-sama, town people happy\nwith zoo! Kouran happy too!{wait}",
    "spk": "10:00F3"
   },
   {
    "id": "EVENT1/N1@02F39",
    "kind": "line",
    "jp": "九峪はん！\n市場は大成功や！\nみんな喜んでくれてはるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The market's a smash\nhit! Everybody's lovin' it,\ny'know!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/N1@02F71",
    "kind": "line",
    "jp": "九峪はん！　例の交換会やけど……\nみんな、欲しいモンを交換しあって\n大喜びや！{wait}",
-   "en": "",
+   "en": "Kutani-han! About that swap\nmeet...{wait}Everybody traded for what they\nwanted, and they're over the\nmoon!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/N1@02FB8",
    "kind": "line",
    "jp": "九峪はん！　施設を造ってから\n子どもたちも安心しとるし\n町の人も喜んどるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! Since we built that\nfacility, the kids feel safe,{wait}and the townsfolk are happy too,\ny'know!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@02FFD",
    "kind": "line",
    "jp": "九峪はん！　ゴミ捨て場を造って\n町の人は喜んどるけど……\nゴミの使い道はあらへん……残念や{wait}",
-   "en": "",
+   "en": "Kutani-han! The townsfolk are\nhappy with the dump we built,\nbut...{wait}there ain't no use for the\ngarbage... Shame.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@0304C",
    "kind": "line",
    "jp": "九峪はん！　農地が増えて\nみんな喜んでくれてはるで！\n食べ物に困らんのはええことや！{wait}",
-   "en": "",
+   "en": "Kutani-han! With more farmland,\neverybody's real happy!{wait}Never bein' short on food is a\nfine thing!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03094",
    "kind": "line",
    "jp": "九峪はん！\n料理教室は大好評や\nみんな、喜んで覚えてくれたで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The cookin' class is\na big hit. Everybody was glad to\nlearn, y'know!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/N1@030D2",
    "kind": "line",
    "jp": "九峪はん！　芝居小屋は大成功や！\nうちの思い通りに、ぎょうさん\nお客はんが入って来よる{wait}",
-   "en": "",
+   "en": "Kutani-han! The playhouse is a\nsmash!{wait}Just like I planned, customers\nare pourin' in by the bunch.{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@03128",
    "kind": "line",
    "jp": "九峪はん！　美人コンテストは\n大盛況やったで！　スケベどもの\nおかげで、うちもボロ儲けや！{wait}",
-   "en": "",
+   "en": "Kutani-han! The beauty contest\nwas packed! Thanks to all them\nlechers, I made a killin', too!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@03164",
    "kind": "line",
    "jp": "で、誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@03186",
    "kind": "line",
    "jp": "それがな……{wait}",
-   "en": "",
+   "en": "Well, y'see...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03193",
    "kind": "line",
    "jp": "うちが優勝したんや！{wait}",
-   "en": "",
+   "en": "I won it!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT1/N1@031A9",
    "kind": "line",
    "jp": "優勝したんは、このお人や！{wait}",
-   "en": "",
+   "en": "The winner's this one right\nhere!{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT1/N1@0320C",
    "kind": "line",
    "jp": "九峪はん、パーティは大成功や！\nやっぱり、たまには羽目を外して\n大騒ぎも必要や！{wait}",
-   "en": "",
+   "en": "Kutani-han, the party was a\nsmash!{wait}Every once in a while, ya gotta\ncut loose and raise a ruckus!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03256",
    "kind": "line",
    "jp": "九峪はん！　そろばん教室には\n商人希望の人たちが集まって\n大好評やったで！{wait}",
-   "en": "",
+   "en": "Kutani-han! Folks who wanna be\nmerchants came to the abacus\nclass. It was a big hit!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@032AF",
    "kind": "line",
    "jp": "九峪はん！\n鉱脈が見つかったようや！\nこれが、その成果や!!{wait}",
-   "en": "",
+   "en": "Kutani-han! Looks like they\nfound a vein of ore! Here's the\nhaul!!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@032ED",
    "kind": "line",
    "jp": "九峪はん！\nまた鉱脈が見つかったようや！\nこれが、その成果や!!{wait}",
-   "en": "",
+   "en": "Kutani-han! Looks like they\nfound another vein of ore!\nHere's the haul!!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@03337",
    "kind": "line",
    "jp": "九峪はん！\n遊園地は家族連れだけでなく\n町の人たち皆が集まって大盛況や{wait}",
-   "en": "",
+   "en": "Kutani-han! The amusement park's\npacked, not just with families\nbut the whole town!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@0337D",
    "kind": "line",
    "jp": "九峪はん！\n貯水池ができて安心だと\n町のみんなも喜んどるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The townsfolk are\nhappy too, sayin' the reservoir\nputs their minds at ease!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@033B8",
    "kind": "line",
    "jp": "九峪はん！　植林はうちの考えに\n賛成してくれはった人たちが\n協力してくれて、大成功やったで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The tree plantin'\nwas a big success,{wait}thanks to folks who liked my\nidea and pitched in!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/N1@03407",
    "kind": "line",
    "jp": "九峪はん！\n住宅を造ってもらったみんなが\n大喜びしてはるで！　おおきにな！{wait}",
-   "en": "",
+   "en": "Kutani-han! Everybody who got a\nnew house is over the moon!\nThanks a bunch!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03448",
    "kind": "line",
    "jp": "九峪はん！　井戸から出た水は\n飲み水以外にもいろいろ使われて\nみんなに重宝されてるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The well water gets\nused for all kinds of stuff\nbesides drinkin'.{wait}Everybody finds it real handy!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03494",
    "kind": "line",
    "jp": "九峪はん！　銭湯ができて\n町の人たちは大喜びや！\nみんな気軽に来てくれてはるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The townsfolk are\nthrilled with the bathhouse!{wait}Everybody's droppin' by, easy as\nyou like!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@034DC",
    "kind": "line",
    "jp": "九峪はん！　店が集まったことで\n買い物が楽になったいうて\n客が来て、店も客も大喜びや！{wait}",
-   "en": "",
+   "en": "Kutani-han! With the shops all\nin one place, shoppin's easier,\nso customers come.{wait}Shops and customers are both\ntickled!{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT1/N1@03529",
    "kind": "line",
    "jp": "九峪はん！　交番ができてから\n安心して生活できるいうて\n町の人たちは大喜びや！{wait}",
-   "en": "",
+   "en": "Kutani-han! Since the guard post\nwent up, folks say they can live\nwithout worry.{wait}The townsfolk are thrilled!{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT1/N1@03571",
    "kind": "line",
    "jp": "九峪はん！　裁縫教室は大成功や！\nみんな古着を引っぱり出して\n再利用やて、張り切ってるで！{wait}",
-   "en": "",
+   "en": "Kutani-han! The sewin' class was\na hit!{wait}Everybody's diggin' out old\nclothes, all fired up to reuse\n'em!{wait}",
    "spk": "36:01C6"
   },
   {
    "id": "EVENT1/N1@035D1",
    "kind": "line",
    "jp": "九峪……水泳訓練のことだが……\n泳げなかった兵士たちも\nずいぶん泳げるようになったぞ{wait}",
-   "en": "",
+   "en": "Kutani... about the swimming\ndrills...{wait}Even the soldiers who couldn't\nswim can swim fairly well now.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03624",
    "kind": "line",
    "jp": "ふん……　球技大会は\nまあまあの成果だったな……\n兵たちは団結力を学んだようだ……{wait}",
-   "en": "",
+   "en": "Hmph... The ball-game tournament\nwent decently enough...{wait}The soldiers seem to have\nlearned teamwork...{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@0365F",
    "kind": "line",
    "jp": "へえ……\nで、誰が優勝したんだい？{wait}",
-   "en": "",
+   "en": "Huh... So who won, then?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@03687",
    "kind": "line",
    "jp": "私が負けると思うのか？{wait}",
-   "en": "",
+   "en": "You think I would lose?{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1640,21 +1640,21 @@
    "id": "EVENT1/N1@036FF",
    "kind": "line",
    "jp": "九峪……剣術大会だが……\n兵たちの剣術レベルの底上げには\n役立ったようだ{wait}",
-   "en": "",
+   "en": "Kutani... about the sword\ntournament...{wait}It seems to have helped raise\nthe soldiers' overall\nswordsmanship.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03737",
    "kind": "line",
    "jp": "へえ……\nで、誰が優勝したんだい？{wait}",
-   "en": "",
+   "en": "Huh... So who won, then?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@0375F",
    "kind": "line",
    "jp": "私が負けると思うのか？{wait}",
-   "en": "",
+   "en": "You think I would lose?{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1668,1155 +1668,1155 @@
    "id": "EVENT1/N1@037CE",
    "kind": "line",
    "jp": "九峪……　図書館が完成したぞ\nムダとは思うが……九峪も少しは\n図書館で頭を鍛えたらどうだ？{wait}",
-   "en": "",
+   "en": "Kutani... the library is\nfinished.{wait}It's probably pointless, but...\nwhy not train that head of yours\nthere a little?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03820",
    "kind": "line",
    "jp": "九峪……\n体力増強のための施設が完成したぞ\n兵たちは私が鍛え直しておく{wait}",
-   "en": "",
+   "en": "Kutani... the stamina-training\nfacility is finished.{wait}I'll whip the soldiers back into\nshape myself.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03866",
    "kind": "line",
    "jp": "九峪\n戦略や戦術を教える場ができて\n兵の能力が飛躍的に向上しているぞ{wait}",
-   "en": "",
+   "en": "Kutani. Now there's a place to\nteach strategy and tactics,{wait}the soldiers' skills are\nimproving by leaps and bounds.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@038AD",
    "kind": "line",
    "jp": "九峪……プールが完成した\nこれで兵たちに水中訓練ができるぞ{wait}",
-   "en": "",
+   "en": "Kutani... the pool is finished.\nNow I can put the soldiers\nthrough underwater drills.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@038E9",
    "kind": "line",
    "jp": "九峪！　町の人たちの協力を得て\n消防隊が結成されたぞ!!\nこれで、一安心だな{wait}",
-   "en": "",
+   "en": "Kutani! With the townspeople's\nhelp, a fire brigade has been\nformed!! That's a relief.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03933",
    "kind": "line",
    "jp": "九峪、運動会だが……\n兵たちはみな楽しんでいたぞ{wait}",
-   "en": "",
+   "en": "Kutani, about the sports day...\nThe soldiers all enjoyed it.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@0395A",
    "kind": "line",
    "jp": "へえ……\nで、誰の組が優勝したんだい？{wait}",
-   "en": "",
+   "en": "Huh... So whose team won, then?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@03978",
    "kind": "line",
    "jp": "ふむ、この方の組だ{wait}",
-   "en": "",
+   "en": "Hm. This one's team.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@0398A",
    "kind": "line",
    "jp": "やったぁ！　優勝ですよ!!{wait}",
-   "en": "",
+   "en": "Yay! We won!!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@039C2",
    "kind": "line",
    "jp": "九峪、ガマン大会だが……\n兵士たちは予想以上に辛抱したぞ\n日頃鍛えた成果だな{wait}",
-   "en": "",
+   "en": "Kutani, about the endurance\ncontest...{wait}The soldiers held out longer\nthan I expected. The fruit of\ntheir training.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03A0F",
    "kind": "line",
    "jp": "九峪、飛距離コンテストだが……\nタコに乗った私の圧勝だったぞ\n当然のことだがな……{wait}",
-   "en": "",
+   "en": "Kutani, about the distance\ncontest... I won by a landslide\nriding a kite. Naturally.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03A6B",
    "kind": "line",
    "jp": "九峪……　兵士たちに\n戦いの基本を一から叩き込んだぞ\nこれで少しはマシになるだろう{wait}",
-   "en": "",
+   "en": "Kutani... I drilled the basics\nof combat into the soldiers from\nscratch.{wait}They should be a little less\nuseless now.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03ABA",
    "kind": "line",
    "jp": "九峪……\n兵士たちも戦いの基本の大切さを\n身にしみて知ったと思うぞ{wait}",
-   "en": "",
+   "en": "Kutani... I think the soldiers\nnow know firsthand how important\nthe basics of combat are.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03B0C",
    "kind": "line",
    "jp": "九峪！　雪合戦は楽し……いや\nなかなか効果的な訓練であった！\n冬には必須の訓練かもしれんな……{wait}",
-   "en": "",
+   "en": "Kutani! The snowball fight was\nfu-- I mean, a rather effective\ndrill!{wait}It may be essential winter\ntraining...{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT1/N1@03B7F",
    "kind": "line",
    "jp": "九峪様、ショーは大成功！\nお客様の視線はすべて\nあたくしに釘付けでしたわ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the show was a huge\nsuccess! Every eye in the\naudience was glued to me!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03BCB",
    "kind": "line",
    "jp": "九峪様、ショーはまたまた大成功！\nお客様の視線はあたくしが独占……\nああ……あたくしって……罪な女！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the show was yet\nanother triumph! I had every eye\nin the house to myself...{wait}Ahh... I am such a sinful woman!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03C2E",
    "kind": "line",
    "jp": "九峪様、美容の館は大盛況ですわ\nみなさん、あたくしの美貌に\n憧れてるんですのね{wait}",
-   "en": "",
+   "en": "Kutani-sama, the House of Beauty\nis packed. Everyone yearns for\nmy beauty, it seems.{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03C7E",
    "kind": "line",
    "jp": "ふっ！\n美人コンテストは大盛況でしたわ{wait}",
-   "en": "",
+   "en": "Heh! The beauty contest was a\nsmashing success.{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@03C9D",
    "kind": "line",
    "jp": "へえ……誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "Huh... so who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@03CC1",
    "kind": "line",
    "jp": "このあたくし以上の美など\nこの世には存在しませんわ！{wait}",
-   "en": "",
+   "en": "Why, no beauty greater than mine\nexists in all the world!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03CEB",
    "kind": "line",
    "jp": "この方……ですわ{wait}",
-   "en": "",
+   "en": "It was... this person.{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/N1@03D3D",
    "kind": "line",
    "jp": "九峪様\n植物園が完成しました\nお客様は連日超満員ですわ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the botanical\ngarden is finished. It's been\npacked full every single day!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03D7C",
    "kind": "line",
    "jp": "九峪様、図書館は常に満員ですわ\n特に、図書館の目玉「美人心得」は\n全て貸し出し中ですのよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the library is\nalways full.{wait}Its prize collection, 'Secrets\nof a Beauty', is all checked\nout!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03DD4",
    "kind": "line",
    "jp": "九峪様！\n料理教室は大成功ですわ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The cooking class\nwas a great success.{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03E02",
    "kind": "line",
    "jp": "九峪様、仮装パーティでも\nわたくしが目立ってしまいましたわ\n美しいって罪ですのね……{wait}",
-   "en": "",
+   "en": "Kutani-sama, even at the costume\nparty, I stood out. Being\nbeautiful truly is a sin...{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/N1@03E4B",
    "kind": "line",
    "jp": "九峪様\n慰労パーティは大成功でしたわ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the appreciation\nparty was a great success.{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03E7B",
    "kind": "line",
    "jp": "九峪様！\n天目ギャラリーは大盛況ですわ\n連日長蛇の列ができておりますわよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The Tenmoku Gallery\nis a smash. There's a long line\nevery single day!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03EC1",
    "kind": "line",
    "jp": "九峪様\n防風林のおかげで\n女性たちはみな大喜びしてますわ{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to the\nwindbreak forest, the women are\nall delighted.{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03EFB",
    "kind": "line",
    "jp": "九峪様、芝居小屋が完成しましたわ\n今度、あたくしの美をテーマにした\n芝居を企画しているそうよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the playhouse is\nfinished.{wait}I hear they're planning a play\non the theme of my beauty!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03F57",
    "kind": "line",
    "jp": "九峪様\nのど自慢大会は大盛況でしたわ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the singing contest\nwas a smashing success.{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@03F7A",
    "kind": "line",
    "jp": "ところで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "By the way, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@03F9E",
    "kind": "line",
    "jp": "このあたくし以外に\n考えられるのかしら！{wait}",
-   "en": "",
+   "en": "Who else could it possibly be\nbut me?{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@03FBF",
    "kind": "line",
    "jp": "……この方よ{wait}",
-   "en": "",
+   "en": "...This person.{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/N1@0400F",
    "kind": "line",
    "jp": "九峪様　ダイエット教室は大成功！\nなんと最高で２０キロも\nやせた方がいらっしゃいますのよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the diet class was\na great success! Why, one person\nlost as much as 20 kilos!{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@0405D",
    "kind": "line",
    "jp": "九峪様……\n宝石発掘は失敗でしたけど……\nまた別の場所で挑戦しますわよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama... The gem dig was a\nfailure, but... I shall try\nagain somewhere else!{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/N1@040A3",
    "kind": "line",
    "jp": "九峪様！　美容教室は大成功です！\n皆さん、あたくしをお手本にして\nみるみる美しくなっていきますわ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The beauty class is\na great success!{wait}With me as their model, everyone\ngrows lovelier by the minute!{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/N1@04116",
    "kind": "line",
    "jp": "九峪様！\nパーティは大成功だよ！\nみんな喜ぶし、あたしももてたし～{wait}",
-   "en": "",
+   "en": "Kutani-sama! The party was a\nhuge success! Everyone loved it,\nand the guys were all over meee!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@0415C",
    "kind": "line",
    "jp": "九峪様！\nパーティはまたまた大成功！\nあたしもまた、もてまくったし～{wait}",
-   "en": "",
+   "en": "Kutani-sama! Another smash-hit\nparty! And the guys were all\nover me agaaain!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@041AB",
    "kind": "line",
    "jp": "九峪様！\nみんなよく休めたって喜んでるよ！\nたまには休みも必要だよね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Everyone's happy\nthey got a good rest!{wait}Everybody needs a break now and\nthen, right?{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@041EA",
    "kind": "line",
    "jp": "ねえねえ、九峪様！\n動物園は子どもたちに喜ばれて\nいっつもお客さんがいっぱいだよ{wait}",
-   "en": "",
+   "en": "Hey, hey, Kutani-sama! The kids\nlove the zoo, and it's always\npacked with visitors!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@0422F",
    "kind": "line",
    "jp": "九峪様！\nパーティはチョー盛り上がったよ！\n疲れなんか吹っ飛んじゃうって！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The party was\ntotally off the charts! It blew\nall our tiredness away!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@04273",
    "kind": "line",
    "jp": "九峪様！　展望台なんだけど……\n人が集まりすぎて、デートには\n向かない場所になっちゃった……{wait}",
-   "en": "",
+   "en": "Kutani-sama! About the\nobservation tower...{wait}So many people go there, it's no\ngood for dates anymore...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT1/N1@042C1",
    "kind": "line",
    "jp": "九峪様！　アクセサリー展ね\n盛り上がったんだけど……\nカップルばっかでぇ、チョー悔し～{wait}",
-   "en": "",
+   "en": "Kutani-sama! The accessory show\nwas a blast, but... it was all\ncouples! Sooo frustratiiing~{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT1/N1@0430A",
    "kind": "line",
    "jp": "九峪様！　遊歩道ができたのに\n誰も上乃を誘ってくれないの！\nみんな行ってるのにさ……{wait}",
-   "en": "",
+   "en": "Kutani-sama! We've got a\npromenade now,{wait}but nobody's asked Agano to go!\nEveryone else is going...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT1/N1@04353",
    "kind": "line",
    "jp": "九峪様！　瓦版は大ヒットで\n九峪様が次に誰を誘うかっていう\n予想記事が大好評なの！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The broadsheet's a\nbig hit!{wait}Everyone loves the articles\nguessing who you'll ask out\nnext!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@043AC",
    "kind": "line",
    "jp": "九峪様！\n美人コンテストは\nチョー盛り上がったよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The beauty contest\nwas totally off the charts!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@043D3",
    "kind": "line",
    "jp": "で、誰が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@043F5",
    "kind": "line",
    "jp": "それがね……{wait}",
-   "en": "",
+   "en": "Well, see...{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@04402",
    "kind": "line",
    "jp": "優勝はあたしだもーん！{wait}",
-   "en": "",
+   "en": "I'm the winneeer!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@04419",
    "kind": "line",
    "jp": "この人が優勝しちゃったの！{wait}",
-   "en": "",
+   "en": "This person won it!{wait}",
    "spk": "01:0007"
   },
   {
    "id": "EVENT1/N1@04486",
    "kind": "line",
    "jp": "九峪様！\n合コンは盛り上がったよぉ～！\n参加した町の人にウケてたしぃ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The mixer was a\nblaaast! The townsfolk who came\ntotally loved it~{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@044C9",
    "kind": "line",
    "jp": "九峪様！　ペットコンテストだけど\n盛り上がったよ～！　あたしの\n兎が一番かわいかったけどね～！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The pet contest was\na blaaast!{wait}Though my rabbit was the cutest\none there~!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@04517",
    "kind": "line",
    "jp": "九峪様！　お菓子作り教室は\nお母さんと子どもたちで\nすっごく盛り上がってたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The candy-making\nclass was a huge hit with the\nmoms and kids!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@0455D",
    "kind": "line",
    "jp": "九峪様！　公園、好評なんだけどぉ\nみんなが公園に昼寝に来てて\n上乃が寝る場所が空いてないの！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The park's popular\nand all, but everyone comes to\nnap there,{wait}so there's no spot left for\nAgano to sleep!{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT1/N1@045B2",
    "kind": "line",
    "jp": "九峪様！\n仮装パーティはね\nみんな変な格好してて楽しかったよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! At the costume\nparty, everyone was dressed up\nall weird. It was fun!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@045EF",
    "kind": "line",
    "jp": "九峪様！\nプレゼント大会は盛り上がったよ！\nその後で、交換会になったけど……{wait}",
-   "en": "",
+   "en": "Kutani-sama! The gift-giving\nparty was a blast!{wait}Though afterwards, it turned\ninto a swap meet...{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@04643",
    "kind": "line",
    "jp": "九峪様！\n釣り堀には連日長蛇の列ができ\n皆様に大変喜ばれております{wait}",
-   "en": "",
+   "en": "Kutani-sama! There is a long\nline at the fishing pond every\nday. Everyone is very pleased.{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04687",
    "kind": "line",
    "jp": "九峪様！\n先日の釣り教室は\n皆様に大好評でした!!{wait}",
-   "en": "",
+   "en": "Kutani-sama! The fishing class\nthe other day was a great hit\nwith everyone!!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@046C1",
    "kind": "line",
    "jp": "九峪様！　料理教室は大好評！\n皆様、私の大好物を珍味として\n気に入って下さいましたわ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The cooking class\nwas a great hit!{wait}Everyone took to my favorite\nfood as an exotic delicacy!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04715",
    "kind": "line",
    "jp": "九峪様！　絵画教室には\n大勢の皆様が集まりました！\nセンスない人ばかりでしたけど……{wait}",
-   "en": "",
+   "en": "Kutani-sama! A great many people\ncame to the painting class!{wait}Though none of them had any\ntaste...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04760",
    "kind": "line",
    "jp": "九峪様！　ファッションショーは\n大成功です！　なぜか\n私のデザインだけ不評でしたが……{wait}",
-   "en": "",
+   "en": "Kutani-sama! The fashion show\nwas a success!{wait}For some reason, only my designs\nwere poorly received...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@047AC",
    "kind": "line",
    "jp": "九峪様！　植物園には大勢の方が\nいらして下さってます……なぜか\n子どもは怖がって泣くそうですが{wait}",
-   "en": "",
+   "en": "Kutani-sama! A great many people\nhave been visiting the botanical\ngarden...{wait}Though for some reason, the\nchildren are said to cry in\nfear.{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@047FD",
    "kind": "line",
    "jp": "怪力コンテストは大成功でした\nやる前から優勝は夷緒に\n決まっていたわけですけれど……{wait}",
-   "en": "",
+   "en": "The strength contest was a great\nsuccess.{wait}Though Io had the victory\ndecided before it even began...{wait}",
    "spk": "09:008E"
   },
   {
    "id": "EVENT1/N1@04846",
    "kind": "line",
    "jp": "九峪様！　皆様がゴミだと言って\n再利用施設に持ち込むものは\n美しいモノばかり……もったいない{wait}",
-   "en": "",
+   "en": "Kutani-sama! The things people\nbring to the recycling facility\nas garbage...{wait}They are all so beautiful...\nWhat a waste.{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04897",
    "kind": "line",
    "jp": "九峪様！\n仮装パーティは\n大変盛り上がりました！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The costume party\nwas a tremendous success!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@048CE",
    "kind": "line",
    "jp": "九峪様！　芸術コンテストには\n才能ある人がたくさん集まりました\n私も参加すればよかった……{wait}",
-   "en": "",
+   "en": "Kutani-sama! The art contest\ndrew a great many talented\npeople!{wait}I should have entered as well...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@0491B",
    "kind": "line",
    "jp": "九峪様！\n寄生虫博物館は\n連日、押すな押すなの大騒ぎです！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The parasite museum\nis swarming with jostling crowds\nevery day!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@0495B",
    "kind": "line",
    "jp": "九峪様\n絵画コンテストは大盛況でした\n私が出展した絵以外は、ですが……{wait}",
-   "en": "",
+   "en": "Kutani-sama, the painting\ncontest was a great success.{wait}With the exception of the\npainting I entered, that is...{wait}",
    "spk": "09:008E"
   },
   {
    "id": "EVENT1/N1@049A0",
    "kind": "line",
    "jp": "九峪様！　焼き物教室は\n特に子どもたちに大好評でした\n怪獣なんかを造ったりして……{wait}",
-   "en": "",
+   "en": "Kutani-sama! The pottery class\nwas a great hit, especially with\nthe children.{wait}They made monsters and such...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@049FF",
    "kind": "line",
    "jp": "九峪様！\n占い教室は大盛況でした！\n茶渋占い以外は……{wait}",
-   "en": "",
+   "en": "Kutani-sama! The fortune-telling\nclass was a great success!{wait}Except for the tea-stain\nreadings...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04A42",
    "kind": "line",
    "jp": "九峪様！\nやはり占い教室は大盛況でした!!{wait}",
-   "en": "",
+   "en": "Kutani-sama! The fortune-telling\nclass was a great success once\nagain!!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04A84",
    "kind": "line",
    "jp": "九峪様！\n芝居小屋を建設したのは大成功です\n町の皆様、大喜びですわ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! Building the\nplayhouse was a great success.\nThe townspeople are delighted!{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@04AD9",
    "kind": "line",
    "jp": "九峪さま、おかげさまで\nお花畑が完成しました\nみんなが見に来てくれてます{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks to you, the\nflower garden is finished.{wait}Everyone's been coming to see\nit.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04B18",
    "kind": "line",
    "jp": "九峪さま、料理教室は大成功で\nみなさんと一緒に\nわたしのレパートリーも増えました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the cooking class\nwas a great success.{wait}Along with everyone else, I\nadded to my own repertoire, too.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04B61",
    "kind": "line",
    "jp": "九峪さま！\n子どものための施設ですが\n町のみなさんに大好評ですよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The facility for\nchildren is a big hit with the\ntownspeople!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04B9F",
    "kind": "line",
    "jp": "九峪さま\n町のみなさんも協力して下さって\nパーティは大成功でした{wait}",
-   "en": "",
+   "en": "Kutani-sama, the townspeople\nhelped out too, and the party\nwas a great success.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04BDE",
    "kind": "line",
    "jp": "九峪さま　大掃除が終わりました\nきれいな場所にいるって\nとても気持ちいいですよね{wait}",
-   "en": "",
+   "en": "Kutani-sama, the big cleanup is\ndone. Being somewhere clean\nfeels so nice, doesn't it?{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04C24",
    "kind": "line",
    "jp": "九峪さま\n町の大掃除が終わりました\nみなさん喜んでくれましたよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the big town\ncleanup is done. Everyone was\nreally pleased!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04C73",
    "kind": "line",
    "jp": "九峪さま、お茶会は大成功でした！\nみなさんに喜んでいただいて……\n一緒に出したお菓子も好評でしたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the tea party was a\ngreat success! Everyone enjoyed\nit...{wait}And the sweets we served went\nover well, too.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04CCD",
    "kind": "line",
    "jp": "九峪さま\nお茶会はまたまた大成功！\n新しいお菓子も喜んでもらえました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the tea party was\nanother great success! They\nliked the new sweets, too.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04D27",
    "kind": "line",
    "jp": "九峪さま\n球技大会はとても盛り上がりました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the ball-game\ntournament was really exciting.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04D4B",
    "kind": "line",
    "jp": "へえ……\nで、誰が優勝したんだい？{wait}",
-   "en": "",
+   "en": "Huh... So who won, then?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@04D73",
    "kind": "line",
    "jp": "それが……{wait}",
-   "en": "",
+   "en": "Well...{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04D7F",
    "kind": "line",
    "jp": "ちょっと恥ずかしいんですけど……\nわたしが優勝しました{wait}",
-   "en": "",
+   "en": "It's a little embarrassing,\nbut... I won.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04DA7",
    "kind": "line",
    "jp": "優勝したのは……この方です{wait}",
-   "en": "",
+   "en": "The winner is... this person\nhere.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04E00",
    "kind": "line",
    "jp": "九峪さま、プールは\nとっても気持ちいいですよ\nみなさん喜んでくれています{wait}",
-   "en": "",
+   "en": "Kutani-sama, the pool feels so\nnice. Everyone's enjoying it.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04E3E",
    "kind": "line",
    "jp": "九峪さま！　カルタ取り大会は\n町の人たちと一緒に\nとっても盛り上がりましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The karuta\ntournament was so much fun with\nthe townspeople!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04E83",
    "kind": "line",
    "jp": "九峪さま！　野山での訓練は\nみんな楽しみながら訓練できて\nとても有意義でした{wait}",
-   "en": "",
+   "en": "Kutani-sama! The training out in\nthe hills and fields was fun for\neveryone,{wait}and really worthwhile, too.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04ED2",
    "kind": "line",
    "jp": "九峪さま、運動会は\nとっても盛り上がりましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the sports day was\nso much fun.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04EF7",
    "kind": "line",
    "jp": "へえ……\nで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "Huh... So who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@04F10",
    "kind": "line",
    "jp": "この方の組です{wait}",
-   "en": "",
+   "en": "This person's team.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04F4E",
    "kind": "line",
    "jp": "九峪さま\nお菓子作りの教室は大成功です\nみなさんと情報交換しちゃいました{wait}",
-   "en": "",
+   "en": "Kutani-sama, the candy-making\nclass was a great success.{wait}I ended up swapping tips with\neveryone.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04F94",
    "kind": "line",
    "jp": "九峪さま　たくさんの雪像ができて\n子どもたちはもちろん\n大人の方たちも喜んでいます{wait}",
-   "en": "",
+   "en": "Kutani-sama, lots of snow\nsculptures got made.{wait}The children love them, of\ncourse, and the grown-ups do\ntoo.{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@04FDA",
    "kind": "line",
    "jp": "九峪さま\nダイエット教室を開いたんですが\n大食いしないことが一番なんて……{wait}",
-   "en": "",
+   "en": "Kutani-sama, I held a diet\nclass, but... the best thing is\njust not overeating? Really...{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@05029",
    "kind": "line",
    "jp": "九峪さまぁ\nやっぱりプールは気持ちいいね\nみんな喜んで遊びに来てるよ{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the pool feels\nsooo nice after all! Everyone's\ncoming to play!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@05069",
    "kind": "line",
    "jp": "九峪さまぁ\n図書館が完成したよ\n資料も本もたぁ～っくさん！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the library's\nfinished! Tons and tooons of\nbooks and records!{wait}",
    "spk": "0B:00A9"
   },
   {
    "id": "EVENT1/N1@050A7",
    "kind": "line",
    "jp": "九峪さまぁ！　防風林ができてから\n冷たい風もなくなって\nみんな喜んでるよぉ{wait}",
-   "en": "",
+   "en": "Kutani-samaaa! Since the\nwindbreak forest went in,{wait}the cold wind's gone, and\neveryone's happyyy!{wait}",
    "spk": "0B:00A9"
   },
   {
    "id": "EVENT1/N1@050EA",
    "kind": "line",
    "jp": "九峪さまぁ、花火大会は大成功！\n新しい花火もうまくいって\nみんな喜んでくれたよぉ！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the fireworks\nshow was a big success!{wait}The new fireworks worked, too,\nand everyone loved them!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@05136",
    "kind": "line",
    "jp": "マジックショウ、面白かったよぉ\nでもあれくらいだったら\nわたしの発明の方がすごいよね！{wait}",
-   "en": "",
+   "en": "The magic show was fuuun! But if\nthat's all it is, my inventions\nare way more amazing!{wait}",
    "spk": "0B:00A9"
   },
   {
    "id": "EVENT1/N1@0517C",
    "kind": "line",
    "jp": "九峪さまぁ\nカルタ取り大会、盛り上がったよ！\nお正月って感じでさぁ……{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the karuta\ntournament was a blast! It felt\njust like New Year's...{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@051C0",
    "kind": "line",
    "jp": "九峪さまぁ\n勉強するための施設ができたよ！\nおかげでみんな、毎日楽しいって！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the study\nfacility is done!{wait}Thanks to that, everyone says\nevery day is fun!{wait}",
    "spk": "0B:00A9"
   },
   {
    "id": "EVENT1/N1@05204",
    "kind": "line",
    "jp": "九峪さまぁ\n設置した交番には、銀次郎汎用型を\n置いたから、町の治安は安心だよ！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, I put Ginjiro\nGeneral-Purpose Models in the\nguard posts we set up,{wait}so the town's totally safe now!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@05252",
    "kind": "line",
    "jp": "九峪さま、コンテストだけど……\n参加者は、わたしのカラクリと\n清瑞さんのタコだけだったの……{wait}",
-   "en": "",
+   "en": "Kutani-sama, about the\ncontest...{wait}The only entries were my gadget\nand Kiyomizu-san's kite...{wait}",
    "spk": "0B:00AA"
   },
   {
    "id": "EVENT1/N1@0529B",
    "kind": "line",
    "jp": "九峪さま　農耕具が完成したよ！\n町の人たちも、使いやすいって\nすっごく喜んでくれてる！{wait}",
-   "en": "",
+   "en": "Kutani-sama, the farm tools are\ndone!{wait}The townspeople say they're easy\nto use. They're super happy!{wait}",
    "spk": "0B:00AE"
   },
   {
    "id": "EVENT1/N1@052E5",
    "kind": "line",
    "jp": "ねえぇ、発明コンテストは大好評！\n他の人の発明を見て\nわたしもがんばろうって思ったよ！{wait}",
-   "en": "",
+   "en": "Heyyy, the invention contest was\na huge hit!{wait}Seeing everyone else's\ninventions made me wanna try\nharder, too!{wait}",
    "spk": "0B:00A9"
   },
   {
    "id": "EVENT1/N1@0532F",
    "kind": "line",
    "jp": "九峪さまぁ\nお菓子作りコンテスト、最高！\n審査員になってよかったぁ！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the candy-making\ncontest was the best! I'm so\nglad I got to be a judge!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@05384",
    "kind": "line",
    "jp": "九峪さまぁ\nお菓子作りの教室は楽しかったよ！\nお菓子、とってもおいしかったし！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the candy-making\nclass was fun! And the candy was\nsuper yummy!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@053D0",
    "kind": "line",
    "jp": "九峪さまぁ\nお菓子作り教室、大好評だったよ！\nお菓子作りって楽しいね！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the candy-making\nclass was a big hit! Making\ncandy's so fun!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@05426",
    "kind": "line",
    "jp": "九峪さまぁ\n施設を造ってから、強い兵士が\nちょっと増えたみたいだよ！{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, since we built\nthe facility,{wait}it looks like we've got a few\nmore strong soldiers!{wait}",
    "spk": "0B:00AE"
   },
   {
    "id": "EVENT1/N1@05466",
    "kind": "line",
    "jp": "九峪さまぁ\nお店が近くにまとまって\nみんな便利になったって喜んでるよ{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, now the shops are\nall close together, and\neveryone's happy it's so handy!{wait}",
    "spk": "0B:00AF"
   },
   {
    "id": "EVENT1/N1@054B1",
    "kind": "line",
    "jp": "九峪！　サーカスは大成功！\nみんな喜んでくれたぜ{wait}",
-   "en": "",
+   "en": "Kutani! The circus was a hit!\nEverybody loved it!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@054E4",
    "kind": "line",
    "jp": "九峪\nアスレチックジムは大盛況だぜ\nみんながんばってるようだ{wait}",
-   "en": "",
+   "en": "Kutani, the athletic gym's\npacked. Looks like everybody's\nworking hard.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0551D",
    "kind": "line",
    "jp": "九峪\n戦災孤児院が完成したぜ\n子どもたちも安心してらぁ{wait}",
-   "en": "",
+   "en": "Kutani, the war orphanage is\ndone. The kids feel safe now.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0556D",
    "kind": "line",
    "jp": "九峪\nフリーマーケットは好評だぜ\nみんな大喜びだ！{wait}",
-   "en": "",
+   "en": "Kutani, the flea market's a hit.\nEverybody's thrilled!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@055A8",
    "kind": "line",
    "jp": "九峪\nやっぱりフリーマーケットは大成功\nみんな大喜びだったぜ！{wait}",
-   "en": "",
+   "en": "Kutani, the flea market was a\nhit again. Everybody was\nthrilled!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@055F4",
    "kind": "line",
    "jp": "九峪、保養所が完成したぜ！\nケガをした連中にも\nゆっくり休めるって好評だ！{wait}",
-   "en": "",
+   "en": "Kutani, the rest home's done!{wait}Even the wounded guys like it\n'cause they can take it easy!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0563B",
    "kind": "line",
    "jp": "九峪、城内の大掃除が終わったぜ！\nたいしたモンは\n見つかんなかったけどな{wait}",
-   "en": "",
+   "en": "Kutani, the big castle cleanup's\ndone! Didn't turn up anything\nworth much, though.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0567C",
    "kind": "line",
    "jp": "九峪！\n美術展は大成功だ！\nみんなありがたがって鑑賞してるぜ{wait}",
-   "en": "",
+   "en": "Kutani! The art exhibit's a hit!\nEverybody's gawking at it like\nit's sacred!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@056B9",
    "kind": "line",
    "jp": "九峪！　地図ができたおかげで\n行きたい場所がすぐわかるって\nみんなに大好評だぜ!!{wait}",
-   "en": "",
+   "en": "Kutani! Thanks to the map, folks\ncan find where they wanna go\nright away. Everybody loves it!!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0570B",
    "kind": "line",
    "jp": "九峪\n予想以上に運動会は盛り上がったぜ{wait}",
-   "en": "",
+   "en": "Kutani, the sports day was a\nbigger blast than I expected.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@05731",
    "kind": "line",
    "jp": "で、誰の組が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So whose team won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@05749",
    "kind": "line",
    "jp": "優勝したのはこいつの組だ{wait}",
-   "en": "",
+   "en": "The winner was this guy's team.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0578D",
    "kind": "line",
    "jp": "九峪\n犬ぞりレースは大成功！\n参加者みんな大はしゃぎだったぜ！{wait}",
-   "en": "",
+   "en": "Kutani, the dogsled race was a\nhit! Everybody who raced was\nwhooping it up!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@057CC",
    "kind": "line",
    "jp": "九峪、自警団を結成したぜ！\n町の人たちは\n安心できるって大喜びだ！{wait}",
-   "en": "",
+   "en": "Kutani, I put together a town\nwatch!{wait}The townsfolk are thrilled\n'cause they can feel safe!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@05810",
    "kind": "line",
    "jp": "九峪、交番を設置したぜ！\n町の人たちは\n安心できるって大喜びだ！{wait}",
-   "en": "",
+   "en": "Kutani, I set up a guard post!\nThe townsfolk are thrilled\n'cause they can feel safe!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@05852",
    "kind": "line",
    "jp": "九峪！　大声コンテストは\n町の人たちが大勢、参加して\nすっげえ、盛り上がったぜ！{wait}",
-   "en": "",
+   "en": "Kutani! Tons of townsfolk joined\nthe shouting contest. It was\ncrazy fun!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0589B",
    "kind": "line",
    "jp": "九峪！　プールは大盛況だ\n子どもから大人まで\nみんな喜んで来てくれてるぜ！{wait}",
-   "en": "",
+   "en": "Kutani! The pool's packed.\nEverybody from kids to grown-ups\nis coming and loving it!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@058E0",
    "kind": "line",
    "jp": "九峪\n武術教室は大盛況だぜ\nだんだん、成果も出始めてるようだ{wait}",
-   "en": "",
+   "en": "Kutani, the martial arts class\nis packed. Looks like it's\nstarting to pay off, bit by bit.{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0592D",
    "kind": "line",
    "jp": "九峪様　自警団を結成しました\n町の人たちはこれで一安心と\n喜んでいますよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, I formed a town\nwatch. The townspeople are glad\nto feel at ease now.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05973",
    "kind": "line",
    "jp": "九峪様\n遊歩道が完成しました\n町の皆さん、喜んでいますよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the promenade is\nfinished. The townspeople are\ndelighted.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@059AE",
    "kind": "line",
    "jp": "九峪様、展望台が完成しました\n町の人たちの散歩コースにも\nなっているようですよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the observation\ntower is finished.{wait}It seems it's become part of\npeople's walking route, too.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@059F5",
    "kind": "line",
    "jp": "九峪様\nアスレチックジムでの訓練の成果は\n着々とあらわれているようです{wait}",
-   "en": "",
+   "en": "Kutani-sama, the training at the\nathletic gym seems to be\nsteadily paying off.{wait}",
    "spk": "0E:00DD"
   },
   {
    "id": "EVENT1/N1@05A36",
    "kind": "line",
    "jp": "九峪様、消防団を結成しました\n町の人たちはこれで安心だと\n大喜びしています{wait}",
-   "en": "",
+   "en": "Kutani-sama, I formed a fire\nbrigade.{wait}The townspeople are overjoyed,\nsaying they feel safe now.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05A7E",
    "kind": "line",
    "jp": "九峪様\n戦災孤児院が完成しました\n町の人たちも評価してくれています{wait}",
-   "en": "",
+   "en": "Kutani-sama, the war orphanage\nis finished. The townspeople\nthink highly of it, too.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05AD4",
    "kind": "line",
    "jp": "九峪様\n子どもたちは遠足に大喜びで\n親御さんたちも喜んでくれましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the children loved\nthe field trip, and their\nparents were pleased too.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05B1C",
    "kind": "line",
    "jp": "九峪様\n遠足はやっぱり好評で\nみんなに喜ばれました……{wait}",
-   "en": "",
+   "en": "Kutani-sama, the field trip was\npopular again. Everyone enjoyed\nit...{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05B6C",
    "kind": "line",
    "jp": "九峪様！\n武道大会は大成功でした!!{wait}",
-   "en": "",
+   "en": "Kutani-sama! The martial arts\ntournament was a great success!!{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05B8F",
    "kind": "line",
    "jp": "ところで、誰が優勝したの？{wait}",
-   "en": "",
+   "en": "By the way, who won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@05BB3",
    "kind": "line",
    "jp": "一応、私が優勝ということで……{wait}",
-   "en": "",
+   "en": "For what it's worth, I came out\nthe winner...{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05BD1",
    "kind": "line",
    "jp": "優勝したのは……この人です{wait}",
-   "en": "",
+   "en": "The winner was... this person.{wait}",
    "spk": "0E:00DD"
   },
   {
    "id": "EVENT1/N1@05C2A",
    "kind": "line",
    "jp": "九峪様！\nキャンプ大会はみんな大喜びで\n大盛況でしたよ!!{wait}",
-   "en": "",
+   "en": "Kutani-sama! Everyone loved the\ncamping event. It was a huge\nsuccess!!{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05C67",
    "kind": "line",
    "jp": "九峪様！\n雪合戦は大好評！\n子どもたちは大喜びでしたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The snowball fight\nwas a big hit! The children\nloved it.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05CAC",
    "kind": "line",
    "jp": "九峪様！\n運動会は多くの人が参加して\nとても盛り上がりましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! Lots of people took\npart in the sports day. It was\nvery exciting.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05CDE",
    "kind": "line",
    "jp": "で、誰の組が優勝したんだ？{wait}",
-   "en": "",
+   "en": "So whose team won?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@05CF6",
    "kind": "line",
    "jp": "優勝したのはこの人の組です{wait}",
-   "en": "",
+   "en": "The winner was this person's\nteam.{wait}",
    "spk": "0E:00DD"
   },
   {
    "id": "EVENT1/N1@05D3C",
    "kind": "line",
    "jp": "九峪様！\n兵士たちは休暇を有意義に使えたと\n九峪様に感謝しています{wait}",
-   "en": "",
+   "en": "Kutani-sama! The soldiers say\nthey made good use of their\nleave,{wait}and they're grateful to you.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05D81",
    "kind": "line",
    "jp": "九峪様\n慰労パーティは\nとても盛り上がりましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the appreciation\nparty was very lively.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05DB6",
    "kind": "line",
    "jp": "九峪様、公園が完成しました\nたくさんの人たちが遊びに来て\n思い思いに楽しんでいますよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the park is\nfinished. Lots of people come to\nenjoy it, each in their own way.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05E02",
    "kind": "line",
    "jp": "九峪様、武術教室は大盛況！\n兵士から女性の方まで\nいろんな方が参加してくれましたよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the martial arts\nclass is packed!{wait}All sorts of people joined, from\nsoldiers to women.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@05E5D",
    "kind": "line",
    "jp": "九峪サマ！\n作ってもらった地図だけど\n便利だって、みんなも喜んでるよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! That map you had\nmade is so handy, everyone loves\nit too!{wait}",
    "spk": "0C:00B8"
   },
   {
    "id": "EVENT1/N1@05E9C",
    "kind": "line",
    "jp": "九峪サマ！\nダンスの教室は大好評！\nみんなうまくなったよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The dance class is\na huge hit! Everyone got so\ngood!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@05ED4",
    "kind": "line",
    "jp": "九峪サマ！\nお茶会は盛り上がったよ\nみんなすごい体験してるんだね！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The tea party was a\nblast! Everyone's been through\nsuch amazing stuff!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@05F11",
    "kind": "line",
    "jp": "九峪サマ！　公園は大好評で\nみんな喜んでくれてるんだけど\nボクがお昼寝する場所がないんだ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The park's a huge\nhit, and everyone loves it,{wait}but there's nowhere left for me\nto nap!{wait}",
    "spk": "0C:00B8"
   },
   {
    "id": "EVENT1/N1@05F5D",
    "kind": "line",
    "jp": "九峪サマ……　植物園が完成して\nみんな喜んで来てくれるんだけど\n子どもが怖がるのはどうしてだろ？{wait}",
-   "en": "",
+   "en": "Kutani-sama... The botanical\ngarden's done, and everyone's\nhappy to come,{wait}but why are the kids scared of\nit?{wait}",
    "spk": "0C:00BC"
   },
   {
    "id": "EVENT1/N1@05FAC",
    "kind": "line",
    "jp": "九峪サマ、消防団を結成したよ\n……でもなぜかその消防団が\nボクを見張ってるんだよね……{wait}",
-   "en": "",
+   "en": "Kutani-sama, I formed a fire\nbrigade!{wait}...But for some reason, that\nfire brigade keeps watching\nME...{wait}",
    "spk": "0C:00BC"
   },
   {
    "id": "EVENT1/N1@05FF7",
    "kind": "line",
    "jp": "九峪サマ～\n造ってもらったプールは\n気持ちよく泳げるって大好評だよ{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, the pool you\nbuilt is a huge hit! Everyone\nsays it's great for swimming!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@06037",
    "kind": "line",
    "jp": "九峪サマ！\n動物園は大好評だよ\nミー君も友だちができて大喜び！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The zoo's a huge\nhit! Mii-kun made friends there\nand he's so happy!{wait}",
    "spk": "0C:00C2"
   },
   {
    "id": "EVENT1/N1@06077",
    "kind": "line",
    "jp": "九峪サマ！\n大声コンテストは大成功だよ！\nみんなすっきりしたって言ってるよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The shouting\ncontest was a big success!{wait}Everyone says it was super\nrefreshing!{wait}",
    "spk": "0C:00C2"
   },
   {
    "id": "EVENT1/N1@060B8",
    "kind": "line",
    "jp": "九峪サマ！\n休憩用の施設は\nみんなに大好評だよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The rest facility\nis a huge hit with everyone!{wait}",
    "spk": "0C:00B8"
   },
   {
    "id": "EVENT1/N1@060EE",
    "kind": "line",
    "jp": "九峪サマ！　道路が整備されて\nみんな歩きやすくなったって！\nボクも転ばなくなって嬉しいな{wait}",
-   "en": "",
+   "en": "Kutani-sama! Everyone says the\nnew roads are easier to walk on!{wait}And I don't trip anymore, so I'm\nhappy!{wait}",
    "spk": "0C:00C2"
   },
   {
    "id": "EVENT1/N1@0614A",
    "kind": "line",
    "jp": "九峪サマ！\nダンスパーティは大好評だったよ{wait}",
-   "en": "",
+   "en": "Kutani-sama! The dance party was\na huge hit!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@06180",
    "kind": "line",
    "jp": "九峪サマ！\nダンスパーティはまたまた大好評！\nすっごく楽しかったよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama! The dance party was\nanother huge hit! It was sooo\nmuch fun!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@061CE",
    "kind": "line",
    "jp": "九峪サマ\n大掃除は喜んでもらえたよ！\n無くした財布も出てきたし……{wait}",
-   "en": "",
+   "en": "Kutani-sama, everyone was happy\nabout the big cleanup! And my\nlost wallet turned up, too...{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@0620D",
    "kind": "line",
    "jp": "九峪サマ　大掃除が終わったよ\nこれでミー君が動き回っても\n汚れなくなったよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, the big cleanup's\ndone! Now Mii-kun won't get\ndirty running around!{wait}",
    "spk": "0C:00C2"
   },
   {
    "id": "EVENT1/N1@06250",
    "kind": "line",
    "jp": "九峪サマ！\n友だち自慢大会は盛り上がったよ\nみんな前より仲がよくなったみたい{wait}",
-   "en": "",
+   "en": "Kutani-sama! The\nshow-off-your-friend contest was\na blast!{wait}Looks like everyone's better\nfriends than before!{wait}",
    "spk": "0C:00C2"
   },
   {
@@ -2830,98 +2830,98 @@
    "id": "EVENT1/N1@062B9",
    "kind": "line",
    "jp": "やったぁ！　やりましたよ!!{wait}",
-   "en": "",
+   "en": "Yay! I did it!!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@062D8",
    "kind": "line",
    "jp": "やったぁ！　優勝ですよ!!{wait}",
-   "en": "",
+   "en": "Yay! We won!!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@062F8",
    "kind": "line",
    "jp": "やりましたよ！　優勝です!!{wait}",
-   "en": "",
+   "en": "I did it! I won!!{wait}",
    "spk": "02:001B"
   },
   {
    "id": "EVENT1/N1@06329",
    "kind": "line",
    "jp": "あの……まぐれです{wait}",
-   "en": "",
+   "en": "Um... it was a fluke.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@06343",
    "kind": "line",
    "jp": "あの……それは……\nわたしが優勝しちゃいました{wait}",
-   "en": "",
+   "en": "Um... well... I'm afraid I won\nit.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@0636C",
    "kind": "line",
    "jp": "あの……それが……\nわたしが優勝しちゃいました{wait}",
-   "en": "",
+   "en": "Um... well, you see... I ended\nup winning.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@06395",
    "kind": "line",
    "jp": "あの……\nわたしが優勝しちゃいました{wait}",
-   "en": "",
+   "en": "Um... I ended up winning.{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@063B9",
    "kind": "line",
    "jp": "あの……きっとまぐれです……{wait}",
-   "en": "",
+   "en": "Um... it must have been a\nfluke...{wait}",
    "spk": "08:007D"
   },
   {
    "id": "EVENT1/N1@063DC",
    "kind": "line",
    "jp": "こんなものね{wait}",
-   "en": "",
+   "en": "Well, that was simple enough.{wait}",
    "spk": "03:0038"
   },
   {
    "id": "EVENT1/N1@06403",
    "kind": "line",
    "jp": "まあ、当然だな{wait}",
-   "en": "",
+   "en": "Well, naturally.{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@0641C",
    "kind": "line",
    "jp": "まあ、当然だな！{wait}",
-   "en": "",
+   "en": "Well, naturally!{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@06436",
    "kind": "line",
    "jp": "まあ、当然の結果だな{wait}",
-   "en": "",
+   "en": "Well, it was only natural.{wait}",
    "spk": "06:0052"
   },
   {
    "id": "EVENT1/N1@06458",
    "kind": "line",
    "jp": "香蘭、やたっ！{wait}",
-   "en": "",
+   "en": "Kouran did it!{wait}",
    "spk": "10:00F8"
   },
   {
    "id": "EVENT1/N1@06475",
    "kind": "line",
    "jp": "うちはやったでぇ！{wait}",
-   "en": "",
+   "en": "I did it, y'know!{wait}",
    "spk": "36:01C6"
   },
   {
@@ -2935,70 +2935,70 @@
    "id": "EVENT1/N1@064B8",
    "kind": "line",
    "jp": "ああっ、自分が怖いわ！{wait}",
-   "en": "",
+   "en": "Ahh, I frighten myself!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@064DA",
    "kind": "line",
    "jp": "ああっ！　もっと注目してっ！{wait}",
-   "en": "",
+   "en": "Ahh! Look at me more!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@064FE",
    "kind": "line",
    "jp": "ふっ！　当然ね!!{wait}",
-   "en": "",
+   "en": "Heh! Naturally!!{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@0651D",
    "kind": "line",
    "jp": "なにをやってもあたくしが一番ね！{wait}",
-   "en": "",
+   "en": "Whatever I do, I am always the\nbest!{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/N1@06543",
    "kind": "line",
    "jp": "まあ、当然ね！{wait}",
-   "en": "",
+   "en": "Why, of course!{wait}",
    "spk": "25:016B"
   },
   {
    "id": "EVENT1/N1@06560",
    "kind": "line",
    "jp": "やったね～！{wait}",
-   "en": "",
+   "en": "I did iiit~!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT1/N1@0657B",
    "kind": "line",
    "jp": "まあ、楽しかったわ{wait}",
-   "en": "",
+   "en": "Well, that was enjoyable.{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/N1@065A6",
    "kind": "line",
    "jp": "こんなの……\n女の子らしくないです！{wait}",
-   "en": "",
+   "en": "This kind of thing... isn't\nladylike!{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@065C9",
    "kind": "line",
    "jp": "恥ずかしかったです……{wait}",
-   "en": "",
+   "en": "That was embarrassing...{wait}",
    "spk": "0A:0099"
   },
   {
    "id": "EVENT1/N1@065E5",
    "kind": "line",
    "jp": "こんなの女の子らしくないです{wait}",
-   "en": "",
+   "en": "This isn't ladylike at all...{wait}",
    "spk": "0A:0099"
   },
   {
@@ -3012,140 +3012,140 @@
    "id": "EVENT1/N1@06622",
    "kind": "line",
    "jp": "面白かったぜ！{wait}",
-   "en": "",
+   "en": "That was a blast!{wait}",
    "spk": "07:0067"
   },
   {
    "id": "EVENT1/N1@0664D",
    "kind": "line",
    "jp": "楽しかったわ{wait}",
-   "en": "",
+   "en": "That was fun.{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@06664",
    "kind": "line",
    "jp": "まあ、楽しかったわね{wait}",
-   "en": "",
+   "en": "Well, that was fun, wasn't it?{wait}",
    "spk": "0E:00DE"
   },
   {
    "id": "EVENT1/N1@06683",
    "kind": "line",
    "jp": "わーい、一番だぁ！{wait}",
-   "en": "",
+   "en": "Yaaay, I'm number one!{wait}",
    "spk": "0C:00BB"
   },
   {
    "id": "EVENT1/N1@066AB",
    "kind": "line",
    "jp": "ねえ、九峪……{wait}",
-   "en": "",
+   "en": "Hey, Kutani...{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N1@066BB",
    "kind": "line",
    "jp": "あんだよ{wait}",
-   "en": "",
+   "en": "What?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/N1@066CC",
    "kind": "line",
    "jp": "近頃……\nおいらの力……\n……落ちてきてるみたいなんだ{wait}",
-   "en": "",
+   "en": "Lately... my power... ...seems\nlike it's been fading.{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@066F2",
    "kind": "line",
    "jp": "……なんだって？\nなんでだよ！{wait}",
-   "en": "",
+   "en": "...What?\nWhy?!{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT1/N1@0670E",
    "kind": "line",
    "jp": "……もともと\nおいらは火魅子の力によって\n命を得ているようなものなんだ……{wait}",
-   "en": "",
+   "en": "...See, I basically get my life\nfrom the Himiko's power...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@06746",
    "kind": "line",
    "jp": "耶麻台国復興に\n時間がかかりすぎて\n火魅子不在が続くと……{wait}",
-   "en": "",
+   "en": "If restoring Yamatai takes too\nlong, and there's no Himiko for\ntoo long...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@0677E",
    "kind": "line",
    "jp": "おいらの力は\n消耗していってしまう……\nそして最後には……{wait}",
-   "en": "",
+   "en": "my power keeps draining away...\nAnd in the end...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@067A7",
    "kind": "line",
    "jp": "最後には？{wait}",
-   "en": "",
+   "en": "In the end?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT1/N1@067BB",
    "kind": "line",
    "jp": "動けなくなってしまうんだ{wait}",
-   "en": "",
+   "en": "I won't be able to move anymore.{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@067CF",
    "kind": "line",
    "jp": "そりゃ、大変じゃないか……{wait}",
-   "en": "",
+   "en": "That's bad, isn't it...{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT1/N1@067EC",
    "kind": "line",
    "jp": "まあ、慌てることはないけど……\nあと半年くらいは……\n動けると思うよ……{wait}",
-   "en": "",
+   "en": "Well, no need to panic... I\nthink I can keep going... for\nabout half a year...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@06822",
    "kind": "line",
    "jp": "それまでに……\nなんとか耶麻台国を復興して\n火魅子を擁立して欲しい{wait}",
-   "en": "",
+   "en": "Before then... I need you to\nrestore Yamatai somehow and put\na Himiko on the throne.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N1@0685C",
    "kind": "line",
    "jp": "でないと九峪も元の世界に\n還れなくなってしまうからね……{wait}",
-   "en": "",
+   "en": "Otherwise, you won't be able to\ngo back to your own world\neither, Kutani...{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N1@06885",
    "kind": "line",
    "jp": "そうか……\nわかった\nあまりゆっくりもしてられないな{wait}",
-   "en": "",
+   "en": "I see... Got it. Guess I can't\ntake my sweet time, huh.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT1/N1@068AC",
    "kind": "line",
    "jp": "うん……\n頼むよ{wait}",
-   "en": "",
+   "en": "Yeah... I'm counting on you.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT1/N1@068BC",
    "kind": "line",
    "jp": "……おう、任せてくれ！{wait}",
-   "en": "",
+   "en": "...Yeah, leave it to me!{wait}",
    "spk": "13:010A"
   },
   {
@@ -3166,49 +3166,49 @@
    "id": "EVENT1/N1@06902",
    "kind": "line",
    "jp": "……前にも話した\nおいらの力のことだけど……\n……もうそろそろダメみたいだ……{wait}",
-   "en": "",
+   "en": "...About my power, like I told\nyou before... ...Looks like it's\nalmost done for...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@06933",
    "kind": "line",
    "jp": "……え？\nそうなのか？{wait}",
-   "en": "",
+   "en": "...Huh?\nSeriously?{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT1/N1@0694B",
    "kind": "line",
    "jp": "……うん……{wait}",
-   "en": "",
+   "en": "...Yeah...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@0695A",
    "kind": "line",
    "jp": "あとひと月くらい……\nかな……\nどんどん力が弱まってる……{wait}",
-   "en": "",
+   "en": "About another month... I\nguess... My power keeps getting\nweaker...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@06987",
    "kind": "line",
    "jp": "それまでに……\nなんとか耶麻台国を復興して\n火魅子を……{wait}",
-   "en": "",
+   "en": "Before then... I need you to\nrestore Yamatai somehow, and the\nHimiko...{wait}",
    "spk": "35:01B7"
   },
   {
    "id": "EVENT1/N1@069B3",
    "kind": "line",
    "jp": "……わかった\nとにかく急いでみるよ{wait}",
-   "en": "",
+   "en": "...Got it. I'll hurry, anyway.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT1/N1@069D2",
    "kind": "line",
    "jp": "そうだね……\n頼むよ{wait}",
-   "en": "",
+   "en": "Yeah... I'm counting on you.{wait}",
    "spk": "35:01B4"
   },
   {

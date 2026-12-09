@@ -39,8 +39,8 @@ ICON = re.compile(r"\{1[0-3]\}")  # pad-button icons draw one full-width cell
 NOT_DRAWN = {"tty", "debug", "nontext"}
 
 # Speaker = first byte of the last op-8D argument (`spk`), matched from who the other party names (session 28).
-SPEAKERS = {"01": "Ueno", "02": "Imari", "03": "Seika", "06": "Fujina", "07": "Oribe", "08": "Shino", "09": "Ai?",
-            "0A": "Io", "0B": "Hae", "0C": "Atago", "0D": "Seizui", "0E": "Otoha?", "10": "Kouran", "16": "Suko?",
+SPEAKERS = {"01": "Agano", "02": "Imari", "03": "Seika", "06": "Fujina", "07": "Oribe", "08": "Shino", "09": "Ai?",
+            "0A": "Io", "0B": "Hae", "0C": "Atago", "0D": "Kiyomizu", "0E": "Otoha?", "10": "Kouran", "16": "Suko?",
             "25": "Tenmoku", "26": "Imase?", "34": "Shizutani?", "36": "Tadami", "37": "Suzu?", "1A": "Tone?",
             "17": "Enshu?", "14": "Shigenari?", "00": "Himiko (present day)?",
             "04": "Kyo",

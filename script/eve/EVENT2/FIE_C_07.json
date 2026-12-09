@@ -23,7 +23,7 @@
    "id": "EVENT2/FIE_C_07@003AE",
    "kind": "line",
    "jp": "ところで\n清瑞はなにを祈ったんだい？{wait}",
-   "en": "By the way, what did you pray\nfor, Seizui?{wait}",
+   "en": "By the way, what did you pray\nfor, Kiyomizu?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -72,14 +72,14 @@
    "id": "EVENT2/FIE_C_07@00462",
    "kind": "choice",
    "jp": "清瑞とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
-   "en": "To get closer to Seizui\nFor Yamatai's restoration\nTo get close to other girls",
+   "en": "To get closer to Kiyomizu\nFor Yamatai's restoration\nTo get close to other girls",
    "wide": "2-4,7,13,18-20,22,25-29"
   },
   {
    "id": "EVENT2/FIE_C_07@004B6",
    "kind": "line",
    "jp": "清瑞の無病息災{wait}",
-   "en": "For you to stay safe and well,\nSeizui.{wait}",
+   "en": "For you to stay safe and well,\nKiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -93,7 +93,7 @@
    "id": "EVENT2/FIE_C_07@00502",
    "kind": "line",
    "jp": "バカ言うなって……\nこいつは、オレの願いだ\n清瑞がどう思おうと関係ないだろ{wait}",
-   "en": "Don't be stupid... This is my\nwish. It doesn't matter what you\nthink about it, Seizui.{wait}",
+   "en": "Don't be stupid... This is my\nwish. It doesn't matter what you\nthink about it, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -135,7 +135,7 @@
    "id": "EVENT2/FIE_C_07@005D5",
    "kind": "line",
    "jp": "よろしくな、清瑞……\nそれより、清瑞のを教えてくれよ\nなにをお願いしたんだよ{wait}",
-   "en": "Count on me, Seizui... Anyway,\ntell me yours. What'd you wish\nfor?{wait}",
+   "en": "Count on me, Kiyomizu... Anyway,\ntell me yours. What'd you wish\nfor?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT2/FIE_C_07@00663",
    "kind": "line",
    "jp": "おい、清瑞\n待ってくれよ！{wait}",
-   "en": "Hey, Seizui! Wait up!{wait}",
+   "en": "Hey, Kiyomizu! Wait up!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT2/FIE_C_07@007A4",
    "kind": "line",
    "jp": "清瑞……{wait}",
-   "en": "Seizui...{wait}",
+   "en": "Kiyomizu...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT2/FIE_C_07@007FC",
    "kind": "line",
    "jp": "清瑞は清瑞で\n好きに、自由に生きれば\nいいじゃないか……{wait}",
-   "en": "You're you, Seizui. Can't you\njust live freely, however you\nwant...?{wait}",
+   "en": "You're you, Kiyomizu. Can't you\njust live freely, however you\nwant...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/FIE_C_07@00A74",
    "kind": "line",
    "jp": "……さあ、せっかく来たんだから\n清瑞、一緒に踊ろうぜ{wait}",
-   "en": "...Come on, since we came all\nthis way, let's dance together,\nSeizui.{wait}",
+   "en": "...Come on, since we came all\nthis way, let's dance together,\nKiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT2/FIE_C_07@00D03",
    "kind": "line",
    "jp": "なあ清瑞……\nもうカンベンしてくれよ\nオレと清瑞の仲じゃないか{wait}",
-   "en": "Come on, Seizui... Give me a\nbreak already. We're close,\naren't we?{wait}",
+   "en": "Come on, Kiyomizu... Give me a\nbreak already. We're close,\naren't we?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/FIE_C_07@00D46",
    "kind": "line",
    "jp": "冷たいな……そうかよ、そうかよ\n清瑞にとって\nオレはその程度の存在だったのか{wait}",
-   "en": "Cold... Fine, fine. So that's\nall I am to you, huh, Seizui?{wait}",
+   "en": "Cold... Fine, fine. So that's\nall I am to you, huh, Kiyomizu?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/FIE_C_07@00E3E",
    "kind": "line",
    "jp": "やあ清瑞\n今日は清瑞の誕生日だったよな{wait}",
-   "en": "Hey, Seizui. Today's your\nbirthday, right?{wait}",
+   "en": "Hey, Kiyomizu. Today's your\nbirthday, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -548,14 +548,14 @@
    "id": "EVENT2/FIE_C_07@00F17",
    "kind": "line",
    "jp": "やったな、いつもより\n清瑞がうれしそうだぞ{wait}",
-   "en": "All right! Seizui looks happier\nthan usual!{wait}",
+   "en": "All right! Kiyomizu looks\nhappier than usual!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@00F4A",
    "kind": "line",
    "jp": "やあ清瑞\n今日は誕生日だろ？{wait}",
-   "en": "Hey, Seizui. It's your birthday\ntoday, right?{wait}",
+   "en": "Hey, Kiyomizu. It's your\nbirthday today, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -597,14 +597,14 @@
    "id": "EVENT2/FIE_C_07@01015",
    "kind": "line",
    "jp": "よかった、いつもより\n清瑞がうれしそうだぞ{wait}",
-   "en": "Great, Seizui looks happier than\nusual!{wait}",
+   "en": "Great, Kiyomizu looks happier\nthan usual!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@01044",
    "kind": "line",
    "jp": "やあ、清瑞\nちょっといいか？{wait}",
-   "en": "Hey, Seizui. Got a minute?{wait}",
+   "en": "Hey, Kiyomizu. Got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -814,7 +814,7 @@
    "id": "EVENT2/FIE_C_07@018D8",
    "kind": "line",
    "jp": "さて、清瑞はどこだろう？\n清瑞、きよみずーっ\nあれ？{wait}",
-   "en": "Now, where's Seizui? Seizui!\nSeizuiii! Huh?{wait}",
+   "en": "Now, where's Kiyomizu? Kiyomizu!\nKiyomizuuu! Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT2/FIE_C_07@01955",
    "kind": "line",
    "jp": "ありゃ、清瑞が二人!?{wait}",
-   "en": "Whoa, two Seizuis!?{wait}",
+   "en": "Whoa, two Kiyomizus!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT2/FIE_C_07@01AA9",
    "kind": "line",
    "jp": "さてと……\nあれ、清瑞？\nどうしたの{wait}",
-   "en": "Well then... Huh, Seizui? What's\nwrong?{wait}",
+   "en": "Well then... Huh, Kiyomizu?\nWhat's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -954,7 +954,7 @@
    "id": "EVENT2/FIE_C_07@01B44",
    "kind": "line",
    "jp": "やれやれ、しかし\nこうしておぶってみると\n清瑞も女の子なんだな{wait}",
-   "en": "Geez. But carrying her like\nthis... Seizui really is a girl\nafter all.{wait}",
+   "en": "Geez. But carrying her like\nthis... Kiyomizu really is a\ngirl after all.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT2/FIE_C_07@01BB7",
    "kind": "line",
    "jp": "清瑞とは\n結局、ケンカばっかりしてたな\nきよみずーっ！{wait}",
-   "en": "Me and Seizui... we ended up\ndoing nothing but fight, huh?\nSeizuiii!{wait}",
+   "en": "Me and Kiyomizu... we ended up\ndoing nothing but fight, huh?\nKiyomizuuu!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1080,7 +1080,7 @@
    "id": "EVENT2/FIE_C_07@01D77",
    "kind": "line",
    "jp": "清瑞………泣いているのか{wait}",
-   "en": "Seizui... Are you crying?{wait}",
+   "en": "Kiyomizu... Are you crying?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT2/FIE_C_07@01EDB",
    "kind": "line",
    "jp": "ああ、オレはバカだ！\nでも一度くらいは清瑞……\nおまえもバカになれよ{wait}",
-   "en": "Yeah, I'm an idiot! But just\nonce, Seizui... be an idiot with\nme.{wait}",
+   "en": "Yeah, I'm an idiot! But just\nonce, Kiyomizu... be an idiot\nwith me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1206,7 +1206,7 @@
    "id": "EVENT2/FIE_C_07@01FEC",
    "kind": "line",
    "jp": "さて、清瑞をからかいに行くか{wait}",
-   "en": "Okay, think I'll go tease\nSeizui.{wait}",
+   "en": "Okay, think I'll go tease\nKiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1304,7 +1304,7 @@
    "id": "EVENT2/FIE_C_07@021FB",
    "kind": "line",
    "jp": "ああ、でも清瑞\n最近は敵も警戒してるから\n気をつけろよ{wait}",
-   "en": "Yeah, but Seizui, the enemy's\nbeen on guard lately, so be\ncareful.{wait}",
+   "en": "Yeah, but Kiyomizu, the enemy's\nbeen on guard lately, so be\ncareful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1388,21 +1388,21 @@
    "id": "EVENT2/FIE_C_07@023C2",
    "kind": "line",
    "jp": "えーっ！\n清瑞のケチ！{wait}",
-   "en": "Whaaat!? Seizui, you're so\nstingy!{wait}",
+   "en": "Whaaat!? Kiyomizu, you're so\nstingy!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@023E8",
    "kind": "line",
    "jp": "さて今日は清瑞の\n相手をしてやろう{wait}",
-   "en": "Okay, today I'll hang out with\nSeizui.{wait}",
+   "en": "Okay, today I'll hang out with\nKiyomizu.{wait}",
    "spk": "13:0117"
   },
   {
    "id": "EVENT2/FIE_C_07@02402",
    "kind": "line",
    "jp": "清瑞はどこかな？{wait}",
-   "en": "Where's Seizui?{wait}",
+   "en": "Where's Kiyomizu?{wait}",
    "spk": "13:0117"
   },
   {
@@ -1430,7 +1430,7 @@
    "id": "EVENT2/FIE_C_07@02474",
    "kind": "line",
    "jp": "ああ\nちょっと清瑞の顔でも\n見てやろうと思ってさ{wait}",
-   "en": "Oh, I just thought I'd come see\nyour face, Seizui.{wait}",
+   "en": "Oh, I just thought I'd come see\nyour face, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1479,7 +1479,7 @@
    "id": "EVENT2/FIE_C_07@0257D",
    "kind": "line",
    "jp": "ああ、清瑞のためだからな{wait}",
-   "en": "Yeah. It's for you, Seizui.{wait}",
+   "en": "Yeah. It's for you, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1500,7 +1500,7 @@
    "id": "EVENT2/FIE_C_07@025BB",
    "kind": "line",
    "jp": "（でも、清瑞のヤツ\n　楽しそうだからいいか……）{wait}",
-   "en": "(Well, Seizui looks like she's\nhaving fun, so I guess it's\nfine...){wait}",
+   "en": "(Well, Kiyomizu looks like she's\nhaving fun, so I guess it's\nfine...){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1598,7 +1598,7 @@
    "id": "EVENT2/FIE_C_07@02755",
    "kind": "line",
    "jp": "いーじゃん！\nねー、きよみずぅー！\nあそぼーぜぇー{wait}",
-   "en": "Aw, c'mon! Hey, Seizuiii! Let's\nplaaay!{wait}",
+   "en": "Aw, c'mon! Hey, Kiyomizuuu!\nLet's plaaay!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT2/FIE_C_07@027C3",
    "kind": "line",
    "jp": "うーん、どうして清瑞は\n無感情なんだろうな{wait}",
-   "en": "Hmm, why is Seizui so\nemotionless?{wait}",
+   "en": "Hmm, why is Kiyomizu so\nemotionless?{wait}",
    "spk": "13:0117"
   },
   {
@@ -1633,7 +1633,7 @@
    "id": "EVENT2/FIE_C_07@027F9",
    "kind": "line",
    "jp": "ちょっと、清瑞に感情を\n出させるようにしてみるか！{wait}",
-   "en": "Maybe I'll try to get Seizui to\nshow some emotion!{wait}",
+   "en": "Maybe I'll try to get Kiyomizu\nto show some emotion!{wait}",
    "spk": "13:0117"
   },
   {
@@ -1654,7 +1654,7 @@
    "id": "EVENT2/FIE_C_07@0288E",
    "kind": "line",
    "jp": "よう清瑞！\nたまにはオレにも\nつき合ってくれないか？{wait}",
-   "en": "Hey, Seizui! How about hanging\nout with me for once?{wait}",
+   "en": "Hey, Kiyomizu! How about hanging\nout with me for once?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1668,7 +1668,7 @@
    "id": "EVENT2/FIE_C_07@028D2",
    "kind": "line",
    "jp": "なぁ、清瑞……\nオレ、おもしろいギャグ\n思いついたんだ！！{wait}",
-   "en": "Hey, Seizui... I thought up a\nreally funny gag!!{wait}",
+   "en": "Hey, Kiyomizu... I thought up a\nreally funny gag!!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT2/FIE_C_07@02981",
    "kind": "line",
    "jp": "清瑞を笑わせようと思ったんだ{wait}",
-   "en": "I was trying to make you laugh,\nSeizui.{wait}",
+   "en": "I was trying to make you laugh,\nKiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1738,7 +1738,7 @@
    "id": "EVENT2/FIE_C_07@029F0",
    "kind": "line",
    "jp": "……実は清瑞……\nおまえに……\n話したいことがあるんだ{wait}",
-   "en": "...Actually, Seizui... There's\nsomething... I want to tell you.{wait}",
+   "en": "...Actually, Kiyomizu... There's\nsomething... I want to tell you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1822,7 +1822,7 @@
    "id": "EVENT2/FIE_C_07@02B82",
    "kind": "line",
    "jp": "清瑞か？{wait}",
-   "en": "Seizui, is it?{wait}",
+   "en": "Kiyomizu, is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1955,7 +1955,7 @@
    "id": "EVENT2/FIE_C_07@02D7A",
    "kind": "line",
    "jp": "そういえば最近、清瑞\nちょっと疲れてるみたいだな{wait}",
-   "en": "Come to think of it, Seizui\nseems kinda tired lately.{wait}",
+   "en": "Come to think of it, Kiyomizu\nseems kinda tired lately.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1969,7 +1969,7 @@
    "id": "EVENT2/FIE_C_07@02DB7",
    "kind": "line",
    "jp": "わっ！\n清瑞……びっくりさせるなよ{wait}",
-   "en": "Whoa! Seizui... don't scare me\nlike that!{wait}",
+   "en": "Whoa! Kiyomizu... don't scare me\nlike that!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1983,7 +1983,7 @@
    "id": "EVENT2/FIE_C_07@02DFF",
    "kind": "line",
    "jp": "まあ、そうだけど……\nところで清瑞、たまには\n休んだほうがいいと思うぞ{wait}",
-   "en": "Well, sure, but... Anyway,\nSeizui, I think you should take\na break once in a while.{wait}",
+   "en": "Well, sure, but... Anyway,\nKiyomizu, I think you should\ntake a break once in a while.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2032,7 +2032,7 @@
    "id": "EVENT2/FIE_C_07@02F2B",
    "kind": "line",
    "jp": "おや、清瑞が風呂場に向かってるぞ{wait}",
-   "en": "Oh? Seizui's heading for the\nbath.{wait}",
+   "en": "Oh? Kiyomizu's heading for the\nbath.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2109,7 +2109,7 @@
    "id": "EVENT2/FIE_C_07@03107",
    "kind": "line",
    "jp": "そ、そんな……\n清瑞ぅ……{wait}",
-   "en": "B-but... Seizuiii...{wait}",
+   "en": "B-but... Kiyomizuuu...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2137,7 +2137,7 @@
    "id": "EVENT2/FIE_C_07@0318D",
    "kind": "line",
    "jp": "ああ\n清瑞はオレの大切な部下だ\n必要なときには休んでもらわないと{wait}",
-   "en": "Yeah. You're one of my people,\nSeizui, and you matter to me.{wait}You've gotta rest when you need\nit.{wait}",
+   "en": "Yeah. You're one of my people,\nKiyomizu, and you matter to me.{wait}You've gotta rest when you need\nit.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2165,7 +2165,7 @@
    "id": "EVENT2/FIE_C_07@0322F",
    "kind": "line",
    "jp": "そういえば\nこの戦いが終わったら\n清瑞はどうするつもりなんだろうな{wait}",
-   "en": "Come to think of it, what's\nSeizui planning to do once this\nwar is over?{wait}",
+   "en": "Come to think of it, what's\nKiyomizu planning to do once\nthis war is over?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2179,7 +2179,7 @@
    "id": "EVENT2/FIE_C_07@0327C",
    "kind": "line",
    "jp": "……やあ清瑞\n実は聞きたいことがあるんだけど{wait}",
-   "en": "...Hey, Seizui. Actually,\nthere's something I wanted to\nask you.{wait}",
+   "en": "...Hey, Kiyomizu. Actually,\nthere's something I wanted to\nask you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "EVENT2/FIE_C_07@032BD",
    "kind": "line",
    "jp": "……\nなあ清瑞、この戦いが終わったら\nどうするつもりなんだ？{wait}",
-   "en": "...\nHey, Seizui, what are you gonna\ndo once this war is over?{wait}",
+   "en": "...\nHey, Kiyomizu, what are you\ngonna do once this war is over?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2256,7 +2256,7 @@
    "id": "EVENT2/FIE_C_07@03474",
    "kind": "line",
    "jp": "……わかったよ\n清瑞はホントとんがってるよな{wait}",
-   "en": "...Okay, okay. You really are\nprickly, Seizui.{wait}",
+   "en": "...Okay, okay. You really are\nprickly, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "EVENT2/FIE_C_07@036B7",
    "kind": "line",
    "jp": "さて清瑞をからかってやるか……\nえーと、清瑞はどこかな？{wait}",
-   "en": "Now, time to go tease Seizui...\nLet's see, where is she?{wait}",
+   "en": "Now, time to go tease\nKiyomizu... Let's see, where is\nshe?{wait}",
    "spk": "13:0117"
   },
   {
@@ -2515,7 +2515,7 @@
    "id": "EVENT2/FIE_C_07@039D4",
    "kind": "line",
    "jp": "今日は清瑞に会いに行くか{wait}",
-   "en": "Think I'll go see Seizui today.{wait}",
+   "en": "Think I'll go see Kiyomizu\ntoday.{wait}",
    "spk": "13:0117"
   },
   {
@@ -2529,7 +2529,7 @@
    "id": "EVENT2/FIE_C_07@03A08",
    "kind": "line",
    "jp": "やあ清瑞\n調子はどうだい？{wait}",
-   "en": "Hey, Seizui. How's it going?{wait}",
+   "en": "Hey, Kiyomizu. How's it going?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2627,7 +2627,7 @@
    "id": "EVENT2/FIE_C_07@03C10",
    "kind": "line",
    "jp": "……へえ、清瑞\n心配してくれるのかい？{wait}",
-   "en": "...Huh. Seizui, are you worried\nabout me?{wait}",
+   "en": "...Huh. Kiyomizu, are you\nworried about me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2774,7 +2774,7 @@
    "id": "EVENT2/FIE_C_07@03EEA",
    "kind": "line",
    "jp": "さて清瑞はどこかな{wait}",
-   "en": "Now, where's Seizui?{wait}",
+   "en": "Now, where's Kiyomizu?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT2/FIE_C_07@03F0F",
    "kind": "line",
    "jp": "なんだ？\nおお、清瑞{wait}",
-   "en": "What? Oh, Seizui.{wait}",
+   "en": "What? Oh, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2907,7 +2907,7 @@
    "id": "EVENT2/FIE_C_07@04182",
    "kind": "line",
    "jp": "ちぇっ……\n清瑞はいいよな……\nオレにやらせるばっかりでさ{wait}",
-   "en": "Tch... Must be nice being you,\nSeizui... You just make me do\neverything.{wait}",
+   "en": "Tch... Must be nice being you,\nKiyomizu... You just make me do\neverything.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3012,7 +3012,7 @@
    "id": "EVENT2/FIE_C_07@04361",
    "kind": "line",
    "jp": "ホントに大事なことが\nわかってないのだな……{wait}",
-   "en": "",
+   "en": "You really don't understand what\ntruly matters...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3026,56 +3026,56 @@
    "id": "EVENT2/FIE_C_07@0439B",
    "kind": "line",
    "jp": "さて、清瑞を海にでも誘おうか{wait}",
-   "en": "",
+   "en": "Okay, maybe I'll ask Kiyomizu to\ncome to the beach.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@043BA",
    "kind": "line",
    "jp": "九峪\nこんなところでどうしたんだ{wait}",
-   "en": "",
+   "en": "Kutani. What are you doing in a\nplace like this?{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@043D5",
    "kind": "line",
    "jp": "ああ清瑞、ちょうどよかった\nもしよければ一緒に海へ行かないか{wait}",
-   "en": "",
+   "en": "Oh, Kiyomizu, perfect timing. If\nyou're up for it, want to go to\nthe beach with me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04406",
    "kind": "line",
    "jp": "海か\nよかろう、つきあってやるか{wait}",
-   "en": "",
+   "en": "The sea? Very well. I'll humor\nyou.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@04433",
    "kind": "line",
    "jp": "このあたりは波がおだやかだな{wait}",
-   "en": "",
+   "en": "The waves are calm around here.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@0444B",
    "kind": "line",
    "jp": "ああ、海水浴にはちょうどいいな{wait}",
-   "en": "",
+   "en": "Yeah, perfect for a swim.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04466",
    "kind": "line",
    "jp": "…って\nこのあいだ来たばっかりじゃないか{wait}",
-   "en": "",
+   "en": "...Wait, we were just here the\nother day, weren't we?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04489",
    "kind": "line",
    "jp": "このあいだ？{wait}",
-   "en": "",
+   "en": "The other day?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3089,77 +3089,77 @@
    "id": "EVENT2/FIE_C_07@044B0",
    "kind": "line",
    "jp": "私はこの辺の海は初めてだが？{wait}",
-   "en": "",
+   "en": "This is my first time on this\nstretch of coast.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@044CB",
    "kind": "line",
    "jp": "あ!!\n（しまった!!）{wait}",
-   "en": "",
+   "en": "Ah!!\n(Crap!!){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@044E6",
    "kind": "line",
    "jp": "どうやら\n誰かと勘違いしているようだな{wait}",
-   "en": "",
+   "en": "It seems you've mistaken me for\nsomeone else.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@04509",
    "kind": "line",
    "jp": "記憶力すら欠落しているのか……\nしかも、他人に対する\n気配りすらない……{wait}",
-   "en": "",
+   "en": "So you lack even a memory... And\nnot the slightest consideration\nfor others, either...{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT2/FIE_C_07@04540",
    "kind": "line",
    "jp": "こんなだらしないヤツを\n護衛しなければならないとは……{wait}",
-   "en": "",
+   "en": "To think I have to guard a slob\nlike this...{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT2/FIE_C_07@04566",
    "kind": "line",
    "jp": "あ、あの……\n清瑞……さん？{wait}",
-   "en": "",
+   "en": "Um, uh... Kiyomizu... -san?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04583",
    "kind": "line",
    "jp": "さあ、帰るぞ\n総大将様！\n遊んでいるヒマはあるまい？{wait}",
-   "en": "",
+   "en": "Come, we're going back, O\nSupreme Commander! Surely you\nhave no time to play around?{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT2/FIE_C_07@045AE",
    "kind": "line",
    "jp": "あっちゃぁ……\n完全にヘソ曲げちゃったな{wait}",
-   "en": "",
+   "en": "Oh, man... She's totally sulking\nnow.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@045CF",
    "kind": "line",
    "jp": "おーい、清瑞ー\n待ってくれよー！{wait}",
-   "en": "",
+   "en": "Heeey, Kiyomizuuu! Wait up!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@045FF",
    "kind": "line",
    "jp": "さあて、この前は清瑞の機嫌を\n損ねちゃったからな……\nうまくフォローしないと{wait}",
-   "en": "",
+   "en": "Okay, I put Kiyomizu in a bad\nmood last time... I'd better\nsmooth things over.{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT2/FIE_C_07@0462F",
    "kind": "line",
    "jp": "ところで清瑞はどこかな{wait}",
-   "en": "",
+   "en": "So where's Kiyomizu, anyway?{wait}",
    "spk": "13:011A"
   },
   {
@@ -3173,14 +3173,14 @@
    "id": "EVENT2/FIE_C_07@04662",
    "kind": "line",
    "jp": "ああ、清瑞を知らないか？{wait}",
-   "en": "",
+   "en": "Hey, have you seen Kiyomizu?{wait}",
    "spk": "13:011A"
   },
   {
    "id": "EVENT2/FIE_C_07@0467E",
    "kind": "line",
    "jp": "清瑞様なら\n城の外へ出られたようですが{wait}",
-   "en": "",
+   "en": "Kiyomizu-sama? I believe she\nwent out of the castle.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -3194,21 +3194,21 @@
    "id": "EVENT2/FIE_C_07@046B4",
    "kind": "line",
    "jp": "なんなんだ？\nやりきれんこの気持ちは……{wait}",
-   "en": "",
+   "en": "What is this? This feeling I\ncan't bear...{wait}",
    "spk": "0D:00D9"
   },
   {
    "id": "EVENT2/FIE_C_07@046D3",
    "kind": "line",
    "jp": "清瑞、ここにいたのか{wait}",
-   "en": "",
+   "en": "Kiyomizu, there you are.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@046EC",
    "kind": "line",
    "jp": "九峪か……{wait}",
-   "en": "",
+   "en": "Kutani...{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -3222,21 +3222,21 @@
    "id": "EVENT2/FIE_C_07@04717",
    "kind": "line",
    "jp": "さあな……{wait}",
-   "en": "",
+   "en": "Who knows...{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT2/FIE_C_07@0471F",
    "kind": "choice",
    "jp": "みんなのところに行こうよ\n花でも摘みに行こうよ\n横に寝ころんでいいかい？",
-   "en": "",
+   "en": "Let's go see everyone\nLet's go pick some flowers\nMind if I lie down next to you?",
    "wide": "0-7,9-11,14-15,17-18,20-22,25,27-35"
   },
   {
    "id": "EVENT2/FIE_C_07@04783",
    "kind": "line",
    "jp": "私にかまうな！{wait}",
-   "en": "",
+   "en": "Leave me alone!{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -3250,28 +3250,28 @@
    "id": "EVENT2/FIE_C_07@047A8",
    "kind": "line",
    "jp": "一人になりたいのだ……{wait}",
-   "en": "",
+   "en": "I want to be by myself...{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT2/FIE_C_07@047BE",
    "kind": "line",
    "jp": "ああ、なら無理にとは\n言わないけどさ\nあまりためこんで身体こわすなよ{wait}",
-   "en": "",
+   "en": "Okay, I won't force you. But\ndon't bottle it all up and make\nyourself sick.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@047F2",
    "kind": "line",
    "jp": "それはそうかもしれんな……{wait}",
-   "en": "",
+   "en": "Perhaps you're right...{wait}",
    "spk": "0D:00D9"
   },
   {
    "id": "EVENT2/FIE_C_07@04819",
    "kind": "line",
    "jp": "花だと？\nばかばかしい……{wait}",
-   "en": "",
+   "en": "Flowers? Ridiculous...{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -3299,14 +3299,14 @@
    "id": "EVENT2/FIE_C_07@04865",
    "kind": "line",
    "jp": "なあ、清瑞も\nきれいだって思うだろ？{wait}",
-   "en": "",
+   "en": "Hey, you think they're pretty\ntoo, right, Kiyomizu?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04887",
    "kind": "line",
    "jp": "……\n九峪、頼むから一人にしてくれ{wait}",
-   "en": "",
+   "en": "...\nKutani, please, just leave me\nalone.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -3327,21 +3327,21 @@
    "id": "EVENT2/FIE_C_07@048E5",
    "kind": "line",
    "jp": "好きにしろ{wait}",
-   "en": "",
+   "en": "Do as you like.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@048F8",
    "kind": "line",
    "jp": "なにもかも忘れたい……\nそんな気分だ……{wait}",
-   "en": "",
+   "en": "I want to forget everything...\nThat's how I feel...{wait}",
    "spk": "0D:00D9"
   },
   {
    "id": "EVENT2/FIE_C_07@04918",
    "kind": "line",
    "jp": "ああ……今の清瑞はそんな感じだな{wait}",
-   "en": "",
+   "en": "Yeah... That's how you look\nright now, Kiyomizu.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3355,35 +3355,35 @@
    "id": "EVENT2/FIE_C_07@04941",
    "kind": "line",
    "jp": "あんまりためこまないで\nどんどん話してくれよ\nどんなことでもかまわないんだぜ{wait}",
-   "en": "",
+   "en": "Don't keep it all bottled up.\nTalk to me, as much as you want.\nAnything at all is fine.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@04976",
    "kind": "line",
    "jp": "ふん\n気が向いたらな……{wait}",
-   "en": "",
+   "en": "Hmph. When I feel like it...{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/FIE_C_07@0498D",
    "kind": "line",
    "jp": "待ってるよ{wait}",
-   "en": "",
+   "en": "I'll be waiting.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_07@049A0",
    "kind": "line",
    "jp": "……すまんな{wait}",
-   "en": "",
+   "en": "...Sorry.{wait}",
    "spk": "0D:00D9"
   },
   {
    "id": "EVENT2/FIE_C_07@049AF",
    "kind": "line",
    "jp": "（なんとか気を\n　取り直してくれたか……）{wait}",
-   "en": "",
+   "en": "(Looks like she's pulled herself\ntogether... sort of.){wait}",
    "spk": "13:FFFF"
   }
  ]

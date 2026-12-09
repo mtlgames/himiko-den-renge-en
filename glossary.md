@@ -6,7 +6,7 @@ be in the English, and nothing from the Avoid column may be.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 - Honorifics: kept, hyphenated (Kutani-sama, Tadami's Kutani-han). Name order: Western (given name first).
-- Romanisation: no official English release; Hepburn without macrons (Kyushu, Seizui), except Kouran (keeps the
+- Romanisation: no official English release; Hepburn without macrons (Kyushu, Kiyomizu), except Kouran (keeps the
   `ou` so it never reads as "Koran"). Place names that pun on real Kyushu places take the real place's reading.
 - Credits: English.
 - Register: modern, natural English with a light Japanese flavour (honorifics, Himiko, Yamatai); no translator notes.
@@ -28,7 +28,7 @@ be in the English, and nothing from the Avoid column may be.
 | 雅比古 | Masahiko | | Kutani's given name | |
 | 日魅子 | Himiko | | Kutani's childhood friend from the present day (not the title 火魅子) | |
 | 伊万里 | Imari | | | |
-| 上乃 | Ueno | | Imari's friend | |
+| 上乃 | Agano | | Imari's friend (the game spells it あがの) | Ueno |
 | 仁清 | Ninsei | | | |
 | 星華 | Seika | | | |
 | 亜衣 | Ai | | Seika's retainer, sister of Io and Hae | |
@@ -42,7 +42,7 @@ be in the English, and nothing from the Avoid column may be.
 | 只深 | Tadami | | merchant, Kansai speech | |
 | 香蘭 | Kouran | | martial artist from the continent | Koran |
 | 紅玉 | Kogyoku | | Kouran's mother | |
-| 清瑞 | Seizui | | ninja | |
+| 清瑞 | Kiyomizu | | ninja (the game spells it きよみず) | Seizui |
 | 伊雅 | Iga | | | |
 | 天目 | Tenmoku | | | |
 | 音羽 | Otoha | | | |

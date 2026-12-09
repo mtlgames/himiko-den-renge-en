@@ -149,7 +149,7 @@
    "id": "EVENT0/ZMAP1@00700",
    "kind": "line",
    "jp": "待て、清瑞{wait}",
-   "en": "Hold, Seizui.{wait}",
+   "en": "Hold, Kiyomizu.{wait}",
    "spk": "04:0126"
   },
   {
@@ -184,7 +184,7 @@
    "id": "EVENT0/ZMAP1@007B2",
    "kind": "line",
    "jp": "まあ、待ちなさい、清瑞{wait}",
-   "en": "Now, now, wait, Seizui.{wait}",
+   "en": "Now, now, wait, Kiyomizu.{wait}",
    "spk": "15:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT0/ZMAP1@00C85",
    "kind": "line",
    "jp": "ああ、紹介が遅れましたな\nこれは「清瑞」\n行動を共にしている忍者です{wait}",
-   "en": "Ah, forgive the late\nintroduction. This is \"Seizui,\"\na ninja who travels with me.{wait}",
+   "en": "Ah, forgive me for not saying\nso. This is \"Kiyomizu,\" a ninja\nwho travels with me.{wait}",
    "spk": "15:0126"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT0/ZMAP1@0104E",
    "kind": "line",
    "jp": "では清瑞\n説明して差し上げなさい{wait}",
-   "en": "Now then, Seizui. Explain things\nto Kutani-sama.{wait}",
+   "en": "Now then, Kiyomizu. Explain\nthings to Kutani-sama.{wait}",
    "spk": "15:0126"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT0/ZMAP1@01081",
    "kind": "line",
    "jp": "こ、こら、清瑞！\nなんということを{wait}",
-   "en": "H-hey, Seizui! What a thing to\nsay!{wait}",
+   "en": "H-hey, Kiyomizu! What a thing to\nsay!{wait}",
    "spk": "15:0127"
   },
   {
@@ -709,7 +709,7 @@
    "id": "EVENT0/ZMAP1@01160",
    "kind": "line",
    "jp": "いいかげんにしないか、清瑞！{wait}",
-   "en": "That's quite enough, Seizui!{wait}",
+   "en": "That's quite enough, Kiyomizu!{wait}",
    "spk": "15:0127"
   },
   {
@@ -737,7 +737,7 @@
    "id": "EVENT0/ZMAP1@011F2",
    "kind": "line",
    "jp": "さあ、清瑞\nちゃんと九峪様に説明するんだ{wait}",
-   "en": "Now, Seizui. Explain things\nproperly to Kutani-sama.{wait}",
+   "en": "Now, Kiyomizu. Explain things\nproperly to Kutani-sama.{wait}",
    "spk": "15:0126"
   },
   {
@@ -1227,7 +1227,7 @@
    "id": "EVENT0/ZMAP1@01D73",
    "kind": "line",
    "jp": "行け、清瑞{wait}",
-   "en": "Go, Seizui.{wait}",
+   "en": "Go, Kiyomizu.{wait}",
    "spk": "15:FFFF"
   },
   {
@@ -1472,7 +1472,7 @@
    "id": "EVENT0/ZMAP1@02387",
    "kind": "line",
    "jp": "あたしは上乃、よろしくね{wait}",
-   "en": "I'm Ueno. Nice to meetcha!{wait}",
+   "en": "I'm Agano. Nice to meetcha!{wait}",
    "spk": "01:0005"
   },
   {
@@ -1528,7 +1528,7 @@
    "id": "EVENT0/ZMAP1@024A1",
    "kind": "line",
    "jp": "おお、戻ったか\n上乃、伊万里{wait}",
-   "en": "Oh, you're back, Ueno, Imari.{wait}",
+   "en": "Oh, you're back, Agano, Imari.{wait}",
    "spk": "3D:01EA"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT0/ZMAP1@0251C",
    "kind": "line",
    "jp": "わたしの養父で上乃の父でもある\nこの里の長、趙次郎です{wait}",
-   "en": "This is Chojiro, head of this\nvillage. He's my foster father,\nand Ueno's father.{wait}",
+   "en": "This is Chojiro, head of this\nvillage. He's my foster father,\nand Agano's father.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1563,7 +1563,7 @@
    "id": "EVENT0/ZMAP1@02569",
    "kind": "line",
    "jp": "清瑞だ{wait}",
-   "en": "Seizui.{wait}",
+   "en": "Kiyomizu.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1640,7 +1640,7 @@
    "id": "EVENT0/ZMAP1@0270B",
    "kind": "line",
    "jp": "じょじょじょ、冗談だって\nほら、清瑞ちゃんが\nあまりにも魅力的だからさ{wait}",
-   "en": "J-j-j-just kidding! See, it's\njust that Seizui-chan is so\nincredibly attractive...{wait}",
+   "en": "J-j-j-just kidding! See, it's\njust that Kiyomizu-chan is so\nincredibly attractive...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1689,7 +1689,7 @@
    "id": "EVENT0/ZMAP1@027E1",
    "kind": "line",
    "jp": "伊万里殿、上乃殿{wait}",
-   "en": "Imari-dono, Ueno-dono.{wait}",
+   "en": "Imari-dono, Agano-dono.{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -1759,7 +1759,7 @@
    "id": "EVENT0/ZMAP1@02902",
    "kind": "line",
    "jp": "上乃、そやつらは耶麻台国の\n残党で逃亡者だ{wait}",
-   "en": "Ueno, those people are\nfugitives, remnants of Yamatai.{wait}",
+   "en": "Agano, those people are\nfugitives, remnants of Yamatai.{wait}",
    "spk": "3D:01EB"
   },
   {
@@ -1892,7 +1892,7 @@
    "id": "EVENT0/ZMAP1@02C03",
    "kind": "line",
    "jp": "こっこっこっの……\nかまわん、上乃もいっしょに\n斬り捨ててしまえっ！{wait}",
-   "en": "Wh-wh-why you... No matter! Cut\nUeno down along with them!{wait}",
+   "en": "Wh-wh-why you... No matter! Cut\nAgano down along with them!{wait}",
    "spk": "3D:01EC"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT0/ZMAP1@02DF3",
    "kind": "line",
    "jp": "あの男は赤ん坊の上乃と\nわたしを連れ、落城寸前の\n耶牟原城から脱出したといいます{wait}",
-   "en": "They say that man fled Yanbaru\nCastle with baby Ueno and me\njust before it fell.{wait}",
+   "en": "They say that man fled Yanbaru\nCastle with baby Agano and me\njust before it fell.{wait}",
    "spk": "02:002D"
   },
   {
@@ -2158,7 +2158,7 @@
    "id": "EVENT0/ZMAP1@031CD",
    "kind": "line",
    "jp": "そうだな……清瑞はどう思う？{wait}",
-   "en": "I guess... What do you think,\nSeizui?{wait}",
+   "en": "I guess... What do you think,\nKiyomizu?{wait}",
    "spk": "13:0120"
   },
   {
@@ -2235,7 +2235,7 @@
    "id": "EVENT0/ZMAP1@03369",
    "kind": "line",
    "jp": "やめてよ、上乃\nあなたにそんなふうに\n呼ばれたくない{wait}",
-   "en": "Stop it, Ueno. I don't want you\ncalling me that.{wait}",
+   "en": "Stop it, Agano. I don't want you\ncalling me that.{wait}",
    "spk": "02:002C"
   },
   {
@@ -2298,7 +2298,7 @@
    "id": "EVENT0/ZMAP1@034DE",
    "kind": "line",
    "jp": "ん？　清瑞？\nまだ夜が明けたばっかじゃねえか\nもうちょっと、寝かせてくれよぉ{wait}",
-   "en": "Hm? Seizui? The sun's barely up.\nLemme sleep a little longer...{wait}",
+   "en": "Hm? Kiyomizu? The sun's barely\nup. Lemme sleep a little\nlonger...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2851,7 +2851,7 @@
    "id": "EVENT0/ZMAP1@041CA",
    "kind": "line",
    "jp": "え？　おい、清瑞！{wait}",
-   "en": "Huh? Hey, Seizui!{wait}",
+   "en": "Huh? Hey, Kiyomizu!{wait}",
    "spk": "13:011C"
   },
   {
@@ -2879,7 +2879,7 @@
    "id": "EVENT0/ZMAP1@04253",
    "kind": "line",
    "jp": "まったく、清瑞は乱暴だな\n狗根国のやつらじゃないって\n言ってんだから離してやれよ{wait}",
-   "en": "Geez, Seizui, you're so rough.\nHe says he's not with Kukone, so\nlet him go.{wait}",
+   "en": "Geez, Kiyomizu, you're so rough.\nHe says he's not with Kukone, so\nlet him go.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3047,7 +3047,7 @@
    "id": "EVENT0/ZMAP1@0466D",
    "kind": "line",
    "jp": "上乃……元気出して{wait}",
-   "en": "Ueno... Cheer up.{wait}",
+   "en": "Agano... Cheer up.{wait}",
    "spk": "02:0021"
   },
   {
@@ -3523,7 +3523,7 @@
    "id": "EVENT0/ZMAP1@0503E",
    "kind": "line",
    "jp": "あん？\nなんか用か、清瑞？{wait}",
-   "en": "Huh? You want something, Seizui?{wait}",
+   "en": "Huh? You want something,\nKiyomizu?{wait}",
    "spk": "13:010A"
   },
   {
@@ -3537,7 +3537,7 @@
    "id": "EVENT0/ZMAP1@0506F",
    "kind": "line",
    "jp": "むっ\nあのな「九峪」はないだろ\n清瑞{wait}",
-   "en": "Hey... Look, don't just call me\n\"Kutani,\" Seizui.{wait}",
+   "en": "Hey... Look, don't just call me\n\"Kutani,\" Kiyomizu.{wait}",
    "spk": "13:0113"
   },
   {
@@ -3873,7 +3873,7 @@
    "id": "EVENT0/ZMAP1@0565E",
    "kind": "line",
    "jp": "そっちの処理はたのんだぜ、清瑞{wait}",
-   "en": "I'll leave that side of things\nto you, Seizui.{wait}",
+   "en": "I'll leave that side of things\nto you, Kiyomizu.{wait}",
    "spk": "13:010A"
   },
   {
@@ -3957,7 +3957,7 @@
    "id": "EVENT0/ZMAP1@0580D",
    "kind": "line",
    "jp": "伊万里を第二軍団長としよう\n必然的に上乃は第二軍団所属ね{wait}",
-   "en": "Let's make Imari leader of the\nSecond Army. So naturally,\nUeno's in the Second Army too.{wait}",
+   "en": "Let's make Imari leader of the\nSecond Army. So naturally,\nAgano's in the Second Army too.{wait}",
    "spk": "35:FFFF"
   },
   {

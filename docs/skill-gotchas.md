@@ -40,3 +40,4 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - references/translation.md: in headless `--permission-mode dontAsk`, an allow rule `Write(path)` is not matched by file permission checks; `Edit(path)` covers Write too.
 - references/translation.md: ~11 headless claude sessions at once (6 translators + 3 reviewers + 2 more) made Claude Code reap all background runs for low host memory on a Windows host; keep it to about 3-4 sessions.
 - assets/batches.py: with dedup by identical JP, `merge --overwrite` must also replace copies that carry the representative's old English, or review fixes reach only one copy.
+- references/translation.md (batch dispatch): on a 16 GB Windows host, 3 headless claude translator sessions + 2 reviewers left ~3.5 GB free and Claude Code's memory reaper still killed the run near its end; use --jobs 2 and never run reviews beside translators.

@@ -9,56 +9,56 @@
    "id": "EVENT1/REN_C_04@003A4",
    "kind": "line",
    "jp": "……九峪\nあたしはこれから\n持ち場へ戻る{wait}",
-   "en": "",
+   "en": "...Kutani. I'm heading back to\nmy post now.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@003C6",
    "kind": "line",
    "jp": "ヒマがあったら\nあたしのところに\n寄ってみてくれよ{wait}",
-   "en": "",
+   "en": "If you've got time to kill,\nswing by my place, will ya?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@003EE",
    "kind": "line",
    "jp": "……九峪\n近頃は忙しいようだが{wait}",
-   "en": "",
+   "en": "...Kutani. You seem busy these\ndays, but...{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT1/REN_C_04@0040B",
    "kind": "line",
    "jp": "ヒマなときは\nあたしのところに\n寄ってくれ……{wait}",
-   "en": "",
+   "en": "When you've got time to kill,\ncome by my place...{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT1/REN_C_04@0042C",
    "kind": "line",
    "jp": "待ってるからな{wait}",
-   "en": "",
+   "en": "I'll be waiting, y'hear?{wait}",
    "spk": "06:005D"
   },
   {
    "id": "EVENT1/REN_C_04@00442",
    "kind": "line",
    "jp": "……九峪\n近頃は忙しいようだな{wait}",
-   "en": "",
+   "en": "...Kutani. You seem busy these\ndays.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/REN_C_04@0045F",
    "kind": "line",
    "jp": "ヒマなときは\nあたしのところに\n寄ってみたらどうだ{wait}",
-   "en": "",
+   "en": "When you've got time to kill,\nwhy not swing by my place?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/REN_C_04@00487",
    "kind": "line",
    "jp": "……九峪\n今週もまた遊びに来いよ\n……じゃ、またな{wait}",
-   "en": "",
+   "en": "...Kutani. Come hang out again\nthis week. ...Later.{wait}",
    "spk": "06:0063"
   },
   {
@@ -72,28 +72,28 @@
    "id": "EVENT1/REN_C_04@004C3",
    "kind": "line",
    "jp": "やあ、藤那\n今年ももうすぐ終わりだね{wait}",
-   "en": "",
+   "en": "Hey, Fujina. This year's almost\nover, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@004E8",
    "kind": "line",
    "jp": "ああ、今年も飲み足りなかったな{wait}",
-   "en": "",
+   "en": "Yeah. Didn't get to drink nearly\nenough again this year.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/REN_C_04@00504",
    "kind": "line",
    "jp": "あ、あれだけ飲んでか？{wait}",
-   "en": "",
+   "en": "Y-you drank all that, and it\nwasn't enough?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@0051D",
    "kind": "line",
    "jp": "九峪が戦場で、あたしにばかり\n頼るから、忙しくて酒どころ\nではなかったからな{wait}",
-   "en": "",
+   "en": "You lean on me for everything in\nbattle, Kutani, so I've been too\nbusy to even think about sake.{wait}",
    "spk": "06:004E"
   },
   {
@@ -107,28 +107,28 @@
    "id": "EVENT1/REN_C_04@0056A",
    "kind": "line",
    "jp": "とにかく、毎日のんびりと\n酒を飲みたいな、と{wait}",
-   "en": "",
+   "en": "Anyway, what I want is to kick\nback and drink every single day.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@0058E",
    "kind": "line",
    "jp": "それを祈願しに、初日の出を\n見に行かないかと誘いに来たのだ{wait}",
-   "en": "",
+   "en": "So I came to ask if you'll watch\nthe first sunrise with me and\npray for just that.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@005BC",
    "kind": "line",
    "jp": "動機が不純な気がするぞ……{wait}",
-   "en": "",
+   "en": "Something tells me your motives\naren't exactly pure...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@005DC",
    "kind": "line",
    "jp": "いいから、いいから\n待ってるからな、必ず来いよ{wait}",
-   "en": "",
+   "en": "Never mind that, never mind.\nI'll be waiting, so you'd better\nshow up.{wait}",
    "spk": "06:0051"
   },
   {
@@ -142,112 +142,112 @@
    "id": "EVENT1/REN_C_04@00611",
    "kind": "line",
    "jp": "藤那か\nなんだい？{wait}",
-   "en": "",
+   "en": "Fujina? What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00629",
    "kind": "line",
    "jp": "近くの桜並木が\nちょうど満開だから\nこれから花見に行こうと思うのだが{wait}",
-   "en": "",
+   "en": "The row of cherry trees nearby\nis in full bloom, so I'm about\nto go see the blossoms.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@0065D",
    "kind": "line",
    "jp": "どうせヒマだろうから\n……九峪も来たらどうだ\nでは待ってるぞ{wait}",
-   "en": "",
+   "en": "You're bound to be bored anyway,\nso... why not come along,\nKutani? I'll be waiting, then.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@0068E",
    "kind": "line",
    "jp": "九峪、海岸で潮が\nだいぶ遠くまで引いているそうだ{wait}",
-   "en": "",
+   "en": "Kutani, I hear the tide's gone\nway, way out at the shore.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@006BB",
    "kind": "line",
    "jp": "酒の肴に山菜というのもいいが\n少し趣向を変えて、サザエの\nつぼ焼きもいいなと思うのだが……{wait}",
-   "en": "",
+   "en": "Wild greens go fine with sake,\nbut for a change...{wait}...I'm thinking turban shells\ngrilled in the shell would be\nnice...{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@006FD",
    "kind": "line",
    "jp": "潮干狩りだな……{wait}",
-   "en": "",
+   "en": "So, clam digging, then...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00715",
    "kind": "line",
    "jp": "当たりだ\nそれでは、そういうことだから\n待ってるぞ{wait}",
-   "en": "",
+   "en": "Bingo. So that's settled. I'll\nbe waiting.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@0073A",
    "kind": "line",
    "jp": "はいはい、わかりました{wait}",
-   "en": "",
+   "en": "Yes, yes, I get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00753",
    "kind": "line",
    "jp": "ちょっといいか、九峪{wait}",
-   "en": "",
+   "en": "Got a minute, Kutani?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00768",
    "kind": "line",
    "jp": "藤那か、なんだい？{wait}",
-   "en": "",
+   "en": "Fujina? What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00780",
    "kind": "line",
    "jp": "もうすぐ七夕だろ\nどうだ、満天の星空を肴に一杯？{wait}",
-   "en": "",
+   "en": "Tanabata's coming up, right? How\nabout a drink, with a sky full\nof stars to go with it?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@007AB",
    "kind": "line",
    "jp": "だから、オレは飲めないって{wait}",
-   "en": "",
+   "en": "I keep telling you, I can't\ndrink.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@007C6",
    "kind": "line",
    "jp": "なんなら酒は抜きでもいいぞ{wait}",
-   "en": "",
+   "en": "We can skip the sake if you\nwant.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@007DF",
    "kind": "line",
    "jp": "そうしてもらえると\nありがたいね{wait}",
-   "en": "",
+   "en": "I'd appreciate that.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@007FC",
    "kind": "line",
    "jp": "まぁ、そういうことで\n待ってるからな{wait}",
-   "en": "",
+   "en": "Well, that's that, then. I'll be\nwaiting, y'hear?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@0081E",
    "kind": "line",
    "jp": "やぁ、九峪{wait}",
-   "en": "",
+   "en": "Hey, Kutani.{wait}",
    "spk": "06:0051"
   },
   {
@@ -261,21 +261,21 @@
    "id": "EVENT1/REN_C_04@00841",
    "kind": "line",
    "jp": "近くにきれいな海岸があるので\n甲羅干しに行こうと思っているが\nもちろん、一緒に行くんだろ？{wait}",
-   "en": "",
+   "en": "There's a nice beach nearby, so\nI'm going to bake in the sun.\nYou're coming, of course, right?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@00882",
    "kind": "line",
    "jp": "もちろんって……{wait}",
-   "en": "",
+   "en": "What do you mean, \"of course\"...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00897",
    "kind": "line",
    "jp": "では\n待ってるぞ！{wait}",
-   "en": "",
+   "en": "Right, then. I'll be waiting!{wait}",
    "spk": "06:0051"
   },
   {
@@ -289,56 +289,56 @@
    "id": "EVENT1/REN_C_04@008C1",
    "kind": "line",
    "jp": "九峪\nもうすぐ、夏祭りだな{wait}",
-   "en": "",
+   "en": "Kutani, the summer festival's\ncoming up soon.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@008DC",
    "kind": "line",
    "jp": "へえ、夏祭りか！\nいいねぇ{wait}",
-   "en": "",
+   "en": "Oh, a summer festival! Nice!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@008F9",
    "kind": "line",
    "jp": "祭囃子を肴に一献……\nイキではないか{wait}",
-   "en": "",
+   "en": "A cup of sake, with festival\nmusic to go with it... Now isn't\nthat classy?{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@0091A",
    "kind": "line",
    "jp": "オレは酒は飲めないって……{wait}",
-   "en": "",
+   "en": "I keep telling you, I can't\ndrink sake...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00936",
    "kind": "line",
    "jp": "かまわん、かまわん\n九峪も肴だから……{wait}",
-   "en": "",
+   "en": "Doesn't matter, doesn't matter.\nYou'll be something to go with\nmy drink too, Kutani...{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@00955",
    "kind": "line",
    "jp": "その発言は意味深だな……{wait}",
-   "en": "",
+   "en": "That sounds kinda loaded...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00973",
    "kind": "line",
    "jp": "あまり、細かいことは\n気にしないほうがいいぞ{wait}",
-   "en": "",
+   "en": "Better not to sweat the little\ndetails.{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@00999",
    "kind": "line",
    "jp": "とにかく！\n気が向いたら来てくれ{wait}",
-   "en": "",
+   "en": "Anyway! Come if you feel like\nit.{wait}",
    "spk": "06:0051"
   },
   {
@@ -366,42 +366,42 @@
    "id": "EVENT1/REN_C_04@009E7",
    "kind": "line",
    "jp": "今夜は仲秋の名月だろ\n月見酒と洒落込もうかと\n思ってるのだが……一緒にどうだ？{wait}",
-   "en": "",
+   "en": "Tonight's the harvest moon,\nright? Thought I'd treat myself\nto some moon-viewing sake...{wait}Care to join me?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00A25",
    "kind": "line",
    "jp": "そうか、いよいよ秋だな{wait}",
-   "en": "",
+   "en": "I see. It's really fall now,\nhuh?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00A3E",
    "kind": "line",
    "jp": "よければ\nぜひ、つきあってもらいたいな\n待ってるぞ{wait}",
-   "en": "",
+   "en": "If you can, I'd really like you\nto keep me company. I'll be\nwaiting.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00A68",
    "kind": "line",
    "jp": "九峪、そろそろ秋の豊作を祝う\n秋祭りの時期だな\n九峪は秋祭りに行くのか？{wait}",
-   "en": "",
+   "en": "Kutani, it's about time for the\nautumn festival, to celebrate\nthe harvest. You going?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00AA4",
    "kind": "line",
    "jp": "秋祭り？{wait}",
-   "en": "",
+   "en": "The autumn festival?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00AB7",
    "kind": "line",
    "jp": "もし行くのなら\nあとで落ち合おう{wait}",
-   "en": "",
+   "en": "If you're going, let's meet up\nlater.{wait}",
    "spk": "06:004E"
   },
   {
@@ -415,63 +415,63 @@
    "id": "EVENT1/REN_C_04@00AE9",
    "kind": "line",
    "jp": "いやぁ\nこういう寒い日は\n熱燗に限るなぁ{wait}",
-   "en": "",
+   "en": "Ahh... On a cold day like this,\nnothing beats hot sake.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/REN_C_04@00B0D",
    "kind": "line",
    "jp": "コタツもいいぞ{wait}",
-   "en": "",
+   "en": "The kotatsu's good too, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00B22",
    "kind": "line",
    "jp": "しかし\n体の芯から温まるのは\nやはり酒だ{wait}",
-   "en": "",
+   "en": "But for warming you right down\nto the core, it's gotta be sake.{wait}",
    "spk": "06:0053"
   },
   {
    "id": "EVENT1/REN_C_04@00B43",
    "kind": "line",
    "jp": "コタツでミカンを食いながら\nごろ寝ってのがいいぜ{wait}",
-   "en": "",
+   "en": "Lazing around in the kotatsu\neating tangerines, that's the\nlife.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00B6B",
    "kind": "line",
    "jp": "寒い日は酒……って\n不毛な会話は\n置いておいてだな……{wait}",
-   "en": "",
+   "en": "Cold days mean sake... Well,\nenough of this pointless\nback-and-forth...{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@00B97",
    "kind": "line",
    "jp": "今日はいったいなんだ、藤那{wait}",
-   "en": "",
+   "en": "So what is it today, Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00BB5",
    "kind": "line",
    "jp": "外を見てごらんって\n初雪だ{wait}",
-   "en": "",
+   "en": "Look outside, I said. It's the\nfirst snow.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00BCE",
    "kind": "line",
    "jp": "お、確かに\nこりゃ寒いわけだ{wait}",
-   "en": "",
+   "en": "Oh, so it is. No wonder it's so\ncold.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00BEB",
    "kind": "line",
    "jp": "ということで\n初雪を楽しみつつ\n雪見酒といこうではないか{wait}",
-   "en": "",
+   "en": "So let's enjoy the first snow\nover some snow-viewing sake,\nshall we?{wait}",
    "spk": "06:004E"
   },
   {
@@ -485,147 +485,147 @@
    "id": "EVENT1/REN_C_04@00C26",
    "kind": "line",
    "jp": "それでは、待ってるぞ{wait}",
-   "en": "",
+   "en": "Right, then. I'll be waiting.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00C40",
    "kind": "line",
    "jp": "おい、九峪{wait}",
-   "en": "",
+   "en": "Hey, Kutani.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@00C50",
    "kind": "line",
    "jp": "なんだ、藤那か\n深刻な顔して、どうしたんだ？{wait}",
-   "en": "",
+   "en": "Oh, Fujina. Why the serious\nface? What's wrong?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00C78",
    "kind": "line",
    "jp": "社会の高齢化は\n成熟した国家についてまわる\n深刻な問題だよな？{wait}",
-   "en": "",
+   "en": "An aging society is a serious\nproblem that comes with every\nmature nation, right?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@00CAD",
    "kind": "line",
    "jp": "う……\n藤那が酒以外のことをしゃべってる\nしかも…まともだ……{wait}",
-   "en": "",
+   "en": "Whoa... Fujina's talking about\nsomething besides booze. And it\nactually... makes sense...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00CDF",
    "kind": "line",
    "jp": "実は、城下のお年寄りを\n慰問に回るところなのだが……\n特別に連れて行ってやろうか？{wait}",
-   "en": "",
+   "en": "Truth is, I'm about to make the\nrounds visiting the old folks in\ntown...{wait}Want me to make an exception and\ntake you along?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@00D1D",
    "kind": "line",
    "jp": "なんか、堅苦しそうだな……\nま、考えとくよ{wait}",
-   "en": "",
+   "en": "Sounds kinda stuffy... Well,\nI'll think about it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00D45",
    "kind": "line",
    "jp": "九峪、九峪！{wait}",
-   "en": "",
+   "en": "Kutani, Kutani!{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00D58",
    "kind": "line",
    "jp": "どうした、藤那\nやけに機嫌がいいじゃないか\nまた、うまい酒を見つけたのか？{wait}",
-   "en": "",
+   "en": "What's up, Fujina? You're in an\nawfully good mood. Find some\nmore good sake?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00D90",
    "kind": "line",
    "jp": "今日は酒じゃないよ\n九峪を興奮の世界へ\nいざなおうかと思ってな{wait}",
-   "en": "",
+   "en": "It's not sake today. I figured\nI'd lure you into a world of\nthrills, Kutani.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00DC4",
    "kind": "line",
    "jp": "興奮の世界ぃ？\nなんだか怪しいなあ……{wait}",
-   "en": "",
+   "en": "A world of thriiills? That\nsounds kinda shady...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00DEA",
    "kind": "line",
    "jp": "大将として、必要な器量を\n磨くこともできるんだが……{wait}",
-   "en": "",
+   "en": "You could even hone the\nqualities a commander needs...{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT1/REN_C_04@00E14",
    "kind": "line",
    "jp": "そう言われると\n断れないかもしれないなあ{wait}",
-   "en": "",
+   "en": "Well, when you put it like that,\nmaybe I can't say no.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00E37",
    "kind": "line",
    "jp": "じゃあ、待ってるからな！{wait}",
-   "en": "",
+   "en": "Great, I'll be waiting!{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@00E53",
    "kind": "line",
    "jp": "実は、九峪に折り入って\n頼みがある{wait}",
-   "en": "",
+   "en": "Truth is, Kutani, I've got a\nserious favor to ask you.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@00E73",
    "kind": "line",
    "jp": "なんなんだよ\n言ってみな？{wait}",
-   "en": "",
+   "en": "What is it? Go on, spit it out.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00E8E",
    "kind": "line",
    "jp": "さいきん、ふとどきにも\nあたしの部屋にゴキブリなるものが\n出没するようになったのだ{wait}",
-   "en": "",
+   "en": "Lately, a creature called a\n\"cockroach\" has had the gall to\nstart showing up in my room.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@00EC5",
    "kind": "line",
    "jp": "あぁ？\nゴキブリだぁ？{wait}",
-   "en": "",
+   "en": "Huh? A cockroach?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00EE0",
    "kind": "line",
    "jp": "こいつがなかなか\nすばしっこくてな……{wait}",
-   "en": "",
+   "en": "The thing's real quick, see...{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@00EFC",
    "kind": "line",
    "jp": "オレに退治しろってか？{wait}",
-   "en": "",
+   "en": "So you want me to exterminate\nit?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00F16",
    "kind": "line",
    "jp": "そうだ\n頼んだぞ！{wait}",
-   "en": "",
+   "en": "Exactly. I'm counting on you!{wait}",
    "spk": "06:0056"
   },
   {
@@ -646,63 +646,63 @@
    "id": "EVENT1/REN_C_04@00F4E",
    "kind": "line",
    "jp": "うわっ！\n藤那か、びっくりしたぁ……{wait}",
-   "en": "",
+   "en": "Whoa! Fujina? You scared me...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00F71",
    "kind": "line",
    "jp": "……町で痴漢が出没するという話を\n聞いたことがあるか？{wait}",
-   "en": "",
+   "en": "...You heard the talk about a\npervert prowling the town?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@00F9C",
    "kind": "line",
    "jp": "噂だろ？{wait}",
-   "en": "",
+   "en": "That's just a rumor, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00FAE",
    "kind": "line",
    "jp": "そうとばかりも言えん\nあたしの知り合いにも\n痴漢にあったヤツがいる{wait}",
-   "en": "",
+   "en": "Can't say that for sure. Someone\nI know got groped by him.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@00FDD",
    "kind": "line",
    "jp": "なるほど\nじゃ、藤那が捕まえれば？{wait}",
-   "en": "",
+   "en": "I see. Then why don't you catch\nhim, Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@00FFF",
    "kind": "line",
    "jp": "くやしいことに\n女のあたしじゃダメなんだ\n手を貸してもらえないか？{wait}",
-   "en": "",
+   "en": "Galling as it is, it's no good\nwith me, a woman, doing it. Can\nyou lend me a hand?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@0102C",
    "kind": "line",
    "jp": "それはまあ、そうだろうけど……\nどうしてオレが……{wait}",
-   "en": "",
+   "en": "Well, I guess that makes\nsense... but why me...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@01052",
    "kind": "line",
    "jp": "そう言わずに……どうか頼むよ{wait}",
-   "en": "",
+   "en": "Don't say that... Please, I'm\nasking you.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@0106B",
    "kind": "line",
    "jp": "……わかったよ\nひまができたらつきあうよ{wait}",
-   "en": "",
+   "en": "...Fine. I'll help out when I\nget some free time.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -716,84 +716,84 @@
    "id": "EVENT1/REN_C_04@0109A",
    "kind": "line",
    "jp": "藤那か……{wait}",
-   "en": "",
+   "en": "Fujina...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@010AE",
    "kind": "line",
    "jp": "ちょっと相談があるのだ……\n会いに来てくれないか？{wait}",
-   "en": "",
+   "en": "I've got something I want to\ntalk over with you... Will you\ncome see me?{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@010D4",
    "kind": "line",
    "jp": "……藤那が相談ごとなんて\n珍しいな{wait}",
-   "en": "",
+   "en": "...Fujina asking me for advice?\nThat's a first.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@010F7",
    "kind": "line",
    "jp": "……深刻な問題なんだ{wait}",
-   "en": "",
+   "en": "...It's a serious problem.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@0110E",
    "kind": "line",
    "jp": "そうか……\n時間を見つけてなんとか行くよ{wait}",
-   "en": "",
+   "en": "I see... I'll find the time and\ncome somehow.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@01133",
    "kind": "line",
    "jp": "九峪\n日々、精進してるか？{wait}",
-   "en": "",
+   "en": "Kutani. You been working hard on\nyourself every day?{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@0114F",
    "kind": "line",
    "jp": "いきなりだな、藤那は……\nまぁ、ぼちぼちやってるよ{wait}",
-   "en": "",
+   "en": "That's out of nowhere, Fujina...\nWell, I'm getting by.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@0117A",
    "kind": "line",
    "jp": "あたしの力に頼ってばかりでは\n九峪も成長しないぞ{wait}",
-   "en": "",
+   "en": "If all you do is lean on my\npower, you'll never grow,\nKutani.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/REN_C_04@011A2",
    "kind": "line",
    "jp": "だ、誰が\nいつ、世話になった{wait}",
-   "en": "",
+   "en": "Wh-who ever leaned on you?\nWhen!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@011C0",
    "kind": "line",
    "jp": "ほぉ、自覚がないと……{wait}",
-   "en": "",
+   "en": "Ohh, so you don't even realize\nit...{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/REN_C_04@011D7",
    "kind": "line",
    "jp": "いったい何年何月何日のことだ\nついでに、時間まで教えてもらうと\nなおうれしいぞ{wait}",
-   "en": "",
+   "en": "What year, month and day was\nthat, exactly? Bonus points if\nyou tell me the time, too.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@01215",
    "kind": "line",
    "jp": "そう、あれは……{wait}",
-   "en": "",
+   "en": "Right, that was...{wait}",
    "spk": "06:0050"
   },
   {
@@ -807,7 +807,7 @@
    "id": "EVENT1/REN_C_04@01235",
    "kind": "line",
    "jp": "ええと、だな……{wait}",
-   "en": "",
+   "en": "Er, let's see...{wait}",
    "spk": "06:0056"
   },
   {
@@ -821,49 +821,49 @@
    "id": "EVENT1/REN_C_04@01255",
    "kind": "line",
    "jp": "思い出せん\nこう、ここまで\nここまで、出掛かっているのだが{wait}",
-   "en": "",
+   "en": "Can't remember. It's right\nhere... right on the tip of my\ntongue.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@0127F",
    "kind": "line",
    "jp": "まさか、酔っていて覚えてないとか\n言うなよ……{wait}",
-   "en": "",
+   "en": "Don't tell me you were too drunk\nto remember...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@012A6",
    "kind": "line",
    "jp": "……そのようだな{wait}",
-   "en": "",
+   "en": "...Looks that way.{wait}",
    "spk": "06:0056"
   },
   {
    "id": "EVENT1/REN_C_04@012B7",
    "kind": "line",
    "jp": "藤那ぁ～{wait}",
-   "en": "",
+   "en": "Fujinaaa~{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@012CC",
    "kind": "line",
    "jp": "ということで\n日頃の鍛錬を怠っている九峪を\n鍛えてやることにした{wait}",
-   "en": "",
+   "en": "So, Kutani, since you've been\nslacking on your training, I've\ndecided to whip you into shape.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@012FD",
    "kind": "line",
    "jp": "お～い、藤那ぁ～{wait}",
-   "en": "",
+   "en": "Heeey, Fujinaaa~{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@01317",
    "kind": "line",
    "jp": "じゃぁ、近々、あたしの部隊の\n訓練があるから、そのついでに\nビシビシしごいてやるからな{wait}",
-   "en": "",
+   "en": "My unit's got training coming up\nsoon, so I'll drill you hard\nwhile I'm at it.{wait}",
    "spk": "06:005C"
   },
   {
@@ -877,42 +877,42 @@
    "id": "EVENT1/REN_C_04@01362",
    "kind": "line",
    "jp": "感謝しながら、来るようにな{wait}",
-   "en": "",
+   "en": "And be grateful when you show\nup.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT1/REN_C_04@01380",
    "kind": "line",
    "jp": "九峪！\n退屈だから遊びに来てやったぞ\nなにか楽しめる遊びはないか？{wait}",
-   "en": "",
+   "en": "Kutani! I'm bored, so I came by\nto play. Know any fun games?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT1/REN_C_04@013B5",
    "kind": "line",
    "jp": "そう言われても\nオレはこっちの世界の\n遊びは知らないからな……{wait}",
-   "en": "",
+   "en": "Even if you ask me that, I don't\nknow any games from this\nworld...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@013E7",
    "kind": "line",
    "jp": "じゃあ、九峪の世界では\nどんな遊びがあったのだ？{wait}",
-   "en": "",
+   "en": "Then what kind of games did they\nhave in your world, Kutani?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT1/REN_C_04@0140F",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "",
+   "en": "Even if you ask me that out of\nnowhere...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_04@0142A",
    "kind": "line",
    "jp": "そうか\nではもし思い出したら\nあたしを訪ねてくれ！{wait}",
-   "en": "",
+   "en": "I see. Then if you remember any,\ncome find me!{wait}",
    "spk": "06:004E"
   }
  ]

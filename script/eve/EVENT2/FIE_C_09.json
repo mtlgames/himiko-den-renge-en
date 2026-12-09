@@ -23,7 +23,7 @@
    "id": "EVENT2/FIE_C_09@003C2",
    "kind": "line",
    "jp": "上乃はなにを祈ったの？{wait}",
-   "en": "What did you pray for, Ueno?{wait}",
+   "en": "What did you pray for, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -37,14 +37,14 @@
    "id": "EVENT2/FIE_C_09@00401",
    "kind": "choice",
    "jp": "上乃とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
-   "en": "To get closer to Ueno\nThe restoration of Yamatai\nTo get close to other girls",
+   "en": "To get closer to Agano\nThe restoration of Yamatai\nTo get close to other girls",
    "wide": "2-4,7,13,18-20,22,25-29"
   },
   {
    "id": "EVENT2/FIE_C_09@00455",
    "kind": "line",
    "jp": "ただ、上乃が健康で無事で\nありますようにって祈ったんだ{wait}",
-   "en": "I just prayed that you'd stay\nhealthy and safe, Ueno.{wait}",
+   "en": "I just prayed that you'd stay\nhealthy and safe, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -86,14 +86,14 @@
    "id": "EVENT2/FIE_C_09@00530",
    "kind": "line",
    "jp": "おい上乃……\nなんだよ\n急に駆け出しちゃったりして……{wait}",
-   "en": "Hey, Ueno... What's with you,\nrunning off all of a sudden...{wait}",
+   "en": "Hey, Agano... What's with you,\nrunning off all of a sudden...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@00553",
    "kind": "line",
    "jp": "でも上乃のやつ\n嬉しそうだったな{wait}",
-   "en": "Still, Ueno sure looked happy.{wait}",
+   "en": "Still, Agano sure looked happy.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT2/FIE_C_09@006BD",
    "kind": "line",
    "jp": "上乃……{wait}",
-   "en": "Ueno...{wait}",
+   "en": "Agano...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -170,7 +170,7 @@
    "id": "EVENT2/FIE_C_09@006E0",
    "kind": "line",
    "jp": "なにがだよ……上乃{wait}",
-   "en": "What isn't, Ueno...?{wait}",
+   "en": "What isn't, Agano...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT2/FIE_C_09@007A5",
    "kind": "line",
    "jp": "上乃！{wait}",
-   "en": "Ueno!{wait}",
+   "en": "Agano!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/FIE_C_09@00917",
    "kind": "line",
    "jp": "やあ上乃\n例の兎の薬のことなんだけど……{wait}",
-   "en": "Hey, Ueno. About that medicine\nfor your rabbit...{wait}",
+   "en": "Hey, Agano. About that medicine\nfor your rabbit...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT2/FIE_C_09@00AA9",
    "kind": "line",
    "jp": "やあ上乃\n欲しがってたアクセサリー\n買って来たよ{wait}",
-   "en": "Hey, Ueno. I bought that\naccessory you wanted.{wait}",
+   "en": "Hey, Agano. I bought that\naccessory you wanted.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT2/FIE_C_09@00AF8",
    "kind": "line",
    "jp": "上乃！{wait}",
-   "en": "Ueno!{wait}",
+   "en": "Agano!{wait}",
    "spk": "02:001D"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT2/FIE_C_09@00B7F",
    "kind": "line",
    "jp": "九峪様！\n上乃を甘やかさないでください！{wait}",
-   "en": "Kutani-sama! Please don't spoil\nUeno!{wait}",
+   "en": "Kutani-sama! Please don't spoil\nAgano!{wait}",
    "spk": "02:001D"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/FIE_C_09@00C63",
    "kind": "line",
    "jp": "ああ、そうだなぁ……\n上乃がおもしろがるっていうと……{wait}",
-   "en": "Hmm, let's see... Something Ueno\nwould find fun...{wait}",
+   "en": "Hmm, let's see... Something\nAgano would find fun...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -576,7 +576,7 @@
    "id": "EVENT2/FIE_C_09@00E6C",
    "kind": "line",
    "jp": "やあ上乃\n誕生日おめでとう！{wait}",
-   "en": "Hey, Ueno. Happy birthday!{wait}",
+   "en": "Hey, Agano. Happy birthday!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT2/FIE_C_09@00EAA",
    "kind": "line",
    "jp": "上乃の誕生日くらい\n知ってて当然さ！\nはいこれ、プレゼント！{wait}",
-   "en": "Of course I know your birthday,\nUeno! Here, a present!{wait}",
+   "en": "Of course I know your birthday,\nAgano! Here, a present!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT2/FIE_C_09@00F80",
    "kind": "line",
    "jp": "上乃にはいつも\nお世話になってるからね{wait}",
-   "en": "You're always looking out for\nme, Ueno.{wait}",
+   "en": "You're always looking out for\nme, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -639,14 +639,14 @@
    "id": "EVENT2/FIE_C_09@00FD7",
    "kind": "line",
    "jp": "やあ上乃\n誕生日おめでとう！{wait}",
-   "en": "Hey, Ueno. Happy birthday!{wait}",
+   "en": "Hey, Agano. Happy birthday!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@00FF7",
    "kind": "line",
    "jp": "えっ、憶えててくれたの？\n上乃、カンゲキー！{wait}",
-   "en": "Huh, you remembered? Ueno's sooo\ntouched!{wait}",
+   "en": "Huh, you remembered? Agano's\nsooo touched!{wait}",
    "spk": "01:0014"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT2/FIE_C_09@0111A",
    "kind": "line",
    "jp": "やあ、上乃\nちょっといいかな？{wait}",
-   "en": "Hey, Ueno. Got a minute?{wait}",
+   "en": "Hey, Agano. Got a minute?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT2/FIE_C_09@0190F",
    "kind": "line",
    "jp": "上乃を口説くには、やっぱり\n恋敵の遠州をなんとかしないと\nいけないな……{wait}",
-   "en": "If I want to win Ueno over, I'll\nhave to do something about my\nrival, Enshu...{wait}",
+   "en": "If I want to win Agano over,\nI'll have to do something about\nmy rival, Enshu...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT2/FIE_C_09@01958",
    "kind": "line",
    "jp": "あれ、上乃……どうしたの\nそんなに慌てて？{wait}",
-   "en": "Huh, Ueno... What's wrong? Why\nthe big rush?{wait}",
+   "en": "Huh, Agano... What's wrong? Why\nthe big rush?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -961,7 +961,7 @@
    "id": "EVENT2/FIE_C_09@01A87",
    "kind": "line",
    "jp": "……ええ\nところで上乃さんは\nどっちを心配して来たのかな？{wait}",
-   "en": "...Yes. By the way, Ueno-san,\nwhich of us did you come here\nworried about?{wait}",
+   "en": "...Yes. By the way, Agano-san,\nwhich of us did you come here\nworried about?{wait}",
    "spk": "17:012E"
   },
   {
@@ -1010,7 +1010,7 @@
    "id": "EVENT2/FIE_C_09@01B4F",
    "kind": "line",
    "jp": "やだあ、そんなこと\n上乃には決めらんな～い！\nじゃあね、安心したからもう帰る{wait}",
-   "en": "Ugh, c'mon! Ueno can't decide\nsomething like thaaat!{wait}Well, bye! I'm relieved now, so\nI'm heading home.{wait}",
+   "en": "Ugh, c'mon! Agano can't decide\nsomething like thaaat!{wait}Well, bye! I'm relieved now, so\nI'm heading home.{wait}",
    "spk": "01:000A"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT2/FIE_C_09@01BB5",
    "kind": "line",
    "jp": "……なるほど\n上乃さんの気持ちは\nやはり九峪様に傾いてるようですね{wait}",
-   "en": "...I see. It seems Ueno-san's\nheart leans toward you after\nall, Kutani-sama.{wait}",
+   "en": "...I see. It seems Agano-san's\nheart leans toward you after\nall, Kutani-sama.{wait}",
    "spk": "17:012F"
   },
   {
@@ -1045,7 +1045,7 @@
    "id": "EVENT2/FIE_C_09@01C0E",
    "kind": "line",
    "jp": "もしかして上乃の気持ちを\n確かめようとして\nウワサを流したのか？{wait}",
-   "en": "Wait... did you spread that\nrumor to find out how Ueno\nfeels?{wait}",
+   "en": "Wait... did you spread that\nrumor to find out how Agano\nfeels?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1066,7 +1066,7 @@
    "id": "EVENT2/FIE_C_09@01C88",
    "kind": "line",
    "jp": "やあ、上乃{wait}",
-   "en": "Hey, Ueno.{wait}",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1136,7 +1136,7 @@
    "id": "EVENT2/FIE_C_09@01DDF",
    "kind": "line",
    "jp": "……上乃{wait}",
-   "en": "...Ueno.{wait}",
+   "en": "...Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1164,7 +1164,7 @@
    "id": "EVENT2/FIE_C_09@01E58",
    "kind": "line",
    "jp": "上乃……ありがとう{wait}",
-   "en": "Ueno... Thank you.{wait}",
+   "en": "Agano... Thank you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1178,7 +1178,7 @@
    "id": "EVENT2/FIE_C_09@01E9F",
    "kind": "line",
    "jp": "やあ、上乃{wait}",
-   "en": "Hey, Ueno.{wait}",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1192,14 +1192,14 @@
    "id": "EVENT2/FIE_C_09@01EC5",
    "kind": "line",
    "jp": "兵士たちが上乃の噂を\nしているの、知ってる？{wait}",
-   "en": "Did you know the soldiers have\nbeen talking about you, Ueno?{wait}",
+   "en": "Did you know the soldiers have\nbeen talking about you, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@01EEE",
    "kind": "line",
    "jp": "え、なに？　なに？　なに!?\n上乃って男たちの注目の的なの!?\nきゃ！{wait}",
-   "en": "Huh? What? What? What!? Ueno's\nthe center of the guys'\nattention!? Kya!{wait}",
+   "en": "Huh? What? What? What!? Agano's\nthe center of the guys'\nattention!? Kya!{wait}",
    "spk": "01:0008"
   },
   {
@@ -1220,7 +1220,7 @@
    "id": "EVENT2/FIE_C_09@01F62",
    "kind": "choice",
    "jp": "上乃が露出度高過ぎ、だから\n上乃が色っぽいから\n上乃が恥知らずだから",
-   "en": "Ueno shows way too much skin\nBecause Ueno's sexy\nBecause Ueno's shameless",
+   "en": "Agano shows way too much skin\nBecause Agano's sexy\nBecause Agano's shameless",
    "wide": "2,8-12,16,18,20-22,26,29-33"
   },
   {
@@ -1276,7 +1276,7 @@
    "id": "EVENT2/FIE_C_09@02070",
    "kind": "line",
    "jp": "……うーん\n今の上乃のままでいいぞ{wait}",
-   "en": "...Hmmm. You're fine just the\nway you are, Ueno.{wait}",
+   "en": "...Hmmm. You're fine just the\nway you are, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1311,7 +1311,7 @@
    "id": "EVENT2/FIE_C_09@020F0",
    "kind": "line",
    "jp": "だ～っ！\nしつこいぞ、上乃{wait}",
-   "en": "Gaaah! Give it a rest, Ueno!{wait}",
+   "en": "Gaaah! Give it a rest, Agano!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1360,14 +1360,14 @@
    "id": "EVENT2/FIE_C_09@021B6",
    "kind": "line",
    "jp": "と、男の多くは\n思ってるんじゃないか？{wait}",
-   "en": "",
+   "en": "...is what most guys think, I\nguess?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@021DA",
    "kind": "line",
    "jp": "……じゃあ、九峪様は？\nどう思ってるの？{wait}",
-   "en": "",
+   "en": "...So what about you,\nKutani-sama? What do you think?{wait}",
    "spk": "01:0019"
   },
   {
@@ -1381,238 +1381,238 @@
    "id": "EVENT2/FIE_C_09@0220C",
    "kind": "line",
    "jp": "ねえぇー{wait}",
-   "en": "",
+   "en": "C'mooon.{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@0221A",
    "kind": "line",
    "jp": "オレは……\n上乃、す、素敵だと思ってるよ{wait}",
-   "en": "",
+   "en": "I... I th-think you look great,\nAgano.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02240",
    "kind": "line",
    "jp": "でっしょぉ？\nじゃあ、いいじゃない{wait}",
-   "en": "",
+   "en": "Riiight? So what's the problem?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02264",
    "kind": "line",
    "jp": "あ、上乃？{wait}",
-   "en": "",
+   "en": "Oh, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02278",
    "kind": "line",
    "jp": "あ、九峪様！{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama!{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@0228A",
    "kind": "line",
    "jp": "今、その木の下で\nなにかごそごそしてなかった？{wait}",
-   "en": "",
+   "en": "Were you just rummaging around\nunder that tree?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@022B1",
    "kind": "line",
    "jp": "あれっ、やっぱ見てました？{wait}",
-   "en": "",
+   "en": "Whoops, so you saw that?{wait}",
    "spk": "01:000C"
   },
   {
    "id": "EVENT2/FIE_C_09@022C1",
    "kind": "choice",
    "jp": "虫でも採ってるの？\n着替えてるの？\nなんか、なくしただろう",
-   "en": "",
+   "en": "Catching bugs or something?\nChanging clothes?\nYou lost something, didn't you?",
    "wide": "1-2,4-8,12-16,18-28"
   },
   {
    "id": "EVENT2/FIE_C_09@02317",
    "kind": "line",
    "jp": "む、むし……\nむしですってぇ？{wait}",
-   "en": "",
+   "en": "B-bugs... Did you say bugs?{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@02330",
    "kind": "line",
    "jp": "うん、虫……\nその木の下なら\nたくさん採れると思うけど……{wait}",
-   "en": "",
+   "en": "Yeah, bugs... I figure you could\ncatch a ton under that tree...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0235F",
    "kind": "line",
    "jp": "きゃあっ！\n虫、イヤーッ！{wait}",
-   "en": "",
+   "en": "Eek! Bugs! Nooo!{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@02389",
    "kind": "line",
    "jp": "ぐえっ！{wait}",
-   "en": "",
+   "en": "Oof!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02397",
    "kind": "line",
    "jp": "あ、上乃……\n行っちゃったよ……{wait}",
-   "en": "",
+   "en": "Ah, Agano... She's gone...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@023D1",
    "kind": "line",
    "jp": "まさか？\n真っ昼間から人前で着替える？{wait}",
-   "en": "",
+   "en": "Are you kidding? Change clothes\nin front of people in broad\ndaylight?{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@023F4",
    "kind": "line",
    "jp": "いや、上乃ならあるかと思って……{wait}",
-   "en": "",
+   "en": "Well, I figured you might,\nAgano...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02414",
    "kind": "line",
    "jp": "九峪様……\nどういう意味!?{wait}",
-   "en": "",
+   "en": "Kutani-sama... What's that\nsupposed to mean!?{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@02430",
    "kind": "line",
    "jp": "いや、その……\nゴメンよ……{wait}",
-   "en": "",
+   "en": "Uh, well... Sorry...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02466",
    "kind": "line",
    "jp": "げっ！\nばれた？\nでも伊万里には内緒だよ{wait}",
-   "en": "",
+   "en": "Yikes! You figured it out? But\nkeep it secret from Imari, 'kay?{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@02488",
    "kind": "line",
    "jp": "なにをなくしたんだ？{wait}",
-   "en": "",
+   "en": "What did you lose?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0249F",
    "kind": "line",
    "jp": "伊万里の……{wait}",
-   "en": "",
+   "en": "Imari's...{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@024B1",
    "kind": "line",
    "jp": "伊万里の？{wait}",
-   "en": "",
+   "en": "Imari's?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@024C6",
    "kind": "line",
    "jp": "これ以上、言えな～い{wait}",
-   "en": "",
+   "en": "Can't say any mooore~{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@024E1",
    "kind": "line",
    "jp": "上乃！\nあなたのなくしたものって……{wait}",
-   "en": "",
+   "en": "Agano! The thing you lost... is\nit...{wait}",
    "spk": "02:001F"
   },
   {
    "id": "EVENT2/FIE_C_09@02502",
    "kind": "line",
    "jp": "わっ、い、伊万里！\nあ～っ！\n伊万里、許してぇ！{wait}",
-   "en": "",
+   "en": "Wah! I-Imari! Aaah! Imari,\nforgive meee!{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@0252C",
    "kind": "line",
    "jp": "なーにやってんだか{wait}",
-   "en": "",
+   "en": "What are those two up to?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02552",
    "kind": "line",
    "jp": "上乃はここにいるって\n聞いたけど……{wait}",
-   "en": "",
+   "en": "I heard Agano was here, but...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02570",
    "kind": "line",
    "jp": "あ、いたいた\n上乃……？{wait}",
-   "en": "",
+   "en": "Oh, there she is. Agano...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0258E",
    "kind": "line",
    "jp": "う、う～ん、むにゃむにゃ……{wait}",
-   "en": "",
+   "en": "Mm, mmm... mumble mumble...{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@025A6",
    "kind": "line",
    "jp": "あれ、なんだ、眠ってるのか……{wait}",
-   "en": "",
+   "en": "Huh, what, she's asleep...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@025B9",
    "kind": "choice",
    "jp": "ちょっと鑑賞するか\nこちょこちょしてみよう\nおきろーっ、あがのー",
-   "en": "",
+   "en": "Guess I'll enjoy the view\nLet's try tickling her\nWake uuup, Aganooo!",
    "wide": "0-3,6-8,10-20,22-31"
   },
   {
    "id": "EVENT2/FIE_C_09@02611",
    "kind": "line",
    "jp": "んー、女の子の寝顔は……\nなんともいえず……\nいいねぇ……{wait}",
-   "en": "",
+   "en": "Mmm, a girl's sleeping face\nis... just... indescribably\nnice...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02643",
    "kind": "line",
    "jp": "九峪様のすけべ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, you perv!{wait}",
    "spk": "01:0007"
   },
   {
    "id": "EVENT2/FIE_C_09@02658",
    "kind": "line",
    "jp": "な、なんだよ、突然！\n寝てたんじゃないのか？{wait}",
-   "en": "",
+   "en": "Wh-what the!? Out of nowhere!\nWeren't you asleep?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0267F",
    "kind": "line",
    "jp": "上乃の寝姿\nなめるように見てたねっ\nエッチ！　信じらんない！{wait}",
-   "en": "",
+   "en": "You were ogling Agano while she\nslept, head to toe! Pervert! I\ncan't believe you!{wait}",
    "spk": "01:0006"
   },
   {
@@ -1626,7 +1626,7 @@
    "id": "EVENT2/FIE_C_09@026D9",
    "kind": "line",
    "jp": "きゃっ！{wait}",
-   "en": "",
+   "en": "Eek!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -1640,7 +1640,7 @@
    "id": "EVENT2/FIE_C_09@02703",
    "kind": "line",
    "jp": "きゃははは！\n降参、降参！\nもー、九峪様ったら！{wait}",
-   "en": "",
+   "en": "Kyahahaha! I give, I give! Geez,\nKutani-sama!{wait}",
    "spk": "01:0008"
   },
   {
@@ -1654,126 +1654,126 @@
    "id": "EVENT2/FIE_C_09@0273D",
    "kind": "line",
    "jp": "ふふふふふ……{wait}",
-   "en": "",
+   "en": "Hehehehe...{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@0276B",
    "kind": "line",
    "jp": "う、う～ん、むにゃむにゃ……{wait}",
-   "en": "",
+   "en": "Mm, mmm... mumble mumble...{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02783",
    "kind": "line",
    "jp": "これじゃ、足りないか……\nもう一回{wait}",
-   "en": "",
+   "en": "Guess that wasn't enough... One\nmore time.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0279B",
    "kind": "line",
    "jp": "起っきろーっ！　あっがのーっ！{wait}",
-   "en": "",
+   "en": "Wake uuup! Aganooo!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@027B8",
    "kind": "line",
    "jp": "だーっ、うっさい!!{wait}",
-   "en": "",
+   "en": "Gaah, shut up!!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@027E2",
    "kind": "line",
    "jp": "うっ、ケリ入れられた……\n……まだ起きないのか\n今日はあきらめよう{wait}",
-   "en": "",
+   "en": "Ugh, she kicked me... ...And\nshe's still not awake. I'll give\nup for today.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02817",
    "kind": "line",
    "jp": "よう、上乃！\n兎は元気か？{wait}",
-   "en": "",
+   "en": "Hey, Agano! How are your rabbits\ndoing?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02836",
    "kind": "line",
    "jp": "元気だよん！　嬉しー！\n上乃の兎のことまで\n心配してくれてるんだ！{wait}",
-   "en": "",
+   "en": "They're doin' great! Yay! You\neven worry about Agano's\nrabbits!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02868",
    "kind": "line",
    "jp": "でも、なんで兎が好きなの？{wait}",
-   "en": "",
+   "en": "But why do you like rabbits,\nanyway?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02884",
    "kind": "line",
    "jp": "当てて！　当てて！{wait}",
-   "en": "",
+   "en": "Guess! Guess!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02898",
    "kind": "line",
    "jp": "うーん　そうだな……{wait}",
-   "en": "",
+   "en": "Hmm, let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@028A5",
    "kind": "choice",
    "jp": "可愛いからだろ\n強いから、じゃない？\nあの目の赤さがたまらないとか",
-   "en": "",
+   "en": "'Cause they're cute, right?\nBecause they're strong?\nYou can't resist their red eyes?",
    "wide": "2-6,9-12,14-17,19-20,22,24-32"
   },
   {
    "id": "EVENT2/FIE_C_09@02903",
    "kind": "line",
    "jp": "そう、すっごく可愛いよね！\nな～んか、ふわふわしてて{wait}",
-   "en": "",
+   "en": "Yeah, they're sooo cute! All\nfluffy and stuff!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02929",
    "kind": "line",
    "jp": "そうそう\nあのふわふわしてる感じ……\nわかるよ{wait}",
-   "en": "",
+   "en": "Yeah, yeah. That fluffy feel...\nI get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0294F",
    "kind": "line",
    "jp": "九峪様も可愛いって\n思うでしょ？　でしょ、でしょ？{wait}",
-   "en": "",
+   "en": "You think they're cute too,\nKutani-sama? Right? Right?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02977",
    "kind": "line",
    "jp": "思う、思う{wait}",
-   "en": "",
+   "en": "Sure, sure.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@029A5",
    "kind": "line",
    "jp": "な、なんで兎が強いわけ？{wait}",
-   "en": "",
+   "en": "Wh-why would rabbits be strong?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@029BC",
    "kind": "line",
    "jp": "だって、兎をバカにすると\n上乃が怒るだろ？{wait}",
-   "en": "",
+   "en": "Well, if someone makes fun of\nrabbits, you get mad, right,\nAgano?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1787,56 +1787,56 @@
    "id": "EVENT2/FIE_C_09@029ED",
    "kind": "line",
    "jp": "上乃が怒ると\n伊万里が怒るよな？{wait}",
-   "en": "",
+   "en": "And when Agano gets mad, Imari\ngets mad, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02A11",
    "kind": "line",
    "jp": "うん、うん{wait}",
-   "en": "",
+   "en": "Uh-huh, uh-huh.{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02A1F",
    "kind": "line",
    "jp": "そうすると\nやっぱり兎が最強じゃん{wait}",
-   "en": "",
+   "en": "So that makes rabbits the\nstrongest, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02A41",
    "kind": "line",
    "jp": "うん、うん、うん\n九峪様、わかってるじゃん！{wait}",
-   "en": "",
+   "en": "Uh-huh, uh-huh, uh-huh!\nKutani-sama, you totally get it!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02A64",
    "kind": "line",
    "jp": "まあな{wait}",
-   "en": "",
+   "en": "Well, yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02A8E",
    "kind": "line",
    "jp": "それって危ない九峪様みたい{wait}",
-   "en": "",
+   "en": "That sounds like you when you're\nbeing dangerous, Kutani-sama.{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02AA8",
    "kind": "line",
    "jp": "どういう意味だよ？{wait}",
-   "en": "",
+   "en": "What's that supposed to mean?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02AC0",
    "kind": "line",
    "jp": "だってぇ……\n伊万里も言ってたよぉー{wait}",
-   "en": "",
+   "en": "Well... Imari said so tooo.{wait}",
    "spk": "01:0009"
   },
   {
@@ -1850,119 +1850,119 @@
    "id": "EVENT2/FIE_C_09@02AF0",
    "kind": "line",
    "jp": "九峪様の目が赤くなったときは\nケモノ状態だから\n気をつけなさいって{wait}",
-   "en": "",
+   "en": "She said when your eyes go red,\nKutani-sama, you're in beast\nmode, so watch out.{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02B22",
    "kind": "line",
    "jp": "伊万里……\n余計なことを{wait}",
-   "en": "",
+   "en": "Imari... She didn't need to say\nthat...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02B50",
    "kind": "line",
    "jp": "よお、上乃{wait}",
-   "en": "",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02B64",
    "kind": "line",
    "jp": "あ、九峪様！{wait}",
-   "en": "",
+   "en": "Oh, Kutani-sama!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@02B7A",
    "kind": "line",
    "jp": "……あのさ、前から聞きたいと\n思ってたんだけど……{wait}",
-   "en": "",
+   "en": "...So, there's something I've\nbeen wanting to ask you for a\nwhile...{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02BA3",
    "kind": "line",
    "jp": "九峪様わぁ、伊万里のこと\nどう思ってるわけ？{wait}",
-   "en": "",
+   "en": "Kutani-samaaa, what do you think\nof Imari?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02BCA",
    "kind": "line",
    "jp": "どうって……{wait}",
-   "en": "",
+   "en": "What do I think...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02BD3",
    "kind": "choice",
    "jp": "かっこいいよな\nふ、ふふふ\nプレッシャーに感じてるよ",
-   "en": "",
+   "en": "She's pretty cool\nHeh, heheheh...\nI feel the pressure, honestly",
    "wide": "0-6,8-12,15-20,23-25"
   },
   {
    "id": "EVENT2/FIE_C_09@02C23",
    "kind": "line",
    "jp": "やっぱり！\n九峪様もそう思うでしょ{wait}",
-   "en": "",
+   "en": "I knew it! You think so too,\nright, Kutani-sama?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02C41",
    "kind": "line",
    "jp": "上乃もそう思ってるんだ？{wait}",
-   "en": "",
+   "en": "So you think so too, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02C5D",
    "kind": "line",
    "jp": "うん！\n伊万里って、子供の頃から\nなにやってもかっこよかったもん！{wait}",
-   "en": "",
+   "en": "Yup! Ever since we were kids,\nImari's been cool at everything\nshe does!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@02C8D",
    "kind": "line",
    "jp": "そうだな\nオレも負けないように\n頑張らなきゃ{wait}",
-   "en": "",
+   "en": "Yeah. I'd better work hard so I\ndon't lose to her.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02CCD",
    "kind": "line",
    "jp": "なにぃ？　今の笑い？{wait}",
-   "en": "",
+   "en": "Whaaat? What was that laugh?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02CE3",
    "kind": "line",
    "jp": "え？　だから、伊万里のことを\nどう思ってるって聞かれたから……{wait}",
-   "en": "",
+   "en": "Huh? Well, you asked me what I\nthink of Imari, so...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02D14",
    "kind": "line",
    "jp": "今、スケベなこと\n考えてたんでしょ？{wait}",
-   "en": "",
+   "en": "You were just thinking something\npervy, weren't you?{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@02D31",
    "kind": "line",
    "jp": "べつにそんなわけじゃ……{wait}",
-   "en": "",
+   "en": "It's not like that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02D4C",
    "kind": "line",
    "jp": "だって、目がそうだったもん！\nぶきみーっ！{wait}",
-   "en": "",
+   "en": "But your eyes totally said so!\nCreeeepy!{wait}",
    "spk": "01:000B"
   },
   {
@@ -1976,70 +1976,70 @@
    "id": "EVENT2/FIE_C_09@02D9A",
    "kind": "line",
    "jp": "なにそれ？{wait}",
-   "en": "",
+   "en": "What's that mean?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@02DA8",
    "kind": "line",
    "jp": "だって、一番最初に会った\n女王候補なんだぜ？{wait}",
-   "en": "",
+   "en": "Well, she's the very first queen\ncandidate I met, you know?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02DD4",
    "kind": "line",
    "jp": "だから～？{wait}",
-   "en": "",
+   "en": "Aaand?{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@02DE3",
    "kind": "line",
    "jp": "伊万里にとって\n頼りになる人間でいなきゃって\nけっこうドキドキだぜ{wait}",
-   "en": "",
+   "en": "I've got to be someone Imari can\ncount on. It's kinda\nnerve-racking.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02E1A",
    "kind": "line",
    "jp": "そんなこと\n聞きたかったんじゃないのに……{wait}",
-   "en": "",
+   "en": "That's not what I wanted to\nhear...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@02E3A",
    "kind": "line",
    "jp": "伊万里のこと女王候補としてしか\n見てないんだ……{wait}",
-   "en": "",
+   "en": "So you only see Imari as a queen\ncandidate...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@02E61",
    "kind": "line",
    "jp": "そ、そういうわけじゃ……{wait}",
-   "en": "",
+   "en": "Th-that's not what I meant...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02E8B",
    "kind": "line",
    "jp": "おーい、上乃いるか？\n上乃……{wait}",
-   "en": "",
+   "en": "Heeey, Agano, you here? Agano...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02EAB",
    "kind": "line",
    "jp": "きゃっ！{wait}",
-   "en": "",
+   "en": "Eek!{wait}",
    "spk": "02:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02EB8",
    "kind": "line",
    "jp": "あ！　伊万里！\nごめん！\n着替え中だった!?{wait}",
-   "en": "",
+   "en": "Ah! Imari! Sorry! Were you\nchanging!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2053,14 +2053,14 @@
    "id": "EVENT2/FIE_C_09@02EF5",
    "kind": "line",
    "jp": "わっ！\n上乃！{wait}",
-   "en": "",
+   "en": "Whoa! Agano!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02F0B",
    "kind": "line",
    "jp": "見たわね……伊万里の裸{wait}",
-   "en": "",
+   "en": "You saw it, didn't you... Imari\nnaked.{wait}",
    "spk": "01:000B"
   },
   {
@@ -2074,217 +2074,217 @@
    "id": "EVENT2/FIE_C_09@02F2C",
    "kind": "choice",
    "jp": "上乃の着替えも、見せたまえ\nごめん、悪気はなかったんだ\n伊万里もよく育ったものだねぇ",
-   "en": "",
+   "en": "Now show me you changing, Agano\nSorry, I didn't mean any harm\nMy, Imari's all grown up, huh",
    "wide": "2,5-12,14-17,20-26,31-33,35-40"
   },
   {
    "id": "EVENT2/FIE_C_09@02F9C",
    "kind": "line",
    "jp": "なんですってえ!?\nパンチ！　パンチ！　パンチー!!{wait}",
-   "en": "",
+   "en": "What did you say!? Punch! Punch!\nPuuunch!!{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT2/FIE_C_09@02FD4",
    "kind": "line",
    "jp": "ぐえっ\nぐえっ！\nぐえっ!!{wait}",
-   "en": "",
+   "en": "Oof!\nOof!!\nOof!!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@02FF2",
    "kind": "line",
    "jp": "上乃、待って{wait}",
-   "en": "",
+   "en": "Agano, wait.{wait}",
    "spk": "02:0020"
   },
   {
    "id": "EVENT2/FIE_C_09@03004",
    "kind": "line",
    "jp": "あ、伊万里……\nありがとう……{wait}",
-   "en": "",
+   "en": "Ah, Imari... Thanks...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03023",
    "kind": "line",
    "jp": "……わたしにもやらせて！\nパンチ！　パンチ！　パンチ!!{wait}",
-   "en": "",
+   "en": "...Let me have a turn too!\nPunch! Punch! Punch!!{wait}",
    "spk": "02:001D"
   },
   {
    "id": "EVENT2/FIE_C_09@0305D",
    "kind": "line",
    "jp": "ぐふっ\nぐふっ！\nぐふっ!!{wait}",
-   "en": "",
+   "en": "Gurk!\nGurk!!\nGurk!!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@030A1",
    "kind": "line",
    "jp": "あたしに言わないで\n伊万里に言ってよ！{wait}",
-   "en": "",
+   "en": "Don't tell me, tell Imari!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@030C2",
    "kind": "line",
    "jp": "そうだよな……\n伊万里、ごめん！{wait}",
-   "en": "",
+   "en": "Yeah, you're right... Imari, I'm\nsorry!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@030E2",
    "kind": "line",
    "jp": "今のはわざとじゃないんですから\n別にそんなに気にしなくても……{wait}",
-   "en": "",
+   "en": "It wasn't on purpose, so you\ndon't need to worry about it\nthat much...{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT2/FIE_C_09@03113",
    "kind": "line",
    "jp": "ダメよ、伊万里\nこんなときこそ\nガツンとやらなきゃ！{wait}",
-   "en": "",
+   "en": "No way, Imari! Times like this,\nyou've gotta let him have it!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@0313E",
    "kind": "line",
    "jp": "そうね……{wait}",
-   "en": "",
+   "en": "I suppose so...{wait}",
    "spk": "02:001F"
   },
   {
    "id": "EVENT2/FIE_C_09@0314C",
    "kind": "line",
    "jp": "反省してます！\n許してくださいっ！{wait}",
-   "en": "",
+   "en": "I'm sorry, really! Please\nforgive me!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0316D",
    "kind": "line",
    "jp": "そうか、そこまで反省してるなら\nまあ許すか\nねえ、伊万里！{wait}",
-   "en": "",
+   "en": "Well, if you're that sorry,\nguess we can forgive you. Right,\nImari?{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@03199",
    "kind": "line",
    "jp": "……\n（やっぱり、伊万里をコントロール\n　してるのは上乃じゃないか……）{wait}",
-   "en": "",
+   "en": "...\n(So it IS Agano who's pulling\nImari's strings...){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@031F9",
    "kind": "line",
    "jp": "こいつ、殺す！\n上段蹴り！{wait}",
-   "en": "",
+   "en": "I'm gonna kill you! High kick!{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT2/FIE_C_09@0322D",
    "kind": "line",
    "jp": "ぐわっ！{wait}",
-   "en": "",
+   "en": "Gwah!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0323F",
    "kind": "line",
    "jp": "回し蹴りっ！{wait}",
-   "en": "",
+   "en": "Roundhouse kick!{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT2/FIE_C_09@03269",
    "kind": "line",
    "jp": "ぐおっ!!{wait}",
-   "en": "",
+   "en": "Gwoh!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0327C",
    "kind": "line",
    "jp": "必殺、正拳突きぃっ！{wait}",
-   "en": "",
+   "en": "Finishing move: straight\npuuunch!{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT2/FIE_C_09@032B0",
    "kind": "line",
    "jp": "ぐええええっ！{wait}",
-   "en": "",
+   "en": "Gweeeeh!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@032BD",
    "kind": "line",
    "jp": "ま、まひりまひたぁぁ……{wait}",
-   "en": "",
+   "en": "I-I thurrender...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@032F4",
    "kind": "line",
    "jp": "上乃！{wait}",
-   "en": "Ueno!{wait}",
+   "en": "Agano!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03306",
    "kind": "line",
    "jp": "うわっ！\nびっくりしたぁ……\n九峪様かぁ{wait}",
-   "en": "",
+   "en": "Whoa! You scared me... Oh, it's\nyou, Kutani-sama.{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@03329",
    "kind": "line",
    "jp": "なにを読んでいるの？{wait}",
-   "en": "",
+   "en": "What are you reading?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03341",
    "kind": "line",
    "jp": "ラブレターだよ～ん！{wait}",
-   "en": "",
+   "en": "A love letter~!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@03355",
    "kind": "line",
    "jp": "え？\n上乃、もらったの？\nそうか……{wait}",
-   "en": "",
+   "en": "Huh? Somebody sent you one,\nAgano? I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0336C",
    "kind": "choice",
    "jp": "オレも出したかったなぁ\n上乃も罪つくりだね\n恋文なんて軟弱な",
-   "en": "",
+   "en": "Wish I'd sent you one too\nYou're a heartbreaker, Agano\nLove letters are for wimps",
    "wide": "0-2,4-9,14,16-20,24-26,29"
   },
   {
    "id": "EVENT2/FIE_C_09@033C4",
    "kind": "line",
    "jp": "ほんとにぃ？{wait}",
-   "en": "",
+   "en": "For reeeal?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@033D4",
    "kind": "line",
    "jp": "ほんとだって{wait}",
-   "en": "",
+   "en": "For real.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@033E7",
    "kind": "line",
    "jp": "いいよ、エントリー受付中だから！{wait}",
-   "en": "",
+   "en": "Okay, I'm still taking entries!{wait}",
    "spk": "01:0018"
   },
   {
@@ -2298,245 +2298,245 @@
    "id": "EVENT2/FIE_C_09@03414",
    "kind": "line",
    "jp": "ほんと、ほんと！{wait}",
-   "en": "",
+   "en": "Seriously, seriously!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@03425",
    "kind": "line",
    "jp": "じゃ、気が向いたら出すよ{wait}",
-   "en": "",
+   "en": "Okay, I'll send one if I'm in\nthe mood.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03442",
    "kind": "line",
    "jp": "待ってるからねぇ！\n伊万里と二人で読むからねぇ～{wait}",
-   "en": "",
+   "en": "I'll be waiting! Imari and I\nwill read it together~!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@0346D",
    "kind": "line",
    "jp": "ガクッ{wait}",
-   "en": "",
+   "en": "*Slump*{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03498",
    "kind": "line",
    "jp": "ふふ、まあね{wait}",
-   "en": "",
+   "en": "Hehe, I guess so.{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@034A7",
    "kind": "line",
    "jp": "こうして彼は上乃と結婚し\nなぜか兎小屋に住む生活が\nスタートする……{wait}",
-   "en": "",
+   "en": "And so he married Agano, and for\nsome reason began a life living\nin a rabbit hutch...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@034E2",
    "kind": "line",
    "jp": "ふんふん……{wait}",
-   "en": "",
+   "en": "Uh-huh, uh-huh...{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@034F1",
    "kind": "line",
    "jp": "ところがいつしか彼は\n上乃の尻に敷かれ兎の餌代稼ぎに\n追われる不幸な人生を……{wait}",
-   "en": "",
+   "en": "But before long, Agano had him\nunder her thumb...{wait}And his life became a misery of\nearning money for rabbit food...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03533",
    "kind": "line",
    "jp": "そこまでは考え過ぎっ！{wait}",
-   "en": "",
+   "en": "Now you're overthinking it!{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@0355A",
    "kind": "line",
    "jp": "いーじゃない{wait}",
-   "en": "",
+   "en": "What's wrong with that?{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@0356A",
    "kind": "line",
    "jp": "そうかぁ？\nやっぱり面と向かって告白だろ？{wait}",
-   "en": "",
+   "en": "You think? Shouldn't you confess\nface to face?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03591",
    "kind": "line",
    "jp": "シャイな男の子には\n昔ながらの恋文の方が\n雰囲気があるじゃない{wait}",
-   "en": "",
+   "en": "For shy guys, an old-fashioned\nlove letter has way more\natmosphere!{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@035C3",
    "kind": "line",
    "jp": "う～ん、それもそうかぁ{wait}",
-   "en": "",
+   "en": "Hmm, I guess you've got a point.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@035DD",
    "kind": "line",
    "jp": "九峪様って恋文を\nもらったことないから\n嫉妬してるんじゃない？{wait}",
-   "en": "",
+   "en": "Aren't you just jealous 'cause\nyou've never gotten a love\nletter, Kutani-sama?{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@0360D",
    "kind": "line",
    "jp": "も、もらったことぐらいは\nあるよ……{wait}",
-   "en": "",
+   "en": "I-I've gotten one or two...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0362D",
    "kind": "line",
    "jp": "え？　誰から？　誰から？\nどんなこと書いてあったの？{wait}",
-   "en": "",
+   "en": "Huh? From who? From who? What\ndid it say?{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@03653",
    "kind": "line",
    "jp": "うっ……\nそ、それは……{wait}",
-   "en": "",
+   "en": "Ugh... W-well, that's...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0366C",
    "kind": "line",
    "jp": "あーやしいのー\n無理することないのにさ……{wait}",
-   "en": "",
+   "en": "Suuuspicious... You don't have\nto force it, y'know...{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@0368C",
    "kind": "line",
    "jp": "くっ……{wait}",
-   "en": "",
+   "en": "Grr...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@036AD",
    "kind": "line",
    "jp": "おい、上乃{wait}",
-   "en": "",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@036C1",
    "kind": "line",
    "jp": "んんっ！{wait}",
-   "en": "",
+   "en": "Mmph!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@036CE",
    "kind": "line",
    "jp": "どうした、上乃!?{wait}",
-   "en": "",
+   "en": "What's wrong, Agano!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@036E9",
    "kind": "line",
    "jp": "んぐ！　んぐ！　んぐぐ！{wait}",
-   "en": "",
+   "en": "Mmgh! Mmgh! Mmghh!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03702",
    "kind": "line",
    "jp": "あ、馬鹿だな\nお菓子をノドにつまらせたな！\nこういうときは……{wait}",
-   "en": "",
+   "en": "Oh, you dummy, you've got a\nsnack stuck in your throat! At a\ntime like this...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03729",
    "kind": "choice",
    "jp": "背中をさすってやるよ\nお菓子って……おかしい？\n代わりにお菓子を食べてやる！",
-   "en": "",
+   "en": "I'll pat your back\nChoking on sweets? Not sweet!\nI'll eat the snacks for you!",
    "wide": "2-9,11,14-22,25-28,31,34-37"
   },
   {
    "id": "EVENT2/FIE_C_09@03791",
    "kind": "line",
    "jp": "ん、んんっ！{wait}",
-   "en": "",
+   "en": "Mm, mmph!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@037A0",
    "kind": "line",
    "jp": "大丈夫か？{wait}",
-   "en": "",
+   "en": "You okay?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@037B9",
    "kind": "line",
    "jp": "んんんぐぅぅっ！\nはぁ、はぁ、はぁぁぁぁ……\nふう、助かったぁ{wait}",
-   "en": "",
+   "en": "Mmmgghhh! Hah, hah, haaah...\nPhew, that saved me.{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@037EC",
    "kind": "line",
    "jp": "よかったな{wait}",
-   "en": "",
+   "en": "Glad you're okay.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@037FE",
    "kind": "line",
    "jp": "ふうー\n九峪様、ありがとね{wait}",
-   "en": "",
+   "en": "Phew... Thanks, Kutani-sama.{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT2/FIE_C_09@03835",
    "kind": "line",
    "jp": "んぐ！　んぐぐ！{wait}",
-   "en": "",
+   "en": "Mmph! Mmmph!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03849",
    "kind": "line",
    "jp": "どうした、上乃？\nそんなにウケたのか？{wait}",
-   "en": "",
+   "en": "What's wrong, Agano? Was it\nreally that funny?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0386B",
    "kind": "line",
    "jp": "ぐ、ぐるじい！\nぷはーっ！\n治った……{wait}",
-   "en": "",
+   "en": "C-can't... breathe! Pwah!\n...Okay, I'm fine...{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0388C",
    "kind": "line",
    "jp": "おもしろかったろ？{wait}",
-   "en": "",
+   "en": "Funny, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@038A6",
    "kind": "line",
    "jp": "つまんないシャレに\nつっこめないのがこんなに\nつらいとは……{wait}",
-   "en": "",
+   "en": "Who knew not being able to\nheckle a lame pun could hurt\nthis much...{wait}",
    "spk": "01:000B"
   },
   {
@@ -2550,56 +2550,56 @@
    "id": "EVENT2/FIE_C_09@038F6",
    "kind": "line",
    "jp": "んぐっ！　んぐっ！{wait}",
-   "en": "",
+   "en": "Mmph! Mmph!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0390A",
    "kind": "line",
    "jp": "お菓子なんか食べるから\nノドが詰まるんだっ！\nこうしてやるっ！{wait}",
-   "en": "",
+   "en": "That's what you get for eating\nsweets! They get stuck in your\nthroat! Here, let me fix that!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03940",
    "kind": "line",
    "jp": "ああっ！　ひ、ひどい！{wait}",
-   "en": "",
+   "en": "Ah! Th-that's so mean!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@03958",
    "kind": "line",
    "jp": "許さない、許さない！\nずえったい、許さなあい！{wait}",
-   "en": "",
+   "en": "I'll never forgive you, never!\nNever, eeever!{wait}",
    "spk": "01:0007"
   },
   {
    "id": "EVENT2/FIE_C_09@0397B",
    "kind": "line",
    "jp": "……上乃、上乃\nほら、治ったじゃん{wait}",
-   "en": "",
+   "en": "...Agano, Agano. Look, you're\nall better now.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0399F",
    "kind": "line",
    "jp": "え、あ、ほんとだ……{wait}",
-   "en": "",
+   "en": "Huh? Oh, you're right...{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@039B6",
    "kind": "line",
    "jp": "でも、お菓子食べたの\nずええったい、許さないっ！{wait}",
-   "en": "",
+   "en": "But you ate my sweets! I'll\nneeever forgive you!{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT2/FIE_C_09@039DC",
    "kind": "line",
    "jp": "……ちょっとは感謝しろよな{wait}",
-   "en": "",
+   "en": "...You could be a little\ngrateful, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2613,14 +2613,14 @@
    "id": "EVENT2/FIE_C_09@03A1A",
    "kind": "line",
    "jp": "伊万里か……\n上乃に会いに来たんだけど\nどうしたの？{wait}",
-   "en": "",
+   "en": "Imari... I came to see Agano,\nbut what's going on?{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/FIE_C_09@03A48",
    "kind": "line",
    "jp": "上乃でしたら\n風邪をひいて寝込んでます\nお見舞いに行かれたらいかがです？{wait}",
-   "en": "",
+   "en": "Agano caught a cold and she's\nlaid up in bed. Why don't you go\nvisit her?{wait}",
    "spk": "02:001F"
   },
   {
@@ -2634,147 +2634,147 @@
    "id": "EVENT2/FIE_C_09@03A91",
    "kind": "line",
    "jp": "上乃、風邪をひいたんだって？\n具合はどう？{wait}",
-   "en": "",
+   "en": "Agano, I heard you caught a\ncold? How're you feeling?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03ABC",
    "kind": "line",
    "jp": "あんまし、よくない\n九峪様、看病して{wait}",
-   "en": "",
+   "en": "Not so great... Kutani-sama,\ntake care of me.{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03ADC",
    "kind": "line",
    "jp": "よし、じゃあ……{wait}",
-   "en": "",
+   "en": "Okay, then...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03AE8",
    "kind": "choice",
    "jp": "お菓子をあげるよ\n添い寝してさしあげよう\n大根おろしを作ってやろう",
-   "en": "",
+   "en": "I'll give you some sweets\nI shall lie beside you\nI'll make you grated daikon",
    "wide": "0,3-7,10,12-19,23-26,28-32"
   },
   {
    "id": "EVENT2/FIE_C_09@03B46",
    "kind": "line",
    "jp": "……ああ、おいしい\n元気になってきた\nありがとう{wait}",
-   "en": "",
+   "en": "...Mmm, yummy. I'm feeling\nbetter already. Thanks.{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03B69",
    "kind": "line",
    "jp": "でも……上乃\nおまえ、なんか太ってきたぞ{wait}",
-   "en": "",
+   "en": "But... Agano, you're kinda\nputting on weight.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03B8E",
    "kind": "line",
    "jp": "げげえっ！\nしゅん……{wait}",
-   "en": "",
+   "en": "Eeek! *droop*...{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03BA2",
    "kind": "line",
    "jp": "あちゃー\nまた寝込んじゃった……{wait}",
-   "en": "",
+   "en": "Whoops... She's back in bed\nagain...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03BE9",
    "kind": "line",
    "jp": "えー、いいよー{wait}",
-   "en": "",
+   "en": "Ehh, no thanks~{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03BF9",
    "kind": "line",
    "jp": "まあまあ、そういわず……{wait}",
-   "en": "",
+   "en": "Now, now, don't be like that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03C16",
    "kind": "line",
    "jp": "なにをやってるんですか！{wait}",
-   "en": "",
+   "en": "What do you think you're doing!?{wait}",
    "spk": "02:001F"
   },
   {
    "id": "EVENT2/FIE_C_09@03C2B",
    "kind": "line",
    "jp": "げ！　い、伊万里！\nいや、その、上乃に看病してって\n言われたから……{wait}",
-   "en": "",
+   "en": "Gah! I-Imari! N-no, see, Agano\nasked me to take care of her,\nso...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03C62",
    "kind": "line",
    "jp": "わたしも、お見舞いに行けば\nとは言いましたが\nそんなことをしろとは言ってません{wait}",
-   "en": "",
+   "en": "I did say you should go visit\nher, but I never said to do\nanything like that!{wait}",
    "spk": "02:001F"
   },
   {
    "id": "EVENT2/FIE_C_09@03C9A",
    "kind": "line",
    "jp": "九峪様ったら\n勝手に布団に入ってきたんですぅ{wait}",
-   "en": "",
+   "en": "Kutani-sama just crawled into my\nfuton all on his ownnn!{wait}",
    "spk": "01:0016"
   },
   {
    "id": "EVENT2/FIE_C_09@03CC2",
    "kind": "line",
    "jp": "あ、上乃まで！\nそんな……\nす、すいません{wait}",
-   "en": "",
+   "en": "Wha, Agano, not you too! Come\non... I-I'm sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03D08",
    "kind": "line",
    "jp": "……よしできた！\nさあ、食べてみな{wait}",
-   "en": "",
+   "en": "...There, done! Go on, give it a\ntry.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03D28",
    "kind": "line",
    "jp": "うえーっ、苦い！{wait}",
-   "en": "",
+   "en": "Bleh, it's bitter!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03D3A",
    "kind": "line",
    "jp": "風邪には大根おろしが一番！{wait}",
-   "en": "",
+   "en": "Grated daikon is the best thing\nfor a cold!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03D5A",
    "kind": "line",
    "jp": "そういわれると……\nなんか効いてきたみたい\nありがとう！{wait}",
-   "en": "",
+   "en": "Now that you mention it... I\nthink it's kinda working.\nThanks!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03D80",
    "kind": "line",
    "jp": "まあな！{wait}",
-   "en": "",
+   "en": "You bet!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03DA1",
    "kind": "line",
    "jp": "やあ、上乃{wait}",
-   "en": "Hey, Ueno.{wait}",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2788,77 +2788,77 @@
    "id": "EVENT2/FIE_C_09@03DC9",
    "kind": "line",
    "jp": "見て、見て！　この服!!\nど～お？{wait}",
-   "en": "",
+   "en": "Look, look! This outfit!!\nWhaddaya thiiink?{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@03DE5",
    "kind": "line",
    "jp": "げえっ\nなんだその露出度の高い服は!?\nおまえ、それ着るのかよ{wait}",
-   "en": "",
+   "en": "Gah! What's with that skimpy\noutfit!? You're seriously gonna\nwear that?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03E17",
    "kind": "line",
    "jp": "もっちろーん{wait}",
-   "en": "",
+   "en": "Of coooourse!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@03E26",
    "kind": "line",
    "jp": "ま、待て……{wait}",
-   "en": "",
+   "en": "W-wait...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03E30",
    "kind": "choice",
    "jp": "オレが着る\n伊万里に着せてみよう\n上乃、そりゃ犯罪だよ！",
-   "en": "",
+   "en": "I'll wear it myself\nLet's have Imari try it on\nAgano, that's just criminal!",
    "wide": "0-2,4,9,11-15,19-22,25-27"
   },
   {
    "id": "EVENT2/FIE_C_09@03E84",
    "kind": "line",
    "jp": "やっだぁ！\n九峪様ったら冗談ばっかり！{wait}",
-   "en": "",
+   "en": "Oh, stop it! Kutani-sama, you're\nalways joking around!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@03EA6",
    "kind": "line",
    "jp": "いや、いや！\n上乃に着せるぐらいだったら\nマジでオレが着る！{wait}",
-   "en": "",
+   "en": "No, no! Before I let Agano wear\nit, I'll seriously wear it\nmyself!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03ED7",
    "kind": "line",
    "jp": "げっ！　止めてぇっ!!\n九峪様が着てるところ\n想像しちゃったじゃない{wait}",
-   "en": "",
+   "en": "Ew! Stop it!! Now I'm picturing\nKutani-sama wearing it!{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@03F0B",
    "kind": "line",
    "jp": "げっ！\nそんなこというから\nオレまで想像してしまった……{wait}",
-   "en": "",
+   "en": "Ugh! You saying that made me\npicture it too...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03F50",
    "kind": "line",
    "jp": "だめよ！\n伊万里は\nスレンダーなんだから！{wait}",
-   "en": "",
+   "en": "No way! Imari's way too slender\nfor it!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@03F71",
    "kind": "line",
    "jp": "それって\n伊万里の胸がないって\n言ってるの？{wait}",
-   "en": "",
+   "en": "So you're saying Imari's\nflat-chested?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2872,7 +2872,7 @@
    "id": "EVENT2/FIE_C_09@03FA0",
    "kind": "line",
    "jp": "どうしたんだ？\n急に黙っちゃって……{wait}",
-   "en": "",
+   "en": "What's wrong? You've gone all\nquiet all of a sudden...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2886,42 +2886,42 @@
    "id": "EVENT2/FIE_C_09@03FC8",
    "kind": "line",
    "jp": "そりゃ確かに伊万里はさぁ……{wait}",
-   "en": "",
+   "en": "I mean, sure, Imari's kinda...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@03FE8",
    "kind": "line",
    "jp": "九峪様……後ろ{wait}",
-   "en": "",
+   "en": "Kutani-sama... behind you.{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04000",
    "kind": "line",
    "jp": "九峪様はそんなふうな目で\nわたしを見てたんですね!?{wait}",
-   "en": "",
+   "en": "So that's how you've been\nlooking at me, Kutani-sama!?{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT2/FIE_C_09@04027",
    "kind": "line",
    "jp": "げげっ！\nい、伊万里!!{wait}",
-   "en": "",
+   "en": "Gaah! I-Imari!!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04043",
    "kind": "line",
    "jp": "さよならっ{wait}",
-   "en": "",
+   "en": "Goodbye!{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT2/FIE_C_09@04055",
    "kind": "line",
    "jp": "じゃねえっ{wait}",
-   "en": "",
+   "en": "Seeya!{wait}",
    "spk": "01:0018"
   },
   {
@@ -2935,42 +2935,42 @@
    "id": "EVENT2/FIE_C_09@040B1",
    "kind": "line",
    "jp": "え？　どうして？{wait}",
-   "en": "",
+   "en": "Huh? Why?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@040C2",
    "kind": "line",
    "jp": "だって\nそんなに露出度の高い……{wait}",
-   "en": "",
+   "en": "Well, 'cause it's so skimpy...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@040E3",
    "kind": "line",
    "jp": "え、そう？\nこれくらい普通じゃない？{wait}",
-   "en": "",
+   "en": "Huh, is it? Isn't this pretty\nnormal?{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT2/FIE_C_09@04101",
    "kind": "line",
    "jp": "今でさえ兵士たちが\n上乃の格好のせいで\n落ち着かないっていうのに……{wait}",
-   "en": "",
+   "en": "Even now, the soldiers can't\nkeep calm because of how you\ndress, Agano...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04139",
    "kind": "line",
    "jp": "あたしも罪な女かしら……{wait}",
-   "en": "",
+   "en": "Guess I'm just a sinful woman...{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@04163",
    "kind": "line",
    "jp": "よお、上乃{wait}",
-   "en": "",
+   "en": "Hey, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2984,49 +2984,49 @@
    "id": "EVENT2/FIE_C_09@04188",
    "kind": "line",
    "jp": "どうした？\nいつもより二割も真剣な顔して{wait}",
-   "en": "",
+   "en": "What's up? Your face is a whole\ntwenty percent more serious than\nusual.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@041AE",
    "kind": "line",
    "jp": "上乃ね……\n上乃……便秘なの！{wait}",
-   "en": "",
+   "en": "Agano's... Agano's...\nconstipated!{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@041CC",
    "kind": "line",
    "jp": "ぶっ！\nおまえな！\n年頃の娘が言うことか!?{wait}",
-   "en": "",
+   "en": "Pfft! Come on! Is that something\na girl your age should say!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@041F4",
    "kind": "line",
    "jp": "だってそうなんだもん\nねえねえ、どうしたらいい？{wait}",
-   "en": "",
+   "en": "But it's true! Hey, hey, what\nshould I do?{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@0420F",
    "kind": "choice",
    "jp": "野菜を取れ\nお腹を冷やせ\nがんばりがたりん",
-   "en": "",
+   "en": "Eat your vegetables\nChill your stomach\nYou're not pushing hard enough",
    "wide": "2,4,6,8,10-11,13-20"
   },
   {
    "id": "EVENT2/FIE_C_09@04255",
    "kind": "line",
    "jp": "野菜？\nだってもうなんにも\n食べらんないもん！{wait}",
-   "en": "",
+   "en": "Vegetables? But I can't eat\nanother thing!{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04279",
    "kind": "line",
    "jp": "ムリヤリにでも\n食べるんだよ！{wait}",
-   "en": "",
+   "en": "Then force 'em down!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3040,49 +3040,49 @@
    "id": "EVENT2/FIE_C_09@042A5",
    "kind": "line",
    "jp": "治したいんだろ！\nがんばって食べろって{wait}",
-   "en": "",
+   "en": "You wanna get better, right? So\nhang in there and eat.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@042C8",
    "kind": "line",
    "jp": "わかったよぉ……\n九峪様\n心配してくれてありがとね……{wait}",
-   "en": "",
+   "en": "Okaaay... Kutani-sama, thanks\nfor worrying about me...{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04310",
    "kind": "line",
    "jp": "ええっ？\nそんなことしたら\nおなかこわしちゃうじゃん！{wait}",
-   "en": "",
+   "en": "Whaaat? If I do that, I'll get a\nstomachache!{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04335",
    "kind": "line",
    "jp": "そしたら出るだろ？{wait}",
-   "en": "",
+   "en": "Then it'll come out, right?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0434C",
    "kind": "line",
    "jp": "う……ん\nでも……{wait}",
-   "en": "",
+   "en": "Mm... okay... but...{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@0435E",
    "kind": "line",
    "jp": "わかったら\nやってみろって{wait}",
-   "en": "",
+   "en": "Got it? Then go try it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04378",
    "kind": "line",
    "jp": "うん、やってみるけど……\nでもそれってホントにあたしのこと\n考えてくれてるのかなぁ……{wait}",
-   "en": "",
+   "en": "Yeah, I'll try it, but... are\nyou really thinking about what's\ngood for me?{wait}",
    "spk": "01:000A"
   },
   {
@@ -3096,84 +3096,84 @@
    "id": "EVENT2/FIE_C_09@043BD",
    "kind": "line",
    "jp": "なーんか\n投げやりなかんじぃ……{wait}",
-   "en": "",
+   "en": "Feels kinda half-hearted...{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@043F7",
    "kind": "line",
    "jp": "ええっ？\nそんなの無理だよぉ{wait}",
-   "en": "",
+   "en": "Whaaat? I can't do thaaat!{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04411",
    "kind": "line",
    "jp": "人生、なにごとも気合いだっ！{wait}",
-   "en": "",
+   "en": "In life, it's all about guts!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04430",
    "kind": "line",
    "jp": "気合いだけで\nなんとかなるわけないでしょ！\nもういいっ！{wait}",
-   "en": "",
+   "en": "Guts alone won't fix anything!\nForget it!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@0446B",
    "kind": "line",
    "jp": "やあ、上乃！\nおーい{wait}",
-   "en": "",
+   "en": "Hey, Agano! Yoo-hoo!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04484",
    "kind": "line",
    "jp": "……ふぁ、九峪様？\nおはよ……{wait}",
-   "en": "",
+   "en": "...Hwah, Kutani-sama? Mornin'...{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@044A0",
    "kind": "line",
    "jp": "おまえなぁ\nこんな時間におはよって……{wait}",
-   "en": "",
+   "en": "Come on... \"Mornin'\" at this\nhour?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@044C3",
    "kind": "line",
    "jp": "だって、ねむいんだもん！{wait}",
-   "en": "",
+   "en": "But I'm sleepy!{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@044D8",
    "kind": "line",
    "jp": "おまえ\n最近、夜遊びが\nひどいんじゃないか？{wait}",
-   "en": "",
+   "en": "Haven't you been staying out way\ntoo late at night lately?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04501",
    "kind": "line",
    "jp": "えー、そんなことないよお{wait}",
-   "en": "",
+   "en": "Ehh, no I haven't~{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@04510",
    "kind": "choice",
    "jp": "悪い子にはお仕置きだぞ\nオレも連れていってくれ\n伊万里の迷惑も考えろ",
-   "en": "",
+   "en": "Bad girls get punished\nTake me with you\nDon't make trouble for Imari",
    "wide": "1,3-5,8-9,12-14,16-22,27,30,32-33"
   },
   {
    "id": "EVENT2/FIE_C_09@04570",
    "kind": "line",
    "jp": "だから\nそんなにひどくないってば！{wait}",
-   "en": "",
+   "en": "I told you, it's not that bad!{wait}",
    "spk": "01:0009"
   },
   {
@@ -3187,56 +3187,56 @@
    "id": "EVENT2/FIE_C_09@0459C",
    "kind": "line",
    "jp": "ほんとだもん！{wait}",
-   "en": "",
+   "en": "It's true!{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@045AC",
    "kind": "line",
    "jp": "だったらいいけど\n今度眠そうな顔してたら\nお仕置きだからな！{wait}",
-   "en": "",
+   "en": "Fine, then. But if you look\nsleepy next time, you're getting\npunished!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@045DD",
    "kind": "line",
    "jp": "なにそれ、頑固オヤジみたい！{wait}",
-   "en": "",
+   "en": "What's that? You sound like some\ngrumpy old man!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@045F7",
    "kind": "line",
    "jp": "待て、上乃！{wait}",
-   "en": "",
+   "en": "Hold it, Agano!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0460D",
    "kind": "line",
    "jp": "べ～だ！{wait}",
-   "en": "",
+   "en": "Bleeeh!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@0463A",
    "kind": "line",
    "jp": "え～\n九峪様を？\n本気で言ってんの？{wait}",
-   "en": "",
+   "en": "Whaaat? You, Kutani-sama? Are\nyou serious?{wait}",
    "spk": "01:0008"
   },
   {
    "id": "EVENT2/FIE_C_09@0465C",
    "kind": "line",
    "jp": "オレは本気だぞ\nそんなに楽しいところなら\nオレも行きたい！{wait}",
-   "en": "",
+   "en": "I'm serious! If it's that much\nfun, I wanna go too!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0468B",
    "kind": "line",
    "jp": "……なに言ってんのよ！\n九峪様は耶麻台国軍の総大将でしょ\n夜遊びなんかしてどうすんのよ！{wait}",
-   "en": "",
+   "en": "...What are you talking about!\nKutani-sama, you're the\ncommander of the Yamatai army!{wait}What're you doing going out\npartying at night!?{wait}",
    "spk": "01:0019"
   },
   {
@@ -3250,63 +3250,63 @@
    "id": "EVENT2/FIE_C_09@046DE",
    "kind": "line",
    "jp": "そんなことで耶麻台国が\n復興できると思ってんの？\nしっかりしてよね！{wait}",
-   "en": "",
+   "en": "You think Yamatai's gonna be\nrestored like that? Get a grip!{wait}",
    "spk": "01:0019"
   },
   {
    "id": "EVENT2/FIE_C_09@04710",
    "kind": "line",
    "jp": "そ、そんな……\nオレは遊べないわけ……？{wait}",
-   "en": "",
+   "en": "B-but... So I don't get to have\nany fun...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0474D",
    "kind": "line",
    "jp": "あっ、そうでした……\nごめんなさい{wait}",
-   "en": "",
+   "en": "Oh, right... I'm sorry.{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@04767",
    "kind": "line",
    "jp": "まったく……\nおまえがなにかすると\n伊万里の責任になるんだからな{wait}",
-   "en": "",
+   "en": "Honestly... Anything you do ends\nup on Imari's head, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04799",
    "kind": "line",
    "jp": "そうだよねぇ\n気をつけなきゃ……{wait}",
-   "en": "",
+   "en": "Yeah, true... I gotta be\ncareful...{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@047B4",
    "kind": "line",
    "jp": "わかってくれればいいんだ{wait}",
-   "en": "",
+   "en": "As long as you get it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@047CD",
    "kind": "line",
    "jp": "うん\n……でもちょっとならいいよね！{wait}",
-   "en": "",
+   "en": "Yep. ...But just a little is\nokay, right?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@047E8",
    "kind": "line",
    "jp": "こらぁ{wait}",
-   "en": "",
+   "en": "Hey!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04809",
    "kind": "line",
    "jp": "よう、上乃{wait}",
-   "en": "",
+   "en": "Hey there, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3320,112 +3320,112 @@
    "id": "EVENT2/FIE_C_09@0482E",
    "kind": "line",
    "jp": "どうした？\nあわてて{wait}",
-   "en": "",
+   "en": "What's up? You're all in a rush.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04845",
    "kind": "line",
    "jp": "ねえぇ、おだんご屋さんに\n連れてってよお！{wait}",
-   "en": "",
+   "en": "Heeey, take me to the dumpling\nshop!{wait}",
    "spk": "01:000C"
   },
   {
    "id": "EVENT2/FIE_C_09@04866",
    "kind": "line",
    "jp": "だんご屋？{wait}",
-   "en": "",
+   "en": "A dumpling shop?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04879",
    "kind": "line",
    "jp": "そう\n最近、はやってんだよ\nねえ～{wait}",
-   "en": "",
+   "en": "Yeah. It's really popular\nlately. Pleeease~{wait}",
    "spk": "01:000C"
   },
   {
    "id": "EVENT2/FIE_C_09@04890",
    "kind": "choice",
    "jp": "よし、そのだんご屋に行こう\n流行に流されてちゃダメだ\n上乃がおごってくれるならね",
-   "en": "",
+   "en": "Sure, let's go get dumplings\nDon't just chase every trend\nOnly if you're paying, Agano",
    "wide": "0-7,9,11-12,16,18-25,29-39"
   },
   {
    "id": "EVENT2/FIE_C_09@048FC",
    "kind": "line",
    "jp": "やった～{wait}",
-   "en": "",
+   "en": "Yaaay~{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@0490A",
    "kind": "line",
    "jp": "でも、おだんごだろ？\n太るぜ{wait}",
-   "en": "",
+   "en": "But they're dumplings, right?\nYou'll get fat.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04927",
    "kind": "line",
    "jp": "え……？{wait}",
-   "en": "",
+   "en": "Huh...?{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT2/FIE_C_09@04934",
    "kind": "line",
    "jp": "オレは上乃におだんごを\nおごってあげたい\nしかし素敵な上乃がみすみす……{wait}",
-   "en": "",
+   "en": "I'd love to treat you to\ndumplings, Agano. But to let the\nlovely Agano just...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@0496B",
    "kind": "line",
    "jp": "みすみす？{wait}",
-   "en": "",
+   "en": "Just...?{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT2/FIE_C_09@04979",
    "kind": "line",
    "jp": "太ってしまうことに\n耐えることができるだろうか\nいや、できない{wait}",
-   "en": "",
+   "en": "...go and get fat? Could I bear\nsuch a thing? No, I could not.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@049A7",
    "kind": "line",
    "jp": "え～っ\nやっぱ　おだんご食べたら\n太っちゃうよねぇ～{wait}",
-   "en": "",
+   "en": "Ehhh~ So eating dumplings really\ndoes make you fat, huh~{wait}",
    "spk": "01:000A"
   },
   {
    "id": "EVENT2/FIE_C_09@049D0",
    "kind": "line",
    "jp": "きっとね{wait}",
-   "en": "",
+   "en": "I bet it does.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@049E1",
    "kind": "line",
    "jp": "……決めた！\nあたし、やめた\nおだんご、ヤセ我慢する！{wait}",
-   "en": "",
+   "en": "...I've decided! I'm not going!\nI'll tough it out and skip the\ndumplings!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@04A08",
    "kind": "line",
    "jp": "あ、そう？{wait}",
-   "en": "",
+   "en": "Oh, really?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04A1A",
    "kind": "line",
    "jp": "九峪様\nありがとね！\n思いとどまれたよ！{wait}",
-   "en": "",
+   "en": "Kutani-sama, thanks! You talked\nme out of it!{wait}",
    "spk": "01:0018"
   },
   {
@@ -3439,42 +3439,42 @@
    "id": "EVENT2/FIE_C_09@04A6A",
    "kind": "line",
    "jp": "あたし流されるもーん{wait}",
-   "en": "",
+   "en": "But I'm a follow-the-trend kinda\ngirl~{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@04A7E",
    "kind": "line",
    "jp": "そうか……\nでも上乃なら自分から流行を\n発信することができるんじゃないか{wait}",
-   "en": "",
+   "en": "I see... But you could start\ntrends of your own, couldn't\nyou, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04AB8",
    "kind": "line",
    "jp": "え……？\nどういう意味？{wait}",
-   "en": "",
+   "en": "Huh...? What do you mean?{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@04ACF",
    "kind": "line",
    "jp": "上乃の好きなものや作ったものを\n世の中に流行させるのさ{wait}",
-   "en": "",
+   "en": "Agano, take the stuff you like\nand the stuff you make, and get\nthe whole world into it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04AFF",
    "kind": "line",
    "jp": "う～ん\n九峪様の言ってること\n難しくてわかんないけど……{wait}",
-   "en": "",
+   "en": "Hmmm... What you're saying is\ntoo hard for me to get,\nKutani-sama, but...{wait}",
    "spk": "01:0009"
   },
   {
    "id": "EVENT2/FIE_C_09@04B2E",
    "kind": "line",
    "jp": "なんかすごい\nあたし、九峪様を見直しちゃった{wait}",
-   "en": "",
+   "en": "It sounds kinda amazing. You've\ngone way up in my book,\nKutani-sama.{wait}",
    "spk": "01:0018"
   },
   {
@@ -3495,112 +3495,112 @@
    "id": "EVENT2/FIE_C_09@04B8C",
    "kind": "line",
    "jp": "え～信じらんな～い\nおごってくんないの～\n甲斐性なし～{wait}",
-   "en": "",
+   "en": "Ehh~ I can't believe it~ You\nwon't treat me~? You're such a\ncheapskate~{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@04BB9",
    "kind": "line",
    "jp": "がーん{wait}",
-   "en": "",
+   "en": "*Shock*{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04BC9",
    "kind": "line",
    "jp": "やっぱ\n九峪様と遊ぶのや～めた{wait}",
-   "en": "",
+   "en": "Forget it. I'm done hanging out\nwith you, Kutani-samaaa.{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@04BE7",
    "kind": "line",
    "jp": "がーん　がーん{wait}",
-   "en": "",
+   "en": "*Shock* *Shock*{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04C07",
    "kind": "line",
    "jp": "さってと\n上乃はいったいどこかなぁ……{wait}",
-   "en": "",
+   "en": "Okay, now... Where'd Agano get\nto, I wonder...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04C2A",
    "kind": "line",
    "jp": "あたしがどうかしたの？\n九峪様{wait}",
-   "en": "",
+   "en": "Something about me, Kutani-sama?{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@04C45",
    "kind": "line",
    "jp": "お、上乃\n今から川にでも行こうぜ{wait}",
-   "en": "",
+   "en": "Oh, Agano. Let's head to the\nriver or something.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04C68",
    "kind": "line",
    "jp": "川ですかぁ、いいですねぇ～\nそれじゃあ、考えときま～す{wait}",
-   "en": "",
+   "en": "The river? Sounds lovely~ I'll\nthink about iiit~{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@04C93",
    "kind": "line",
    "jp": "って、お～い！\n今から行こうぜ！{wait}",
-   "en": "",
+   "en": "Hey, c'mon! I mean right now!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04CB4",
    "kind": "line",
    "jp": "わかってますよ\nいきましょ、いきましょ{wait}",
-   "en": "",
+   "en": "I know, I know. Let's go, let's\ngo.{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/FIE_C_09@04CD1",
    "kind": "line",
    "jp": "上乃のやつ、だいぶ怒ってたな\nここはうまくフォローが必要だな{wait}",
-   "en": "",
+   "en": "Agano was pretty mad... I'd\nbetter smooth things over with\nher.{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/FIE_C_09@04CF9",
    "kind": "line",
    "jp": "なあ、上乃はどこへいったんだ？{wait}",
-   "en": "",
+   "en": "Hey, where did Agano go?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/FIE_C_09@04D17",
    "kind": "line",
    "jp": "はい、町の方へ行かれました{wait}",
-   "en": "",
+   "en": "Yes, she headed toward town.{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_09@04D2E",
    "kind": "line",
    "jp": "ふぅ～\nやれやれ、どうしたもんかな……{wait}",
-   "en": "",
+   "en": "Phew... Man, what am I gonna\ndo...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/FIE_C_09@04D55",
    "kind": "line",
    "jp": "さて、上乃を誘おうかな\nでもこの前は\n機嫌を悪くしちゃったからな……{wait}",
-   "en": "",
+   "en": "Now, should I ask Agano out? But\nlast time I put her in a bad\nmood...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@04D8B",
    "kind": "line",
    "jp": "……どうして\nあたしに報告がなかったの！{wait}",
-   "en": "",
+   "en": "...Why wasn't I told about\nthis!?{wait}",
    "spk": "01:0007"
   },
   {
@@ -3621,7 +3621,7 @@
    "id": "EVENT2/FIE_C_09@04DD7",
    "kind": "line",
    "jp": "あたしに大事な報告が\n来てなかったの！{wait}",
-   "en": "",
+   "en": "An important report never\nreached me!{wait}",
    "spk": "01:0007"
   },
   {
@@ -3635,7 +3635,7 @@
    "id": "EVENT2/FIE_C_09@04E14",
    "kind": "line",
    "jp": "九峪様は黙ってて！\nこんな大事なときに\n任務をおこたるなんて！{wait}",
-   "en": "",
+   "en": "Kutani-sama, stay out of this!\nHow could you neglect your duty\nat a time like this!?{wait}",
    "spk": "01:0007"
   },
   {
@@ -3649,14 +3649,14 @@
    "id": "EVENT2/FIE_C_09@04E4F",
    "kind": "choice",
    "jp": "上乃も機嫌をなおせよ\nそうだ！　おまえもマジメにやれ！\n当たり散らすのはやめろよ",
-   "en": "",
+   "en": "Agano, you cool it too\nRight! You shape up, too!\nStop taking it out on him",
    "wide": "2,5-9,11-20,22-26,29-30,32-39"
   },
   {
    "id": "EVENT2/FIE_C_09@04EBB",
    "kind": "line",
    "jp": "それじゃあ\nあたしが兵士を\nいびっているみたいじゃない！{wait}",
-   "en": "",
+   "en": "That makes it sound like I'm\nbullying the soldiers!{wait}",
    "spk": "01:0007"
   },
   {
@@ -3670,7 +3670,7 @@
    "id": "EVENT2/FIE_C_09@04F09",
    "kind": "line",
    "jp": "なら、黙っててよ！{wait}",
-   "en": "",
+   "en": "Then stay out of it!{wait}",
    "spk": "01:0007"
   },
   {
@@ -3684,7 +3684,7 @@
    "id": "EVENT2/FIE_C_09@04F50",
    "kind": "line",
    "jp": "とにかく今後は\nどんな小さなことでも\nすぐにあたしに報告して！{wait}",
-   "en": "",
+   "en": "Anyway, from now on, report even\nthe tiniest thing to me right\naway!{wait}",
    "spk": "01:0009"
   },
   {
@@ -3698,7 +3698,7 @@
    "id": "EVENT2/FIE_C_09@04F93",
    "kind": "line",
    "jp": "じゃ、もう忘れないでよ！{wait}",
-   "en": "",
+   "en": "Now don't you forget again!{wait}",
    "spk": "01:0009"
   },
   {
@@ -3712,7 +3712,7 @@
    "id": "EVENT2/FIE_C_09@04FC1",
    "kind": "line",
    "jp": "九峪様はさっきからうるさいの！\nすこし黙ってて！{wait}",
-   "en": "",
+   "en": "Kutani-sama, you've been so\nnoisy this whole time! Just be\nquiet for a bit!{wait}",
    "spk": "01:0007"
   },
   {
@@ -3726,7 +3726,7 @@
    "id": "EVENT2/FIE_C_09@04FFC",
    "kind": "line",
    "jp": "そう言えば九峪様にも\n言いたいことが\n山ほどあるんだからっ！{wait}",
-   "en": "",
+   "en": "Come to think of it, I've got a\nmountain of things to say to you\ntoo, Kutani-sama!{wait}",
    "spk": "01:0007"
   },
   {
@@ -3747,49 +3747,49 @@
    "id": "EVENT2/FIE_C_09@0506C",
    "kind": "line",
    "jp": "誰が当たり散らしてるの!?\nあたしは注意してるの！{wait}",
-   "en": "",
+   "en": "Who's taking anything out on\nanyone!? I'm warning him!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/FIE_C_09@05093",
    "kind": "line",
    "jp": "それより気晴らしに\n今度、だんご屋にでも行かないか？{wait}",
-   "en": "",
+   "en": "Anyway, how about we go to the\ndumpling shop sometime to blow\noff some steam?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@050C0",
    "kind": "line",
    "jp": "……おだんご？{wait}",
-   "en": "",
+   "en": "...Dumplings?{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT2/FIE_C_09@050D4",
    "kind": "line",
    "jp": "行く行く！{wait}",
-   "en": "",
+   "en": "I'm in, I'm in!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@050E4",
    "kind": "line",
    "jp": "な、だから機嫌なおせよ{wait}",
-   "en": "",
+   "en": "See? So cheer up already.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_09@050FE",
    "kind": "line",
    "jp": "もっちろん！\n……お団子かぁ、なんにしよぉ～\nみたらし、きなこ、やきみそ……{wait}",
-   "en": "",
+   "en": "Of cooourse! ...Dumplings, huh?\nWhat should I get~ Sweet soy,\ntoasted soybean, grilled miso...{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT2/FIE_C_09@05132",
    "kind": "line",
    "jp": "ふう\nやっと機嫌なおしてくれたよ{wait}",
-   "en": "",
+   "en": "Phew. She's finally in a good\nmood again.{wait}",
    "spk": "13:FFFF"
   }
  ]

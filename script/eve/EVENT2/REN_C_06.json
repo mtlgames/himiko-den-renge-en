@@ -9,49 +9,49 @@
    "id": "EVENT2/REN_C_06@00394",
    "kind": "line",
    "jp": "……九峪はん\nうちはこれから\n持ち場へ戻ります{wait}",
-   "en": "",
+   "en": "...Kutani-han, I'll be headin'\nback to my post now.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@003B9",
    "kind": "line",
    "jp": "お暇なときは\nぜひうちのところに\nお立ち寄り下さい……{wait}",
-   "en": "",
+   "en": "When you've got a spare moment,\ndo stop by my place...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@003E7",
    "kind": "line",
    "jp": "……九峪はん\n近頃はお忙しいようでんな……{wait}",
-   "en": "",
+   "en": "...Kutani-han, seems you've been\nreal busy lately...{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT2/REN_C_06@0040A",
    "kind": "line",
    "jp": "暇ができたら\nまたうちのところに遊びに来てや\n……待ってるで{wait}",
-   "en": "",
+   "en": "When you get some free time,\ncome visit me again, y'hear.\n...I'll be waitin'.{wait}",
    "spk": "36:01D1"
   },
   {
    "id": "EVENT2/REN_C_06@0043B",
    "kind": "line",
    "jp": "……九峪はん\n近頃はお忙しいようでんな……{wait}",
-   "en": "",
+   "en": "...Kutani-han, seems you've been\nreal busy lately...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0045E",
    "kind": "line",
    "jp": "暇なときは\nうちのところに遊びに来てや{wait}",
-   "en": "",
+   "en": "When you're free, come visit me,\ny'hear.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00483",
    "kind": "line",
    "jp": "九峪はん\n今週もまた、遊びに来てや\nほな、失礼しますわ{wait}",
-   "en": "",
+   "en": "Kutani-han, come visit again\nthis week, y'hear. Well then,\nI'll be off.{wait}",
    "spk": "36:01D6"
   },
   {
@@ -65,105 +65,105 @@
    "id": "EVENT2/REN_C_06@004C4",
    "kind": "line",
    "jp": "やあ、只深\n今年ももうすぐ終わりだね{wait}",
-   "en": "",
+   "en": "Hey, Tadami. This year's almost\nover, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@004E9",
    "kind": "line",
    "jp": "なんや\nまだちいとも片付いてないんやな{wait}",
-   "en": "",
+   "en": "What's this? You ain't tidied up\none bit yet, huh.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@00507",
    "kind": "line",
    "jp": "は、ははは\nやる気になれば\nこんなのすぐ片付くぜ{wait}",
-   "en": "",
+   "en": "Ha, haha... Once I put my mind\nto it, I'll have this cleaned up\nin no time.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00531",
    "kind": "line",
    "jp": "なら、うちが片付けしたりまっせ{wait}",
-   "en": "",
+   "en": "Then how 'bout I do the tidyin'\nfor ya?{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT2/REN_C_06@0054B",
    "kind": "line",
    "jp": "さては、手間賃を\nふんだくろうとしてるな{wait}",
-   "en": "",
+   "en": "Aha, you're planning to squeeze\na fee out of me.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@0056F",
    "kind": "line",
    "jp": "なに言うてますの\nうちの狙いは……{wait}",
-   "en": "",
+   "en": "What're you sayin'? What I'm\nreally after is...{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@0058B",
    "kind": "line",
    "jp": "ずばり\nオレが貯めてるヘソクリだな{wait}",
-   "en": "",
+   "en": "Bingo: the secret stash I've\nbeen squirreling away.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@005AA",
    "kind": "line",
    "jp": "九峪はん、するどい\n見つけたって、謝礼をな……{wait}",
-   "en": "",
+   "en": "Sharp as ever, Kutani-han. If I\nfind it, I'd take a finder's\nfee, y'know...{wait}",
    "spk": "36:01C1"
   },
   {
    "id": "EVENT2/REN_C_06@005CE",
    "kind": "line",
    "jp": "残念だが、只深\nオレにはヘソクリなどない{wait}",
-   "en": "",
+   "en": "Sorry, Tadami. I don't have any\nsecret stash.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@005F3",
    "kind": "line",
    "jp": "そやろ思った\n九峪はんに貯蓄なんて\nあるはずないもんなぁ{wait}",
-   "en": "",
+   "en": "Figured as much. No way\nKutani-han's got any savings,\nhuh.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@0061E",
    "kind": "line",
    "jp": "まぁ、ええわ\n今日は九峪はんを誘いに来たんや{wait}",
-   "en": "",
+   "en": "Ah well, never mind. Today I\ncame to invite ya, Kutani-han.{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@00644",
    "kind": "line",
    "jp": "いっしょに\n初日の出、見に行かへん？{wait}",
-   "en": "",
+   "en": "Wanna go see the first sunrise\nof the year with me?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@00663",
    "kind": "line",
    "jp": "お、いいね{wait}",
-   "en": "",
+   "en": "Oh, sounds good.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00675",
    "kind": "line",
    "jp": "無病息災、商売繁盛、連戦連勝を\n祈願しにいくんや{wait}",
-   "en": "",
+   "en": "I'm gonna pray for good health,\nbooming business, and win after\nwin.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@006A4",
    "kind": "line",
    "jp": "まぁ、気が向いたらでええから\n来ておくれや{wait}",
-   "en": "",
+   "en": "Anyhow, only if you're in the\nmood. Come on by, y'hear?{wait}",
    "spk": "36:01CA"
   },
   {
@@ -177,56 +177,56 @@
    "id": "EVENT2/REN_C_06@006DA",
    "kind": "line",
    "jp": "やあ只深、なんだい？{wait}",
-   "en": "",
+   "en": "Hey, Tadami. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@006F3",
    "kind": "line",
    "jp": "近くの桜並木が\nちょうど満開なんで\nお花見に行くところなんやけど{wait}",
-   "en": "",
+   "en": "The cherry trees nearby are in\nfull bloom, so I'm headin' out\nto see the blossoms...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00724",
    "kind": "line",
    "jp": "よかったら\n九峪はんもいらしてくださいね{wait}",
-   "en": "",
+   "en": "If ya like, Kutani-han, do come\nalong.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00748",
    "kind": "line",
    "jp": "そろそろ潮干狩りの季節やねえ\nどうでっか、九峪はん？{wait}",
-   "en": "",
+   "en": "It's about clam-diggin' season,\nain't it? Whaddaya say,\nKutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00772",
    "kind": "line",
    "jp": "潮干狩りか……\nどうしようかな{wait}",
-   "en": "",
+   "en": "Clam digging, huh... What should\nI do...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00791",
    "kind": "line",
    "jp": "ぎょうさん採って\n味噌汁にするんや\nうまいでぇ{wait}",
-   "en": "",
+   "en": "We dig up a whole heap and make\nmiso soup. Tasty stuff!{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@007B6",
    "kind": "line",
    "jp": "なるほど\nそいつはいいな{wait}",
-   "en": "",
+   "en": "I see. That sounds good.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@007CF",
    "kind": "line",
    "jp": "まぁ、気が向いたらでええんで……\n待ってますわ{wait}",
-   "en": "",
+   "en": "Anyhow, only if you're in the\nmood... I'll be waitin'.{wait}",
    "spk": "36:01CA"
   },
   {
@@ -240,49 +240,49 @@
    "id": "EVENT2/REN_C_06@00807",
    "kind": "line",
    "jp": "やあ只深、なんだい？{wait}",
-   "en": "",
+   "en": "Hey, Tadami. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00820",
    "kind": "line",
    "jp": "もうすぐ七夕やろ\nよかったら\n天の川、いっしょに見いひん？{wait}",
-   "en": "",
+   "en": "Tanabata's comin' up soon,\ny'know. If ya like, wanna watch\nthe Milky Way together?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0084B",
    "kind": "line",
    "jp": "へえ、そういえばもう七夕なんだね{wait}",
-   "en": "",
+   "en": "Huh, now that you mention it,\nit's Tanabata already.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@0086A",
    "kind": "line",
    "jp": "都合がついたらで\nええから……{wait}",
-   "en": "",
+   "en": "Only if you can make it,\ny'know...{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00884",
    "kind": "line",
    "jp": "まだわからないけど\n憶えておくよ{wait}",
-   "en": "",
+   "en": "I'm not sure yet, but I'll keep\nit in mind.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@008A2",
    "kind": "line",
    "jp": "楽しみにしてまっせ{wait}",
-   "en": "",
+   "en": "I'll be lookin' forward to it.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@008BA",
    "kind": "line",
    "jp": "九峪はん\nよろしいでっか？{wait}",
-   "en": "",
+   "en": "Kutani-han, got a minute?{wait}",
    "spk": "36:01C0"
   },
   {
@@ -296,28 +296,28 @@
    "id": "EVENT2/REN_C_06@008E4",
    "kind": "line",
    "jp": "近くにな\nきれいな海岸があるそうなんや{wait}",
-   "en": "",
+   "en": "Word is there's a real pretty\nbeach nearby.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00903",
    "kind": "line",
    "jp": "泳ぎにいこう\n思ってるんやけど\n九峪はん、いかがでっか？{wait}",
-   "en": "",
+   "en": "I'm thinkin' of goin' for a\nswim. How 'bout it, Kutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0092C",
    "kind": "line",
    "jp": "海水浴か、いいね！{wait}",
-   "en": "",
+   "en": "A trip to the beach, huh? Sounds\ngreat!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00945",
    "kind": "line",
    "jp": "あんばいよかったら\n来てくれへんか？{wait}",
-   "en": "",
+   "en": "If it suits ya, won't ya come\nalong?{wait}",
    "spk": "36:01C0"
   },
   {
@@ -331,63 +331,63 @@
    "id": "EVENT2/REN_C_06@00977",
    "kind": "line",
    "jp": "九峪はん\nもうすぐ、夏祭りやね{wait}",
-   "en": "",
+   "en": "Kutani-han, the summer\nfestival's comin' up soon,\ny'know.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00994",
    "kind": "line",
    "jp": "へえ、夏祭りか！\nいいなぁ{wait}",
-   "en": "",
+   "en": "Huh, a summer festival! Sounds\ngreat.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@009B1",
    "kind": "line",
    "jp": "昔、屋台とかで\nうちも稼がせてもらいましたわぁ{wait}",
-   "en": "",
+   "en": "Back in the day, I made a tidy\nbit of coin runnin' stalls and\nsuch.{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT2/REN_C_06@009D6",
    "kind": "line",
    "jp": "また屋台をだすの？{wait}",
-   "en": "",
+   "en": "Are you running a stall again?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@009EE",
    "kind": "line",
    "jp": "やめときますわ\n今回はだまって\n見学させてもらいます{wait}",
-   "en": "",
+   "en": "Nah, I'll pass. This time I'll\njust keep quiet and watch and\nlearn.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00A14",
    "kind": "line",
    "jp": "さすが只深\n研究熱心だな{wait}",
-   "en": "",
+   "en": "That's Tadami for you. Always\ndoing your homework.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00A33",
    "kind": "line",
    "jp": "その代わり\n研究費用は九峪はん持ちってことで{wait}",
-   "en": "",
+   "en": "In exchange, the research costs\nare on you, Kutani-han.{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT2/REN_C_06@00A5A",
    "kind": "line",
    "jp": "それは、つまりおごりってことか？{wait}",
-   "en": "",
+   "en": "So, in other words, I'm treating\nyou?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00A77",
    "kind": "line",
    "jp": "そういうことで……\nよろしくな　九峪はん{wait}",
-   "en": "",
+   "en": "That's the deal... Much obliged,\nKutani-han.{wait}",
    "spk": "36:01CD"
   },
   {
@@ -408,63 +408,63 @@
    "id": "EVENT2/REN_C_06@00ABC",
    "kind": "line",
    "jp": "そろそろ仲秋の名月なんや\nどうでっしゃろ\nお月見なんて{wait}",
-   "en": "",
+   "en": "The harvest moon's comin' up\nsoon. How 'bout some\nmoon-viewin'?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00AE5",
    "kind": "line",
    "jp": "そうか、秋だよなぁ{wait}",
-   "en": "",
+   "en": "Right, it's autumn, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00AFD",
    "kind": "line",
    "jp": "ほな、気が向いたらでええから……\nお待ちしてまっせ{wait}",
-   "en": "",
+   "en": "Well then, only if you're in the\nmood... I'll be waitin' on ya.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00B27",
    "kind": "line",
    "jp": "九峪はん\nそろそろ秋の豊作を祝う\n秋祭りの時期なんやて{wait}",
-   "en": "",
+   "en": "Kutani-han, word is it's about\ntime for the autumn festival,\ncelebratin' the fall harvest.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00B55",
    "kind": "line",
    "jp": "ああ、もうそんな時期なんだ……{wait}",
-   "en": "",
+   "en": "Oh, is it that time already...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00B73",
    "kind": "line",
    "jp": "九峪はんは秋祭りに行くんか？{wait}",
-   "en": "",
+   "en": "You goin' to the autumn\nfestival, Kutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00B8F",
    "kind": "line",
    "jp": "そうだな……\nまだ決めてないけど{wait}",
-   "en": "",
+   "en": "Let's see... I haven't decided\nyet.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00BAD",
    "kind": "line",
    "jp": "もし行くんやったら\nご一緒しません？{wait}",
-   "en": "",
+   "en": "If you are, why don't we go\ntogether?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00BCB",
    "kind": "line",
    "jp": "ああ、いいぜ{wait}",
-   "en": "",
+   "en": "Yeah, sure.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -478,63 +478,63 @@
    "id": "EVENT2/REN_C_06@00BEF",
    "kind": "line",
    "jp": "おう、只深か\nこの寒いのに元気だな{wait}",
-   "en": "",
+   "en": "Oh, Tadami. You're lively, even\nin this cold.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00C12",
    "kind": "line",
    "jp": "なに言うてはります\nだらしないんちゃいます{wait}",
-   "en": "",
+   "en": "What're you sayin'? Ain't you\njust bein' a slouch?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@00C31",
    "kind": "line",
    "jp": "そうかもしれない……\nで、いったいどうしたんだ{wait}",
-   "en": "",
+   "en": "Maybe so... So, what's going on?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00C55",
    "kind": "line",
    "jp": "まぁ、外を見てみいって{wait}",
-   "en": "",
+   "en": "Well, just take a look outside.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00C6B",
    "kind": "line",
    "jp": "わ、雪だ！\nどうりで寒いわけだ{wait}",
-   "en": "",
+   "en": "Whoa, snow! No wonder it's so\ncold.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00C89",
    "kind": "line",
    "jp": "もう、しょうもない\nせっかくの雪やちゅうに\n遊びにいきまひょ{wait}",
-   "en": "",
+   "en": "Honestly, you're hopeless. It's\nsnowin', for once! Let's go\nplay.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT2/REN_C_06@00CB3",
    "kind": "line",
    "jp": "あーあ、今日は一日コタツで\nゆっくりしていたいよ{wait}",
-   "en": "",
+   "en": "Aw, man. I just wanna laze\naround under the kotatsu all day\ntoday.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00CDC",
    "kind": "line",
    "jp": "もう、ええかげんにしてぇな{wait}",
-   "en": "",
+   "en": "Geez, gimme a break already.{wait}",
    "spk": "36:01C4"
   },
   {
    "id": "EVENT2/REN_C_06@00CF3",
    "kind": "line",
    "jp": "ほな、待ってます\nコタツなんかから、はよ出て\n来ておくれや{wait}",
-   "en": "",
+   "en": "Well, I'll be waitin'. Get outta\nthat kotatsu quick and come on,\ny'hear.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -548,21 +548,21 @@
    "id": "EVENT2/REN_C_06@00D32",
    "kind": "line",
    "jp": "今度、墓参りにいこう\n思ってるんやけど\nつきおうてもらえへんやろか？{wait}",
-   "en": "",
+   "en": "I'm thinkin' of visitin' a grave\nsoon. Would ya come along with\nme?{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT2/REN_C_06@00D62",
    "kind": "line",
    "jp": "墓参りか……{wait}",
-   "en": "",
+   "en": "Visiting a grave, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00D77",
    "kind": "line",
    "jp": "気が向いたらでいいさかいな……{wait}",
-   "en": "",
+   "en": "Only if you're in the mood,\ny'know...{wait}",
    "spk": "36:01CF"
   },
   {
@@ -576,70 +576,70 @@
    "id": "EVENT2/REN_C_06@00DA5",
    "kind": "line",
    "jp": "ふぁ～あ\nなんだい只深{wait}",
-   "en": "",
+   "en": "*Yaaawn* ...What is it, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00DC1",
    "kind": "line",
    "jp": "眠そうなお顔してはりまんな\nこの頃、夜更かしが過ぎるんと\nちゃいまっか{wait}",
-   "en": "",
+   "en": "You got a sleepy face on ya.\nAin't you been stayin' up too\nlate lately?{wait}",
    "spk": "36:01C7"
   },
   {
    "id": "EVENT2/REN_C_06@00DF3",
    "kind": "line",
    "jp": "大きなお世話だ{wait}",
-   "en": "",
+   "en": "Mind your own business.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00E0A",
    "kind": "line",
    "jp": "総大将の九峪はんが\n眠そうな声で指揮しとっては\n規律ってもんが保てまへん{wait}",
-   "en": "",
+   "en": "If our commander Kutani-han\ngives orders in a sleepy voice,\nthere's no keepin' discipline.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT2/REN_C_06@00E43",
    "kind": "line",
    "jp": "じゃあ、どうしろっていうんだよ{wait}",
-   "en": "",
+   "en": "Then what do you want me to do?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00E60",
    "kind": "line",
    "jp": "やっぱり早起きして\n目をぱっちり覚ましておくいうんが\n理想的ですね{wait}",
-   "en": "",
+   "en": "Ideally, you'd get up early and\nbe bright-eyed and wide awake,\ny'know.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00E91",
    "kind": "line",
    "jp": "なんか、考えてるだろ？{wait}",
-   "en": "",
+   "en": "You're up to something, aren't\nyou?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00EAA",
    "kind": "line",
    "jp": "じつは……城下でな\n毎日、朝市が立つらしいんや{wait}",
-   "en": "",
+   "en": "Truth is... they say there's a\nmornin' market in the castle\ntown every day.{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@00ED2",
    "kind": "line",
    "jp": "なかなか、盛況らしいで\nどや、うちと行ってみいへんか？{wait}",
-   "en": "",
+   "en": "Seems it's doin' a roarin'\ntrade. Whaddaya say, wanna go\ncheck it out with me?{wait}",
    "spk": "36:01CA"
   },
   {
    "id": "EVENT2/REN_C_06@00EF9",
    "kind": "line",
    "jp": "朝市かぁ\n早起きはなぁ……\nまあ、がんばってみるよ{wait}",
-   "en": "",
+   "en": "A morning market, huh... Getting\nup early, though... Well, I'll\ngive it a shot.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,168 +653,168 @@
    "id": "EVENT2/REN_C_06@00F35",
    "kind": "line",
    "jp": "なんだ、只深か\nどうした？{wait}",
-   "en": "",
+   "en": "Oh, it's you, Tadami. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00F51",
    "kind": "line",
    "jp": "城の蔵の中身\n調べてよろしいでっか？{wait}",
-   "en": "",
+   "en": "Mind if I look through what's in\nthe castle storehouse?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00F72",
    "kind": "line",
    "jp": "別にかまわないけど……\nなんかあるの？{wait}",
-   "en": "",
+   "en": "I don't mind, but... is there\nsomething in there?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00F93",
    "kind": "line",
    "jp": "あるかないかがわからんから\n調べるんやないですか！{wait}",
-   "en": "",
+   "en": "I don't know if there is or\nthere ain't, that's why I'm\nlookin'!{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT2/REN_C_06@00FB7",
    "kind": "line",
    "jp": "あ、ああ\nたしかにな……{wait}",
-   "en": "",
+   "en": "R-right. Fair enough...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@00FD0",
    "kind": "line",
    "jp": "ほいで、悪いんやけど\n蔵ぁ、調べるのに九峪はんの\n立会いが必要なんや{wait}",
-   "en": "",
+   "en": "So, sorry to ask, but I need you\nthere as a witness to search the\nstorehouse, Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@01006",
    "kind": "line",
    "jp": "オレの？{wait}",
-   "en": "",
+   "en": "Me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01017",
    "kind": "line",
    "jp": "守衛に立っとる兵士はんが\n九峪はんがおらんとダメ言うんや{wait}",
-   "en": "",
+   "en": "The soldier on guard duty says\nit's a no-go without Kutani-han.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@01044",
    "kind": "line",
    "jp": "な？\nお宝が眠っとるかもしれんのや\n協力してくれへんか？{wait}",
-   "en": "",
+   "en": "C'mon, there might be treasure\nsleepin' in there. Won't ya help\nme out?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0106D",
    "kind": "line",
    "jp": "なるほどね\nわかったよ只深{wait}",
-   "en": "",
+   "en": "I see. Okay, Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01089",
    "kind": "line",
    "jp": "ほんなら、待っとるさかいになぁ{wait}",
-   "en": "",
+   "en": "Then I'll be waitin', y'hear.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@010A8",
    "kind": "line",
    "jp": "九峪はん\nなんぞいらんもん、ありまへんか？\nあったらいただきたいんやけど？{wait}",
-   "en": "",
+   "en": "Kutani-han, got anything you\ndon't need? If ya do, I'd love\nto take it off your hands.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@010D9",
    "kind": "line",
    "jp": "只深、どうした？{wait}",
-   "en": "",
+   "en": "Tadami, what's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@010F0",
    "kind": "line",
    "jp": "いま、城下じゃ\nガラクタ市が人気なんですわ\nで、うちも店出したろ思いまして{wait}",
-   "en": "",
+   "en": "Junk markets are all the rage in\nthe castle town right now. So I\nfigured I'd set up shop too.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@01128",
    "kind": "line",
    "jp": "ほんとのガラクタしか\n扱わないような気がする……{wait}",
-   "en": "",
+   "en": "I get the feeling she'll only be\nselling actual junk...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01150",
    "kind": "line",
    "jp": "九峪はんも、見に来いへんか？\n見てるだけで\n楽し思いまっせ{wait}",
-   "en": "",
+   "en": "Why don't you come take a look\ntoo, Kutani-han? Just browsin'\noughta be fun.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0117B",
    "kind": "line",
    "jp": "わかった、考えとくよ{wait}",
-   "en": "",
+   "en": "Okay, I'll think about it.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01194",
    "kind": "line",
    "jp": "九峪はん\nちょっと、聞いてんか{wait}",
-   "en": "",
+   "en": "Kutani-han, hear me out a sec.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@011AF",
    "kind": "line",
    "jp": "どうしたんだ只深{wait}",
-   "en": "",
+   "en": "What's wrong, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@011C6",
    "kind": "line",
    "jp": "耶麻台国軍、武将人気調査ての\nご存知でっか？{wait}",
-   "en": "",
+   "en": "Ya heard of the Yamatai Army\nGeneral Popularity Poll?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@011F2",
    "kind": "line",
    "jp": "なんだ、それは？{wait}",
-   "en": "",
+   "en": "What's that?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01207",
    "kind": "line",
    "jp": "うちら、実は人気者ですねん\n狗根国と戦っとるんやから\nそうなんやろうけど{wait}",
-   "en": "",
+   "en": "Turns out we're real popular.\nGuess that's 'cause we're\nfightin' Kukone.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@0123C",
    "kind": "line",
    "jp": "まぁ、民衆の支持ってのも\n必要だからな{wait}",
-   "en": "",
+   "en": "Well, we do need the people's\nsupport.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@01263",
    "kind": "line",
    "jp": "九峪はん、そこや！{wait}",
-   "en": "",
+   "en": "Kutani-han, that's just it!{wait}",
    "spk": "36:01CF"
   },
   {
@@ -828,28 +828,28 @@
    "id": "EVENT2/REN_C_06@01287",
    "kind": "line",
    "jp": "あんさんの支持ってのが\n低下の一途をたどってますねん{wait}",
-   "en": "",
+   "en": "Your support's been droppin' and\ndroppin', y'know.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT2/REN_C_06@012B0",
    "kind": "line",
    "jp": "な、なんだって……{wait}",
-   "en": "",
+   "en": "Wh-what did you say...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@012C6",
    "kind": "line",
    "jp": "耶麻台国軍の総大将が\n不人気じゃあきまへん{wait}",
-   "en": "",
+   "en": "The commander of the Yamatai\nArmy can't be unpopular.{wait}",
    "spk": "36:01CF"
   },
   {
    "id": "EVENT2/REN_C_06@012F0",
    "kind": "line",
    "jp": "こうなったら緊急手段しかおまへん\n営業にでかけまひょ\nうちもお供しますさかい{wait}",
-   "en": "",
+   "en": "Ain't nothin' for it but\nemergency measures.{wait}Let's go out and drum up some\nbusiness. I'll tag along with\nya.{wait}",
    "spk": "36:01CF"
   },
   {
@@ -870,49 +870,49 @@
    "id": "EVENT2/REN_C_06@0134D",
    "kind": "line",
    "jp": "実は、最近ちょっとヒマですねん\nなんぞ、みんなで楽しめるような\n遊びってあらへんかな、九峪はん{wait}",
-   "en": "",
+   "en": "Truth is, I've been kinda bored\nlately.{wait}Ain't there some game we could\nall enjoy together, Kutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0138E",
    "kind": "line",
    "jp": "そんなこと\n急に言われてもな……{wait}",
-   "en": "",
+   "en": "You can't just spring that on me\nout of nowhere...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@013AD",
    "kind": "line",
    "jp": "……例えば、九峪はんの世界には\nどないな遊びがあったんでっか？{wait}",
-   "en": "",
+   "en": "...For instance, what kinda\ngames did they have in your\nworld, Kutani-han?{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@013DC",
    "kind": "line",
    "jp": "オレがいた世界の遊び？{wait}",
-   "en": "",
+   "en": "Games from the world I came\nfrom?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@013F8",
    "kind": "line",
    "jp": "そうです\n九峪はんがいた世界の遊びやったら\nうちら、誰も知らへんさかいな{wait}",
-   "en": "",
+   "en": "That's right. Games from your\nold world, Kutani-han... none of\nus'd know 'em.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@0142D",
    "kind": "line",
    "jp": "すぐには思い出せそうに\nないけど……{wait}",
-   "en": "",
+   "en": "I can't think of any right off\nthe bat, but...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@0144F",
    "kind": "line",
    "jp": "ほな、もし思い出したら\nうちを訪ねてや\n待ってるで……{wait}",
-   "en": "",
+   "en": "Then if ya remember any, come\nsee me. I'll be waitin'...{wait}",
    "spk": "36:01C0"
   }
  ]
