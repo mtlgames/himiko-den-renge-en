@@ -191,7 +191,7 @@
    "id": "EVENT2/N0@00568",
    "kind": "line",
    "jp": "重然!?\n重然じゃねえか!!{wait}",
-   "en": "Shigenari!? Well, if it ain't\nShigenari!!{wait}",
+   "en": "Juzen!? Well, if it ain't\nJuzen!!{wait}",
    "spk": "07:0065"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT2/N0@0088A",
    "kind": "line",
    "jp": "盗賊になってから\nいいひとと言われたのは初めてだ\nわしは重然　よろしく頼みもうす{wait}",
-   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Shigenari. I'll serve you\nwell.{wait}",
+   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Juzen. I'll serve you well.{wait}",
    "spk": "14:0125"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT2/N0@00920",
    "kind": "line",
    "jp": "あなたが\n耶麻台国軍の総大将ですな？\nわしは重然と申します{wait}",
-   "en": "You'd be the commander of the\nYamatai army? My name is\nShigenari.{wait}",
+   "en": "You'd be the commander of the\nYamatai army? My name is Juzen.{wait}",
    "spk": "14:0124"
   },
   {
@@ -387,14 +387,14 @@
    "id": "EVENT2/N0@00979",
    "kind": "line",
    "jp": "おや？\nおまえ、重然！\n重然じゃないか！{wait}",
-   "en": "Huh? Hey, Shigenari! Well, if it\nain't Shigenari!{wait}",
+   "en": "Huh? Hey, Juzen! Well, if it\nain't Juzen!{wait}",
    "spk": "07:0065"
   },
   {
    "id": "EVENT2/N0@0099F",
    "kind": "line",
    "jp": "え!?\nあ、頭！{wait}",
-   "en": "Wha!? B-Boss!{wait}",
+   "en": "Wha!? B-boss!{wait}",
    "spk": "14:0124"
   },
   {
@@ -1010,7 +1010,7 @@
    "id": "EVENT2/N0@01693",
    "kind": "line",
    "jp": "星華様のお仲間からの報告では\n壱来城に自然士の男がいるそうです{wait}",
-   "en": "According to a report from\nSeika-sama's allies, there is a\nnature mage at Iki Castle.{wait}",
+   "en": "According to a report from\nSeika-sama's allies, there is a\nnature mage at Ichiki Castle.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT2/N0@01707",
    "kind": "line",
    "jp": "壱来城にいるという自然士ですが\n新たな情報が入りました{wait}",
-   "en": "About the nature mage said to be\nat Iki Castle: new information\nhas come in.{wait}",
+   "en": "About the nature mage said to be\nat Ichiki Castle: new\ninformation has come in.{wait}",
    "spk": "16:012D"
   },
   {
@@ -1444,14 +1444,14 @@
    "id": "EVENT2/N0@020E1",
    "kind": "line",
    "jp": "忌瀬に会いたいの\n取りつぎなさい{wait}",
-   "en": "I wish to see Imase. Announce\nme.{wait}",
+   "en": "I wish to see Kinose. Announce\nme.{wait}",
    "spk": "25:0155"
   },
   {
    "id": "EVENT2/N0@02102",
    "kind": "line",
    "jp": "どちら様です？　忌瀬様に\nどのようなご用件でしょう？{wait}",
-   "en": "Who might you be? What business\ndo you have with Imase-sama?{wait}",
+   "en": "Who might you be? What business\ndo you have with Kinose-sama?{wait}",
    "spk": "47:0200"
   },
   {
@@ -1472,7 +1472,7 @@
    "id": "EVENT2/N0@02186",
    "kind": "line",
    "jp": "それは忌瀬に会ってから話します\nすぐに取りつぎなさい{wait}",
-   "en": "I will explain that once I see\nImase. Announce me at once.{wait}",
+   "en": "I will explain that once I see\nKinose. Announce me at once.{wait}",
    "spk": "25:015B"
   },
   {
@@ -1584,7 +1584,7 @@
    "id": "EVENT2/N0@0243B",
    "kind": "line",
    "jp": "ですが、ただの一兵卒に\n以前のような派手な鎧を\n着せるわけにも……{wait}",
-   "en": "But you could hardly put a mere\nfoot soldier in fancy armour\nlike you used to wear...{wait}",
+   "en": "But you could hardly put a mere\nfoot soldier in fancy armor like\nyou used to wear...{wait}",
    "spk": "26:0180"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT2/N0@024A4",
    "kind": "line",
    "jp": "というわけなのです、忌瀬{wait}",
-   "en": "And that is how things stand,\nImase.{wait}",
+   "en": "And that is how things stand,\nKinose.{wait}",
    "spk": "25:015C"
   },
   {
@@ -1710,7 +1710,7 @@
    "id": "EVENT2/N0@02729",
    "kind": "line",
    "jp": "忌瀬か\nなにか用？{wait}",
-   "en": "Imase? Need something?{wait}",
+   "en": "Kinose? Need something?{wait}",
    "spk": "13:010A"
   },
   {
@@ -1780,14 +1780,14 @@
    "id": "EVENT2/N0@02890",
    "kind": "line",
    "jp": "どういうことだ、忌瀬!?{wait}",
-   "en": "What's going on, Imase!?{wait}",
+   "en": "What's going on, Kinose!?{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/N0@028AB",
    "kind": "line",
    "jp": "この方が耶麻台国軍の\n総大将だと言うの、忌瀬？{wait}",
-   "en": "You're telling me this is the\ncommander of the Yamatai army,\nImase?{wait}",
+   "en": "You're telling me this is the\ncommander of the Yamatai army,\nKinose?{wait}",
    "spk": "25:0157"
   },
   {
@@ -1857,7 +1857,7 @@
    "id": "EVENT2/N0@02A44",
    "kind": "line",
    "jp": "おい、忌瀬\nどういうことか説明してくれ\nなにがなんだかわからないぞ{wait}",
-   "en": "Hey, Imase, explain what's going\non here. I have no idea what's\nhappening.{wait}",
+   "en": "Hey, Kinose, explain what's\ngoing on here. I have no idea\nwhat's happening.{wait}",
    "spk": "13:0114"
   },
   {
@@ -1899,7 +1899,7 @@
    "id": "EVENT2/N0@02B52",
    "kind": "line",
    "jp": "……忌瀬\nちょっと別室で\n待っててくれないか{wait}",
-   "en": "...Imase, could you wait in\nanother room for a bit?{wait}",
+   "en": "...Kinose, could you wait in\nanother room for a bit?{wait}",
    "spk": "13:010B"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT2/N0@02EC2",
    "kind": "line",
    "jp": "鎧は、あたくしが自分で\n選んだものを着ます\nよろしいこと？{wait}",
-   "en": "I shall wear armour of my own\nchoosing. Is that acceptable?{wait}",
+   "en": "I shall wear armor of my own\nchoosing. Is that acceptable?{wait}",
    "spk": "25:015B"
   },
   {
@@ -2137,14 +2137,14 @@
    "id": "EVENT2/N0@02FF3",
    "kind": "line",
    "jp": "あの派手な鎧には見覚えが\nあるような……{wait}",
-   "en": "I believe I have seen that gaudy\narmour somewhere before...{wait}",
+   "en": "I believe I have seen that gaudy\narmor somewhere before...{wait}",
    "spk": "03:0044"
   },
   {
    "id": "EVENT2/N0@03018",
    "kind": "line",
    "jp": "おおう、派手な色使い\nああいうの、色モノ言うか？{wait}",
-   "en": "Ooh, very flashy colours! That\nkind, you call \"colourful\ncharacter\"?{wait}",
+   "en": "Ooh, very flashy colors! That\nkind, you call \"colorful\ncharacter\"?{wait}",
    "spk": "10:00F4"
   },
   {
@@ -2172,7 +2172,7 @@
    "id": "EVENT2/N0@030A1",
    "kind": "line",
    "jp": "すっごい鎧\n修理代、ようけかかりそやなあ{wait}",
-   "en": "Some armour! Bet repairs on\nthat'd cost a fortune, y'know.{wait}",
+   "en": "Some armor! Bet repairs on\nthat'd cost a fortune, y'know.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2249,7 +2249,7 @@
    "id": "EVENT2/N0@0326C",
    "kind": "line",
    "jp": "鎧の修理代、自前にして欲しなあ{wait}",
-   "en": "I'd sure like her to pay for her\nown armour repairs, y'know.{wait}",
+   "en": "I'd sure like her to pay for her\nown armor repairs, y'know.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT2/N0@03559",
    "kind": "line",
    "jp": "忌瀬、永閃と永楽の所在は\nどうなっているの？{wait}",
-   "en": "Imase, what news is there on\nwhere Eisen and Eiraku are?{wait}",
+   "en": "Kinose, what news is there on\nwhere Eisen and Eiraku are?{wait}",
    "spk": "25:016A"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT2/N0@0364F",
    "kind": "line",
    "jp": "あたくしはね、忌瀬\n東山を倒せればそれでいいの{wait}",
-   "en": "Listen, Imase. All I want is to\ndefeat Higashiyama.{wait}",
+   "en": "Listen, Kinose. All I want is to\ndefeat Higashiyama.{wait}",
    "spk": "25:0177"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT2/N0@0423D",
    "kind": "line",
    "jp": "戦争は天界に有利に進みました{wait}",
-   "en": "The war went in Heaven's favour.{wait}",
+   "en": "The war went in Heaven's favor.{wait}",
    "spk": "32:FFFF"
   },
   {
@@ -5656,7 +5656,7 @@
    "id": "EVENT2/N0@0B1BB",
    "kind": "line",
    "jp": "ランチジャー\n羽江が発明した弁当箱\n爆発する可能性もあるとか{wait}",
-   "en": "Lunch Jar\nA lunch box Hae invented. Rumor\nhas it, it might explode.{wait}",
+   "en": "Lunch Jar A lunch box Ue\ninvented. Rumor has it, it might\nexplode.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -5670,7 +5670,7 @@
    "id": "EVENT2/N0@0B23B",
    "kind": "line",
    "jp": "ハンガー\n羽江が発明した世界最古の\nハンガーで、武器として使用する{wait}",
-   "en": "Hanger\nHae's invention: the world's\noldest hanger. Used as a weapon.{wait}",
+   "en": "Hanger Ue's invention: the\nworld's oldest hanger. Used as a\nweapon.{wait}",
    "spk": "FF:FFFF"
   },
   {

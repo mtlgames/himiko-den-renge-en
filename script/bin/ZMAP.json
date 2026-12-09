@@ -812,7 +812,7 @@
   {
    "id": "ZMAP@800923A8",
    "jp": "タカトラ",
-   "en": "Suko",
+   "en": "Takatora",
    "max": 12,
    "refs": [
     "ptr@800C9260"
@@ -821,7 +821,7 @@
   {
    "id": "ZMAP@800923B4",
    "jp": "嵩虎",
-   "en": "Suko",
+   "en": "Takatora",
    "max": 8,
    "refs": [
     "ptr@800C925C"
@@ -902,7 +902,7 @@
   {
    "id": "ZMAP@800923FC",
    "jp": "キノセ",
-   "en": "Imase",
+   "en": "Kinose",
    "max": 8,
    "refs": [
     "ptr@800C9224"
@@ -911,7 +911,7 @@
   {
    "id": "ZMAP@80092404",
    "jp": "忌瀬",
-   "en": "Imase",
+   "en": "Kinose",
    "max": 8,
    "refs": [
     "ptr@800C9220"
@@ -938,7 +938,7 @@
   {
    "id": "ZMAP@8009241C",
    "jp": "ジュウゼン",
-   "en": "Shigenari",
+   "en": "Juzen",
    "max": 12,
    "refs": [
     "ptr@800C920C"
@@ -947,7 +947,7 @@
   {
    "id": "ZMAP@80092428",
    "jp": "重然",
-   "en": "Shigenari",
+   "en": "Juzen",
    "max": 8,
    "refs": [
     "ptr@800C9208"
@@ -992,7 +992,7 @@
   {
    "id": "ZMAP@80092458",
    "jp": "カンヤ",
-   "en": "Shizutani",
+   "en": "Kanya",
    "max": 8,
    "refs": [
     "ptr@800C91E8"
@@ -1001,7 +1001,7 @@
   {
    "id": "ZMAP@80092460",
    "jp": "閑谷",
-   "en": "Shizutani",
+   "en": "Kanya",
    "max": 8,
    "refs": [
     "ptr@800C91E4"
@@ -1104,7 +1104,7 @@
   {
    "id": "ZMAP@800924C4",
    "jp": "ミヅチ",
-   "en": "Mido",
+   "en": "Mizuchi",
    "max": 8,
    "refs": [
     "ptr@800C91A0"
@@ -1113,7 +1113,7 @@
   {
    "id": "ZMAP@800924CC",
    "jp": "魅土",
-   "en": "Mido",
+   "en": "Mizuchi",
    "max": 8,
    "refs": [
     "ptr@800C919C"
@@ -1176,7 +1176,7 @@
   {
    "id": "ZMAP@80092504",
    "jp": "ウエ",
-   "en": "Hae",
+   "en": "Ue",
    "max": 8,
    "refs": [
     "ptr@800C9170"
@@ -1185,7 +1185,7 @@
   {
    "id": "ZMAP@8009250C",
    "jp": "羽江",
-   "en": "Hae",
+   "en": "Ue",
    "max": 8,
    "refs": [
     "ptr@800C916C"
@@ -1788,7 +1788,7 @@
   {
    "id": "ZMAP@80092774",
    "jp": "イチキ",
-   "en": "Iki",
+   "en": "Ichiki",
    "max": 8,
    "refs": [
     "ptr@800C92F0"
@@ -1797,7 +1797,7 @@
   {
    "id": "ZMAP@8009277C",
    "jp": "壱来城",
-   "en": "Iki",
+   "en": "Ichiki",
    "max": 8,
    "refs": [
     "ptr@800C92EC"
@@ -1824,7 +1824,7 @@
   {
    "id": "ZMAP@80092794",
    "jp": "シビ",
-   "en": "Shio",
+   "en": "Shibi",
    "max": 8,
    "refs": [
     "ptr@800C92D8"
@@ -1833,7 +1833,7 @@
   {
    "id": "ZMAP@8009279C",
    "jp": "四尾城",
-   "en": "Shio",
+   "en": "Shibi",
    "max": 8,
    "refs": [
     "ptr@800C92D4"
@@ -3162,7 +3162,7 @@
   {
    "id": "ZMAP@80093104",
    "jp": "嵩虎の鎧",
-   "en": "Suko's Armor",
+   "en": "Takatora Mail",
    "max": 12,
    "refs": [
     "ptr@800C974C"
@@ -3207,7 +3207,7 @@
   {
    "id": "ZMAP@80093140",
    "jp": "忌瀬の服",
-   "en": "Imase's Garb",
+   "en": "Kinose's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9738"
@@ -3225,7 +3225,7 @@
   {
    "id": "ZMAP@80093158",
    "jp": "重然の服",
-   "en": "Shigenari Kit",
+   "en": "Juzen's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9730"
@@ -3252,7 +3252,7 @@
   {
    "id": "ZMAP@80093180",
    "jp": "閑谷の服",
-   "en": "Shizutani Kit",
+   "en": "Kanya's Garb",
    "max": 12,
    "refs": [
     "ptr@800C9724"
@@ -3308,7 +3308,7 @@
   {
    "id": "ZMAP@800931C8",
    "jp": "魅土の服",
-   "en": "Mido's Garb",
+   "en": "Mizuchi Garb",
    "max": 12,
    "refs": [
     "ptr@800C970C"

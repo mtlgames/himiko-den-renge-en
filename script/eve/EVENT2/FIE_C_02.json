@@ -1171,7 +1171,7 @@
    "id": "EVENT2/FIE_C_02@01FF7",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2298,7 +2298,7 @@
    "id": "EVENT2/FIE_C_02@035D0",
    "kind": "line",
    "jp": "そ、そんなことないよ{wait}",
-   "en": "N-No, that's not it!{wait}",
+   "en": "N-no, that's not it!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5056,7 +5056,7 @@
    "id": "EVENT2/FIE_C_02@06A5D",
    "kind": "line",
    "jp": "ご、ごめん\nそういえば、志野は……{wait}",
-   "en": "S-Sorry. Now that I think about\nit, Shino, you...{wait}",
+   "en": "S-sorry. Now that I think about\nit, Shino, you...{wait}",
    "spk": "13:FFFF"
   },
   {

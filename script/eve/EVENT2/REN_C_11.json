@@ -128,7 +128,7 @@
    "id": "EVENT2/REN_C_11@00602",
    "kind": "line",
    "jp": "あ、ありがとうございます\nわたし、九峪さまが来るのを\nお待ちしてます！{wait}",
-   "en": "Th-Thank you very much! I'll be\nwaiting for you to come,\nKutani-sama!{wait}",
+   "en": "Th-thank you very much! I'll be\nwaiting for you to come,\nKutani-sama!{wait}",
    "spk": "0A:009F"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT2/REN_C_11@00D1B",
    "kind": "line",
    "jp": "は、はい！\nよろしくお願いします{wait}",
-   "en": "Y-Yes! Thank you so much!{wait}",
+   "en": "Y-yes! Thank you so much!{wait}",
    "spk": "0A:00A3"
   },
   {
@@ -576,7 +576,7 @@
    "id": "EVENT2/REN_C_11@00E8D",
    "kind": "line",
    "jp": "……い、今の時期\nとても星がきれいなんです……\nそれで……もし……{wait}",
-   "en": "...Th-The stars are really\nbeautiful this time of year...\nSo... if...{wait}",
+   "en": "...Th-the stars are really\nbeautiful this time of year...\nSo... if...{wait}",
    "spk": "0A:00A3"
   },
   {
@@ -779,14 +779,14 @@
    "id": "EVENT2/REN_C_11@012D7",
    "kind": "line",
    "jp": "やだぁ\nわたしは羽江のつきそいで\n行ったんです{wait}",
-   "en": "Oh, stop it! I only went as\nHae's chaperone.{wait}",
+   "en": "Oh, stop it! I only went as Ue's\nchaperone.{wait}",
    "spk": "0A:00A4"
   },
   {
    "id": "EVENT2/REN_C_11@012FB",
    "kind": "line",
    "jp": "う、羽江が出る合コン……!?{wait}",
-   "en": "H-Hae went to a group date...!?{wait}",
+   "en": "H-Ue went to a group date...!?{wait}",
    "spk": "13:FFFF"
   }
  ]

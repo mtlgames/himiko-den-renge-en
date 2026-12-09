@@ -289,7 +289,7 @@
    "id": "EVENT2/FIE_C_04@00A3B",
    "kind": "line",
    "jp": "やあ、藤那に閑谷{wait}",
-   "en": "Hey, Fujina, Shizutani.{wait}",
+   "en": "Hey, Fujina, Kanya.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT2/FIE_C_04@00B69",
    "kind": "line",
    "jp": "閑谷\nあきらめて飲んじゃえよ{wait}",
-   "en": "Shizutani, just give up and\ndrink it.{wait}",
+   "en": "Kanya, just give up and drink\nit.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT2/FIE_C_04@01C5A",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1269,14 +1269,14 @@
    "id": "EVENT2/FIE_C_04@021D6",
    "kind": "line",
    "jp": "閑谷か\nそうだな\nどうせ酒びたりなんだろうからな{wait}",
-   "en": "Oh, Shizutani. Yeah, you're\nright. She's probably soaked in\nsake all day anyway.{wait}",
+   "en": "Oh, Kanya. Yeah, you're right.\nShe's probably soaked in sake\nall day anyway.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@021FF",
    "kind": "line",
    "jp": "おまえはだまってろ、閑谷\nそれにいつもそうだとは\n限らないぞ{wait}",
-   "en": "You keep quiet, Shizutani.\nBesides, I'm not always like\nthat.{wait}",
+   "en": "You keep quiet, Kanya. Besides,\nI'm not always like that.{wait}",
    "spk": "06:005B"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT2/FIE_C_04@03216",
    "kind": "line",
    "jp": "閑谷しかいないの？\n藤那は？{wait}",
-   "en": "Just you, Shizutani? Where's\nFujina?{wait}",
+   "en": "Just you, Kanya? Where's Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT2/FIE_C_04@04069",
    "kind": "line",
    "jp": "藤那、話があるんだ\n……えっ？\n藤那が閑谷をひざまくらしてる！{wait}",
-   "en": "Fujina, I wanted to talk...\nHuh!? Shizutani's resting his\nhead on Fujina's lap!{wait}",
+   "en": "Fujina, I wanted to talk...\nHuh!? Kanya's resting his head\non Fujina's lap!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2865,7 +2865,7 @@
    "id": "EVENT2/FIE_C_04@04143",
    "kind": "line",
    "jp": "素直じゃないな、九峪は\nそれにくらべて、閑谷はカワイイ！\nほらほら{wait}",
-   "en": "You're not very honest, Kutani.\nShizutani, now, is adorable!\nThere, there.{wait}",
+   "en": "You're not very honest, Kutani.\nKanya, now, is adorable! There,\nthere.{wait}",
    "spk": "06:0063"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT2/FIE_C_04@041CB",
    "kind": "line",
    "jp": "あーあ、藤那は閑谷のものか\nま、これからも耶麻台国復興には\n協力してくれよ{wait}",
-   "en": "Man, so Fujina belongs to\nShizutani. Still, keep helping\nus restore Yamatai.{wait}",
+   "en": "Man, so Fujina belongs to Kanya.\nStill, keep helping us restore\nYamatai.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2914,7 +2914,7 @@
    "id": "EVENT2/FIE_C_04@0422F",
    "kind": "line",
    "jp": "……\n（あーあ、閑谷に同情されるとは）{wait}",
-   "en": "...\n(Great, now Shizutani's feeling\nsorry for me.){wait}",
+   "en": "... (Great, now Kanya's feeling\nsorry for me.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT2/FIE_C_04@0432C",
    "kind": "line",
    "jp": "こっちこそ、閑谷から聞いて\n驚いたよ　藤那が命がけで\nオレを守ってくれたんだってね{wait}",
-   "en": "Same here, Fujina. Shizutani\ntold me you risked your life to\nprotect me. I was stunned.{wait}",
+   "en": "Same here, Fujina. Kanya told me\nyou risked your life to protect\nme. I was stunned.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3033,7 +3033,7 @@
    "id": "EVENT2/FIE_C_04@04489",
    "kind": "line",
    "jp": "くぉーらぁー閑谷ぁ！\nこのあたしを待たせるなんて\nずいぶんといい度胸だね{wait}",
-   "en": "Oiii, Shizutaniii! Keeping ME\nwaiting? You've got some nerve!{wait}",
+   "en": "Oiii, Kanyaaa! Keeping ME\nwaiting? You've got some nerve!{wait}",
    "spk": "06:005B"
   },
   {
@@ -3061,14 +3061,14 @@
    "id": "EVENT2/FIE_C_04@04521",
    "kind": "line",
    "jp": "おい、藤那\nあいかわらずだな\nあんまり閑谷をこき使うなよ{wait}",
-   "en": "Hey, Fujina. Same as always,\nhuh? Don't work Shizutani so\nhard.{wait}",
+   "en": "Hey, Fujina. Same as always,\nhuh? Don't work Kanya so hard.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@04547",
    "kind": "line",
    "jp": "だいたい藤那は閑谷のこと\nどう思ってるんだ？{wait}",
-   "en": "Anyway, Fujina, how do you feel\nabout Shizutani?{wait}",
+   "en": "Anyway, Fujina, how do you feel\nabout Kanya?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3103,14 +3103,14 @@
    "id": "EVENT2/FIE_C_04@0462A",
    "kind": "line",
    "jp": "弟と思えばこそ\nいろいろ使ってやっているのだ\n閑谷も喜んでいるはずさ{wait}",
-   "en": "I work him hard BECAUSE he's\nlike a little brother. Shizutani\nloves it, I'm sure.{wait}",
+   "en": "I work him hard BECAUSE he's\nlike a little brother. Kanya\nloves it, I'm sure.{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@0465B",
    "kind": "line",
    "jp": "そうかなぁ\n閑谷……\nかわいそう……{wait}",
-   "en": "You think so...?\nShizutani...\nPoor guy...{wait}",
+   "en": "You think so...? Kanya... Poor\nguy...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3159,14 +3159,14 @@
    "id": "EVENT2/FIE_C_04@0476C",
    "kind": "line",
    "jp": "まあ、閑谷もただ藤那に\n使われてるだけじゃだめだぜ\n使うくらいにならないとな{wait}",
-   "en": "Well, Shizutani, you can't just\nlet Fujina use you. You've gotta\nuse her back.{wait}",
+   "en": "Well, Kanya, you can't just let\nFujina use you. You've gotta use\nher back.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@047A7",
    "kind": "line",
    "jp": "九峪も閑谷のように使ってやろうか{wait}",
-   "en": "How about I use you like\nShizutani too, Kutani?{wait}",
+   "en": "How about I use you like Kanya\ntoo, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
@@ -3677,7 +3677,7 @@
    "id": "EVENT2/FIE_C_04@05171",
    "kind": "line",
    "jp": "い、いや\nそれは話の成り行きで……{wait}",
-   "en": "W-Well, that just came up in\nconversation...{wait}",
+   "en": "W-well, that just came up in\nconversation...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3719,7 +3719,7 @@
    "id": "EVENT2/FIE_C_04@05201",
    "kind": "line",
    "jp": "なんだ閑谷、また酒の買い出しか？{wait}",
-   "en": "Hey, Shizutani. Out buying sake\nagain?{wait}",
+   "en": "Hey, Kanya. Out buying sake\nagain?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3740,14 +3740,14 @@
    "id": "EVENT2/FIE_C_04@05260",
    "kind": "line",
    "jp": "藤那、いつもいつも閑谷に\nこんなことさせて\nかわいそうじゃないか{wait}",
-   "en": "Fujina, you always make\nShizutani do this stuff. Don't\nyou feel sorry for him?{wait}",
+   "en": "Fujina, you always make Kanya do\nthis stuff. Don't you feel sorry\nfor him?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05292",
    "kind": "line",
    "jp": "ふん、どうせ閑谷だ\nいいじゃないか{wait}",
-   "en": "Hmph. It's only Shizutani.\nWhat's the harm?{wait}",
+   "en": "Hmph. It's only Kanya. What's\nthe harm?{wait}",
    "spk": "06:0051"
   },
   {
@@ -3761,28 +3761,28 @@
    "id": "EVENT2/FIE_C_04@052C0",
    "kind": "choice",
    "jp": "閑谷を鍛えてるとでも言うのか？\n閑谷を手伝ってやろうか？\n閑谷がかわいそうじゃないか",
-   "en": "Toughening Shizutani up, huh?\nShould I help Shizutani out?\nPoor Shizutani, don't you think?",
+   "en": "Toughening Kanya up, huh?\nShould I help Kanya out?\nPoor Kanya, don't you think?",
    "wide": "2,4-9,11-14,18,21-27,31-36,38-41"
   },
   {
    "id": "EVENT2/FIE_C_04@05330",
    "kind": "line",
    "jp": "よくわかったな　九峪\n閑谷は自分一人じゃ\nなにもできないからな{wait}",
-   "en": "Sharp of you, Kutani. Shizutani\ncan't do a thing on his own.{wait}",
+   "en": "Sharp of you, Kutani. Kanya\ncan't do a thing on his own.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05361",
    "kind": "line",
    "jp": "あたしが閑谷を鍛えて\n独り立ちできるように\nしてるのさ{wait}",
-   "en": "I'm toughening Shizutani up so\nhe can stand on his own two\nfeet.{wait}",
+   "en": "I'm toughening Kanya up so he\ncan stand on his own two feet.{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@0538A",
    "kind": "line",
    "jp": "なるほど、確かに\n閑谷は藤那に寄りかかってるよな{wait}",
-   "en": "I see. Shizutani does lean on\nyou a lot, Fujina.{wait}",
+   "en": "I see. Kanya does lean on you a\nlot, Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3810,14 +3810,14 @@
    "id": "EVENT2/FIE_C_04@0544C",
    "kind": "line",
    "jp": "ふん、閑谷がやりたいと言うのだ\nやらせておけばいいではないか{wait}",
-   "en": "Hmph. Shizutani says he wants to\ndo it. Why not let him?{wait}",
+   "en": "Hmph. Kanya says he wants to do\nit. Why not let him?{wait}",
    "spk": "06:005A"
   },
   {
    "id": "EVENT2/FIE_C_04@05476",
    "kind": "line",
    "jp": "そう言われても\n閑谷が一人で苦労してるように\n見えてしまうからな{wait}",
-   "en": "Even so, it just looks like\nShizutani's struggling all by\nhimself.{wait}",
+   "en": "Even so, it just looks like\nKanya's struggling all by\nhimself.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3838,21 +3838,21 @@
    "id": "EVENT2/FIE_C_04@054CB",
    "kind": "line",
    "jp": "実際に苦労させているのだ\n閑谷を鍛えるためにな{wait}",
-   "en": "I'm actually MAKING him\nstruggle. To toughen Shizutani\nup.{wait}",
+   "en": "I'm actually MAKING him\nstruggle. To toughen Kanya up.{wait}",
    "spk": "06:005C"
   },
   {
    "id": "EVENT2/FIE_C_04@054F2",
    "kind": "line",
    "jp": "そ、そうか……{wait}",
-   "en": "O-Oh, I see...{wait}",
+   "en": "O-oh, I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@05513",
    "kind": "line",
    "jp": "九峪にはそう見えるのかもしれんな\nだが、ほんとうに九峪は\n閑谷のことを思っているのか{wait}",
-   "en": "Maybe that's how it looks to\nyou, Kutani. But do you truly\ncare about Shizutani?{wait}",
+   "en": "Maybe that's how it looks to\nyou, Kutani. But do you truly\ncare about Kanya?{wait}",
    "spk": "06:005C"
   },
   {
@@ -3866,7 +3866,7 @@
    "id": "EVENT2/FIE_C_04@05562",
    "kind": "line",
    "jp": "酒を調達してくるというのは\n閑谷があたしに約束したことだ{wait}",
-   "en": "Getting the sake is something\nShizutani promised me.{wait}",
+   "en": "Getting the sake is something\nKanya promised me.{wait}",
    "spk": "06:005C"
   },
   {
@@ -3880,7 +3880,7 @@
    "id": "EVENT2/FIE_C_04@055C1",
    "kind": "line",
    "jp": "そのために苦労してるのを\n同情するのは\nかえって閑谷に悪くないか？{wait}",
-   "en": "If you pity him for struggling\nto do that, isn't that actually\nunfair to Shizutani?{wait}",
+   "en": "If you pity him for struggling\nto do that, isn't that actually\nunfair to Kanya?{wait}",
    "spk": "06:005C"
   },
   {
@@ -4006,7 +4006,7 @@
    "id": "EVENT2/FIE_C_04@05885",
    "kind": "line",
    "jp": "ふん、その程度か\n閑谷、行くぞ！{wait}",
-   "en": "Hmph. So that's all I am.\nShizutani, we're going!{wait}",
+   "en": "Hmph. So that's all I am. Kanya,\nwe're going!{wait}",
    "spk": "06:0064"
   },
   {
@@ -4048,7 +4048,7 @@
    "id": "EVENT2/FIE_C_04@05946",
    "kind": "line",
    "jp": "そ、そうか……{wait}",
-   "en": "O-Oh, I see...{wait}",
+   "en": "O-oh, I see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4356,7 +4356,7 @@
    "id": "EVENT2/FIE_C_04@05F8E",
    "kind": "choice",
    "jp": "もっと女王候補らしくしろ！\n藤那、あんなのほっとこうぜ\n閑谷一人で十分だろ？",
-   "en": "Act more like a queen candidate!\nFujina, never mind that one\nIsn't Shizutani enough for you?",
+   "en": "Act more like a queen candidate!\nFujina, never mind that one\nIsn't Kanya enough for you?",
    "wide": "0-3,7-12,16-25,32,35-37"
   },
   {
@@ -4489,7 +4489,7 @@
    "id": "EVENT2/FIE_C_04@0623F",
    "kind": "line",
    "jp": "いやいや、閑谷一人じゃ\n手が足りない部分もあるからな{wait}",
-   "en": "No, no. There are some things\nShizutani can't handle alone.{wait}",
+   "en": "No, no. There are some things\nKanya can't handle alone.{wait}",
    "spk": "06:004E"
   },
   {
@@ -4524,7 +4524,7 @@
    "id": "EVENT2/FIE_C_04@062FE",
    "kind": "line",
    "jp": "こうしてみると\n閑谷って実は被害者かもしれない{wait}",
-   "en": "Seeing this, maybe Shizutani's\nactually the victim here.{wait}",
+   "en": "Seeing this, maybe Kanya's\nactually the victim here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4538,7 +4538,7 @@
    "id": "EVENT2/FIE_C_04@0633B",
    "kind": "line",
    "jp": "い、いや、なにも……{wait}",
-   "en": "N-No, nothing...{wait}",
+   "en": "N-no, nothing...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4559,7 +4559,7 @@
    "id": "EVENT2/FIE_C_04@0639F",
    "kind": "line",
    "jp": "なんだ閑谷か{wait}",
-   "en": "Oh, it's just you, Shizutani.{wait}",
+   "en": "Oh, it's just you, Kanya.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4601,35 +4601,35 @@
    "id": "EVENT2/FIE_C_04@0647E",
    "kind": "choice",
    "jp": "いや、藤那のことは閑谷にまかす\n藤那の努力は公表されるべきだ\n藤那だけをひいきできないよ",
-   "en": "Nah, she's your job, Shizutani\nFujina's efforts should be known\nI can't favor just Fujina",
+   "en": "Nah, she's your job, Kanya\nFujina's efforts should be known\nI can't favor just Fujina",
    "wide": "0-2,5-8,11-14,18,21,24-26,28-29,33-43"
   },
   {
    "id": "EVENT2/FIE_C_04@064F2",
    "kind": "line",
    "jp": "そ、そんな{wait}",
-   "en": "B-But...{wait}",
+   "en": "B-but...{wait}",
    "spk": "34:01AD"
   },
   {
    "id": "EVENT2/FIE_C_04@06500",
    "kind": "line",
    "jp": "いや、閑谷だからこそできるんだ\nあくまでもオレは総大将だからな{wait}",
-   "en": "No, it's something only you can\ndo, Shizutani. I'm the\ncommander, after all.{wait}",
+   "en": "No, it's something only you can\ndo, Kanya. I'm the commander,\nafter all.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_04@06531",
    "kind": "line",
    "jp": "閑谷がどうかしたのかい？{wait}",
-   "en": "What's up with Shizutani?{wait}",
+   "en": "What's up with Kanya?{wait}",
    "spk": "06:004E"
   },
   {
    "id": "EVENT2/FIE_C_04@06548",
    "kind": "line",
    "jp": "あ、藤那\nい、いや、ちょっと……{wait}",
-   "en": "Oh, Fujina. N-Nothing, just...{wait}",
+   "en": "Oh, Fujina. N-nothing, just...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4699,7 +4699,7 @@
    "id": "EVENT2/FIE_C_04@066B5",
    "kind": "line",
    "jp": "ふん、閑谷が頼んだのか……{wait}",
-   "en": "Hmph. Shizutani asked you to,\ndid he...{wait}",
+   "en": "Hmph. Kanya asked you to, did\nhe...{wait}",
    "spk": "06:005A"
   },
   {
@@ -4713,7 +4713,7 @@
    "id": "EVENT2/FIE_C_04@06705",
    "kind": "line",
    "jp": "あ、ああ……{wait}",
-   "en": "Y-Yeah...{wait}",
+   "en": "Y-yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4727,7 +4727,7 @@
    "id": "EVENT2/FIE_C_04@06732",
    "kind": "line",
    "jp": "わ、わかった……{wait}",
-   "en": "G-Got it...{wait}",
+   "en": "G-got it...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4797,7 +4797,7 @@
    "id": "EVENT2/FIE_C_04@068AF",
    "kind": "line",
    "jp": "閑谷……\n藤那に誤解されちゃった\nじゃないか……{wait}",
-   "en": "Shizutani... Now Fujina's got\nthe wrong idea...{wait}",
+   "en": "Kanya... Now Fujina's got the\nwrong idea...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4825,7 +4825,7 @@
    "id": "EVENT2/FIE_C_04@06944",
    "kind": "line",
    "jp": "よう、閑谷\n藤那を見なかったかい？{wait}",
-   "en": "Hey, Shizutani. Seen Fujina?{wait}",
+   "en": "Hey, Kanya. Seen Fujina?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4951,7 +4951,7 @@
    "id": "EVENT2/FIE_C_04@06BF8",
    "kind": "line",
    "jp": "いや、別に\nそんなつもりじゃないけど……{wait}",
-   "en": "N-No, I didn't mean it like\nthat...{wait}",
+   "en": "N-no, I didn't mean it like\nthat...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4993,7 +4993,7 @@
    "id": "EVENT2/FIE_C_04@06CA4",
    "kind": "line",
    "jp": "……お、そうだ、閑谷！{wait}",
-   "en": "...Oh, right, Shizutani!{wait}",
+   "en": "...Oh, right, Kanya!{wait}",
    "spk": "06:0053"
   },
   {
@@ -5028,7 +5028,7 @@
    "id": "EVENT2/FIE_C_04@06D47",
    "kind": "line",
    "jp": "……がんばれよ、閑谷{wait}",
-   "en": "...Hang in there, Shizutani.{wait}",
+   "en": "...Hang in there, Kanya.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5056,7 +5056,7 @@
    "id": "EVENT2/FIE_C_04@06DC0",
    "kind": "line",
    "jp": "どうしたんだ閑谷\n大声出したりなんかして？{wait}",
-   "en": "What's wrong, Shizutani? What's\nwith all the yelling?{wait}",
+   "en": "What's wrong, Kanya? What's with\nall the yelling?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5091,7 +5091,7 @@
    "id": "EVENT2/FIE_C_04@06E62",
    "kind": "choice",
    "jp": "それは兵士が正しいだろ\n言い分は閑谷にあるな\n閑谷、おまえはだまってろ！",
-   "en": "The soldiers have a point\nShizutani's in the right here\nShizutani, you keep quiet!",
+   "en": "The soldiers have a point\nKanya's in the right here\nKanya, you keep quiet!",
    "wide": "0-2,5,7-10,13,15,18-21,25-35"
   },
   {
@@ -5154,7 +5154,7 @@
    "id": "EVENT2/FIE_C_04@06FF9",
    "kind": "line",
    "jp": "あ、ありがとうございます\n九峪様{wait}",
-   "en": "Th-Thank you, Kutani-sama.{wait}",
+   "en": "Th-thank you, Kutani-sama.{wait}",
    "spk": "34:01A8"
   },
   {
@@ -5434,7 +5434,7 @@
    "id": "EVENT2/FIE_C_04@075E2",
    "kind": "line",
    "jp": "えっ？　本当かい？\nやったぁ！\n閑谷ぁ、酒もってこい！{wait}",
-   "en": "Huh? Really? Yay! Shizutaniii,\nbring the sake!{wait}",
+   "en": "Huh? Really? Yay! Kanyaaa, bring\nthe sake!{wait}",
    "spk": "06:0051"
   },
   {
@@ -5567,7 +5567,7 @@
    "id": "EVENT2/FIE_C_04@0781D",
    "kind": "line",
    "jp": "ああいうのを\nじごろって言うんだぜ!!{wait}",
-   "en": "Guys like that are what you call\na gigolo!!{wait}",
+   "en": "Guys like that are what you call\na playboy!!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -5588,7 +5588,7 @@
    "id": "EVENT2/FIE_C_04@07890",
    "kind": "line",
    "jp": "やい！　じごろの兄ちゃん\nその姉ちゃんも\n泣かすつもりなんでしょ{wait}",
-   "en": "Hey! Mister Gigolo! You're gonna\nmake that lady cry too, huh?{wait}",
+   "en": "Hey! Mister Playboy! You're\ngonna make that lady cry too,\nhuh?{wait}",
    "spk": "4D:0208"
   },
   {
@@ -5693,14 +5693,14 @@
    "id": "EVENT2/FIE_C_04@07AB0",
    "kind": "choice",
    "jp": "藤那も機嫌をなおせよ\nそうだ！　閑谷もマジメにやれ！\n当たり散らすのはやめろよ",
-   "en": "Fujina, don't be so grumpy\nYeah! Shizutani, shape up!\nQuit taking it out on him",
+   "en": "Fujina, don't be so grumpy\nYeah! Kanya, shape up!\nQuit taking it out on him",
    "wide": "2,5-9,11-15,18-19,21-25,28-29,31-38"
   },
   {
    "id": "EVENT2/FIE_C_04@07B1A",
    "kind": "line",
    "jp": "そういう言い方をしたら\nあたしが閑谷を\nいじめているみたいじゃないか！{wait}",
-   "en": "Talking like that makes it sound\nlike I'm bullying Shizutani!{wait}",
+   "en": "Talking like that makes it sound\nlike I'm bullying Kanya!{wait}",
    "spk": "06:005C"
   },
   {
@@ -5812,7 +5812,7 @@
    "id": "EVENT2/FIE_C_04@07D4A",
    "kind": "line",
    "jp": "そ、それは無理だけど……\nおごってやるからさ\n機嫌をなおせよ{wait}",
-   "en": "W-Well, I can't do that... but\nI'll treat you, so cheer up.{wait}",
+   "en": "W-well, I can't do that... but\nI'll treat you, so cheer up.{wait}",
    "spk": "13:FFFF"
   },
   {

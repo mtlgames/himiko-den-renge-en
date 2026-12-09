@@ -187,9 +187,47 @@ def rename(pairs):
     print(f"{name}: {len(ids)} lines; check, then merge {name} --overwrite --no-copies")
 
 
+STUTTER = re.compile(r"\b([A-Z][a-z]{0,2})-([A-Z])([a-z']+)")
+
+
+def stutter():
+    """Style rule (glossary Style rules): a stutter is lowercase after the hyphen ("Wh-what", "S-sorry"); "I-I"
+    and names ("K-Kutani-sama") keep their capital. One fix batch, every copy listed; merge --overwrite
+    --no-copies."""
+    entries, cells = B.index(), latest_out()
+    keep = {"OK", "Mother", "Father"} | {w for _, ens, _ in B.glossary() for en in ens
+                                         for w in re.findall(r"[A-Z][a-z']+", en)}
+
+    def fix(m):
+        word = m[2] + m[3]
+        # I'll / I'm, a name or a name stretched ("Tadamiii")
+        if (m[2] == "I" and m[3][0] == "'") or any(word == k or (word.startswith(k) and len(k) >= 2 and
+                                                   set(word[len(k):]) <= set(k[-1])) for k in keep):
+            return m[0]
+        if not word.lower().startswith(m[1].lower()):
+            return m[0]
+        return f"{m[1]}-{m[2].lower()}{m[3]}"
+    rows = []
+    for i, e in entries.items():
+        if e.get("en"):
+            cur = current(e, cells.get(i))
+            new = STUTTER.sub(fix, cur)
+            if new != cur:
+                rows.append((i, new))
+    if not rows:
+        return print("no stutters to fix")
+    n = max(int(p.stem[1:]) for p in B.existing()) + 1
+    name = f"b{n:03d}"
+    write_batch(name, [i for i, _ in rows], "# Stutter capitals: lowercase after the hyphen (polish.py stutter)\n",
+                entries, cells)
+    (B.TL / f"{name}.out.tsv").write_text("".join(f"{i}\t{en}\n" for i, en in rows), encoding="utf-8",
+                                          newline="\n")
+    print(f"{name}: {len(rows)} lines; check, then merge {name} --overwrite --no-copies")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "dispatch"])
+    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "stutter", "dispatch"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--jobs", type=int, default=2)
     ap.add_argument("--model", default="opus")
@@ -201,6 +239,8 @@ def main():
         return sweep(*a.names, a.field)
     if a.cmd == "rename":
         return rename(a.names)
+    if a.cmd == "stutter":
+        return stutter()
     T.REPORTS.mkdir(parents=True, exist_ok=True)
     T.agent_file()
     todo = [b for b in a.names if not T.passes(b)]

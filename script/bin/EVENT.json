@@ -259,7 +259,7 @@
   {
    "id": "EVENT@80091BDC",
    "jp": "四尾",
-   "en": "Shio",
+   "en": "Shibi",
    "max": 8,
    "refs": [
     "ptr@80091CB0"
@@ -277,7 +277,7 @@
   {
    "id": "EVENT@80091BEC",
    "jp": "壱来",
-   "en": "Iki",
+   "en": "Ichiki",
    "max": 8,
    "refs": [
     "ptr@80091CB8"
@@ -949,7 +949,7 @@
   {
    "id": "EVENT@8009253C",
    "jp": "羽江が発明した世界最古の　　{0A}ハンガーで武器として使用する",
-   "en": "Hae invented the world's{0A}oldest hanger. For fighting.",
+   "en": "Ue invented the world's{0A}oldest hanger. For fighting.",
    "max": 60,
    "refs": [
     "ptr@800BAB20"
@@ -967,7 +967,7 @@
   {
    "id": "EVENT@80092584",
    "jp": "羽江が発明した弁当箱　　　　{0A}爆発する可能性もあるとか",
-   "en": "A lunch box Hae invented.{0A}Word is it might explode.",
+   "en": "A lunch box Ue invented.{0A}Word is it might explode.",
    "max": 56,
    "refs": [
     "ptr@800BAB18"

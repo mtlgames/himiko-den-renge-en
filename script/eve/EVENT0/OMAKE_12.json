@@ -109,7 +109,7 @@
    "id": "EVENT0/OMAKE_12@0031D",
    "kind": "line",
    "jp": "よう、羽江\n約束通り、絨毯に乗りに来たぞ{wait}",
-   "en": "Hey, Hae. I came to ride the\ncarpet, like I promised.{wait}",
+   "en": "Hey, Ue. I came to ride the\ncarpet, like I promised.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -123,7 +123,7 @@
    "id": "EVENT0/OMAKE_12@003B6",
    "kind": "line",
    "jp": "へへ、まあ、羽江の頼みだからな\nところで、そこに見えるのが\nうわさの絨毯か？{wait}",
-   "en": "Heh, well, you asked me, Hae.\nSo, is that the famous carpet\nover there?{wait}",
+   "en": "Heh, well, you asked me, Ue. So,\nis that the famous carpet over\nthere?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -158,7 +158,7 @@
    "id": "EVENT0/OMAKE_12@005D5",
    "kind": "line",
    "jp": "調子いいじゃん！\nそれにしても、本当に飛ぶなんて\n羽江はすごいんだな{wait}",
-   "en": "It's flying great! Man, I can't\nbelieve it really flies. You're\namazing, Hae.{wait}",
+   "en": "It's flying great! Man, I can't\nbelieve it really flies. You're\namazing, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -186,7 +186,7 @@
    "id": "EVENT0/OMAKE_12@006CF",
    "kind": "line",
    "jp": "う、羽江さん？\nあの煙は？{wait}",
-   "en": "Uh, H-Hae-san? What's that\nsmoke?{wait}",
+   "en": "Uh, H-Ue-san? What's that smoke?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -207,14 +207,14 @@
    "id": "EVENT0/OMAKE_12@00735",
    "kind": "line",
    "jp": "えーん\n羽江、わかんな～い～{wait}",
-   "en": "Waaah! Hae doesn't knooow!{wait}",
+   "en": "Waaah! Ue doesn't knooow!{wait}",
    "spk": "0B:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_12@00750",
    "kind": "line",
    "jp": "そ、そんな、無責任な……\nって、どわーー！{wait}",
-   "en": "Th-That's so irresponsible...\nWhoaaa!{wait}",
+   "en": "Th-that's so irresponsible...\nWhoaaa!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -263,14 +263,14 @@
    "id": "EVENT0/OMAKE_12@00A2E",
    "kind": "line",
    "jp": "（羽江の試作機に乗るのは\n　考えたほうがいいかもな……）{wait}",
-   "en": "(Maybe I should think twice\nbefore riding Hae's\nprototypes...){wait}",
+   "en": "(Maybe I should think twice\nbefore riding Ue's\nprototypes...){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_12@00B96",
    "kind": "line",
    "jp": "羽江？\nお菓子できた？{wait}",
-   "en": "Hae? Are the sweets done?{wait}",
+   "en": "Ue? Are the sweets done?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -291,14 +291,14 @@
    "id": "EVENT0/OMAKE_12@00C38",
    "kind": "line",
    "jp": "え？\nふ、うああっ!?{wait}",
-   "en": "Huh? Wh-Whoaaa!?{wait}",
+   "en": "Huh? Wh-whoaaa!?{wait}",
    "spk": "0B:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_12@00C8C",
    "kind": "line",
    "jp": "ふ、ふえ～\nせっかく作ったのに……\nううっ……{wait}",
-   "en": "W-Waaah... After all that\nwork... *sniff*...{wait}",
+   "en": "W-waaah... After all that\nwork... *sniff*...{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -417,14 +417,14 @@
    "id": "EVENT0/OMAKE_12@011A8",
    "kind": "line",
    "jp": "うーん\nそれはちょっと\n羽江のイメージじゃないよな{wait}",
-   "en": "Hmm... That's not really you,\nHae.{wait}",
+   "en": "Hmm... That's not really you,\nUe.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_12@011DA",
    "kind": "line",
    "jp": "そ、それはちょっと……\nどこにあったんだよ、そんなの{wait}",
-   "en": "Th-That's a bit much... Where'd\nyou even find that?{wait}",
+   "en": "Th-that's a bit much... Where'd\nyou even find that?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -459,7 +459,7 @@
    "id": "EVENT0/OMAKE_12@012BB",
    "kind": "line",
    "jp": "そうだなー\n羽江にはやっぱりこれだろう{wait}",
-   "en": "Let's see... For you, Hae, it's\ngotta be this one.{wait}",
+   "en": "Let's see... For you, Ue, it's\ngotta be this one.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -508,7 +508,7 @@
    "id": "EVENT0/OMAKE_12@01496",
    "kind": "line",
    "jp": "羽江、あぶないっ！{wait}",
-   "en": "Hae, look out!{wait}",
+   "en": "Ue, look out!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -529,7 +529,7 @@
    "id": "EVENT0/OMAKE_12@01513",
    "kind": "line",
    "jp": "羽江には\nちょっと早いシチュエーションだな{wait}",
-   "en": "A situation like this is a\nlittle too grown-up for Hae.{wait}",
+   "en": "A situation like this is a\nlittle too grown-up for Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -550,7 +550,7 @@
    "id": "EVENT0/OMAKE_12@01705",
    "kind": "line",
    "jp": "なんだか、羽江楽しそうだな{wait}",
-   "en": "You sure look like you're having\nfun, Hae.{wait}",
+   "en": "You sure look like you're having\nfun, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -718,7 +718,7 @@
    "id": "EVENT0/OMAKE_12@01AA2",
    "kind": "line",
    "jp": "やったな、羽江{wait}",
-   "en": "You did it, Hae.{wait}",
+   "en": "You did it, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -739,7 +739,7 @@
    "id": "EVENT0/OMAKE_12@01B12",
    "kind": "line",
    "jp": "うん！　だって、羽江\nず～っと前からスイカ割りって\nやりたかったんだもん！{wait}",
-   "en": "Yup! 'Cause Hae's wanted to do\nwatermelon splitting for a\nloooong time!{wait}",
+   "en": "Yup! 'Cause Ue's wanted to do\nwatermelon splitting for a\nloooong time!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -795,7 +795,7 @@
    "id": "EVENT0/OMAKE_12@01ED8",
    "kind": "line",
    "jp": "あ？\nそ、それは……秘密だよ{wait}",
-   "en": "Huh? Th-That's... a secret.{wait}",
+   "en": "Huh? Th-that's... a secret.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -851,7 +851,7 @@
    "id": "EVENT0/OMAKE_12@02B2D",
    "kind": "line",
    "jp": "……羽江！\nてめーこのやろー！{wait}",
-   "en": "...Hae! Why, you little...!{wait}",
+   "en": "...Ue! Why, you little...!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -865,7 +865,7 @@
    "id": "EVENT0/OMAKE_12@02C7F",
    "kind": "line",
    "jp": "お、おい\nそれはいったい……{wait}",
-   "en": "H-Hey... What on earth is\nthat...?{wait}",
+   "en": "H-hey... What on earth is\nthat...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -900,7 +900,7 @@
    "id": "EVENT0/OMAKE_12@02D71",
    "kind": "line",
    "jp": "えへへへ\n羽江の作った雪之丞\nあまくみないでよ！{wait}",
-   "en": "Ehehehe! Don't underestimate\nHae's Yukinojo!{wait}",
+   "en": "Ehehehe! Don't underestimate\nUe's Yukinojo!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -921,7 +921,7 @@
    "id": "EVENT0/OMAKE_12@03A91",
    "kind": "line",
    "jp": "まあ、たまには\n羽江の相手をしてやっても\nいいかなぁって思ってね{wait}",
-   "en": "Well, I figured it'd be okay to\nplay with you once in a while,\nHae.{wait}",
+   "en": "Well, I figured it'd be okay to\nplay with you once in a while,\nUe.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -991,7 +991,7 @@
    "id": "EVENT0/OMAKE_12@03D34",
    "kind": "line",
    "jp": "……？\nなあ、羽江\nなんかこっちに向かってきてないか？{wait}",
-   "en": "...? Hey, Hae... Isn't that\nthing heading this way?{wait}",
+   "en": "...? Hey, Ue... Isn't that thing\nheading this way?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1005,7 +1005,7 @@
    "id": "EVENT0/OMAKE_12@03DD0",
    "kind": "line",
    "jp": "な、なに～！{wait}",
-   "en": "Wh-Whaaat!?{wait}",
+   "en": "Wh-whaaat!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1019,7 +1019,7 @@
    "id": "EVENT0/OMAKE_12@03E38",
    "kind": "line",
    "jp": "はっ、早くしてくれ！{wait}",
-   "en": "H-Hurry it up!{wait}",
+   "en": "H-hurry it up!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1033,7 +1033,7 @@
    "id": "EVENT0/OMAKE_12@03E93",
    "kind": "line",
    "jp": "って\n見せびらかしてる場合じゃないぞ\nは、早く!!{wait}",
-   "en": "Hey, this is no time to show it\noff! H-Hurry!!{wait}",
+   "en": "Hey, this is no time to show it\noff! H-hurry!!{wait}",
    "spk": "13:FFFF"
   },
   {

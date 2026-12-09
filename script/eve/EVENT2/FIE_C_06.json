@@ -1164,7 +1164,7 @@
    "id": "EVENT2/FIE_C_06@01F3B",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2935,7 +2935,7 @@
    "id": "EVENT2/FIE_C_06@04416",
    "kind": "line",
    "jp": "やあ、只深\nなんだ、嵩虎も一緒かい？{wait}",
-   "en": "Hey, Tadami. Huh, Suko's with\nyou too?{wait}",
+   "en": "Hey, Tadami. Huh, Takatora's\nwith you too?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT2/FIE_C_06@04482",
    "kind": "line",
    "jp": "うち、今日からこの嵩虎はんと\nおつきあいさせてもらいます{wait}",
-   "en": "Startin' today, I'm goin' steady\nwith Suko-han here.{wait}",
+   "en": "Startin' today, I'm goin' steady\nwith Takatora-han here.{wait}",
    "spk": "36:01C3"
   },
   {
@@ -2977,7 +2977,7 @@
    "id": "EVENT2/FIE_C_06@044B7",
    "kind": "line",
    "jp": "嵩虎はんは優しくて、金回りも\nよさそうやし……この人こそ\nうちが求めてた人やったんです{wait}",
-   "en": "Suko-han is kind, and looks like\nhe's got money to spare...{wait}He's just the man I been lookin'\nfor.{wait}",
+   "en": "Takatora-han is kind, and looks\nlike he's got money to spare...{wait}He's just the man I been lookin'\nfor.{wait}",
    "spk": "36:01C3"
   },
   {
@@ -2991,7 +2991,7 @@
    "id": "EVENT2/FIE_C_06@044FE",
    "kind": "line",
    "jp": "なあ、嵩虎はん？{wait}",
-   "en": "Ain't that right, Suko-han?{wait}",
+   "en": "Ain't that right, Takatora-han?{wait}",
    "spk": "36:01C3"
   },
   {
@@ -4559,7 +4559,7 @@
    "id": "EVENT2/FIE_C_06@0671F",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "B-But... come on...{wait}",
+   "en": "B-but... come on...{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4923,7 +4923,7 @@
    "id": "EVENT2/FIE_C_06@06EC3",
    "kind": "line",
    "jp": "藤那には弟みたいな閑谷\n香蘭にも優しい紅玉さんがいるな{wait}",
-   "en": "Fujina has Shizutani, who's like\na little brother, and Kouran has\nkind Kogyoku-san.{wait}",
+   "en": "Fujina has Kanya, who's like a\nlittle brother, and Kouran has\nkind Kogyoku-san.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5777,7 +5777,7 @@
    "id": "EVENT2/FIE_C_06@08007",
    "kind": "choice",
    "jp": "あきらめて他の女の子を誘うか\n嵩虎にはげましてもらおう",
-   "en": "Give up and ask another girl\nHave Suko cheer her up",
+   "en": "Give up and ask another girl\nHave Takatora cheer her up",
    "wide": "0-4,6-8,10,12-13,17-26"
   },
   {
@@ -5791,7 +5791,7 @@
    "id": "EVENT2/FIE_C_06@0808E",
    "kind": "line",
    "jp": "はい\n嵩虎様をお呼びします{wait}",
-   "en": "Yes. I shall call Suko-sama.{wait}",
+   "en": "Yes. I shall call Takatora-sama.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -5819,7 +5819,7 @@
    "id": "EVENT2/FIE_C_06@08116",
    "kind": "line",
    "jp": "只深様、嵩虎ですが……{wait}",
-   "en": "Tadami-sama, it's Suko...{wait}",
+   "en": "Tadami-sama, it's Takatora...{wait}",
    "spk": "16:012D"
   },
   {
@@ -5854,7 +5854,7 @@
    "id": "EVENT2/FIE_C_06@081A4",
    "kind": "line",
    "jp": "……もう大丈夫やで\n嵩虎はんのおかげで\n元気出てきたわ　おおきにな{wait}",
-   "en": "...I'm fine now. Thanks to you,\nSuko-han, I'm feelin' better.\nMuch obliged.{wait}",
+   "en": "...I'm fine now. Thanks to you,\nTakatora-han, I'm feelin'\nbetter. Much obliged.{wait}",
    "spk": "36:01CC"
   },
   {

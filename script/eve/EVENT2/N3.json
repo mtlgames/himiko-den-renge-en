@@ -254,7 +254,7 @@
    "id": "EVENT2/N3@00463",
    "kind": "line",
    "jp": "どうした、嵩虎？{wait}",
-   "en": "What's wrong, Suko?{wait}",
+   "en": "What's wrong, Takatora?{wait}",
    "spk": "13:010A"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/N3@004B8",
    "kind": "line",
    "jp": "そうか……\n嵩虎は昔の耶麻台国にも\n仕えてたんだっけ？{wait}",
-   "en": "Oh yeah... You served the old\nYamatai too, didn't you, Suko?{wait}",
+   "en": "Oh yeah... You served the old\nYamatai too, didn't you,\nTakatora?{wait}",
    "spk": "13:010A"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT2/N3@0066C",
    "kind": "line",
    "jp": "嵩虎ぁっ！\nおまえ、知ってたろ？{wait}",
-   "en": "Sukooo! You knew, didn't you?{wait}",
+   "en": "Takatoraaa! You knew, didn't\nyou?{wait}",
    "spk": "13:0118"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/N3@00BA0",
    "kind": "line",
    "jp": "こうなったら、敵に殺される前に\nいさぎよく腹を切る！{wait}",
-   "en": "It's come to this! Before the\nenemy can kill me, I shall slit\nmy belly with honour!{wait}",
+   "en": "It's come to this! Before the\nenemy can kill me, I shall slit\nmy belly with honor!{wait}",
    "spk": "30:019A"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT2/N3@00F01",
    "kind": "line",
    "jp": "むざむざ敵に殺されるぐらいなら\nいさぎよく腹を切ろう{wait}",
-   "en": "Rather than be killed by the\nenemy for nothing, I shall slit\nmy belly with honour.{wait}",
+   "en": "Rather than be killed by the\nenemy for nothing, I shall slit\nmy belly with honor.{wait}",
    "spk": "30:019A"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT2/N3@01578",
    "kind": "line",
    "jp": "あたくしが戦場に立つだけで\n殺伐とした血生臭い戦場が\nぱっと華やかになる{wait}",
-   "en": "The moment I set foot on it, a\nbleak, bloody battlefield bursts\ninto splendour.{wait}",
+   "en": "The moment I set foot on it, a\nbleak, bloody battlefield bursts\ninto splendor.{wait}",
    "spk": "25:0168"
   },
   {
@@ -1297,7 +1297,7 @@
    "id": "EVENT2/N3@01EC4",
    "kind": "line",
    "jp": "狗根国上将軍の名にかけて\n耶麻台国の残党をたたきつぶせ！\nわしに指一本ふれさせるでないぞ！{wait}",
-   "en": "On your honour as Kukone's High\nGenerals, crush the Yamatai\nremnants!{wait}Don't let them lay a single\nfinger on me!{wait}",
+   "en": "On your honor as Kukone's High\nGenerals, crush the Yamatai\nremnants!{wait}Don't let them lay a single\nfinger on me!{wait}",
    "spk": "30:0199"
   },
   {

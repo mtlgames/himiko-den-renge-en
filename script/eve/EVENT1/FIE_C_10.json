@@ -345,7 +345,7 @@
    "id": "EVENT1/FIE_C_10@00E61",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -940,7 +940,7 @@
    "id": "EVENT1/FIE_C_10@01AEB",
    "kind": "line",
    "jp": "あ、ああ……{wait}",
-   "en": "Y-Yeah...{wait}",
+   "en": "Y-yeah...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1101,7 +1101,7 @@
    "id": "EVENT1/FIE_C_10@01E47",
    "kind": "line",
    "jp": "そ、そうか……{wait}",
-   "en": "O-Oh, I see...{wait}",
+   "en": "O-oh, I see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1570,7 +1570,7 @@
    "id": "EVENT1/FIE_C_10@02866",
    "kind": "line",
    "jp": "げっ！\n夷緒、羽江！\nいつの間に……{wait}",
-   "en": "Gah! Io, Hae! How long have you\nbeen there...{wait}",
+   "en": "Gah! Io, Ue! How long have you\nbeen there...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "EVENT1/FIE_C_10@036A0",
    "kind": "line",
    "jp": "そ、そうなのか……{wait}",
-   "en": "R-Really...?{wait}",
+   "en": "R-really...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2333,7 +2333,7 @@
    "id": "EVENT1/FIE_C_10@03943",
    "kind": "line",
    "jp": "夷緒、羽江\nよかったな{wait}",
-   "en": "Io, Hae. Lucky you.{wait}",
+   "en": "Io, Ue. Lucky you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2613,7 +2613,7 @@
    "id": "EVENT1/FIE_C_10@03F24",
    "kind": "line",
    "jp": "ええ、そうです\nそれ以来、手によくなじむので\n愛用してきたのですが……{wait}",
-   "en": "Yes, indeed. It has fit my hand\nso well that it has been my\nfavourite ever since, but...{wait}",
+   "en": "Yes, indeed. It has fit my hand\nso well that it has been my\nfavorite ever since, but...{wait}",
    "spk": "09:0095"
   },
   {
@@ -2753,7 +2753,7 @@
    "id": "EVENT1/FIE_C_10@041DF",
    "kind": "line",
    "jp": "そうしたら\n嵩虎様も、もはや私のいいなり……{wait}",
-   "en": "Then even Suko-sama would be at\nmy beck and call...{wait}",
+   "en": "Then even Takatora-sama would be\nat my beck and call...{wait}",
    "spk": "09:008C"
   },
   {
@@ -2935,7 +2935,7 @@
    "id": "EVENT1/FIE_C_10@04524",
    "kind": "line",
    "jp": "そうですか？\n九峪様には夷緒や羽江の方が\nお似合いだと思いますが……{wait}",
-   "en": "Do you think so? I would have\nthought Io or Hae suited you\nbetter, Kutani-sama...{wait}",
+   "en": "Do you think so? I would have\nthought Io or Ue suited you\nbetter, Kutani-sama...{wait}",
    "spk": "09:008C"
   },
   {
@@ -2949,7 +2949,7 @@
    "id": "EVENT1/FIE_C_10@04567",
    "kind": "choice",
    "jp": "オレには亜衣さんが一番だ！\n夷緒の筋肉が忘れられない！\n羽江のあどけない笑顔が……",
-   "en": "You're the one for me, Ai-san!\nI can't forget Io's muscles!\nHae's innocent smile...",
+   "en": "You're the one for me, Ai-san!\nI can't forget Io's muscles!\nUe's innocent smile...",
    "wide": "0-3,6-8,11-12,16,19,21-26,30-35,38-40"
   },
   {
@@ -3005,7 +3005,7 @@
    "id": "EVENT1/FIE_C_10@046E9",
    "kind": "line",
    "jp": "そうですか\nでも、夷緒と羽江には\n優しくしてあげてくださいね{wait}",
-   "en": "I see. But please be kind to Io\nand Hae.{wait}",
+   "en": "I see. But please be kind to Io\nand Ue.{wait}",
    "spk": "09:0091"
   },
   {
@@ -3040,7 +3040,7 @@
    "id": "EVENT1/FIE_C_10@047BB",
    "kind": "line",
    "jp": "言っておくけど\n羽江は愛らしいなと\n思ってるだけで{wait}",
-   "en": "Just so you know, I only think\nHae's cute, that's all.{wait}",
+   "en": "Just so you know, I only think\nUe's cute, that's all.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3061,7 +3061,7 @@
    "id": "EVENT1/FIE_C_10@04821",
    "kind": "line",
    "jp": "でも羽江はまだ知らないことも\n多いから、あまり変なことを\n教えちゃダメですよ{wait}",
-   "en": "But there is still much Hae does\nnot know, so you must not teach\nher anything strange.{wait}",
+   "en": "But there is still much Ue does\nnot know, so you must not teach\nher anything strange.{wait}",
    "spk": "09:008C"
   },
   {
@@ -3138,42 +3138,42 @@
    "id": "EVENT1/FIE_C_10@0496E",
    "kind": "line",
    "jp": "九峪様は嵩虎様のことを\nどう思われていますか？{wait}",
-   "en": "Kutani-sama, what do you think\nof Suko-sama?{wait}",
+   "en": "Kutani-sama, what do you think\nof Takatora-sama?{wait}",
    "spk": "09:0092"
   },
   {
    "id": "EVENT1/FIE_C_10@04995",
    "kind": "line",
    "jp": "た、嵩虎ぁ？{wait}",
-   "en": "S-Sukooo?{wait}",
+   "en": "T-Takatoraaa?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_10@049AB",
    "kind": "line",
    "jp": "ええ、嵩虎様です{wait}",
-   "en": "Yes, Suko-sama.{wait}",
+   "en": "Yes, Takatora-sama.{wait}",
    "spk": "09:0096"
   },
   {
    "id": "EVENT1/FIE_C_10@049BF",
    "kind": "line",
    "jp": "嵩虎ねえ{wait}",
-   "en": "Suko, huh...{wait}",
+   "en": "Takatora, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_10@049D2",
    "kind": "line",
    "jp": "九峪様が嵩虎様のことを\nどう思われているのかを\nお聞きしたいのです{wait}",
-   "en": "I would like to hear what you\nthink of Suko-sama, Kutani-sama.{wait}",
+   "en": "I would like to hear what you\nthink of Takatora-sama,\nKutani-sama.{wait}",
    "spk": "09:0092"
   },
   {
    "id": "EVENT1/FIE_C_10@049FE",
    "kind": "choice",
    "jp": "嵩虎はかっこいいと思うよ\n嵩虎はかっこよくないんじゃない？\n個人の意見は変えられないよね",
-   "en": "I think Suko's pretty cool\nSuko's not cool, is he?\nTo each their own, right?",
+   "en": "I think Takatora's pretty cool\nTakatora's not cool, is he?\nTo each their own, right?",
    "wide": "2-8,10-11,15-23,25-28,32,34-35,37-43"
   },
   {
@@ -3215,21 +3215,21 @@
    "id": "EVENT1/FIE_C_10@04B07",
    "kind": "line",
    "jp": "二人ともなにを言ってるんだ\n嵩虎ほどかっこいい男はいないぞ{wait}",
-   "en": "What are you two saying? There's\nno guy cooler than Suko!{wait}",
+   "en": "What are you two saying? There's\nno guy cooler than Takatora!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_10@04B38",
    "kind": "line",
    "jp": "ええ、先ほどから\n私が申し上げているとおり\n嵩虎様以外の男など……{wait}",
-   "en": "Yes, just as I have been saying\nall along, no man other than\nSuko-sama...{wait}",
+   "en": "Yes, just as I have been saying\nall along, no man other than\nTakatora-sama...{wait}",
    "spk": "09:0092"
   },
   {
    "id": "EVENT1/FIE_C_10@04B6C",
    "kind": "line",
    "jp": "亜衣さん！\nこれから嵩虎の話で盛り上がろう！{wait}",
-   "en": "Ai-san! Let's have a big Suko\nfan session right now!{wait}",
+   "en": "Ai-san! Let's have a big\nTakatora fan session right now!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3285,7 +3285,7 @@
    "id": "EVENT1/FIE_C_10@04CC8",
    "kind": "line",
    "jp": "だまらっしゃい！\n私の美的センスは嵩虎様以外の\n男を認めないのです！{wait}",
-   "en": "Silence! My aesthetic sense\nacknowledges no man but\nSuko-sama!{wait}",
+   "en": "Silence! My aesthetic sense\nacknowledges no man but\nTakatora-sama!{wait}",
    "spk": "09:008F"
   },
   {
@@ -3299,7 +3299,7 @@
    "id": "EVENT1/FIE_C_10@04D17",
    "kind": "line",
    "jp": "九峪様、今日は日が暮れるまで\n嵩虎様の魅力を\n語らせていただきます！{wait}",
-   "en": "Kutani-sama, today I shall tell\nyou of Suko-sama's charms until\nthe sun goes down!{wait}",
+   "en": "Kutani-sama, today I shall tell\nyou of Takatora-sama's charms\nuntil the sun goes down!{wait}",
    "spk": "09:0098"
   },
   {

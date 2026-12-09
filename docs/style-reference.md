@@ -13,9 +13,9 @@ pairs follow; add new ones from reviewed batches.
 | Seika (星華) | princess: わたくし, ～ですわ, ～なさい | regal and proper: "I shall", "you may", no contractions when haughty, prim sniffs |
 | Ai (亜衣) | formal strategist: ～でございます, ～かと存じます | precise, formal: "I believe", "if I may", "my lord Kutani-sama" style courtesy |
 | Io (夷緒) | blunt warrior: ～だ, 短い文 | short, gruff sentences, soldierly |
-| Hae (羽江) | childish, cheerful: ～だよぉ, ～なのぉ, stretched vowels | bubbly kid: "Ehehe", "Kutani-samaaa!", stretched words |
+| Ue (羽江) | childish, cheerful: ～だよぉ, ～なのぉ, stretched vowels | bubbly kid: "Ehehe", "Kutani-samaaa!", stretched words |
 | Fujina (藤那) | mannish, confident: あたし/わたし, ～だな, ～だぞ, 酒好き | swaggering, blunt, drinks: "Hah!", "Fine by me", "Pour me another" |
-| Shizutani (閑谷) | earnest young retainer | polite, eager, a bit flustered |
+| Kanya (閑谷) | earnest young retainer | polite, eager, a bit flustered |
 | Shino (志野) | graceful dancer, soft polite: ～ですわね, ～かしら | gentle and mature, a little teasing: "I wonder...", "my dear" sparingly |
 | Suzu (珠洲) | sullen girl, few words | terse, cold, monosyllables |
 | Tadami (只深) | Kansai merchant: うち, ～や, ～へん, ～はん, まいど, 儲け | breezy hustler: "Kutani-han", "ain't", "y'know", money talk, "pleasure doin' business" |

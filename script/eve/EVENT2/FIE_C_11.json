@@ -44,7 +44,7 @@
    "id": "EVENT2/FIE_C_11@00429",
    "kind": "line",
    "jp": "わたしですか？\n耶麻台国の平和と\n亜衣姉さまと羽江の健康です{wait}",
-   "en": "Me? For peace in Yamatai, and\nfor Sister Ai and Hae to stay\nhealthy.{wait}",
+   "en": "Me? For peace in Yamatai, and\nfor Sister Ai and Ue to stay\nhealthy.{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -380,7 +380,7 @@
    "id": "EVENT2/FIE_C_11@00B5D",
    "kind": "line",
    "jp": "こら！\n待ちなさい、羽江！{wait}",
-   "en": "Hey! Wait right there, Hae!{wait}",
+   "en": "Hey! Wait right there, Ue!{wait}",
    "spk": "09:008C"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT2/FIE_C_11@016CF",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1038,7 +1038,7 @@
    "id": "EVENT2/FIE_C_11@01D35",
    "kind": "line",
    "jp": "嵩虎さんから聞きました……{wait}",
-   "en": "I heard it from Suko-san...{wait}",
+   "en": "I heard it from Takatora-san...{wait}",
    "spk": "0A:00A2"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT2/FIE_C_11@01D5D",
    "kind": "line",
    "jp": "あの夜、九峪さまが部屋に来て\n勝手に嵩虎さんの布団を奪って\n寝ちゃったって……{wait}",
-   "en": "That night, Kutani-sama, you\ncame to Suko-san's room...{wait}And you took his futon without\nasking and went to sleep...{wait}",
+   "en": "That night, Kutani-sama, you\ncame to Takatora-san's room...{wait}And you took his futon without\nasking and went to sleep...{wait}",
    "spk": "0A:00A2"
   },
   {
@@ -1080,14 +1080,14 @@
    "id": "EVENT2/FIE_C_11@01DF7",
    "kind": "line",
    "jp": "わたし……九峪さまや嵩虎さんに\n迷惑をかけてしまって……{wait}",
-   "en": "I... I caused so much trouble\nfor you and Suko-san,\nKutani-sama...{wait}",
+   "en": "I... I caused so much trouble\nfor you and Takatora-san,\nKutani-sama...{wait}",
    "spk": "0A:00A2"
   },
   {
    "id": "EVENT2/FIE_C_11@01E22",
    "kind": "line",
    "jp": "めいわくなんてことないさ\n嵩虎はともかく！{wait}",
-   "en": "It was no trouble at all! Well,\nSuko aside!{wait}",
+   "en": "It was no trouble at all! Well,\nTakatora aside!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT2/FIE_C_11@032A1",
    "kind": "line",
    "jp": "九峪さまって\n亜衣姉さまや羽江のこと\nどう思ってるんですか？{wait}",
-   "en": "Kutani-sama, what do you think\nof Sister Ai and Hae?{wait}",
+   "en": "Kutani-sama, what do you think\nof Sister Ai and Ue?{wait}",
    "spk": "0A:009E"
   },
   {
@@ -2074,7 +2074,7 @@
    "id": "EVENT2/FIE_C_11@032D9",
    "kind": "choice",
    "jp": "亜衣は特にきれいだと思う\n夷緒が一番、しっかりしてる\n羽江は特に可愛いと思う",
-   "en": "Ai is especially pretty\nYou're the most dependable, Io\nHae is especially cute",
+   "en": "Ai is especially pretty\nYou're the most dependable, Io\nUe is especially cute",
    "wide": "2,4-9,11,15,18-25,29,31,34-35,37"
   },
   {
@@ -2123,7 +2123,7 @@
    "id": "EVENT2/FIE_C_11@03434",
    "kind": "line",
    "jp": "えっ、まあ、たしかに……\n亜衣姉さまはちょっと変ですし\n羽江は研究ばかりしてますから……{wait}",
-   "en": "Oh, well, that's true... Sister\nAi is a bit odd, and Hae does\nnothing but her research...{wait}",
+   "en": "Oh, well, that's true... Sister\nAi is a bit odd, and Ue does\nnothing but her research...{wait}",
    "spk": "0A:009E"
   },
   {
@@ -2158,7 +2158,7 @@
    "id": "EVENT2/FIE_C_11@03525",
    "kind": "line",
    "jp": "そうですね、羽江は小さくて\nほっとけない感じがしますね{wait}",
-   "en": "Yes, Hae is so little, you just\ncan't leave her be.{wait}",
+   "en": "Yes, Ue is so little, you just\ncan't leave her be.{wait}",
    "spk": "0A:009E"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT2/FIE_C_11@038D0",
    "kind": "line",
    "jp": "そ、そうですね{wait}",
-   "en": "Y-You're right.{wait}",
+   "en": "Y-you're right.{wait}",
    "spk": "0A:009B"
   },
   {
@@ -2746,7 +2746,7 @@
    "id": "EVENT2/FIE_C_11@04061",
    "kind": "line",
    "jp": "羽江は羽江で……{wait}",
-   "en": "And Hae is... Hae...{wait}",
+   "en": "And Ue is... Ue...{wait}",
    "spk": "0A:00A2"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT2/FIE_C_11@04125",
    "kind": "line",
    "jp": "亜衣姉さまは\nああいうへんな人ですし\n羽江は羽江で研究ばっかりだし……{wait}",
-   "en": "Sister Ai is such an odd person,\nand Hae's always buried in her\nresearch...{wait}",
+   "en": "Sister Ai is such an odd person,\nand Ue's always buried in her\nresearch...{wait}",
    "spk": "0A:009E"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT2/FIE_C_11@044E7",
    "kind": "line",
    "jp": "星華様と\n亜衣姉さまと羽江の分も\n一緒に作ってるんです！{wait}",
-   "en": "I'm making portions for\nSeika-sama, Sister Ai and Hae\ntoo!{wait}",
+   "en": "I'm making portions for\nSeika-sama, Sister Ai and Ue\ntoo!{wait}",
    "spk": "0A:00A5"
   },
   {
@@ -3558,7 +3558,7 @@
    "id": "EVENT2/FIE_C_11@04EC6",
    "kind": "line",
    "jp": "ああいうの\nじごろっていうんだぜ!!{wait}",
-   "en": "Guys like that are called\ngigolos!!{wait}",
+   "en": "Guys like that are called\nplayboys!!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -3579,7 +3579,7 @@
    "id": "EVENT2/FIE_C_11@04F41",
    "kind": "line",
    "jp": "やい！　じごろの兄ちゃん\nその姉ちゃんも\n泣かすつもりなんでしょ{wait}",
-   "en": "Hey! Mister Gigolo! You're gonna\nmake that lady cry too, huh?{wait}",
+   "en": "Hey! Mister Playboy! You're\ngonna make that lady cry too,\nhuh?{wait}",
    "spk": "4D:0208"
   },
   {

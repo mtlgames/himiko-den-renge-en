@@ -49,7 +49,7 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
   state; don't summarise or skip. Adapt wordplay so the joke still lands (no translator notes).
 - Keep the speaker audible (docs/style-reference.md). JP register markers carry voice and must turn into English
   devices, not vanish: Iga's じゃ/のう ("eh?", "my boy"), Tadami's Kansai (うち/はん/や: "Kutani-han", "ain't",
-  "y'know"), Seika's ですわ/わたくし (regal, "I shall"), Kouran's broken Japanese (broken English), Hae's stretched
+  "y'know"), Seika's ですわ/わたくし (regal, "I shall"), Kouran's broken Japanese (broken English), Ue's stretched
   childish vowels. A line any speaker could have said is a mistake.
 - Use names and terms exactly as in the glossary. Never abbreviate to fit: split the box with `{wait}` instead.
 - Honorifics are kept, hyphenated: 九峪様/さま/サマ -> Kutani-sama, 九峪はん -> Kutani-han, さん -> -san,
@@ -68,7 +68,7 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - Fields are tight. Write the full English if it fits; if no full form fits, use the clearest short form that
   keeps the meaning (no dotted abbreviations if a short word exists) and report `LONG: id - full form` so the field
   can be widened in phase 7.
-- Enemy generals with ateji names (魔狼牙, 麗魅羅) are romanised from the reading (Marouga, Reimira); spells and
+- Enemy generals with ateji names (魔狼牙, 麗魅羅) are romanised from the reading (Maroga, Reimira); spells and
   skills with set-phrase kanji names are translated ("凍てつく氷柱" -> "Freezing Icicles").
 
 ## Notes from earlier batches

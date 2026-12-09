@@ -513,7 +513,7 @@
    "id": "EVENT2/FIE_C_15@00DB3",
    "kind": "line",
    "jp": "あ、ああ……\n子供向けだと、かくれんぼとか\n鬼ごっことか……{wait}",
-   "en": "Y-Yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
+   "en": "Y-yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT2/FIE_C_15@01710",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "EVENT2/FIE_C_15@03305",
    "kind": "choice",
    "jp": "藤那に突き出してやる！\nオレから藤那に謝るか……\n閑谷に罪をなすりつけるか……",
-   "en": "I'm turning you in to Fujina!\nGuess I'll apologize to Fujina\nPin it on Shizutani...",
+   "en": "I'm turning you in to Fujina!\nGuess I'll apologize to Fujina\nPin it on Kanya...",
    "wide": "2,4,6-10,12-15,18,20-23,27,29-38"
   },
   {
@@ -2263,14 +2263,14 @@
    "id": "EVENT2/FIE_C_15@034BC",
    "kind": "line",
    "jp": "閑谷サンに？{wait}",
-   "en": "On Shizutani-san?{wait}",
+   "en": "On Kanya-san?{wait}",
    "spk": "0C:00B9"
   },
   {
    "id": "EVENT2/FIE_C_15@034CD",
    "kind": "line",
    "jp": "眠ってる閑谷の口に酒を塗るんだ\n閑谷は藤那に\n半殺しにされるだろうけど……{wait}",
-   "en": "We smear booze on Shizutani's\nmouth while he's asleep.{wait}Fujina will probably beat him\nhalf to death, but...{wait}",
+   "en": "We smear booze on Kanya's mouth\nwhile he's asleep.{wait}Fujina will probably beat him\nhalf to death, but...{wait}",
    "spk": "13:FFFF"
   },
   {

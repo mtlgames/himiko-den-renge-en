@@ -254,7 +254,7 @@
    "id": "EVENT1/N3@00463",
    "kind": "line",
    "jp": "どうした、嵩虎？{wait}",
-   "en": "What's wrong, Suko?{wait}",
+   "en": "What's wrong, Takatora?{wait}",
    "spk": "13:010A"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/N3@004B8",
    "kind": "line",
    "jp": "そうか……\n嵩虎は昔の耶麻台国にも\n仕えてたんだっけ？{wait}",
-   "en": "Oh yeah... You served the old\nYamatai too, didn't you, Suko?{wait}",
+   "en": "Oh yeah... You served the old\nYamatai too, didn't you,\nTakatora?{wait}",
    "spk": "13:010A"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT1/N3@0066C",
    "kind": "line",
    "jp": "嵩虎ぁっ！\nおまえ、知ってたろ？{wait}",
-   "en": "Sukooo! You knew, didn't you?{wait}",
+   "en": "Takatoraaa! You knew, didn't\nyou?{wait}",
    "spk": "13:0118"
   },
   {
@@ -548,7 +548,7 @@
    "id": "EVENT1/N3@00BD9",
    "kind": "line",
    "jp": "頼んだぜ、忌瀬{wait}",
-   "en": "I'm counting on you, Imase.{wait}",
+   "en": "I'm counting on you, Kinose.{wait}",
    "spk": "13:010A"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT1/N3@00C3E",
    "kind": "line",
    "jp": "忌瀬はなぜ狗根国にいたんだ？{wait}",
-   "en": "Why were you in Kukone, Imase?{wait}",
+   "en": "Why were you in Kukone, Kinose?{wait}",
    "spk": "13:010B"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/N3@00DCC",
    "kind": "line",
    "jp": "それを言うならみんなのおかげだな\nでも、あの忌瀬って女医さんも\nよくやってくれたぜ{wait}",
-   "en": "You mean it's all thanks to\neveryone.{wait}But that doctor, Imase, really\ncame through for us, too.{wait}",
+   "en": "You mean it's all thanks to\neveryone.{wait}But that doctor, Kinose, really\ncame through for us, too.{wait}",
    "spk": "13:010A"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT1/N3@0190B",
    "kind": "line",
    "jp": "わたしは阿楚（あそ）山中の\n飛竜の里に棲む竜神族の魅土{wait}",
-   "en": "I am Mido of the Dragon God\nclan, who dwell in the wyverns'\nvillage in the mountains of Aso.{wait}",
+   "en": "I am Mizuchi of the Dragon God\nclan, who dwell in the wyverns'\nvillage in the mountains of Aso.{wait}",
    "spk": "0F:FFFF"
   },
   {

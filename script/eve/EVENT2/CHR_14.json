@@ -450,7 +450,7 @@
    "id": "EVENT2/CHR_14@01141",
    "kind": "line",
    "jp": "え、そうなの？\nじゃぁ、嵩虎でもいいの？\n耶麻台国一般兵でもいいわけ？{wait}",
-   "en": "Huh, really? So it could've been\nSuko? Or just any Yamatai foot\nsoldier?{wait}",
+   "en": "Huh, really? So it could've been\nTakatora? Or just any Yamatai\nfoot soldier?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT2/CHR_14@011C4",
    "kind": "line",
    "jp": "ふふふ\n嵩虎さんとじゃ泳ぎに来ませんよ{wait}",
-   "en": "Hehe. I wouldn't come swimming\nwith Suko-san.{wait}",
+   "en": "Hehe. I wouldn't come swimming\nwith Takatora-san.{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/CHR_14@01652",
    "kind": "line",
    "jp": "そういえば、羽江が\n打ち上げ花火を発明したんだ{wait}",
-   "en": "Oh yeah, Hae invented\nskyrockets. You know, fireworks.{wait}",
+   "en": "Oh yeah, Ue invented skyrockets.\nYou know, fireworks.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1087,14 +1087,14 @@
    "id": "EVENT2/CHR_14@03547",
    "kind": "line",
    "jp": "まあ、九峪様\n忌瀬さんの健康診断は\nなかなかですよ{wait}",
-   "en": "Oh, Kutani-sama. Imase-san's\nhealth checkups are really\nsomething.{wait}",
+   "en": "Oh, Kutani-sama. Kinose-san's\nhealth checkups are really\nsomething.{wait}",
    "spk": "0E:FFFF"
   },
   {
    "id": "EVENT2/CHR_14@0359A",
    "kind": "line",
    "jp": "へえ、よかったな\n忌瀬もよくやってくれてるな{wait}",
-   "en": "Huh, that's great. Imase's doing\na good job.{wait}",
+   "en": "Huh, that's great. Kinose's\ndoing a good job.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1157,7 +1157,7 @@
    "id": "EVENT2/CHR_14@036F2",
    "kind": "line",
    "jp": "なら、なおさらのこと\n忌瀬さんに診てもらわないと{wait}",
-   "en": "Then all the more reason to have\nImase-san examine you.{wait}",
+   "en": "Then all the more reason to have\nKinose-san examine you.{wait}",
    "spk": "0E:FFFF"
   },
   {

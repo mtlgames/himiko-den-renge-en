@@ -107,7 +107,7 @@
    "id": "EVENT0/E_00@002CC",
    "kind": "line",
    "jp": "ありがとう、嵩虎{wait}",
-   "en": "Thanks, Suko.{wait}",
+   "en": "Thanks, Takatora.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2711,7 +2711,7 @@
    "id": "EVENT0/E_00@033FA",
    "kind": "line",
    "jp": "羽江\nどうして、ここに!?{wait}",
-   "en": "Hae! What are you doing here!?{wait}",
+   "en": "Ue! What are you doing here!?{wait}",
    "spk": "13:010E"
   },
   {
@@ -2746,7 +2746,7 @@
    "id": "EVENT0/E_00@034AE",
    "kind": "line",
    "jp": "……ありがとう、羽江{wait}",
-   "en": "...Thanks, Hae.{wait}",
+   "en": "...Thanks, Ue.{wait}",
    "spk": "13:010A"
   },
   {
@@ -2795,14 +2795,14 @@
    "id": "EVENT0/E_00@0358E",
    "kind": "line",
    "jp": "ちょ、ちょっと待て\n羽江っ！{wait}",
-   "en": "W-wait a sec, Hae!{wait}",
+   "en": "W-wait a sec, Ue!{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/E_00@035A6",
    "kind": "line",
    "jp": "どうして逃げる、羽江？{wait}",
-   "en": "Why are you running, Hae?{wait}",
+   "en": "Why are you running, Ue?{wait}",
    "spk": "13:011C"
   },
   {
@@ -2837,7 +2837,7 @@
    "id": "EVENT0/E_00@0364B",
    "kind": "line",
    "jp": "羽江……{wait}",
-   "en": "Hae...{wait}",
+   "en": "Ue...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3320,7 +3320,7 @@
    "id": "EVENT0/E_00@03E47",
    "kind": "line",
    "jp": "嵩虎じゃないか\nどうして、ここに!?{wait}",
-   "en": "Suko? What are you doing here!?{wait}",
+   "en": "Takatora? What are you doing\nhere!?{wait}",
    "spk": "13:010E"
   },
   {
@@ -3355,7 +3355,7 @@
    "id": "EVENT0/E_00@03F05",
    "kind": "line",
    "jp": "……そうか、ありがとう、嵩虎{wait}",
-   "en": "...I see. Thanks, Suko.{wait}",
+   "en": "...I see. Thanks, Takatora.{wait}",
    "spk": "13:010A"
   },
   {
@@ -4895,7 +4895,7 @@
    "id": "EVENT0/E_00@05FD4",
    "kind": "line",
    "jp": "……羽江……{wait}",
-   "en": "...Hae...{wait}",
+   "en": "...Ue...{wait}",
    "spk": "13:011C"
   },
   {
@@ -5007,7 +5007,7 @@
    "id": "EVENT0/E_00@06191",
    "kind": "line",
    "jp": "嵩虎！{wait}",
-   "en": "Suko!{wait}",
+   "en": "Takatora!{wait}",
    "spk": "13:011C"
   },
   {
@@ -5539,7 +5539,7 @@
    "id": "EVENT0/E_00@06D84",
    "kind": "line",
    "jp": "羽江、オレはずうっと\n羽江みたいな妹が欲しかったんだ\nオレがいっしょじゃ、ダメかい？{wait}",
-   "en": "Hae, I've always wanted a little\nsister like you. Is it no good\nif I stay with you?{wait}",
+   "en": "Ue, I've always wanted a little\nsister like you. Is it no good\nif I stay with you?{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -191,7 +191,7 @@
    "id": "EVENT1/N0@005EE",
    "kind": "line",
    "jp": "重然!?\n重然じゃねえか!!{wait}",
-   "en": "Shigenari!? Well, if it ain't\nShigenari!!{wait}",
+   "en": "Juzen!? Well, if it ain't\nJuzen!!{wait}",
    "spk": "07:0065"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT1/N0@00910",
    "kind": "line",
    "jp": "盗賊になってから\nいいひとと言われたのは初めてだ\nわしは重然　よろしく頼みもうす{wait}",
-   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Shigenari. I'll serve you\nwell.{wait}",
+   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Juzen. I'll serve you well.{wait}",
    "spk": "14:0125"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT1/N0@009A6",
    "kind": "line",
    "jp": "あなたが\n耶麻台国軍の総大将ですな？\nわしは重然と申します{wait}",
-   "en": "You'd be the commander of the\nYamatai army? My name is\nShigenari.{wait}",
+   "en": "You'd be the commander of the\nYamatai army? My name is Juzen.{wait}",
    "spk": "14:0124"
   },
   {
@@ -387,14 +387,14 @@
    "id": "EVENT1/N0@009FF",
    "kind": "line",
    "jp": "おや？\nおまえ、重然！\n重然じゃないか！{wait}",
-   "en": "Huh? Hey, Shigenari! Well, if it\nain't Shigenari!{wait}",
+   "en": "Huh? Hey, Juzen! Well, if it\nain't Juzen!{wait}",
    "spk": "07:0065"
   },
   {
    "id": "EVENT1/N0@00A25",
    "kind": "line",
    "jp": "え!?\nあ、頭！{wait}",
-   "en": "Wha!? B-Boss!{wait}",
+   "en": "Wha!? B-boss!{wait}",
    "spk": "14:0124"
   },
   {
@@ -989,7 +989,7 @@
    "id": "EVENT1/N0@015F6",
    "kind": "line",
    "jp": "あ、あの……\n九峪様？\n本当によろしいのでしょうか？{wait}",
-   "en": "U-Um... Kutani-sama? Are you\ntruly sure about this?{wait}",
+   "en": "U-um... Kutani-sama? Are you\ntruly sure about this?{wait}",
    "spk": "16:012D"
   },
   {
@@ -1038,7 +1038,7 @@
    "id": "EVENT1/N0@016E1",
    "kind": "line",
    "jp": "か、軽いノリだな……{wait}",
-   "en": "Y-You're sure easygoing about\nthis...{wait}",
+   "en": "Y-you're sure easygoing about\nthis...{wait}",
    "spk": "13:010C"
   },
   {
@@ -1094,7 +1094,7 @@
    "id": "EVENT1/N0@01809",
    "kind": "line",
    "jp": "あ、ああ……{wait}",
-   "en": "Y-Yeah...{wait}",
+   "en": "Y-yeah...{wait}",
    "spk": "13:010C"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT1/N0@018B7",
    "kind": "line",
    "jp": "こ、この男が今\nあたしにひどいことを……{wait}",
-   "en": "Th-This man just now... he did\nsomething awful to me...{wait}",
+   "en": "Th-this man just now... he did\nsomething awful to me...{wait}",
    "spk": "1A:0135"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT1/N0@018FC",
    "kind": "line",
    "jp": "な、なんだ、嵩虎！\nその目は！{wait}",
-   "en": "Wh-What's with that look, Suko!?{wait}",
+   "en": "Wh-what's with that look,\nTakatora!?{wait}",
    "spk": "13:011B"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT1/N0@0192E",
    "kind": "line",
    "jp": "嵩虎、頼むから信じてくれ！{wait}",
-   "en": "Suko, please, you've gotta\nbelieve me!{wait}",
+   "en": "Takatora, please, you've gotta\nbelieve me!{wait}",
    "spk": "13:010C"
   },
   {
@@ -1248,7 +1248,7 @@
    "id": "EVENT1/N0@01A4D",
    "kind": "line",
    "jp": "嵩虎～！{wait}",
-   "en": "Sukooo!{wait}",
+   "en": "Takatoraaa!{wait}",
    "spk": "13:011A"
   },
   {
@@ -1297,14 +1297,14 @@
    "id": "EVENT1/N0@01B15",
    "kind": "line",
    "jp": "私、嵩虎と申します！\n以後、お見知りおきを……{wait}",
-   "en": "I am called Suko! I hope you\nwill remember me...{wait}",
+   "en": "I am called Takatora! I hope you\nwill remember me...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/N0@01B3A",
    "kind": "line",
    "jp": "嵩虎……\nおまえっていったい……{wait}",
-   "en": "Suko... Just what are you...{wait}",
+   "en": "Takatora... Just what are you...{wait}",
    "spk": "13:010D"
   },
   {
@@ -1479,7 +1479,7 @@
    "id": "EVENT1/N0@01E8D",
    "kind": "line",
    "jp": "嵩虎！\n早くつれて行け！{wait}",
-   "en": "Suko! Hurry up and take her\naway!{wait}",
+   "en": "Takatora! Hurry up and take her\naway!{wait}",
    "spk": "13:010B"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT1/N0@020E6",
    "kind": "line",
    "jp": "た、嵩虎っ！{wait}",
-   "en": "S-Suko!{wait}",
+   "en": "S-Takatora!{wait}",
    "spk": "13:010B"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT1/N0@02116",
    "kind": "line",
    "jp": "べ、べつにそういうわけじゃ……{wait}",
-   "en": "I-It's not like that...{wait}",
+   "en": "I-it's not like that...{wait}",
    "spk": "13:010B"
   },
   {
@@ -1780,7 +1780,7 @@
    "id": "EVENT1/N0@0245F",
    "kind": "line",
    "jp": "た、嵩虎っ！{wait}",
-   "en": "S-Suko!{wait}",
+   "en": "S-Takatora!{wait}",
    "spk": "13:010B"
   },
   {
@@ -1808,7 +1808,7 @@
    "id": "EVENT1/N0@024DC",
    "kind": "line",
    "jp": "嵩虎……{wait}",
-   "en": "Suko...{wait}",
+   "en": "Takatora...{wait}",
    "spk": "13:010B"
   },
   {
@@ -1920,7 +1920,7 @@
    "id": "EVENT1/N0@026F5",
    "kind": "line",
    "jp": "ほんとだよ\n嵩虎、兎音を呼んできてくれ{wait}",
-   "en": "It's true. Suko, go get Tone for\nme.{wait}",
+   "en": "It's true. Takatora, go get Tone\nfor me.{wait}",
    "spk": "13:0110"
   },
   {
@@ -2137,14 +2137,14 @@
    "id": "EVENT1/N0@02AC1",
    "kind": "line",
    "jp": "う、うわ！{wait}",
-   "en": "Wh-Whoa!{wait}",
+   "en": "Wh-whoa!{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT1/N0@02ACD",
    "kind": "line",
    "jp": "た、確かに兎だな\nで、オレに用ってなに？{wait}",
-   "en": "Y-Yep, that's a rabbit all\nright. So, what do you want with\nme?{wait}",
+   "en": "Y-yep, that's a rabbit all\nright. So, what do you want with\nme?{wait}",
    "spk": "13:0111"
   },
   {
@@ -2207,14 +2207,14 @@
    "id": "EVENT1/N0@02C06",
    "kind": "line",
    "jp": "嵩虎\nお客様にお茶を……{wait}",
-   "en": "Suko, some tea for our guest...{wait}",
+   "en": "Takatora, some tea for our\nguest...{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT1/N0@02C24",
    "kind": "line",
    "jp": "は、はい、ただ今……{wait}",
-   "en": "Y-Yes, right away...{wait}",
+   "en": "Y-yes, right away...{wait}",
    "spk": "16:012D"
   },
   {
@@ -2340,7 +2340,7 @@
    "id": "EVENT1/N0@02E28",
    "kind": "line",
    "jp": "そ、そうです\nこちらの……このお方こそ\n我々、魔兎族を束ねる女王……{wait}",
-   "en": "Y-Yes. This... this lady here is\nthe queen who rules over us\nDemon Rabbits...{wait}",
+   "en": "Y-yes. This... this lady here is\nthe queen who rules over us\nDemon Rabbits...{wait}",
    "spk": "1A:0138"
   },
   {
@@ -2410,7 +2410,7 @@
    "id": "EVENT1/N0@02F71",
    "kind": "line",
    "jp": "そ、それは、どうも……{wait}",
-   "en": "Th-Thanks, I guess...{wait}",
+   "en": "Th-thanks, I guess...{wait}",
    "spk": "13:0111"
   },
   {
@@ -2452,7 +2452,7 @@
    "id": "EVENT1/N0@03047",
    "kind": "line",
    "jp": "ほ、ほんとうですか{wait}",
-   "en": "R-Really?{wait}",
+   "en": "R-really?{wait}",
    "spk": "1A:0136"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT1/N0@0306F",
    "kind": "line",
    "jp": "い……いいのか？\nそんないいかげんで？{wait}",
-   "en": "I-Is that okay? Being so loose\nabout it?{wait}",
+   "en": "I-is that okay? Being so loose\nabout it?{wait}",
    "spk": "13:0111"
   },
   {
@@ -3026,7 +3026,7 @@
    "id": "EVENT1/N0@03D22",
    "kind": "line",
    "jp": "亜衣、夷緒、羽江！{wait}",
-   "en": "Ai, Io, Hae!{wait}",
+   "en": "Ai, Io, Ue!{wait}",
    "spk": "03:003C"
   },
   {
@@ -3481,7 +3481,7 @@
    "id": "EVENT1/N0@046AE",
    "kind": "line",
    "jp": "あの、ボク、竜人族の閑谷と\n言います{wait}",
-   "en": "Um, I'm Shizutani, of the\ndragonfolk.{wait}",
+   "en": "Um, I'm Kanya, of the\ndragonfolk.{wait}",
    "spk": "34:01AE"
   },
   {
@@ -3677,7 +3677,7 @@
    "id": "EVENT1/N0@04B23",
    "kind": "line",
    "jp": "あ、あの、まあ、みなさん\nいろいろあることとは\n思いますが……{wait}",
-   "en": "U-Um, well, everyone, I'm sure\nthere's a lot going on, but...{wait}",
+   "en": "U-um, well, everyone, I'm sure\nthere's a lot going on, but...{wait}",
    "spk": "34:01A9"
   },
   {
@@ -4090,7 +4090,7 @@
    "id": "EVENT1/N0@054B6",
    "kind": "line",
    "jp": "あ、ありがとうございます……\nゴホッ、ゴホッ{wait}",
-   "en": "Th-Thank you very much...\n*Cough, cough*{wait}",
+   "en": "Th-thank you very much...\n*Cough, cough*{wait}",
    "spk": "11:0102"
   },
   {
@@ -4125,14 +4125,14 @@
    "id": "EVENT1/N0@05562",
    "kind": "line",
    "jp": "そういえば、狗根国の武将の中に\nとても優秀な医者がいるそうです\n確か「忌瀬」という名前とか……{wait}",
-   "en": "Come to think of it, I hear one\nof Kukone's generals is a\nskilled physician.{wait}\"Imase\" is the name, I\nbelieve...{wait}",
+   "en": "Come to think of it, I hear one\nof Kukone's generals is a\nskilled physician.{wait}\"Kinose\" is the name, I\nbelieve...{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/N0@055A7",
    "kind": "line",
    "jp": "その忌瀬を連れてくるわけには……{wait}",
-   "en": "Any way we could bring this\nImase here...{wait}",
+   "en": "Any way we could bring this\nKinose here...{wait}",
    "spk": "13:011C"
   },
   {
@@ -4146,7 +4146,7 @@
    "id": "EVENT1/N0@05604",
    "kind": "line",
    "jp": "でも、私が聞いた話では\n忌瀬は、どちらかといえば\n医者としての方が本分らしいんです{wait}",
-   "en": "But from what I have heard,\nImase is more of a physician at\nheart than anything else.{wait}",
+   "en": "But from what I have heard,\nKinose is more of a physician at\nheart than anything else.{wait}",
    "spk": "03:0037"
   },
   {
@@ -4188,7 +4188,7 @@
    "id": "EVENT1/N0@056E2",
    "kind": "line",
    "jp": "よし！\n狗根国の忌瀬に出会ったら\nなんとしてでも、連れ帰るんだ！{wait}",
-   "en": "All right! If we run into\nKukone's Imase, we bring her\nback no matter what!{wait}",
+   "en": "All right! If we run into\nKukone's Kinose, we bring her\nback no matter what!{wait}",
    "spk": "13:011C"
   },
   {
@@ -4223,7 +4223,7 @@
    "id": "EVENT1/N0@057D4",
    "kind": "line",
    "jp": "九峪様\n先の戦闘で捕らえた\n忌瀬を連れて参りました{wait}",
-   "en": "Kutani-sama, I have brought\nImase, whom we captured in the\nlast battle.{wait}",
+   "en": "Kutani-sama, I have brought\nKinose, whom we captured in the\nlast battle.{wait}",
    "spk": "16:012D"
   },
   {
@@ -4251,7 +4251,7 @@
    "id": "EVENT1/N0@0584F",
    "kind": "line",
    "jp": "あんたが忌瀬か\n唐突だけど、耶麻台国軍に\n加わってくれないか？{wait}",
-   "en": "So you're Imase. This is sudden,\nbut won't you join the Yamatai\narmy?{wait}",
+   "en": "So you're Kinose. This is\nsudden, but won't you join the\nYamatai army?{wait}",
    "spk": "13:011C"
   },
   {
@@ -4314,7 +4314,7 @@
    "id": "EVENT1/N0@059F5",
    "kind": "line",
    "jp": "もちろん！\n忌瀬にはそのために耶麻台国軍に\n加わってもらいたいんだから{wait}",
-   "en": "Of course! That's exactly why we\nwant you to join the Yamatai\narmy, Imase.{wait}",
+   "en": "Of course! That's exactly why we\nwant you to join the Yamatai\narmy, Kinose.{wait}",
    "spk": "13:011C"
   },
   {
@@ -4482,21 +4482,21 @@
    "id": "EVENT1/N0@05E02",
    "kind": "line",
    "jp": "ね、ね？　わ、わ、わしは？\nわしなんか、どう？　上乃ちゃん？{wait}",
-   "en": "H-Hey, hey! Wh-Wh-What about me,\neh? How 'bout an old fella like\nme, Agano-chan?{wait}",
+   "en": "H-hey, hey! Wh-wh-what about me,\neh? How 'bout an old fella like\nme, Agano-chan?{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/N0@05E2F",
    "kind": "line",
    "jp": "え……？　な、な、なん、なん……\nなんですってええ!?{wait}",
-   "en": "Huh...? Wh-Wh-What, what... WHAT\nDID YOU SAAAY!?{wait}",
+   "en": "Huh...? Wh-wh-what, what... WHAT\nDID YOU SAAAY!?{wait}",
    "spk": "01:0006"
   },
   {
    "id": "EVENT1/N0@05E57",
    "kind": "line",
    "jp": "上乃！\nあがのっ！　お、落ち着いて!!{wait}",
-   "en": "Agano! Agano! C-Calm down!!{wait}",
+   "en": "Agano! Agano! C-calm down!!{wait}",
    "spk": "02:001D"
   },
   {
@@ -4727,7 +4727,7 @@
    "id": "EVENT1/N0@06291",
    "kind": "line",
    "jp": "わ、わかった\n約束する……{wait}",
-   "en": "O-Okay. I promise...{wait}",
+   "en": "O-okay. I promise...{wait}",
    "spk": "13:011B"
   },
   {
@@ -6713,7 +6713,7 @@
    "id": "EVENT1/N0@0C0C6",
    "kind": "line",
    "jp": "ランチジャー\n羽江が発明した弁当箱\n爆発する可能性もあるとか{wait}",
-   "en": "Lunch Jar\nA lunch box Hae invented. Rumor\nhas it, it might explode.{wait}",
+   "en": "Lunch Jar\nA lunch box Ue invented. Rumor\nhas it, it might explode.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -6727,7 +6727,7 @@
    "id": "EVENT1/N0@0C146",
    "kind": "line",
    "jp": "ハンガー\n羽江が発明した世界最古の\nハンガーで、武器として使用する{wait}",
-   "en": "Hanger\nHae's invention: the world's\noldest hanger. Used as a weapon.{wait}",
+   "en": "Hanger\nUe's invention: the world's\noldest hanger. Used as a weapon.{wait}",
    "spk": "FF:FFFF"
   },
   {

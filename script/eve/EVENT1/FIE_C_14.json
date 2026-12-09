@@ -772,7 +772,7 @@
    "id": "EVENT1/FIE_C_14@01343",
    "kind": "line",
    "jp": "あ、ああ……\n子供向けだと、かくれんぼとか\n鬼ごっことか……{wait}",
-   "en": "Y-Yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
+   "en": "Y-yeah... For kids, there's\nhide-and-seek, or tag...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1080,7 +1080,7 @@
    "id": "EVENT1/FIE_C_14@01CFC",
    "kind": "line",
    "jp": "ひょっ、ひょっとして\nあまり好きじゃなかった、ここ……\nと、とにかく、今日は楽しもうよ{wait}",
-   "en": "D-Don't tell me... you don't\nlike it here much...? W-Well,\nanyway, let's have fun today!{wait}",
+   "en": "D-don't tell me... you don't\nlike it here much...? W-well,\nanyway, let's have fun today!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2144,7 +2144,7 @@
    "id": "EVENT1/FIE_C_14@033BE",
    "kind": "choice",
    "jp": "オレみたいな弟はどう？\n虎桃みたいな妹はどう？\n高虎みたいな兄はどう？",
-   "en": "A little brother like me?\nA little sister like Koto?\nA big brother like Suko?",
+   "en": "A little brother like me?\nA little sister like Koto?\nA big brother like Takatora?",
    "wide": "0-5,7-10,14-17,19-22,26-29,31-34"
   },
   {
@@ -2221,14 +2221,14 @@
    "id": "EVENT1/FIE_C_14@0359F",
    "kind": "line",
    "jp": "えっ？\nなんで、いきなり嵩虎さんなの？{wait}",
-   "en": "Huh? Why Suko-san all of a\nsudden?{wait}",
+   "en": "Huh? Why Takatora-san all of a\nsudden?{wait}",
    "spk": "0E:00DF"
   },
   {
    "id": "EVENT1/FIE_C_14@035BD",
    "kind": "line",
    "jp": "いや……音羽さんより年上の人で\n身近な男と言えば嵩虎かなと思って{wait}",
-   "en": "Well... a guy close to you who's\nolder than you, Otoha-san... I\nfigured that'd be Suko.{wait}",
+   "en": "Well... a guy close to you who's\nolder than you, Otoha-san... I\nfigured that'd be Takatora.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2242,7 +2242,7 @@
    "id": "EVENT1/FIE_C_14@03629",
    "kind": "line",
    "jp": "わーい、嵩虎に言ってやろ！{wait}",
-   "en": "Yay, I'm telling Suko!{wait}",
+   "en": "Yay, I'm telling Takatora!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3922,7 +3922,7 @@
    "id": "EVENT1/FIE_C_14@0573A",
    "kind": "line",
    "jp": "ほ、ほら\nた、た、嵩虎とさ\n嵩虎と……{wait}",
-   "en": "Y-you know, w-w-with Suko. With\nSuko...{wait}",
+   "en": "Y-you know, w-w-with Takatora.\nWith Takatora...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3978,7 +3978,7 @@
    "id": "EVENT1/FIE_C_14@0580D",
    "kind": "line",
    "jp": "来年はまっ先に誘ってくださいね\nわたしを……\n嵩虎さんじゃなく！{wait}",
-   "en": "Next year, invite me first, all\nright? Me... not Suko-san!{wait}",
+   "en": "Next year, invite me first, all\nright? Me... not Takatora-san!{wait}",
    "spk": "0E:00E6"
   },
   {

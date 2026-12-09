@@ -65,7 +65,7 @@
    "id": "EVENT2/REN_C_12@00485",
    "kind": "line",
    "jp": "やあ、羽江\n今日も元気だね{wait}",
-   "en": "Hey, Hae. Lively as ever today,\nhuh?{wait}",
+   "en": "Hey, Ue. Lively as ever today,\nhuh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -289,7 +289,7 @@
    "id": "EVENT2/REN_C_12@008A0",
    "kind": "line",
    "jp": "おう、羽江か\nこの寒いのに元気だな\n半ズボンだし……{wait}",
-   "en": "Oh, Hae. You're sure full of\nenergy in this cold. And in\nshorts, too...{wait}",
+   "en": "Oh, Ue. You're sure full of\nenergy in this cold. And in\nshorts, too...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -366,14 +366,14 @@
    "id": "EVENT2/REN_C_12@00A27",
    "kind": "line",
    "jp": "おう、羽江か\nどうした？{wait}",
-   "en": "Oh, Hae. What's up?{wait}",
+   "en": "Oh, Ue. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_12@00A42",
    "kind": "line",
    "jp": "羽江ね～\n新しい発明をしたの！\nすっごく役に立つよ！{wait}",
-   "en": "Hae made a new invention! It's\nsuuuper useful!{wait}",
+   "en": "Ue made a new invention! It's\nsuuuper useful!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT2/REN_C_12@00AAE",
    "kind": "line",
    "jp": "……マジっすか？\nそれじゃあ、魔法の絨毯じゃないか\nすごいな、羽江{wait}",
-   "en": "...Seriously? Then it's a magic\ncarpet! That's amazing, Hae.{wait}",
+   "en": "...Seriously? Then it's a magic\ncarpet! That's amazing, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT2/REN_C_12@00B77",
    "kind": "line",
    "jp": "そうだな……\n羽江がそこまで言うんなら……\nちょっと考えておくよ{wait}",
-   "en": "Well... if you're that set on\nit, Hae... I'll think about it.{wait}",
+   "en": "Well... if you're that set on\nit, Ue... I'll think about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT2/REN_C_12@00BD6",
    "kind": "line",
    "jp": "なんだ、羽江か{wait}",
-   "en": "Oh, it's you, Hae.{wait}",
+   "en": "Oh, it's you, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/REN_C_12@00C3E",
    "kind": "line",
    "jp": "か、体の仕組みー!?{wait}",
-   "en": "H-How the body works!?{wait}",
+   "en": "H-how the body works!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT2/REN_C_12@00CCC",
    "kind": "line",
    "jp": "そ、そういうことか……\nあー、びっくりした\nで、どの辺まで知りたいんだ？{wait}",
-   "en": "S-So that's what you meant...\nPhew, you scared me. So, how\nmuch do you want to know?{wait}",
+   "en": "S-so that's what you meant...\nPhew, you scared me. So, how\nmuch do you want to know?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT2/REN_C_12@00D1B",
    "kind": "line",
    "jp": "ぜ、全部!?\nそ、そうだな……\nか、考えとくよ{wait}",
-   "en": "E-Everything!? W-Well... I-I'll\nthink about it.{wait}",
+   "en": "E-everything!? W-well... I-I'll\nthink about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -527,7 +527,7 @@
    "id": "EVENT2/REN_C_12@00D56",
    "kind": "line",
    "jp": "羽江か、どうした？{wait}",
-   "en": "Hae. What's up?{wait}",
+   "en": "Ue. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/REN_C_12@00DD3",
    "kind": "line",
    "jp": "羽江が？\nへえー、珍しいな{wait}",
-   "en": "You, Hae? Huh, that's a first.{wait}",
+   "en": "You, Ue? Huh, that's a first.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/REN_C_12@00E52",
    "kind": "line",
    "jp": "うん、羽江か\nなにがちょうどいいんだ？{wait}",
-   "en": "Hm, Hae? What's perfect timing?{wait}",
+   "en": "Hm, Ue? What's perfect timing?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/REN_C_12@00F74",
    "kind": "line",
    "jp": "羽江か……\nどうした？\nうれしそうな顔して{wait}",
-   "en": "Hae... What's up? You look\nhappy.{wait}",
+   "en": "Ue... What's up? You look happy.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT2/REN_C_12@01054",
    "kind": "line",
    "jp": "やあ、羽江\nなんだい？{wait}",
-   "en": "Hey, Hae. What's up?{wait}",
+   "en": "Hey, Ue. What's up?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT2/REN_C_12@01099",
    "kind": "line",
    "jp": "そ、それでオレと遊ぼうと……{wait}",
-   "en": "S-So you want to play with me...{wait}",
+   "en": "S-so you want to play with me...{wait}",
    "spk": "13:FFFF"
   },
   {

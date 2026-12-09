@@ -156,7 +156,7 @@
    "id": "EVENT1/CHR_05@00920",
    "kind": "line",
    "jp": "す、すごいぞ、香蘭\n東洋の神秘だぜ……{wait}",
-   "en": "Th-That's amazing, Kouran.\nThe mysteries of the Orient...{wait}",
+   "en": "Th-that's amazing, Kouran. The\nmysteries of the Orient...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/CHR_05@00E27",
    "kind": "line",
    "jp": "い、いや\nなんでもない{wait}",
-   "en": "N-No,\nit's nothing.{wait}",
+   "en": "N-no, it's nothing.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT1/CHR_05@011AB",
    "kind": "line",
    "jp": "わ、わかたね\n行くのこと{wait}",
-   "en": "O-Okay.\nWe go.{wait}",
+   "en": "O-okay. We go.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT1/CHR_05@01207",
    "kind": "line",
    "jp": "ク、クラゲ？{wait}",
-   "en": "J-Jellyfish?{wait}",
+   "en": "J-jellyfish?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -660,7 +660,7 @@
    "id": "EVENT1/CHR_05@0195E",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "O-Oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
+   "en": "O-oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT1/CHR_05@0250A",
    "kind": "line",
    "jp": "で、できるか！{wait}",
-   "en": "L-Like I could!{wait}",
+   "en": "L-like I could!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT1/CHR_05@028F9",
    "kind": "line",
    "jp": "な、なんだ\nなんなんだ、いったい{wait}",
-   "en": "Wh-What the...\nWhat the heck is this?!{wait}",
+   "en": "Wh-what the... What the heck is\nthis?!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -856,7 +856,7 @@
    "id": "EVENT1/CHR_05@02980",
    "kind": "line",
    "jp": "ちょ、ちょっと待てよ\n友情なんていらないぞ\nオレは……{wait}",
-   "en": "H-Hold it! I don't need any\nfriendship! Not me...{wait}",
+   "en": "H-hold it! I don't need any\nfriendship! Not me...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT1/CHR_05@04AA2",
    "kind": "line",
    "jp": "りゅ、りゅ～い～そぉ～!?{wait}",
-   "en": "A-A-All Greeeen?!{wait}",
+   "en": "A-A-all Greeeen?!{wait}",
    "spk": "13:FFFF"
   },
   {

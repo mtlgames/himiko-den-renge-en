@@ -17,6 +17,9 @@ be in the English, and nothing from the Avoid column may be.
 - Punctuation map: 「」 -> "...", 『』 -> '...' (titles of things) or "..." (quoted speech), …… / ・・・ -> `...`,
   ！？ -> `!?`, ～ / ー at a word's end -> stretched letters ("Kutani-samaaa") or nothing, ♪ -> `~`.
 - ASCII only. Never a backslash (the font draws it as a yen sign). No `{` `}` outside the control codes.
+- Stutters: lowercase after the hyphen ("Wh-what", "S-sorry", "Th-th-this"); "I-I'm" and names ("K-Kutani-sama")
+  keep the capital (`polish.py stutter` sweeps it).
+- Spelling: American (color, apologize), the house default for player-facing English.
 - Voices: `docs/style-reference.md`.
 - Honorific mapping: 様/さま/サマ -> -sama, さん -> -san, はん -> -han (Tadami's Kansai), くん/君 -> -kun,
   ちゃん -> -chan, 殿 -> -dono. 先生 as a form of address -> Sensei. 姉さん/姉上 -> "sis" / "sister" in context.
@@ -31,11 +34,11 @@ be in the English, and nothing from the Avoid column may be.
 | 上乃 | Agano | | Imari's friend (the game spells it あがの) | Ueno |
 | 仁清 | Ninsei | | | |
 | 星華 | Seika | | | |
-| 亜衣 | Ai | | Seika's retainer, sister of Io and Hae | |
+| 亜衣 | Ai | | Seika's retainer, sister of Io and Ue | |
 | 夷緒 | Io | | | |
-| 羽江 | Hae | | youngest of the three sisters, inventor (機巧士) | |
+| 羽江 | Ue | | youngest of the three sisters, inventor (機巧士); the game spells it ウエ (Ai/Io/Ue, D16) | Hae |
 | 藤那 | Fujina | | | |
-| 閑谷 | Shizutani | | Fujina's retainer | |
+| 閑谷 | Kanya | | Fujina's retainer; the game spells it カンヤ (D16) | Shizutani |
 | 志野 | Shino | | dancer (白拍子) | |
 | 珠洲 | Suzu | | Shino's companion | |
 | 織部 | Oribe | | | |
@@ -47,21 +50,21 @@ be in the English, and nothing from the Avoid column may be.
 | 天目 | Tenmoku | | | |
 | 音羽 | Otoha | | | |
 | 愛宕 | Atago | | | |
-| 忌瀬 | Imase | | herbalist (薬士) | |
+| 忌瀬 | Kinose | | herbalist (薬士); the game spells it キノセ, and B_10 puns on きのせい (D16) | Imase |
 | キョウ | Kyo | | spirit of the Tenmakyo mirror | Kyou |
 | 兎華乃 | Tokano | | Demon Rabbit queen | |
 | 兎奈美 | Tonami | | | |
 | 兎音 | Tone | | | |
-| 魅土 | Mido | | | |
+| 魅土 | Mizuchi | | the game spells it ミヅチ (D16) | Mido |
 | 永閃 | Eisen | | | |
 | 永楽 | Eiraku | | | |
 | 遠州 | Enshu | | | |
 | 土岐 | Toki | | | |
 | 寝太郎 | Netaro | | | |
-| 重然 | Shigenari | | | |
+| 重然 | Juzen | | the game spells it ジュウゼン (D16) | Shigenari |
 | 虎桃 | Koto | | | |
 | 砥部 | Tobe | | | |
-| 嵩虎 | Suko | | | |
+| 嵩虎 | Takatora | | the game spells it タカトラ (D16) | Suko |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -91,9 +94,9 @@ be in the English, and nothing from the Avoid column may be.
 | 雨草城 | Amakusa Castle | | | |
 | 和潮城 | Washio Castle | | | |
 | 鷹鍋城 | Takanabe Castle | | | |
-| 壱来城 | Iki Castle | | | |
+| 壱来城 | Ichiki Castle | | the game spells it イチキ (D16); map labels: Ichiki (D17) | Iki |
 | 米羅城 | Mera Castle | | | |
-| 四尾城 | Shio Castle | | | |
+| 四尾城 | Shibi Castle | | the game spells it シビ (D16); map labels: Shibi (D17) | Shio |
 | 海老乃城 | Ebino Castle | | | |
 | 輪二塚城 | Wanizuka Castle | | | |
 | 久指間城 | Kushima Castle | | | |
@@ -168,7 +171,8 @@ be in the English, and nothing from the Avoid column may be.
 | 青竜 / 青龍 | Seiryu | | | Azure Dragon |
 | 四天王 | Four Heavenly Kings / Big Four | | "Big Four" only in 12-cell fields | |
 | 無限の笙 | Endless Sho | | the instrument that turns out to be the ruins | Infinite Sho |
-| 天光環 | Celestial Ring | | | |
+| 天光環 | Celestial Ring | | 12-cell fields (store, item lists; the EXE spells it 天光還): Heaven Ring (D17) | |
+| 山人 / 山人の里 | hill folk / Hill Folk / Hill Village / Hill Town | | Imari's people (ZMAP1); 10-cell map label: Hill Town (D17) | Hillmen |
 | 魔獣界 | Demon Beast Realm | | | |
 | 姫神子 | Himemiko | | the Sky People's clan head who founded Yamatai (furigana ひめみこ); a title, not "princess-priestess" | princess-priestess |
 | 氷貴将軍 | Frost General | | Chosa; with 飛燕将軍 Flying Swallow General (Korai), 日輪将軍 Sun General (Tenmoku), 月影将軍 Moonshadow General (Kirara) | Noble Ice General |
