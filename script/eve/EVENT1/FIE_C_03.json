@@ -303,7 +303,7 @@
    "id": "EVENT1/FIE_C_03@00B16",
    "kind": "line",
    "jp": "帰る、か……{wait}",
-   "en": "Going home, huh...{wait}",
+   "en": "Going back, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -457,14 +457,14 @@
    "id": "EVENT1/FIE_C_03@00E49",
    "kind": "line",
    "jp": "そうですね\n今の私たちみたいに……{wait}",
-   "en": "Yes... like the two of us now...{wait}",
+   "en": "Yes... just like we are now...{wait}",
    "spk": "03:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_03@00E69",
    "kind": "line",
    "jp": "あっ、それって\n意味深な発言じゃありません？\n今の私たちって……{wait}",
-   "en": "Ooh, isn't that a rather\nsuggestive thing to say? \"The\ntwo of us now\"...{wait}",
+   "en": "Ooh, isn't that a rather\nsuggestive thing to say? \"Like\nwe are now\"...{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT1/FIE_C_03@02A3F",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Hehe.{wait}",
+   "en": "Fufu.{wait}",
    "spk": "03:0038"
   },
   {
@@ -4090,7 +4090,7 @@
    "id": "EVENT1/FIE_C_03@057A1",
    "kind": "choice",
    "jp": "オレもさぼりたいよ\nそれは叱るべきだったよ\nたまにはいいんじゃない？",
-   "en": "I wanna slack off too\nYou should've scolded him\nOnce in a while is fine, right?",
+   "en": "I wanna slack off too\nYou were right to scold him\nOnce in a while is fine, right?",
    "wide": "0-3,5-8,10-12,14,16-20,22-28,30-33"
   },
   {
@@ -5175,7 +5175,7 @@
    "id": "EVENT1/FIE_C_03@06E47",
    "kind": "line",
    "jp": "そうです！{wait}",
-   "en": "Really!{wait}",
+   "en": "Yes, it is!{wait}",
    "spk": "09:008C"
   },
   {
@@ -5252,7 +5252,7 @@
    "id": "EVENT1/FIE_C_03@06FB9",
    "kind": "line",
    "jp": "どうしてですか？{wait}",
-   "en": "Why not?{wait}",
+   "en": "Why is that?{wait}",
    "spk": "0A:009C"
   },
   {
@@ -5651,7 +5651,7 @@
    "id": "EVENT1/FIE_C_03@0775D",
    "kind": "line",
    "jp": "私への報告をおこたったのです{wait}",
-   "en": "You neglected to report to me!{wait}",
+   "en": "He neglected to report to me!{wait}",
    "spk": "03:0044"
   },
   {

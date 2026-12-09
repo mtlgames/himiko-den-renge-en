@@ -1794,7 +1794,7 @@
    "id": "EVENT1/FIE_C_12@02A5D",
    "kind": "line",
    "jp": "どうして？{wait}",
-   "en": "Why not?{wait}",
+   "en": "How come?{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -1829,7 +1829,7 @@
    "id": "EVENT1/FIE_C_12@02B0B",
    "kind": "line",
    "jp": "どうして？{wait}",
-   "en": "Why not?{wait}",
+   "en": "How come?{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -2494,14 +2494,14 @@
    "id": "EVENT1/FIE_C_12@037F3",
    "kind": "line",
    "jp": "後のこと考えてない？{wait}",
-   "en": "You're not thinking about what\nhappens after?{wait}",
+   "en": "Did you think about what'll\nhappen if she hears that?{wait}",
    "spk": "0B:00A7"
   },
   {
    "id": "EVENT1/FIE_C_12@03808",
    "kind": "line",
    "jp": "お、オレはそんなつもりじゃ……{wait}",
-   "en": "Th-that's not what I meant...{wait}",
+   "en": "Th-that's not how I meant it...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2515,14 +2515,14 @@
    "id": "EVENT1/FIE_C_12@03850",
    "kind": "line",
    "jp": "オレは別に後のことなんか\n考えてないぞ{wait}",
-   "en": "I'm not thinking about what\nhappens after or anything!{wait}",
+   "en": "I'm not worried about what'll\nhappen or anything!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_12@03874",
    "kind": "line",
    "jp": "あら、九峪さま……\nわたしがどうかしました？{wait}",
-   "en": "Oh, Kutani-sama... Is something\nthe matter with me?{wait}",
+   "en": "Oh, Kutani-sama... Were you\ntalking about me?{wait}",
    "spk": "0A:0099"
   },
   {

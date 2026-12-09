@@ -303,7 +303,7 @@
    "id": "EVENT2/FIE_C_03@00B16",
    "kind": "line",
    "jp": "帰る、か……{wait}",
-   "en": "Going home, huh...{wait}",
+   "en": "Going back, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -457,14 +457,14 @@
    "id": "EVENT2/FIE_C_03@00E49",
    "kind": "line",
    "jp": "そうですね\n今の私たちみたいに……{wait}",
-   "en": "Yes... like the two of us now...{wait}",
+   "en": "Yes... just like we are now...{wait}",
    "spk": "03:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_03@00E69",
    "kind": "line",
    "jp": "あっ、それって\n意味深な発言じゃありません？\n今の私たちって……{wait}",
-   "en": "Ooh, isn't that a rather\nsuggestive thing to say? \"The\ntwo of us now\"...{wait}",
+   "en": "Ooh, isn't that a rather\nsuggestive thing to say? \"Like\nwe are now\"...{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT2/FIE_C_03@02A3F",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Hehe.{wait}",
+   "en": "Fufu.{wait}",
    "spk": "03:0038"
   },
   {

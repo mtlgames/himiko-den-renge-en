@@ -44,7 +44,7 @@
    "id": "EVENT1/FIE_C_08@0040A",
    "kind": "line",
    "jp": "このあたくしに\nこれ以上\nなにを望めとおっしゃるの？{wait}",
-   "en": "What more could someone like me\npossibly wish for, pray tell?{wait}",
+   "en": "What more could I, Tenmoku,\npossibly wish for, pray tell?{wait}",
    "spk": "25:017E"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT1/FIE_C_08@032FD",
    "kind": "choice",
    "jp": "天目、疲れてるの？\nすごい美人が川に映ってる！\nきれいな川だね",
-   "en": "Tenmoku, are you tired?\nA real beauty's in the river!\nWhat a pretty river.",
+   "en": "Tenmoku, are you tired?\nThe river's reflecting a beauty!\nWhat a pretty river.",
    "wide": "2,4-8,10-12,15,17,19-22,24-27,29-30"
   },
   {
@@ -2676,7 +2676,7 @@
    "id": "EVENT1/FIE_C_08@039ED",
    "kind": "line",
    "jp": "そ、そうだな……{wait}",
-   "en": "Y-yeah, I guess...{wait}",
+   "en": "L-let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT1/FIE_C_08@03EE8",
    "kind": "line",
    "jp": "お姉ちゃん\nそのお兄ちゃん、本当のこと\n言われて、びびってましゅ{wait}",
-   "en": "Lady, that mithter'th thcared\n'cauth you told him the truth!{wait}",
+   "en": "Lady, that mithter'th thcared\n'cauth I told the truth!{wait}",
    "spk": "4D:0208"
   },
   {

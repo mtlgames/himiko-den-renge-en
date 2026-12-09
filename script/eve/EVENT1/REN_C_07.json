@@ -58,7 +58,7 @@
    "id": "EVENT1/REN_C_07@004D8",
    "kind": "line",
    "jp": "今週もまた、おまえの暇つぶしに\nつきあってやる……\n待ってるからな……忘れるなよ{wait}",
-   "en": "I'll help you kill time again\nthis week... I'll be waiting...\nDon't forget.{wait}",
+   "en": "I will keep you company in your\nidleness again this week...{wait}I will be waiting... Do not\nforget.{wait}",
    "spk": "0D:00D6"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT1/REN_C_07@00607",
    "kind": "line",
    "jp": "行った方がいいと思うぞ{wait}",
-   "en": "I think you'd better go.{wait}",
+   "en": "I think you should go.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -149,7 +149,7 @@
    "id": "EVENT1/REN_C_07@006C8",
    "kind": "line",
    "jp": "察しがいいな{wait}",
-   "en": "You catch on quick.{wait}",
+   "en": "You are perceptive.{wait}",
    "spk": "0D:00DB"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT1/REN_C_07@008B2",
    "kind": "line",
    "jp": "九峪、ちょっといいか{wait}",
-   "en": "Kutani. Got a minute?{wait}",
+   "en": "Kutani. A moment.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/REN_C_07@008D9",
    "kind": "line",
    "jp": "そろそろ\n九峪にも遊泳の訓練を\nしておかねばと思ってな{wait}",
-   "en": "I've been thinking it's time you\nhad some swimming training too,\nKutani.{wait}",
+   "en": "It is time you had swimming\ntraining as well, Kutani.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT1/REN_C_07@0098F",
    "kind": "line",
    "jp": "九峪\nもうすぐ、夏祭りだな{wait}",
-   "en": "Kutani, the summer festival's\ncoming up soon.{wait}",
+   "en": "Kutani. The summer festival is\nnearly upon us.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT1/REN_C_07@00D96",
    "kind": "line",
    "jp": "実は……\nこいつの刃こぼれがひどくてな\n新しい物を手にいれたいのだが……{wait}",
-   "en": "The truth is... this one's blade\nis badly chipped. I want to get\na new one, but...{wait}",
+   "en": "The truth is... this blade is\nbadly chipped. I wish to obtain\na new one, but...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -618,7 +618,7 @@
    "id": "EVENT1/REN_C_07@00F07",
    "kind": "line",
    "jp": "私の新しい技の稽古を\n手伝ってもらいたいんだが……{wait}",
-   "en": "I'd like you to help me practice\nmy new technique...{wait}",
+   "en": "I want you to help me practice\nmy new technique...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT1/REN_C_07@011D1",
    "kind": "line",
    "jp": "九峪、ちょっといいか{wait}",
-   "en": "Kutani. Got a minute?{wait}",
+   "en": "Kutani. A moment.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT1/REN_C_07@01439",
    "kind": "line",
    "jp": "わかった、鍛えなおしてやろう{wait}",
-   "en": "Very well. I'll whip you back\ninto shape.{wait}",
+   "en": "Very well. I will whip you back\ninto shape.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT1/REN_C_07@01486",
    "kind": "line",
    "jp": "体が動かなければ\nいざというときに泣きを見るぞ{wait}",
-   "en": "If your body won't move, you'll\nbe sorry when it counts.{wait}",
+   "en": "If your body will not move, you\nwill regret it when it counts.{wait}",
    "spk": "0D:00D5"
   },
   {
