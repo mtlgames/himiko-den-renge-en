@@ -13,6 +13,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   verdict file, Minors to `docs/polish.md` (then a polish batch), and `qa_gate.py check work/qa/story/manifest.tsv
   work/qa/story/verdicts` must exit 0 (re-run `qa_gate.py init` only if chapter files are regenerated: changed
   chapters lose their verdicts). Then phase 6 is done: set Phase 7.
+  **Progress:** the run was killed by Claude Code for low host memory after 33/120 chapters (EVENT0_* and
+  EVENT1_B_*, CHR_01/02): 25 ok, 8 issue (EVENT0_E_00_p1, OMAKE_01, OMAKE_05, OMAKE_06, OMAKE_08, OMAKE_14,
+  ZMAP1_p1, EVENT1_CHR_01). Re-run with `--jobs 2` and nothing else running; it resumes at the 87 left.
 - **Session 31 work:** polish batches b135-b198 (`tools/polish.py`: prep/sweep/rename/stutter/dispatch), sweeps
   for stutters, spelling (American), `~`, term consistency; glossary + style-reference updates; D16/D17.
 - **Session 31 details:**
