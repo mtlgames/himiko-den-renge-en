@@ -10,3 +10,68 @@ TACT:8009B2A8	tty	call of TACT debug printf 0x800ADDD0
 TACT:800A1534	tty	call of TACT debug printf 0x800ADDD0
 TACT:800B6398	tty	call of TACT debug printf 0x800ADDD0
 TACT:800B6538	tty	call of TACT debug printf 0x800ADDD0
+EXE:80046AA4	up	stale stack word in sprintf backtraces (jal 0x800425BC); the EVENT caller sits further down (menu_equip)
+EXE:800425E4	up	stale stack word in sprintf backtraces
+ZMAP:80095F24	up	stale stack word in sprintf backtraces (menu_equip)
+EVENT:800AB278	equip_item	council 装備: item name column (evmode2, menu_equip)
+EVENT:800AB44C	equip_desc	council 装備: item description line
+EVENT:800AB5F0	equip_name	council 装備: general's name
+EVENT:8009D7A0	gift_list	council 贈り物: gift name list (menu_gift_list)
+EVENT:8009D734	gift_name	council 贈り物: receiver's name
+EVENT:8009EA08	council_msg	council report message (お札 count), menu_map_turn
+EXE:800306D0>EXE:80044854	map_message	%s argument of a map message (%sを手に入れたぜ: item/general name); real caller beyond the 6-word backtrace
+EXE:800306D0>EXE:8003C9E8	map_castle_panel	%s argument: castle name in the map castle panel (zmap3)
+EXE:8001DDB0	menu_list	EXE list-menu item (memory card slots, KAKU debug menu)
+EXE:8001DD44	menu_title	EXE list-menu title/prompt line (記録します, 何をする?)
+EXE:8002567C	card_msg	memory card access message (チェック中, 抜かないでください)
+EXE:80025728	card_msg	memory card access message
+EXE:800259FC	card_msg	memory card access message (ロード中)
+EXE:80025A98	card_msg	memory card access message
+EXE:80025EB0	card_msg	memory card access message (save)
+EXE:80025F5C	card_msg	memory card access message (save)
+EXE:80026A38	card_slot	memory card file list line (%1d - データがありません)
+TACT:800B8614	tact_label	TACT labels: unit names, command cross (情報/退却/移動/道具)
+KAKU:800A0EC0	kaku_skill	KAKU duel: skill name
+KAKU:800A0EE4	kaku_skill	KAKU duel: skill name
+KAKU:800A2D14	kaku_callout	KAKU duel: special-move callout (重連槍、煌く)
+KAKU:800A2D34	kaku_callout	KAKU duel: special-move callout
+KAKU:800A3E54	kaku_name	KAKU duel: fighter name
+KAKU:800A3E74	kaku_name	KAKU duel: fighter name
+KAKU:800A3EA4	kaku_name	KAKU duel: fighter name
+KAKU:800A3EC4	kaku_name	KAKU duel: fighter name
+KAKU:800A2C24	kaku_help	KAKU duel: help line (行動するｷｬﾗｸﾀを選択してください)
+KAKU:80094604	kaku_debug	KAKU debug menu value line (振動0 %03d)
+KAKU:8009462C	kaku_debug	KAKU debug menu value line
+KAKU:8009465C	kaku_debug	KAKU debug menu value line
+ZMAP:8009CDDC>ZMAP:800B015C	info_grade	情報 unit detail: grade letter
+ZMAP:8009CDDC>ZMAP:800B0194	info_grade	情報 unit detail: grade letter
+ZMAP:8009CDDC>ZMAP:800B02C8	info_equip	情報 unit detail: weapon
+ZMAP:8009CDDC>ZMAP:800B031C	info_equip	情報 unit detail: armour
+ZMAP:8009CDDC>ZMAP:800B08EC	info_class	情報 unit list: class (盗賊, 雑兵)
+ZMAP:8009CDDC>ZMAP:800AFFF8	info_class	情報 unit detail: class
+ZMAP:8009CDDC>ZMAP:800B0898	info_name	情報 unit list: general's name
+ZMAP:8009CDDC>ZMAP:800AF8CC	info_blank	情報: dash placeholder for an empty field
+ZMAP:8009CDDC>ZMAP:800AF91C	info_blank	情報: dash placeholder
+ZMAP:8009CDDC>ZMAP:800AF948	info_blank	情報: dash placeholder
+ZMAP:8009CDDC>ZMAP:800B0A70	info_blank	情報: dash placeholder
+ZMAP:8009CDDC>ZMAP:800B2730	store_item	道具一覧: item name column
+ZMAP:8009CDDC>ZMAP:800B2AC4	store_desc	道具一覧: item description line
+ZMAP:8009CDDC>ZMAP:800B27BC	store_kind	道具一覧: kind column (戦術/拡大)
+ZMAP:800A7E14	map_menu	map menu window (ターン終了/記録/道具一覧) and its help line
+ZMAP:8009CDDC>ZMAP:80096044	map_prompt	map prompt window (どの部隊が練兵しますか？, 偵察先を指定してください)
+ZMAP:8009CDDC>ZMAP:80098318	ring_cmd	castle command ring label (探索/攻撃/偵察/練兵/移動/編成)
+ZMAP:8009CDDC>ZMAP:8009837C	ring_cmd	castle command ring label (誘い)
+ZMAP:8009CDDC>ZMAP:800958B8	map_castle	castle name on the map
+ZMAP:8009CDDC>ZMAP:800973E8	map_pick_name	general picked in a map list (誘い)
+ZMAP:8009CDDC>ZMAP:80095DC8	map_pick_name	general picked in a map list (探索)
+ZMAP:8009CDDC>ZMAP:800978D8	map_pick_name	general picked in a map list (攻撃)
+ZMAP:8009CDDC>ZMAP:800B2054	map_castle_panel	castle panel label (敵部隊数)
+ZMAP:800B1F54	map_castle_panel	castle panel line (%s  未偵察)
+ZMAP:800A42E4	map_message	map message window (九峪様、会議のお時間です)
+ZMAP:800A2D0C	map_message	map message window (%sを手に入れたぜ)
+ZMAP:800A3368	map_message	map message window (練兵 result)
+ZMAP:800A34B8	map_message	map message window (%sの経験値が上がりました)
+ZMAP:800A41E8	choice_map	map yes/no choice (はい/いいえ), menu_map_turn
+EVENT:80095F24	up	stale stack word in sprintf backtraces (menu_equip)
+EXE:800306D0>EVENT:800AB278	equip_item	%s argument: council 装備 item name
+EXE:800306D0>EVENT:800AB44C	equip_desc	%s argument: council 装備 item description

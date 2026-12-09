@@ -2,8 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 15: probe logs backtraces + binary; full probe tour to re-run,
-  then name callers in docs/bin_callers.tsv and fill docs/boxes.tsv).
+- **Phase:** 5. Engine spike in progress (session 16: probe tour re-run on 28 of 44 scenes, callers named in
+  docs/bin_callers.tsv; 16 scenes left to re-probe, then fill docs/boxes.tsv).
+- **Session 16:** probe re-run (`--jobs 1`, batches) on load2..battle_e_kaku (25 scenes, all ok, ~1.5 min each);
+  Claude Code reaped the second batch for low host memory before `game_over`. `docs/bin_callers.tsv` now names 33
+  groups (equip_item/desc/name, gift_list, council_msg, menu_list/title, card_msg/slot, tact_label, kaku_skill/
+  name/callout/help/debug, info_grade/equip/class/name/blank, store_item/desc/kind, map_menu/prompt/message/
+  castle/castle_panel/pick_name, ring_cmd, choice_map). `docs/bin_groups.tsv`: 1,357 rows, 637 strings; the
+  remaining `ra:?:` keys come from the 16 scenes still on old logs.
 - **Session 15:** `build/` rebuilt (`build.py --marker`, all 3 discs, 2026-12-09 11:0x, the N0 fix in). The "3,000
   rows" for ra:8009CDDC were duplicates (one row per probed seed of a table): now one row per (string, group), 1,062
   rows / 637 strings. Found: ZMAP 0x8009CDA0 is a draw wrapper around EXE 0x8001CA44 (the draw routine nearly every
@@ -69,14 +75,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  1. Re-run the probe on the 41 scenes after evmode7 in `work/qa/probe_dirs.txt` (the first 12 are done with the
-     new probe), `--jobs 1`, nothing else open (runs take ~2-3 min each, not 20): `warp.py <scenes> --build
-     --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"`,
-     and evmode1 alone with `--frames 10450` (open bug 1). If Claude Code reaps it for memory again, run it in
-     smaller batches. Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be
-     `BIN:ADDR`, no `?:`). Add `up` rows for any other wrapper the backtraces show. Name the callers in `docs/bin_callers.tsv`
-     (`ra<TAB>group`, `skip` for copies/compares that are not drawing): one group per box (list column, help line,
-     prompt window, staff roll...). Strings never read: debug (`status: debug` with a reason) or find their scene.
+  1. Re-run the probe on the 16 scenes still on old logs: `game_over tact_tut_menu tact_tut_defeat title_menu
+     a_00_0 zmap1_0 n0_1 n1_1 n2_1 n3_1 omake_0 omake_1 omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00` (title..
+     battle_e_kaku are done with the new probe), `--jobs 1`, batches of <=10, nothing else open (~1.5 min a scene):
+     `warp.py <scenes> --build --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var
+     "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with `--frames 10450` (open bug 1).
+     Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be `BIN:ADDR`, no `?:`).
+     Name the new callers in `docs/bin_callers.tsv` (`ra<TAB>group`, `skip` for copies/compares that are not
+     drawing). Strings never read: debug (`status: debug` with a reason) or find their scene.
+     Known weak spots: the backtrace is 6 stack words, often stale (sprintf frames: `EXE:80046AA4`, `EXE:800425E4`,
+     `EVENT/ZMAP:80095F24` are named `up` for that); `EXE:800306D0>EXE:80044854` (map message %s arg) has no real
+     caller in reach, so a deeper backtrace (or one that keeps only words whose call word is a jal to sprintf) would
+     help. `ptr_tables` (stride <= 0x10) runs across record fields: the 情報 table gives ~118 strings four groups
+     each (info_grade/info_equip), the smallest budget wins; split it if that budget is too tight.
   2. Choice box in-game: ZMAP1's はい/いいえ is the save prompt, so try `menu_map_save` with `--shot-every 10`
      and `probe_ptr.lua --var "PTR='800D27BC'"`; also one op-87 EVENT choice (FIE_C_01 after 4 lines, a talk the
      map triggers; not reached in 13000 f).
