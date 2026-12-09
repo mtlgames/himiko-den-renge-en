@@ -72,14 +72,14 @@
    "id": "EVENT0/ZMAP1@0059D",
    "kind": "line",
    "jp": "ここが伊雅のいる隠れ里だよ{wait}",
-   "en": "",
+   "en": "This is the hidden village where\nIga lives!{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@005BB",
    "kind": "line",
    "jp": "まあ、困ったことがあったら\nおいらを呼んでよ　なにか助言して\nあげられるかもしれないから{wait}",
-   "en": "",
+   "en": "Anyway, if you ever get stuck,\ncall me. I might be able to give\nyou some advice.{wait}",
    "spk": "35:01B4"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT0/ZMAP1@00CBA",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT0/ZMAP1@00D21",
    "kind": "line",
    "jp": "ふうん{wait}",
-   "en": "",
+   "en": "Huh.{wait}",
    "spk": "13:010B"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT0/ZMAP1@00E84",
    "kind": "line",
    "jp": "はあ……{wait}",
-   "en": "",
+   "en": "Uh-huh...{wait}",
    "spk": "15:0126"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT0/ZMAP1@014D4",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT0/ZMAP1@015DB",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1507,7 +1507,7 @@
    "id": "EVENT0/ZMAP1@02444",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2123,7 +2123,7 @@
    "id": "EVENT0/ZMAP1@0314F",
    "kind": "line",
    "jp": "ほんとうだな？{wait}",
-   "en": "",
+   "en": "You swear?{wait}",
    "spk": "13:0121"
   },
   {
@@ -2389,7 +2389,7 @@
    "id": "EVENT0/ZMAP1@03673",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2529,7 +2529,7 @@
    "id": "EVENT0/ZMAP1@0394B",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -2732,7 +2732,7 @@
    "id": "EVENT0/ZMAP1@03F25",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "2B:0190"
   },
   {
@@ -3215,7 +3215,7 @@
    "id": "EVENT0/ZMAP1@04A4C",
    "kind": "line",
    "jp": "ふうん{wait}",
-   "en": "",
+   "en": "Huh.{wait}",
    "spk": "13:010A"
   },
   {
@@ -3796,7 +3796,7 @@
    "id": "EVENT0/ZMAP1@054D6",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "13:010B"
   },
   {
@@ -4041,7 +4041,7 @@
    "id": "EVENT0/ZMAP1@059A0",
    "kind": "line",
    "jp": "……{wait}",
-   "en": "",
+   "en": "...{wait}",
    "spk": "13:010A"
   },
   {
@@ -4062,490 +4062,490 @@
    "id": "EVENT0/ZMAP1@059FC",
    "kind": "line",
    "jp": "おじいちゃん{wait}",
-   "en": "",
+   "en": "Grandpa!{wait}",
    "spk": "00:0000"
   },
   {
    "id": "EVENT0/ZMAP1@05A0A",
    "kind": "line",
    "jp": "先生{wait}",
-   "en": "",
+   "en": "Sensei.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT0/ZMAP1@05A1E",
    "kind": "line",
    "jp": "ああ、日魅子、それに九峪くんも{wait}",
-   "en": "",
+   "en": "Ah, Himiko. And Kutani-kun too.{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05A3F",
    "kind": "line",
    "jp": "むこうで\nスタッフの人が呼んでたよ{wait}",
-   "en": "",
+   "en": "Somebody from the staff was\ncalling for you over there.{wait}",
    "spk": "00:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05A5F",
    "kind": "line",
    "jp": "なにかな{wait}",
-   "en": "",
+   "en": "What could it be?{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05A6A",
    "kind": "line",
    "jp": "さあ　なんだか\nずいぶん興奮してたけど……{wait}",
-   "en": "",
+   "en": "Dunno. They seemed pretty worked\nup about something, though...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05A8F",
    "kind": "line",
    "jp": "そうか\nじゃあ行ってみよう{wait}",
-   "en": "",
+   "en": "I see. Well then, let's go and\nhave a look.{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05AB1",
    "kind": "line",
    "jp": "ほほお\nこれは素晴らしい銅鏡だ……{wait}",
-   "en": "",
+   "en": "Oho... Now this is a splendid\nbronze mirror...{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05ACF",
    "kind": "line",
    "jp": "それにこの木簡……\nなにか文字が書かれているようだ\n調べてみる必要がありそうだな……{wait}",
-   "en": "",
+   "en": "And these wooden tablets...\nThere seems to be writing on\nthem. I'll need to study them...{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05B27",
    "kind": "line",
    "jp": "ねえ、おじいちゃん　一昨日\n耶牟原（やんばる）遺跡で\n見つかった木簡さあ{wait}",
-   "en": "",
+   "en": "Hey, Grandpa, those wooden\ntablets they found at the\nYanbaru ruins two days ago...{wait}",
    "spk": "00:0000"
   },
   {
    "id": "EVENT0/ZMAP1@05B61",
    "kind": "line",
    "jp": "なにが書いてあるか、わかった？{wait}",
-   "en": "",
+   "en": "Did you figure out what they\nsay?{wait}",
    "spk": "00:0000"
   },
   {
    "id": "EVENT0/ZMAP1@05B7E",
    "kind": "line",
    "jp": "一部だけだな\n赤外線を当てても読めないほど\n磨耗してるのでな{wait}",
-   "en": "",
+   "en": "Only part of it. They're so worn\nthat even infrared light can't\nbring the rest out.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05BB2",
    "kind": "line",
    "jp": "で、で、なんて書かれてたの？\nもしかして、邪馬台国の在処とか？{wait}",
-   "en": "",
+   "en": "So, so, what did it say? Was it\nmaybe where Yamatai was?{wait}",
    "spk": "00:0001"
   },
   {
    "id": "EVENT0/ZMAP1@05BE5",
    "kind": "line",
    "jp": "残念だが、そんなものではない\n書かれていたのは簡単に言うと\nこんなことだ{wait}",
-   "en": "",
+   "en": "I'm afraid it's nothing like\nthat. Put simply, here's what\nwas written:{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05C18",
    "kind": "line",
    "jp": "……大昔、この地にあった\nある国が滅んだ{wait}",
-   "en": "",
+   "en": "...Long, long ago, a certain\nkingdom in this land fell.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05C3A",
    "kind": "line",
    "jp": "その後、異世界から降臨した\n神の遣いに率いられた人々が\n魔人や魔物と戦い……{wait}",
-   "en": "",
+   "en": "Then people led by a Messenger\nof the Gods from another world\nfought demons and monsters...{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05C79",
    "kind": "line",
    "jp": "激しい戦いの後、ついにその国を\n復興することができた……{wait}",
-   "en": "",
+   "en": "And after fierce battles, at\nlast they restored that\nkingdom...{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05CA4",
    "kind": "line",
    "jp": "……と、まあ、おとぎ話というか\n神話というかホラ話というか{wait}",
-   "en": "",
+   "en": "...And so on. Call it a fairy\ntale, a myth, or a tall tale.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05CCE",
    "kind": "line",
    "jp": "いずれにしても\n内容自体には価値はないな{wait}",
-   "en": "",
+   "en": "Either way, the content itself\nis worthless.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05CF5",
    "kind": "line",
    "jp": "なーんだ{wait}",
-   "en": "",
+   "en": "Aww, is that all?{wait}",
    "spk": "00:0002"
   },
   {
    "id": "EVENT0/ZMAP1@05D00",
    "kind": "line",
    "jp": "つまんね{wait}",
-   "en": "",
+   "en": "Boring.{wait}",
    "spk": "13:0119"
   },
   {
    "id": "EVENT0/ZMAP1@05D11",
    "kind": "line",
    "jp": "はっはは、まあ、そう言うな\n信憑性はないかもしれんが\n文学的には大発見だぞ{wait}",
-   "en": "",
+   "en": "Hahaha, now, don't say that. It\nmay not be credible, but as\nliterature it's a major find!{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05D49",
    "kind": "line",
    "jp": "書かれた年代は特定できんが\n少なくとも日本書紀や古事記を\n遡ること数百年もの昔にだ……{wait}",
-   "en": "",
+   "en": "We can't date it exactly, but\nit's centuries older than the\nNihon Shoki or the Kojiki...{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05D8F",
    "kind": "line",
    "jp": "こんな物語が\n存在したんだからな{wait}",
-   "en": "",
+   "en": "And a story like this existed\neven back then!{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05DB0",
    "kind": "line",
    "jp": "ふうん{wait}",
-   "en": "",
+   "en": "Huh.{wait}",
    "spk": "00:0001"
   },
   {
    "id": "EVENT0/ZMAP1@05DBA",
    "kind": "line",
    "jp": "でもさあ、先生\nそんな昔の日本に\n文字なんか、あったっけ？{wait}",
-   "en": "",
+   "en": "But hey, Sensei, did Japan even\nhave writing that far back?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@05DEB",
    "kind": "line",
    "jp": "その時代の文字らしきものは\nいくつか見つかっているよ{wait}",
-   "en": "",
+   "en": "A few things that look like\nwriting from that era have been\nfound, yes.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05E12",
    "kind": "line",
    "jp": "もっともこれだけ大量の\n文字が書かれた資料が\n見つかった例はない{wait}",
-   "en": "",
+   "en": "Though never before has a record\nwith this much writing on it\nturned up.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05E43",
    "kind": "line",
    "jp": "それだけでも、これが超一級の\n考古学的発見と言えるさ{wait}",
-   "en": "",
+   "en": "That alone makes it a\nfirst-class archaeological\ndiscovery.{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@05E6D",
    "kind": "line",
    "jp": "そんなもんすかね{wait}",
-   "en": "",
+   "en": "If you say so...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@05E82",
    "kind": "line",
    "jp": "それに、この銅鏡だ{wait}",
-   "en": "",
+   "en": "And then there's this bronze\nmirror.{wait}",
    "spk": "3C:01E9"
   },
   {
    "id": "EVENT0/ZMAP1@05E9D",
    "kind": "line",
    "jp": "この見事なできばえは\n今までに発掘されている銅鏡の\n比ではない{wait}",
-   "en": "",
+   "en": "Its superb workmanship is beyond\ncomparison with any bronze\nmirror excavated so far.{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05ECC",
    "kind": "line",
    "jp": "まあ、ちょっと見てみたまえ{wait}",
-   "en": "",
+   "en": "Here, take a look at it.{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05EE2",
    "kind": "line",
    "jp": "この作り、このデザイン\n当時の技術の粋を集めて作られた\n究極の一品にちがいない{wait}",
-   "en": "",
+   "en": "This make, this design... Surely\nthe ultimate piece, made with\nthe finest skill of its day.{wait}",
    "spk": "3C:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05F1E",
    "kind": "line",
    "jp": "はあ……{wait}",
-   "en": "",
+   "en": "Uh-huh...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05F2F",
    "kind": "line",
    "jp": "わ、見せて見せて{wait}",
-   "en": "",
+   "en": "Ooh, lemme see, lemme see!{wait}",
    "spk": "00:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@05F57",
    "kind": "line",
    "jp": "ええっ!?{wait}",
-   "en": "",
+   "en": "Whaaat!?{wait}",
    "spk": "00:0003"
   },
   {
    "id": "EVENT0/ZMAP1@05F63",
    "kind": "line",
    "jp": "どした？\nヘンな声出して{wait}",
-   "en": "",
+   "en": "What's up? Why'd you make that\nweird noise?{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@05F7E",
    "kind": "line",
    "jp": "い、今の見た!?{wait}",
-   "en": "",
+   "en": "D-did you see that just now!?{wait}",
    "spk": "00:0003"
   },
   {
    "id": "EVENT0/ZMAP1@05F8E",
    "kind": "line",
    "jp": "なにを？{wait}",
-   "en": "",
+   "en": "See what?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@05F9F",
    "kind": "line",
    "jp": "かっ、鏡の中から\n変なものが出たでしょ!?{wait}",
-   "en": "",
+   "en": "S-something weird came out of\nthe mirror, didn't it!?{wait}",
    "spk": "00:0003"
   },
   {
    "id": "EVENT0/ZMAP1@05FBF",
    "kind": "line",
    "jp": "変なものぉ!?\nなんだよ、それ？{wait}",
-   "en": "",
+   "en": "Something weird!? What's that\nsupposed to mean?{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@05FDE",
    "kind": "line",
    "jp": "だ、だから\n変なものよ！{wait}",
-   "en": "",
+   "en": "I-I mean... something weird!{wait}",
    "spk": "00:0001"
   },
   {
    "id": "EVENT0/ZMAP1@05FF8",
    "kind": "line",
    "jp": "寝ぼけてるのかね、日魅子\nまあ、発掘で朝が早かったからな\nもう帰って寝たらどうだ{wait}",
-   "en": "",
+   "en": "Are you still half asleep,\nHimiko? Well, we were up early\nfor the dig.{wait}Why not go home and get some\nsleep?{wait}",
    "spk": "3C:01E8"
   },
   {
    "id": "EVENT0/ZMAP1@06038",
    "kind": "line",
    "jp": "そういう言われ方すると\n傷ついちゃうなあ、わたし{wait}",
-   "en": "",
+   "en": "When you put it like that, you\nkinda hurt my feelings, you\nknow.{wait}",
    "spk": "00:0004"
   },
   {
    "id": "EVENT0/ZMAP1@0607D",
    "kind": "line",
    "jp": "な、……なんだ、ここは……!?{wait}",
-   "en": "",
+   "en": "Wh-... What is this place...!?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT0/ZMAP1@0608F",
    "kind": "line",
    "jp": "研究室は……\n日魅子はどうしたんだ？{wait}",
-   "en": "",
+   "en": "Where's the lab...? What\nhappened to Himiko?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT0/ZMAP1@060AA",
    "kind": "line",
    "jp": "いったいオレは\nどこに来ちまったんだ!?{wait}",
-   "en": "",
+   "en": "Where the heck did I end up!?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT0/ZMAP1@060CE",
    "kind": "line",
    "jp": "あれえ？　おっかしいなあ……\nなんでキミが……{wait}",
-   "en": "",
+   "en": "Huh? That's weird... Why'd YOU\nshow up...?{wait}",
    "spk": "04:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@060EC",
    "kind": "line",
    "jp": "わっ!!\nなんだおまえ!?{wait}",
-   "en": "",
+   "en": "Whoa!! What the heck are you!?{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@0610D",
    "kind": "line",
    "jp": "おいらは「天魔鏡の精」さ\nまあ「キョウちゃん」とでも\n呼んでよ{wait}",
-   "en": "",
+   "en": "I'm the \"Spirit of the\nTenmakyo\"! Just call me\n\"Kyo-chan\" or something.{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@0613B",
    "kind": "line",
    "jp": "「天魔鏡の精」だあ!?\n天魔鏡って、なんだ？{wait}",
-   "en": "",
+   "en": "\"Spirit of the Tenmakyo\"!?\nWhat's a Tenmakyo?{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@06165",
    "kind": "line",
    "jp": "やだなあ\nさっきまで見てたじゃない{wait}",
-   "en": "",
+   "en": "Oh, come on. You were looking at\nit just a minute ago.{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@0617E",
    "kind": "line",
    "jp": "ああ？\nひょっとして、あれか？\n発掘された銅鏡！{wait}",
-   "en": "",
+   "en": "Huh? Wait, you don't mean...\nthat thing? The bronze mirror\nthey dug up!{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@061A7",
    "kind": "line",
    "jp": "ひょっとしなくても、そうさ{wait}",
-   "en": "",
+   "en": "No \"wait\" about it. That's the\none!{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@061BB",
    "kind": "line",
    "jp": "古代の銅鏡の精だと……？\nウソをつくなっ!!{wait}",
-   "en": "",
+   "en": "The spirit of an ancient bronze\nmirror...? Don't lie to me!!{wait}",
    "spk": "13:010F"
   },
   {
    "id": "EVENT0/ZMAP1@061D9",
    "kind": "line",
    "jp": "いまどき、小学生だって\nそんなホラ話、信じやしないぞ！{wait}",
-   "en": "",
+   "en": "These days even a grade-schooler\nwouldn't buy a tall tale like\nthat!{wait}",
    "spk": "13:010F"
   },
   {
    "id": "EVENT0/ZMAP1@06208",
    "kind": "line",
    "jp": "ホラ話だって……！　ひ、ひどい！\nこんなにちいさくてプリチィーな\nおいらが話してるっていうのに!?{wait}",
-   "en": "",
+   "en": "A tall tale...! Th-that's so\nmean! When an itty-bitty, pwetty\nguy like me is talking to you!?{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@06244",
    "kind": "line",
    "jp": "ぷ、プリチィはともかくとして\nこ、こんなに、ちいせぇ人間は……\n確かに、いないよなぁ……{wait}",
-   "en": "",
+   "en": "\"P-pwetty\" aside... a-a person\nthis tiny... yeah, there's no\nsuch thing...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@0627B",
    "kind": "line",
    "jp": "……わかった!!\nこれは全部夢だ!!\nうん！　きっと、そーに違いない！{wait}",
-   "en": "",
+   "en": "...I get it!! This is all a\ndream!! Yeah! That's gotta be\nit!{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@062A5",
    "kind": "line",
    "jp": "オレは悪い夢を見てるんだ！\nだから、こんなヘンなヤツが\n話しかけてくるんだ！{wait}",
-   "en": "",
+   "en": "I'm having a bad dream! That's\nwhy a weirdo like this is\ntalking to me!{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@062D1",
    "kind": "line",
    "jp": "どうせ見るんなら、美女が\nワンサと出てくる夢がいいなあ{wait}",
-   "en": "",
+   "en": "If I'm gonna dream anyway, I'd\nrather have one with tons of\nbeautiful women in it...{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@062FC",
    "kind": "line",
    "jp": "もう、往生際の悪い人だなあ\nこうなったら、こーしてやるっ!!{wait}",
-   "en": "",
+   "en": "Geez, you just won't give up,\nwill you? Fine, then take THIS!!{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@0633A",
    "kind": "line",
    "jp": "い、いてててててっ！{wait}",
-   "en": "",
+   "en": "Ow, ow, ow, ow, ow!{wait}",
    "spk": "13:010C"
   },
   {
    "id": "EVENT0/ZMAP1@0634B",
    "kind": "line",
    "jp": "人の顔をつねるな!!{wait}",
-   "en": "",
+   "en": "Quit pinching my face!!{wait}",
    "spk": "13:0118"
   },
   {
    "id": "EVENT0/ZMAP1@06364",
    "kind": "line",
    "jp": "ね、痛いでしょ？　てことは\n残念だけど、夢じゃないんだよ{wait}",
-   "en": "",
+   "en": "See, that hurt, right? Which\nmeans, sorry to say, this isn't\na dream.{wait}",
    "spk": "35:01B9"
   },
   {
    "id": "EVENT0/ZMAP1@0638C",
    "kind": "line",
    "jp": "くっそう……\n思いきりつねりやがって……{wait}",
-   "en": "",
+   "en": "Dammit... He pinched me as hard\nas he could...{wait}",
    "spk": "13:010D"
   },
   {
    "id": "EVENT0/ZMAP1@063A8",
    "kind": "line",
    "jp": "ホントに夢じゃないってのか？\n……じゃあ、ここはどこなんだよ！{wait}",
-   "en": "",
+   "en": "It's really not a dream? ...Then\nwhere the heck am I!?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT0/ZMAP1@063D7",
    "kind": "line",
    "jp": "ここは大昔の日本\nまだ日本が倭（わ）と\n呼ばれていた時代さ{wait}",
-   "en": "",
+   "en": "This is ancient Japan. Back when\nJapan was still called Wa.{wait}",
    "spk": "35:01B4"
   },
   {
    "id": "EVENT0/ZMAP1@06407",
    "kind": "line",
    "jp": "おおむかし？\nワの時代？\nなんだって、そんな……{wait}",
-   "en": "",
+   "en": "Ancient? The age of Wa? How the\nheck did...{wait}",
    "spk": "13:011B"
   }
  ]

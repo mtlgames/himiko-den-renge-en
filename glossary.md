@@ -1,29 +1,135 @@
-# Glossary - <Game title>
+# Glossary - Himiko-den: Renge (PlayStation, 1999)
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+`tools/batches.py check` enforces the tables: when a JP term is in a line, one of its EN forms (split on ` / `) must
+be in the English, and nothing from the Avoid column may be.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Honorifics: kept, hyphenated (Kutani-sama, Tadami's Kutani-han). Name order: Western (given name first).
+- Romanisation: no official English release; Hepburn without macrons (Kyushu, Seizui), except Kouran (keeps the
+  `ou` so it never reads as "Koran"). Place names that pun on real Kyushu places take the real place's reading.
+- Credits: English.
+- Register: modern, natural English with a light Japanese flavour (honorifics, Himiko, Yamatai); no translator notes.
+- Abbreviations: never to fit. Full names and terms; the engine gets more boxes instead (a translator may add a
+  `{wait}` box, see the brief).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...' (titles of things) or "..." (quoted speech), …… / ・・・ -> `...`,
+  ！？ -> `!?`, ～ / ー at a word's end -> stretched letters ("Kutani-samaaa") or nothing, ♪ -> `~`.
+- ASCII only. Never a backslash (the font draws it as a yen sign). No `{` `}` outside the control codes.
+- Voices: `docs/style-reference.md`.
+- Honorific mapping: 様/さま/サマ -> -sama, さん -> -san, はん -> -han (Tadami's Kansai), くん/君 -> -kun,
+  ちゃん -> -chan, 殿 -> -dono. 先生 as a form of address -> Sensei. 姉さん/姉上 -> "sis" / "sister" in context.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 九峪 | Kutani | | protagonist, modern high-school student; called 神の御遣い | |
+| 雅比古 | Masahiko | | Kutani's given name | |
+| 日魅子 | Himiko | | Kutani's childhood friend from the present day (not the title 火魅子) | |
+| 伊万里 | Imari | | | |
+| 上乃 | Ueno | | Imari's friend | |
+| 仁清 | Ninsei | | | |
+| 星華 | Seika | | | |
+| 亜衣 | Ai | | Seika's retainer, sister of Io and Hae | |
+| 夷緒 | Io | | | |
+| 羽江 | Hae | | youngest of the three sisters, inventor (機巧士) | |
+| 藤那 | Fujina | | | |
+| 閑谷 | Shizutani | | Fujina's retainer | |
+| 志野 | Shino | | dancer (白拍子) | |
+| 珠洲 | Suzu | | Shino's companion | |
+| 織部 | Oribe | | | |
+| 只深 | Tadami | | merchant, Kansai speech | |
+| 香蘭 | Kouran | | martial artist from the continent | Koran |
+| 紅玉 | Kogyoku | | Kouran's mother | |
+| 清瑞 | Seizui | | ninja | |
+| 伊雅 | Iga | | | |
+| 天目 | Tenmoku | | | |
+| 音羽 | Otoha | | | |
+| 愛宕 | Atago | | | |
+| 忌瀬 | Imase | | herbalist (薬士) | |
+| キョウ | Kyo | | spirit of the Tenmakyo mirror | Kyou |
+| 兎華乃 | Tokano | | Demon Rabbit queen | |
+| 兎奈美 | Tonami | | | |
+| 兎音 | Tone | | | |
+| 魅土 | Mido | | | |
+| 永閃 | Eisen | | | |
+| 永楽 | Eiraku | | | |
+| 遠州 | Enshu | | | |
+| 土岐 | Toki | | | |
+| 寝太郎 | Netaro | | | |
+| 重然 | Shigenari | | | |
+| 虎桃 | Koto | | | |
+| 砥部 | Tobe | | | |
+| 嵩虎 | Suko | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 耶麻台国 / 耶麻台 | Yamatai | | the fallen kingdom being restored | Yamataikoku |
+| 狗根国 | Kukone | | the occupying empire | Kunekoku |
+| 九洲 | Kyushu | | | |
+| 枇杷島 | Biwajima | | | |
+| 耶牟原城 / 耶牟原 | Yanbaru Castle / Yanbaru | | furigana in A_00: やんばる; the present-day dig is "the Yanbaru ruins" | Yamuhara |
+| 陀斉城 | Dazai Castle | | | |
+| 世振城 | Sefuri Castle | | | |
+| 筑護城 | Chikugo Castle | | | |
+| 比坂島城 | Hisakajima Castle | | | |
+| 佐瀬帆城 | Sasebo Castle | | | |
+| 野茂崎城 | Nomozaki Castle | | | |
+| 縞原城 | Shimabara Castle | | | |
+| 植生城 | Ueki Castle | | | |
+| 飛田城 | Hita Castle | | | |
+| 阿楚城 | Aso Castle | | | |
+| 国咲城 | Kunisaki Castle | | | |
+| 油布城 | Yufu Castle | | | |
+| 沙駕関城 | Sagaseki Castle | | | |
+| 重丘城 | Shigeoka Castle | | | |
+| 貴千穂城 | Takachiho Castle | | | |
+| 邦見城 | Kunimi Castle | | | |
+| 火奈久城 | Hinagu Castle | | | |
+| 雨草城 | Amakusa Castle | | | |
+| 和潮城 | Washio Castle | | | |
+| 鷹鍋城 | Takanabe Castle | | | |
+| 壱来城 | Iki Castle | | | |
+| 米羅城 | Mera Castle | | | |
+| 四尾城 | Shio Castle | | | |
+| 海老乃城 | Ebino Castle | | | |
+| 輪二塚城 | Wanizuka Castle | | | |
+| 久指間城 | Kushima Castle | | | |
+| 鹿谷城 | Kanoya Castle | | | |
+| 国府城 | Kokubu Castle | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-
-## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+| 火魅子 | Himiko | | the title of Yamatai's fire-wielding queen | |
+| 火魅子候補 | Himiko candidate | | one of the girls of royal blood | |
+| 神の御遣い / 神の遣い | Messenger of the Gods | | Kutani's title | |
+| 天魔鏡 | Tenmakyo | | the mirror that brought Kutani | |
+| 天空人 | Sky People | | | |
+| 魔兎族 | Demon Rabbit | | "the Demon Rabbit clan" | |
+| 方術 | sorcery | | | |
+| 方術士 | sorcerer | | | |
+| 左道士 | Sado sorcerer | | Kukone's dark sorcerers | |
+| 埴輪兵 | haniwa soldier | | clay soldiers | |
+| 復興軍 | Restoration Army | | the Yamatai army | |
+| 女王 | queen | | | |
+| 女王候補 | candidate | | "candidate for queen" / "queen candidate" | |
+| 耶麻台国軍 | Yamatai | | "the Yamatai army" | |
+| 耶麻台王家 | Yamatai | | "the royal house of Yamatai" | |
+| 総大将 | commander | | Kutani's post: "Commander" / "commander-in-chief" | |
+| 魔界 | Demon World / demon realm | | | |
+| 天界 | Heaven | | "Heaven", "the heavens", "heavenly realm" | |
+| 人間界 | human world / human realm | | | |
+| 魔人 | demon | | | |
+| 飛竜 | wyvern | | | dragonfly |
+| 七支刀 | Seven-Branched Sword | | | |
+| 紫香楽 | Shigaraki | | Kukone general | |
+| 帖佐 | Chosa | | | |
+| 東山 | Higashiyama | | | |
+| 天穴 | Tenketsu | | the rift between eras (Kyo: "like a time tunnel") | |
+| 時の御柱 | Pillar of Time | | | |
+| 副王 | viceroy | | Iga's former post | |
+| 倭 | Wa | | old name of Japan | |
+| 隠れ里 | hidden village | | | |
