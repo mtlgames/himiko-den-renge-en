@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 31: all batch reviews done and their Importants fixed; polish
-  pass running as fix batches; left: polish merges, D16 rename, `~` sweep, story pass).
-- **Session 31 (resume here):**
+- **Phase:** 6. Translate in progress (session 31: all batch reviews fixed, polish pass done (polish.md all
+  ticked), D16 rename done; left: the story pass).
+- **Resume here (end of session 31):** story pass. Chapters regenerated after every fix (`pairs.py chapters`,
+  120 files incl. `_pN` parts), manifest `work/qa/story/manifest.tsv` (qa_gate init). `review_dispatch.py --story
+  --jobs 3` was started (reports `docs/reviews/story/<chapter>.md`, verdicts `work/qa/story/verdicts/`; a chapter
+  with a verdict file is skipped, so re-running resumes). Then: read each `issue` report, fix Critical/Important
+  in fix batches (`polish.py sweep FINDINGS '^ID$' --field id` + write the .out.tsv, or `polish.py prep`-style),
+  merge `--overwrite` (`--no-copies` where a copy differs), append a `chapter<TAB>fixed<TAB>note` line in a new
+  verdict file, Minors to `docs/polish.md` (then a polish batch), and `qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts` must exit 0 (re-run `qa_gate.py init` only if chapter files are regenerated: changed
+  chapters lose their verdicts). Then phase 6 is done: set Phase 7.
+- **Session 31 work:** polish batches b135-b198 (`tools/polish.py`: prep/sweep/rename/stutter/dispatch), sweeps
+  for stutters, spelling (American), `~`, term consistency; glossary + style-reference updates; D16/D17.
+- **Session 31 details:**
   - EXE reviews b122-b134 done; Importants fixed in b177 (EXE/KAKU/TACT/ZMAP labels and help, Frost General,
     Tenmoku's やすく見られた), b178 (castle menu: full "X Castle" via the new `batches.py merge --no-copies`, D17),
     b179 (map label short form). b175 = b001 Minors, b176 = N0 item descriptions use the equip-list names.

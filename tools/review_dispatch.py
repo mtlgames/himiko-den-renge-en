@@ -99,7 +99,7 @@ def main():
     if a.story:
         names = a.batches or sorted(p.stem for p in (STORY / "chapters").glob("*.txt")
                                     if not (STORY / "verdicts" / f"{p.stem}.tsv").exists())
-        if bad := [c for c in names if not re.fullmatch(r"EVENT\d_[A-Z0-9_]+", c)]:
+        if bad := [c for c in names if not re.fullmatch(r"EVENT\d_[A-Z0-9_]+(?:_p\d+)?", c)]:
             sys.exit(f"bad chapter names {bad}")
         with ThreadPoolExecutor(a.jobs) as pool:
             ok = sum(pool.map(lambda c: run_story(c, a.spec), names))
