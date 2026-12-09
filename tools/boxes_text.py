@@ -380,8 +380,15 @@ def text_rows():
         # tty (printed to the TTY only, like op F5), debug, nontext: never drawn (NOT_DRAWN)
         drawn = [g for g in groups.get(e["id"], ["bin:unseen"]) if g not in NOT_DRAWN]
         for k, g in enumerate(drawn):
-            rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, e["jp"], e.get("en", "")))
+            rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, as_drawn(e["jp"]), as_drawn(e.get("en", ""))))
     return rows
+
+
+def as_drawn(s):
+    """A bin string laid out as the boxes draw it, for boxes.py's cell count: `{0A}` breaks the line (equipment
+    descriptions, TACT messages), a pad-button icon `{10}`-`{13}` takes one full-width cell, `{wait}` (0x15, wait
+    for a button) takes none."""
+    return re.sub(r"\{1[0-3]\}", "＊", s.replace("{0A}", "\n").replace("{wait}", ""))
 
 
 def esc(s):
@@ -395,6 +402,24 @@ def cmd_text(_):
     out.write_text("".join("\t".join(esc(c) for c in r) + "\n" for r in rows), encoding="utf-8")
     print(f"{out}: {len(rows)} rows")
     return out
+
+
+def cmd_tag(a):
+    """What a marker on screen is: tag (X269, Z483) -> id, groups, JP, cells as drawn."""
+    tags = {}
+    for name, doc in insert.bin_docs():
+        for k, e in enumerate(doc["lines"]):
+            tags[f"{insert.BIN_TAG[name]}{k}"] = e
+    groups = load_groups()
+    for t in a.tags:
+        e = tags.get(t)
+        if not e:
+            print(f"{t}\t?")
+            continue
+        jp = as_drawn(e["jp"])
+        width = max(sum(2 if ord(c) > 0x7F and not 0xFF61 <= ord(c) <= 0xFF9F else 1 for c in ln)
+                    for ln in jp.split("\n"))
+        print(f"{t}\t{e['id']}\t{','.join(groups.get(e['id'], ['bin:unseen']))}\t{width} cells\t{jp!r}")
 
 
 def cmd_check(a):
@@ -414,8 +439,10 @@ def main():
     g.add_argument("--fresh", action="store_true", help="drop the probe rows already in the file (keep hand rows)")
     sub.add_parser("text")
     sub.add_parser("check")
+    t = sub.add_parser("tag")
+    t.add_argument("tags", nargs="+", help="marker tags read off a marker-build shot (X269 Z483 ...)")
     a = ap.parse_args()
-    {"starts": cmd_starts, "groups": cmd_groups, "text": cmd_text, "check": cmd_check}[a.cmd](a)
+    {"starts": cmd_starts, "groups": cmd_groups, "text": cmd_text, "check": cmd_check, "tag": cmd_tag}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -1,2 +1,19 @@
 # group	wrap	line_max	shot	note ($SKILL/scripts/boxes.py via tools/boxes_text.py check; cells: kanji 2, ASCII 1 = 6 px)
 event	self	32	docs/screenshots/phase5/torture_ruler.png	EVENT window 2: 40x3 byte grid (0x800D5810), wraps by itself at 32 cells, 3 rows; docs/re/engine.md §Renderer
+# bin groups: measured on marker-build shots (in-place markers fill the JP bytes); x = start of the next thing drawn
+store_item	none	12	docs/screenshots/phase5/marker_map_store.png	道具一覧 item column: name x to the `x` count = 13 cells, 12 keeps a space
+store_kind	none	5	docs/screenshots/phase5/marker_map_store.png	道具一覧 kind column (Z481 戦術): to the scroll arrows = 6 cells, 5 keeps a space
+store_desc	none	28	docs/screenshots/phase5/marker_map_store.png	道具一覧 description line under the list: 28 cells to the inner frame; one line
+info_name	none	7	docs/screenshots/phase5/info_army.png	軍団情報 general name (X294 九峪) to the class field; 隊長情報 has 14 (info_captain.png); the smaller wins
+info_class	none	9	docs/screenshots/phase5/info_army.png	軍団情報 class (X316 雑兵) to the count = 9; 隊長情報 class to `Lv` = 9 (info_captain.png); 兵士情報 10 (info_soldier.png)
+info_equip	none	13	docs/screenshots/phase5/info_captain.png	隊長情報 武具/防具 (Z340 ニンジャ刀): to the end of the field bar = 13 cells (the Lv bracket at 14)
+info_grade	none	2	docs/screenshots/phase5/info_captain.png	隊長情報 俊敏/士気 grade letter F..S (marker cut to `Z3`: 2 bytes); 兵士情報 too (info_soldier.png)
+info_blank	none	22	docs/screenshots/phase5/info_spell.png	方術情報 empty rows: name 12 (Z483), cost 4 (Z484), effect 22 (Z485); 軍団情報 8 (Z487, info_army.png)
+map_spell	none	12	docs/screenshots/phase5/info_spell.png	方術情報 spell name field (Z483 blank in the same place): 13 cells to the `-`, 12 keeps a space
+menu_title	none	28	docs/screenshots/phase5/memcard.png	memory card menu title (X39 記録を呼び出します, yellow): the box grows to its longest line and centres; JP-width budget (28 with the lead spaces), wider needs a --qa test (phase 7)
+menu_list	none	23	docs/screenshots/phase5/memcard.png	memory card menu options (X38/X37 メモリーカード差込口１/２): same auto-sized box; JP-width budget
+card_msg	none	34	docs/screenshots/phase5/memcard.png	memory card message box (X51 34 cells, X55): auto-sized and centred (34 cells drew 58..262 px of 320); JP-width budget
+map_prompt	none	48	docs/screenshots/phase5/map_prompt_msg.png	map prompt bar (Z274 練兵する軍団を選択してください, 30 cells): the bar grows to the line and centres; JP-width budget 48 (with pad icons), wider needs a --qa test
+map_message	self	30	docs/screenshots/phase5/map_prompt_msg.png	map message box (X294 name + Z29): inner 114..306 px = 32 cells, several rows; one JP line runs 58 cells (smith, ZMAP@80091984), so it wraps by itself: pre-wrap the English at 30 (verify the wrap point with --qa in phase 7)
+ring_cmd	none	6	docs/screenshots/phase5/ring_cmd.png	castle ring label plate (Z1/Z6 探索/練兵, centred): fixed plate, ~35 px inside = 6 cells touching the edges; longer needs a wider plate
+map_spell_desc	none	22	docs/screenshots/phase5/info_spell.png	方術情報 effect line (Z485 blank, indented one cell): 22 cells to the panel edge

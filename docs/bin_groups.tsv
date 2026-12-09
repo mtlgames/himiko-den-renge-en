@@ -372,19 +372,17 @@ EXE@80011250	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左
 EXE@8001125C	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@8001125C	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@80011268	info_class	table:EXE@8006024C	menu_map_info
-EXE@80011274	info_class	table:EXE@8006024C	menu_map_info
 EXE@80011274	tact_label	table:EXE@80060124	tact
 EXE@80011274	tty	table:EXE@80060124	tact_tut_menu
-EXE@80011280	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011280	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
+EXE@80011274	info_class	table:EXE@8006024C	menu_map_info
+EXE@80011280	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
 EXE@8001128C	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@8001128C	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@80011298	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@80011298	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112A4	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112A4	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@800112B0	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@800112B0	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
+EXE@800112B0	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
 EXE@800112BC	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112BC	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112C8	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
@@ -397,12 +395,9 @@ EXE@800112EC	info_class	range:8001122C	class and enemy titles (魔兎女王, 左
 EXE@800112EC	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112F8	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@800112F8	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011304	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011304	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011314	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011314	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011320	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
-EXE@80011320	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
+EXE@80011304	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
+EXE@80011314	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
+EXE@80011320	tact_label	hand	enemy title 10-12 cells: the 情報 class field is 9 cells (info_captain.png, info_army.png), so it would run into Lv/the count: TACT only (range 8001122C guessed both)
 EXE@8001132C	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@8001132C	tact_label	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE@80011338	info_class	range:8001122C	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
@@ -2794,62 +2789,62 @@ ZMAP@80093464	info_equip	table:ZMAP@80093234	menu_map_info
 ZMAP@80093474	info_equip	table:ZMAP@80093234	menu_map_info
 ZMAP@80093484	info_equip	table:ZMAP@80093234	menu_map_info
 ZMAP@80093490	info_equip	table:ZMAP@80093234	menu_map_info
-ZMAP@80093498	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800934AC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800934B8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800934C0	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800934D8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800934E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800934EC	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093500	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009350C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093518	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093530	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009353C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093548	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093554	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093568	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093574	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093580	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009358C	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800935A4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800935B0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800935BC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800935C8	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800935E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800935EC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800935F8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093604	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093618	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093624	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093630	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009363C	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093650	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009365C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093668	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093674	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@8009368C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093698	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800936A4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800936B0	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800936C8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800936D4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800936E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@800936EC	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093704	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093710	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@8009371C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093728	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@8009373C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093748	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093754	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093760	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093778	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 隊長情報 page 2, not yet reached
-ZMAP@80093784	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@80093794	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800937A4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800937B4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
-ZMAP@800937C4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 隊長情報 page 2, not yet reached
+ZMAP@80093498	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800934AC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800934B8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800934C0	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800934D8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800934E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800934EC	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093500	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009350C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093518	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093530	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009353C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093548	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093554	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093568	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093574	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093580	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009358C	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800935A4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800935B0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800935BC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800935C8	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800935E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800935EC	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800935F8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093604	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093618	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093624	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093630	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009363C	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093650	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009365C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093668	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093674	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@8009368C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093698	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800936A4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800936B0	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800936C8	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800936D4	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800936E0	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@800936EC	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093704	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093710	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@8009371C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093728	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@8009373C	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093748	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093754	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093760	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093778	map_spell	hand	map 方術 name (甲/乙/丙), record table 800C9810..800C9A4C: 方術情報 panel (info_spell.png)
+ZMAP@80093784	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@80093794	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800937A4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800937B4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
+ZMAP@800937C4	map_spell_desc	hand	map 方術 effect line, record table 800C9810..800C9A4C (name, effect): 方術情報 panel (info_spell.png)
 ZMAP@800937E0	store_kind	ra=ZMAP:8009CDDC>ZMAP:800B27BC	menu_map_store
 ZMAP@800937E8	store_kind	ra=ZMAP:8009CDDC>ZMAP:800B27BC	menu_map_store
 ZMAP@800937F0	info_blank	ra=ZMAP:8009CDDC>ZMAP:800AF8CC	menu_map_info

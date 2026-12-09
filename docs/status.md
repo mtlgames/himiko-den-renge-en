@@ -2,8 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 18: every bin string has a group, 0 `bin:unseen`; next: split
-  the over-wide table groups, then docs/boxes.tsv with a measured shot per group).
+- **Phase:** 5. Engine spike in progress (session 19: mixed table groups split; docs/boxes.tsv has 18 measured
+  groups, `boxes_text.py check` 30 problems left: 25 groups without a row + 5 `ra:?:` keys; next: measure the rest).
+- **Session 19:** `boxes_text.py groups`: an unseen table member now takes the *nearest* probed member, in its own
+  array (a run is cut where the pointed-to strings jump > 0x60 in the pool, `segments`), in phase with the record
+  period (2-4, on the positional run: `period`); hand rows (`how = hand`) block table rows. Result: info_grade 179
+  -> 14 (F..S only), store_desc 78 -> 24 (descriptions only), equip_item 1 -> 44 names (equip_desc = descriptions).
+  ZMAP 方術 names/effects (80093498..800937C4) -> hand rows `map_spell`/`map_spell_desc` (range row removed); EXE
+  enemy castle-lord titles 80011280/B0/304/314/320 (10-12 cells) -> hand rows `tact_label` only (the 情報 class
+  field is 9 cells). `as_drawn`: bin text is measured with `{0A}` as a line break, `{wait}` 0 cells, pad icons
+  `{10}`-`{13}` 2 cells. New `boxes_text.py tag X269 Z483..` = marker tag on a shot -> id, groups, JP, cells.
+  Measured (shots in `docs/screenshots/phase5/`, notes in `docs/boxes.tsv`): store_item 12, store_kind 5, store_desc
+  28 (`marker_map_store.png`); info_name 7, info_class 9 (`info_army.png`, `info_captain.png`), info_equip 13,
+  info_grade 2, info_blank/map_spell 12/map_spell_desc 22 (`info_spell.png`: 方術情報 page, menu_map_info f6000);
+  memory card menu_title 28 / menu_list 23 / card_msg 34 (`memcard.png`, menu_save f2400/f2700: the box grows to
+  its longest line and centres, so these are JP-width budgets); map_prompt 48 (bar grows and centres, JP-width),
+  map_message self 30 (box 32 cells, one 58-cell JP line: wraps by itself; verify the wrap point with `--qa` in
+  phase 7), ring_cmd 6 (fixed plate). Probe re-run of `omake_2 omake_01_0 omake_a_0 omake_b_0` done (bt= lines);
+  `e_00_h00` (48,000 frames) was still running at hand-back: if its log has `bt=`, run `groups --fresh` (Next 1).
 - **Session 18:** hand ranges in `docs/bin_ranges.tsv` for all 693 remaining unseen strings (EXE name/class/spell
   tables, EVENT advice/castle/injury lines, ZMAP messages/prompts/name-reading table/方術 table, TACT battle lines);
   new groups `spell_name` (TACT 方術 list), `council_help` (Ｌ２ボタンでアイテム整列, ＳＴＡＲＴで終了), `tact_msg`
@@ -107,8 +123,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
+  0. (session 19) Check `grep -c bt= work/qa/warp/e_00_h00/log.txt`; if 0, re-run e_00_h00 alone as below. Then
+     `groups --fresh $(cat work/qa/probe_dirs.txt)`: the five `ra:?:` groups should become menu_title/menu_list/
+     card_msg/card_slot. Remaining groups and where to measure them (probe scene in bin_groups.tsv col 4):
+     equip_item/equip_desc/equip_name (evmode2 f9605: the list panels were empty in the 300-frame shots, so run
+     with `--shot-every 10` around f9600 and open an item), gift_list/gift_name (menu_gift_list), card_slot/save_slot/
+     memcard_msg (load2, menu_save: same auto-sized card box?), map_menu/choice_map (menu_map_turn f4765-4857:
+     `--shot-every 10`), map_castle/map_castle_panel/map_pick_name (zmap3, menu_map_invite), council_msg/council_help
+     (evmode4), kaku_* (kaku, battle_e_kaku), tact_* and spell_name (tact, tact_tut_menu, battle_n_move), choice
+     (op 87, item 2 below). `boxes_text.py tag` names any marker on a shot.
   1. Re-run the probe on the 5 scenes still on old logs: `omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00`
-     (everything else is on the new probe), `--jobs 1`, nothing else open (~1.5 min a scene):
+     (session 19: the four omake done), `--jobs 1`, nothing else open (~1.5 min a scene):
      `warp.py <scenes> --build --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var
      "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with `--frames 10450` (open bug 1).
      Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be `BIN:ADDR`, no `?:`);
