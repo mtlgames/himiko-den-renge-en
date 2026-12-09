@@ -2,23 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (story pass: 101/120 chapters reviewed, 46 `issue`, 12 of those fixed).
-- **Resume here (end of session 32):**
-  1. Fix the Importants of the 34 unfixed `issue` reports (no Critical so far): EVENT1_FIE_C_02_p1/_p3,
-     FIE_C_03_p1/p2/p3, FIE_C_04_p2, FIE_C_05_p1, FIE_C_06_p1/p2, FIE_C_07_p1, FIE_C_08_p1/p2, FIE_C_09_p1,
-     FIE_C_10_p1/p2, FIE_C_11_p1/p2, FIE_C_12_p1/p2, FIE_C_14_p1/p2, FIE_C_15_p1, N0_p1, N0_p3, N1_p1, N3,
-     REN_C_01/02/03/04/06/07/08/09. Some may already be fixed by b199-b203/b201-b202 (そうですね, なに？, short
-     shared lines, D16 stutters): check the current English first. Way: write `id<TAB>English` rows (short
-     `FILE@OFF` = every disc's copy; find OMAKE_/CHR_ twins with different offsets by grepping the JP),
-     `polish.py fix ROWS.tsv NOTE.md`, `batches.py merge bNNN --overwrite --no-copies`. For many, `polish.py
-     copies` + `polish.py dispatch` hands the work to a translator agent with each line's scene context.
-  2. Re-run `review_dispatch.py --story --jobs 2` for the 19 chapters left (it was killed for low host memory
-     at 101/120 while a translator agent also ran: run it alone). Fix their Importants.
-  3. `pairs.py chapters`, `qa_gate.py init` (fixed/changed chapters lose verdicts): write `chapter<TAB>fixed<TAB>
-     note` verdicts for the fixed ones, re-review chapters changed only by the sweeps
-     (`review_dispatch.py --story NAME ..`), until `qa_gate.py check` exits 0.
-  4. Story-report Minors -> `docs/polish.md` (new section; `polish.py prep` only reads `.review.md` lines, so
-     use `polish.py fix`/`copies` or extend prep), then the polish batch. Then set Phase 7.
+- **Phase:** 6. Translate in progress (story pass: 120/120 chapters reviewed, every Important fixed (b199-b206);
+  story Minors polish batches b207-b292 being translated).
+- **Resume here (session 33):**
+  1. Story Minors polish: `docs/polish.md` §Story pass lists each report; `polish.py prep` made b207-b292 (one
+     per chapter, its `_pN` parts together, disc-2 copies included). `polish.py dispatch b207 .. b292 --jobs 3`
+     (resumes: passing batches are skipped; log `work/logs/polish-dispatch-s33.log`). Then `batches.py check`
+     and `merge bNNN --overwrite --no-copies` for each, tick the polish.md lines (`fixed in bNNN`).
+  2. Then check disc drift (EVENT1/EVENT2 same-file lines with the same JP and neighbours must keep the same
+     English; b204 had missed 37 disc-2 copies at shifted offsets, fixed in b205, and `polish.py fix`/`prep` now
+     add them).
+  3. `pairs.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`;
+     every changed chapter loses its verdict: re-review them by name, `review_dispatch.py --story CHAPTER ..
+     --jobs 2` (named chapters run even with a verdict file; the report and verdict file are overwritten, and
+     the old reports stay in git), names from `qa_gate.py check` (NO VERDICT rows).
+     Fix new Importants, write `fixed` verdicts, until `qa_gate.py check` exits 0. Then set Phase 7.
+- **Session 33:** last 19 chapters reviewed (6 `issue`; 5 were already fixed in the current script, the
+  reviewers read chapter files older than b199-b203). b204: the 34 open reports' Importants (many were fixed
+  already by b199-b203); b205: their disc-2 copies; b206: Kiyomizu's report lines (EVENT2/N3). Kiyomizu keeps
+  no contractions in calm lines (N0 proposals, REN_C_07, N3 reports); flustered lines keep them.
 - **Session 32:** fix batches b199, b200, b203 by hand (`polish.py fix`, new): Kouran "Me" subject (E_00),
   pig-chase directions, おかげで tide, Tenmoku grumble, Kiyomizu full forms (ZMAP1, CHR_07 patrol), D16 stutter
   leftovers (H-Ue, Haeee, S-Takatora game-wide). **Dedup finding:** short identical lines were translated once
