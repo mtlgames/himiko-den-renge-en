@@ -688,7 +688,7 @@
    "id": "EVENT0/ZMAP1@010F8",
    "kind": "line",
    "jp": "神の遣いというなら、もう少し\n物覚えがよくなってくれると\n助かるんだがな{wait}",
-   "en": "If you're the Messenger of the\nGods, it would help if you\nlearned a little faster.{wait}",
+   "en": "If you are the Messenger of the\nGods, it would help if you\nlearned a little faster.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT0/ZMAP1@01144",
    "kind": "line",
    "jp": "わたしは女だ\n野郎ではない{wait}",
-   "en": "I'm a woman. I'm nobody's son.{wait}",
+   "en": "I am a woman. I am nobody's son.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -772,14 +772,14 @@
    "id": "EVENT0/ZMAP1@012C4",
    "kind": "line",
    "jp": "しかし、命令を出すといっても\nいつでも出来るわけではない\n準備が整ってなければ駄目だ{wait}",
-   "en": "But you can't give orders\nwhenever you like. Not unless\nthey're ready.{wait}",
+   "en": "But you cannot give orders\nwhenever you like. Not unless\nthey are ready.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/ZMAP1@01302",
    "kind": "line",
    "jp": "顔の横にゲージがあるだろう\nそのゲージが一杯にならなければ\n命令は出せない{wait}",
-   "en": "See the gauge beside each face?\nUntil it fills up, you can't\ngive an order.{wait}",
+   "en": "See the gauge beside each face?\nUntil it fills up, you cannot\ngive an order.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT0/ZMAP1@01476",
    "kind": "line",
    "jp": "おおざっぱに言えばこういう事だ\nあとは実戦で覚えていくしか\nないだろう{wait}",
-   "en": "That's the rough idea. The rest\nyou'll just have to learn in\nreal battle.{wait}",
+   "en": "That is the rough idea. The rest\nyou will have to learn in real\nbattle.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT0/ZMAP1@01582",
    "kind": "line",
    "jp": "このくらいやってもらわなくては\nこちらが困る{wait}",
-   "en": "If you couldn't manage at least\nthis much, we'd be in trouble.{wait}",
+   "en": "If you could not manage at least\nthis much, we would be in\ntrouble.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1115,7 +1115,7 @@
    "id": "EVENT0/ZMAP1@01AA2",
    "kind": "line",
    "jp": "バカめ、許さんのはこちらだ\n耶麻台国の残党は\n一人も生かしてはおかん！{wait}",
-   "en": "Fool, it's I who won't forgive\nyou! Not one Yamatai straggler\nwill be left alive!{wait}",
+   "en": "Fool, it's you who'll pay! Not\none Yamatai straggler will be\nleft alive!{wait}",
    "spk": "46:01FF"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT0/ZMAP1@01AFF",
    "kind": "line",
    "jp": "いよいよ、あんたの訓練の成果を\n試すときが来たようだな{wait}",
-   "en": "Looks like it's finally time to\nput your training to the test.{wait}",
+   "en": "It seems the time has finally\ncome to put your training to the\ntest.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT0/ZMAP1@01B90",
    "kind": "line",
    "jp": "誰かいる……{wait}",
-   "en": "Someone's here...{wait}",
+   "en": "Someone is here...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1332,7 +1332,7 @@
    "id": "EVENT0/ZMAP1@0209D",
    "kind": "line",
    "jp": "しかたがない{wait}",
-   "en": "It can't be helped.{wait}",
+   "en": "It cannot be helped.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1353,7 +1353,7 @@
    "id": "EVENT0/ZMAP1@020EB",
    "kind": "line",
    "jp": "伊雅様の気持ちを\nムダにはできない\n今は逃げ切ることだけを考えろ{wait}",
-   "en": "I won't let Iga-sama's resolve\ngo to waste. Right now, think\nonly of getting away.{wait}",
+   "en": "I will not let Iga-sama's\nresolve go to waste. Right now,\nthink only of getting away.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1591,7 +1591,7 @@
    "id": "EVENT0/ZMAP1@0261A",
    "kind": "line",
    "jp": "疲れたな\n今夜は早めに寝るとしよう{wait}",
-   "en": "I'm tired. I'll turn in early\ntonight.{wait}",
+   "en": "I am tired. I will turn in early\ntonight.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT0/ZMAP1@02654",
    "kind": "line",
    "jp": "私は、もういい{wait}",
-   "en": "I've had enough.{wait}",
+   "en": "I have had enough.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1619,14 +1619,14 @@
    "id": "EVENT0/ZMAP1@02689",
    "kind": "line",
    "jp": "私はかまわないが……\nまちがっても\nおかしなことを考えるなよ{wait}",
-   "en": "I don't mind... But don't even\nthink about trying anything\nfunny.{wait}",
+   "en": "I do not mind... But do not even\nthink about trying anything\nfunny.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/ZMAP1@026AC",
    "kind": "choice",
    "jp": "襲うかよ\n失敬な\nちぇっ",
-   "en": "As if I'd jump you!\nHow rude!\nTch.",
+   "en": "As if I'd jump you!\nHow rude!\nAw, darn.",
    "wide": "1-3,7,9,11"
   },
   {
@@ -1675,7 +1675,7 @@
    "id": "EVENT0/ZMAP1@027A3",
    "kind": "line",
    "jp": "どうもようすがおかしい……\n家の中を探ってみる{wait}",
-   "en": "Something's off... I'll search\nthe house.{wait}",
+   "en": "Something is off... I will\nsearch the house.{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT0/ZMAP1@02856",
    "kind": "line",
    "jp": "……売られたようだな{wait}",
-   "en": "...Looks like we've been sold\nout.{wait}",
+   "en": "...It seems we have been sold\nout.{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -1808,7 +1808,7 @@
    "id": "EVENT0/ZMAP1@02A33",
    "kind": "line",
    "jp": "なに？{wait}",
-   "en": "What was it?{wait}",
+   "en": "What do you mean?{wait}",
    "spk": "02:002A"
   },
   {
@@ -2165,7 +2165,7 @@
    "id": "EVENT0/ZMAP1@031EB",
    "kind": "line",
    "jp": "確かに逃げてるだけじゃ\nいずれ捕まってしまうだろう{wait}",
-   "en": "True, if we just keep running,\nthey'll catch us eventually.{wait}",
+   "en": "True, if we just keep running,\nthey will catch us eventually.{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT0/ZMAP1@03637",
    "kind": "line",
    "jp": "……狗根国の兵士の数は\n大したことないよな{wait}",
-   "en": "...There aren't that many Kukone\nsoldiers.{wait}",
+   "en": "...There are not that many\nKukone soldiers.{wait}",
    "spk": "0D:00CE"
   },
   {

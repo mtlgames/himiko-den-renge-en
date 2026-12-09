@@ -3,6 +3,7 @@
     python -X utf8 tools/polish.py prep [REPORT ...]        one fix batch per unticked report line in docs/polish.md
     python -X utf8 tools/polish.py sweep FINDINGS.md REGEX [--field en|jp|id]   one fix batch of the lines matching
     python -X utf8 tools/polish.py rename Old=New ...       one fix batch renaming every line (D14/D16 rulings)
+    python -X utf8 tools/polish.py fix FIXES.tsv FINDINGS.md   one fix batch from hand-written `id<TAB>English` rows
     python -X utf8 tools/polish.py dispatch bNNN ... [--jobs 2] [--model opus]   translator agents (docs/polish-brief.md)
 
 prep writes, per report, work/tl/bNNN.tsv (the lines its Minors name, batch format), work/tl/bNNN.cur.tsv (their
@@ -228,9 +229,35 @@ def stutter():
     print(f"{name}: {len(rows)} lines; check, then merge {name} --overwrite --no-copies")
 
 
+def fix(fixes_path, findings_path):
+    """Story-pass fixes written by hand: FIXES.tsv rows `id<TAB>English` (translator cell form). A full id
+    (EVENT1/CHR_01@042F6) is that line only; a short FILE@OFF (CHR_01@042F6) is every disc's copy. No dedup by
+    Japanese, so identical lines can get different English. Writes the batch and its .out.tsv; merge it with
+    `--overwrite --no-copies`."""
+    entries, cells = B.index(), latest_out()
+    tail = lambda x: x.rsplit("/", 1)[-1].upper()  # noqa: E731
+    rows = []
+    for r in B.read_tsv(Path(fixes_path)):
+        if not r or not r[0].strip() or r[0].startswith("#"):
+            continue
+        key, en = r[0].strip(), "\t".join(r[1:])
+        ids = [key] if key in entries else [i for i in entries if tail(i) == key.upper()]
+        if not ids or any(not entries[i].get("en") for i in ids):
+            sys.exit(f"{key}: no translated line with that id")
+        rows += [(i, en) for i in ids]
+    if len({i for i, _ in rows}) != len(rows):
+        sys.exit("an id is listed twice")
+    n = max(int(p.stem[1:]) for p in B.existing()) + 1
+    name = f"b{n:03d}"
+    write_batch(name, [i for i, _ in rows], Path(findings_path).read_text(encoding="utf-8"), entries, cells)
+    (B.TL / f"{name}.out.tsv").write_text("".join(f"{i}\t{en}\n" for i, en in rows), encoding="utf-8",
+                                          newline="\n")
+    print(f"{name}: {len(rows)} lines; check, then merge {name} --overwrite --no-copies")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "stutter", "dispatch"])
+    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "stutter", "fix", "dispatch"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--jobs", type=int, default=2)
     ap.add_argument("--model", default="opus")
@@ -245,6 +272,8 @@ def main():
         return rename(a.names)
     if a.cmd == "stutter":
         return stutter()
+    if a.cmd == "fix":
+        return fix(*a.names)
     T.REPORTS.mkdir(parents=True, exist_ok=True)
     T.agent_file()
     todo = [b for b in a.names if not T.passes(b)]
