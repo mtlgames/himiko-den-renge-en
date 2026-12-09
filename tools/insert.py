@@ -11,6 +11,7 @@ Modes: normal (en where filled, else the Japanese), marker (every line `[id] ...
 """
 import argparse
 import json
+import os
 import re
 import struct
 import sys
@@ -329,7 +330,12 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
     A string longer than its room needs relocation (phase 7) and is refused."""
     overrides = overrides or {}
     out = {}
+    # debug bisection: INSERT_BINS=EXE,ZMAP edits only those binaries; INSERT_BIN_IDS=lo:hi only entries k in [lo, hi)
+    only = os.environ.get("INSERT_BINS")
+    lo_hi = [int(x) for x in os.environ["INSERT_BIN_IDS"].split(":")] if os.environ.get("INSERT_BIN_IDS") else None
     for name, doc in bin_docs():
+        if only is not None and name not in only.split(","):
+            continue
         rel = EXE_NAME[disc] if name == "EXE" else BIN_FILES[name]
         orig = (tree_of(disc) / rel).read_bytes()
         data = bytearray(orig)
@@ -345,6 +351,8 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
             if off < written_to:
                 if e["id"] in overrides or (mode != "marker" and e.get("en")):
                     raise ValueError(f"{e['id']}: shares its bytes with the string before it (relocate, phase 7)")
+                continue
+            if lo_hi and not lo_hi[0] <= k < lo_hi[1]:
                 continue
             if e["id"] in overrides:
                 text = overrides[e["id"]]

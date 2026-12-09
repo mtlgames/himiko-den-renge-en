@@ -36,9 +36,11 @@ def bin_entries():
 
 def cmd_starts(_):
     addrs = sorted({int(e["id"].split("@")[1], 16) for _, e in bin_entries()})
+    # tight ranges (only the string starts matter): a wide one also takes in code and tables read every frame, and
+    # each read costs a Lua callback
     clusters, lo, hi = [], addrs[0], addrs[0]
     for a in addrs[1:]:
-        if a - hi > 0x400:
+        if a - hi > 0x10:
             clusters.append((lo, hi + 1))
             lo = a
         hi = a
@@ -106,8 +108,33 @@ def load_groups():
     return out
 
 
+def ptr_tables(min_len=3, max_stride=0x10):
+    """[[id, ...]]: runs of pointer words (`ptr@` refs) in one binary at a constant stride (a pointer array, or one
+    field of an array of records): the strings of one table are drawn by the same code, so a probed member stands
+    for the rest."""
+    out = []
+    for name, doc in insert.bin_docs():
+        ptrs = sorted((int(r.split("@")[1], 16), e["id"]) for e in doc["lines"] if e.get("status") != "unused"
+                      for r in e.get("refs", []) if r.startswith("ptr@"))
+        i = 0
+        while i < len(ptrs) - 1:
+            stride = ptrs[i + 1][0] - ptrs[i][0]
+            j = i + 1
+            if 4 <= stride <= max_stride:
+                while j + 1 < len(ptrs) and ptrs[j + 1][0] - ptrs[j][0] == stride:
+                    j += 1
+            if j - i + 1 >= min_len and 4 <= stride <= max_stride:
+                out.append(list(dict.fromkeys(eid for _, eid in ptrs[i:j + 1])))
+                i = j + 1
+            else:
+                i += 1
+    return out
+
+
 def cmd_groups(a):
-    """Add a row per (id, drawing caller) seen in the logs; groups named by docs/bin_callers.tsv (ra -> group)."""
+    """Add a row per (id, drawing caller) seen in the logs; groups named by docs/bin_callers.tsv (ra -> group).
+    Then every unseen member of a pointer table (ptr_tables) with a probed member takes that member's groups
+    (how = table:<seed id>)."""
     names = {}
     callers = ROOT / "docs/bin_callers.tsv"
     if callers.exists():
@@ -120,7 +147,7 @@ def cmd_groups(a):
         for ln in GROUPS.read_text(encoding="utf-8").splitlines():
             if ln and not ln.startswith("#"):
                 c = ln.split("\t")
-                if c[2] == "hand" or not a.fresh:
+                if c[2] == "hand" or not (a.fresh or c[2].startswith("table:")):   # table rows: re-derived
                     rows[(c[0], c[2])] = c
     for eid, ra, scene in read_logs(a.logdir):
         if names.get(ra) == "skip":
@@ -129,6 +156,18 @@ def cmd_groups(a):
         group = names.get(ra, f"ra:{ra}")
         if key not in rows or rows[key][1].startswith("ra:"):
             rows[key] = [eid, group, f"ra={ra}", scene]
+    probed = {}
+    for (eid, how), r in rows.items():
+        if how.startswith("ra=") and r[1] != "skip":
+            probed.setdefault(eid, {}).setdefault(r[1], r)
+    for table in ptr_tables():
+        seeds = [eid for eid in table if eid in probed]
+        for eid in table:
+            if eid in probed or not seeds:
+                continue
+            for seed in seeds:
+                for group, r in probed[seed].items():
+                    rows.setdefault((eid, f"table:{seed}:{group}"), [eid, group, f"table:{seed}", r[3]])
     head = ("# id\tgroup\thow\tscene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, "
             "reason in scene)\n")
     GROUPS.write_text(head + "".join("\t".join(r) + "\n" for _, r in sorted(rows.items())), encoding="utf-8")

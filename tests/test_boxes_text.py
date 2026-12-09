@@ -42,3 +42,17 @@ def test_read_logs_credits_only_matching_bytes(tmp_path):
                    f"TEXT {shared:08X} pc=80010000 ra=80030000 f2 8EC08DDB0000\n", encoding="utf-8")
     assert boxes_text.read_logs([tmp_path]) == [(eid, "80020000", "scene")]
     assert other != eid
+
+
+def test_ptr_tables_are_constant_stride_runs():
+    """Each table's pointer words sit at one stride (4..16) in one binary, and the map ring labels are one table."""
+    where = {}
+    for name, doc in insert.bin_docs():
+        for e in doc["lines"]:
+            where[e["id"]] = (name, sorted(int(r.split("@")[1], 16) for r in e.get("refs", []) if r.startswith("ptr@")))
+    tables = boxes_text.ptr_tables()
+    assert len(tables) > 50
+    for t in tables:
+        assert len(t) >= 3 and len({where[i][0] for i in t}) == 1, t
+    ring = next(t for t in tables if "ZMAP@80091254" in t)   # 探索 攻撃 偵察 練兵: ring labels, ptr@800BE270..
+    assert {"ZMAP@8009125C", "ZMAP@80091264", "ZMAP@8009126C"} <= set(ring)

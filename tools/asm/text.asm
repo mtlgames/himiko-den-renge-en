@@ -47,7 +47,11 @@
 .close
 
 ; EVENT.BIN's script buffer: malloc(0x10000) -> 0x20000 (the bank doubles the file; heap is 0x11B000 bytes).
+; Its size is the `lui a0, 1` in the delay slot of the first malloc call (jal 0x8002EEC4 at 0x8009363C), stored at
+; 0x800BAE88 and passed to the script load at 0x800936EC. The `lui a0, 1` at 0x80093644 is the next buffer's
+; (0x800BAE8C, loaded with 0x800911BC's file): patching that one left N0 (77 KB) overflowing a 64 KB buffer and
+; every N0 scene froze right after the load.
 .open EVENTBIN, 0x800911B0
-    .org 0x80093644
+    .org 0x80093640
     lui     a0, 2
 .close

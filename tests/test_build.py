@@ -71,7 +71,7 @@ def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
 # Where tools/asm/*.asm may write, per file: (RAM start, length). RAM = file offset + base. A wrong .open header size
 # once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
 ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0}
-ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093644, 4)]}
+ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093640, 4)]}
 
 
 def changed_runs(a, b):
@@ -105,3 +105,10 @@ def test_asm_writes_only_its_ranges():
     exe = out[build.EXE_NAME[1]]
     word = int.from_bytes(exe[0x8002D3D0 + 0x18 - 0x8000F800:][:4], "little")
     assert word == 0x916E0001, f"reader 1 not in place: {word:08X} (want lbu t6,1(t3))"
+    # the script buffer's size is the delay slot of the first malloc call (jal 0x8002EEC4 at 0x8009363C); the
+    # `lui a0, 1` right after it sizes the next buffer (patching that one froze every N0 scene)
+    ev = out["EVENT.BIN"]
+    at = lambda a: int.from_bytes(ev[a - 0x800911B0:][:4], "little")  # noqa: E731
+    assert at(0x8009363C) == 0x0C000000 | (0x8002EEC4 >> 2) & 0x3FFFFFF, "first malloc call moved"
+    assert at(0x80093640) == 0x3C040002, f"script buffer not 0x20000: {at(0x80093640):08X} (want lui a0,2)"
+    assert at(0x80093644) == 0x3C040001, "the second buffer must keep 0x10000"

@@ -10,7 +10,11 @@
 - `tools/insert.py` rebuilds each EVE: bytecode with refs (jumps re-based), then the bank (deduplicated; offsets
   even, both ref bytes non-zero so the argument is still a plain C string for every parser). Untranslated lines
   go in expanded exactly as the original reader wrote them (`expand()`), so a normal build shows Japanese.
-- EVENT.BIN's script buffer malloc(0x10000) -> 0x20000 (`lui a0,2` at 0x80093644). ZMAP's stays 0x18000.
+- EVENT.BIN's script buffer malloc(0x10000) -> 0x20000 (`lui a0,2` at 0x80093640, the delay slot of the first
+  malloc call; pointer 0x800BAE88). ZMAP's stays 0x18000. **Fixed 2026-12-09:** until session 14 the patch sat at
+  0x80093644, which sizes the next buffer (0x800BAE8C); N0 (77 KB normal, 109 KB marker) overflowed the 64 KB
+  script buffer and every N0 scene (evmode1-7, n0_1, menu_map_turn) froze the emulator right after the load
+  (normal build too: not the probe). `tests/test_build.py::test_asm_writes_only_its_ranges` checks the slot.
   insert.py refuses a file over its buffer and a line over 255 bytes. Sizes (stats): marker build N0 108,902
   (limit 131,072), FIE_C_06 70,465 (limit 98,304).
 - Op 87/C0 choices and F5 printf stay inline (`insert.INLINE_OPS`, re-encoded in place, jumps re-based as usual).
