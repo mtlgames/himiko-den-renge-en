@@ -1344,7 +1344,7 @@
   {
    "id": "EXE@800116E4",
    "jp": "気合の影時計",
-   "en": "Guts Sundial",
+   "en": "Spirit Dial",
    "max": 16,
    "refs": [
     "ptr@80056270"
@@ -1362,7 +1362,7 @@
   {
    "id": "EXE@80011704",
    "jp": "気合の砂時計",
-   "en": "Guts Glass",
+   "en": "Spirit Glass",
    "max": 16,
    "refs": [
     "ptr@80056260"
@@ -2176,7 +2176,7 @@
   {
    "id": "EXE@80011B98",
    "jp": "気合Lose",
-   "en": "Guts Drain",
+   "en": "Spirit Drain",
    "max": 12,
    "refs": [
     "ptr@80056474"
@@ -2185,7 +2185,7 @@
   {
    "id": "EXE@80011BA4",
    "jp": "気合Fast",
-   "en": "Guts Haste",
+   "en": "Spirit Haste",
    "max": 12,
    "refs": [
     "ptr@80056468"

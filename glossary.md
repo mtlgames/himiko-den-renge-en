@@ -162,3 +162,12 @@ be in the English, and nothing from the Avoid column may be.
 | 親衛隊 | personal guard | | | |
 | 第十三代火魅子 | thirteenth Himiko | | | |
 | 耶牟原神殿 | Yanbaru temple | | | |
+| 玄武 | Genbu | | the four beasts keep their Japanese names (short fields; summons "Shadow Genbu" for 裏・玄武) | Black Tortoise |
+| 白虎 | Byakko | | | |
+| 朱雀 | Suzaku | | | Vermilion Bird / Red Phoenix |
+| 青竜 / 青龍 | Seiryu | | | Azure Dragon |
+| 四天王 | Four Heavenly Kings / Big Four | | "Big Four" only in 12-cell fields | |
+| 無限の笙 | Endless Sho | | the instrument that turns out to be the ruins | Infinite Sho |
+| 天光環 | Celestial Ring | | | |
+| 魔獣界 | Demon Beast Realm | | | |
+| 気合 | Spirit / guts / heart | | "Spirit" for the battle gauge and its items/spells; "guts" in dialogue | |
