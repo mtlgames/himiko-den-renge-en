@@ -2,26 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (gate green: `boxes_text.py check` exits 0; left: finish the marker tour,
-  Next 4: tour almost done, see session 26; then phase 5 is done).
-- **Session 26:** the tour (pid of `sh work/qa/glyph_tour.sh` started 15:30) was still running at 18:25, at n1_2;
-  37 scenes left in its list (n1_2..n3_2, omake_*, ren_c_*, tansaku_2). The 17 `e_00_h05..e_00_r6, e_00_0` runs
-  (48,000 frames, ~4 min each) are first in today's `glyph_todo.txt` but not in the list the running tour read at
-  15:30: run `sh work/qa/glyph_tour.sh` again after it ends (it skips probed scenes, so it does just those + n0_2).
-  Before starting it, check it is not still running (`ps -ef | grep glyph_tour`). Two failures:
-  chr_10_2 rc=1 (pcsx exit 0xC0000374 heap corruption *after* `final frame 12500`: the log is complete, keep it);
-  **n0_2 timed out** (exit 124) stuck at f10200 for 20 min while the host was low on memory (Claude Code reaped a
-  background shell for low memory at the same time); n0_1 (same N0.EVE) finished. The second tour run re-runs n0_2
-  (its log has the `probe_glyph: on` line though, so delete `work/qa/warp/n0_2/log.txt` first); if it hangs at f10200 again it is
-  an emulator/route bug, not memory. `glyphscan.py` over the 160 runs probed by 17:30 (minus glyph_orig): still only
-  `会議　　城` (3 chains, all the save list). Then: glyphscan over every run, explain any new chain, phase 5 done.
-- **Session 25:** the tour runs as `sh work/qa/glyph_tour.sh` (started 15:30 by session 24; one warp.py per scene,
-  `--jobs 1`, skips scenes already probed; progress `work/qa/glyph_tour.log`, ends with `ALL DONE`). At 17:28 it was
-  at chr_03_2, every run rc=0. Before starting it again, check it is not still running (`tasklist | grep pcsx`).
-  `glyphscan.py` over the 132 probed runs: only `会議　　城` (save list; `glyph_orig` = the original-disc control run,
-  ignore it). Explained: every test card (`work/saves/*.mcd` +0x201a) holds `会議　　` written by the original
-  game, so the save list reads card data. When the tour ends: `glyphscan.py` over every run (minus glyph_orig),
-  explain any new chain, then phase 5 is done.
+- **Phase:** 6. Translate (phase 5 done in session 27: width gate `boxes_text.py check` exits 0, marker tour clean).
+- **Next (phase 6):** translate in batches with parallel translator agents per `$SKILL/references/translation.md`,
+  budgets from `docs/boxes.tsv` (the width gate), glossary `glossary.md`, decisions `docs/decisions.md`. Phase-5
+  hand-off items that carry forward:
+  - 3 STATIC rows with code evidence but no shot of their own strings (tact_popup, tact_msg, spell_name's
+    `%-12s` list): phase 8 coverage (leads in session 23).
+  - Save title `会議　　城` in every save/load list is read from the card (the original game wrote the test
+    cards): check in phase 7/8 with a save made in the English build; the card header title (BIOS card manager)
+    must stay Shift-JIS (full-width letters if anything).
+  - Budgets marked JP-width in `docs/boxes.tsv` need a `--qa` relocation test in phase 7 before going wider.
+- **Session 27 (phase 5 closed):** the marker tour (`sh work/qa/glyph_tour.sh`, `--debugger --probe
+  tools/lua/probe_glyph.lua`, one warp.py per scene) ended 20:41 (`ALL DONE`): every scene in `scenes.tsv` but n0_2
+  probed (chr_10_2 rc=1 is a pcsx heap-corruption exit *after* `final frame 12500`, log complete). `glyphscan.py`
+  over all 240 runs (minus `glyph_orig`, the original-disc control): only `会議　　城` (3 chains, the save list,
+  explained in session 25: card data). **n0_2 hangs at f10200 under `--debugger`** on every try (also without the
+  probe; first log kept in `work/qa/n0_2_hang/`), right after the council advice box (EVENT `E52.` marker,
+  `f010200.png`): see open bug 1. Without the debugger n0_2 runs to f12500 (rc=0) and its shots show only markers;
+  disc 3's N0 is a different script from disc 2's (n0_1), so its text has only extraction-check + shot coverage.
 - **Session 24:**
   - New leftover-Japanese probe `tools/lua/probe_glyph.lua` (hooks the glyph lookup EXE 0x8001C5C4, logs every
     Shift-JIS / half-width kana text drawn per caller chain) + `tools/glyphscan.py` (decodes the logs ->
@@ -253,7 +251,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (title, staff1/3, zmap2/3, tact, kaku, evmode1-5/7): 231 of 1,789 strings, auto-named `ra:XXXXXXXX`.
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
-- **Next (phase 5, in order):**
+- **Done (phase 5; the work list as it stood, all items done or carried as noted in Next):**
   0. Done (session 23): `boxes_text.py check` exits 0. Three rows are STATIC (code evidence, no shot of their own
      strings): tact_popup, tact_msg, spell_name's %-12s list. Get a shot for each (Session 23 leads) or carry them
      to phase 8 coverage and say so in the phase-5 hand-off.
@@ -278,7 +276,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      relocation test in phase 7: note them as JP-width). `boxes_text.py check` must exit 0.
   4. Marker tour over all scenes for anything still Japanese: with `--debugger --probe tools/lua/probe_glyph.lua`
      (session 24: 43 done, see there), then `python -X utf8 tools/glyphscan.py` over every run; extract or explain
-     each chain it lists.
+     each chain it lists. Done session 27.
 - **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
   in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
   the same bytes): 37,827 lines, 500 choices, 30 printf. `script/bin/` 1,796 EXE/overlay strings with `refs` (pointer
@@ -372,7 +370,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      frame; the output runs away through the heap and the emulator stops. Unknown: whether the original freezes
      too once it rolls the advice (find a seed/timing that shows it, or poke the rand compare), or what makes the
      build re-enter the advice every frame (a breakpoint at 0x8009F12C under `--debugger` never fired before the
-     warp's timeout). Until then the evmode1 probe runs to f10450.
+     warp's timeout). Until then the evmode1 probe runs to f10450. Likely the same: `n0_2` (disc 3 N0) under
+     `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
+     Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (default taken, D5): keep as art the 火魅子伝 title logo, publisher logos, costume emblems (天) and
     diegetic scenery signs; translate every other image with text.
