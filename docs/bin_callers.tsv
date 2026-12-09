@@ -17,7 +17,7 @@ EVENT:800AB278	equip_item	council 装備: item name column (evmode2, menu_equip)
 EVENT:800AB44C	equip_desc	council 装備: item description line
 EVENT:800AB5F0	equip_name	council 装備: general's name
 EVENT:8009D7A0	gift_list	council 贈り物: gift name list (menu_gift_list)
-EVENT:8009D734	gift_name	council 贈り物: receiver's name
+EVENT:8009D734	skip	draw wrapper EVENT 0x8009D6F8 (x, y, string, colour -> EXE 0x8001CA44); its only read in all 53 probe logs is 清瑞 from EVENT 0x800B11E4 (council 贈り物 receiver's name centred on the portrait, colour 0), which is never on screen: a 7-character --qa name does not show (docs/screenshots/phase5/gift_name_qa.png, menu_gift f3440-3600). Name a new reader through it by its backtrace
 EVENT:8009EA08	council_msg	council report message (お札 count), menu_map_turn
 EXE:800306D0>EXE:80044854	map_message	%s argument of a map message (%sを手に入れたぜ: item/general name); real caller beyond the 6-word backtrace
 EXE:800306D0>EXE:8003C9E8	map_castle_panel	%s argument: castle name in the map castle panel (zmap3)

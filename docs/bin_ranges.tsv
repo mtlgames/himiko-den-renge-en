@@ -17,7 +17,7 @@ KAKU	80092CEC	80093540	kaku_name,kaku_skill	general and enemy names with their s
 EXE	8001122C	80011368	info_class,tact_label	class and enemy titles (魔兎女王, 左道士長, 城主, 埴輪兵甲): the class table whose members 80011268/80011274 drew as info_class and tact_label
 EXE	80011AA4	80011BA4	spell_name	方術 and effect names (玄武召喚, 北斗の煌めき, 防御Down, 気合Fast), pointer records 800564B0..80056888: the TACT 方術 list, not reached yet (phase 8 TACT 方術 cast)
 EXE	800600EC	80060108	card_slot	save list fragments (周目, 　城, ：) built at EXE 8002721C..80027374, next to the card_slot line 80026A38
-EXE	8006011C	8006059C	info_name,info_class,tact_label,kaku_name,gift_name	general, enemy, race and class names, one table: its probed members (伊雅, 清瑞, 九峪, 盗賊, 槍士, 出石) drew in all five groups
+EXE	8006011C	8006059C	info_name,info_class,tact_label,kaku_name	general, enemy, race and class names, one table: its probed members (伊雅, 清瑞, 九峪, 盗賊, 槍士, 出石) drew in these four groups (the 贈り物 receiver label, once gift_name, is never on screen: bin_callers.tsv EVENT:800B11EC)
 EXE	80060618	80060790	spell_name	magic short names (烈風, 恒降星, 防御Up) and placeholders 魔法01-29, pointer records 800562F4..80056834: TACT 方術 list, as 80011AA4
 EVENT	800915D8	80091B40	council_msg	advisor attack advice (九峪様、次は%s城を攻めましょう), fmt table 80091A04 read by the sprintf at EVENT 0x8009F12C: shown in the council report (seen as E2. marker in evmode1, open bug 1)
 EVENT	80091BB4	80091C94	council_msg	castle names, table 80091C9C: the %s argument of the advice above
