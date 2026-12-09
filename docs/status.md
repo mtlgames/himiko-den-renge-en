@@ -2,9 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 31: all batch reviews fixed, polish pass done (polish.md all
-  ticked), D16 rename done; left: the story pass).
-- **Resume here (end of session 31):** story pass. Chapters regenerated after every fix (`pairs.py chapters`,
+- **Phase:** 6. Translate in progress (story pass: 101/120 chapters reviewed, 46 `issue`, 12 of those fixed).
+- **Resume here (end of session 32):**
+  1. Fix the Importants of the 34 unfixed `issue` reports (no Critical so far): EVENT1_FIE_C_02_p1/_p3,
+     FIE_C_03_p1/p2/p3, FIE_C_04_p2, FIE_C_05_p1, FIE_C_06_p1/p2, FIE_C_07_p1, FIE_C_08_p1/p2, FIE_C_09_p1,
+     FIE_C_10_p1/p2, FIE_C_11_p1/p2, FIE_C_12_p1/p2, FIE_C_14_p1/p2, FIE_C_15_p1, N0_p1, N0_p3, N1_p1, N3,
+     REN_C_01/02/03/04/06/07/08/09. Some may already be fixed by b199-b203/b201-b202 (そうですね, なに？, short
+     shared lines, D16 stutters): check the current English first. Way: write `id<TAB>English` rows (short
+     `FILE@OFF` = every disc's copy; find OMAKE_/CHR_ twins with different offsets by grepping the JP),
+     `polish.py fix ROWS.tsv NOTE.md`, `batches.py merge bNNN --overwrite --no-copies`. For many, `polish.py
+     copies` + `polish.py dispatch` hands the work to a translator agent with each line's scene context.
+  2. Re-run `review_dispatch.py --story --jobs 2` for the 19 chapters left (it was killed for low host memory
+     at 101/120 while a translator agent also ran: run it alone). Fix their Importants.
+  3. `pairs.py chapters`, `qa_gate.py init` (fixed/changed chapters lose verdicts): write `chapter<TAB>fixed<TAB>
+     note` verdicts for the fixed ones, re-review chapters changed only by the sweeps
+     (`review_dispatch.py --story NAME ..`), until `qa_gate.py check` exits 0.
+  4. Story-report Minors -> `docs/polish.md` (new section; `polish.py prep` only reads `.review.md` lines, so
+     use `polish.py fix`/`copies` or extend prep), then the polish batch. Then set Phase 7.
+- **Session 32:** fix batches b199, b200, b203 by hand (`polish.py fix`, new): Kouran "Me" subject (E_00),
+  pig-chase directions, おかげで tide, Tenmoku grumble, Kiyomizu full forms (ZMAP1, CHR_07 patrol), D16 stutter
+  leftovers (H-Ue, Haeee, S-Takatora game-wide). **Dedup finding:** short identical lines were translated once
+  and copied everywhere, so replies stopped answering their scene: そうですね (35, "It does.") and なに？ (27,
+  "What was it?") fixed by hand; b201/b202 (`polish.py copies`, translator agent) fitted 19 other shared short
+  lines (...Yes, sir / Is it? / Does it? / All right... / laughs, 170 copies changed). `docs/polish-brief.md`
+  covers copies batches. Kiyomizu also contracts in her own chapters (FIE_C_07, REN_C_07, CHR_07, OMAKE_07):
+  left to the story reviews (she warms up there). Synopsis: Tadami is a Himiko candidate.
+- **Session 31 story-pass notes:** Chapters regenerated after every fix (`pairs.py chapters`,
   120 files incl. `_pN` parts), manifest `work/qa/story/manifest.tsv` (qa_gate init). `review_dispatch.py --story
   --jobs 3` was started (reports `docs/reviews/story/<chapter>.md`, verdicts `work/qa/story/verdicts/`; a chapter
   with a verdict file is skipped, so re-running resumes). Then: read each `issue` report, fix Critical/Important
