@@ -154,8 +154,9 @@ def wrap_box(box, width=BOX_CELLS):
 
 
 def to_stored(entry, out):
-    """Translator output (one TSV cell) -> the English as stored in script/ and inserted."""
-    out = out.strip()
+    """Translator output (one TSV cell) -> the English as stored in script/ and inserted. A menu string keeps its
+    spaces: a list separator is ", " (ZMAP@80091C5C)."""
+    out = out.strip("\r\n") if form_of(entry) == "menu" else out.strip()
     if form_of(entry) == "dlg":
         boxes = re.split(r"\s*\{wait\}\s*", out.replace(" / ", "\n").replace("\\n", "\n"))
         return "{wait}".join("\n".join(wrap_box(" ".join(b.split(" ")).strip())) if b.strip() else ""
@@ -374,19 +375,25 @@ def merge(new, overwrite, copies=True):
         for i, en in new.items():
             if entries[i].get("en") and entries[i]["en"] != en:
                 sys.exit(f"{i} would lose {entries[i]['en']!r}: pass --overwrite if that is meant")
-    changed = 0
+    plan = []
     for path, doc, lines in docs():
-        touched = False
+        todo = []
         for e in lines:
             copy = needs_english(e) or (overwrite and e.get("en") and e["en"] == old.get(e["jp"]))
             en = new.get(e["id"]) or (by_jp.get(e["jp"]) if copy else None)
             if en and e.get("en") != en:
-                e["en"] = en
-                touched = True
-                changed += 1
-        if touched:
-            path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    print(f"merged: {changed} entries changed")
+                todo.append((e, en))
+        if todo:
+            plan.append((path, doc, todo))
+    # a copy in a narrower field than the batch line fails here, before anything is written
+    if bad := [f"{e['id']}: {p}" for _, _, todo in plan for e, en in todo if e["id"] not in new
+               for p in width_problems(e, en)]:
+        sys.exit("copies would not fit (give them their own form in a --no-copies batch):\n  " + "\n  ".join(bad))
+    for path, doc, todo in plan:
+        for e, en in todo:
+            e["en"] = en
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(f"merged: {sum(len(t) for _, _, t in plan)} entries changed")
 
 
 def status():

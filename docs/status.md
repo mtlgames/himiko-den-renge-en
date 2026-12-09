@@ -2,8 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 30: every line translated and merged, lint 0 problems; wave-3
-  reviews b062-b121 digested and fixed; left: reviews of the EXE batches b122-b132, story pass, polish).
+- **Phase:** 6. Translate in progress (session 31: all batch reviews done and their Importants fixed; polish
+  pass running as fix batches; left: polish merges, D16 rename, `~` sweep, story pass).
+- **Session 31 (resume here):**
+  - EXE reviews b122-b134 done; Importants fixed in b177 (EXE/KAKU/TACT/ZMAP labels and help, Frost General,
+    Tenmoku's やすく見られた), b178 (castle menu: full "X Castle" via the new `batches.py merge --no-copies`, D17),
+    b179 (map label short form). b175 = b001 Minors, b176 = N0 item descriptions use the equip-list names.
+    `merge` now refuses a copy that would not fit its own field.
+  - Polish pass: `tools/polish.py prep` made one fix batch per review report (b135-b174 = reports b002..b119,
+    map in `work/tl/polish/map.tsv`, findings in `work/tl/polish/bNNN.md`, brief `docs/polish-brief.md`);
+    `polish.py dispatch b135..b174 --jobs 2` runs translator agents (reports `work/tl/polish/bNNN.report.md`).
+    Then: `batches.py merge b135 .. b174 --overwrite`, tick their polish.md lines; `polish.py prep` again for
+    the b122-b134 reports (5 lines added to polish.md).
+  - **D16 rename** (decisions.md; glossary not yet edited, so running polish checks don't trip): after the polish
+    merges, edit `glossary.md` rows (EN + Avoid), `batches.py` SPEAKERS, `docs/translator-brief.md`,
+    `docs/style-reference.md`, `docs/synopsis.md`, then `polish.py rename Suko=Takatora Imase=Kinose
+    Shigenari=Juzen Shizutani=Kanya Mido=Mizuchi Hae=Ue Iki=Ichiki Shio=Shibi rouga=roga`, check, merge
+    `--overwrite --no-copies`.
+  - `~` sweep: `polish.py sweep work/tl/polish/findings-tilde.md '~'` then dispatch it (after the rename).
+  - **Phase-7 items from the EXE reviews** (engine/field work, English chosen): talisman count EVENT@80091D10
+    (is the digit patched at a fixed byte offset? English now ends "...this week: 0."; check with `--qa`);
+    周目 EXE@800600F4 prints "2Run": reorder to "Run 2" in the card-list builder (EXE 8002721C..80027374);
+    save slot `城%02d` EXE@80010ED0 is "C%02d": widen and use "Castles %02d"; Biwajima map labels
+    TCCMN@800CF120..1C8 (12 cells) want "Outer Biwajima 1".."6"/"Inner Biwajima"; TACT@800932F8 △・□ is
+    "Tri, Square" (12): widen to "Triangle/Square"; ZMAP@80091C5C 、 separator is now ", " (b180; `to_stored` keeps
+    a menu string's spaces): check an item list with a `--qa` warp.
 - **Session 30 stop (resume here):** the review run was **killed by Claude Code for low host memory** after the
   b119 group. Done: reports b062-b119 (20 groups), all Important items fixed in b133/b134 (glossary gained
   Himemiko, the four 将軍 titles, talisman (お札), police box, category game, divination/fortune stick, Izumo,
