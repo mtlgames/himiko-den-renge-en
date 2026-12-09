@@ -1,0 +1,12 @@
+# caller	group	note (tools/boxes_text.py groups: caller = BIN:ADDR return address from probe_strings.lua; `up` = look past it to the first backtrace entry, `skip` = not drawing, `tty` = TTY only)
+EXE:8001CB08	up	inside the draw routine EXE 0x8001CA44 (its callees)
+EXE:8001CBA0	up	inside the draw routine EXE 0x8001CA44 (its callees)
+ZMAP:8009CDDC	up	ZMAP 0x8009CDA0: draw wrapper around EXE 0x8001CA44, called by every ZMAP menu
+EXE:800306D0	up	vsprintf %s: memmove 0x80030774 copies the argument into the buffer
+TACT:800ADEAC	tty	TACT 0x800ADDD0: debug printf (sprintf, then BIOS printf A0:3F)
+TACT:800ADEEC	tty	TACT 0x800ADDD0: debug printf
+TACT:8009B10C	tty	call of TACT debug printf 0x800ADDD0
+TACT:8009B2A8	tty	call of TACT debug printf 0x800ADDD0
+TACT:800A1534	tty	call of TACT debug printf 0x800ADDD0
+TACT:800B6398	tty	call of TACT debug printf 0x800ADDD0
+TACT:800B6538	tty	call of TACT debug printf 0x800ADDD0

@@ -2,8 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 14: N0 freeze fixed (wrong malloc patched); probe tour done for
-  the 44 non-N0 scenes, the 8 N0 scenes still to probe; then bin_callers.tsv and boxes.tsv).
+- **Phase:** 5. Engine spike in progress (session 15: probe logs backtraces + binary; full probe tour to re-run,
+  then name callers in docs/bin_callers.tsv and fill docs/boxes.tsv).
+- **Session 15:** `build/` rebuilt (`build.py --marker`, all 3 discs, 2026-12-09 11:0x, the N0 fix in). The "3,000
+  rows" for ra:8009CDDC were duplicates (one row per probed seed of a table): now one row per (string, group), 1,062
+  rows / 637 strings. Found: ZMAP 0x8009CDA0 is a draw wrapper around EXE 0x8001CA44 (the draw routine nearly every
+  box calls), and `ra=800306D0` is vsprintf's `%s` memmove, so both hid the real box. `probe_strings.lua` now logs
+  `bt=` (stack words that are return addresses, each `ADDR:CALLWORD`) and `call=` (word at ra-8); `boxes_text.py`
+  keys callers `BIN:ADDR` (the call word picks the overlay: they share addresses) and climbs past callers named `up`
+  in the new `docs/bin_callers.tsv` (`tty` = TACT debug printf 0x800ADDD0 -> BIOS printf A0:3F, kept out of the
+  gate like op F5). Per-address log cap 8 (staff roll's 0x80091FE4 is live data at a string address: 9,000 lines).
+  `docs/boxes.tsv` started (event row). Choice box: ZMAP `ra=800A41E8` reads はい/いいえ in `menu_map_turn` (via ZMAP
+  0x800ADD30), so its shot is in that scene.
+  The full probe tour (53 scenes) was stopped by Claude Code for low host memory after 12 scenes (title..evmode7
+  have new logs; the rest old logs, keyed `?:ADDR`).
 - **Session 14:** every N0 scene (evmode1-5/7, n0_1, menu_map_turn) froze right after the load in *every* build,
   normal too, not only under the probe: `text.asm` patched the second malloc's size (0x80093644) instead of the
   script buffer's (delay slot 0x80093640), so N0 (77 KB normal, 109 KB marker) overflowed 64 KB. Fixed, tested
@@ -57,14 +69,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  1. Probe the 8 N0 scenes (the 44 others are done; `build/` is the fixed marker build of all 3 discs):
-     `warp.py evmode2 evmode3 evmode4 evmode5 evmode7 menu_map_turn n0_1 --build --debugger --jobs 1 --probe
-     tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with
-     `--frames 10450` (open bug 1). Session 14's run was stopped by Claude Code for low host memory during
-     evmode2 (debugger runs of EVENT scenes are slow, ~20 min each): run it with nothing else open. Their old
-     logs (pre-fix, up to the freeze) are already counted. Then `boxes_text.py groups --fresh
-     $(cat work/qa/probe_dirs.txt)` (now 636 strings grouped, 41 callers; ra:8009CDDC alone spreads to ~3,000
-     pointer-table rows: check `ptr_tables` is not over-joining tables before trusting those rows). Name the callers in `docs/bin_callers.tsv`
+  1. Re-run the probe on the 41 scenes after evmode7 in `work/qa/probe_dirs.txt` (the first 12 are done with the
+     new probe), `--jobs 1`, nothing else open (runs take ~2-3 min each, not 20): `warp.py <scenes> --build
+     --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"`,
+     and evmode1 alone with `--frames 10450` (open bug 1). If Claude Code reaps it for memory again, run it in
+     smaller batches. Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be
+     `BIN:ADDR`, no `?:`). Add `up` rows for any other wrapper the backtraces show. Name the callers in `docs/bin_callers.tsv`
      (`ra<TAB>group`, `skip` for copies/compares that are not drawing): one group per box (list column, help line,
      prompt window, staff roll...). Strings never read: debug (`status: debug` with a reason) or find their scene.
   2. Choice box in-game: ZMAP1's はい/いいえ is the save prompt, so try `menu_map_save` with `--shot-every 10`

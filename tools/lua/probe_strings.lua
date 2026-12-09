@@ -15,7 +15,7 @@ for line in io.lines(STARTS) do
 end
 FRAME = 0
 L.on_frame(function() FRAME = FRAME + 1 end)
-local seen, nstarts, raw, rawseen = {}, 0, 0, {}
+local seen, nstarts, raw, rawseen, peraddr = {}, 0, 0, {}, {}
 for _ in pairs(starts) do nstarts = nstarts + 1 end
 L.log(string.format("probe_strings: %d starts, %d ranges", nstarts, #ranges))
 local function u32(a)
@@ -58,6 +58,10 @@ local function hit(addr)
   local key = string.format("%08X %08X %s", addr, ra, table.concat(b))
   if seen[key] then return end
   seen[key] = true
+  -- data that only shares an address with a string (staff roll: 0x80091FE4 changes every frame) would log each byte
+  -- change: 8 lines an address is plenty for the strings (overlays x callers)
+  peraddr[addr] = (peraddr[addr] or 0) + 1
+  if peraddr[addr] > 8 then return end
   L.log(string.format("TEXT %08X pc=%08X ra=%08X f%d %s bt=%s call=%08X", addr, r.pc, r.GPR.n.ra, FRAME,
                       table.concat(b), backtrace(r.GPR.n.sp % 0x100000000), u32(ra - 8)))
 end

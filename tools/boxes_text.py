@@ -224,7 +224,9 @@ def text_rows():
                 rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, jp, en))
     groups = load_groups()
     for _, e in bin_entries():
-        for k, g in enumerate(groups.get(e["id"], ["bin:unseen"])):
+        # group tty: printed to the TTY only (TACT's debug printf 0x800ADDD0 -> BIOS A0:3F), never drawn, like op F5
+        drawn = [g for g in groups.get(e["id"], ["bin:unseen"]) if g != "tty"]
+        for k, g in enumerate(drawn):
             rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, e["jp"], e.get("en", "")))
     return rows
 

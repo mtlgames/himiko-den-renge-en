@@ -1,0 +1,2 @@
+# group	wrap	line_max	shot	note ($SKILL/scripts/boxes.py via tools/boxes_text.py check; cells: kanji 2, ASCII 1 = 6 px)
+event	self	32	docs/screenshots/phase5/torture_ruler.png	EVENT window 2: 40x3 byte grid (0x800D5810), wraps by itself at 32 cells, 3 rows; docs/re/engine.md §Renderer
