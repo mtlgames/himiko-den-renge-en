@@ -72,6 +72,9 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
   skills with set-phrase kanji names are translated ("凍てつく氷柱" -> "Freezing Icicles").
 
 ## Notes from earlier batches
+- b123-b125 (D15): names and classes in the name/class tables get 12 cells (the info-screen fields are widened in
+  phase 7). Never squeeze letters out of a name ("Kuzrans", "MokmSol"): write the full romanisation; if a class
+  or title is over 12, use a real short word ("Archsorcerer", "Mokume Men"), never a vowel-dropped one.
 - b001: never trim meaning to fit three rows ("the royal girls" for 王家の血を引く娘): add a `{wait}` box instead,
   and put it at a sentence break, not mid-sentence.
 - b001: drawn-out endings (ひみこぉ？, 野蛮なんだからぁ) are part of the beat: "Himikooo?", "such a bruuute...".

@@ -6,7 +6,7 @@
   {
    "id": "EVENT@800915D8",
    "jp": "九峪様\n次は%s城を攻めましょう\n重要な拠点になると思いますよ{wait}",
-   "en": "",
+   "en": "Kutani-sama, let's attack\n%s Castle next.\nI think it'll be a key base.{wait}",
    "max": 60,
    "refs": [
     "ptr@80091A04"
@@ -15,7 +15,7 @@
   {
    "id": "EVENT@80091614",
    "jp": "九峪様\n今後の戦略を考えると\n次は%s城を攻めるべきです{wait}",
-   "en": "",
+   "en": "Kutani-sama, thinking of\nour strategy ahead, we should\nattack %s Castle next.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A08"
@@ -24,7 +24,7 @@
   {
    "id": "EVENT@8009164C",
    "jp": "九峪様\n今こそ%s城を攻めるべきです\nご一考下さい{wait}",
-   "en": "",
+   "en": "Kutani-sama, now is the time\nto attack %s Castle.\nPlease consider it.{wait}",
    "max": 48,
    "refs": [
     "ptr@80091A0C"
@@ -33,7 +33,7 @@
   {
    "id": "EVENT@8009167C",
    "jp": "九峪さま\n次は%s城を攻めませんか？\n地理的にも重要な拠点ですし……{wait}",
-   "en": "",
+   "en": "Kutani-sama, shall we attack\n%s Castle next? It's a\nkey spot geographically, too...{wait}",
    "max": 68,
    "refs": [
     "ptr@80091A10"
@@ -42,7 +42,7 @@
   {
    "id": "EVENT@800916C0",
    "jp": "九峪さま\nわたし……\n%s城を攻めたいのですが……{wait}",
-   "en": "",
+   "en": "Kutani-sama...\nI... I'd like to\nattack %s Castle...{wait}",
    "max": 48,
    "refs": [
     "ptr@80091A14"
@@ -51,7 +51,7 @@
   {
    "id": "EVENT@800916F0",
    "jp": "九峪さま\nわたし、次は%s城を\n攻めるべきだと思うのですが……{wait}",
-   "en": "",
+   "en": "Kutani-sama, I... I think we\nshould attack %s Castle\nnext...{wait}",
    "max": 60,
    "refs": [
     "ptr@80091A18"
@@ -60,7 +60,7 @@
   {
    "id": "EVENT@8009172C",
    "jp": "九峪様\n次は%s城を攻めましょう\n重要な拠点になるはずです{wait}",
-   "en": "",
+   "en": "Kutani-sama, let's attack\n%s Castle next.\nIt's sure to be a key base.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A1C"
@@ -69,7 +69,7 @@
   {
    "id": "EVENT@80091764",
    "jp": "九峪様\n戦略的な見地からすると\n次は%s城を攻めるべきです{wait}",
-   "en": "",
+   "en": "Kutani-sama, strategically\nspeaking, we should attack\n%s Castle next.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A20"
@@ -78,7 +78,7 @@
   {
    "id": "EVENT@8009179C",
    "jp": "九峪様\n今こそ%s城を攻めるべきです\n時機を逃さず、攻め入りましょう{wait}",
-   "en": "",
+   "en": "Kutani-sama, we must attack\n%s Castle now. Let's\nstrike before the moment passes!{wait}",
    "max": 68,
    "refs": [
     "ptr@80091A24"
@@ -87,7 +87,7 @@
   {
    "id": "EVENT@800917E0",
    "jp": "九峪、次は%s城を攻めるぞ\n……今後重要な拠点となるような\n予感がするのだ{wait}",
-   "en": "",
+   "en": "Kutani, next we hit %s\nCastle... Got a hunch it'll\nbe a key base from here on.{wait}",
    "max": 72,
    "refs": [
     "ptr@80091A28"
@@ -96,7 +96,7 @@
   {
    "id": "EVENT@80091828",
    "jp": "九峪　戦略的に考えると\n次に攻めるべきは%s城だな\nあたしはいつでも攻め込めるぞ{wait}",
-   "en": "",
+   "en": "Kutani, strategically, our\nnext target's %s Castle.\nI'm ready to charge anytime!{wait}",
    "max": 80,
    "refs": [
     "ptr@80091A2C"
@@ -105,7 +105,7 @@
   {
    "id": "EVENT@80091878",
    "jp": "九峪、次は%s城を攻めるぞ\n時機を逃さぬようにな{wait}",
-   "en": "",
+   "en": "Kutani, next we hit %s\nCastle. Don't let the\nmoment slip by.{wait}",
    "max": 48,
    "refs": [
     "ptr@80091A30"
@@ -114,7 +114,7 @@
   {
    "id": "EVENT@800918A8",
    "jp": "九峪様\n次は%s城、攻めるね\n香蘭の力、見せつけるのこと！{wait}",
-   "en": "",
+   "en": "Kutani-sama, next we attack\n%s Castle! I show you\nKouran's power!{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A34"
@@ -123,7 +123,7 @@
   {
    "id": "EVENT@800918E0",
    "jp": "九峪様\n次は%s城、攻めるのこと\n香蘭、がんばるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama, next we attack\n%s Castle!\nKouran do her best!{wait}",
    "max": 52,
    "refs": [
     "ptr@80091A38"
@@ -132,7 +132,7 @@
   {
    "id": "EVENT@80091914",
    "jp": "九峪様\n香蘭、狗根国軍、やっつける！\n%s城、攻めるね！{wait}",
-   "en": "",
+   "en": "Kutani-sama, Kouran beat up\nKukone army!\nAttack %s Castle!{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A3C"
@@ -141,7 +141,7 @@
   {
    "id": "EVENT@8009194C",
    "jp": "九峪はん\n次は%s城を攻めへんか？\n重要な拠点になるでぇ……{wait}",
-   "en": "",
+   "en": "Kutani-han, why don't we hit\n%s Castle next? It'll\nbe a key base, y'know...{wait}",
    "max": 60,
    "refs": [
     "ptr@80091A40"
@@ -150,7 +150,7 @@
   {
    "id": "EVENT@80091988",
    "jp": "九峪はん\n今後の戦略を考えると\n次は%s城を攻めるべきやな{wait}",
-   "en": "",
+   "en": "Kutani-han, thinkin' ahead,\nwe oughta hit\n%s Castle next.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091A44"
@@ -159,7 +159,7 @@
   {
    "id": "EVENT@800919C0",
    "jp": "九峪はん、今や！\n今こそ%s城を攻めるべきや！\n頼んだで、九峪はん！{wait}",
-   "en": "",
+   "en": "Kutani-han, it's now!\nTime to hit %s Castle!\nI'm countin' on ya, Kutani-han!{wait}",
    "max": 68,
    "refs": [
     "ptr@80091A48"
@@ -168,7 +168,7 @@
   {
    "id": "EVENT@80091A4C",
    "jp": "九峪様、いよいよですね\nさあ、耶牟原城を攻めましょう{wait}",
-   "en": "",
+   "en": "Kutani-sama, the time is here.\nLet's attack Yanbaru Castle.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091B84",
@@ -178,7 +178,7 @@
   {
    "id": "EVENT@80091A84",
    "jp": "九峪さま……いよいよですね……\nいまこそ、耶牟原城を攻めましょう{wait}",
-   "en": "",
+   "en": "Kutani-sama... it's time...\nLet's attack Yanbaru Castle now.{wait}",
    "max": 68,
    "refs": [
     "ptr@80091B88"
@@ -187,7 +187,7 @@
   {
    "id": "EVENT@80091AC8",
    "jp": "九峪、やっとここまで来られたな\nいまこそ、耶牟原城を攻めるぞ{wait}",
-   "en": "",
+   "en": "Kutani, we finally made it.\nNow we take Yanbaru Castle!{wait}",
    "max": 64,
    "refs": [
     "ptr@80091B90"
@@ -196,7 +196,7 @@
   {
    "id": "EVENT@80091B08",
    "jp": "九峪様、やとここまで来たね！\n耶牟原城、攻めるのこと！{wait}",
-   "en": "",
+   "en": "Kutani-sama, we come so far!\nWe attack Yanbaru Castle!{wait}",
    "max": 56,
    "refs": [
     "ptr@80091B94"
@@ -205,7 +205,7 @@
   {
    "id": "EVENT@80091B40",
    "jp": "九峪はん、ついに……ついにや……\n耶牟原城を攻めるときが来たでぇ！{wait}",
-   "en": "",
+   "en": "Kutani-han, at last...\nat last... It's time to hit\nYanbaru Castle!{wait}",
    "max": 68,
    "refs": [
     "ptr@80091B98"
@@ -214,7 +214,7 @@
   {
    "id": "EVENT@80091BB4",
    "jp": "国府",
-   "en": "",
+   "en": "Kokubu",
    "max": 8,
    "refs": [
     "ptr@80091C9C"
@@ -223,7 +223,7 @@
   {
    "id": "EVENT@80091BBC",
    "jp": "鹿谷",
-   "en": "",
+   "en": "Kanoya",
    "max": 8,
    "refs": [
     "ptr@80091CA0"
@@ -232,7 +232,7 @@
   {
    "id": "EVENT@80091BC4",
    "jp": "久指間",
-   "en": "",
+   "en": "Kushima",
    "max": 8,
    "refs": [
     "ptr@80091CA4"
@@ -241,7 +241,7 @@
   {
    "id": "EVENT@80091BCC",
    "jp": "輪二塚",
-   "en": "",
+   "en": "Wanizuka",
    "max": 8,
    "refs": [
     "ptr@80091CA8"
@@ -250,7 +250,7 @@
   {
    "id": "EVENT@80091BD4",
    "jp": "海老乃",
-   "en": "",
+   "en": "Ebino",
    "max": 8,
    "refs": [
     "ptr@80091CAC"
@@ -259,7 +259,7 @@
   {
    "id": "EVENT@80091BDC",
    "jp": "四尾",
-   "en": "",
+   "en": "Shio",
    "max": 8,
    "refs": [
     "ptr@80091CB0"
@@ -268,7 +268,7 @@
   {
    "id": "EVENT@80091BE4",
    "jp": "米羅",
-   "en": "",
+   "en": "Mera",
    "max": 8,
    "refs": [
     "ptr@80091CB4"
@@ -277,7 +277,7 @@
   {
    "id": "EVENT@80091BEC",
    "jp": "壱来",
-   "en": "",
+   "en": "Iki",
    "max": 8,
    "refs": [
     "ptr@80091CB8"
@@ -286,7 +286,7 @@
   {
    "id": "EVENT@80091BF4",
    "jp": "鷹鍋",
-   "en": "",
+   "en": "Takanabe",
    "max": 8,
    "refs": [
     "ptr@80091CBC"
@@ -295,7 +295,7 @@
   {
    "id": "EVENT@80091BFC",
    "jp": "和潮",
-   "en": "",
+   "en": "Washio",
    "max": 8,
    "refs": [
     "ptr@80091CC0"
@@ -304,7 +304,7 @@
   {
    "id": "EVENT@80091C04",
    "jp": "雨草",
-   "en": "",
+   "en": "Amakusa",
    "max": 8,
    "refs": [
     "ptr@80091CC4"
@@ -313,7 +313,7 @@
   {
    "id": "EVENT@80091C0C",
    "jp": "火奈久",
-   "en": "",
+   "en": "Hinagu",
    "max": 8,
    "refs": [
     "ptr@80091CC8"
@@ -322,7 +322,7 @@
   {
    "id": "EVENT@80091C14",
    "jp": "邦見",
-   "en": "",
+   "en": "Kunimi",
    "max": 8,
    "refs": [
     "ptr@80091CCC"
@@ -331,7 +331,7 @@
   {
    "id": "EVENT@80091C1C",
    "jp": "貴千穂",
-   "en": "",
+   "en": "Takachiho",
    "max": 8,
    "refs": [
     "ptr@80091CD0"
@@ -340,7 +340,7 @@
   {
    "id": "EVENT@80091C24",
    "jp": "重丘",
-   "en": "",
+   "en": "Shigeoka",
    "max": 8,
    "refs": [
     "ptr@80091CD4"
@@ -349,7 +349,7 @@
   {
    "id": "EVENT@80091C2C",
    "jp": "沙駕関",
-   "en": "",
+   "en": "Sagaseki",
    "max": 8,
    "refs": [
     "ptr@80091CD8"
@@ -358,7 +358,7 @@
   {
    "id": "EVENT@80091C34",
    "jp": "油布",
-   "en": "",
+   "en": "Yufu",
    "max": 8,
    "refs": [
     "ptr@80091CDC"
@@ -367,7 +367,7 @@
   {
    "id": "EVENT@80091C3C",
    "jp": "国咲",
-   "en": "",
+   "en": "Kunisaki",
    "max": 8,
    "refs": [
     "ptr@80091CE0"
@@ -376,7 +376,7 @@
   {
    "id": "EVENT@80091C44",
    "jp": "阿楚",
-   "en": "",
+   "en": "Aso",
    "max": 8,
    "refs": [
     "ptr@80091CE4"
@@ -385,7 +385,7 @@
   {
    "id": "EVENT@80091C4C",
    "jp": "飛田",
-   "en": "",
+   "en": "Hita",
    "max": 8,
    "refs": [
     "ptr@80091CE8"
@@ -394,7 +394,7 @@
   {
    "id": "EVENT@80091C54",
    "jp": "植生",
-   "en": "",
+   "en": "Ueki",
    "max": 8,
    "refs": [
     "ptr@80091CEC"
@@ -403,7 +403,7 @@
   {
    "id": "EVENT@80091C5C",
    "jp": "縞原",
-   "en": "",
+   "en": "Shimabara",
    "max": 8,
    "refs": [
     "ptr@80091CF0"
@@ -412,7 +412,7 @@
   {
    "id": "EVENT@80091C64",
    "jp": "野茂崎",
-   "en": "",
+   "en": "Nomozaki",
    "max": 8,
    "refs": [
     "ptr@80091CF4"
@@ -421,7 +421,7 @@
   {
    "id": "EVENT@80091C6C",
    "jp": "佐瀬帆",
-   "en": "",
+   "en": "Sasebo",
    "max": 8,
    "refs": [
     "ptr@80091CF8"
@@ -430,7 +430,7 @@
   {
    "id": "EVENT@80091C74",
    "jp": "比坂島",
-   "en": "",
+   "en": "Hisakajima",
    "max": 8,
    "refs": [
     "ptr@80091CFC"
@@ -439,7 +439,7 @@
   {
    "id": "EVENT@80091C7C",
    "jp": "筑護",
-   "en": "",
+   "en": "Chikugo",
    "max": 8,
    "refs": [
     "ptr@80091D00"
@@ -448,7 +448,7 @@
   {
    "id": "EVENT@80091C84",
    "jp": "世振",
-   "en": "",
+   "en": "Sefuri",
    "max": 8,
    "refs": [
     "ptr@80091D04"
@@ -457,7 +457,7 @@
   {
    "id": "EVENT@80091C8C",
    "jp": "陀斉",
-   "en": "",
+   "en": "Dazai",
    "max": 8,
    "refs": [
     "ptr@80091D08"
@@ -466,7 +466,7 @@
   {
    "id": "EVENT@80091C94",
    "jp": "耶牟原",
-   "en": "",
+   "en": "Yanbaru",
    "max": 8,
    "refs": [
     "ptr@80091D0C"
@@ -475,7 +475,7 @@
   {
    "id": "EVENT@80091D10",
    "jp": "九峪様\n今週は０枚のお札が\n発行できました{wait}",
-   "en": "",
+   "en": "Kutani-sama, this week we\nwere able to issue\n0 talismans.{wait}",
    "max": 44,
    "refs": [
     "lui@8009EB4C+8009EB50"
@@ -484,7 +484,7 @@
   {
    "id": "EVENT@80091D3C",
    "jp": "前回の戦闘で%s様が\nケガをしました{wait}",
-   "en": "",
+   "en": "%s-sama was injured\nin the last battle.{wait}",
    "max": 36,
    "refs": [
     "lui@8009F25C+8009F26C"
@@ -493,7 +493,7 @@
   {
    "id": "EVENT@80091D60",
    "jp": "前回の戦闘で不覚にもケガを\nおってしまいました\n申し訳ありません{wait}",
-   "en": "",
+   "en": "I was careless and got\ninjured in the last battle.\nI'm terribly sorry.{wait}",
    "max": 64,
    "refs": [
     "lui@8009F27C+8009F284"
@@ -502,7 +502,7 @@
   {
    "id": "EVENT@80091DA0",
    "jp": "%s様のケガが回復しました{wait}",
-   "en": "",
+   "en": "%s-sama's injury\nhas healed.{wait}",
    "max": 28,
    "refs": [
     "lui@8009F30C+8009F31C"
@@ -511,7 +511,7 @@
   {
    "id": "EVENT@80091DBC",
    "jp": "おかげさまで\n私のケガは回復いたしました\nご迷惑をおかけしました{wait}",
-   "en": "",
+   "en": "Thanks to you, my injury\nhas healed. I'm sorry for\nall the trouble I caused.{wait}",
    "max": 64,
    "refs": [
     "lui@8009F32C+8009F334"
@@ -778,7 +778,7 @@
   {
    "id": "EVENT@800922C4",
    "jp": "愛宕の故郷では　　　　　　　{0A}身を守るといわれる首飾り",
-   "en": "",
+   "en": "In Atago's homeland, it's{0A}said to protect the wearer.",
    "max": 56,
    "refs": [
     "ptr@800BAB70"
@@ -787,7 +787,7 @@
   {
    "id": "EVENT@800922FC",
    "jp": "貝殻の首飾り",
-   "en": "",
+   "en": "Shell Necklet",
    "max": 16,
    "refs": [
     "ptr@800BAB6C"
@@ -796,7 +796,7 @@
   {
    "id": "EVENT@8009230C",
    "jp": "愛宕の故郷では　　　　　　　{0A}一般的な植物の種",
-   "en": "",
+   "en": "A plant seed that's common{0A}in Atago's homeland.",
    "max": 48,
    "refs": [
     "ptr@800BAB68"
@@ -805,7 +805,7 @@
   {
    "id": "EVENT@8009233C",
    "jp": "食虫植物の種",
-   "en": "",
+   "en": "Flytrap Seed",
    "max": 16,
    "refs": [
     "ptr@800BAB64"
@@ -814,7 +814,7 @@
   {
    "id": "EVENT@8009234C",
    "jp": "ミー君の友だちが　　　　　　{0A}脱皮したときの皮",
-   "en": "",
+   "en": "Skin shed by a friend{0A}of Mii-kun's.",
    "max": 48,
    "refs": [
     "ptr@800BAB60"
@@ -823,7 +823,7 @@
   {
    "id": "EVENT@8009237C",
    "jp": "ヘビの皮",
-   "en": "",
+   "en": "Snakeskin",
    "max": 12,
    "refs": [
     "ptr@800BAB5C"
@@ -832,7 +832,7 @@
   {
    "id": "EVENT@80092388",
    "jp": "九峪のために音羽が購入した　{0A}男性用の高級なクシ",
-   "en": "",
+   "en": "A luxury men's comb that{0A}Otoha bought for Kutani.",
    "max": 48,
    "refs": [
     "ptr@800BAB58"
@@ -841,7 +841,7 @@
   {
    "id": "EVENT@800923B8",
    "jp": "男性用のクシ",
-   "en": "",
+   "en": "Men's Comb",
    "max": 16,
    "refs": [
     "ptr@800BAB54"
@@ -850,7 +850,7 @@
   {
    "id": "EVENT@800923C8",
    "jp": "総大将としての身分を示すもの{0A}音羽が考案した",
-   "en": "",
+   "en": "Proof of rank as commander.{0A}Designed by Otoha.",
    "max": 44,
    "refs": [
     "ptr@800BAB50"
@@ -859,7 +859,7 @@
   {
    "id": "EVENT@800923F4",
    "jp": "印籠",
-   "en": "",
+   "en": "Inro",
    "max": 8,
    "refs": [
     "ptr@800BAB4C"
@@ -868,7 +868,7 @@
   {
    "id": "EVENT@800923FC",
    "jp": "音羽が間違って買ってしまった{0A}安産祈願のお守り",
-   "en": "",
+   "en": "A safe-childbirth charm{0A}Otoha bought by mistake.",
    "max": 48,
    "refs": [
     "ptr@800BAB48"
@@ -877,7 +877,7 @@
   {
    "id": "EVENT@8009242C",
    "jp": "織部とお揃いのはちまき　　　{0A}つけているだけで強くなる",
-   "en": "",
+   "en": "A headband matching Oribe's.{0A}Wearing it makes you strong.",
    "max": 56,
    "refs": [
     "ptr@800BAB40"
@@ -886,7 +886,7 @@
   {
    "id": "EVENT@80092464",
    "jp": "はちまき",
-   "en": "",
+   "en": "Headband",
    "max": 12,
    "refs": [
     "ptr@800BAB3C"
@@ -895,7 +895,7 @@
   {
    "id": "EVENT@80092470",
    "jp": "織部が初仕事で手に入れた指輪{0A}記念にずっと手放さなかった",
-   "en": "",
+   "en": "Oribe got it on her first{0A}job; a keepsake ever since.",
    "max": 56,
    "refs": [
     "ptr@800BAB38"
@@ -904,7 +904,7 @@
   {
    "id": "EVENT@800924A8",
    "jp": "指輪",
-   "en": "",
+   "en": "Ring",
    "max": 8,
    "refs": [
     "ptr@800BAB34"
@@ -913,7 +913,7 @@
   {
    "id": "EVENT@800924B0",
    "jp": "すでに探索されつくして　　　{0A}何の役にも立たない地図",
-   "en": "",
+   "en": "Already searched to death.{0A}A completely useless map.",
    "max": 52,
    "refs": [
     "ptr@800BAB30"
@@ -922,7 +922,7 @@
   {
    "id": "EVENT@800924E4",
    "jp": "伝説秘宝地図",
-   "en": "",
+   "en": "Fabled Map",
    "max": 16,
    "refs": [
     "ptr@800BAB2C"
@@ -931,7 +931,7 @@
   {
    "id": "EVENT@800924F4",
    "jp": "スプリング仕掛けの靴で　　　{0A}見かけより疲労度が少ない",
-   "en": "",
+   "en": "Spring-loaded shoes; less{0A}tiring than they look.",
    "max": 56,
    "refs": [
     "ptr@800BAB28"
@@ -940,7 +940,7 @@
   {
    "id": "EVENT@8009252C",
    "jp": "楽々シューズ",
-   "en": "",
+   "en": "Comfy Shoes",
    "max": 16,
    "refs": [
     "ptr@800BAB24"
@@ -949,7 +949,7 @@
   {
    "id": "EVENT@8009253C",
    "jp": "羽江が発明した世界最古の　　{0A}ハンガーで武器として使用する",
-   "en": "",
+   "en": "Hae invented the world's{0A}oldest hanger. For fighting.",
    "max": 60,
    "refs": [
     "ptr@800BAB20"
@@ -958,7 +958,7 @@
   {
    "id": "EVENT@80092578",
    "jp": "ハンガー",
-   "en": "",
+   "en": "Hanger",
    "max": 12,
    "refs": [
     "ptr@800BAB1C"
@@ -967,7 +967,7 @@
   {
    "id": "EVENT@80092584",
    "jp": "羽江が発明した弁当箱　　　　{0A}爆発する可能性もあるとか",
-   "en": "",
+   "en": "A lunch box Hae invented.{0A}Word is it might explode.",
    "max": 56,
    "refs": [
     "ptr@800BAB18"
@@ -976,7 +976,7 @@
   {
    "id": "EVENT@800925BC",
    "jp": "ランチジャー",
-   "en": "",
+   "en": "Lunch Jar",
    "max": 16,
    "refs": [
     "ptr@800BAB14"
@@ -985,7 +985,7 @@
   {
    "id": "EVENT@800925CC",
    "jp": "夷緒がお守りがわりに　　　　{0A}持ち歩いているお箸",
-   "en": "",
+   "en": "Chopsticks Io carries{0A}around as a good-luck charm.",
    "max": 48,
    "refs": [
     "ptr@800BAB10"
@@ -994,7 +994,7 @@
   {
    "id": "EVENT@800925FC",
    "jp": "銀の箸",
-   "en": "",
+   "en": "Silver Sticks",
    "max": 8,
    "refs": [
     "ptr@800BAB0C"
@@ -1003,7 +1003,7 @@
   {
    "id": "EVENT@80092604",
    "jp": "夷緒が料理のときに使っていた{0A}かわいいフライパン",
-   "en": "",
+   "en": "Io's cute frying pan, which{0A}she used for cooking.",
    "max": 48,
    "refs": [
     "ptr@800BAB08"
@@ -1012,7 +1012,7 @@
   {
    "id": "EVENT@80092634",
    "jp": "フライパン",
-   "en": "",
+   "en": "Frying Pan",
    "max": 12,
    "refs": [
     "ptr@800BAB04"
@@ -1021,7 +1021,7 @@
   {
    "id": "EVENT@80092640",
    "jp": "あまりに重すぎて、夷緒にしか{0A}持ち上げられないダンベル",
-   "en": "",
+   "en": "A dumbbell so heavy that{0A}only Io can lift it.",
    "max": 56,
    "refs": [
     "ptr@800BAB00"
@@ -1030,7 +1030,7 @@
   {
    "id": "EVENT@80092678",
    "jp": "ダンベル",
-   "en": "",
+   "en": "Dumbbell",
    "max": 12,
    "refs": [
     "ptr@800BAAFC"
@@ -1039,7 +1039,7 @@
   {
    "id": "EVENT@80092684",
    "jp": "亜衣が心を込めて　　　　　　{0A}御祓いをした腕輪",
-   "en": "",
+   "en": "A bracelet Ai blessed with{0A}a heartfelt purification.",
    "max": 48,
    "refs": [
     "ptr@800BAAF8"
@@ -1048,7 +1048,7 @@
   {
    "id": "EVENT@800926B4",
    "jp": "開運腕輪",
-   "en": "",
+   "en": "Lucky Bangle",
    "max": 12,
    "refs": [
     "ptr@800BAAF4"
@@ -1057,7 +1057,7 @@
   {
    "id": "EVENT@800926C0",
    "jp": "亜衣の使い古しで　　　　　　{0A}今では傷だらけの易棒",
-   "en": "",
+   "en": "Ai's well-worn divining{0A}rod, now scratched all over.",
    "max": 52,
    "refs": [
     "ptr@800BAAF0"
@@ -1066,7 +1066,7 @@
   {
    "id": "EVENT@800926F4",
    "jp": "易棒",
-   "en": "",
+   "en": "Divining Rod",
    "max": 8,
    "refs": [
     "ptr@800BAAEC"
@@ -1075,7 +1075,7 @@
   {
    "id": "EVENT@800926FC",
    "jp": "亜衣が造形美に惹かれて　　　{0A}購入した逸品",
-   "en": "",
+   "en": "A fine piece Ai bought, won{0A}over by its lovely shape.",
    "max": 44,
    "refs": [
     "ptr@800BAAE8"
@@ -1084,7 +1084,7 @@
   {
    "id": "EVENT@80092728",
    "jp": "ヒョウタン",
-   "en": "",
+   "en": "Gourd",
    "max": 12,
    "refs": [
     "ptr@800BAAE4"
@@ -1093,7 +1093,7 @@
   {
    "id": "EVENT@80092734",
    "jp": "上乃が大事にしている　　　　{0A}ブレスレット",
-   "en": "",
+   "en": "A bracelet Agano{0A}treasures.",
    "max": 44,
    "refs": [
     "ptr@800BAAE0"
@@ -1102,7 +1102,7 @@
   {
    "id": "EVENT@80092760",
    "jp": "腕輪",
-   "en": "",
+   "en": "Bracelet",
    "max": 8,
    "refs": [
     "ptr@800BAADC"
@@ -1111,7 +1111,7 @@
   {
    "id": "EVENT@80092768",
    "jp": "上乃が気に入って使っていたが{0A}今では飽きてしまったリボン",
-   "en": "",
+   "en": "A ribbon Agano loved to wear{0A}but has now grown tired of.",
    "max": 56,
    "refs": [
     "ptr@800BAAD8"
@@ -1120,7 +1120,7 @@
   {
    "id": "EVENT@800927A0",
    "jp": "リボン",
-   "en": "",
+   "en": "Ribbon",
    "max": 8,
    "refs": [
     "ptr@800BAAD4"
@@ -1129,7 +1129,7 @@
   {
    "id": "EVENT@800927A8",
    "jp": "上乃が兎のエサを入れるのに　{0A}使われていた皿",
-   "en": "",
+   "en": "A plate Agano used to put{0A}out food for the rabbits.",
    "max": 44,
    "refs": [
     "ptr@800BAAD0"
@@ -1138,7 +1138,7 @@
   {
    "id": "EVENT@800927D4",
    "jp": "割れたお皿",
-   "en": "",
+   "en": "Broken Plate",
    "max": 12,
    "refs": [
     "ptr@800BAACC"
@@ -1147,7 +1147,7 @@
   {
    "id": "EVENT@800927E0",
    "jp": "幸運を呼ぶと言われている　　{0A}天目がお守りがわりにしてきた",
-   "en": "",
+   "en": "Said to bring good luck.{0A}Tenmoku kept it as a charm.",
    "max": 60,
    "refs": [
     "ptr@800BAAC8"
@@ -1156,7 +1156,7 @@
   {
    "id": "EVENT@8009281C",
    "jp": "鳥の羽",
-   "en": "",
+   "en": "Bird Feather",
    "max": 8,
    "refs": [
     "ptr@800BAAC4"
@@ -1165,7 +1165,7 @@
   {
    "id": "EVENT@80092824",
    "jp": "天目が昔使っていた扇子　　　{0A}",
-   "en": "",
+   "en": "A fan Tenmoku once used.{0A}",
    "max": 32,
    "refs": [
     "ptr@800BAAC0"
@@ -1174,7 +1174,7 @@
   {
    "id": "EVENT@80092844",
    "jp": "古い扇子",
-   "en": "",
+   "en": "Old Fan",
    "max": 12,
    "refs": [
     "ptr@800BAABC"
@@ -1183,7 +1183,7 @@
   {
    "id": "EVENT@80092850",
    "jp": "天目が落として割ってしまった{0A}手鏡",
-   "en": "",
+   "en": "Tenmoku dropped and broke{0A}this hand mirror.",
    "max": 36,
    "refs": [
     "ptr@800BAAB8"
@@ -1192,7 +1192,7 @@
   {
    "id": "EVENT@80092874",
    "jp": "割れた鏡",
-   "en": "",
+   "en": "Broken Mirror",
    "max": 12,
    "refs": [
     "ptr@800BAAB4"
@@ -1201,7 +1201,7 @@
   {
    "id": "EVENT@80092880",
    "jp": "忍びの技が書かれている巻物で{0A}持っているだけでも効果がある",
-   "en": "",
+   "en": "A scroll of ninja secrets.{0A}Just holding it helps.",
    "max": 60,
    "refs": [
     "ptr@800BAAB0"
@@ -1210,7 +1210,7 @@
   {
    "id": "EVENT@800928BC",
    "jp": "秘伝の巻物",
-   "en": "",
+   "en": "Secret Scroll",
    "max": 12,
    "refs": [
     "ptr@800BAAAC"
@@ -1219,7 +1219,7 @@
   {
    "id": "EVENT@800928C8",
    "jp": "闇の中でも目立たない　　　　{0A}忍びの必須アイテム",
-   "en": "",
+   "en": "Stays hidden even in the{0A}dark. A ninja must-have.",
    "max": 48,
    "refs": [
     "ptr@800BAAA8"
@@ -1228,7 +1228,7 @@
   {
    "id": "EVENT@800928F8",
    "jp": "忍者装束",
-   "en": "",
+   "en": "Ninja Garb",
    "max": 12,
    "refs": [
     "ptr@800BAAA4"
@@ -1237,7 +1237,7 @@
   {
    "id": "EVENT@80092904",
    "jp": "清瑞が昔使っていた刀　　　　{0A}今では使いものにならない",
-   "en": "",
+   "en": "Kiyomizu's old sword, now{0A}good for nothing.",
    "max": 56,
    "refs": [
     "ptr@800BAAA0"
@@ -1246,7 +1246,7 @@
   {
    "id": "EVENT@8009293C",
    "jp": "折れた刀",
-   "en": "",
+   "en": "Broken Sword",
    "max": 12,
    "refs": [
     "ptr@800BAA9C"
@@ -1255,7 +1255,7 @@
   {
    "id": "EVENT@80092948",
    "jp": "特殊な力があるらしい　　　　{0A}",
-   "en": "",
+   "en": "Said to have special power.{0A}",
    "max": 32,
    "refs": [
     "ptr@800BAA98"
@@ -1264,7 +1264,7 @@
   {
    "id": "EVENT@80092968",
    "jp": "首飾り",
-   "en": "",
+   "en": "Necklace",
    "max": 8,
    "refs": [
     "ptr@800BAA94"
@@ -1273,7 +1273,7 @@
   {
    "id": "EVENT@80092970",
    "jp": "只深が行商をしている頃に　　{0A}手に入れたもの",
-   "en": "",
+   "en": "Something Tadami picked up{0A}in her peddling days.",
    "max": 44,
    "refs": [
     "ptr@800BAA90"
@@ -1282,7 +1282,7 @@
   {
    "id": "EVENT@8009299C",
    "jp": "男物の財布",
-   "en": "",
+   "en": "Man's Wallet",
    "max": 12,
    "refs": [
     "ptr@800BAA8C"
@@ -1291,7 +1291,7 @@
   {
    "id": "EVENT@800929A8",
    "jp": "持ち歩きには便利だが　　　　{0A}小さすぎてかえって扱いにくい",
-   "en": "",
+   "en": "Handy to carry, but so small{0A}it's actually hard to use.",
    "max": 60,
    "refs": [
     "ptr@800BAA88"
@@ -1300,7 +1300,7 @@
   {
    "id": "EVENT@800929E4",
    "jp": "小型そろばん",
-   "en": "",
+   "en": "Mini Abacus",
    "max": 16,
    "refs": [
     "ptr@800BAA84"
@@ -1309,7 +1309,7 @@
   {
    "id": "EVENT@800929F4",
    "jp": "クンフーの極意が書かれており{0A}持っているだけでも効果がある",
-   "en": "",
+   "en": "Records kung fu's secrets.{0A}Just holding it helps.",
    "max": 60,
    "refs": [
     "ptr@800BAA80"
@@ -1318,7 +1318,7 @@
   {
    "id": "EVENT@80092A30",
    "jp": "拳法極意書",
-   "en": "",
+   "en": "Kung Fu Tome",
    "max": 12,
    "refs": [
     "ptr@800BAA7C"
@@ -1327,7 +1327,7 @@
   {
    "id": "EVENT@80092A3C",
    "jp": "香蘭が普段使っているものと　{0A}同じデザインの練習着",
-   "en": "",
+   "en": "Training wear of the same{0A}design Kouran usually wears.",
    "max": 52,
    "refs": [
     "ptr@800BAA78"
@@ -1336,7 +1336,7 @@
   {
    "id": "EVENT@80092A70",
    "jp": "クンフー着",
-   "en": "",
+   "en": "Kung Fu Garb",
    "max": 12,
    "refs": [
     "ptr@800BAA74"
@@ -1345,7 +1345,7 @@
   {
    "id": "EVENT@80092A7C",
    "jp": "香蘭が修行中に折ってしまった{0A}ヌンチャク",
-   "en": "",
+   "en": "Nunchaku Kouran broke{0A}while training.",
    "max": 40,
    "refs": [
     "ptr@800BAA70"
@@ -1354,7 +1354,7 @@
   {
    "id": "EVENT@80092AA4",
    "jp": "古ヌンチャク",
-   "en": "",
+   "en": "Old Nunchaku",
    "max": 16,
    "refs": [
     "ptr@800BAA6C"
@@ -1363,7 +1363,7 @@
   {
    "id": "EVENT@80092AB4",
    "jp": "藤那が仙界で初めてつくった　{0A}実験的なお守り",
-   "en": "",
+   "en": "Fujina's first charm: an{0A}Immortal Realm experiment.",
    "max": 44,
    "refs": [
     "ptr@800BAA68"
@@ -1372,7 +1372,7 @@
   {
    "id": "EVENT@80092AE0",
    "jp": "仙界のお守り",
-   "en": "",
+   "en": "Hermit Charm",
    "max": 16,
    "refs": [
     "ptr@800BAA64"
@@ -1381,7 +1381,7 @@
   {
    "id": "EVENT@80092AF0",
    "jp": "自分の美しさを確認するため　{0A}藤那がいつも携帯している手鏡",
-   "en": "",
+   "en": "A hand mirror Fujina always{0A}carries to check her beauty.",
    "max": 60,
    "refs": [
     "ptr@800BAA60"
@@ -1390,7 +1390,7 @@
   {
    "id": "EVENT@80092B2C",
    "jp": "手鏡",
-   "en": "",
+   "en": "Hand Mirror",
    "max": 8,
    "refs": [
     "ptr@800BAA5C"
@@ -1399,7 +1399,7 @@
   {
    "id": "EVENT@80092B34",
    "jp": "藤那が酒を飲み始めた頃から　{0A}愛用している名品",
-   "en": "",
+   "en": "Fujina's beloved fine flask,{0A}used since her first drink.",
    "max": 48,
    "refs": [
     "ptr@800BAA58"
@@ -1408,7 +1408,7 @@
   {
    "id": "EVENT@80092B64",
    "jp": "お銚子",
-   "en": "",
+   "en": "Sake Flask",
    "max": 8,
    "refs": [
     "ptr@800BAA54"
@@ -1417,7 +1417,7 @@
   {
    "id": "EVENT@80092B6C",
    "jp": "星華がつくったお守りで　　　{0A}御祓いもしてあるもの",
-   "en": "",
+   "en": "A charm Seika made, then{0A}purified with a rite.",
    "max": 52,
    "refs": [
     "ptr@800BAA50"
@@ -1426,7 +1426,7 @@
   {
    "id": "EVENT@80092BA0",
    "jp": "お守り",
-   "en": "",
+   "en": "Charm",
    "max": 8,
    "refs": [
     "ptr@800BAA4C",
@@ -1436,7 +1436,7 @@
   {
    "id": "EVENT@80092BA8",
    "jp": "星華がお香をたいてつくった　{0A}高尚な匂い袋",
-   "en": "",
+   "en": "A refined scent sachet Seika{0A}made by burning incense.",
    "max": 44,
    "refs": [
     "ptr@800BAA48"
@@ -1445,7 +1445,7 @@
   {
    "id": "EVENT@80092BD4",
    "jp": "匂い袋",
-   "en": "",
+   "en": "Scent Sachet",
    "max": 8,
    "refs": [
     "ptr@800BAA44"
@@ -1454,7 +1454,7 @@
   {
    "id": "EVENT@80092BDC",
    "jp": "星華が御祓いをするときに　　{0A}使っていた座布団",
-   "en": "",
+   "en": "A cushion Seika used to sit{0A}on for purification rites.",
    "max": 48,
    "refs": [
     "ptr@800BAA40"
@@ -1463,7 +1463,7 @@
   {
    "id": "EVENT@80092C0C",
    "jp": "座布団",
-   "en": "",
+   "en": "Floor Cushion",
    "max": 8,
    "refs": [
     "ptr@800BAA3C"
@@ -1472,7 +1472,7 @@
   {
    "id": "EVENT@80092C14",
    "jp": "踊りを踊るときの靴　　　　　{0A}とても柔らかくできている",
-   "en": "",
+   "en": "Shoes for dancing, made to{0A}be very soft.",
    "max": 56,
    "refs": [
     "ptr@800BAA38"
@@ -1481,7 +1481,7 @@
   {
    "id": "EVENT@80092C4C",
    "jp": "舞踏シューズ",
-   "en": "",
+   "en": "Dance Shoes",
    "max": 16,
    "refs": [
     "ptr@800BAA34"
@@ -1490,7 +1490,7 @@
   {
    "id": "EVENT@80092C5C",
    "jp": "志野がお守りがわりに　　　　{0A}身につけている腕飾り",
-   "en": "",
+   "en": "A bangle Shino wears as a{0A}good-luck charm.",
    "max": 52,
    "refs": [
     "ptr@800BAA30"
@@ -1499,7 +1499,7 @@
   {
    "id": "EVENT@80092C90",
    "jp": "腕飾り",
-   "en": "",
+   "en": "Bangle",
    "max": 8,
    "refs": [
     "ptr@800BAA2C"
@@ -1508,7 +1508,7 @@
   {
    "id": "EVENT@80092C98",
    "jp": "志野が昔いた一座の仲間から　{0A}譲り受けたもの",
-   "en": "",
+   "en": "Given to Shino by a friend{0A}from her old troupe.",
    "max": 44,
    "refs": [
     "ptr@800BAA28"
@@ -1517,7 +1517,7 @@
   {
    "id": "EVENT@80092CC4",
    "jp": "南京玉すだれ",
-   "en": "",
+   "en": "Bamboo Blind",
    "max": 16,
    "refs": [
     "ptr@800BAA24"
@@ -1526,7 +1526,7 @@
   {
    "id": "EVENT@80092CD4",
    "jp": "軽くて丈夫で、底が堅いので　{0A}山歩きには重宝する",
-   "en": "",
+   "en": "Light, sturdy, hard-soled:{0A}great for mountain walks.",
    "max": 48,
    "refs": [
     "ptr@800BAA20"
@@ -1535,7 +1535,7 @@
   {
    "id": "EVENT@80092D04",
    "jp": "山歩き用の靴",
-   "en": "",
+   "en": "Hiking Shoes",
    "max": 16,
    "refs": [
     "ptr@800BAA1C"
@@ -1544,7 +1544,7 @@
   {
    "id": "EVENT@80092D14",
    "jp": "大事な矢に付けていた　　　　{0A}伊万里のお気に入りの飾り",
-   "en": "",
+   "en": "Imari's favorite ornament,{0A}once on a precious arrow.",
    "max": 56,
    "refs": [
     "ptr@800BAA18"
@@ -1553,7 +1553,7 @@
   {
    "id": "EVENT@80092D4C",
    "jp": "羽根飾り",
-   "en": "",
+   "en": "Feather Pin",
    "max": 12,
    "refs": [
     "ptr@800BAA14"
@@ -1562,7 +1562,7 @@
   {
    "id": "EVENT@80092D58",
    "jp": "見た目はよいが、重すぎるため{0A}実用には向かない弓飾り",
-   "en": "",
+   "en": "A bow ornament: looks good,{0A}but too heavy to be useful.",
    "max": 52,
    "refs": [
     "ptr@800BAA10"
@@ -1571,7 +1571,7 @@
   {
    "id": "EVENT@80092D8C",
    "jp": "弓飾り",
-   "en": "",
+   "en": "Bow Ornament",
    "max": 8,
    "refs": [
     "ptr@800BAA0C"
@@ -1580,7 +1580,7 @@
   {
    "id": "EVENT@80092EA8",
    "jp": "九峪",
-   "en": "",
+   "en": "Kutani",
    "max": 8,
    "refs": [
     "lui@800AB5A4+800AB5A8"
@@ -1589,7 +1589,7 @@
   {
    "id": "EVENT@80092EB0",
    "jp": "Ｌ２ボタンでアイテム整列       ",
-   "en": "",
+   "en": "L2 button: sort items",
    "max": 32,
    "refs": [
     "ptr@800BAB80"
@@ -1598,7 +1598,7 @@
   {
    "id": "EVENT@80093048",
    "jp": "ＳＴＡＲＴで終了",
-   "en": "",
+   "en": "START: exit",
    "max": 20,
    "refs": [
     "ptr@800BABC8"
@@ -1607,7 +1607,7 @@
   {
    "id": "EVENT@800930F0",
    "jp": "天光環",
-   "en": "",
+   "en": "Celestial Ring",
    "max": 8,
    "refs": [
     "ptr@800BAE30",
@@ -1619,7 +1619,7 @@
   {
    "id": "EVENT@800930F8",
    "jp": "紫水晶の小箱",
-   "en": "",
+   "en": "Amethyst Box",
    "max": 16,
    "refs": [
     "ptr@800BAE28"
@@ -1628,7 +1628,7 @@
   {
    "id": "EVENT@80093108",
    "jp": "青龍の岩",
-   "en": "",
+   "en": "Seiryu Rock",
    "max": 12,
    "refs": [
     "ptr@800BAE20"
@@ -1637,7 +1637,7 @@
   {
    "id": "EVENT@80093114",
    "jp": "紫陽花の花瓶",
-   "en": "",
+   "en": "Ajisai Vase",
    "max": 16,
    "refs": [
     "ptr@800BAE18"
@@ -1646,7 +1646,7 @@
   {
    "id": "EVENT@80093124",
    "jp": "バラの壷",
-   "en": "",
+   "en": "Rose Urn",
    "max": 12,
    "refs": [
     "ptr@800BAE10"
@@ -1655,7 +1655,7 @@
   {
    "id": "EVENT@80093130",
    "jp": "花柄の石板",
-   "en": "",
+   "en": "Floral Slab",
    "max": 12,
    "refs": [
     "ptr@800BAE08"
@@ -1664,7 +1664,7 @@
   {
    "id": "EVENT@8009313C",
    "jp": "光苔の石",
-   "en": "",
+   "en": "Glow Stone",
    "max": 12,
    "refs": [
     "ptr@800BAE00"
@@ -1673,7 +1673,7 @@
   {
    "id": "EVENT@80093148",
    "jp": "薄紫色の絨毯",
-   "en": "",
+   "en": "Lilac Carpet",
    "max": 16,
    "refs": [
     "ptr@800BADF8"
@@ -1682,7 +1682,7 @@
   {
    "id": "EVENT@80093158",
    "jp": "絹のカーテン",
-   "en": "",
+   "en": "Silk Curtain",
    "max": 16,
    "refs": [
     "ptr@800BADF0"
@@ -1691,7 +1691,7 @@
   {
    "id": "EVENT@80093168",
    "jp": "硫黄の腕輪",
-   "en": "",
+   "en": "Sulfur Cuff",
    "max": 12,
    "refs": [
     "ptr@800BADE8"
@@ -1700,7 +1700,7 @@
   {
    "id": "EVENT@80093174",
    "jp": "金と真珠の冠",
-   "en": "",
+   "en": "Pearl Crown",
    "max": 16,
    "refs": [
     "ptr@800BADE0"
@@ -1709,7 +1709,7 @@
   {
    "id": "EVENT@80093184",
    "jp": "バラの花瓶",
-   "en": "",
+   "en": "Rose Vase",
    "max": 12,
    "refs": [
     "ptr@800BADD8"
@@ -1718,7 +1718,7 @@
   {
    "id": "EVENT@80093190",
    "jp": "カトレアの鉢",
-   "en": "",
+   "en": "Cattleya Pot",
    "max": 16,
    "refs": [
     "ptr@800BADD0"
@@ -1727,7 +1727,7 @@
   {
    "id": "EVENT@800931A0",
    "jp": "火魅子の像",
-   "en": "",
+   "en": "Himiko Idol",
    "max": 12,
    "refs": [
     "ptr@800BADC8"
@@ -1736,7 +1736,7 @@
   {
    "id": "EVENT@800931AC",
    "jp": "ヒスイの土偶",
-   "en": "",
+   "en": "Jade Dogu",
    "max": 16,
    "refs": [
     "ptr@800BADC0"
@@ -1745,7 +1745,7 @@
   {
    "id": "EVENT@800931BC",
    "jp": "玄武の金像",
-   "en": "",
+   "en": "Gold Genbu",
    "max": 12,
    "refs": [
     "ptr@800BADB8"
@@ -1754,7 +1754,7 @@
   {
    "id": "EVENT@800931C8",
    "jp": "白虎の石像",
-   "en": "",
+   "en": "Stone Byakko",
    "max": 12,
    "refs": [
     "ptr@800BADB0"
@@ -1763,7 +1763,7 @@
   {
    "id": "EVENT@800931D4",
    "jp": "百合人形",
-   "en": "",
+   "en": "Lily Doll",
    "max": 12,
    "refs": [
     "ptr@800BADA8"
@@ -1772,7 +1772,7 @@
   {
    "id": "EVENT@800931E0",
    "jp": "わら人形",
-   "en": "",
+   "en": "Straw Doll",
    "max": 12,
    "refs": [
     "ptr@800BADA0"
@@ -1781,7 +1781,7 @@
   {
    "id": "EVENT@800931EC",
    "jp": "青い鳥の人形",
-   "en": "",
+   "en": "Bluebird Toy",
    "max": 16,
    "refs": [
     "ptr@800BAD98"
@@ -1790,7 +1790,7 @@
   {
    "id": "EVENT@800931FC",
    "jp": "朱雀人形",
-   "en": "",
+   "en": "Suzaku Doll",
    "max": 12,
    "refs": [
     "ptr@800BAD90"
@@ -1799,7 +1799,7 @@
   {
    "id": "EVENT@80093208",
    "jp": "白銀の燭台",
-   "en": "",
+   "en": "Silver Lamp",
    "max": 12,
    "refs": [
     "ptr@800BAD88"
@@ -1808,7 +1808,7 @@
   {
    "id": "EVENT@80093214",
    "jp": "茄子の箸置き",
-   "en": "",
+   "en": "Hashi Rest",
    "max": 16,
    "refs": [
     "ptr@800BAD80"
@@ -1817,7 +1817,7 @@
   {
    "id": "EVENT@80093224",
    "jp": "金の置き時計",
-   "en": "",
+   "en": "Gold Clock",
    "max": 16,
    "refs": [
     "ptr@800BAD78"
@@ -1826,7 +1826,7 @@
   {
    "id": "EVENT@80093234",
    "jp": "青い小鉢",
-   "en": "",
+   "en": "Blue Bowl",
    "max": 12,
    "refs": [
     "ptr@800BAD70"
@@ -1835,7 +1835,7 @@
   {
    "id": "EVENT@80093240",
    "jp": "赤い花瓶",
-   "en": "",
+   "en": "Red Vase",
    "max": 12,
    "refs": [
     "ptr@800BAD68"
@@ -1844,7 +1844,7 @@
   {
    "id": "EVENT@8009324C",
    "jp": "石灰石の指輪",
-   "en": "",
+   "en": "Calcite Ring",
    "max": 16,
    "refs": [
     "ptr@800BAD60"
@@ -1853,7 +1853,7 @@
   {
    "id": "EVENT@8009325C",
    "jp": "紫水晶の結晶",
-   "en": "",
+   "en": "Amethyst",
    "max": 16,
    "refs": [
     "ptr@800BAD58"
@@ -1862,7 +1862,7 @@
   {
    "id": "EVENT@8009326C",
    "jp": "金の塊",
-   "en": "",
+   "en": "Gold Nugget",
    "max": 8,
    "refs": [
     "ptr@800BAD50"
@@ -1871,7 +1871,7 @@
   {
    "id": "EVENT@80093274",
    "jp": "珊瑚のかけら",
-   "en": "",
+   "en": "Coral Shard",
    "max": 16,
    "refs": [
     "ptr@800BAD48"
@@ -1880,7 +1880,7 @@
   {
    "id": "EVENT@80093284",
    "jp": "ルビーの指輪",
-   "en": "",
+   "en": "Ruby Ring",
    "max": 16,
    "refs": [
     "ptr@800BAD40"
@@ -1889,7 +1889,7 @@
   {
    "id": "EVENT@80093294",
    "jp": "白百合の花束",
-   "en": "",
+   "en": "Lily Bouquet",
    "max": 16,
    "refs": [
     "ptr@800BAD38"
@@ -1898,7 +1898,7 @@
   {
    "id": "EVENT@800932A4",
    "jp": "すずらんの鉢",
-   "en": "",
+   "en": "Valley Lily",
    "max": 16,
    "refs": [
     "ptr@800BAD30"
@@ -1907,7 +1907,7 @@
   {
    "id": "EVENT@800932B4",
    "jp": "ひまわりの鉢",
-   "en": "",
+   "en": "Sunflower",
    "max": 16,
    "refs": [
     "ptr@800BAD28"
@@ -1916,7 +1916,7 @@
   {
    "id": "EVENT@800932C4",
    "jp": "ハーブの小袋",
-   "en": "",
+   "en": "Herb Sachet",
    "max": 16,
    "refs": [
     "ptr@800BAD20"
@@ -1925,7 +1925,7 @@
   {
    "id": "EVENT@800932D4",
    "jp": "ラフレシア",
-   "en": "",
+   "en": "Rafflesia",
    "max": 12,
    "refs": [
     "ptr@800BAD18"
@@ -1934,7 +1934,7 @@
   {
    "id": "EVENT@800932E0",
    "jp": "銀の指輪",
-   "en": "",
+   "en": "Silver Ring",
    "max": 12,
    "refs": [
     "ptr@800BAD10"
@@ -1943,7 +1943,7 @@
   {
    "id": "EVENT@800932EC",
    "jp": "酒瓶の首飾り",
-   "en": "",
+   "en": "Sake Pendant",
    "max": 16,
    "refs": [
     "ptr@800BAD08"
@@ -1952,7 +1952,7 @@
   {
    "id": "EVENT@800932FC",
    "jp": "黄金の首飾り",
-   "en": "",
+   "en": "Gold Necklet",
    "max": 16,
    "refs": [
     "ptr@800BAD00"
@@ -1961,7 +1961,7 @@
   {
    "id": "EVENT@8009330C",
    "jp": "ヒスイの指輪",
-   "en": "",
+   "en": "Jade Ring",
    "max": 16,
    "refs": [
     "ptr@800BACF8"
@@ -1970,7 +1970,7 @@
   {
    "id": "EVENT@8009331C",
    "jp": "赤いリボン",
-   "en": "",
+   "en": "Red Ribbon",
    "max": 12,
    "refs": [
     "ptr@800BACF0"
@@ -1979,7 +1979,7 @@
   {
    "id": "EVENT@80093328",
    "jp": "白熊の人形",
-   "en": "",
+   "en": "Polar Bear",
    "max": 12,
    "refs": [
     "ptr@800BACE8"
@@ -1988,7 +1988,7 @@
   {
    "id": "EVENT@80093334",
    "jp": "茄子の人形",
-   "en": "",
+   "en": "Eggplant Toy",
    "max": 12,
    "refs": [
     "ptr@800BACE0"
@@ -1997,7 +1997,7 @@
   {
    "id": "EVENT@80093340",
    "jp": "超剛金ロボ",
-   "en": "",
+   "en": "Super Alloy Robo",
    "max": 12,
    "refs": [
     "ptr@800BACD8"
@@ -2006,7 +2006,7 @@
   {
    "id": "EVENT@8009334C",
    "jp": "クジラの人形",
-   "en": "",
+   "en": "Whale Doll",
    "max": 16,
    "refs": [
     "ptr@800BACD0"
@@ -2015,7 +2015,7 @@
   {
    "id": "EVENT@8009335C",
    "jp": "真紅のダルマ",
-   "en": "",
+   "en": "Red Daruma",
    "max": 16,
    "refs": [
     "ptr@800BACC8"
@@ -2024,7 +2024,7 @@
   {
    "id": "EVENT@80093370",
    "jp": "贈り物がありません",
-   "en": "",
+   "en": "No gifts.",
    "max": 20,
    "refs": [
     "ptr@800BAE50"

@@ -41,3 +41,4 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 ## Sweeps
 - [ ] `~` for ～ (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
   or nothing. `grep -c "~" work/tl/*.out.tsv` found ~100 lines in session 29; fix each, merge --overwrite.
+- [ ] Item names shortened to fit the 12/13-cell lists (session 30, b130: Amethyst Box, Seiryu Rock, Ajisai Vase, Hashi Rest, Silver Sticks, Hermit Charm ...): grep event dialogue that names these gifts and make it match the list name; if phase 7 widens store_item/info_equip, restore fuller names.

@@ -82,7 +82,7 @@ def drawn_groups(entry):
 
 
 def needs_english(entry):
-    if not entry.get("jp") or entry.get("en") or entry.get("kind") == "printf" or entry.get("status") == "unused":
+    if not entry.get("jp", "").strip() or entry.get("en") or entry.get("kind") == "printf" or entry.get("status") == "unused":
         return False
     return bool(drawn_groups(entry)) if is_bin(entry) else True
 
@@ -122,8 +122,13 @@ def limit_label(entry):
     return f"{bin_limit(entry)}"
 
 
+# D15: the 軍団情報/隊長情報 name (7) and class (9) fields get a phase-7 relayout; until then names and classes
+# are held to the measured 12-cell name plates (tact_label, kaku_name). boxes_text.py still checks the real budgets.
+WIDENED = {"info_name": 12, "info_class": 12}
+
+
 def bin_limit(entry):
-    return min((BUDGET[g] for g in drawn_groups(entry) if g in BUDGET), default=40)
+    return min((WIDENED.get(g, BUDGET[g]) for g in drawn_groups(entry) if g in BUDGET), default=40)
 
 
 def cells(line):

@@ -111,7 +111,7 @@ be in the English, and nothing from the Avoid column may be.
 | 魔兎族 | Demon Rabbit | | "the Demon Rabbit clan" | |
 | 方術 | sorcery | | | |
 | 方術士 | sorcerer | | | |
-| 左道士 | Sado sorcerer | | Kukone's dark sorcerers | |
+| 左道士 | Sado sorcerer / Sado Mage | | Kukone's dark sorcerers; "Sado Mage" only in 12-cell name/class fields (ranks: 習 Sado Novice, 成 Sado Adept, 長 Sado Chief, 将 Sado General, 監補 Sub-Overseer) | |
 | 埴輪兵 | haniwa soldier | | clay soldiers | |
 | 復興軍 | Restoration Army | | the Yamatai army | |
 | 女王 | queen | | | |
@@ -147,7 +147,7 @@ be in the English, and nothing from the Avoid column may be.
 | 火魅子の鈴 | Himiko's bell | | "the bell" for 鈴 alone | |
 | 竜人族 | dragonfolk | | | Dragon-folk |
 | 仙族 | Immortal clan | | the people who raised Fujina | |
-| 仙界 | Immortal Realm | | | |
+| 仙界 | Immortal Realm / Hermit | | "Hermit" only in short item names (仙界のお守り Hermit Charm, 13-cell list) | |
 | 宗像神社 | Munakata Shrine | | | |
 | 宗像三姉妹 | Munakata sisters | | | |
 | 禍つ八嶋 | Magatsu Yashima | | | Cursed Eight Isles |

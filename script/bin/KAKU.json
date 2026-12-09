@@ -6,7 +6,7 @@
   {
    "id": "KAKU@80091234",
    "jp": "音楽debug",
-   "en": "",
+   "en": "Music debug",
    "max": 12,
    "refs": [
     "ptr@800C0FDC",
@@ -16,7 +16,7 @@
   {
    "id": "KAKU@80091240",
    "jp": "地上物ｴﾃﾞｨｯﾄ",
-   "en": "",
+   "en": "Edit ground objects",
    "max": 16,
    "refs": [
     "ptr@800C0FD8"
@@ -25,7 +25,7 @@
   {
    "id": "KAKU@80091250",
    "jp": "ﾒﾓﾘｶｰﾄﾞを見る",
-   "en": "",
+   "en": "View memory card",
    "max": 16,
    "refs": [
     "ptr@800C0FD4"
@@ -34,7 +34,7 @@
   {
    "id": "KAKU@80091260",
    "jp": "拡大戦闘へ",
-   "en": "",
+   "en": "To close-up battle",
    "max": 12,
    "refs": [
     "ptr@800C0FCC"
@@ -43,7 +43,7 @@
   {
    "id": "KAKU@8009126C",
    "jp": "何をする?",
-   "en": "",
+   "en": "What will you do?",
    "max": 12,
    "refs": [
     "ptr@800C0FC8"
@@ -52,7 +52,7 @@
   {
    "id": "KAKU@80091288",
    "jp": "次のﾍﾟｰｼﾞへ",
-   "en": "",
+   "en": "Next page",
    "max": 12,
    "refs": [
     "ptr@800C1038",
@@ -64,7 +64,7 @@
   {
    "id": "KAKU@80091294",
    "jp": "前のﾍﾟｰｼﾞへ",
-   "en": "",
+   "en": "Previous page",
    "max": 12,
    "refs": [
     "ptr@800C1014",
@@ -76,7 +76,7 @@
   {
    "id": "KAKU@800912A0",
    "jp": "拡大戦闘ﾒﾆｭｰ 1",
-   "en": "",
+   "en": "Close-up battle menu 1",
    "max": 16,
    "refs": [
     "ptr@800C1010"
@@ -85,7 +85,7 @@
   {
    "id": "KAKU@800912B0",
    "jp": "拡大戦闘ﾒﾆｭｰ 2",
-   "en": "",
+   "en": "Close-up battle menu 2",
    "max": 16,
    "refs": [
     "ptr@800C103C"
@@ -94,7 +94,7 @@
   {
    "id": "KAKU@800912C0",
    "jp": "拡大戦闘ﾒﾆｭｰ 3",
-   "en": "",
+   "en": "Close-up battle menu 3",
    "max": 16,
    "refs": [
     "ptr@800C1068"
@@ -103,7 +103,7 @@
   {
    "id": "KAKU@800912D0",
    "jp": "拡大戦闘ﾒﾆｭｰ 4",
-   "en": "",
+   "en": "Close-up battle menu 4",
    "max": 16,
    "refs": [
     "ptr@800C1094"
@@ -445,7 +445,7 @@
   {
    "id": "KAKU@80091B8C",
    "jp": "行動するｷｬﾗｸﾀを選択してください",
-   "en": "",
+   "en": "Choose a character to act.",
    "max": 32,
    "refs": [
     "ptr@800C17DC"
@@ -454,7 +454,7 @@
   {
    "id": "KAKU@80091BAC",
    "jp": "方向ｷｰ左で防御重視,右で攻撃重視になります",
-   "en": "",
+   "en": "Left: focus defense. Right: focus attack.",
    "max": 44,
    "refs": [
     "ptr@800C1810",
@@ -464,7 +464,7 @@
   {
    "id": "KAKU@80091BD8",
    "jp": "{10}か{11}か{12}を押すと行動可能になります",
-   "en": "",
+   "en": "Press {10}, {11} or {12} to be ready to act.",
    "max": 36,
    "refs": [
     "ptr@800C180C"
@@ -473,7 +473,7 @@
   {
    "id": "KAKU@80091BFC",
    "jp": "必殺技は無効になります",
-   "en": "",
+   "en": "Special moves are disabled.",
    "max": 24,
    "refs": [
     "ptr@800C187C"
@@ -482,7 +482,7 @@
   {
    "id": "KAKU@80091C14",
    "jp": "ただし最後の攻撃を後列にいる敵に行った場合",
-   "en": "",
+   "en": "But if the last attack hits a back-row foe,",
    "max": 44,
    "refs": [
     "ptr@800C1878"
@@ -491,7 +491,7 @@
   {
    "id": "KAKU@80091C40",
    "jp": "必殺技になります",
-   "en": "",
+   "en": "it becomes a special move.",
    "max": 20,
    "refs": [
     "ptr@800C1874"
@@ -500,7 +500,7 @@
   {
    "id": "KAKU@80091C54",
    "jp": "敵のﾋｯﾄｳｪｲﾄがあるうちに特定の順に攻撃をすると",
-   "en": "",
+   "en": "Hit in set order during enemy hitstun",
    "max": 48,
    "refs": [
     "ptr@800C1870"
@@ -509,7 +509,7 @@
   {
    "id": "KAKU@80091C84",
    "jp": "{10}で小,{11}で中,{12}で大攻撃になります",
-   "en": "",
+   "en": "{10}: light, {11}: medium, {12}: heavy attack.",
    "max": 32,
    "refs": [
     "ptr@800C186C"
@@ -518,7 +518,7 @@
   {
    "id": "KAKU@80091CA4",
    "jp": "特殊技を実行します",
-   "en": "",
+   "en": "Use a special technique.",
    "max": 20,
    "refs": [
     "ptr@800C189C"
@@ -527,7 +527,7 @@
   {
    "id": "KAKU@80091CB8",
    "jp": "ｽﾃｰﾀｽを変化させることができます",
-   "en": "",
+   "en": "Change status.",
    "max": 32,
    "refs": [
     "ptr@800C18D0"
@@ -536,7 +536,7 @@
   {
    "id": "KAKU@80091CD8",
    "jp": "道具を使用します",
-   "en": "",
+   "en": "Use an item.",
    "max": 20,
    "refs": [
     "ptr@800C18CC"
@@ -545,7 +545,7 @@
   {
    "id": "KAKU@80091CEC",
    "jp": "攻撃時に気合が足りないと攻撃力が半減します",
-   "en": "",
+   "en": "Attacking with low Spirit halves your power.",
    "max": 44,
    "refs": [
     "ptr@800C1900"
@@ -554,7 +554,7 @@
   {
    "id": "KAKU@80091D18",
    "jp": "気合を回復します",
-   "en": "",
+   "en": "Restore Spirit.",
    "max": 20,
    "refs": [
     "ptr@800C18FC"
@@ -563,7 +563,7 @@
   {
    "id": "KAKU@80091D2C",
    "jp": "後列にいる場合攻撃力が下がります",
-   "en": "",
+   "en": "Attack power drops in the back row.",
    "max": 36,
    "refs": [
     "ptr@800C1934"
@@ -1987,7 +1987,7 @@
   {
    "id": "KAKU@80092CEC",
    "jp": "魔禍羅",
-   "en": "",
+   "en": "Makara",
    "max": 8,
    "refs": [
     "ptr@800C3B94"
@@ -1996,7 +1996,7 @@
   {
    "id": "KAKU@80092CF4",
    "jp": "金狼牙",
-   "en": "",
+   "en": "Kinrouga",
    "max": 8,
    "refs": [
     "ptr@800C3B74"
@@ -2005,7 +2005,7 @@
   {
    "id": "KAKU@80092CFC",
    "jp": "美隷",
-   "en": "",
+   "en": "Mirei",
    "max": 8,
    "refs": [
     "ptr@800C3B54"
@@ -2023,7 +2023,7 @@
   {
    "id": "KAKU@80092D0C",
    "jp": "六朱",
-   "en": "",
+   "en": "Rokushu",
    "max": 8,
    "refs": [
     "ptr@800C3B14"
@@ -2032,7 +2032,7 @@
   {
    "id": "KAKU@80092D14",
    "jp": "大那夢血",
-   "en": "",
+   "en": "Onamuchi",
    "max": 12,
    "refs": [
     "ptr@800C3AF4"
@@ -2041,7 +2041,7 @@
   {
    "id": "KAKU@80092D20",
    "jp": "魔狼牙夷流",
-   "en": "",
+   "en": "Marougairu",
    "max": 12,
    "refs": [
     "ptr@800C3AD4"
@@ -2050,7 +2050,7 @@
   {
    "id": "KAKU@80092D2C",
    "jp": "魔魅伊琉",
-   "en": "",
+   "en": "Mamiiru",
    "max": 12,
    "refs": [
     "ptr@800C3AB4"
@@ -2059,7 +2059,7 @@
   {
    "id": "KAKU@80092D38",
    "jp": "巳弥明",
-   "en": "",
+   "en": "Miyamei",
    "max": 8,
    "refs": [
     "ptr@800C3A94"
@@ -2068,7 +2068,7 @@
   {
    "id": "KAKU@80092D40",
    "jp": "夷素屠",
-   "en": "",
+   "en": "Isuto",
    "max": 8,
    "refs": [
     "ptr@800C3A74"
@@ -2077,7 +2077,7 @@
   {
    "id": "KAKU@80092D48",
    "jp": "赤狼牙",
-   "en": "",
+   "en": "Sekirouga",
    "max": 8,
    "refs": [
     "ptr@800C3A54"
@@ -2086,7 +2086,7 @@
   {
    "id": "KAKU@80092D50",
    "jp": "麗魅羅",
-   "en": "",
+   "en": "Reimira",
    "max": 8,
    "refs": [
     "ptr@800C3A34"
@@ -2095,7 +2095,7 @@
   {
    "id": "KAKU@80092D58",
    "jp": "泰封",
-   "en": "",
+   "en": "Taiho",
    "max": 8,
    "refs": [
     "ptr@800C3774"
@@ -2104,7 +2104,7 @@
   {
    "id": "KAKU@80092D60",
    "jp": "虎魔斑",
-   "en": "",
+   "en": "Komahan",
    "max": 8,
    "refs": [
     "ptr@800C3754"
@@ -2113,7 +2113,7 @@
   {
    "id": "KAKU@80092D68",
    "jp": "鎖挫美威",
-   "en": "",
+   "en": "Sazabii",
    "max": 12,
    "refs": [
     "ptr@800C33B4"
@@ -2122,7 +2122,7 @@
   {
    "id": "KAKU@80092D74",
    "jp": "魔狼牙夷",
-   "en": "",
+   "en": "Marougai",
    "max": 12,
    "refs": [
     "ptr@800C3394"
@@ -2131,7 +2131,7 @@
   {
    "id": "KAKU@80092D80",
    "jp": "麗魅亜",
-   "en": "",
+   "en": "Reimia",
    "max": 8,
    "refs": [
     "ptr@800C3374"
@@ -2140,7 +2140,7 @@
   {
    "id": "KAKU@80092D88",
    "jp": "魔魅伊羅",
-   "en": "",
+   "en": "Mamiira",
    "max": 12,
    "refs": [
     "ptr@800C3354"
@@ -2149,7 +2149,7 @@
   {
    "id": "KAKU@80092D94",
    "jp": "岷明",
-   "en": "",
+   "en": "Minmei",
    "max": 8,
    "refs": [
     "ptr@800C3334"
@@ -2158,7 +2158,7 @@
   {
    "id": "KAKU@80092D9C",
    "jp": "拘沙泥",
-   "en": "",
+   "en": "Kosadei",
    "max": 8,
    "refs": [
     "ptr@800C3314"
@@ -2167,7 +2167,7 @@
   {
    "id": "KAKU@80092DA4",
    "jp": "武羅土",
-   "en": "",
+   "en": "Burado",
    "max": 8,
    "refs": [
     "ptr@800C32F4"
@@ -2176,7 +2176,7 @@
   {
    "id": "KAKU@80092DAC",
    "jp": "屑乱素",
-   "en": "",
+   "en": "Kuzuranso",
    "max": 8,
    "refs": [
     "ptr@800C32D4"
@@ -2185,7 +2185,7 @@
   {
    "id": "KAKU@80092DB4",
    "jp": "今戸",
-   "en": "",
+   "en": "Imado",
    "max": 8,
    "refs": [
     "ptr@800C32B4"
@@ -2194,7 +2194,7 @@
   {
    "id": "KAKU@80092DBC",
    "jp": "桟陀",
-   "en": "",
+   "en": "Sanda",
    "max": 8,
    "refs": [
     "ptr@800C3294"
@@ -2203,7 +2203,7 @@
   {
    "id": "KAKU@80092DC4",
    "jp": "膳所",
-   "en": "",
+   "en": "Zeze",
    "max": 8,
    "refs": [
     "ptr@800C3274"
@@ -2212,7 +2212,7 @@
   {
    "id": "KAKU@80092DCC",
    "jp": "左道士成",
-   "en": "",
+   "en": "Sado Adept",
    "max": 12,
    "refs": [
     "ptr@800C3254"
@@ -2221,7 +2221,7 @@
   {
    "id": "KAKU@80092DD8",
    "jp": "左道士長",
-   "en": "",
+   "en": "Sado Chief",
    "max": 12,
    "refs": [
     "ptr@800C3234"
@@ -2230,7 +2230,7 @@
   {
    "id": "KAKU@80092DE4",
    "jp": "左道士監補",
-   "en": "",
+   "en": "Sub-Overseer",
    "max": 12,
    "refs": [
     "ptr@800C3214"
@@ -2239,7 +2239,7 @@
   {
    "id": "KAKU@80092DF0",
    "jp": "杢米",
-   "en": "",
+   "en": "Mokume",
    "max": 8,
    "refs": [
     "ptr@800C31F4"
@@ -2248,7 +2248,7 @@
   {
    "id": "KAKU@80092DF8",
    "jp": "益古",
-   "en": "",
+   "en": "Mashiko",
    "max": 8,
    "refs": [
     "ptr@800C31D4"
@@ -2257,7 +2257,7 @@
   {
    "id": "KAKU@80092E00",
    "jp": "烙山",
-   "en": "",
+   "en": "Rakuzan",
    "max": 8,
    "refs": [
     "ptr@800C31B4"
@@ -2266,7 +2266,7 @@
   {
    "id": "KAKU@80092E08",
    "jp": "鳴滝",
-   "en": "",
+   "en": "Narutaki",
    "max": 8,
    "refs": [
     "ptr@800C3194"
@@ -2275,7 +2275,7 @@
   {
    "id": "KAKU@80092E10",
    "jp": "比良佐",
-   "en": "",
+   "en": "Hirasa",
    "max": 8,
    "refs": [
     "ptr@800C3174"
@@ -2304,7 +2304,7 @@
   {
    "id": "KAKU@80092E2C",
    "jp": "左道士",
-   "en": "",
+   "en": "Sado Mage",
    "max": 8,
    "refs": [
     "ptr@800C3134"
@@ -2323,7 +2323,7 @@
   {
    "id": "KAKU@80092E40",
    "jp": "左道士将",
-   "en": "",
+   "en": "Sado General",
    "max": 12,
    "refs": [
     "ptr@800C3114"
@@ -2342,7 +2342,7 @@
   {
    "id": "KAKU@80092E58",
    "jp": "高取",
-   "en": "",
+   "en": "Takatori",
    "max": 8,
    "refs": [
     "ptr@800C30F4"
@@ -2361,7 +2361,7 @@
   {
    "id": "KAKU@80092E6C",
    "jp": "高田",
-   "en": "",
+   "en": "Takata",
    "max": 8,
    "refs": [
     "ptr@800C30D4"
@@ -2370,7 +2370,7 @@
   {
    "id": "KAKU@80092E74",
    "jp": "岸岳",
-   "en": "",
+   "en": "Kishidake",
    "max": 8,
    "refs": [
     "ptr@800C30B4"
@@ -2379,7 +2379,7 @@
   {
    "id": "KAKU@80092E7C",
    "jp": "安南",
-   "en": "",
+   "en": "Annan",
    "max": 8,
    "refs": [
     "ptr@800C3094"
@@ -2400,7 +2400,7 @@
   {
    "id": "KAKU@80092E8C",
    "jp": "笠原",
-   "en": "",
+   "en": "Kasahara",
    "max": 8,
    "refs": [
     "ptr@800C3074"
@@ -2421,7 +2421,7 @@
   {
    "id": "KAKU@80092E9C",
    "jp": "出石",
-   "en": "",
+   "en": "Izushi",
    "max": 8,
    "refs": [
     "ptr@800C3054"
@@ -2430,7 +2430,7 @@
   {
    "id": "KAKU@80092EA4",
    "jp": "組頭",
-   "en": "",
+   "en": "Captain",
    "max": 8,
    "refs": [
     "ptr@800C3034"
@@ -2502,7 +2502,7 @@
   {
    "id": "KAKU@80092F04",
    "jp": "毘丹生",
-   "en": "",
+   "en": "Binyu",
    "max": 8,
    "refs": [
     "ptr@800C2F74"
@@ -2521,7 +2521,7 @@
   {
    "id": "KAKU@80092F18",
    "jp": "国府城城主",
-   "en": "",
+   "en": "Kokubu Lord",
    "max": 12,
    "refs": [
     "ptr@800C2F54"
@@ -2540,7 +2540,7 @@
   {
    "id": "KAKU@80092F30",
    "jp": "久指間城城主",
-   "en": "",
+   "en": "Kushima Lord",
    "max": 16,
    "refs": [
     "ptr@800C2F34"
@@ -2559,7 +2559,7 @@
   {
    "id": "KAKU@80092F4C",
    "jp": "鹿谷城城主",
-   "en": "",
+   "en": "Kanoya Lord",
    "max": 12,
    "refs": [
     "ptr@800C2F14"
@@ -2568,7 +2568,7 @@
   {
    "id": "KAKU@80092F58",
    "jp": "黒狼牙",
-   "en": "",
+   "en": "Kokurouga",
    "max": 8,
    "refs": [
     "ptr@800C2EB4"
@@ -2586,7 +2586,7 @@
   {
    "id": "KAKU@80092F70",
    "jp": "兎華乃",
-   "en": "",
+   "en": "Tokano",
    "max": 8,
    "refs": [
     "ptr@800C2E94"
@@ -2607,7 +2607,7 @@
   {
    "id": "KAKU@80092F84",
    "jp": "白狼牙",
-   "en": "",
+   "en": "Hakurouga",
    "max": 8,
    "refs": [
     "ptr@800C2E74"
@@ -2625,7 +2625,7 @@
   {
    "id": "KAKU@80092F9C",
    "jp": "寝太郎",
-   "en": "",
+   "en": "Netaro",
    "max": 8,
    "refs": [
     "ptr@800C2E54"
@@ -2652,7 +2652,7 @@
   {
    "id": "KAKU@80092FBC",
    "jp": "珠洲",
-   "en": "",
+   "en": "Suzu",
    "max": 8,
    "refs": [
     "ptr@800C2E34"
@@ -2688,7 +2688,7 @@
   {
    "id": "KAKU@80092FE8",
    "jp": "只深",
-   "en": "",
+   "en": "Tadami",
    "max": 8,
    "refs": [
     "ptr@800C2E14"
@@ -2697,7 +2697,7 @@
   {
    "id": "KAKU@80092FF0",
    "jp": "鬼魔斑",
-   "en": "",
+   "en": "Kimahan",
    "max": 8,
    "refs": [
     "ptr@800C2DF4"
@@ -2724,7 +2724,7 @@
   {
    "id": "KAKU@80093010",
    "jp": "閑谷",
-   "en": "",
+   "en": "Shizutani",
    "max": 8,
    "refs": [
     "ptr@800C2DD4"
@@ -2733,7 +2733,7 @@
   {
    "id": "KAKU@80093018",
    "jp": "永楽",
-   "en": "",
+   "en": "Eiraku",
    "max": 8,
    "refs": [
     "ptr@800C2DB4",
@@ -2743,7 +2743,7 @@
   {
    "id": "KAKU@80093020",
    "jp": "永閃",
-   "en": "",
+   "en": "Eisen",
    "max": 8,
    "refs": [
     "ptr@800C2D94",
@@ -2762,7 +2762,7 @@
   {
    "id": "KAKU@80093038",
    "jp": "平八郎",
-   "en": "",
+   "en": "Heihachiro",
    "max": 8,
    "refs": [
     "ptr@800C2D74"
@@ -2771,7 +2771,7 @@
   {
    "id": "KAKU@80093040",
    "jp": "紫香楽",
-   "en": "",
+   "en": "Shigaraki",
    "max": 8,
    "refs": [
     "ptr@800C2D54"
@@ -2791,7 +2791,7 @@
   {
    "id": "KAKU@80093054",
    "jp": "魔狼牙",
-   "en": "",
+   "en": "Marouga",
    "max": 8,
    "refs": [
     "ptr@800C2D34"
@@ -2800,7 +2800,7 @@
   {
    "id": "KAKU@8009305C",
    "jp": "美琉",
-   "en": "",
+   "en": "Miru",
    "max": 8,
    "refs": [
     "ptr@800C2D14"
@@ -2819,7 +2819,7 @@
   {
    "id": "KAKU@80093070",
    "jp": "土羅久流",
-   "en": "",
+   "en": "Dorakuru",
    "max": 12,
    "refs": [
     "ptr@800C2CF4"
@@ -2838,7 +2838,7 @@
   {
    "id": "KAKU@80093088",
    "jp": "巣羅阿武",
-   "en": "",
+   "en": "Suraabu",
    "max": 12,
    "refs": [
     "ptr@800C2CD4"
@@ -2856,7 +2856,7 @@
   {
    "id": "KAKU@800930A4",
    "jp": "蛇渇",
-   "en": "",
+   "en": "Jakatsu",
    "max": 8,
    "refs": [
     "ptr@800C2CB4"
@@ -2874,7 +2874,7 @@
   {
    "id": "KAKU@800930BC",
    "jp": "回青",
-   "en": "",
+   "en": "Kaisei",
    "max": 8,
    "refs": [
     "ptr@800C2C94"
@@ -2892,7 +2892,7 @@
   {
    "id": "KAKU@800930D4",
    "jp": "東山",
-   "en": "",
+   "en": "Higashiyama",
    "max": 8,
    "refs": [
     "ptr@800C2C74"
@@ -2910,7 +2910,7 @@
   {
    "id": "KAKU@800930E8",
    "jp": "鋼雷",
-   "en": "",
+   "en": "Korai",
    "max": 8,
    "refs": [
     "ptr@800C2C54"
@@ -2928,7 +2928,7 @@
   {
    "id": "KAKU@800930FC",
    "jp": "帖佐",
-   "en": "",
+   "en": "Chosa",
    "max": 8,
    "refs": [
     "ptr@800C2C34"
@@ -2946,7 +2946,7 @@
   {
    "id": "KAKU@80093110",
    "jp": "忌瀬",
-   "en": "",
+   "en": "Imase",
    "max": 8,
    "refs": [
     "ptr@800C2C14"
@@ -2964,7 +2964,7 @@
   {
    "id": "KAKU@8009312C",
    "jp": "天目",
-   "en": "",
+   "en": "Tenmoku",
    "max": 8,
    "refs": [
     "ptr@800C2BF4",
@@ -2983,7 +2983,7 @@
   {
    "id": "KAKU@80093144",
    "jp": "雲母",
-   "en": "",
+   "en": "Kirara",
    "max": 8,
    "refs": [
     "ptr@800C2BD4",
@@ -3005,7 +3005,7 @@
   {
    "id": "KAKU@80093158",
    "jp": "魔斑",
-   "en": "",
+   "en": "Mahan",
    "max": 8,
    "refs": [
     "ptr@800C2BB4"
@@ -3025,7 +3025,7 @@
   {
    "id": "KAKU@8009316C",
    "jp": "妙明",
-   "en": "",
+   "en": "Myomei",
    "max": 8,
    "refs": [
     "ptr@800C2B94"
@@ -3046,7 +3046,7 @@
   {
    "id": "KAKU@80093180",
    "jp": "美羅",
-   "en": "",
+   "en": "Mira",
    "max": 8,
    "refs": [
     "ptr@800C2B74"
@@ -3066,7 +3066,7 @@
   {
    "id": "KAKU@80093194",
    "jp": "魔魅",
-   "en": "",
+   "en": "Mami",
    "max": 8,
    "refs": [
     "ptr@800C2B54"
@@ -3086,7 +3086,7 @@
   {
    "id": "KAKU@800931A8",
    "jp": "羅魅亜",
-   "en": "",
+   "en": "Ramia",
    "max": 8,
    "refs": [
     "ptr@800C2B34"
@@ -3107,7 +3107,7 @@
   {
    "id": "KAKU@800931BC",
    "jp": "華魅羅",
-   "en": "",
+   "en": "Kamira",
    "max": 8,
    "refs": [
     "ptr@800C2B14"
@@ -3127,7 +3127,7 @@
   {
    "id": "KAKU@800931D0",
    "jp": "鞍美尉",
-   "en": "",
+   "en": "Kurabii",
    "max": 8,
    "refs": [
     "ptr@800C2AF4"
@@ -3147,7 +3147,7 @@
   {
    "id": "KAKU@800931E0",
    "jp": "沙泥",
-   "en": "",
+   "en": "Sadei",
    "max": 8,
    "refs": [
     "ptr@800C2AD4"
@@ -3165,7 +3165,7 @@
   {
    "id": "KAKU@800931F8",
    "jp": "兎奈美",
-   "en": "",
+   "en": "Tonami",
    "max": 8,
    "refs": [
     "ptr@800C2AB4"
@@ -3183,7 +3183,7 @@
   {
    "id": "KAKU@80093210",
    "jp": "兎音",
-   "en": "",
+   "en": "Tone",
    "max": 8,
    "refs": [
     "ptr@800C2A94"
@@ -3201,7 +3201,7 @@
   {
    "id": "KAKU@80093224",
    "jp": "砥部",
-   "en": "",
+   "en": "Tobe",
    "max": 8,
    "refs": [
     "ptr@800C2A74"
@@ -3219,7 +3219,7 @@
   {
    "id": "KAKU@80093238",
    "jp": "土岐",
-   "en": "",
+   "en": "Toki",
    "max": 8,
    "refs": [
     "ptr@800C2A54"
@@ -3237,7 +3237,7 @@
   {
    "id": "KAKU@8009324C",
    "jp": "遠州",
-   "en": "",
+   "en": "Enshu",
    "max": 8,
    "refs": [
     "ptr@800C2A34"
@@ -3255,7 +3255,7 @@
   {
    "id": "KAKU@80093260",
    "jp": "嵩虎",
-   "en": "",
+   "en": "Suko",
    "max": 8,
    "refs": [
     "ptr@800C29F4"
@@ -3273,7 +3273,7 @@
   {
    "id": "KAKU@80093274",
    "jp": "伊雅",
-   "en": "",
+   "en": "Iga",
    "max": 8,
    "refs": [
     "ptr@800C29D4"
@@ -3291,7 +3291,7 @@
   {
    "id": "KAKU@8009328C",
    "jp": "重然",
-   "en": "",
+   "en": "Shigenari",
    "max": 8,
    "refs": [
     "ptr@800C29B4"
@@ -3329,7 +3329,7 @@
   {
    "id": "KAKU@800932B8",
    "jp": "九峪",
-   "en": "",
+   "en": "Kutani",
    "max": 8,
    "refs": [
     "ptr@800C2994",
@@ -3348,7 +3348,7 @@
   {
    "id": "KAKU@800932CC",
    "jp": "虎桃",
-   "en": "",
+   "en": "Koto",
    "max": 8,
    "refs": [
     "ptr@800C2974"
@@ -3375,7 +3375,7 @@
   {
    "id": "KAKU@800932F4",
    "jp": "紅玉",
-   "en": "",
+   "en": "Kogyoku",
    "max": 8,
    "refs": [
     "ptr@800C2954"
@@ -3411,7 +3411,7 @@
   {
    "id": "KAKU@80093328",
    "jp": "香蘭",
-   "en": "",
+   "en": "Kouran",
    "max": 8,
    "refs": [
     "ptr@800C2934"
@@ -3438,7 +3438,7 @@
   {
    "id": "KAKU@80093348",
    "jp": "魅土",
-   "en": "",
+   "en": "Mido",
    "max": 8,
    "refs": [
     "ptr@800C2914"
@@ -3465,7 +3465,7 @@
   {
    "id": "KAKU@80093368",
    "jp": "音羽",
-   "en": "",
+   "en": "Otoha",
    "max": 8,
    "refs": [
     "ptr@800C28F4"
@@ -3492,7 +3492,7 @@
   {
    "id": "KAKU@80093388",
    "jp": "清瑞",
-   "en": "",
+   "en": "Kiyomizu",
    "max": 8,
    "refs": [
     "ptr@800C28D4"
@@ -3519,7 +3519,7 @@
   {
    "id": "KAKU@800933B4",
    "jp": "愛宕",
-   "en": "",
+   "en": "Atago",
    "max": 8,
    "refs": [
     "ptr@800C28B4"
@@ -3546,7 +3546,7 @@
   {
    "id": "KAKU@800933E4",
    "jp": "羽江",
-   "en": "",
+   "en": "Hae",
    "max": 8,
    "refs": [
     "ptr@800C2894"
@@ -3573,7 +3573,7 @@
   {
    "id": "KAKU@80093404",
    "jp": "夷緒",
-   "en": "",
+   "en": "Io",
    "max": 8,
    "refs": [
     "ptr@800C2874"
@@ -3600,7 +3600,7 @@
   {
    "id": "KAKU@80093424",
    "jp": "亜衣",
-   "en": "",
+   "en": "Ai",
    "max": 8,
    "refs": [
     "ptr@800C2854"
@@ -3636,7 +3636,7 @@
   {
    "id": "KAKU@80093450",
    "jp": "志野",
-   "en": "",
+   "en": "Shino",
    "max": 8,
    "refs": [
     "ptr@800C2834"
@@ -3663,7 +3663,7 @@
   {
    "id": "KAKU@80093470",
    "jp": "織部",
-   "en": "",
+   "en": "Oribe",
    "max": 8,
    "refs": [
     "ptr@800C2814"
@@ -3699,7 +3699,7 @@
   {
    "id": "KAKU@800934A8",
    "jp": "藤那",
-   "en": "",
+   "en": "Fujina",
    "max": 8,
    "refs": [
     "ptr@800C27F4"
@@ -3735,7 +3735,7 @@
   {
    "id": "KAKU@800934D4",
    "jp": "星華",
-   "en": "",
+   "en": "Seika",
    "max": 8,
    "refs": [
     "ptr@800C27D4"
@@ -3771,7 +3771,7 @@
   {
    "id": "KAKU@80093500",
    "jp": "伊万里",
-   "en": "",
+   "en": "Imari",
    "max": 8,
    "refs": [
     "ptr@800C27B4"
@@ -3798,7 +3798,7 @@
   {
    "id": "KAKU@80093524",
    "jp": "上乃",
-   "en": "",
+   "en": "Agano",
    "max": 8,
    "refs": [
     "ptr@800C2794"

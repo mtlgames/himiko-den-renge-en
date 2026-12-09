@@ -33,21 +33,21 @@
    "id": "EVENT2/C_29@0017C",
    "kind": "line",
    "jp": "いよいよ耶牟原城攻略だな{wait}",
-   "en": "",
+   "en": "So it's finally time to take\nYanbaru Castle.{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/C_29@0019B",
    "kind": "line",
    "jp": "九峪\n斥候の報告によると耶牟原城から\n蛇渇の軍団が出ているようだ{wait}",
-   "en": "",
+   "en": "Kutani. According to the scouts,\nJakatsu's army has marched out\nof Yanbaru Castle.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT2/C_29@001D1",
    "kind": "line",
    "jp": "伊雅のおっさんの仇討ちが\nやっとできるってワケだ{wait}",
-   "en": "",
+   "en": "Which means I finally get to\navenge old man Iga.{wait}",
    "spk": "13:011C"
   },
   {
@@ -61,56 +61,56 @@
    "id": "EVENT2/C_29@00207",
    "kind": "line",
    "jp": "それに……\n仮面をつけた将軍も\n出陣しているそうだが{wait}",
-   "en": "",
+   "en": "And... I hear a general in a\nmask has taken the field too.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT2/C_29@00234",
    "kind": "line",
    "jp": "そいつは……回青！\n本国から派遣された上将軍よ\nいよいよ出てきたのね{wait}",
-   "en": "",
+   "en": "That's... Kaisei! A High General\nsent from the homeland. So he's\nfinally shown himself.{wait}",
    "spk": "25:0177"
   },
   {
    "id": "EVENT2/C_29@0026F",
    "kind": "line",
    "jp": "（しかし東山は……\n　東山はいったいどこに……）{wait}",
-   "en": "",
+   "en": "(But Higashiyama... Where on\nearth is Higashiyama...?){wait}",
    "spk": "25:0175"
   },
   {
    "id": "EVENT2/C_29@002AF",
    "kind": "line",
    "jp": "九峪様！\n後方より小規模ですが\n敵部隊が接近中です{wait}",
-   "en": "",
+   "en": "Kutani-sama! A small enemy force\nis approaching from the rear!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/C_29@002DD",
    "kind": "line",
    "jp": "なに！{wait}",
-   "en": "",
+   "en": "What!?{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT2/C_29@002ED",
    "kind": "line",
    "jp": "その軍団を率いているのは……\nもしや骸骨の兜をつけた男では？{wait}",
-   "en": "",
+   "en": "The one leading that force... Is\nhe by any chance a man wearing a\nskull helmet?{wait}",
    "spk": "25:0177"
   },
   {
    "id": "EVENT2/C_29@0031F",
    "kind": "line",
    "jp": "はい、確かに……{wait}",
-   "en": "",
+   "en": "Yes, that's right...{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/C_29@00335",
    "kind": "line",
    "jp": "まちがいないわ、上将軍の東山……\n……九峪様\n一つお願いがあるのですけれど{wait}",
-   "en": "",
+   "en": "There's no mistake. It's High\nGeneral Higashiyama...{wait}...Kutani-sama, I have one\nfavour to ask of you.{wait}",
    "spk": "25:0177"
   },
   {
@@ -124,21 +124,21 @@
    "id": "EVENT2/C_29@0037C",
    "kind": "line",
    "jp": "敵の東山上将軍……\n奴はこの手で討ちたいの\n後方の敵を任せてもらえません？{wait}",
-   "en": "",
+   "en": "The enemy's High General\nHigashiyama... I want to strike\nhim down with my own hands.{wait}Will you leave the enemy at the\nrear to me?{wait}",
    "spk": "25:0177"
   },
   {
    "id": "EVENT2/C_29@003B5",
    "kind": "line",
    "jp": "なにか、わけありなのか？{wait}",
-   "en": "",
+   "en": "Is there some kind of story\nbehind this?{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/C_29@003CE",
    "kind": "line",
    "jp": "……屈辱をこの手で晴らしたい\nそれだけです{wait}",
-   "en": "",
+   "en": "...I want to wipe away a\nhumiliation with my own hands.\nThat is all.{wait}",
    "spk": "25:0177"
   },
   {
@@ -159,322 +159,322 @@
    "id": "EVENT2/C_29@0040D",
    "kind": "line",
    "jp": "おい、あとで\nちゃんと説明しろよ{wait}",
-   "en": "",
+   "en": "Hey, you'd better explain\nproperly later.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_29@0042C",
    "kind": "line",
    "jp": "生きて帰れたら……ね{wait}",
-   "en": "",
+   "en": "If I make it back alive... that\nis.{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT2/C_29@00458",
    "kind": "line",
    "jp": "九峪殿……すまないが\nわたしと兄様も、天目殿に\nついていきたいのだが{wait}",
-   "en": "",
+   "en": "Kutani-dono... forgive me, but\nmy brother and I would like to\ngo with Tenmoku-dono.{wait}",
    "spk": "33:01A6"
   },
   {
    "id": "EVENT2/C_29@0048F",
    "kind": "line",
    "jp": "どうも、天目殿のことが\n気になるんですよ\nなにかを思い詰めているようだし{wait}",
-   "en": "",
+   "en": "Somehow I'm worried about\nTenmoku-dono. She seems to be\nbrooding over something.{wait}",
    "spk": "32:01A3"
   },
   {
    "id": "EVENT2/C_29@004C0",
    "kind": "line",
    "jp": "……そうか　じゃあ\n二人にお目付役を頼もうか{wait}",
-   "en": "",
+   "en": "...Got it. Then I'll ask you two\nto keep an eye on her.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_29@004EA",
    "kind": "line",
    "jp": "無理を言って申し訳ない{wait}",
-   "en": "",
+   "en": "I'm sorry for being so\ndemanding.{wait}",
    "spk": "32:01A3"
   },
   {
    "id": "EVENT2/C_29@00501",
    "kind": "line",
    "jp": "かまわないさ　天目が\nあまり無茶しないように\n見張ってやってくれよ{wait}",
-   "en": "",
+   "en": "Don't sweat it. Just keep an eye\non Tenmoku so she doesn't do\nanything too reckless.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_29@0052E",
    "kind": "line",
    "jp": "よし！\n敵との決戦に備えて\n軍団編成をする{wait}",
-   "en": "",
+   "en": "All right! We'll organise our\nforces for the decisive battle.{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/C_29@0054E",
    "kind": "line",
    "jp": "その後、回青軍、蛇渇軍を\n個別突破して征西都督府に突入\n敵の総大将を討つぞ！{wait}",
-   "en": "",
+   "en": "Then we break through Kaisei's\narmy and Jakatsu's army one at a\ntime,{wait}storm the Western Command, and\ntake down the enemy commander!{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/C_29@005AA",
    "kind": "line",
    "jp": "む？　あれは天目！\n敵側に寝返った恥知らずの\n裏切り者め!!{wait}",
-   "en": "",
+   "en": "Hm? That's Tenmoku! The\nshameless traitor who defected\nto the enemy!!{wait}",
    "spk": "29:018D"
   },
   {
    "id": "EVENT2/C_29@005E3",
    "kind": "line",
    "jp": "無事でよかったわ、東山\nあなただけはあたくしの手で\n討たないと気が済まないの{wait}",
-   "en": "",
+   "en": "I'm so glad you're safe,\nHigashiyama.{wait}You, of all people, I must\nstrike down with my own hands,\nor I'll never be satisfied.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@0061E",
    "kind": "line",
    "jp": "血迷ったか、天目\nわしに勝てると思っているのか{wait}",
-   "en": "",
+   "en": "Have you lost your mind,\nTenmoku? You think you can beat\nme?{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@00644",
    "kind": "line",
    "jp": "大陸にでも逃げれば助かったものを\nよりによって\nわしの前に現われるとは{wait}",
-   "en": "",
+   "en": "You could have saved yourself by\nfleeing to the continent.{wait}Yet of all things, you show\nyourself before me.{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@0067A",
    "kind": "line",
    "jp": "逃げる!?\nばかなことを……{wait}",
-   "en": "",
+   "en": "Flee!? Don't be absurd...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00692",
    "kind": "line",
    "jp": "あなたを倒すことが\nこのあたくしに\n課せられた使命なのよ{wait}",
-   "en": "",
+   "en": "Defeating you is the mission\nthat has been laid upon me.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@006BF",
    "kind": "line",
    "jp": "なに!?\nどういうことだ、天目？{wait}",
-   "en": "",
+   "en": "What!? What do you mean,\nTenmoku?{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@006DE",
    "kind": "line",
    "jp": "あなたに殺された出面一族の仇\nこの場で取ってみせるわ！{wait}",
-   "en": "",
+   "en": "Here and now, I shall avenge the\nIzumo clan you slaughtered!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@0070E",
    "kind": "line",
    "jp": "まさか、きさま!?{wait}",
-   "en": "",
+   "en": "Don't tell me... you!?{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@00724",
    "kind": "line",
    "jp": "そうよ　あたくしは、あなたに\n滅ぼされた出面王家の人間よ{wait}",
-   "en": "",
+   "en": "That's right. I am of the Izumo\nroyal house, the one you\ndestroyed.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00755",
    "kind": "line",
    "jp": "王家の人間は\n根絶やしにしたはずだが……{wait}",
-   "en": "",
+   "en": "I was sure the royal family had\nbeen wiped out to the last...{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@0077C",
    "kind": "line",
    "jp": "王妃であるあたくしの母だけは\n逃げのびたのよ{wait}",
-   "en": "",
+   "en": "My mother, the queen, alone\nescaped.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@007A0",
    "kind": "line",
    "jp": "……母上は狗根国の本拠地である\n山都を目指して逃げた……{wait}",
-   "en": "",
+   "en": "...Mother fled toward Yamato,\nKukone's very seat of power...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@007D2",
    "kind": "line",
    "jp": "狗根国も、まさか、出面の王族が\n山都に潜んでいるとは\n思わなかったのでしょう{wait}",
-   "en": "",
+   "en": "Even Kukone never dreamed that\nIzumo royalty would be hiding in\nYamato.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@0080C",
    "kind": "line",
    "jp": "母はあたくしを産んで\nすぐに亡くなったわ……\nあたくしあての書き置きを残して…{wait}",
-   "en": "",
+   "en": "Mother died soon after giving\nbirth to me... leaving a letter\naddressed to me...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00843",
    "kind": "line",
    "jp": "成長したあたくしは母の無念を知り\n狗根国軍に入隊して\n復讐する機会を待った……{wait}",
-   "en": "",
+   "en": "When I grew up, I learned of\nMother's bitter grief.{wait}I joined Kukone's army and\nwaited for my chance at\nrevenge...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00888",
    "kind": "line",
    "jp": "それもこれも、出面王家の仇を討ち\n王国を復興させるため{wait}",
-   "en": "",
+   "en": "All of it, to avenge the Izumo\nroyal house and restore our\nkingdom.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@008B6",
    "kind": "line",
    "jp": "出面王国に侵攻し\n民を虐殺した鋼雷はすでに\nあたくしがとどめを刺したわ……{wait}",
-   "en": "",
+   "en": "Korai, who invaded the Izumo\nkingdom and massacred its\npeople...{wait}I have already finished him off\nmyself...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@008F0",
    "kind": "line",
    "jp": "次は東山、あなたの番よ！\n出面王家を滅ぼしたあなただけは\n絶対に許さない！{wait}",
-   "en": "",
+   "en": "Next it's your turn,\nHigashiyama!{wait}You destroyed the Izumo royal\nhouse, and you I will never\nforgive!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@0092F",
    "kind": "line",
    "jp": "くっくくく、なるほど\nそうだったのか　まんまと\nいっぱい食わされていたわけだ{wait}",
-   "en": "",
+   "en": "Heh heh heh, I see. So that's\nhow it was. You had me\nthoroughly fooled.{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@0095F",
    "kind": "line",
    "jp": "だが、まあ、いい{wait}",
-   "en": "",
+   "en": "But, well, no matter.{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@00970",
    "kind": "line",
    "jp": "ここできさまを殺せば\n出面王家は今度こそ本当に\n滅びるのだからな{wait}",
-   "en": "",
+   "en": "If I kill you here, the Izumo\nroyal house will truly perish\nthis time.{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@009A8",
    "kind": "line",
    "jp": "なにを！\nここがあなたの死に場所……{wait}",
-   "en": "",
+   "en": "How dare you! This is where you\ndie...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@009C6",
    "kind": "line",
    "jp": "墓碑銘にはあたくしが\nあなたの名を刻んでやるわ！{wait}",
-   "en": "",
+   "en": "And I shall carve your name on\nyour tombstone myself!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@009F0",
    "kind": "line",
    "jp": "墓碑銘はわしが刻んでやる\n「最後の出面王族、ここに眠る」\n……とな{wait}",
-   "en": "",
+   "en": "I'll be the one carving the\nepitaph:{wait}'Here lies the last of the Izumo\nroyals.' ...Just like that.{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@00A2C",
    "kind": "line",
    "jp": "じゃましないで、二人とも\nこれはあたくしと東山の戦いよ{wait}",
-   "en": "",
+   "en": "Don't interfere, you two. This\nis a fight between me and\nHigashiyama.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00A5A",
    "kind": "line",
    "jp": "じゃまをする気はありませんが\n助太刀させていただきますよ{wait}",
-   "en": "",
+   "en": "We've no intention of\ninterfering, but we will lend\nyou our swords.{wait}",
    "spk": "32:FFFF"
   },
   {
    "id": "EVENT2/C_29@00A88",
    "kind": "line",
    "jp": "天目殿には、借りがあるからな{wait}",
-   "en": "",
+   "en": "We owe Tenmoku-dono a debt,\nafter all.{wait}",
    "spk": "33:FFFF"
   },
   {
    "id": "EVENT2/C_29@00AA7",
    "kind": "line",
    "jp": "……とどめはあたくしが刺します\nそれだけは忘れないで{wait}",
-   "en": "",
+   "en": "...The finishing blow is mine.\nDo not forget that.{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00ADB",
    "kind": "line",
    "jp": "まさか、この東山が敗れるとは!?{wait}",
-   "en": "",
+   "en": "Impossible! I, Higashiyama,\ndefeated!?{wait}",
    "spk": "29:018D"
   },
   {
    "id": "EVENT2/C_29@00AFB",
    "kind": "line",
    "jp": "東山、出面王家の恨み\n思い知るがいい！{wait}",
-   "en": "",
+   "en": "Higashiyama, now feel the\nvengeance of the Izumo royal\nhouse!{wait}",
    "spk": "25:016E"
   },
   {
    "id": "EVENT2/C_29@00B25",
    "kind": "line",
    "jp": "ぐあああああーーっっっ!!{wait}",
-   "en": "",
+   "en": "Gwaaaaaaaaargh!!{wait}",
    "spk": "29:FFFF"
   },
   {
    "id": "EVENT2/C_29@00B43",
    "kind": "line",
    "jp": "狗根国常勝将軍東山\n出面王家の天目が討ち取った！{wait}",
-   "en": "",
+   "en": "Higashiyama, Kukone's\never-victorious general...{wait}...has fallen to Tenmoku of the\nIzumo royal house!{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00B7C",
    "kind": "line",
    "jp": "……母上の無念\nこのあたくしが晴らしました……{wait}",
-   "en": "",
+   "en": "...Mother's grief... I have laid\nit to rest...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT2/C_29@00BA8",
    "kind": "line",
    "jp": "永閃、永楽　頼みがあるの\n……あたくしの出面王家の話\n聞かなかったことにして{wait}",
-   "en": "",
+   "en": "Eisen, Eiraku, I have a favour\nto ask.{wait}...What I said about the Izumo\nroyal house... please forget you\nheard it.{wait}",
    "spk": "25:0177"
   },
   {
    "id": "EVENT2/C_29@00BE6",
    "kind": "line",
    "jp": "……わかりました\nしかしなぜ{wait}",
-   "en": "",
+   "en": "...Understood. But why?{wait}",
    "spk": "32:01A3"
   },
   {
    "id": "EVENT2/C_29@00C02",
    "kind": "line",
    "jp": "……今日からあたくしは……\n耶麻台国の人間だから……{wait}",
-   "en": "",
+   "en": "...Because from today on, I...\nbelong to Yamatai...{wait}",
    "spk": "25:016A"
   },
   {
@@ -488,196 +488,196 @@
    "id": "EVENT2/C_29@00C58",
    "kind": "line",
    "jp": "く、く、く……　虫ケラどもが\nよくぞここまで来れたものよ……{wait}",
-   "en": "",
+   "en": "Heh, heh, heh... You insects\nactually made it this far...{wait}",
    "spk": "2A:018E"
   },
   {
    "id": "EVENT2/C_29@00C82",
    "kind": "line",
    "jp": "しかし耶麻台国旧王都、耶牟原城は\nとっくの昔に狗根国軍のもの……{wait}",
-   "en": "",
+   "en": "But Yanbaru Castle, Yamatai's\nold royal capital, has belonged\nto Kukone's army for ages...{wait}",
    "spk": "2A:018E"
   },
   {
    "id": "EVENT2/C_29@00CBB",
    "kind": "line",
    "jp": "……ここに来たこと\n死ぬほど後悔させてやるわ！{wait}",
-   "en": "",
+   "en": "...I'll make you regret coming\nhere to death!{wait}",
    "spk": "2A:018E"
   },
   {
    "id": "EVENT2/C_29@00CEE",
    "kind": "line",
    "jp": "待っていたぞ\n耶麻台国の残党ども！{wait}",
-   "en": "",
+   "en": "I've been waiting for you,\nremnants of Yamatai!{wait}",
    "spk": "2B:0190"
   },
   {
    "id": "EVENT2/C_29@00D10",
    "kind": "line",
    "jp": "きさまらがいると空気が汚れる\nさっさとこの世から\n消えてもらうぞ{wait}",
-   "en": "",
+   "en": "The very air is fouled while you\nexist. I'll have you vanish from\nthis world, and quickly.{wait}",
    "spk": "2B:0190"
   },
   {
    "id": "EVENT2/C_29@00D48",
    "kind": "line",
    "jp": "よし、残すは征西都督府に\nたてこもる紫香楽だけだ{wait}",
-   "en": "",
+   "en": "All right, all that's left is\nShigaraki, holed up in the\nWestern Command.{wait}",
    "spk": "13:011C"
   },
   {
    "id": "EVENT2/C_29@00D70",
    "kind": "line",
    "jp": "これが最後の戦いになる\n耶麻台国復興はもう目の前だ\nいくぞ!!{wait}",
-   "en": "",
+   "en": "This'll be the last battle.\nRestoring Yamatai is right in\nfront of us. Let's go!!{wait}",
    "spk": "13:0118"
   },
   {
    "id": "EVENT2/C_29@00DD1",
    "kind": "line",
    "jp": "九峪！　ここだ！\nここに紫香楽がいるはずだよ！{wait}",
-   "en": "",
+   "en": "Kutani! Here! Shigaraki's gotta\nbe in here!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT2/C_29@00DF4",
    "kind": "line",
    "jp": "よし、突入だ！{wait}",
-   "en": "",
+   "en": "All right, charge!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/C_29@00E0D",
    "kind": "line",
    "jp": "うえっ！\nほ、本当にここまで\n来ちゃったの？{wait}",
-   "en": "",
+   "en": "Eek! Y-you really made it all\nthe way here?{wait}",
    "spk": "30:0197"
   },
   {
    "id": "EVENT2/C_29@00E33",
    "kind": "line",
    "jp": "もう最後の手段を使うしかない……\nえーい！\nいくぞ！{wait}",
-   "en": "",
+   "en": "Guess I've got no choice but my\nlast resort... Here goes! Take\nthis!{wait}",
    "spk": "30:0199"
   },
   {
    "id": "EVENT2/C_29@00E6F",
    "kind": "line",
    "jp": "待て！{wait}",
-   "en": "",
+   "en": "Wait!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/C_29@00E83",
    "kind": "line",
    "jp": "逃げちゃたあるか……{wait}",
-   "en": "",
+   "en": "He run away...?{wait}",
    "spk": "10:00F1"
   },
   {
    "id": "EVENT2/C_29@00E95",
    "kind": "line",
    "jp": "どこへ逃げようってんだ？{wait}",
-   "en": "",
+   "en": "Where do you think you're\nrunning to?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/C_29@00EAF",
    "kind": "line",
    "jp": "……あいつ、間抜けやな……\nこんなとこに\n階段があるでぇ{wait}",
-   "en": "",
+   "en": "...What a dope that guy is...\nThere's stairs right here,\ny'know.{wait}",
    "spk": "36:01CD"
   },
   {
    "id": "EVENT2/C_29@00EDD",
    "kind": "line",
    "jp": "それだ！{wait}",
-   "en": "",
+   "en": "That's it!{wait}",
    "spk": "35:01B5"
   },
   {
    "id": "EVENT2/C_29@00F10",
    "kind": "line",
    "jp": "鈴が？",
-   "en": "",
+   "en": "The bell?",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/C_29@00F23",
    "kind": "line",
    "jp": "ぎゃぁあぁあぁあぁ――っっっ",
-   "en": "",
+   "en": "Gyaaaaaaaaaah!!!",
    "spk": "30:FFFF"
   },
   {
    "id": "EVENT2/C_29@00F46",
    "kind": "line",
    "jp": "今だ！{wait}",
-   "en": "",
+   "en": "Now!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT2/C_29@00F5D",
    "kind": "line",
    "jp": "勝ったのか……{wait}",
-   "en": "",
+   "en": "Did we win...?{wait}",
    "spk": "13:010B"
   },
   {
    "id": "EVENT2/C_29@00F72",
    "kind": "line",
    "jp": "勝ったんですね!?{wait}",
-   "en": "",
+   "en": "We won, didn't we!?{wait}",
    "spk": "02:001E"
   },
   {
    "id": "EVENT2/C_29@00F89",
    "kind": "line",
    "jp": "とうとうやったわね！{wait}",
-   "en": "",
+   "en": "We have finally done it!{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT2/C_29@00FA0",
    "kind": "line",
    "jp": "帰ったら祝杯を上げるぞ！{wait}",
-   "en": "",
+   "en": "When we get back, we're drinking\na toast! Hah!{wait}",
    "spk": "06:0051"
   },
   {
    "id": "EVENT2/C_29@00FBE",
    "kind": "line",
    "jp": "帰ったら勝利の舞いね！{wait}",
-   "en": "",
+   "en": "When we get back, I'll dance a\nvictory dance!{wait}",
    "spk": "08:007A"
   },
   {
    "id": "EVENT2/C_29@00FDA",
    "kind": "line",
    "jp": "はあー、しんどかった{wait}",
-   "en": "",
+   "en": "Phew, that was a real grind,\ny'know.{wait}",
    "spk": "36:01CC"
   },
   {
    "id": "EVENT2/C_29@00FF1",
    "kind": "line",
    "jp": "油断する、よくない\nほら、勝ってかぶとのオシメしろ{wait}",
-   "en": "",
+   "en": "Careless, no good. Look, after\nwin, you tighten helmet diaper!{wait}",
    "spk": "10:00F2"
   },
   {
    "id": "EVENT2/C_29@01015",
    "kind": "line",
    "jp": "だから、違うってばよ{wait}",
-   "en": "",
+   "en": "For the last time, it's \"strap\"!{wait}",
    "spk": "13:0111"
   },
   {
    "id": "EVENT2/C_29@0102D",
    "kind": "line",
    "jp": "やったな、九峪\nさあ\n水没した耶牟原城を元に戻すんだ{wait}",
-   "en": "",
+   "en": "You did it, Kutani! Now, let's\nbring the sunken Yanbaru Castle\nback!{wait}",
    "spk": "35:01B9"
   },
   {
@@ -691,14 +691,14 @@
    "id": "EVENT2/C_29@01063",
    "kind": "line",
    "jp": "さあみんな\n耶牟原城を解放するぞ！{wait}",
-   "en": "",
+   "en": "All right, everyone! Let's free\nYanbaru Castle!{wait}",
    "spk": "13:0118"
   },
   {
    "id": "EVENT2/C_29@01089",
    "kind": "line",
    "jp": "おー！{wait}",
-   "en": "",
+   "en": "Yeah!{wait}",
    "spk": "FF:FFFF"
   }
  ]
