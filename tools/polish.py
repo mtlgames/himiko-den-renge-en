@@ -232,11 +232,17 @@ def stutter():
 
 def fix(fixes_path, findings_path):
     """Story-pass fixes written by hand: FIXES.tsv rows `id<TAB>English` (translator cell form). A full id
-    (EVENT1/CHR_01@042F6) is that line only; a short FILE@OFF (CHR_01@042F6) is every disc's copy. No dedup by
-    Japanese, so identical lines can get different English. Writes the batch and its .out.tsv; merge it with
-    `--overwrite --no-copies`."""
+    (EVENT1/CHR_01@042F6) is that line only; a short FILE@OFF (CHR_01@042F6) is every disc's copy: the same
+    offset, or, where a disc's file is shifted (EVENT2/FIE_C_03), the line of that file with the same Japanese
+    and the same Japanese on each side. No dedup by Japanese, so identical lines can get different English.
+    Writes the batch and its .out.tsv; merge it with `--overwrite --no-copies`."""
     entries, cells = B.index(), latest_out()
     tail = lambda x: x.rsplit("/", 1)[-1].upper()  # noqa: E731
+    fname = lambda x: x.rsplit("/", 1)[-1].split("@")[0].upper()  # noqa: E731
+    keys = [i for i in entries if entries[i].get("en")]
+    pos = {k: n for n, k in enumerate(keys)}
+    near = lambda i: tuple(entries[keys[p]]["jp"] if 0 <= p < len(keys) and fname(keys[p]) == fname(i)  # noqa: E731
+                           else None for p in (pos[i] - 1, pos[i], pos[i] + 1))
     rows = []
     for r in B.read_tsv(Path(fixes_path)):
         if not r or not r[0].strip() or r[0].startswith("#"):
@@ -245,6 +251,11 @@ def fix(fixes_path, findings_path):
         ids = [key] if key in entries else [i for i in entries if tail(i) == key.upper()]
         if not ids or any(not entries[i].get("en") for i in ids):
             sys.exit(f"{key}: no translated line with that id")
+        if key not in entries:  # shifted copies on other discs
+            have = {i.split("/")[0] for i in ids}
+            ctx = near(ids[0])
+            ids += [i for i in keys if fname(i) == fname(ids[0]) and i.split("/")[0] not in have
+                    and near(i) == ctx]
         rows += [(i, en) for i in ids]
     if len({i for i, _ in rows}) != len(rows):
         sys.exit("an id is listed twice")

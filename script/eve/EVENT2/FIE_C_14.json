@@ -1815,7 +1815,7 @@
    "id": "EVENT2/FIE_C_14@02E49",
    "kind": "line",
    "jp": "そうなのか{wait}",
-   "en": "It isn't?{wait}",
+   "en": "There are?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT2/FIE_C_14@02ED5",
    "kind": "line",
    "jp": "なにしてるの？{wait}",
-   "en": "What're you guys doing?{wait}",
+   "en": "What're you doing?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3173,7 +3173,7 @@
    "id": "EVENT2/FIE_C_14@04906",
    "kind": "line",
    "jp": "わかりました……{wait}",
-   "en": "Okaaay...{wait}",
+   "en": "I understand...{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -3418,7 +3418,7 @@
    "id": "EVENT2/FIE_C_14@04DCC",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Hehe.{wait}",
+   "en": "Ufufu.{wait}",
    "spk": "0E:00E6"
   },
   {
