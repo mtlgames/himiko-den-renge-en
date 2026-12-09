@@ -1588,35 +1588,35 @@ TACT@800929C8	tty	static:tty	every code ref is a printf argument
 TACT@80092F44	tty	static:tty	every code ref is a printf argument
 TACT@80092F88	tty	static:tty	every code ref is a printf argument
 TACT@8009309C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800930C4	tact_label	ra=TACT:800B8614	tact
-TACT@800930CC	tact_label	ra=TACT:800B8614	tact
-TACT@800930F0	tact_label	ra=TACT:800B8614	tact
-TACT@800930F8	tact_label	ra=TACT:800B8614	tact
-TACT@80093100	tact_label	ra=TACT:800B8614	tact
-TACT@8009316C	tact_label	ra=TACT:800B8614	tact_tut_defeat
-TACT@80093184	tact_label	ra=TACT:800B8614	tact_tut_defeat
-TACT@80093190	tact_label	ra=TACT:800B8614	tact_tut_defeat
+TACT@800930C4	tact_cmd	hand	TACT command cross labels 情報/退却/移動/道具/方術 (T108-T112, tact_cross.png): split off tact_label
+TACT@800930CC	tact_cmd	hand	TACT command cross labels 情報/退却/移動/道具/方術 (T108-T112, tact_cross.png): split off tact_label
+TACT@800930F0	tact_cmd	hand	TACT command cross labels 情報/退却/移動/道具/方術 (T108-T112, tact_cross.png): split off tact_label
+TACT@800930F8	tact_cmd	hand	TACT command cross labels 情報/退却/移動/道具/方術 (T108-T112, tact_cross.png): split off tact_label
+TACT@80093100	tact_cmd	hand	TACT command cross labels 情報/退却/移動/道具/方術 (T108-T112, tact_cross.png): split off tact_label
+TACT@8009316C	tact_confirm	hand	TACT retreat prompt 本当に退却しますか？/退却する/やめておく (T113-T115, tact_retreat.png): split off tact_label
+TACT@80093184	tact_confirm	hand	TACT retreat prompt 本当に退却しますか？/退却する/やめておく (T113-T115, tact_retreat.png): split off tact_label
+TACT@80093190	tact_confirm	hand	TACT retreat prompt 本当に退却しますか？/退却する/やめておく (T113-T115, tact_retreat.png): split off tact_label
 TACT@800931B4	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@800931BC	tact_label	ra=TACT:800B8614	tact_tut_menu
-TACT@800931DC	tact_label	table:TACT@800931F0	tact_tut_menu
-TACT@800931E8	tact_label	table:TACT@800931F0	tact_tut_menu
-TACT@800931F0	tact_label	ra=TACT:800B8614	tact_tut_menu
-TACT@800931F8	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093200	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093208	tact_label	ra=TACT:800B8614	tact
-TACT@80093210	tact_label	table:TACT@80093208	tact
-TACT@80093218	tact_label	table:TACT@80093208	tact
-TACT@80093220	tact_label	table:TACT@80093208	tact
-TACT@80093228	tact_label	table:TACT@80093208	tact
-TACT@8009322C	tact_label	table:TACT@80093208	tact
-TACT@80093230	tact_label	table:TACT@80093208	tact
-TACT@80093238	tact_label	table:TACT@80093208	tact
-TACT@80093240	tact_label	table:TACT@80093208	tact
-TACT@80093244	tact_label	table:TACT@80093208	tact
-TACT@80093248	tact_label	table:TACT@80093208	tact
-TACT@8009324C	tact_label	table:TACT@80093208	tact
-TACT@80093254	tact_label	table:TACT@80093208	tact
-TACT@800932B0	tact_label	ra=TACT:800B8614	tact
+TACT@800931DC	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@800931E8	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@800931F0	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@800931F8	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093200	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093208	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093210	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093218	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093220	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093228	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@8009322C	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093230	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093238	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093240	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093244	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093248	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@8009324C	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@80093254	tact_terrain	hand	TACT terrain panel name (T123 森林, tact_terrain.png): split off tact_label
+TACT@800932B0	tact_cost	hand	TACT terrain panel 移動コスト label, the cost number follows it (T136, tact_terrain.png): split off tact_label
 TACT@800932E0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@800932E8	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@800932F0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
@@ -1625,9 +1625,9 @@ TACT@80093334	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 
 TACT@8009333C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@80093344	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@8009334C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093354	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093360	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093364	tact_label	ra=TACT:800B8614	battle_n_move
+TACT@80093354	tact_timer	hand	TACT timer plate title 残り時間 (T145, tact_timer.png): split off tact_label
+TACT@80093360	tact_time_unit	hand	TACT timer 分/秒 after the digits (T1, tact_timer.png): split off tact_label
+TACT@80093364	tact_time_unit	hand	TACT timer 分/秒 after the digits (T1, tact_timer.png): split off tact_label
 TACT@8009337C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@80093388	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@80093394	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
@@ -1638,34 +1638,34 @@ TACT@80093424	tty	ra=TACT:800B6398	game_over
 TACT@80093448	tty	static:tty	every code ref is a printf argument
 TACT@8009348C	tty	ra=TACT:800ADEAC	game_over
 TACT@8009348C	tty	ra=TACT:800B6538	game_over
-TACT@80093524	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@8009353C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093554	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093570	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@8009358C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800935A8	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800935C4	tact_label	ra=TACT:800B8614	tact_tut_menu
-TACT@800935E0	tact_label	ra=TACT:800B8614	tact_tut_menu
-TACT@80093600	tact_label	ra=TACT:800B8614	tact
-TACT@8009361C	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093628	tact_label	ra=TACT:800B8614	game_over
-TACT@80093644	tact_label	ra=TACT:800B8614	tact
-TACT@80093660	tact_label	ra=TACT:800B8614	tact
-TACT@8009367C	tact_label	ra=TACT:800B8614	tact
-TACT@80093694	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@800936B4	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@800936C8	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@800936E4	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@800936FC	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093718	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093730	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@8009373C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093754	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093764	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80093784	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800937A0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800937B4	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800937D0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
+TACT@80093524	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@8009353C	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093554	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093570	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@8009358C	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800935A8	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800935C4	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800935E0	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093600	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@8009361C	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093628	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093644	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093660	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@8009367C	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093694	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800936B4	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800936C8	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800936E4	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800936FC	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093718	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093730	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@8009373C	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093754	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093764	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@80093784	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800937A0	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800937B4	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
+TACT@800937D0	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
 TACT@80093808	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@80093814	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 ZMAP@80091254	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring

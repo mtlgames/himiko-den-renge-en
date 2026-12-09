@@ -2,9 +2,38 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 20: 31 measured groups in docs/boxes.tsv, `boxes_text.py check`
-  13 problems left, all "no box row": card_slot choice council_help equip_desc equip_item gift_name kaku_skill
-  memcard_msg save_slot spell_name tact_label tact_msg tact_result; next: measure those).
+- **Phase:** 5. Engine spike in progress (session 21: 47 rows in docs/boxes.tsv, `boxes_text.py check` 6 problems
+  left, all "no box row": council_help equip_desc spell_name tact_label tact_msg tact_result; leads below).
+- **Session 21:** measured (shots in `docs/screenshots/phase5/`, run dirs `work/qa/warp/m5_*`):
+  - choices: op 87 = one centred box sized from the longest option (`choice` 32: `--qa` test in `m5_chr04q`, a
+    32-byte option draws clean, 40 bytes break the frame; scene `chr_04_1 --var "POKE='v3.1=14'"`, choice at
+    f11064). Op C0 = three fixed-width plates from x = the op's first arg (0x64 x42, 0x8C x2, 0xA6 x7) to x+152:
+    new group `choice_plate` 23 (ids `.0 .1 .2`, `boxes_text.text_rows`, test
+    `test_op_c0_options_are_plates_and_op_87_options_a_box`; a 32-char option draws no plates, 24 draws; scene
+    `chr_10_1 --var "POKE='v3.1=4'"`, plates f10856; stop the mash there with `--var "PRESS='30 -;6 circle;600 -'"
+    --var PRESS_AT=1368`). CHR_* scripts open with a section table `01 14 10 01 00 00 29 10 VV ..` = v3.1 == VV.
+  - save list (menu_save f3750, `save_list.png`): card_slot 26, save_slot 24 (auto-sized box); memcard_msg 42 = the
+    card_msg box; kaku_skill = the callout box (K325 is a kaku_skill string) 40.
+  - gift_name dropped: the 贈り物 receiver label (EVENT 0x800B11E4 via draw wrapper 0x8009D6F8, ra 8009D734 now
+    `skip`) is never on screen, even a 7-char `--qa` name (`gift_name_qa.png`); removed from the name-table range.
+  - equipped items show when RAM 0x800609E0+char holds an item id < 0x2D (EVENT 0x800AB1F4; table 0x800BAA0C):
+    `warp.py evmode2 --var "POKE='0x80060119=2,0x800609E0=1,0x800609E1=2'"` (`m5_equip3`, `equip_items.png`):
+    equip_item 20 (brush stroke grows with the name; past 12 cells needs a `--qa` test).
+  - TACT split off `tact_label` by hand rows (58): tact_help 28, tact_cmd 4 (fixed cross spots: English needs
+    engine work or 4-cell words), tact_confirm 20 (`tact_tut_defeat` f22560), tact_terrain 12, tact_cost 10,
+    tact_timer 8, tact_time_unit 2 (分/秒). Shots: `tact_cross.png`, `tact_terrain.png`, `tact_units.png`,
+    `tact_timer.png`, `tact_retreat.png`.
+  - Left, with leads: **tact_label** still holds EXE names/titles (unit name plate and unit-list rows: 12 cells,
+    `tact_units.png`), 無し/不明 (unit-list row, 12) and unseen TACT strings: 方術 effect lines 800911B0..8009130C
+    (26 cells) + －－－－－, item commands 使う/食べる/捨てる/壊す (800933xx), 位置/十字釦/サイズ/△・□, ＰＡＵＳＥ/＊戦闘＊/
+    勝ち/負け/引分け, ヘルプＯＮ/ＯＦＦ. The tutorial and `battle_n_move` routes never open the 道具/方術 panels (the
+    tutorial unit has none): write a route in a real battle with a general who has spells/items (select the unit
+    first, then the cross), then split these by hand rows and set tact_label = 12. **spell_name** (EXE 方術 list,
+    12) is in that 方術 panel. **tact_result** (方術を修得！/完勝/突破/提案/天運) = a TACT win screen; **tact_msg**
+    (enemy entrance/retreat lines, \n rows) = a battle with that enemy. **equip_desc**/**council_help**: the 装備
+    item list (L2 sorts it, START ends) opens from an item slot; the owned-item array is not found yet (only the
+    equipped bytes at 0x800609E0).
+  - build/ is the plain marker build again (disc 2 rebuilt after the `--qa` tests, sha1 12ffce9d…).
 - **Session 20:** e_00_h00 probe re-run to the end (no `ra:?:` keys left; `groups --fresh` 2,667 rows). `groups`:
   a hand row is now really the last word: the string's probe rows are dropped too (test
   `test_a_hand_row_replaces_the_probe_rows_of_its_string`). Hand rows: KAKU fighter table 80092CEC..80093540 split
@@ -142,7 +171,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  0. (session 20: done for e_00_h00; see Session 20 for the 13 groups left and their leads.) Older notes on
+  0. Measure the 6 groups left (Session 21 "Left, with leads"), then `boxes_text.py check` exits 0. Older notes on
      where to measure (probe scene in bin_groups.tsv col 4):
      equip_item/equip_desc/equip_name (evmode2 f9605: the list panels were empty in the 300-frame shots, so run
      with `--shot-every 10` around f9600 and open an item), gift_list/gift_name (menu_gift_list), card_slot/save_slot/
