@@ -3,7 +3,7 @@
 Minor review findings, deferred to one pass at the end of phase 6 (`references/translation.md` §Review). Tick each
 `[x]`: fixed, or `waived: reason`. The release script refuses to run while a line is unticked.
 
-## b001 (review work/qa/review/b001.review.md)
+## b001 (review docs/reviews/b001.review.md)
 - [ ] EVENT0/A_00@00FB1 - "the royal girls" drops "blood"; split the box: "...you'll meet the girls of royal blood!"
 - [ ] EVENT0/A_00@010DB - "can become her" awkward; "Only an exceptional woman recognized by the gods of Yamatai can become the Himiko."
 - [ ] EVENT0/A_00@00C66 - ひみこぉ？ double take: "Himikooo?"
@@ -15,9 +15,9 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] EVENT0/A_00@0026D - "descended" missing: "a Messenger of the Gods, who descended from another world"
 
 ## Wave 1 reviews (Minor sections of each report; tick each line inside the report's list as you go)
-- [ ] work/qa/review/b002.review.md Minors (b002-b004, 16)
-- [ ] work/qa/review/b005.review.md Minors (b005, b006, b008, 12)
-- [ ] work/qa/review/b009.review.md Minors (b009, b010, b014, 19)
-- [ ] work/qa/review/b015.review.md Minors (b015-b017, 17)
-- [ ] work/qa/review/b018.review.md Minors (b018-b020, 36)
-- [ ] work/qa/review/b021.review.md Minors (b021, b024, b025, 16)
+- [ ] docs/reviews/b002.review.md Minors (b002-b004, 16)
+- [ ] docs/reviews/b005.review.md Minors (b005, b006, b008, 12)
+- [ ] docs/reviews/b009.review.md Minors (b009, b010, b014, 19)
+- [ ] docs/reviews/b015.review.md Minors (b015-b017, 17)
+- [ ] docs/reviews/b018.review.md Minors (b018-b020, 36)
+- [ ] docs/reviews/b021.review.md Minors (b021, b024, b025, 16)

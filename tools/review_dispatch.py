@@ -3,7 +3,7 @@
     python -X utf8 tools/review_dispatch.py b002 b003 ... [--per 3] [--jobs 3] [--spec claude:claude-opus-5-5:high]
 
 Each review gets docs/reviewer-brief.md, glossary.md, docs/style-reference.md, the translators' reports and the
-pairs file (tools/pairs.py) for --per batches; the report lands in work/qa/review/<first>.review.md. A group whose
+pairs file (tools/pairs.py) for --per batches; the report lands in docs/reviews/<first>.review.md. A group whose
 report exists is skipped. Read each report, fix Critical/Important, put Minors in docs/polish.md.
 """
 import argparse
@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
-OUT = ROOT / "work/qa/review"
+OUT = ROOT / "work/qa/review"  # pairs/prompts (scratch)
+REPORTS = ROOT / "docs/reviews"  # the reports themselves are kept: docs/polish.md points at their Minors
 
 
 def fenced(title, text):
@@ -47,7 +48,7 @@ def run(group, spec):
              "## Style reference\n" + (ROOT / "docs/style-reference.md").read_text(encoding="utf-8"),
              "## Synopsis\n" + (ROOT / "docs/synopsis.md").read_text(encoding="utf-8"),
              fenced("Translator reports", reports[:20000]), fenced("Pairs file", pairs.read_text(encoding="utf-8"))]
-    out = OUT / f"{group[0]}.review.md"
+    out = REPORTS / f"{group[0]}.review.md"
     r = subprocess.run([sys.executable, "-X", "utf8", str(script), spec,
                         "--out", str(out)], input="\n\n".join(parts).encode("utf-8"), cwd=ROOT,
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
@@ -66,7 +67,8 @@ def main():
         sys.exit(f"bad batch names {bad}")
     OUT.mkdir(parents=True, exist_ok=True)
     groups = [a.batches[i:i + a.per] for i in range(0, len(a.batches), a.per)]
-    groups = [g for g in groups if not (OUT / f"{g[0]}.review.md").exists()]
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    groups = [g for g in groups if not (REPORTS / f"{g[0]}.review.md").exists()]
     with ThreadPoolExecutor(a.jobs) as pool:
         ok = sum(pool.map(lambda g: run(g, a.spec), groups))
     print(f"ALL DONE: {ok}/{len(groups)} reports")
