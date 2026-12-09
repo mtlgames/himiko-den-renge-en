@@ -43,6 +43,10 @@
   the map lists do not go through it. Probe `tools/lua/probe_strings.lua` (read breakpoints over the string
   ranges, LuaJIT: keep addresses positive) logs the first read of each string start per caller `ra`;
   `tools/boxes_text.py groups` turns those logs into `docs/bin_groups.tsv`.
+- Glyph lookup EXE 0x8001C5C4(a0 = character code; called by both drawers, 0x8001CB00 and 0x8001CC74): the
+  leftover-Japanese probe `tools/lua/probe_glyph.lua` hooks it and logs every Shift-JIS / half-width kana text
+  drawn, per caller chain; `tools/glyphscan.py` decodes a tour's logs (marker tour: `warp.py --all --build
+  --debugger --probe tools/lua/probe_glyph.lua`). Text drawn as graphics does not pass through it.
 
 ## Disc layout: grown files
 

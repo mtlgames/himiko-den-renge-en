@@ -2,8 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 23: 58 rows in docs/boxes.tsv, `boxes_text.py check` exits 0;
-  left: 3 STATIC rows to shoot, Next 1 probe re-run on 5 scenes, Next 4 marker tour, then phase 5 is done).
+- **Phase:** 5. Engine spike in progress (gate green: `boxes_text.py check` exits 0; left: finish the marker tour,
+  Next 4: 198 of 241 scenes still to scan; then phase 5 is done).
+- **Session 24:**
+  - New leftover-Japanese probe `tools/lua/probe_glyph.lua` (hooks the glyph lookup EXE 0x8001C5C4, logs every
+    Shift-JIS / half-width kana text drawn per caller chain) + `tools/glyphscan.py` (decodes the logs ->
+    `work/qa/glyphscan.tsv`, exit 1 if any; `tests/test_glyphscan.py`). On the original disc (`a_00_0`) it logs the
+    dialogue, so it works; ~1 min per 12,000-frame scene under `--debugger`. Text drawn as graphics is not seen.
+  - Marker tour `warp.py --all --build --debugger --jobs 2 --probe tools/lua/probe_glyph.lua` was **killed by Claude
+    Code for low host memory after 43 scenes** (battle_e_kaku, battle_n_move, game_over, load2/3, menu_*; the
+    old probe_strings logs of every scene were copied to `work/qa/probe_logs_s23/` first). Scenes still to scan =
+    every `work/qa/warp/<scene>/log.txt` without the line `probe_glyph: on`: run those with `--jobs 1`, nothing else
+    open, in batches of ~40 (the 21 `e_00_*` variants are 48,000 frames, ~4 min each).
+  - Result so far: only one Japanese text, `会議　　城` (save title) in every save/load list (chain EXE 8001DDB0 <-
+    8001DA28, frames 2600/3751/5202). It is EXE@80010EB0 `会議　　` + EXE@800600FC `　城` (castle name), most likely
+    read from the save on the test cards, which the original game wrote (all `edit_*.mcd` come from evmode7). Check
+    in phase 7/8 with a save made in the English build; the card header title (BIOS card manager) must stay
+    Shift-JIS, so it may need full-width letters there.
+  - The 3 STATIC rows (tact_popup, tact_msg, spell_name) carry to phase 8 coverage (code evidence in session 23).
+    Next 1 (probe re-run) is done apart from evmode1 (open bug 1: runs to f10450).
 - **Session 23:** (run dirs `work/qa/warp/m5_*`; routes in `work/qa/m5_*_press.txt`)
   - warp.lua PRESS step `*ITEMS` = poke ITEMS once (log `press poke`), next to `!ITEMS` (every frame).
   - **equip_desc 28 / council_help 32** (`equip_list.png`, m5_equip4 p19): the 装備 item list opens on evmode2 with
@@ -241,7 +258,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   3. `docs/boxes.tsv`: one row per group (event = self 32, 3 rows, `torture_ruler.png`; choice; each bin group:
      line_max from a zoomed marker shot; in place the marker fills the JP width, so wider budgets need a `--qa`
      relocation test in phase 7: note them as JP-width). `boxes_text.py check` must exit 0.
-  4. Marker tour over all scenes (`warp.py --all --build --jobs 2`, no debugger) for anything still Japanese.
+  4. Marker tour over all scenes for anything still Japanese: with `--debugger --probe tools/lua/probe_glyph.lua`
+     (session 24: 43 done, see there), then `python -X utf8 tools/glyphscan.py` over every run; extract or explain
+     each chain it lists.
 - **Done (phase 4):** `tools/extract.py dump|check`, codecs `tools/codec.py`, format `docs/text-format.md`, findings
   in `docs/re/text.md` §Extraction. `script/eve/` 145 JSON (one per unique script; `copies` = every disc path with
   the same bytes): 37,827 lines, 500 choices, 30 printf. `script/bin/` 1,796 EXE/overlay strings with `refs` (pointer
