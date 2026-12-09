@@ -604,7 +604,7 @@
    "id": "EVENT1/FIE_C_03@01121",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, sir!{wait}",
+   "en": "Right!{wait}",
    "spk": "0A:0099"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT1/FIE_C_03@01620",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, sir!{wait}",
+   "en": "Yes!{wait}",
    "spk": "03:0037"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT1/FIE_C_03@02A3F",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Ehehe.{wait}",
+   "en": "Hehe.{wait}",
    "spk": "03:0038"
   },
   {
@@ -3054,7 +3054,7 @@
    "id": "EVENT1/FIE_C_03@0423A",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Yes.{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -3313,7 +3313,7 @@
    "id": "EVENT1/FIE_C_03@047BC",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Yes, ma'am.{wait}",
    "spk": "0A:009B"
   },
   {
@@ -3859,7 +3859,7 @@
    "id": "EVENT1/FIE_C_03@0529A",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, sir!{wait}",
+   "en": "Yes!{wait}",
    "spk": "03:0037"
   },
   {

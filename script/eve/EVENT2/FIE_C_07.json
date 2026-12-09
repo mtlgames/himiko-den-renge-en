@@ -1829,7 +1829,7 @@
    "id": "EVENT2/FIE_C_07@02B95",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "What the...?{wait}",
+   "en": "What do you want?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2473,7 +2473,7 @@
    "id": "EVENT2/FIE_C_07@03918",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "What the...?{wait}",
+   "en": "What?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -2767,7 +2767,7 @@
    "id": "EVENT2/FIE_C_07@03EC9",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Yes, ma'am.{wait}",
    "spk": "13:FFFF"
   },
   {

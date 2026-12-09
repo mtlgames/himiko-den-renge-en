@@ -1164,7 +1164,7 @@
    "id": "EVENT0/A_00@01977",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Understood.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1528,7 +1528,7 @@
    "id": "EVENT0/A_00@0202E",
    "kind": "line",
    "jp": "はあ……{wait}",
-   "en": "Uh-huh...{wait}",
+   "en": "Um... okay...{wait}",
    "spk": "15:0126"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT0/A_00@0207E",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, sir!{wait}",
+   "en": "Yes, likewise!{wait}",
    "spk": "15:0126"
   },
   {

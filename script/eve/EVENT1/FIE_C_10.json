@@ -296,7 +296,7 @@
    "id": "EVENT1/FIE_C_10@00D89",
    "kind": "line",
    "jp": "ええ……{wait}",
-   "en": "All right...{wait}",
+   "en": "Yes...{wait}",
    "spk": "09:008C"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT1/FIE_C_10@00E9E",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Very well.{wait}",
    "spk": "09:0098"
   },
   {
@@ -1115,7 +1115,7 @@
    "id": "EVENT1/FIE_C_10@01E84",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Yes, ma'am.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2578,7 +2578,7 @@
    "id": "EVENT1/FIE_C_10@03E76",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...I am.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2802,7 +2802,7 @@
    "id": "EVENT1/FIE_C_10@042D3",
    "kind": "line",
    "jp": "そう？{wait}",
-   "en": "Yeah?{wait}",
+   "en": "Aren't they?{wait}",
    "spk": "13:FFFF"
   },
   {

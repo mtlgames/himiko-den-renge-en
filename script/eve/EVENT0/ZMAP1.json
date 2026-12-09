@@ -191,7 +191,7 @@
    "id": "EVENT0/ZMAP1@007CD",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Understood.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT0/ZMAP1@00E84",
    "kind": "line",
    "jp": "はあ……{wait}",
-   "en": "Uh-huh...{wait}",
+   "en": "Um... okay...{wait}",
    "spk": "15:0126"
   },
   {
@@ -576,7 +576,7 @@
    "id": "EVENT0/ZMAP1@00ED4",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, sir!{wait}",
+   "en": "Yes, likewise!{wait}",
    "spk": "15:0126"
   },
   {
@@ -3936,7 +3936,7 @@
    "id": "EVENT0/ZMAP1@05797",
    "kind": "line",
    "jp": "そうか？{wait}",
-   "en": "Really?{wait}",
+   "en": "You think so?{wait}",
    "spk": "13:FFFF"
   },
   {

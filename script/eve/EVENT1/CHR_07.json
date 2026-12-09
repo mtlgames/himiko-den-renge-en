@@ -128,7 +128,7 @@
    "id": "EVENT1/CHR_07@008B8",
    "kind": "line",
    "jp": "そうか？{wait}",
-   "en": "Really?{wait}",
+   "en": "Does it?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1101,7 +1101,7 @@
    "id": "EVENT1/CHR_07@03150",
    "kind": "line",
    "jp": "そうか？{wait}",
-   "en": "Really?{wait}",
+   "en": "You think so?{wait}",
    "spk": "13:FFFF"
   },
   {

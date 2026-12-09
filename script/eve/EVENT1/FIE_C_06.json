@@ -1115,7 +1115,7 @@
    "id": "EVENT1/FIE_C_06@01E68",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Yeah.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -4412,7 +4412,7 @@
    "id": "EVENT1/FIE_C_06@061F2",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "What the...?{wait}",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4762,7 +4762,7 @@
    "id": "EVENT1/FIE_C_06@06945",
    "kind": "line",
    "jp": "……はい{wait}",
-   "en": "...Yes, sir.{wait}",
+   "en": "...Right.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4881,7 +4881,7 @@
    "id": "EVENT1/FIE_C_06@06BCD",
    "kind": "line",
    "jp": "ああ、わかったよ{wait}",
-   "en": "Okay, okay, I get it.{wait}",
+   "en": "Yeah, will do.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5539,7 +5539,7 @@
    "id": "EVENT1/FIE_C_06@0790B",
    "kind": "line",
    "jp": "そう？{wait}",
-   "en": "Yeah?{wait}",
+   "en": "Ya think so?{wait}",
    "spk": "36:01C3"
   },
   {
