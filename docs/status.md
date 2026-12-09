@@ -2,8 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 16: probe tour re-run on 28 of 44 scenes, callers named in
-  docs/bin_callers.tsv; 16 scenes left to re-probe, then fill docs/boxes.tsv).
+- **Phase:** 5. Engine spike in progress (session 17: unseen bin strings 1,152 -> 693 by a static TTY rule and
+  hand ranges; probe re-run batch 1 was running at hand-off; then the rest of the unseen strings and docs/boxes.tsv).
+- **Session 17:** `boxes_text.py groups` now adds, after probe and table rows: (1) `static:tty` = every code ref
+  loads the string into a0 right before a jal to the BIOS printf stub (EXE 0x8002FEC4, found by its A0:3F words)
+  or TACT's debug printf (55 strings, all debug dumps; `test_tty_only_needs_the_string_in_a0_up_to_a_printf_jal`);
+  (2) `range:` rows from the new hand file `docs/bin_ranges.tsv` (BIN lo hi groups reason), which fill only strings
+  no probe, table or printf rule reached. Groups `tty`, `debug`, `nontext` are left out of the gate (`NOT_DRAWN`;
+  the marker build still writes them, so the phase-8 marker tour shows any that are drawn after all). Ranges done:
+  all of KAKU (name/skill table 80092CEC..80093540 -> kaku_name+kaku_skill, help 80091CA4.. -> kaku_help, debug
+  menus/dumps -> debug, glyph list 80091340 -> nontext) and EXE 8001033C..80011624 (memcard/disc messages ->
+  new group `memcard_msg`, save file list -> new `save_slot`, both still need a scene and a shot). Static
+  same-function inference was tried (scratch) and dropped: only ~29 hits, some wrong.
+  Probe batch 1 (`game_over tact_tut_menu tact_tut_defeat title_menu a_00_0 zmap1_0 n0_1 n1_1 n2_1`) was started
+  in the background at 12:10; game_over finished (631 `bt=` lines). Check which of the 9 logs have `bt=`
+  (`grep -c bt= work/qa/warp/<scene>/log.txt`) and re-run the ones without.
 - **Session 16:** probe re-run (`--jobs 1`, batches) on load2..battle_e_kaku (25 scenes, all ok, ~1.5 min each);
   Claude Code reaped the second batch for low host memory before `game_over`. `docs/bin_callers.tsv` now names 33
   groups (equip_item/desc/name, gift_list, council_msg, menu_list/title, card_msg/slot, tact_label, kaku_skill/
@@ -81,6 +94,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `warp.py <scenes> --build --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var
      "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with `--frames 10450` (open bug 1).
      Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be `BIN:ADDR`, no `?:`).
+     Then hand ranges for what is still unseen (693 at session 17: ZMAP ~270, TACT ~130, EVENT ~85, EXE 8001122C..
+     800606xx name/class/magic tables): list them with the scratch approach (id + jp per binary, minus groups, tty
+     and ranges), read the blocks, add `docs/bin_ranges.tsv` rows. Leads: EXE 80060618..80060790 magic short names
+     with placeholders 魔法01-29; EXE 80011AA4..80011BA4 方術 names; EXE 8001122C..80011368 class/enemy titles;
+     TACT 800920F4.. `EVENT:兎音逃げ(z0261){0A}` labels are TTY but the dialogue between them is drawn.
      Name the new callers in `docs/bin_callers.tsv` (`ra<TAB>group`, `skip` for copies/compares that are not
      drawing). Strings never read: debug (`status: debug` with a reason) or find their scene.
      Known weak spots: the backtrace is 6 stack words, often stale (sprintf frames: `EXE:80046AA4`, `EXE:800425E4`,

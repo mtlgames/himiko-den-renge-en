@@ -100,6 +100,71 @@ def code_owner(addr, call, words):
     return f"{owners[0] if len(owners) == 1 else '?'}:{addr}"
 
 
+def word_at(words, name, a):
+    base, foff, data = words[name]
+    o = a - base + foff
+    return int.from_bytes(data[o:o + 4], "little") if foff <= o <= len(data) - 4 else None
+
+
+def jal_target(w, a):
+    return ((a + 4) & 0xF0000000) | ((w & 0x3FFFFFF) << 2) if w is not None and w >> 26 == 3 else None
+
+
+def printf_stubs(words):
+    """Addresses of the EXE's BIOS printf stub (li t2,0xA0; jr t2; li t1,0x3F): what it prints goes to the TTY."""
+    base, foff, data = words["EXE"]
+    return {a for a in range(base, base + len(data) - foff - 8, 4)
+            if [word_at(words, "EXE", a + k) for k in (0, 4, 8)] == [0x240A00A0, 0x01400008, 0x2409003F]}
+
+
+# printf-only callees besides the BIOS stub (docs/bin_callers.tsv `tty` rows say how each was found)
+TTY_FUNCS = {("TACT", 0x800ADDD0)}   # TACT debug printf: sprintf, then BIOS printf A0:3F
+
+
+def writes_a0(w):
+    op = w >> 26
+    if op == 0:
+        return (w >> 11) & 31 == 4
+    return (0x08 <= op <= 0x0F or 0x20 <= op <= 0x26) and (w >> 16) & 31 == 4
+
+
+def lui_consumer(words, name, ref):
+    """The function a lui/addiu ref's string goes to as its first argument: the low half must load a0 and the next
+    jal (12 instructions on) must come before anything else writes a0, its delay slot included. None otherwise (the
+    address goes to another argument, a store, a table)."""
+    lo = int(ref.split("+")[-1], 16)
+    w = word_at(words, name, lo)
+    if w is None or (w >> 16) & 31 != 4 or w >> 26 not in (0x09, 0x0D):
+        return None
+    for k in range(4, 48, 4):
+        w = word_at(words, name, lo + k)
+        t = jal_target(w, lo + k)
+        if t:
+            slot = word_at(words, name, lo + k + 4)
+            return None if slot is None or writes_a0(slot) else t
+        if w is None or writes_a0(w):
+            return None
+    return None
+
+
+def tty_only(e, name, words, stubs):
+    """True when every code ref of the string hands it straight to a printf (BIOS A0:3F stub or TTY_FUNCS) and no
+    pointer table holds it: printed to the TTY, never drawn."""
+    refs = [r.split("@") for r in e.get("refs", [])]
+    if not refs:
+        return False
+    for kind, at in refs:
+        owner = name
+        if kind.startswith("exe:"):
+            owner, kind = "EXE", kind[4:]
+        if kind != "lui" or owner not in words:
+            return False
+        t = lui_consumer(words, owner, at)
+        if not (t in stubs or (owner, t) in TTY_FUNCS or ("EXE", t) in TTY_FUNCS):
+            return False
+    return True
+
+
 def read_logs(dirs):
     """[(id, ra, scene, backtrace)] from probe_strings.lua TEXT lines in each LOGDIR/**/log.txt (a marker build's
     run): a read counts for the string whose marker bytes (marker_heads) match the bytes logged, so another overlay's
@@ -145,6 +210,24 @@ def load_groups():
     return out
 
 
+RANGES = ROOT / "docs/bin_ranges.tsv"
+# groups never drawn in the shipping game: left out of the width gate (still written by the marker build, so a
+# marker tour shows any that turn out to be drawn)
+NOT_DRAWN = {"tty", "debug", "nontext"}
+
+
+def hand_ranges():
+    """{binary: [(lo, hi, [group, ...], reason)]} from docs/bin_ranges.tsv (BIN lo hi groups reason; groups
+    comma-separated, first matching range wins)."""
+    out = {}
+    if RANGES.exists():
+        for ln in RANGES.read_text(encoding="utf-8").splitlines():
+            if ln.strip() and not ln.startswith("#"):
+                name, lo, hi, groups, reason = ln.split("\t")[:5]
+                out.setdefault(name, []).append((int(lo, 16), int(hi, 16), groups.split(","), reason))
+    return out
+
+
 def ptr_tables(min_len=3, max_stride=0x10):
     """[[id, ...]]: runs of pointer words (`ptr@` refs) in one binary at a constant stride (a pointer array, or one
     field of an array of records): the strings of one table are drawn by the same code, so a probed member stands
@@ -184,7 +267,7 @@ def cmd_groups(a):
         for ln in GROUPS.read_text(encoding="utf-8").splitlines():
             if ln and not ln.startswith("#"):
                 c = ln.split("\t")
-                if c[2] == "hand" or not (a.fresh or c[2].startswith("table:")):   # table rows: re-derived
+                if c[2] == "hand" or not (a.fresh or c[2].startswith(("table:", "static:", "range:"))):   # re-derived
                     rows[(c[0], c[2])] = c
     for eid, ra, scene, bt in read_logs(a.logdir):
         ra = caller_key(ra, bt, names)
@@ -206,7 +289,22 @@ def cmd_groups(a):
             for seed in seeds:   # one row per (string, group): the first seed in that group names it
                 for group, r in probed[seed].items():
                     rows.setdefault((eid, f"table:{group}"), [eid, group, f"table:{seed}", r[3]])
-    head = ("# id\tgroup\thow\tscene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, "
+    words = code_words()
+    stubs = printf_stubs(words)
+    have = {r[0] for r in rows.values()}
+    for name, e in bin_entries():
+        if e["id"] not in have and tty_only(e, name, words, stubs):
+            rows[(e["id"], "static:tty")] = [e["id"], "tty", "static:tty", "every code ref is a printf argument"]
+    have = {r[0] for r in rows.values()}
+    ranges = hand_ranges()
+    for name, e in bin_entries():   # hand ranges fill only strings not probed, in no probed table, not tty
+        if e["id"] not in have:
+            for lo, hi, groups, reason in ranges.get(name, []):
+                if lo <= int(e["id"].split("@")[1], 16) <= hi:
+                    for g in groups:
+                        rows[(e["id"], f"range:{g}")] = [e["id"], g, f"range:{lo:08X}", reason]
+                    break
+    head =("# id\tgroup\thow\tscene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, "
             "reason in scene)\n")
     GROUPS.write_text(head + "".join("\t".join(r) + "\n" for _, r in sorted(rows.items())), encoding="utf-8")
     print(f"{GROUPS}: {len(rows)} rows, {len({r[0] for r in rows.values()})} strings")
@@ -224,8 +322,8 @@ def text_rows():
                 rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, jp, en))
     groups = load_groups()
     for _, e in bin_entries():
-        # group tty: printed to the TTY only (TACT's debug printf 0x800ADDD0 -> BIOS A0:3F), never drawn, like op F5
-        drawn = [g for g in groups.get(e["id"], ["bin:unseen"]) if g != "tty"]
+        # tty (printed to the TTY only, like op F5), debug, nontext: never drawn (NOT_DRAWN)
+        drawn = [g for g in groups.get(e["id"], ["bin:unseen"]) if g not in NOT_DRAWN]
         for k, g in enumerate(drawn):
             rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, e["jp"], e.get("en", "")))
     return rows

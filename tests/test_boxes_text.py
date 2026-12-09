@@ -57,6 +57,30 @@ def test_code_owner_tells_overlays_apart():
     assert boxes_text.code_owner("8009CDDC", "FFFFFFFF", words) == "?:8009CDDC"
 
 
+def _code(base, ws):
+    return {"EXE": (base, 0, b"".join(w.to_bytes(4, "little") for w in ws))}
+
+
+def test_tty_only_needs_the_string_in_a0_up_to_a_printf_jal():
+    """A string counts as TTY-only when its address goes to a0 and the next jal is the BIOS printf stub; another
+    argument register, a0 overwritten before the call, or a jal elsewhere keep it in the gate."""
+    stub = [0x240A00A0, 0x01400008, 0x2409003F]
+    jal_stub = 0x0C000000 | ((0x80000000 + 0x40) >> 2) & 0x3FFFFFF   # stub at base + 0x40
+    lui, addiu_a0, addiu_a1, nop = 0x3C028009, 0x24441234, 0x24451234, 0
+    words = _code(0x80000000, [lui, addiu_a0, nop, jal_stub, nop] + [nop] * 11 + stub)
+    stubs = boxes_text.printf_stubs(words)
+    assert stubs == {0x80000040}
+    e = {"refs": ["lui@80000000+80000004"]}
+    assert boxes_text.tty_only(e, "EXE", words, stubs)
+    for ws in ([lui, addiu_a1, nop, jal_stub, nop],                 # string in a1 (a sprintf format, a draw arg)
+               [lui, addiu_a0, 0x24040000, jal_stub, nop],          # a0 overwritten before the call
+               [lui, addiu_a0, nop, jal_stub, 0x24040000],          # ... or in the delay slot
+               [lui, addiu_a0, nop, 0x0C000000, nop]):              # jal elsewhere
+        words = _code(0x80000000, ws + [nop] * 11 + stub)
+        assert not boxes_text.tty_only(e, "EXE", words, stubs), ws
+    assert not boxes_text.tty_only({"refs": ["ptr@80000010"]}, "EXE", words, stubs)
+
+
 def test_caller_key_climbs_past_wrappers():
     names = {"8009CDDC": "up", "800306D0": "up"}
     assert boxes_text.caller_key("800A0000", ("80091234",), names) == "800A0000"

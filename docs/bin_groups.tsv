@@ -1,5 +1,11 @@
 # id	group	how	scene (tools/boxes_text.py groups: probe_strings.lua reads; hand rows: how = hand, reason in scene)
 EVENT@80091D10	council_msg	ra=EVENT:8009EA08	evmode4
+EVENT@80091E28	tty	static:tty	every code ref is a printf argument
+EVENT@80091E3C	tty	static:tty	every code ref is a printf argument
+EVENT@80091E50	tty	static:tty	every code ref is a printf argument
+EVENT@80091E88	tty	static:tty	every code ref is a printf argument
+EVENT@80091EF4	tty	static:tty	every code ref is a printf argument
+EVENT@800921A0	tty	static:tty	every code ref is a printf argument
 EVENT@800922C4	equip_desc	table:EVENT@80092D58	evmode2
 EVENT@800922C4	equip_item	table:EVENT@80092D8C	evmode2
 EVENT@800922C4	ra:?:800306D0	table:EVENT@80092D8C	n1_1
@@ -314,148 +320,125 @@ EVENT@80093340	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@8009334C	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@8009335C	gift_list	ra=EVENT:8009D7A0	menu_gift_list
 EVENT@80093370	gift_list	ra=EVENT:8009D7A0	evmode5
+EXE@8001033C	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
+EXE@80010378	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
+EXE@800103A4	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
+EXE@800105A8	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
+EXE@800105B8	debug	range:8001033C	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
 EXE@800106B8	menu_list	table:EXE@80010850	load2
 EXE@800106B8	menu_title	table:EXE@80010868	load2
-EXE@800106B8	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106B8	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106C4	menu_list	table:EXE@80010850	load2
 EXE@800106C4	menu_title	table:EXE@80010868	load2
-EXE@800106C4	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106C4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106D0	menu_list	table:EXE@80010850	load2
 EXE@800106D0	menu_title	table:EXE@80010868	load2
-EXE@800106D0	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106D0	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106DC	menu_list	table:EXE@80010850	load2
 EXE@800106DC	menu_title	table:EXE@80010868	load2
-EXE@800106DC	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106DC	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106E8	menu_list	table:EXE@80010850	load2
 EXE@800106E8	menu_title	table:EXE@80010868	load2
-EXE@800106E8	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106E8	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800106F4	menu_list	table:EXE@80010850	load2
 EXE@800106F4	menu_title	table:EXE@80010868	load2
-EXE@800106F4	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800106F4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010700	menu_list	table:EXE@80010850	load2
 EXE@80010700	menu_title	table:EXE@80010868	load2
-EXE@80010700	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010700	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001070C	menu_list	table:EXE@80010850	load2
 EXE@8001070C	menu_title	table:EXE@80010868	load2
-EXE@8001070C	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@8001070C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010718	menu_list	table:EXE@80010850	load2
 EXE@80010718	menu_title	table:EXE@80010868	load2
-EXE@80010718	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010718	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010724	menu_list	table:EXE@80010850	load2
 EXE@80010724	menu_title	table:EXE@80010868	load2
-EXE@80010724	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010724	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010730	menu_list	table:EXE@80010850	load2
 EXE@80010730	menu_title	table:EXE@80010868	load2
-EXE@80010730	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010730	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001073C	menu_list	table:EXE@80010850	load2
 EXE@8001073C	menu_title	table:EXE@80010868	load2
-EXE@8001073C	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@8001073C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010748	menu_list	table:EXE@80010850	load2
 EXE@80010748	menu_title	table:EXE@80010868	load2
-EXE@80010748	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010748	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010754	menu_list	table:EXE@80010850	load2
 EXE@80010754	menu_title	table:EXE@80010868	load2
-EXE@80010754	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010754	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010760	menu_list	table:EXE@80010850	load2
 EXE@80010760	menu_title	table:EXE@80010868	load2
-EXE@80010760	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010760	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001076C	menu_list	table:EXE@80010850	load2
 EXE@8001076C	menu_title	table:EXE@80010868	load2
-EXE@8001076C	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@8001076C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010778	menu_list	table:EXE@80010850	load2
 EXE@80010778	menu_title	table:EXE@80010868	load2
-EXE@80010778	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010778	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010784	menu_list	table:EXE@80010850	load2
 EXE@80010784	menu_title	table:EXE@80010868	load2
-EXE@80010784	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010784	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010790	menu_list	table:EXE@80010850	load2
 EXE@80010790	menu_title	table:EXE@80010868	load2
-EXE@80010790	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010790	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001079C	menu_list	table:EXE@80010850	load2
 EXE@8001079C	menu_title	table:EXE@80010868	load2
-EXE@8001079C	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@8001079C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107A8	menu_list	table:EXE@80010850	load2
 EXE@800107A8	menu_title	table:EXE@80010868	load2
-EXE@800107A8	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107A8	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107B4	menu_list	table:EXE@80010850	load2
 EXE@800107B4	menu_title	table:EXE@80010868	load2
-EXE@800107B4	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107B4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107C0	menu_list	table:EXE@80010850	load2
 EXE@800107C0	menu_title	table:EXE@80010868	load2
-EXE@800107C0	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107C0	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107CC	menu_list	table:EXE@80010850	load2
 EXE@800107CC	menu_title	table:EXE@80010868	load2
-EXE@800107CC	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107CC	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107D8	menu_list	table:EXE@80010850	load2
 EXE@800107D8	menu_title	table:EXE@80010868	load2
-EXE@800107D8	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107D8	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107E4	menu_list	table:EXE@80010850	load2
 EXE@800107E4	menu_title	table:EXE@80010868	load2
-EXE@800107E4	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107E4	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107F0	menu_list	table:EXE@80010850	load2
 EXE@800107F0	menu_title	table:EXE@80010868	load2
-EXE@800107F0	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107F0	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@800107FC	menu_list	table:EXE@80010850	load2
 EXE@800107FC	menu_title	table:EXE@80010868	load2
-EXE@800107FC	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@800107FC	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010808	menu_list	table:EXE@80010850	load2
 EXE@80010808	menu_title	table:EXE@80010868	load2
-EXE@80010808	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010808	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010814	menu_list	table:EXE@80010850	load2
 EXE@80010814	menu_title	table:EXE@80010868	load2
-EXE@80010814	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010814	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010820	menu_list	table:EXE@80010850	load2
 EXE@80010820	menu_title	table:EXE@80010868	load2
-EXE@80010820	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@80010820	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@8001082C	menu_list	table:EXE@80010850	load2
 EXE@8001082C	menu_title	table:EXE@80010868	load2
-EXE@8001082C	ra:?:8001DD44	table:EXE@80010868	game_over
 EXE@8001082C	ra:?:8001DDB0	table:EXE@80010850	e_00_h00
 EXE@80010838	ra:?:8001DDB0	ra=?:8001DDB0	e_00_h00
 EXE@80010838	menu_list	ra=EXE:8001DDB0	load2
 EXE@80010850	ra:?:8001DDB0	ra=?:8001DDB0	e_00_h00
 EXE@80010850	menu_list	ra=EXE:8001DDB0	load2
-EXE@80010868	ra:?:8001DD44	ra=?:8001DD44	game_over
 EXE@80010868	menu_title	ra=EXE:8001DD44	load2
 EXE@8001087C	ra:?:8001DD44	ra=?:8001DD44	e_00_h00
 EXE@8001087C	menu_title	ra=EXE:8001DD44	menu_save
 EXE@80010888	ra:?:8001DD44	ra=?:8001DD44	e_00_h00
 EXE@80010888	menu_title	ra=EXE:8001DD44	load2
-EXE@800109AC	ra:?:8002567C	ra=?:8002567C	game_over
-EXE@800109AC	ra:?:80025728	ra=?:80025728	game_over
-EXE@800109AC	ra:?:800259FC	ra=?:800259FC	game_over
-EXE@800109AC	ra:?:80025A98	ra=?:80025A98	game_over
+EXE@800108A8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@800108C4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@800108EC	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010910	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010924	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010934	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010954	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010968	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010994	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@800109AC	ra:?:80025EB0	ra=?:80025EB0	e_00_h00
 EXE@800109AC	ra:?:80025F5C	ra=?:80025F5C	e_00_h00
 EXE@800109AC	card_msg	ra=EXE:8002567C	load2
@@ -464,28 +447,68 @@ EXE@800109AC	card_msg	ra=EXE:800259FC	load2
 EXE@800109AC	card_msg	ra=EXE:80025A98	load2
 EXE@800109AC	card_msg	ra=EXE:80025EB0	menu_save
 EXE@800109AC	card_msg	ra=EXE:80025F5C	menu_save
-EXE@800109D0	ra:?:8002567C	ra=?:8002567C	game_over
-EXE@800109D0	ra:?:80025728	ra=?:80025728	game_over
 EXE@800109D0	ra:?:80025EB0	ra=?:80025EB0	e_00_h00
 EXE@800109D0	ra:?:80025F5C	ra=?:80025F5C	e_00_h00
 EXE@800109D0	card_msg	ra=EXE:8002567C	load2
 EXE@800109D0	card_msg	ra=EXE:80025728	load2
 EXE@800109D0	card_msg	ra=EXE:80025EB0	menu_save
 EXE@800109D0	card_msg	ra=EXE:80025F5C	menu_save
-EXE@800109F4	ra:?:800259FC	ra=?:800259FC	game_over
-EXE@800109F4	ra:?:80025A98	ra=?:80025A98	game_over
+EXE@800109DC	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@800109E8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@800109F4	card_msg	ra=EXE:800259FC	load2
 EXE@800109F4	card_msg	ra=EXE:80025A98	load2
+EXE@80010A00	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010A20	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010A38	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010A4C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010A64	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010A84	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010AA4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010AC4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010AE4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010B08	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010B2C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010B50	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010B6C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010B88	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010BA8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010BCC	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010BE8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010C08	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010C28	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010C48	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010C6C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010C90	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010CAC	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010CD0	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010CF4	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D04	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D24	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D3C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D54	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D64	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D84	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010D9C	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010DB8	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE@80010DE0	memcard_msg	range:800108A8	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
 EXE@80010E38	ra:?:80026A38	ra=?:80026A38	e_00_h00
 EXE@80010E38	card_slot	ra=EXE:80026A38	load2
+EXE@80010E8C	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
+EXE@80010EA4	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
+EXE@80010EB0	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
+EXE@80010EBC	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
+EXE@80010ED0	save_slot	range:80010E8C	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
 EXE@80011268	info_class	table:EXE@80060374	menu_map_info
-EXE@80011268	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80011268	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80011268	tact_label	table:EXE@80060124	tact
 EXE@80011274	info_class	table:EXE@80060374	menu_map_info
-EXE@80011274	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80011274	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80011274	tact_label	table:EXE@80060124	tact
+EXE@80011444	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@80011478	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@80011490	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@800114C4	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@800114DC	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@80011510	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+EXE@80011624	debug	range:80011444	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
 EXE@80011638	store_item	table:EXE@80011738	menu_map_store
 EXE@80011644	store_item	table:EXE@80011738	menu_map_store
 EXE@80011650	store_item	table:EXE@80011738	menu_map_store
@@ -571,128 +594,78 @@ EXE@80011A6C	store_item	table:EXE@8001182C	menu_map_store
 EXE@80011A78	store_item	table:EXE@8001182C	menu_map_store
 EXE@80011A84	store_item	table:EXE@8001182C	menu_map_store
 EXE@80011A94	store_item	table:EXE@8001182C	menu_map_store
-EXE@80060124	ra:?:800306D0	ra=?:800306D0	tact_tut_menu
 EXE@80060124	tact_label	ra=TACT:800B8614	tact
 EXE@800601FC	info_class	ra=ZMAP:8009CDDC>ZMAP:800B08EC	menu_map_info
 EXE@80060234	info_class	table:EXE@80060374	menu_map_info
-EXE@80060234	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060234	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060234	tact_label	table:EXE@80060124	tact
 EXE@8006024C	info_class	ra=ZMAP:8009CDDC>ZMAP:800AFFF8	menu_map_info
-EXE@80060254	ra:?:800306D0	ra=?:800306D0	tact_tut_menu
-EXE@80060254	ra:?:800A26A8	ra=?:800A26A8	game_over
-EXE@80060254	ra:?:800A3E54	ra=?:800A3E54	game_over
-EXE@80060254	ra:?:800A3E74	ra=?:800A3E74	game_over
-EXE@80060254	ra:?:800B8614	ra=?:800B8614	game_over
 EXE@80060254	gift_name	ra=EVENT:8009D734	evmode5
+EXE@80060254	ra:EXE:800306D0>TACT:800ADFF4	ra=EXE:800306D0>TACT:800ADFF4	game_over
+EXE@80060254	ra:KAKU:800A26A8	ra=KAKU:800A26A8	game_over
+EXE@80060254	kaku_name	ra=KAKU:800A3E54	game_over
+EXE@80060254	kaku_name	ra=KAKU:800A3E74	game_over
+EXE@80060254	tact_label	ra=TACT:800B8614	game_over
 EXE@80060254	info_name	ra=ZMAP:8009CDDC>ZMAP:800B0898	menu_map_info
 EXE@8006028C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006028C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006028C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006028C	tact_label	table:EXE@80060124	tact
 EXE@800602AC	info_class	table:EXE@80060374	menu_map_info
-EXE@800602AC	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602AC	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602AC	tact_label	table:EXE@80060124	tact
-EXE@800602C4	ra:?:800306D0	ra=?:800306D0	game_over
-EXE@800602C4	ra:?:800A26A8	ra=?:800A26A8	game_over
-EXE@800602C4	ra:?:800A3E54	ra=?:800A3E54	game_over
-EXE@800602C4	ra:?:800A3E74	ra=?:800A3E74	game_over
 EXE@800602C4	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 EXE@800602C4	map_message	ra=EXE:800306D0>EXE:80044854	menu_map_train
+EXE@800602C4	ra:EXE:800306D0>TACT:800ADEEC	ra=EXE:800306D0>TACT:800ADEEC	game_over
+EXE@800602C4	ra:KAKU:800A26A8	ra=KAKU:800A26A8	game_over
+EXE@800602C4	kaku_name	ra=KAKU:800A3E54	game_over
+EXE@800602C4	kaku_name	ra=KAKU:800A3E74	game_over
 EXE@800602C4	tact_label	ra=TACT:800B8614	battle_n_move
 EXE@800602C4	info_name	ra=ZMAP:8009CDDC>ZMAP:800B0898	menu_map_info
 EXE@800602CC	info_class	table:EXE@80060374	menu_map_info
-EXE@800602CC	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602CC	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602CC	tact_label	table:EXE@80060124	tact
 EXE@800602D4	info_class	table:EXE@80060374	menu_map_info
-EXE@800602D4	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602D4	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602D4	tact_label	table:EXE@80060124	tact
 EXE@800602DC	info_class	table:EXE@80060374	menu_map_info
-EXE@800602DC	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602DC	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602DC	tact_label	table:EXE@80060124	tact
 EXE@800602E4	info_class	table:EXE@80060374	menu_map_info
-EXE@800602E4	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602E4	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602E4	tact_label	table:EXE@80060124	tact
 EXE@800602EC	info_class	table:EXE@80060374	menu_map_info
-EXE@800602EC	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602EC	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602EC	tact_label	table:EXE@80060124	tact
 EXE@800602F4	info_class	table:EXE@80060374	menu_map_info
-EXE@800602F4	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602F4	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602F4	tact_label	table:EXE@80060124	tact
 EXE@800602FC	info_class	table:EXE@80060374	menu_map_info
-EXE@800602FC	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@800602FC	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@800602FC	tact_label	table:EXE@80060124	tact
 EXE@80060304	info_class	table:EXE@80060374	menu_map_info
-EXE@80060304	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060304	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060304	tact_label	table:EXE@80060124	tact
 EXE@8006030C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006030C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006030C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006030C	tact_label	table:EXE@80060124	tact
 EXE@80060314	info_class	table:EXE@80060374	menu_map_info
-EXE@80060314	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060314	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060314	tact_label	table:EXE@80060124	tact
 EXE@8006031C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006031C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006031C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006031C	tact_label	table:EXE@80060124	tact
 EXE@80060324	info_class	table:EXE@80060374	menu_map_info
-EXE@80060324	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060324	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060324	tact_label	table:EXE@80060124	tact
 EXE@8006032C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006032C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006032C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006032C	tact_label	table:EXE@80060124	tact
 EXE@80060334	info_class	table:EXE@80060374	menu_map_info
-EXE@80060334	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060334	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060334	tact_label	table:EXE@80060124	tact
 EXE@8006033C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006033C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006033C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006033C	tact_label	table:EXE@80060124	tact
 EXE@80060344	info_class	table:EXE@80060374	menu_map_info
-EXE@80060344	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060344	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060344	tact_label	table:EXE@80060124	tact
 EXE@8006034C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006034C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006034C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006034C	tact_label	table:EXE@80060124	tact
 EXE@80060354	info_class	table:EXE@80060374	menu_map_info
-EXE@80060354	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060354	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060354	tact_label	table:EXE@80060124	tact
 EXE@8006035C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006035C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006035C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006035C	tact_label	table:EXE@80060124	tact
 EXE@80060364	info_class	table:EXE@80060374	menu_map_info
-EXE@80060364	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@80060364	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@80060364	tact_label	table:EXE@80060124	tact
 EXE@8006036C	info_class	table:EXE@80060374	menu_map_info
-EXE@8006036C	ra:?:800306D0	table:EXE@80060124	tact_tut_menu
-EXE@8006036C	ra:?:800B8614	table:EXE@80060374	tact_tut_menu
 EXE@8006036C	tact_label	table:EXE@80060124	tact
-EXE@80060374	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 EXE@80060374	info_class	ra=ZMAP:8009CDDC>ZMAP:800B08EC	menu_map_info
-EXE@8006052C	ra:?:800306D0	ra=?:800306D0	game_over
-EXE@8006052C	ra:?:800A26CC	ra=?:800A26CC	game_over
-EXE@8006052C	ra:?:800A3EA4	ra=?:800A3EA4	game_over
-EXE@8006052C	ra:?:800A3EC4	ra=?:800A3EC4	game_over
-EXE@8006052C	ra:?:800B8614	ra=?:800B8614	game_over
+EXE@8006052C	ra:EXE:800306D0>TACT:800ADFF4	ra=EXE:800306D0>TACT:800ADFF4	game_over
+EXE@8006052C	ra:KAKU:800A26CC	ra=KAKU:800A26CC	game_over
+EXE@8006052C	kaku_name	ra=KAKU:800A3EA4	game_over
+EXE@8006052C	kaku_name	ra=KAKU:800A3EC4	game_over
+EXE@8006052C	tact_label	ra=TACT:800B8614	game_over
 EXE@80060600	store_item	table:EXE@8001182C	menu_map_store
 EXE@80060608	store_item	table:EXE@8001182C	menu_map_store
 EXE@80060610	store_item	table:EXE@8001182C	menu_map_store
@@ -707,26 +680,571 @@ KAKU@800912A0	menu_title	ra=EXE:8001DD44	kaku
 KAKU@800912B0	menu_list	table:KAKU@80091288	kaku
 KAKU@800912C0	menu_list	table:KAKU@80091288	kaku
 KAKU@800912D0	menu_list	table:KAKU@80091288	kaku
+KAKU@800912E0	debug	range:800912E0	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
+KAKU@800912F0	debug	range:800912E0	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
+KAKU@80091300	debug	range:800912E0	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
+KAKU@80091340	nontext	range:80091340	kanji list (丼咬囃峪巫...): a glyph preload set for the KAKU font, not drawn as a line
 KAKU@80091460	kaku_debug	ra=KAKU:80094604	kaku
 KAKU@80091470	kaku_debug	ra=KAKU:8009462C	kaku
 KAKU@80091480	kaku_debug	ra=KAKU:8009465C	kaku
+KAKU@80091574	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@8009157C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091584	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@8009158C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091594	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@8009159C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800915A4	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800915F4	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091600	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@8009160C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091620	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@8009162C	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091638	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091644	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091654	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091664	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091674	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091684	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@80091694	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800916A4	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800916B4	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800916C4	debug	range:80091574	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU@800918A8	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@800918F4	tty	static:tty	every code ref is a printf argument
+KAKU@80091940	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@80091974	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@8009197C	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@80091990	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@800919A8	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU@800919B0	debug	range:800918A8	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
 KAKU@80091B8C	kaku_help	ra=KAKU:800A2C24	kaku
-KAKU@80091BAC	ra:?:800A2C24	ra=?:800A2C24	game_over
 KAKU@80091BAC	kaku_help	ra=KAKU:800A2C24	kaku
-KAKU@80091BD8	ra:?:800A2C24	ra=?:800A2C24	game_over
 KAKU@80091BD8	kaku_help	ra=KAKU:800A2C24	kaku
 KAKU@80091BFC	kaku_help	table:KAKU@80091C84	kaku
 KAKU@80091C14	kaku_help	table:KAKU@80091C84	kaku
 KAKU@80091C40	kaku_help	table:KAKU@80091C84	kaku
 KAKU@80091C54	kaku_help	table:KAKU@80091C84	kaku
 KAKU@80091C84	kaku_help	ra=KAKU:800A2C24	kaku
+KAKU@80091CA4	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091CB8	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091CD8	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091CEC	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091D18	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091D2C	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091D50	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091D74	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091D88	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091DA0	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
 KAKU@80091DAC	kaku_help	ra=KAKU:800A2C24	kaku
-KAKU@80092E94	ra:?:800A2D14	ra=?:800A2D14	game_over
-KAKU@80092E94	ra:?:800A2D34	ra=?:800A2D34	game_over
+KAKU@80091DD0	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091DE8	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E00	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E18	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E30	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E48	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E5C	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E70	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E84	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091E98	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091EAC	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091ECC	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091EE4	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091EF8	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F10	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F28	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F40	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F58	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F74	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F88	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091F9C	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091FB0	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091FC4	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80091FE4	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@80092000	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@8009201C	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@8009203C	kaku_help	range:80091CA4	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU@8009209C	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800920C8	tty	static:tty	every code ref is a printf argument
+KAKU@80092138	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@80092148	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@80092164	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@80092188	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800921A8	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800921B8	tty	static:tty	every code ref is a printf argument
+KAKU@800921C8	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800921E8	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800921F0	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800921F8	tty	static:tty	every code ref is a printf argument
+KAKU@80092204	tty	static:tty	every code ref is a printf argument
+KAKU@80092228	tty	static:tty	every code ref is a printf argument
+KAKU@800922F0	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800922F8	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@80092300	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@8009234C	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@80092378	debug	range:8009209C	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU@800923A0	tty	static:tty	every code ref is a printf argument
+KAKU@800923CC	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923D4	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923DC	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923E4	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923EC	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923F4	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@800923FC	debug	range:800923CC	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU@8009240C	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092418	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092424	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092430	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@8009243C	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092448	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092454	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092460	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@8009246C	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092478	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092484	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092490	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@8009249C	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924A4	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924AC	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924B4	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924BC	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924C4	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924CC	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924D8	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924E4	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924F0	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@800924FC	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092508	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092514	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092520	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092530	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092538	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@80092544	debug	range:8009240C	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU@8009256C	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092574	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092580	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092588	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092590	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092598	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800925A0	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800925DC	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800925F8	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@8009260C	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092614	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@8009261C	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092630	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092638	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092640	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092664	tty	static:tty	every code ref is a printf argument
+KAKU@800926A0	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800926D0	tty	static:tty	every code ref is a printf argument
+KAKU@800926E0	tty	static:tty	every code ref is a printf argument
+KAKU@80092704	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092710	tty	static:tty	every code ref is a printf argument
+KAKU@8009271C	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092728	tty	static:tty	every code ref is a printf argument
+KAKU@80092744	tty	static:tty	every code ref is a printf argument
+KAKU@8009277C	tty	static:tty	every code ref is a printf argument
+KAKU@80092788	tty	static:tty	every code ref is a printf argument
+KAKU@80092794	tty	static:tty	every code ref is a printf argument
+KAKU@800927A0	tty	static:tty	every code ref is a printf argument
+KAKU@800927AC	tty	static:tty	every code ref is a printf argument
+KAKU@800927B8	tty	static:tty	every code ref is a printf argument
+KAKU@800927C4	tty	static:tty	every code ref is a printf argument
+KAKU@800927D0	tty	static:tty	every code ref is a printf argument
+KAKU@800927DC	tty	static:tty	every code ref is a printf argument
+KAKU@800927E8	tty	static:tty	every code ref is a printf argument
+KAKU@800927F4	tty	static:tty	every code ref is a printf argument
+KAKU@80092800	tty	static:tty	every code ref is a printf argument
+KAKU@80092810	tty	static:tty	every code ref is a printf argument
+KAKU@80092824	tty	static:tty	every code ref is a printf argument
+KAKU@80092834	tty	static:tty	every code ref is a printf argument
+KAKU@80092844	tty	static:tty	every code ref is a printf argument
+KAKU@80092850	tty	static:tty	every code ref is a printf argument
+KAKU@8009285C	tty	static:tty	every code ref is a printf argument
+KAKU@80092880	tty	static:tty	every code ref is a printf argument
+KAKU@800928D0	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800929C8	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@800929D4	debug	range:8009256C	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU@80092A2C	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A34	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A3C	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A48	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A50	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A58	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A60	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A68	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A6C	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092A70	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092AC8	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092AD8	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092AE8	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092AF8	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B08	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B18	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B28	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B38	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B44	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B50	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B5C	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092B64	debug	range:80092A2C	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU@80092CEC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CEC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CF4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CF4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CFC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092CFC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D04	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D04	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D0C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D0C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D14	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D14	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D20	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D20	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D2C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D2C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D38	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D38	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D48	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D48	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D50	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D50	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D68	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D68	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D74	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D74	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D80	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D80	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D88	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D88	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D94	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D94	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092D9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DAC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DAC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DB4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DB4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DBC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DBC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DCC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DCC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DD8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DD8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DE4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DE4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092DF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E00	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E00	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E08	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E08	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E10	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E10	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E18	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E18	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E20	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E20	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E2C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E2C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E34	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E34	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E4C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E4C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E6C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E6C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E74	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E74	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E7C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E7C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E84	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E84	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E8C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E8C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E94	kaku_callout	ra=KAKU:800A2D14	game_over
+KAKU@80092E94	kaku_callout	ra=KAKU:800A2D34	game_over
+KAKU@80092E9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092E9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EAC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EAC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EB4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EB4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092ED8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092ED8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EE4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EE4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092EF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F04	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F04	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F0C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F0C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F18	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F18	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F24	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F24	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F30	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F30	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F40	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F40	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F4C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F4C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F58	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F58	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F60	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F60	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F70	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F70	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F78	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F78	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F84	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F84	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F8C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F8C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F9C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092F9C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FA4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FA4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FB0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FB0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FBC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FBC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FC4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FC4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FD0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FD0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FDC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FDC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FE8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FE8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FF0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FF0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FF8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80092FF8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093004	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093004	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093010	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093010	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093018	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093018	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093020	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093020	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093028	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093028	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093038	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093038	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093040	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093040	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093048	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093048	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093054	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093054	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009305C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009305C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093064	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093064	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093070	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093070	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009307C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009307C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093088	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093088	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093094	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093094	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930A4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930A4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930AC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930AC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930C4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930C4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930D4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930D4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930DC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930DC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930E8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930E8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930F0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930F0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930FC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800930FC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093104	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093104	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093110	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093110	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093118	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093118	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009312C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009312C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
 KAKU@80093134	kaku_callout	ra=KAKU:800A2D14	kaku
 KAKU@80093134	kaku_callout	ra=KAKU:800A2D34	kaku
 KAKU@80093144	kaku_name	ra=KAKU:800A3EA4	kaku
 KAKU@80093144	kaku_name	ra=KAKU:800A3EC4	kaku
+KAKU@8009314C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009314C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093158	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093158	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093160	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093160	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009316C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009316C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093174	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093174	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093180	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093180	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093188	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093188	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093194	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093194	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009319C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009319C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931A8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931A8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931B0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931B0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931C4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931C4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931D0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931D0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931D8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931D8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931E0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931E0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931E8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931E8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931F8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800931F8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093200	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093200	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093210	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093210	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093218	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093218	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093224	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093224	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009322C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009322C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093238	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093238	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093240	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093240	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009324C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009324C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093254	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093254	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093260	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093260	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093268	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093268	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093274	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093274	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009327C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009327C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009328C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009328C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093294	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093294	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932A0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932A0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932AC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932AC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932B8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932B8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932C0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932C0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932CC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932CC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932D4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932D4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932E4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932E4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932F4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932F4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932FC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800932FC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093308	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093308	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093318	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093318	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093328	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093328	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093330	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093330	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009333C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009333C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093348	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093348	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093350	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093350	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009335C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009335C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093368	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093368	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093370	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093370	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009337C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009337C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093388	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093388	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093390	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093390	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933A4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933A4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933B4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933B4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933BC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933BC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933D0	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933D0	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933E4	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933E4	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933EC	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933EC	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933F8	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@800933F8	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093404	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093404	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009340C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009340C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093418	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093418	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093424	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093424	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009342C	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@8009342C	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093438	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093438	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093444	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093444	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093450	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093450	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
 KAKU@80093458	kaku_name	table:KAKU@800934D4	kaku
 KAKU@80093458	kaku_skill	table:KAKU@800934C8	kaku
 KAKU@80093464	kaku_name	table:KAKU@800934D4	kaku
@@ -757,10 +1275,30 @@ KAKU@800934F4	kaku_name	table:KAKU@800934D4	kaku
 KAKU@800934F4	kaku_skill	table:KAKU@800934C8	kaku
 KAKU@80093500	kaku_name	table:KAKU@800934D4	kaku
 KAKU@80093500	kaku_skill	table:KAKU@800934C8	kaku
-TACT@80091AF8	ra:?:8009B10C	ra=?:8009B10C	tact_tut_menu
-TACT@80091C78	ra:?:8009B2A8	ra=?:8009B2A8	tact_tut_menu
+KAKU@80093508	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093508	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093514	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093514	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093524	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093524	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093530	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093530	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093538	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093538	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093540	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+KAKU@80093540	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
+TACT@800915A0	tty	static:tty	every code ref is a printf argument
+TACT@80091674	tty	static:tty	every code ref is a printf argument
+TACT@80091AF8	tty	ra=TACT:8009B10C	game_over
+TACT@80091C78	tty	ra=TACT:8009B2A8	game_over
 TACT@80092574	ra:?:800A1534	ra=?:800A1534	tact_tut_defeat
 TACT@80092574	ra:?:800ADEAC	ra=?:800ADEAC	tact_tut_defeat
+TACT@80092598	tty	static:tty	every code ref is a printf argument
+TACT@800925AC	tty	static:tty	every code ref is a printf argument
+TACT@800925C0	tty	static:tty	every code ref is a printf argument
+TACT@800925D4	tty	static:tty	every code ref is a printf argument
+TACT@800925F4	tty	static:tty	every code ref is a printf argument
+TACT@80092618	tty	static:tty	every code ref is a printf argument
 TACT@800930C4	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@800930C4	tact_label	ra=TACT:800B8614	tact
 TACT@800930CC	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
@@ -774,42 +1312,24 @@ TACT@80093100	tact_label	ra=TACT:800B8614	tact
 TACT@8009316C	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093184	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093190	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
-TACT@800931BC	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
-TACT@800931DC	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@800931DC	tact_label	table:TACT@800931F8	battle_n_move
-TACT@800931E8	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@800931E8	tact_label	table:TACT@800931F8	battle_n_move
-TACT@800931F0	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
-TACT@800931F8	ra:?:800B8614	ra=?:800B8614	game_over
+TACT@800931F0	tact_label	table:TACT@800931F8	battle_n_move
 TACT@800931F8	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093200	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093200	tact_label	table:TACT@800931F8	battle_n_move
 TACT@80093208	tact_label	ra=TACT:800B8614	tact
-TACT@80093210	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093210	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093218	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093218	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093220	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093220	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093228	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093228	tact_label	table:TACT@800931F8	battle_n_move
-TACT@8009322C	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@8009322C	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093230	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093230	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093238	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093238	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093240	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093240	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093244	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093244	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093248	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093248	tact_label	table:TACT@800931F8	battle_n_move
-TACT@8009324C	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@8009324C	tact_label	table:TACT@800931F8	battle_n_move
-TACT@80093254	ra:?:800B8614	table:TACT@800931F0	tact_tut_menu
 TACT@80093254	tact_label	table:TACT@800931F8	battle_n_move
-TACT@800932B0	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 TACT@800932B0	tact_label	ra=TACT:800B8614	tact
 TACT@80093354	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093354	tact_label	ra=TACT:800B8614	battle_n_move
@@ -817,39 +1337,31 @@ TACT@80093360	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093360	tact_label	ra=TACT:800B8614	battle_n_move
 TACT@80093364	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093364	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093424	ra:?:800ADEEC	ra=?:800ADEEC	game_over
-TACT@80093424	ra:?:800B6398	ra=?:800B6398	game_over
-TACT@8009348C	ra:?:800ADEAC	ra=?:800ADEAC	game_over
-TACT@8009348C	ra:?:800B6538	ra=?:800B6538	game_over
+TACT@80093424	tty	ra=TACT:800ADEEC	game_over
+TACT@80093424	tty	ra=TACT:800B6398	game_over
+TACT@8009348C	tty	ra=TACT:800ADEAC	game_over
+TACT@8009348C	tty	ra=TACT:800B6538	game_over
 TACT@80093524	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093524	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093554	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 TACT@80093554	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@800935C4	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
-TACT@800935E0	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 TACT@80093600	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093600	tact_label	ra=TACT:800B8614	tact
 TACT@8009361C	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@8009361C	tact_label	ra=TACT:800B8614	battle_n_move
-TACT@80093628	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
+TACT@80093628	tact_label	ra=TACT:800B8614	game_over
 TACT@80093644	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093644	tact_label	ra=TACT:800B8614	tact
 TACT@80093660	ra:?:800B8614	ra=?:800B8614	tact_tut_defeat
 TACT@80093660	tact_label	ra=TACT:800B8614	tact
-TACT@8009367C	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 TACT@8009367C	tact_label	ra=TACT:800B8614	tact
-TACT@80093694	ra:?:800B8614	ra=?:800B8614	tact_tut_menu
 TACT@80093694	tact_label	ra=TACT:800B8614	battle_n_move
 TACT@800936B4	tact_label	ra=TACT:800B8614	battle_n_move
 TACT@800936C8	tact_label	ra=TACT:800B8614	battle_n_move
 TACT@800936E4	tact_label	ra=TACT:800B8614	battle_n_move
 TACT@800936FC	tact_label	ra=TACT:800B8614	battle_n_move
 ZMAP@80091254	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
-ZMAP@8009125C	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@8009125C	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
-ZMAP@80091264	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@80091264	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
-ZMAP@8009126C	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@8009126C	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
 ZMAP@80091274	ra:?:8009CDDC	table:ZMAP@8009128C	tact_tut_defeat
 ZMAP@80091274	ring_cmd	table:ZMAP@8009129C	menu_map_ring
@@ -862,32 +1374,29 @@ ZMAP@8009128C	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:8009837C	menu_map_ring
 ZMAP@80091294	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
 ZMAP@8009129C	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
 ZMAP@800915F0	map_message	ra=ZMAP:800A42E4	menu_map_turn
+ZMAP@800916B4	tty	static:tty	every code ref is a printf argument
 ZMAP@800916D4	map_message	ra=ZMAP:800A2D0C	menu_map_search
+ZMAP@80091710	tty	static:tty	every code ref is a printf argument
 ZMAP@80091774	map_message	ra=ZMAP:800A3368	menu_map_train
 ZMAP@800917B0	map_message	ra=ZMAP:800A34B8	menu_map_train
 ZMAP@800918A4	map_menu	ra=ZMAP:800A7E14	menu_map
 ZMAP@800918C0	map_menu	ra=ZMAP:800A7E14	menu_map_turn
 ZMAP@800918F4	choice_map	ra=ZMAP:800A41E8	menu_map_turn
+ZMAP@80091C7C	tty	static:tty	every code ref is a printf argument
 ZMAP@80092564	map_pick_name	ra=ZMAP:8009CDDC>ZMAP:800973E8	menu_map_invite
-ZMAP@800925D8	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@800925D8	map_pick_name	ra=ZMAP:8009CDDC>ZMAP:80095DC8	menu_map_train
 ZMAP@800925D8	map_pick_name	ra=ZMAP:8009CDDC>ZMAP:800978D8	battle_n_move
 ZMAP@80092720	map_castle_panel	ra=EXE:800306D0>EXE:8003C9E8	zmap3
 ZMAP@80092720	map_castle	ra=ZMAP:8009CDDC>ZMAP:800958B8	zmap3
-ZMAP@800927D8	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@800927D8	map_castle	ra=ZMAP:8009CDDC>ZMAP:800958B8	battle_e_kaku
 ZMAP@800927EC	map_castle	ra=ZMAP:8009CDDC>ZMAP:800958B8	battle_n_move
-ZMAP@800927FC	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@800927FC	map_castle	ra=ZMAP:8009CDDC>ZMAP:800958B8	menu_map_ring
 ZMAP@80092808	map_castle	table:ZMAP@800927FC	menu_map_ring
 ZMAP@80092808	map_message	table:ZMAP@80092AA8	menu_map_search
-ZMAP@80092808	ra:?:8009CDDC	table:ZMAP@800927FC	game_over
 ZMAP@80092810	map_castle	table:ZMAP@800927FC	menu_map_ring
 ZMAP@80092810	map_message	table:ZMAP@80092AA8	menu_map_search
-ZMAP@80092810	ra:?:8009CDDC	table:ZMAP@800927FC	game_over
 ZMAP@80092818	map_castle	table:ZMAP@800927FC	menu_map_ring
 ZMAP@80092818	map_message	table:ZMAP@80092AA8	menu_map_search
-ZMAP@80092818	ra:?:8009CDDC	table:ZMAP@800927FC	game_over
 ZMAP@80092824	ra:?:8009CDDC	table:ZMAP@80092834	tact_tut_defeat
 ZMAP@8009282C	ra:?:8009CDDC	ra=?:8009CDDC	tact_tut_defeat
 ZMAP@80092834	ra:?:8009CDDC	ra=?:8009CDDC	tact_tut_defeat
@@ -1056,11 +1565,8 @@ ZMAP@80092C18	map_prompt	ra=ZMAP:8009CDDC>ZMAP:80096044	menu_map_invite
 ZMAP@80092C2C	map_prompt	table:ZMAP@80092C8C	menu_map_attack
 ZMAP@80092C2C	ra:?:8009CDDC	table:ZMAP@80092CC4	tact_tut_defeat
 ZMAP@80092C2C	store_desc	table:ZMAP@80092F0C	menu_map_store
-ZMAP@80092C3C	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@80092C3C	map_prompt	ra=ZMAP:8009CDDC>ZMAP:80096044	battle_n_move
-ZMAP@80092C5C	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@80092C5C	map_prompt	ra=ZMAP:8009CDDC>ZMAP:80096044	battle_n_move
-ZMAP@80092C8C	ra:?:8009CDDC	ra=?:8009CDDC	game_over
 ZMAP@80092C8C	map_prompt	ra=ZMAP:8009CDDC>ZMAP:80096044	menu_map_attack
 ZMAP@80092CA8	map_prompt	table:ZMAP@80092C8C	menu_map_attack
 ZMAP@80092CA8	ra:?:8009CDDC	table:ZMAP@80092CC4	tact_tut_defeat
@@ -1356,3 +1862,9 @@ ZMAP@8009380C	info_blank	ra=ZMAP:8009CDDC>ZMAP:800AF948	menu_map_info
 ZMAP@80093844	info_blank	ra=ZMAP:8009CDDC>ZMAP:800B0A70	menu_map_info
 ZMAP@80093864	map_castle_panel	ra=ZMAP:800B1F54	zmap3
 ZMAP@80093870	map_castle_panel	ra=ZMAP:8009CDDC>ZMAP:800B2054	zmap3
+ZMAP@800939AC	tty	static:tty	every code ref is a printf argument
+ZMAP@800939C0	tty	static:tty	every code ref is a printf argument
+ZMAP@800939D4	tty	static:tty	every code ref is a printf argument
+ZMAP@80093A0C	tty	static:tty	every code ref is a printf argument
+ZMAP@80093A78	tty	static:tty	every code ref is a printf argument
+ZMAP@80093D24	tty	static:tty	every code ref is a printf argument

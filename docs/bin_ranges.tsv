@@ -1,0 +1,16 @@
+# bin	lo	hi	groups	reason (tools/boxes_text.py groups: fills strings that no probe read, no probed table reached and no printf took; first matching range wins; debug/nontext/tty are left out of the width gate)
+EXE	8001033C	800105B8	debug	file-open errors (Open number error./File not find./Invalid Path.), VB 転送終了, SsSeqOpen error: developer messages
+EXE	800108A8	80010DE0	memcard_msg	memory card and disc-swap messages (メモリーカードが在りません, セーブ中, ＤＩＳＣ ２に入れ替えてください): one EXE message box, not reached by any probe scene yet (needs a no-card or full-card scene)
+EXE	80010E8C	80010ED0	save_slot	save slot line (０１２３４５６７８９ digits, クリア/会議, 火魅子伝－恋解－, %-8s %1d/%02d/): the memory card file list
+EXE	80011444	80011624	debug	soldier dump (兵士0 ID:%d HP:%d STR:%d), 味方魔法 %d: debug prints
+KAKU	800912E0	80091330	debug	データセーブ/データロード/メモリカード: KAKU debug menu items, next to the probed kaku_debug 振動 lines; never read in battle_e_kaku duels
+KAKU	80091340	80091340	nontext	kanji list (丼咬囃峪巫...): a glyph preload set for the KAKU font, not drawn as a line
+KAKU	80091574	800916C4	debug	KAKU debug setup screen: P部下1=%s, E部下1=%s, 逃げられない=%s, 拡大音楽=%2d, 民忠; the name list 只深..その他 is its picker
+KAKU	800918A8	800919B0	debug	debug heap print and camera test (静止/回転/振動 %s/ｶﾒﾗ %s/-九峪EYE-)
+KAKU	80091CA4	8009203C	kaku_help	command and skill help lines (特殊技を実行します, 玄武を召喚します ...): same help line as the probed 80091B8C..80091DAC
+KAKU	8009209C	80092378	debug	duel result and damage dumps (味方:%3d, 拡大特殊, 勝ち{0A}, poly%d sync); 必殺技1-3 here are their labels
+KAKU	800923CC	800923FC	debug	debug name picker and 民忠{5B}%s{5D}, as 80091574
+KAKU	8009240C	80092544	debug	debug command menu: placeholder rows 魔法1-6/アイテム1-6, パッド/サウンド/システム選択; the real duel commands were never read here in battle_e_kaku (marker tour in phase 8 checks)
+KAKU	8009256C	800929D4	debug	AI command trace (退却/ランダム/防御/攻撃/気合/ｺﾝﾎﾞ, 誰も前列にいない{0A}, 攻撃方針=%s) and 強制終了/デバッグ選択
+KAKU	80092A2C	80092B64	debug	motion/effect viewer (魔法/効果/動かない/動く/必殺1-3/大中小, メッセージ %s, カメラ %s, OBJ番号 %02d)
+KAKU	80092CEC	80093540	kaku_name,kaku_skill	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
