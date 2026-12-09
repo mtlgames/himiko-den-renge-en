@@ -231,10 +231,10 @@ def hand_ranges():
     return out
 
 
-def ptr_tables(min_len=3, max_stride=0x10):
+def ptr_tables(min_len=3, max_stride=0x10, positional=False):
     """[[id, ...]]: runs of pointer words (`ptr@` refs) in one binary at a constant stride (a pointer array, or one
     field of an array of records): the strings of one table are drawn by the same code, so a probed member stands
-    for the rest."""
+    for the rest. positional: one id per pointer word, repeats kept (record fields stay in phase)."""
     out = []
     for name, doc in insert.bin_docs():
         ptrs = sorted((int(r.split("@")[1], 16), e["id"]) for e in doc["lines"] if e.get("status") != "unused"
@@ -247,11 +247,63 @@ def ptr_tables(min_len=3, max_stride=0x10):
                 while j + 1 < len(ptrs) and ptrs[j + 1][0] - ptrs[j][0] == stride:
                     j += 1
             if j - i + 1 >= min_len and 4 <= stride <= max_stride:
-                out.append(list(dict.fromkeys(eid for _, eid in ptrs[i:j + 1])))
+                run = [eid for _, eid in ptrs[i:j + 1]]
+                out.append(run if positional else list(dict.fromkeys(run)))
                 i = j + 1
             else:
                 i += 1
     return out
+
+
+POOL_GAP = 0x60   # pointed-to strings further apart than this start a new array (see nearest_seeds)
+
+
+def segments(table):
+    """[[index, ...]]: a table cut where the strings its words point to jump in the string pool (ids are BIN@ADDR):
+    one array's strings sit packed together, the next array's elsewhere."""
+    addr = [int(eid.split("@")[1], 16) for eid in table]
+    out = [[0]] if table else []
+    for i in range(1, len(table)):
+        if abs(addr[i] - addr[i - 1]) > POOL_GAP:
+            out.append([])
+        out[-1].append(i)
+    return out
+
+
+def nearest_seeds(table, probed):
+    """{unseen id: [seed id, ...]}: each unseen member of a table takes the probed member(s) nearest to it by index
+    (both on a tie), looking first in its own segment (segments) and, when that has none, in the whole table.
+    A run of pointer words often holds several arrays back to back (grade letters, then weapon names, in one
+    120-word run), so taking every seed's groups mixed boxes."""
+    out = {}
+    every = [i for i, eid in enumerate(table) if eid in probed]
+    if not every:
+        return out
+    segs = segments(table)
+    seeded = [[i for i in seg if i in every] for seg in segs]
+    seeded = [(own, period(own, lambda s: sorted(probed[table[s]]))) for own in seeded if own]
+    for seg in segs:
+        # its own seeds, else the nearest seeded segment's, with that array's record period
+        seeds, p = min(seeded, key=lambda sp: min(abs(i - s) for i in seg for s in sp[0]))
+        for i in seg:
+            if table[i] in probed:
+                continue
+            near = [s for s in seeds if (s - i) % p == 0] or seeds
+            d = min(abs(i - s) for s in near)
+            got = out.setdefault(table[i], [])   # a string several words point to: every position's seeds
+            got += [table[s] for s in near if abs(i - s) == d and table[s] not in got]
+    return out
+
+
+def period(seeds, groups_of):
+    """1, or the record length (2..4) of a table of interleaved fields (name, description, name, ...): the smallest
+    p for which seeds p apart always share their groups, tried only when the seeds disagree."""
+    def agrees(p):
+        by = {}
+        return all(by.setdefault(s % p, groups_of(s)) == groups_of(s) for s in seeds)
+    if agrees(1):
+        return 1
+    return next((p for p in (2, 3, 4) if agrees(p) and len({s % p for s in seeds}) == p), 1)
 
 
 def cmd_groups(a):
@@ -284,10 +336,10 @@ def cmd_groups(a):
     for (eid, how), r in rows.items():
         if how.startswith("ra=") and r[1] != "skip":
             probed.setdefault(eid, {}).setdefault(r[1], r)
-    for table in ptr_tables():
-        seeds = [eid for eid in table if eid in probed]
-        for eid in table:
-            if eid in probed or not seeds:
+    hand = {r[0] for r in rows.values() if r[2] == "hand"}   # a hand row is the last word on its string
+    for table in ptr_tables(positional=True):
+        for eid, seeds in nearest_seeds(table, probed).items():
+            if eid in hand:
                 continue
             for seed in seeds:   # one row per (string, group): the first seed in that group names it
                 for group, r in probed[seed].items():

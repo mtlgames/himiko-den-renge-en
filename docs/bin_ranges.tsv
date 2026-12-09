@@ -42,7 +42,6 @@ ZMAP	80092254	80092254	map_prompt	%sを編成してください
 ZMAP	800922B8	800922B8	map_menu	記録\n道具一覧: map menu items
 ZMAP	800922F0	800922F0	map_message	%sを編成してください{wait}
 ZMAP	80092398	800927F4	map_pick_name,map_castle,map_castle_panel,map_message	general and castle names with their kana readings, table 800C9268: probed members (清瑞, 九峪, 邦見城, 国府城) drew in these groups
-ZMAP	80093498	800937C4	info_equip,info_grade	方術 names (甲/乙/丙) and their one-line effects: the same table as the probed 80093760/80093778 (情報 equipment column)
 ZMAP	80093834	80093834	info_equip	七支刀, ZMAP 0x800B0258 next to the 情報 weapon line 0x800B02C8
 ZMAP	80093854	80093854	map_castle_panel	%s  偵察結果: castle panel title after a scout, ZMAP 0x800B1F28 next to %s 未偵察
 ZMAP	80093A4C	80093A4C	debug	誘ってくる人 = %2d[%2d]\n, as EVENT 80091EC8

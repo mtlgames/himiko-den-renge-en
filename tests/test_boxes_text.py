@@ -107,11 +107,48 @@ def test_ptr_tables_are_constant_stride_runs():
     assert {"ZMAP@8009125C", "ZMAP@80091264", "ZMAP@8009126C"} <= set(ring)
 
 
+def test_unseen_table_members_take_the_nearest_seed():
+    """One pointer run, two arrays back to back (grades F..S, then weapons): each side keeps its own seed's box."""
+    F, E, C, B, S, sword, blade, spear = (f"Z@{0x80001000 + 8 * k:08X}" for k in range(8))   # one string pool
+    table = [F, E, C, B, S, sword, blade, spear]
+    got = boxes_text.nearest_seeds(table, {B: {}, blade: {}})
+    assert got[F] == [B] and got[S] == [B] and got[sword] == [blade] and got[spear] == [blade]
+    assert boxes_text.nearest_seeds([F, E, C, B], {F: {}, B: {}})[E] == [F]
+    assert boxes_text.nearest_seeds([F, E, C], {F: {}, C: {}})[E] == [F, C]
+    assert boxes_text.nearest_seeds([F, E], {}) == {}
+
+
+def test_interleaved_records_keep_their_field():
+    """EVENT's equipment table alternates name, description: each unseen member takes the seed of its own field."""
+    t = [f"E@{0x80002000 + 0x10 * k:08X}" for k in range(8)]
+    got = boxes_text.nearest_seeds(t, {t[0]: {"name": 1}, t[1]: {"desc": 1}})
+    assert [got[t[k]] for k in range(2, 8)] == [[t[0]], [t[1]]] * 3
+    same = boxes_text.nearest_seeds(t, {t[0]: {"name": 1}, t[1]: {"name": 1}})
+    assert same[t[4]] == [t[1]]   # seeds agree: plain nearest
+    tail = t + [f"E@{0x80003000 + 0x10 * k:08X}" for k in range(3)]   # a pool jump, no seed of its own
+    got = boxes_text.nearest_seeds(tail, {t[0]: {"name": 1}, t[1]: {"desc": 1}})
+    assert [got[tail[k]] for k in (8, 9, 10)] == [[t[0]], [t[1]], [t[0]]]   # still in phase
+
+
+def test_a_jump_in_the_string_pool_starts_a_new_array():
+    """Grades F..S point to ZMAP 80092F8C..80092F74, weapons to 800930F4..: a weapon next to the grades still takes
+    the weapon seed, however far away it sits in the run."""
+    grades = [f"ZMAP@{0x80092F8C - 4 * k:08X}" for k in range(7)]
+    weapons = [f"ZMAP@{0x800930F4 - 0xC * k:08X}" for k in range(10)]
+    table = grades + weapons
+    assert [len(s) for s in boxes_text.segments(table)] == [7, 10]
+    got = boxes_text.nearest_seeds(table, {grades[3]: {}, weapons[9]: {}})
+    assert got[weapons[0]] == [weapons[9]] and got[grades[6]] == [grades[3]]
+    lone = boxes_text.nearest_seeds(table + ["ZMAP@80099000"], {grades[3]: {}, weapons[9]: {}})
+    assert lone["ZMAP@80099000"] == [weapons[9]]   # a segment with no seed: nearest in the whole run
+
+
 def test_groups_give_a_table_member_one_row_per_group(tmp_path, monkeypatch):
-    """Two probed seeds of one table, two callers each: an unseen member gets one row per group, not per seed, and
-    its TEXT rows hold each group once."""
+    """Two probed seeds of one table, two callers each, the unseen member between them: it gets one row per group,
+    not per seed, and its TEXT rows hold each group once."""
     ring = next(t for t in boxes_text.ptr_tables() if "ZMAP@80091254" in t)
-    a, b = ring[:2]
+    a, b = ring[0], ring[2]
+    ring = [a, b, ring[1]]
     reads = [(a, "80020000", "s", ()), (a, "80030000", "s", ()), (b, "80020000", "s", ()), (b, "80040000", "s", ())]
     monkeypatch.setattr(boxes_text, "GROUPS", tmp_path / "groups.tsv")
     monkeypatch.setattr(boxes_text, "read_logs", lambda dirs: reads)
