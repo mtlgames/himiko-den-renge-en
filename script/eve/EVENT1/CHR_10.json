@@ -289,7 +289,7 @@
    "id": "EVENT1/CHR_10@00A83",
    "kind": "line",
    "jp": "こんなところに\nおいてかないでくれぇ～！{wait}",
-   "en": "Don't leave me in a place like\nthiiis~!{wait}",
+   "en": "Don't leave me in a place like\nthiiis!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT1/CHR_10@014E4",
    "kind": "line",
    "jp": "あ～\nやっぱりこうなるんだぁ～！{wait}",
-   "en": "Ahhh... I knew it'd end up like\nthiiis~!{wait}",
+   "en": "Ahhh... I knew it'd end up like\nthiiis!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT1/CHR_10@01530",
    "kind": "line",
    "jp": "そんな祈願しないでくれ～！{wait}",
-   "en": "Please don't pray for stuff like\nthaaat~!{wait}",
+   "en": "Please don't pray for stuff like\nthaaat!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -562,7 +562,7 @@
    "id": "EVENT1/CHR_10@01795",
    "kind": "line",
    "jp": "う、うわぁ～{wait}",
-   "en": "Wh-whoaaa~!{wait}",
+   "en": "Wh-whoaaa!{wait}",
    "spk": "13:FFFF"
   },
   {

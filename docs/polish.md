@@ -61,13 +61,17 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [x] docs/reviews/b119.review.md Minors (fix batch b174, report work/tl/polish/b174.report.md; b119-b121, 57)
 
 ## EXE/overlay and fix-batch reviews (Important fixes merged as b177/b178, session 31)
-- [ ] docs/reviews/b122.review.md Minors (b122-b124, 20)
-- [ ] docs/reviews/b125.review.md Minors (b125-b127, 13)
-- [ ] docs/reviews/b128.review.md Minors (b128-b130, 22)
-- [ ] docs/reviews/b131.review.md Minors (b131-b133, 13)
-- [ ] docs/reviews/b134.review.md Minors (b134, 1)
+- [x] docs/reviews/b122.review.md Minors (fix batch b188, report work/tl/polish/b188.report.md; b122-b124, 20)
+- [x] docs/reviews/b125.review.md Minors (fix batch b189, report work/tl/polish/b189.report.md; b125-b127, 13)
+- [x] docs/reviews/b128.review.md Minors (fix batch b190, report work/tl/polish/b190.report.md; b128-b130, 22)
+- [x] docs/reviews/b131.review.md Minors (fix batch b191, report work/tl/polish/b191.report.md; b131-b133, 13)
+- [x] docs/reviews/b134.review.md Minors (fix batch b192, report work/tl/polish/b192.report.md; b134, 1)
 
 ## Sweeps
-- [ ] `~` for ～ (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
+- [x] `~` for ～ (b193 by agent, b195; 0 `~` left in shipped English) (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
   or nothing. `grep -c "~" work/tl/*.out.tsv` found ~100 lines in session 29; fix each, merge --overwrite.
-- [ ] Item names shortened to fit the 12/13-cell lists (session 30, b130: Amethyst Box, Seiryu Rock, Ajisai Vase, Hashi Rest, Silver Sticks, Hermit Charm ...): grep event dialogue that names these gifts and make it match the list name; if phase 7 widens store_item/info_equip, restore fuller names.
+- [x] Item names shortened (b176/b196: N0 description headers use the list names; b188/b190 keep the short list names) to fit the 12/13-cell lists (session 30, b130: Amethyst Box, Seiryu Rock, Ajisai Vase, Hashi Rest, Silver Sticks, Hermit Charm ...): grep event dialogue that names these gifts and make it match the list name; if phase 7 widens store_item/info_equip, restore fuller names.
+- [x] Stutter capitals: lowercase after the hyphen (glossary Style rules; b184/b185 by `polish.py stutter`)
+- [x] American spelling (glossary Style rules; b186)
+- [x] じごろ playboy, 耶麻台国軍 "Yamatai army", 自警団 neighborhood watch (b187, b194; glossary rows)
+- [x] Copies of one Japanese line keep the same English and breaks (b198)

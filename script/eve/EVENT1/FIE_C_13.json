@@ -499,14 +499,14 @@
    "id": "EVENT1/FIE_C_13@00E0B",
    "kind": "line",
    "jp": "お、お、おまえら～！\nいい加減にしやがれ！{wait}",
-   "en": "Y-y-you guys~! Knock it off\nalready!{wait}",
+   "en": "Y-y-you guuuys! Knock it off\nalready!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_13@00E3F",
    "kind": "line",
    "jp": "こんの野郎～！\nもう頭にきたぞ！{wait}",
-   "en": "Why, you~! That's it, now I'm\nmad!{wait}",
+   "en": "Why, youuu! That's it, now I'm\nmad!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1780,7 +1780,7 @@
    "id": "EVENT1/FIE_C_13@02AEC",
    "kind": "choice",
    "jp": "七人の盗賊\n鐘と共に去りぬ\n土偶のはらわた",
-   "en": "The Seven Thieves\nGone with the Bell\nThe Evil Dogu",
+   "en": "Seven Thieves\nGone with the Bell\nThe Evil Dogu",
    "wide": "2,7,9,11-12,16-20"
   },
   {

@@ -100,7 +100,7 @@
    "id": "EVENT2/FIE_C_10@00597",
    "kind": "line",
    "jp": "まあ～～！\n私が王様ですわ!!{wait}",
-   "en": "Oh my~~! I am the King!!{wait}",
+   "en": "Ohhh my! I am the King!!{wait}",
    "spk": "09:0092"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT2/FIE_C_10@03A0E",
    "kind": "line",
    "jp": "九峪さま、ありがと～{wait}",
-   "en": "Thank youuu, Kutani-sama~{wait}",
+   "en": "Thank youuu, Kutani-sama!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -2361,7 +2361,7 @@
    "id": "EVENT2/FIE_C_10@03A70",
    "kind": "line",
    "jp": "やった、九峪さまぁ\nやっさし～{wait}",
-   "en": "Yay, Kutani-samaaa, you're so\nniiice~{wait}",
+   "en": "Yay, Kutani-samaaa, you're so\nniiice!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -2536,7 +2536,7 @@
    "id": "EVENT2/FIE_C_10@03DC5",
    "kind": "choice",
    "jp": "いつか壊れる物だからね\n易棒が安物だったんじゃない？\nまあ、なんとかなるよ",
-   "en": "Everything breaks someday\nWas the fortune stick cheap?\nEh, it'll work out",
+   "en": "Everything breaks someday\nWas the divination stick cheap?\nEh, it'll work out",
    "wide": "0-2,4-5,7-10,14,17-20,22-25,27-36"
   },
   {
@@ -3089,7 +3089,7 @@
    "id": "EVENT2/FIE_C_10@049A0",
    "kind": "line",
    "jp": "あ～\n九峪さまだ～{wait}",
-   "en": "Ah~ It's Kutani-samaaa~{wait}",
+   "en": "Ahh! It's Kutani-samaaa!{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -3208,7 +3208,7 @@
    "id": "EVENT2/FIE_C_10@04BE0",
    "kind": "line",
    "jp": "わかんないよ～{wait}",
-   "en": "We don't geeet it~{wait}",
+   "en": "We don't geeet it!{wait}",
    "spk": "0B:00AB"
   },
   {
@@ -3341,7 +3341,7 @@
    "id": "EVENT2/FIE_C_10@04EE9",
    "kind": "line",
    "jp": "言っちゃえ、言っちゃえ～{wait}",
-   "en": "Say it, say iiit~{wait}",
+   "en": "Say it, say iiit!{wait}",
    "spk": "0B:00A9"
   },
   {
@@ -3404,7 +3404,7 @@
    "id": "EVENT2/FIE_C_10@0503C",
    "kind": "line",
    "jp": "九峪さま、ばいば～い{wait}",
-   "en": "Bye-byeee, Kutani-sama~{wait}",
+   "en": "Bye-byeee, Kutani-sama!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -3474,7 +3474,7 @@
    "id": "EVENT2/FIE_C_10@0518E",
    "kind": "line",
    "jp": "な、なんなんだぁ～{wait}",
-   "en": "Wh-what the heeeck~{wait}",
+   "en": "Wh-what the heeeck!?{wait}",
    "spk": "13:FFFF"
   },
   {

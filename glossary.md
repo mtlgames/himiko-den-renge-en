@@ -174,6 +174,12 @@ be in the English, and nothing from the Avoid column may be.
 | 天光環 | Celestial Ring | | 12-cell fields (store, item lists; the EXE spells it 天光還): Heaven Ring (D17) | |
 | 山人 / 山人の里 | hill folk / Hill Folk / Hill Village / Hill Town | | Imari's people (ZMAP1); 10-cell map label: Hill Town (D17) | Hillmen |
 | 魔獣界 | Demon Beast Realm | | | |
+| 展望台 | observation tower | | town-building proposal | lookout tower |
+| 運動会 | sports day | | town-building proposal | field day |
+| 自警団 | neighborhood watch | | town-building proposal | town watch |
+| 王様ゲーム | King Game | | | |
+| じごろ | playboy | | the kids' running gag about Kutani | gigolo |
+| 願掛け | prayer rite | | | |
 | 姫神子 | Himemiko | | the Sky People's clan head who founded Yamatai (furigana ひめみこ); a title, not "princess-priestess" | princess-priestess |
 | 氷貴将軍 | Frost General | | Chosa; with 飛燕将軍 Flying Swallow General (Korai), 日輪将軍 Sun General (Tenmoku), 月影将軍 Moonshadow General (Kirara) | Noble Ice General |
 | 飛燕将軍 | Flying Swallow General | | | |

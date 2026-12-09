@@ -78,7 +78,7 @@
   {
    "id": "ZMAP@80091294",
    "jp": "編成",
-   "en": "Muster",
+   "en": "Form",
    "max": 8,
    "refs": [
     "ptr@800BE25C"
@@ -380,7 +380,7 @@
   {
    "id": "ZMAP@80091A68",
    "jp": "\nより多くの経験を積めるじゃろう{wait}",
-   "en": "\nshould gain more experience.{wait}",
+   "en": "\nought to grow seasoned, eh?{wait}",
    "max": 36,
    "refs": [
     "lui@800A4DA4+800A4DAC"
@@ -398,7 +398,7 @@
   {
    "id": "ZMAP@80091AAC",
    "jp": "攻撃力が\n下がっているはずじゃ{wait}",
-   "en": "\nshould strike weaker, eh?{wait}",
+   "en": "\nshould strike softer, I fear.{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E20+800A4E28"
@@ -416,7 +416,7 @@
   {
    "id": "ZMAP@80091AEC",
    "jp": "俊敏性が\n下がっているはずじゃ{wait}",
-   "en": "\nshould move slower, eh?{wait}",
+   "en": "\nshould move slower, I fear.{wait}",
    "max": 32,
    "refs": [
     "lui@800A4E9C+800A4EA4"
@@ -434,7 +434,7 @@
   {
    "id": "ZMAP@80091B34",
    "jp": "今週はへたに動かぬことじゃ\nよいな{wait}",
-   "en": "Best not to move rashly\nthis week. Understood?{wait}",
+   "en": "Best not to move rashly\nthis week. Mind that, eh?{wait}",
    "max": 36,
    "refs": [
     "lui@800A4F28+800A4F2C"
@@ -506,7 +506,7 @@
   {
    "id": "ZMAP@80091BC4",
    "jp": "があがったようじゃ{wait}",
-   "en": "\nhas risen, it seems.{wait}",
+   "en": " has risen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5258+800A5260"
@@ -524,7 +524,7 @@
   {
    "id": "ZMAP@80091C04",
    "jp": "がさがったようじゃ{wait}",
-   "en": "\nhas fallen, it seems.{wait}",
+   "en": " has fallen, it seems.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5580+800A5584"
@@ -2377,7 +2377,7 @@
   {
    "id": "ZMAP@80092A8C",
    "jp": "超剛金ロボ",
-   "en": "Super Alloy Robo",
+   "en": "Alloy Robo",
    "max": 12,
    "refs": [
     "ptr@800C9474"
@@ -2746,7 +2746,7 @@
   {
    "id": "ZMAP@80092EBC",
    "jp": "指定範囲を移動しやすくする",
-   "en": "Makes area easier to cross",
+   "en": "Eases travel in the area",
    "max": 28,
    "refs": [
     "ptr@800C9584"
@@ -2755,7 +2755,7 @@
   {
    "id": "ZMAP@80092ED8",
    "jp": "指定範囲を移動しにくくする",
-   "en": "Makes area harder to cross",
+   "en": "Hinders travel in the area",
    "max": 28,
    "refs": [
     "ptr@800C9580"
@@ -2935,7 +2935,7 @@
   {
    "id": "ZMAP@80093008",
    "jp": "美杖夫",
-   "en": "Beauty Staff",
+   "en": "Dashing Staff",
    "max": 8,
    "refs": [
     "ptr@800C9698"
@@ -3054,7 +3054,7 @@
   {
    "id": "ZMAP@8009308C",
    "jp": "破邪の筮竹",
-   "en": "Warding Rods",
+   "en": "Ward Sticks",
    "max": 12,
    "refs": [
     "ptr@800C9664"
@@ -3805,7 +3805,7 @@
   {
    "id": "ZMAP@8009345C",
    "jp": "腕飾り",
-   "en": "Bangle",
+   "en": "Armlet",
    "max": 8,
    "refs": [
     "ptr@800C976C"
@@ -3814,7 +3814,7 @@
   {
    "id": "ZMAP@80093464",
    "jp": "南京玉すだれ",
-   "en": "Bamboo Blind",
+   "en": "Tamasudare",
    "max": 16,
    "refs": [
     "ptr@800C9768"
@@ -4122,7 +4122,7 @@
   {
    "id": "ZMAP@8009363C",
    "jp": "部隊の目標を変える",
-   "en": "Changes unit's target",
+   "en": "Retargets a unit",
    "max": 20,
    "refs": [
     "ptr@800C98C8",
@@ -4247,7 +4247,7 @@
   {
    "id": "ZMAP@80093704",
    "jp": "遅酷労丙",
-   "en": "Slowdown C",
+   "en": "Drag C",
    "max": 12,
    "refs": [
     "ptr@800C9858"
@@ -4405,7 +4405,7 @@
   {
    "id": "ZMAP@800937E0",
    "jp": "戦術",
-   "en": "Fight",
+   "en": "Ploys",
    "max": 8,
    "refs": [
     "lui@800AF674+800AF678",

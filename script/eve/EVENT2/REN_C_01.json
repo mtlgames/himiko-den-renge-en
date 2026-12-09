@@ -359,7 +359,7 @@
    "id": "EVENT2/REN_C_01@00A94",
    "kind": "line",
    "jp": "そうで～す！\n待ってますんで\nよろしくおねがいしま～す{wait}",
-   "en": "That's riiight! We'll be\nwaiting, so pleeease come~!{wait}",
+   "en": "That's riiight! We'll be\nwaiting, so pleeease come!{wait}",
    "spk": "01:0005"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT2/REN_C_01@00CE7",
    "kind": "line",
    "jp": "あーあ、コタツくん\n決して君から、離れないからねぇ{wait}",
-   "en": "Ahh, Kotatsu-kun... I'll never,\never leave your side~{wait}",
+   "en": "Ahh, Kotatsu-kun... I'll never,\never leave your side.{wait}",
    "spk": "13:FFFF"
   },
   {

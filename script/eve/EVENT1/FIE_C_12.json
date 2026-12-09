@@ -2522,7 +2522,7 @@
    "id": "EVENT1/FIE_C_12@03874",
    "kind": "line",
    "jp": "あら、九峪さま……\nわたしがどうかしました？{wait}",
-   "en": "Oh, Kutani-sama... Were you two\ntalking about me?{wait}",
+   "en": "Oh, Kutani-sama... Is something\nthe matter with me?{wait}",
    "spk": "0A:0099"
   },
   {
@@ -2634,7 +2634,7 @@
    "id": "EVENT1/FIE_C_12@03A35",
    "kind": "line",
    "jp": "うれし～\n九峪さま、ありがと～{wait}",
-   "en": "Yaaay~ Thank you, Kutani-samaaa~{wait}",
+   "en": "Yaaay! Thank you, Kutani-samaaa!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -2865,7 +2865,7 @@
    "id": "EVENT1/FIE_C_12@03F29",
    "kind": "line",
    "jp": "ほんとかぁ？{wait}",
-   "en": "Really~?{wait}",
+   "en": "Reeeally?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT1/FIE_C_12@040F1",
    "kind": "line",
    "jp": "え～！\nどうして～～!!{wait}",
-   "en": "Whaaat! How come~~!!{wait}",
+   "en": "Whaaat! How comeee!!{wait}",
    "spk": "0B:00AA"
   },
   {
@@ -3201,7 +3201,7 @@
    "id": "EVENT1/FIE_C_12@044E0",
    "kind": "line",
    "jp": "できました～！{wait}",
-   "en": "All doooone~!{wait}",
+   "en": "All doooone!{wait}",
    "spk": "0B:00AF"
   },
   {

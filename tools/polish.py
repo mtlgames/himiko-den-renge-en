@@ -129,12 +129,14 @@ def write_batch(name, ids, findings, entries, cells):
     B.write_terms(name)
 
 
-def sweep(findings_path, pattern, field):
-    """One fix batch of every translated line whose `field` (en or jp) matches the regex; the findings file says
-    what to do with them. Identical Japanese is listed once."""
+def sweep(findings_path, pattern, field, ids_re=None):
+    """One fix batch of every translated line whose `field` (en, jp or id) matches the regex (and whose id matches
+    --ids); the findings file says what to do with them. Identical Japanese is listed once."""
     entries, cells = B.index(), latest_out()
     seen, ids = set(), []
     for i, e in entries.items():
+        if ids_re and not re.search(ids_re, i):
+            continue
         if e.get("en") and re.search(pattern, i if field == "id" else e.get(field, "")) and e["jp"] not in seen:
             seen.add(e["jp"])
             ids.append(i)
@@ -170,7 +172,8 @@ def rename(pairs):
         old, new = p.split("=", 1)
         pat = re.compile(rf"\b{re.escape(old)}\b") if old[0].isupper() else re.compile(re.escape(old))
         subs.append((pat, new))
-    ids = [i for i, e in entries.items() if e.get("en") and any(p.search(e["en"]) for p, _ in subs)]
+    # match the unwrapped text: a wrap may split a phrase ("town\nwatch")
+    ids = [i for i, e in entries.items() if e.get("en") and any(p.search(current(e, cells.get(i))) for p, _ in subs)]
     if not ids:
         return print("no lines match")
     n = max(int(p.stem[1:]) for p in B.existing()) + 1
@@ -232,11 +235,12 @@ def main():
     ap.add_argument("--jobs", type=int, default=2)
     ap.add_argument("--model", default="opus")
     ap.add_argument("--field", default="en", choices=["en", "jp", "id"])
+    ap.add_argument("--ids", help="sweep: only ids matching this regex")
     a = ap.parse_args()
     if a.cmd == "prep":
         return prep(set(a.names))
     if a.cmd == "sweep":
-        return sweep(*a.names, a.field)
+        return sweep(*a.names, a.field, a.ids)
     if a.cmd == "rename":
         return rename(a.names)
     if a.cmd == "stutter":

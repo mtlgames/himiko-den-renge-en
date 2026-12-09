@@ -289,7 +289,7 @@
    "id": "EVENT1/FIE_C_09@0097A",
    "kind": "line",
    "jp": "もう、伊万里から\nもらっちゃったも～ん{wait}",
-   "en": "I already got some from Imari,\nso there~{wait}",
+   "en": "I already got some from Imari,\nso theeere!{wait}",
    "spk": "01:0005"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT1/FIE_C_09@00A71",
    "kind": "line",
    "jp": "そう？\nじゃ、よろしくぅ{wait}",
-   "en": "Is it? Well, it's all yours~{wait}",
+   "en": "Is it? Well, it's all yours!{wait}",
    "spk": "01:0018"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT1/FIE_C_09@00BF9",
    "kind": "line",
    "jp": "ああん、なんでもない～{wait}",
-   "en": "Aww, never mind~{wait}",
+   "en": "Aww, never miiind!{wait}",
    "spk": "01:000A"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT1/FIE_C_09@00FA4",
    "kind": "line",
    "jp": "う～ん、そっかな～\nでも、ほんとありがとね！{wait}",
-   "en": "Hmm, am I~? But really, thanks!{wait}",
+   "en": "Hmm, am I, though? But really,\nthanks!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -660,7 +660,7 @@
    "id": "EVENT1/FIE_C_09@0104A",
    "kind": "line",
    "jp": "あ、ありがとね！\nこれ……兎のエサ一年分!?\nさっすが九峪様、気がきくぅー{wait}",
-   "en": "Th-thanks! This is... a year's\nsupply of rabbit food!? That's\nmy Kutani-sama, so thoughtful~{wait}",
+   "en": "Th-thanks! This is... a year's\nsupply of rabbit food!? That's\nmy Kutani-sama, so thoughtfuuul!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/FIE_C_09@010AA",
    "kind": "line",
    "jp": "チョーうれし～よ！\nホントありがと！\n兎さんたちも喜ぶし～！{wait}",
-   "en": "I'm sooo happy! Really, thanks!\nThe bunnies'll be thrilled,\ntoo~!{wait}",
+   "en": "I'm sooo happy! Really, thanks!\nThe bunnies'll be thrilled,\ntoooo!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/FIE_C_09@0119E",
    "kind": "line",
    "jp": "うん！\n今日はヒマだし～\nいこ、いこ！{wait}",
-   "en": "Sure! I'm free today~ Let's go,\nlet's go!{wait}",
+   "en": "Sure! I'm free todaaay! Let's\ngo, let's go!{wait}",
    "spk": "01:0018"
   },
   {
@@ -807,7 +807,7 @@
    "id": "EVENT1/FIE_C_09@016C7",
    "kind": "line",
    "jp": "もう帰る～、つまんな～い！{wait}",
-   "en": "I wanna go home~ This is\nboooring~!{wait}",
+   "en": "I wanna go hooome! This is\nboooring!{wait}",
    "spk": "01:0019"
   },
   {
@@ -828,7 +828,7 @@
    "id": "EVENT1/FIE_C_09@01774",
    "kind": "line",
    "jp": "うん\n実はあたしね\nここ結構、気に入ってるんだ～{wait}",
-   "en": "Yeah. Actually, y'know, I kinda\nreally like it here~{wait}",
+   "en": "Yeah. Actually, y'know, I kinda\nreally like it heeere.{wait}",
    "spk": "01:0013"
   },
   {
@@ -842,14 +842,14 @@
    "id": "EVENT1/FIE_C_09@017CD",
    "kind": "line",
    "jp": "うん、のばそ～{wait}",
-   "en": "Yeah, let's stay out longer~{wait}",
+   "en": "Yeah, let's stay out loooonger!{wait}",
    "spk": "01:0018"
   },
   {
    "id": "EVENT1/FIE_C_09@017EB",
    "kind": "line",
    "jp": "今日は楽しかったね～\nまた誘ってよ、九峪様{wait}",
-   "en": "Today was fun~ Invite me out\nagain, Kutani-sama.{wait}",
+   "en": "Today was so fuuun. Invite me\nout again, Kutani-sama.{wait}",
    "spk": "01:0013"
   },
   {
@@ -863,14 +863,14 @@
    "id": "EVENT1/FIE_C_09@01878",
    "kind": "line",
    "jp": "ごめんね～\nこれから訓練があるの～{wait}",
-   "en": "Sorry~ I've got training now~{wait}",
+   "en": "Sorryyy. I've got training\nnooow.{wait}",
    "spk": "01:0012"
   },
   {
    "id": "EVENT1/FIE_C_09@01899",
    "kind": "line",
    "jp": "ごめんね～\nこれから会議があるの～{wait}",
-   "en": "Sorry~ I've got a meeting now~{wait}",
+   "en": "Sorryyy. I've got a meeting\nnooow.{wait}",
    "spk": "01:0012"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT1/FIE_C_09@02084",
    "kind": "line",
    "jp": "えへっ、照れるな～{wait}",
-   "en": "Ehe, you're making me blush~{wait}",
+   "en": "Ehe, you're making me bluuush.{wait}",
    "spk": "01:0017"
   },
   {
@@ -1528,7 +1528,7 @@
    "id": "EVENT1/FIE_C_09@0243C",
    "kind": "line",
    "jp": "これ以上、言えな～い{wait}",
-   "en": "Can't say any mooore~{wait}",
+   "en": "Can't say any mooore!{wait}",
    "spk": "01:000A"
   },
   {
@@ -2249,7 +2249,7 @@
    "id": "EVENT1/FIE_C_09@032B7",
    "kind": "line",
    "jp": "ラブレターだよ～ん！{wait}",
-   "en": "A love letter~!{wait}",
+   "en": "A love letterrr!{wait}",
    "spk": "01:0005"
   },
   {
@@ -2312,7 +2312,7 @@
    "id": "EVENT1/FIE_C_09@033B8",
    "kind": "line",
    "jp": "待ってるからねぇ！\n伊万里と二人で読むからねぇ～{wait}",
-   "en": "I'll be waiting! Imari and I\nwill read it together~!{wait}",
+   "en": "I'll be waiting! Imari and I\nwill read it togetherrr!{wait}",
    "spk": "01:0018"
   },
   {
@@ -2690,7 +2690,7 @@
    "id": "EVENT1/FIE_C_09@03B5F",
    "kind": "line",
    "jp": "えー、いいよー{wait}",
-   "en": "Ehh, no thanks~{wait}",
+   "en": "Ehh, no thaaanks.{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -3159,7 +3159,7 @@
    "id": "EVENT1/FIE_C_09@04477",
    "kind": "line",
    "jp": "えー、そんなことないよお{wait}",
-   "en": "Ehh, no I haven't~{wait}",
+   "en": "Ehh, no I haaaven't.{wait}",
    "spk": "01:0009"
   },
   {
@@ -3341,7 +3341,7 @@
    "id": "EVENT1/FIE_C_09@047EF",
    "kind": "line",
    "jp": "そう\n最近、はやってんだよ\nねえ～{wait}",
-   "en": "Yeah. It's really popular\nlately. Pleeease~{wait}",
+   "en": "Yeah. It's really popular\nlately. Pleeease!{wait}",
    "spk": "01:000C"
   },
   {
@@ -3355,7 +3355,7 @@
    "id": "EVENT1/FIE_C_09@04872",
    "kind": "line",
    "jp": "やった～{wait}",
-   "en": "Yaaay~{wait}",
+   "en": "Yaaay!{wait}",
    "spk": "01:0018"
   },
   {
@@ -3397,7 +3397,7 @@
    "id": "EVENT1/FIE_C_09@0491D",
    "kind": "line",
    "jp": "え～っ\nやっぱ　おだんご食べたら\n太っちゃうよねぇ～{wait}",
-   "en": "Ehhh~ So eating dumplings really\ndoes make you fat, huh~{wait}",
+   "en": "Ehhh? So eating dumplings really\ndoes make you fat, huuuh?{wait}",
    "spk": "01:000A"
   },
   {
@@ -3439,7 +3439,7 @@
    "id": "EVENT1/FIE_C_09@049E0",
    "kind": "line",
    "jp": "あたし流されるもーん{wait}",
-   "en": "But I'm a follow-the-trend kinda\ngirl~{wait}",
+   "en": "But I'm a follow-the-trend kinda\ngirl!{wait}",
    "spk": "01:0009"
   },
   {
@@ -3495,7 +3495,7 @@
    "id": "EVENT1/FIE_C_09@04B02",
    "kind": "line",
    "jp": "え～信じらんな～い\nおごってくんないの～\n甲斐性なし～{wait}",
-   "en": "Ehh~ I can't believe it~ You\nwon't treat me~? You're such a\ncheapskate~{wait}",
+   "en": "Ehh? I can't believe iiit! You\nwon't treat meee? You're such a\ncheapskaaate!{wait}",
    "spk": "01:000B"
   },
   {
@@ -3544,7 +3544,7 @@
    "id": "EVENT1/FIE_C_09@04BDE",
    "kind": "line",
    "jp": "川ですかぁ、いいですねぇ～\nそれじゃあ、考えときま～す{wait}",
-   "en": "The river? Sounds lovely~ I'll\nthink about iiit~{wait}",
+   "en": "The river? Sounds lovely! I'll\nthink about iiit.{wait}",
    "spk": "01:0005"
   },
   {
@@ -3782,7 +3782,7 @@
    "id": "EVENT1/FIE_C_09@05074",
    "kind": "line",
    "jp": "もっちろん！\n……お団子かぁ、なんにしよぉ～\nみたらし、きなこ、やきみそ……{wait}",
-   "en": "Of cooourse! ...Dumplings, huh?\nWhat should I get~ Sweet soy,\ntoasted soybean, grilled miso...{wait}",
+   "en": "Of cooourse! ...Dumplings, huh?\nWhat should I get... Sweet soy,\ntoasted soybean, grilled miso...{wait}",
    "spk": "01:0018"
   },
   {

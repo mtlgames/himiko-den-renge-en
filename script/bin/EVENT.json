@@ -159,7 +159,7 @@
   {
    "id": "EVENT@800919C0",
    "jp": "九峪はん、今や！\n今こそ%s城を攻めるべきや！\n頼んだで、九峪はん！{wait}",
-   "en": "Kutani-han, it's now!\nTime to hit %s Castle!\nI'm countin' on ya, Kutani-han!{wait}",
+   "en": "Kutani-han, it's now or never!\nTime to hit %s Castle!\nI'm countin' on ya, Kutani-han!{wait}",
    "max": 68,
    "refs": [
     "ptr@80091A48"
@@ -168,7 +168,7 @@
   {
    "id": "EVENT@80091A4C",
    "jp": "九峪様、いよいよですね\nさあ、耶牟原城を攻めましょう{wait}",
-   "en": "Kutani-sama, the time is here.\nLet's attack Yanbaru Castle.{wait}",
+   "en": "Kutani-sama, the time has come.\nLet's attack Yanbaru Castle.{wait}",
    "max": 56,
    "refs": [
     "ptr@80091B84",
@@ -895,7 +895,7 @@
   {
    "id": "EVENT@80092470",
    "jp": "織部が初仕事で手に入れた指輪{0A}記念にずっと手放さなかった",
-   "en": "Oribe got it on her first{0A}job; a keepsake ever since.",
+   "en": "Oribe got it on her first{0A}heist; kept it ever since.",
    "max": 56,
    "refs": [
     "ptr@800BAB38"
@@ -1039,7 +1039,7 @@
   {
    "id": "EVENT@80092684",
    "jp": "亜衣が心を込めて　　　　　　{0A}御祓いをした腕輪",
-   "en": "A bracelet Ai blessed with{0A}a heartfelt purification.",
+   "en": "A bangle Ai blessed with{0A}a heartfelt purification.",
    "max": 48,
    "refs": [
     "ptr@800BAAF8"
@@ -1057,7 +1057,7 @@
   {
    "id": "EVENT@800926C0",
    "jp": "亜衣の使い古しで　　　　　　{0A}今では傷だらけの易棒",
-   "en": "Ai's old fortune stick,{0A}now scratched all over.",
+   "en": "Ai's worn-out fortune stick,{0A}now scratched all over.",
    "max": 52,
    "refs": [
     "ptr@800BAAF0"
@@ -1309,7 +1309,7 @@
   {
    "id": "EVENT@800929F4",
    "jp": "クンフーの極意が書かれており{0A}持っているだけでも効果がある",
-   "en": "Records kung fu's secrets.{0A}Just holding it helps.",
+   "en": "A book of kung fu secrets.{0A}Just holding it helps.",
    "max": 60,
    "refs": [
     "ptr@800BAA80"
@@ -1327,7 +1327,7 @@
   {
    "id": "EVENT@80092A3C",
    "jp": "香蘭が普段使っているものと　{0A}同じデザインの練習着",
-   "en": "Training wear of the same{0A}design Kouran usually wears.",
+   "en": "Training wear just like{0A}what Kouran usually wears.",
    "max": 52,
    "refs": [
     "ptr@800BAA78"
@@ -1499,7 +1499,7 @@
   {
    "id": "EVENT@80092C90",
    "jp": "腕飾り",
-   "en": "Bangle",
+   "en": "Armlet",
    "max": 8,
    "refs": [
     "ptr@800BAA2C"
@@ -1517,7 +1517,7 @@
   {
    "id": "EVENT@80092CC4",
    "jp": "南京玉すだれ",
-   "en": "Bamboo Blind",
+   "en": "Tamasudare",
    "max": 16,
    "refs": [
     "ptr@800BAA24"
@@ -1997,7 +1997,7 @@
   {
    "id": "EVENT@80093340",
    "jp": "超剛金ロボ",
-   "en": "Super Alloy Robo",
+   "en": "Alloy Robo",
    "max": 12,
    "refs": [
     "ptr@800BACD8"

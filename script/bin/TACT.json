@@ -117,7 +117,7 @@
   {
    "id": "TACT@800912BC",
    "jp": "指定範囲を移動しやすくする",
-   "en": "Makes area easier to cross",
+   "en": "Eases travel in the area",
    "max": 28,
    "refs": [
     "ptr@800BC97C"
@@ -126,7 +126,7 @@
   {
    "id": "TACT@800912D8",
    "jp": "指定範囲を移動しにくくする",
-   "en": "Makes area harder to cross",
+   "en": "Hinders travel in the area",
    "max": 28,
    "refs": [
     "ptr@800BC978"
@@ -229,7 +229,7 @@
   {
    "id": "TACT@800918A0",
    "jp": "魔兎族の兎音、参上！{0A}耶麻台国軍のみなさん、覚悟なさ～い！",
-   "en": "Tone of the Demon Rabbits, here!{0A}Yamatai army, get ready for it~!",
+   "en": "Tone of the Demon Rabbits, here!{0A}Yamatai army, get ready for iiit!",
    "max": 60,
    "refs": [
     "lui@800978B4+800978BC"
@@ -238,7 +238,7 @@
   {
    "id": "TACT@800918DC",
    "jp": "は～～い　みんなだいじょうぶ？{0A}魔兎族の兎奈美のお出ましよ！",
-   "en": "Hiii~! Everyone doing okay?{0A}Tonami of the Demon Rabbits is here!",
+   "en": "Hiiii! Everyone doing okay?{0A}Tonami of the Demon Rabbits is here!",
    "max": 60,
    "refs": [
     "lui@800978D4+800978DC"
@@ -566,7 +566,7 @@
   {
    "id": "TACT@8009210C",
    "jp": "今日のところはこれで許してあげるわ{0A}次に会うときは覚悟しなさいよ～",
-   "en": "I'll let you off with this for today.{0A}Next time, you'd better be ready~!",
+   "en": "I'll let you off with this for today.{0A}Next time, you'd better be readyyy!",
    "max": 68,
    "refs": [
     "lui@800A0C14+800A0C20"
@@ -602,7 +602,7 @@
   {
    "id": "TACT@800921A8",
    "jp": "なにすんのよー！{0A}こんなモノ使うなんて卑怯者ー！",
-   "en": "What're you doing!?{0A}Using a thing like this... you cheats!",
+   "en": "What're you doing!?{0A}Using a thing like this... you cheaters!",
    "max": 48,
    "refs": [
     "lui@800A0CA4+800A0CAC"
@@ -688,7 +688,7 @@
   {
    "id": "TACT@80092310",
    "jp": "このお返しは必ずしますわ……{0A}……覚えてらっしゃい！",
-   "en": "This I shall repay in full...{0A}...Just you remember!",
+   "en": "I shall repay this in full...{0A}...Mark my words!",
    "max": 52,
    "refs": [
     "lui@800A0EC0+800A0ECC"
@@ -1614,7 +1614,7 @@
   {
    "id": "TACT@80093718",
    "jp": "↓↑を押すと １項目ずつ",
-   "en": "Down/Up: one item at a time",
+   "en": "Down/Up moves one item",
    "max": 24,
    "refs": [
     "lui@800B700C+800B7010"
@@ -1623,7 +1623,7 @@
   {
    "id": "TACT@80093730",
    "jp": "移動します",
-   "en": "Scrolls the list",
+   "en": "at a time",
    "max": 12,
    "refs": [
     "lui@800B701C+800B7020"
@@ -1632,7 +1632,7 @@
   {
    "id": "TACT@8009373C",
    "jp": "R1・R2を押すと まとめて",
-   "en": "R1/R2: several at once",
+   "en": "R1/R2 moves several",
    "max": 24,
    "refs": [
     "lui@800B7028+800B702C"

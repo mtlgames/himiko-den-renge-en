@@ -695,7 +695,7 @@
   {
    "id": "EXE@80010C28",
    "jp": "メモリーカード差込口１と２の",
-   "en": "The memory cards in slots 1 and 2",
+   "en": "Memory Card Slots 1 and 2:",
    "max": 32,
    "refs": [
     "ptr@80053068",
@@ -1335,7 +1335,7 @@
   {
    "id": "EXE@800116D4",
    "jp": "闘志の影時計",
-   "en": "Zeal Sundial",
+   "en": "Zeal Dial",
    "max": 16,
    "refs": [
     "ptr@80056278"
@@ -1956,7 +1956,7 @@
   {
    "id": "EXE@80011A78",
    "jp": "超合金ロボ",
-   "en": "Alloy Robot",
+   "en": "Alloy Robo",
    "max": 12,
    "refs": [
     "ptr@80055FD0"
@@ -2127,7 +2127,7 @@
   {
    "id": "EXE@80011B58",
    "jp": "凍てつく氷柱",
-   "en": "Cold Icicles",
+   "en": "Frost Spears",
    "max": 16,
    "refs": [
     "ptr@800564E0",

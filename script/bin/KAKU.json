@@ -527,7 +527,7 @@
   {
    "id": "KAKU@80091CB8",
    "jp": "ｽﾃｰﾀｽを変化させることができます",
-   "en": "Change status.",
+   "en": "Alter stats.",
    "max": 32,
    "refs": [
     "ptr@800C18D0"
@@ -617,7 +617,7 @@
   {
    "id": "KAKU@80091DD0",
    "jp": "裏・玄武を召喚します",
-   "en": "Summons the Shadow Genbu",
+   "en": "Summons Shadow Genbu",
    "max": 24,
    "refs": [
     "ptr@800C19FC"
@@ -644,7 +644,7 @@
   {
    "id": "KAKU@80091E18",
    "jp": "裏・青龍を召喚します",
-   "en": "Summons the Shadow Seiryu",
+   "en": "Summons Shadow Seiryu",
    "max": 24,
    "refs": [
     "ptr@800C19F0"
@@ -662,7 +662,7 @@
   {
    "id": "KAKU@80091E48",
    "jp": "玄武を召喚します",
-   "en": "Summons the Genbu",
+   "en": "Summons Genbu",
    "max": 20,
    "refs": [
     "ptr@800C19E8"
@@ -689,7 +689,7 @@
   {
    "id": "KAKU@80091E84",
    "jp": "青龍を召喚します",
-   "en": "Summons the Seiryu",
+   "en": "Summons Seiryu",
    "max": 20,
    "refs": [
     "ptr@800C19DC"
@@ -2706,7 +2706,7 @@
   {
    "id": "KAKU@80092FF8",
    "jp": "仙陣乱竜渦",
-   "en": "Sage Array: Wild Dragon Vortex",
+   "en": "Immortal Array: Wild Dragon Vortex",
    "max": 12,
    "refs": [
     "ptr@800C2DE4"
@@ -2715,7 +2715,7 @@
   {
    "id": "KAKU@80093004",
    "jp": "仙陣昇竜渦",
-   "en": "Sage Array: Rising Dragon Vortex",
+   "en": "Immortal Array: Rising Dragon Vortex",
    "max": 12,
    "refs": [
     "ptr@800C2DDC"
