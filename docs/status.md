@@ -2,15 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session 29: event script 120/121 batches merged; 130 event lines (b117)
-  and 1,558 EXE/overlay strings (b122-b129) left).
-- **Session 29 stop (resume here):** the translator run (`tl_dispatch.py --jobs 3`, plus 2 reviewers for a while)
-  was again **killed by Claude Code for low host memory** near its end (16 GB host, ~3.5 GB free with 3 agents).
-  Everything that passed the check was merged; b068-b071, b089, b108 were fixed by hand and merged.
-  - Translate: b117 (no .out.tsv), b122-b129 (EXE/overlay strings; no passing output). Run with `--jobs 2`.
-  - Reviews: wave 1 and wave 2 (b001-b061) all digested, Important fixes merged, Minors listed in `docs/polish.md`.
-    Still to review: wave 3 `review_dispatch.py b062 .. b121 --per 3 --jobs 2` (b066/b074/b082 included), then
-    b117 and b122-b129. Run reviews only when no translator run is going.
+- **Phase:** 6. Translate in progress (session 30: every line translated and merged, 132/132 batches, lint 0
+  problems; wave-3 + EXE reviews running, then the story pass).
+- **Session 30:** b117, b122-b129 translated and merged. Fix batches b130-b132 (built by script, merged with
+  `--overwrite`): merge copies identical Japanese into every field, so item, castle and tactic names got one
+  English form short enough for the tightest copy (store_item 12, info_equip 13, map_castle 10: castle names
+  drop "Castle" there). **D15**: names/classes are held to the 12-cell name plates (`batches.py` WIDENED); the
+  軍団情報/隊長情報 name (7) and class (9) fields need a **phase-7 relayout** (`boxes_text.py` still has 7/9).
+  Glossary gained the wave-3 terms (four beasts Genbu/Byakko/Suzaku/Seiryu, Endless Sho, Celestial Ring, Demon
+  Beast Realm, 気合 Spirit/guts) and short forms for tight fields (Sado Mage, Cast, Hideaway, Shichishito).
+  - Reviews: wave 1 and wave 2 (b001-b061) digested. Wave 3 + EXE: `review_dispatch.py b062 .. b132 --per 3
+    --jobs 2` (started session 30; a group whose report exists is skipped, so re-running resumes). Then digest
+    (`review_digest.py`), fix Important, Minors to `docs/polish.md`.
   - **Names renamed (D14):** 上乃 Ueno -> **Agano**, 清瑞 Seizui -> **Kiyomizu** (the game's own kana; glossary Avoid
     column now flags the old names; `batches.py` SPEAKERS updated). b117/b122-b129 batch files were split before
     the rename: their speaker column may still say Ueno/Seizui (the lint rejects those in output).
