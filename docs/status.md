@@ -2,8 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 22: 50 rows in docs/boxes.tsv, `boxes_text.py check` 6 problems
-  left, all "no box row": council_help equip_desc spell_name tact_label tact_msg tact_result; leads below).
+- **Phase:** 5. Engine spike in progress (session 23: 58 rows in docs/boxes.tsv, `boxes_text.py check` exits 0;
+  left: 3 STATIC rows to shoot, Next 1 probe re-run on 5 scenes, Next 4 marker tour, then phase 5 is done).
+- **Session 23:** (run dirs `work/qa/warp/m5_*`; routes in `work/qa/m5_*_press.txt`)
+  - warp.lua PRESS step `*ITEMS` = poke ITEMS once (log `press poke`), next to `!ITEMS` (every frame).
+  - **equip_desc 28 / council_help 32** (`equip_list.png`, m5_equip4 p19): the 装備 item list opens on evmode2 with
+    every item owned: owned-item bitfield 0x800609E4..E9 (45 bits, MSB first; EVENT 0x800A9898 builds the list at
+    0x800D63B8 skipping equipped ids), POKE `0x800609E4..E9=255`, press `6 up;40 -;6 circle;90 -;6 circle`.
+  - **TACT 道具**: the army item counts are bytes 0x80087322..35 (TACT item records [0x800BEB0C], 12 bytes, +8 ->
+    count; `!` hold them = 3): 道具 then opens (left on the cross) with store_item names and the tact_skill_desc box
+    as the item effect line (m5_items2 p48). The verb popup 使う/食べる.. only opens for items with record +5 == 1.
+  - **PAUSE** (`tact_pause.png`, m5_items p64, original disc): new group tact_pause 10.
+  - **Victory**: one-shot poke `*0x800BCDB4=1` after the battle starts (m5_vict) -> 勝利 art, EXP screen with the
+    tact_result label (T91/T95), then ZMAP and the council report. `tact_result` 24 (`tact_result.png`).
+    0x800BCDB4 = outcome (1 win, victory.lzd; TACT end state machine 0x800A096C, jump table 0x8009262C).
+  - **tact_label** 12 (tact_units.png); split off by hand rows: tact_pause, tact_popup (8: 48 px panel, STATIC).
+  - **tact_msg** (STATIC 40): all lines go through 0x800B7830 (message anchored to unit +0x20c). Entrance lines by
+    general id +6 (0x1f/0x20/0x29/0x2b, else 敵増援を確認) when a unit arrives (0x800977A8: needs 0x800BEA18 != 0,
+    0x800BDD48 == 0, unit +0x10/+0x12 <= 0); retreat lines on a victory by battle id 0x800607B0 - 9 (table
+    0x8009266C). Poking 0x800BEA18=1 (m5_msg) or victory with 0x800607B0=9 (m5_retreat) showed none: the message
+    needs the enemy unit on the field. Lead: a story battle whose enemy general arrives (兎音/兎奈美 battle).
+  - **spell_name** (12, STATIC list): KAKU 0x800A97F4/0x800ABAA8 hand the duel-spell name to 0x800A42A4 ->
+    pointer 0x800C81E8 -> callout 0x800A2CF0 (same callers as kaku_callout, shot); KAKU 0x800A1578 lists them with
+    `%-12s %2d`. Duels in battle_n_move reach KAKU (m5_duel f9440+, K49 help bar) but plain button presses cast
+    nothing (m5_duel2, every army record +0x22..24 = 48/40/36, +0x25 = 60). Lead: KAKU controls from the kaku_help
+    lines (K48 select a character, K50 ＊か＊か＊ to act), or probe_strings.lua on m5_duel2's route.
+  - Unit table 0x800C6C70 (0x26C each): +0 index, +2 side slot, +6 general id, +0x24 HP; enemies from unit 10.
 - **Session 22:**
   - **Extraction gap closed:** `TACTDATA/TCCMN.LZD` (LZSS, same on all discs) holds 82 TACT strings: 37 方術 ability
     names (時増期甲..天の磐舟) and 45 battle-map names (練習面, 鹿谷城, 枇杷島外部１..). They showed as Japanese in the
@@ -195,15 +219,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  0. Measure the 6 groups left (Session 22 leads, then Session 21 "Left, with leads"), then `boxes_text.py check`
-     exits 0. Older notes on
-     where to measure (probe scene in bin_groups.tsv col 4):
-     equip_item/equip_desc/equip_name (evmode2 f9605: the list panels were empty in the 300-frame shots, so run
-     with `--shot-every 10` around f9600 and open an item), gift_list/gift_name (menu_gift_list), card_slot/save_slot/
-     memcard_msg (load2, menu_save: same auto-sized card box?), map_menu/choice_map (menu_map_turn f4765-4857:
-     `--shot-every 10`), map_castle/map_castle_panel/map_pick_name (zmap3, menu_map_invite), council_msg/council_help
-     (evmode4), kaku_* (kaku, battle_e_kaku), tact_* and spell_name (tact, tact_tut_menu, battle_n_move), choice
-     (op 87, item 2 below). `boxes_text.py tag` names any marker on a shot.
+  0. Done (session 23): `boxes_text.py check` exits 0. Three rows are STATIC (code evidence, no shot of their own
+     strings): tact_popup, tact_msg, spell_name's %-12s list. Get a shot for each (Session 23 leads) or carry them
+     to phase 8 coverage and say so in the phase-5 hand-off.
   1. Re-run the probe on the 5 scenes still on old logs: `omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00`
      (session 19: the four omake done), `--jobs 1`, nothing else open (~1.5 min a scene):
      `warp.py <scenes> --build --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var

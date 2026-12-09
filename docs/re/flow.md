@@ -122,4 +122,5 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).
   A step `@COND` (items as POKE, e.g. `@0x800608E0=3`) waits until COND has held 30 frames; `@+COND` also presses
   circle every 40 frames meanwhile (talk between two prompts). The log has `press wait fN step K COND`.
-  A step `!ITEMS` (POKE items) pokes them on every frame from then to the end of the run (log `press hold`).
+  A step `!ITEMS` (POKE items) pokes them on every frame from then to the end of the run (log `press hold`);
+  `*ITEMS` pokes them once (log `press poke`), e.g. `*0x800BCDB4=1` in a running battle = victory (session 23).

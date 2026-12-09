@@ -183,10 +183,11 @@ L.on_frame(function()
       for step in string.gmatch(PRESS, "[^;]+") do
         local plus, cond = step:match("^%s*@(%+?)(%S+)%s*$")
         local hold = step:match("^%s*!(%S+)%s*$")
+        local once = step:match("^%s*%*(%S+)%s*$")
         local n, keys = step:match("^%s*(%d+)%s+(%S+)%s*$")
-        if not (cond or n or hold) then error("bad PRESS step: " .. step) end
-        PSTEPS[#PSTEPS + 1] = (hold and { hold = hold }) or (cond and { cond = cond, mash = plus == "+" })
-          or { n = tonumber(n), keys = keys }
+        if not (cond or n or hold or once) then error("bad PRESS step: " .. step) end
+        PSTEPS[#PSTEPS + 1] = (hold and { hold = hold }) or (once and { hold = once, once = true })
+          or (cond and { cond = cond, mash = plus == "+" }) or { n = tonumber(n), keys = keys }
       end
       PI, PNEXT = 0, f
       L.log(string.format("press f%d %d steps", f, #PSTEPS))
@@ -198,14 +199,15 @@ L.on_frame(function()
   -- circle every 40 frames until COND holds. "!ITEMS" (items as POKE, bytes only) pokes ITEMS on every frame from
   -- then to the end of the run and goes straight on: e.g. a battle general's item/spell bytes, which ZMAP fills
   -- in when the battle starts and TACT copies into its unit on load (docs/re/flow.md, real battles).
+  -- "*ITEMS" pokes ITEMS once, on the frame the step is reached (e.g. enemy unit HP in a running battle).
   if HOLDP then pokes(HOLDP) end
   if PSTEPS and PNEXT and f >= PNEXT then
     if PI > 0 and PSTEPS[PI].n then L.shot(string.format("p%02d.png", PI)) end
     local s = PSTEPS[PI + 1]
     while s and s.hold do
-      HOLDP = HOLDP and (HOLDP .. "," .. s.hold) or s.hold
+      if not s.once then HOLDP = HOLDP and (HOLDP .. "," .. s.hold) or s.hold end
       pokes(s.hold)
-      L.log(string.format("press hold f%d %s", f, s.hold))
+      L.log(string.format("press %s f%d %s", s.once and "poke" or "hold", f, s.hold))
       PI = PI + 1; s = PSTEPS[PI + 1]
     end
     if not s then
