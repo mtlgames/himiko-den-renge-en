@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import codec  # noqa: E402
 import eve  # noqa: E402
+import lzd  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
@@ -295,8 +296,10 @@ def eve_patches(disc, tree_of, mode="normal", overrides=None):
 
 # ---------------------------------------------------------------- binary strings (script/bin)
 
-BIN_FILES = {"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN"}
-BIN_TAG = {"EXE": "X", "EVENT": "E", "ZMAP": "Z", "TACT": "T", "KAKU": "K"}
+BIN_FILES = {"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN",
+             "TCCMN": "TACTDATA/TCCMN.LZD"}
+BIN_TAG = {"EXE": "X", "EVENT": "E", "ZMAP": "Z", "TACT": "T", "KAKU": "K", "TCCMN": "C"}
+LZD_BINS = {"TCCMN"}        # LZSS files (tools/lzd.py): edited decompressed, re-encoded (must fit the file's sectors)
 EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
 # Kept as is in a marker: printf conversions, control tokens, raw bytes, line breaks.
 BIN_KEEP = re.compile(r"%[-+ #0-9.]*[a-zA-Z%]|\{\w+(?::[0-9A-F]{2})?\}|\[[0-9A-F]{2}\]|\n")
@@ -338,6 +341,8 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
             continue
         rel = EXE_NAME[disc] if name == "EXE" else BIN_FILES[name]
         orig = (tree_of(disc) / rel).read_bytes()
+        if name in LZD_BINS:
+            orig = lzd.decompress(orig)[0]
         data = bytearray(orig)
         base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
         written_to = -1     # end of the last string written: a string inside it is a tail the linker shared
@@ -370,7 +375,7 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
             data[off:off + e["max"]] = new + bytes(e["max"] - len(new))
             written_to = off + e["max"]
         if data != orig:
-            out[rel] = bytes(data)
+            out[rel] = lzd.compress(bytes(data)) if name in LZD_BINS else bytes(data)
     return out
 
 

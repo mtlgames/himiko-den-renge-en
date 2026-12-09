@@ -20,7 +20,15 @@ EVENT0 is the prologue, disc 2 EVENT1 and disc 3 EVENT2 the two halves of the st
 | `KAKU.BIN` | 133 | status/army screens, save menu (データセーブ) | 0x800911B0 + offset |
 | `OPENING.BIN` 9, `GRED.BIN` 7, `STAFF.BIN` 2, `OPENING/*.DAT` 30 | | not yet sampled | |
 
-`TACTDATA/*.LZD` are LZSS-compressed images and map data, no plain text (`graphics.md`). `GRED.BIN` is a
+`TACTDATA/*.LZD` are LZSS-compressed images and map data (`graphics.md`), except **TCCMN** (session 22, verified):
+decompressed (61,236 bytes, loaded at 0x800C0468, the same file on all discs) it ends in text. From +0xE60A, 37 方術
+ability records (name padded to even, then 20 bytes of fields; TACT builds the RAM table 0x800D9764, 24-byte
+records with a name pointer) and from +0xEAAC the battle-map records (u16 offset table, then name + 12 bytes of
+fields each; 無し, 練習面, 隠れ里１ .. 暗黒神殿; the current battle's name is copied to 0x800BEAB0 for the top-left
+plate). All kanji: the kana-requiring run scan missed them (checked: every other binary's kanji-only runs are noise).
+Extracted as `script/bin/TCCMN.json` (82 strings, ids = RAM address), written back re-encoded by `tools/lzd.py`.
+Names grow only by rewriting the records (map: and the offset table) or repointing the RAM table (phase 7). The
+other LZD files hold no text (all decompressed and scanned). `GRED.BIN` is a
 developer graphics editor (ランダム作成, セーブ, ロード, スケール; no code references found, likely unused). The
 OPENING.BIN/STAFF.BIN runs are noise.
 

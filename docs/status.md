@@ -2,8 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 21: 47 rows in docs/boxes.tsv, `boxes_text.py check` 6 problems
+- **Phase:** 5. Engine spike in progress (session 22: 50 rows in docs/boxes.tsv, `boxes_text.py check` 6 problems
   left, all "no box row": council_help equip_desc spell_name tact_label tact_msg tact_result; leads below).
+- **Session 22:**
+  - **Extraction gap closed:** `TACTDATA/TCCMN.LZD` (LZSS, same on all discs) holds 82 TACT strings: 37 方術 ability
+    names (時増期甲..天の磐舟) and 45 battle-map names (練習面, 鹿谷城, 枇杷島外部１..). They showed as Japanese in the
+    marker build. Now `script/bin/TCCMN.json` (ids = RAM address, base 0x800C0468), written back re-encoded
+    (`insert.LZD_BINS`; 38,4xx bytes, fits its 19 sectors); `sjscan.runs(kana=False)` for TCCMN (kanji-only
+    names; every other binary's kanji-only runs checked: noise). Details `docs/re/text.md`. Marker build rebuilt
+    (all 3 discs, sha1 disc 2 0dc48c3d…).
+  - Real-battle 方術 list reached: warp.lua PRESS step `!ITEMS` = hold-poke every frame (put it first in the route);
+    battle general abilities/spells come from the army table (docs/re/flow.md "Battle generals"). Route (scene
+    battle_n_move press with `!v0.70=3,0x80053797=0,0x80053798=12,0x80053799=24,0x8005379A=51,0x8005379B=57,
+    0x8005379C=54,0x8005379D=40,0x8005391F=32,0x80053920=36,0x80053921=33,0x80053922=45,0x80053923=42,
+    0x80053924=39,0x80053925=40;` prepended and `@+0x800608E0=3;300 -;300 -;6 start;300 -;6 circle;90 -;6 right;
+    30 -;6 circle;120 -;6 down;30 -` after the battle starts) -> `work/qa/warp/m5_tactskill` p48.
+  - Measured (`docs/screenshots/phase5/tact_skill.png`, `tact_map.png`): new groups `tact_skill` 15 (TCCMN names,
+    column to the count), `tact_skill_desc` 26 (TACT@800911B0..8009130C effect lines, split off tact_label; box
+    hugs the text at the right edge), `tact_map` 12 (TCCMN map names, auto-sized plate top left). tact_label is now
+    12 cells max (unit names, 無し/不明, item verbs, PAUSE/勝ち/負け, help ON/OFF).
+  - Leads for the 6 left: **spell_name** = EXE duel spells (army +0x22, table 0x800562E8, 烈風/黄泉の星降り): the
+    general needs them AND a KAKU duel (enemy contact: `m5_tactpanel2` reached a KAKU duel ~f8500 by waiting;
+    the duelists were not the poked generals, so poke every army record's +0x22/+0x25, or find the duel general).
+    **道具** (tact_label item verbs 使う/食べる/捨てる/壊す): greyed unless 0x800BD11C > 0 (army item count, filled in
+    the loop at TACT 0x800B3BC0: from the map 道具一覧 store? try card `edit_store.mcd` instead of edit_rich).
+    tact_result/tact_msg: a won battle / enemy retreat (a strong poked general, or poke enemy HP). equip_desc/
+    council_help as session 21.
 - **Session 21:** measured (shots in `docs/screenshots/phase5/`, run dirs `work/qa/warp/m5_*`):
   - choices: op 87 = one centred box sized from the longest option (`choice` 32: `--qa` test in `m5_chr04q`, a
     32-byte option draws clean, 40 bytes break the frame; scene `chr_04_1 --var "POKE='v3.1=14'"`, choice at
@@ -171,7 +195,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  0. Measure the 6 groups left (Session 21 "Left, with leads"), then `boxes_text.py check` exits 0. Older notes on
+  0. Measure the 6 groups left (Session 22 leads, then Session 21 "Left, with leads"), then `boxes_text.py check`
+     exits 0. Older notes on
      where to measure (probe scene in bin_groups.tsv col 4):
      equip_item/equip_desc/equip_name (evmode2 f9605: the list panels were empty in the 300-frame shots, so run
      with `--shot-every 10` around f9600 and open an item), gift_list/gift_name (menu_gift_list), card_slot/save_slot/
@@ -205,7 +230,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   words, lui/addiu pairs) and `max` (in-place room); `noise.tsv` = reviewed non-text runs. `tests/test_extract.py`
   (in Check, ~2 s): codec units; every entry re-encodes to its original bytes, every EVE byte is parsed, every
   Japanese run in the binaries is extracted or waived, and `script/` matches the discs (ids, jp, refs, max).
-  Not covered: text inside images (graphics survey), `TACTDATA/*.LZD` and other data files (checked: no plain text),
+  Not covered: text inside images (graphics survey), data files other than TCCMN.LZD (checked: no plain text),
   strings built by code from immediates (the marker build shows those).
 - **Done (phase 3):** `build.py` (`--verify` fails unless identical, `--disc N`): dumps each disc once into
   `work/build/discN/` with `dumpsxiso -l -e pcm` (LBAs pinned, CD-DA kept raw), repacks with mkpsxiso, splits disc 1

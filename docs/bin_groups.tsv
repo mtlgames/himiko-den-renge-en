@@ -1479,22 +1479,22 @@ KAKU@80093530	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C
 KAKU@80093538	kaku_skill	hand	KAKU fighter record table (0x20-byte records, 800C2xxx..800C3B94): a pointer at +0x14 (mod 0x20) is the fighter name (kaku_name), the others its skills (kaku_skill); split by the field that points here
 KAKU@80093540	kaku_name	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
 KAKU@80093540	kaku_skill	range:80092CEC	general and enemy names with their skill names, one table (records of a name and its skills): the probed members 80093144..80093500 drew as kaku_name and kaku_skill
-TACT@800911B0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800911CC	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800911D4	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800911E8	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800911F0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80091204	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80091220	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80091234	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80091250	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@8009126C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@80091284	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800912A0	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800912BC	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800912D8	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@800912F4	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
-TACT@8009130C	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
+TACT@800911B0	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800911CC	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800911D4	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800911E8	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800911F0	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@80091204	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@80091220	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@80091234	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@80091250	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@8009126C	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@80091284	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800912A0	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800912BC	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800912D8	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@800912F4	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TACT@8009130C	tact_skill_desc	range:800911B0	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
 TACT@800915A0	tty	static:tty	every code ref is a printf argument
 TACT@800915C0	debug	range:800915C0	＊＊＊ rule line of the AddTask error report (ERR:/WRN:AddTask, ＤＯＳ窓のエラーメッセージ), TACT 0x80096380
 TACT@800915FC	tty	static:tty	every code ref is a printf argument
@@ -1668,6 +1668,88 @@ TACT@800937B4	tact_help	hand	TACT help bar (top right, one line, T168/T169 in ta
 TACT@800937D0	tact_help	hand	TACT help bar (top right, one line, T168/T169 in tact_cross.png, tact_units.png): split off tact_label
 TACT@80093808	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
 TACT@80093814	tact_label	range:800911B0	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings
+TCCMN@800CEA72	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEA92	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEAB2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEAD2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEAF2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEB12	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEB32	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEB52	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEB72	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEB92	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEBB2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEBD2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEBF2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEC12	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEC32	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEC52	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEC72	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEC92	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CECB2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CECD2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CECF2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CED12	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CED32	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CED52	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CED72	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CED92	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEDB2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEDD2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEDF2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEE12	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEE32	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEE52	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEE72	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEE94	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEEB6	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEED4	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEEF2	tact_skill	range:800CEA72	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN@800CEF72	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEF86	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEF9C	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEFB4	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEFCC	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEFE0	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CEFF6	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF00C	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF024	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF03C	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF054	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF06A	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF080	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF096	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF0AC	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF0C2	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF0D8	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF0F0	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF106	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF120	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF13C	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF158	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF174	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF190	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF1AC	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF1C8	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF1E2	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF1FA	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF210	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF228	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF23E	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF254	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF26A	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF280	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF296	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF2AC	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF2C4	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF2DC	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF2F4	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF30A	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF320	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF336	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF350	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF36A	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
+TCCMN@800CF384	tact_map	range:800CEF72	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
 ZMAP@80091254	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
 ZMAP@8009125C	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring
 ZMAP@80091264	ring_cmd	ra=ZMAP:8009CDDC>ZMAP:80098318	menu_map_ring

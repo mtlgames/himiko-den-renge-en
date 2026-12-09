@@ -52,4 +52,7 @@ TACT	800927C8	800927C8	debug	無効なマップ: map loader error, TACT 0x800A3A
 TACT	800918A0	80091A4C	tact_msg	battle message lines (魔兎族の兎音、参上！, 敵増援を確認, を取得しました): enemy entrances and item pick-ups, TACT 0x800978B4..0x8009897C
 TACT	8009210C	800924FC	tact_msg	enemy retreat/defeat lines (今日のところはこれで許してあげるわ, 伊雅様……仇は討ちました), each next to its TTY label EVENT:兎音逃げ(z0261) at TACT 0x800A0BF0..0x800A1048
 TACT	80092590	80092608	tact_result	battle result bonus labels (基本, 天運, 提案, 突破, 完勝, 方術を修得！), next to their TTY counterparts 天運(%d人)
+TACT	800911B0	8009130C	tact_skill_desc	方術 effect lines (両部隊を混乱させる, 味方部隊の移動を速くする; table 800BC970): the one-line box at the bottom right under the 方術 list (T15/T11 in tact_skill.png), with ボツ/する leftovers
+TCCMN	800CEA72	800CEEF2	tact_skill	方術 ability names (時増期甲, 華幻分身乙; TCCMN records, RAM table 0x800D9764): the name column of the TACT 方術 list (C2/C14/C26 in tact_skill.png)
+TCCMN	800CEF72	800CF384	tact_map	battle map names (練習面, 鹿谷城, 枇杷島外部１, 耶牟原城３; 無し first): the plate at the top left of a TACT battle (C43 in tact_skill.png; copied to 0x800BEAB0)
 TACT	800911B0	80093814	tact_label	TACT panels: 方術 effect lines (table 800BC970), info placeholders (－－－－－, 不明, 無し), 道具 verbs (使う/食べる/捨てる/壊す), ＰＡＵＳＥ and ＊戦闘＊ 勝ち/負け, help lines (近くの部隊を捕捉します, ヘルプＯＮ): the same routine and help block as the probed tact_label strings

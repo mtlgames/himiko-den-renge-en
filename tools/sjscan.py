@@ -15,13 +15,14 @@ RUN = re.compile(CH + rb"(?:" + CH + rb"|[\x20-\x7E])*" + CH + rb"|" + CH)
 KANA = re.compile(r"[぀-ヿ]")
 
 
-def runs(data, minchars=2):
+def runs(data, minchars=2, kana=True):
+    """(offset, text) of each run; kana=False also takes kanji-only runs (names, places: 鹿谷城)."""
     for m in RUN.finditer(data):
         try:
             s = m.group().decode("cp932")
         except UnicodeDecodeError:
             continue
-        if len(s) >= minchars and KANA.search(s):
+        if len(s) >= minchars and (not kana or KANA.search(s)):
             yield m.start(), s
 
 

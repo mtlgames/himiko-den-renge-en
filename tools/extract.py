@@ -15,6 +15,12 @@ Binaries (EXE + overlays, identical on all discs): a string is a C string that d
 one Japanese character, at an address code references (pointer word or lui/addiu pair, tools/strrefs.py rules) or,
 unreferenced, with 2+ Japanese characters. Unreferenced runs that are not text (code or image bytes that happen to
 decode) are waived in script/bin/noise.tsv; single-character unreferenced runs are noise by rule.
+
+TCCMN: TACTDATA/TCCMN.LZD (LZSS, tools/lzd.py, the same file on every disc) is TACT's common data, loaded at
+0x800C0468; its text is the 37 方術 ability records (name, even-padded, then 20 bytes of fields) at +0xE60A and the
+battle-map records (name + fields behind a u16 offset table) up to the end (docs/re/text.md §TCCMN). It is read as a
+binary of the decompressed bytes with everything before TCCMN_TEXT zeroed (TIMs and map packs that decode as
+garbage Shift-JIS); ids are the RAM address as above.
 """
 import argparse
 import hashlib
@@ -37,8 +43,10 @@ EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
 EXE_BASE, EXE_HDR = 0x80010000, 0x800
 OVL_BASE = 0x800911B0
 BINS = {"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN",
-        "GRED": "GRED.BIN", "OPENING": "OPENING.BIN", "STAFF": "STAFF.BIN"}
+        "GRED": "GRED.BIN", "OPENING": "OPENING.BIN", "STAFF": "STAFF.BIN", "TCCMN": "TACTDATA/TCCMN.LZD"}
 UNUSED = {"GRED"}  # developer graphics editor, no loader found (docs/re/text.md)
+TCCMN_BASE = 0x800C0468      # verified: TCCMN@800CEA72 (時増期丙) read there in a real battle (battle_n_move RAM)
+TCCMN_TEXT = 0xE600          # first byte of TCCMN's text area (ability records); the rest before it is image/map data
 
 
 def tree(disc):
@@ -119,6 +127,10 @@ def bin_data(name, t):
     """(base address, bytes as loaded, file offset of byte 0) for one binary."""
     if name == "EXE":
         return EXE_BASE, (t / EXE_NAME[1]).read_bytes()[EXE_HDR:], EXE_HDR
+    if name == "TCCMN":
+        import lzd
+        raw, _ = lzd.decompress((t / BINS[name]).read_bytes())
+        return TCCMN_BASE, bytes(TCCMN_TEXT) + raw[TCCMN_TEXT:], 0
     return OVL_BASE, (t / BINS[name]).read_bytes(), 0
 
 
@@ -215,7 +227,9 @@ def bin_strings(name, t, exe_refs=None):
     for st, raw in found.items():
         covered.update(range(st, st + len(raw) + 1))
     noise = []
-    for off, s in sjscan.runs(data, 1):
+    # TCCMN's names are kanji only (鹿谷城, 時増期丙): no kana needed there. Elsewhere such runs are image or code bytes
+    # (all checked, session 22), and the text is reached by reference instead.
+    for off, s in sjscan.runs(data, 1, kana=name != "TCCMN"):
         if off in covered or off in skip or base + off in waived:
             continue
         st = off
@@ -245,10 +259,11 @@ def bin_strings(name, t, exe_refs=None):
     return out, noise
 
 
-def slot_size(data, st, raw):
-    """Bytes from the string start through its NUL and any NUL padding after it (in-place room)."""
+def slot_size(data, st, raw, align=4):
+    """Bytes from the string start through its NUL and any NUL padding after it (in-place room). TCCMN records
+    pad a name only to an even length (align 2): the zeros after that are the record's fields."""
     p = st + len(raw) + 1
-    while p < len(data) and data[p] == 0 and p % 4:
+    while p < len(data) and data[p] == 0 and p % align:
         p += 1
     return p - st
 
@@ -259,7 +274,7 @@ def bin_doc(name, t, exe_refs=None):
     lines = []
     for addr, raw, refs, note in strings:
         e = {"id": f"{name}@{addr:08X}", "jp": codec.sjis_decode(raw), "en": "",
-             "max": slot_size(data, addr - base, raw), "refs": refs}
+             "max": slot_size(data, addr - base, raw, 2 if name == "TCCMN" else 4), "refs": refs}
         if note:
             e["notes"] = note
         if name in UNUSED:
@@ -332,6 +347,11 @@ def check():
             for addr, s in noise:
                 if len(codec.JP.findall(s)) >= 2:
                     errs.append(f"{rel}: unwaived Japanese run {addr:08X} {s!r} (extract it or add to noise.tsv)")
+    for name in ("TCCMN",):  # read from disc 1, written to every disc: they must hold the same text
+        one = bin_data(name, tree(1))[1]
+        for d in DISCS[1:]:
+            if bin_data(name, tree(d))[1] != one:
+                errs.append(f"{BINS[name]}: disc {d} differs from disc 1 (script/bin/{name}.json is per disc now)")
     for p in SCRIPT.rglob("*.json"):
         if p not in seen:
             errs.append(f"{p.relative_to(ROOT).as_posix()}: no such text site on the discs")

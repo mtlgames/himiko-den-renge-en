@@ -1,0 +1,663 @@
+{
+ "file": "TACTDATA/TCCMN.LZD",
+ "base": "800C0468",
+ "file_offset": "0",
+ "lines": [
+  {
+   "id": "TCCMN@800CEA72",
+   "jp": "時増期丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEA92",
+   "jp": "時増期乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEAB2",
+   "jp": "時増期甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEAD2",
+   "jp": "時滅期丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEAF2",
+   "jp": "時滅期乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEB12",
+   "jp": "時滅期甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEB32",
+   "jp": "遅酷労丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEB52",
+   "jp": "遅酷労乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEB72",
+   "jp": "遅酷労甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEB92",
+   "jp": "早速狼丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEBB2",
+   "jp": "早速狼乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEBD2",
+   "jp": "早速狼甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEBF2",
+   "jp": "高攻勢丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEC12",
+   "jp": "高攻勢乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEC32",
+   "jp": "高攻勢甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEC52",
+   "jp": "虚ろ偽丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEC72",
+   "jp": "虚ろ偽乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEC92",
+   "jp": "虚ろ偽甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CECB2",
+   "jp": "正幻防丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CECD2",
+   "jp": "正幻防乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CECF2",
+   "jp": "正幻防甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CED12",
+   "jp": "左封殺丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CED32",
+   "jp": "左封殺乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CED52",
+   "jp": "左封殺甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CED72",
+   "jp": "体育回丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CED92",
+   "jp": "体育回乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEDB2",
+   "jp": "体育回甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEDD2",
+   "jp": "錯乱防丙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEDF2",
+   "jp": "錯乱防乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEE12",
+   "jp": "錯乱防甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEE32",
+   "jp": "挑伝道乙",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEE52",
+   "jp": "挑伝道甲",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEE72",
+   "jp": "華幻分身乙",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEE94",
+   "jp": "華幻分身甲",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEEB6",
+   "jp": "誘偽乙",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEED4",
+   "jp": "誘偽甲",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEEF2",
+   "jp": "天の磐舟",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEF72",
+   "jp": "無し",
+   "en": "",
+   "max": 6,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEF86",
+   "jp": "練習面",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEF9C",
+   "jp": "隠れ里１",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEFB4",
+   "jp": "山人の里",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEFCC",
+   "jp": "河原",
+   "en": "",
+   "max": 6,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEFE0",
+   "jp": "国府城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CEFF6",
+   "jp": "鹿谷城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF00C",
+   "jp": "久指間城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF024",
+   "jp": "輪二塚城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF03C",
+   "jp": "海老乃城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF054",
+   "jp": "四尾城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF06A",
+   "jp": "米羅城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF080",
+   "jp": "壱来城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF096",
+   "jp": "鷹鍋城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF0AC",
+   "jp": "和潮城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF0C2",
+   "jp": "雨草城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF0D8",
+   "jp": "火奈久城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF0F0",
+   "jp": "邦見城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF106",
+   "jp": "火奈久城２",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF120",
+   "jp": "枇杷島外部１",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF13C",
+   "jp": "枇杷島外部２",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF158",
+   "jp": "枇杷島外部３",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF174",
+   "jp": "枇杷島外部４",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF190",
+   "jp": "枇杷島外部５",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF1AC",
+   "jp": "枇杷島外部６",
+   "en": "",
+   "max": 14,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF1C8",
+   "jp": "枇杷島内部",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF1E2",
+   "jp": "貴千穂城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF1FA",
+   "jp": "重丘城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF210",
+   "jp": "沙駕関城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF228",
+   "jp": "油布城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF23E",
+   "jp": "国咲城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF254",
+   "jp": "阿楚城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF26A",
+   "jp": "飛田城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF280",
+   "jp": "植生城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF296",
+   "jp": "縞原城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF2AC",
+   "jp": "野茂崎城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF2C4",
+   "jp": "佐瀬帆城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF2DC",
+   "jp": "比坂島城",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF2F4",
+   "jp": "筑護城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF30A",
+   "jp": "世振城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF320",
+   "jp": "陀斉城",
+   "en": "",
+   "max": 8,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF336",
+   "jp": "耶牟原城１",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF350",
+   "jp": "耶牟原城２",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF36A",
+   "jp": "耶牟原城３",
+   "en": "",
+   "max": 12,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  },
+  {
+   "id": "TCCMN@800CF384",
+   "jp": "暗黒神殿",
+   "en": "",
+   "max": 10,
+   "refs": [],
+   "notes": "no reference found (reached by base + offset?)"
+  }
+ ]
+}

@@ -182,9 +182,11 @@ L.on_frame(function()
       PSTEPS = {}
       for step in string.gmatch(PRESS, "[^;]+") do
         local plus, cond = step:match("^%s*@(%+?)(%S+)%s*$")
+        local hold = step:match("^%s*!(%S+)%s*$")
         local n, keys = step:match("^%s*(%d+)%s+(%S+)%s*$")
-        if not (cond or n) then error("bad PRESS step: " .. step) end
-        PSTEPS[#PSTEPS + 1] = cond and { cond = cond, mash = plus == "+" } or { n = tonumber(n), keys = keys }
+        if not (cond or n or hold) then error("bad PRESS step: " .. step) end
+        PSTEPS[#PSTEPS + 1] = (hold and { hold = hold }) or (cond and { cond = cond, mash = plus == "+" })
+          or { n = tonumber(n), keys = keys }
       end
       PI, PNEXT = 0, f
       L.log(string.format("press f%d %d steps", f, #PSTEPS))
@@ -193,10 +195,19 @@ L.on_frame(function()
   -- PRESS steps run one after another: "N KEYS" holds KEYS N frames (shot pNN.png at its end); "@COND" (items as
   -- EXPECT, joined by commas) waits until COND has held 30 frames, so a route can wait for the next prompt of a
   -- tutorial instead of guessing its frame (shot pNN.png when it fires; log "press wait"); "@+COND" also presses
-  -- circle every 40 frames until COND holds.
+  -- circle every 40 frames until COND holds. "!ITEMS" (items as POKE, bytes only) pokes ITEMS on every frame from
+  -- then to the end of the run and goes straight on: e.g. a battle general's item/spell bytes, which ZMAP fills
+  -- in when the battle starts and TACT copies into its unit on load (docs/re/flow.md, real battles).
+  if HOLDP then pokes(HOLDP) end
   if PSTEPS and PNEXT and f >= PNEXT then
     if PI > 0 and PSTEPS[PI].n then L.shot(string.format("p%02d.png", PI)) end
     local s = PSTEPS[PI + 1]
+    while s and s.hold do
+      HOLDP = HOLDP and (HOLDP .. "," .. s.hold) or s.hold
+      pokes(s.hold)
+      L.log(string.format("press hold f%d %s", f, s.hold))
+      PI = PI + 1; s = PSTEPS[PI + 1]
+    end
     if not s then
       L.log(string.format("press done f%d", f)); PNEXT = nil
     elseif s.cond then

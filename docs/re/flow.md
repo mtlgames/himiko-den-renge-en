@@ -109,7 +109,17 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   = the east one; circle through the confirms -> 読み込み中 card -> TACT (prompt 28 logged), "PUSH START BUTTON".
   In the east battle the units meet (対 card with name banners) and KAKU duels run (消耗率, 時間切れ, 敗北); with no
   input every duel is lost and the game ends: 滅 / 耶麻台国復興の夢はついえた (the game-over screen, ~f26000).
+- **verified** Battle generals (session 22): ZMAP/EXE fill the battle table 0x80086828 (0x58 per general) from the
+  army table 0x80053778 (0x38 per general) when the attack starts, via EXE 0x80029828: 方術 abilities from army
+  +0x1F..0x21 (ids into TCCMN's 37 records; each id gives a run of up to `count` higher grades while level +0x25 >=
+  the grade's level, table 0x80055EE8 [min level, count]) and duel spells from +0x22..0x24 (EXE table 0x800562E8,
+  12-byte records, +4 u16 level). General 0 (九峪) gets none unless v0.70 == 3. TACT copies them into its unit
+  (0x800C6C70, 0x26C each; +0x54 ability ids, +0x58 uses). The cross greys 方術 unless the uses sum > 0, 道具 unless
+  the army's item count 0x800BD11C > 0. A route gives a general abilities with the hold step at its start, e.g.
+  `!v0.70=3,0x80053797=0,0x80053798=12,0x80053799=24,0x8005379D=40` (scene battle_n_move: 方術 list in
+  `m5_tactskill`); poked after the battle starts it is too late.
 - PRESS (scene column `press`): a route warp.lua plays once the scene is ready, with a shot `pNN.png` after each
   step; load scenes (no eve, no ovl) boot `tools/routes/loadgame.txt` with the scene's card (`sav` column).
   A step `@COND` (items as POKE, e.g. `@0x800608E0=3`) waits until COND has held 30 frames; `@+COND` also presses
   circle every 40 frames meanwhile (talk between two prompts). The log has `press wait fN step K COND`.
+  A step `!ITEMS` (POKE items) pokes them on every frame from then to the end of the run (log `press hold`).

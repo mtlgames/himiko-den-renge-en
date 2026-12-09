@@ -93,7 +93,14 @@ DISC1 = TREE.parents[1] / "disc1/tree"
 def test_bin_patches_marker_in_place():
     out = insert.bin_patches(1, lambda d: TREE.parents[1] / f"disc{d}/tree", "marker")
     for rel, new in out.items():
-        assert len(new) == (DISC1 / rel).stat().st_size
+        old = (DISC1 / rel).read_bytes()
+        if rel.endswith(".LZD"):    # re-encoded: same decompressed size, still within the file's sectors
+            assert len(insert.lzd.decompress(new)[0]) == len(insert.lzd.decompress(old)[0])
+            assert -(-len(new) // 2048) <= -(-len(old) // 2048)
+        else:
+            assert len(new) == len(old)
+    c = insert.lzd.decompress(out["TACTDATA/TCCMN.LZD"])[0]
+    assert c[0x800CEA72 - 0x800C0468:][:9] == b"C0.abcde\0"  # TCCMN entry 0, 時増期丙: 8 bytes in place
     z = out["ZMAP.BIN"]
     assert z[0x8009125C - 0x800911B0:][:4] == b"Z1.a"     # ZMAP entry 1, 攻撃: 4 bytes in place
     with pytest.raises(ValueError, match="room for"):

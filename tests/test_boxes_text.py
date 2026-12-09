@@ -21,6 +21,8 @@ def test_marker_heads_match_the_marker_build():
     for name, doc in insert.bin_docs():
         rel = insert.EXE_NAME[1] if name == "EXE" else insert.BIN_FILES[name]
         data = out[rel]
+        if name in insert.LZD_BINS:
+            data = insert.lzd.decompress(data)[0]
         base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
         for e in doc["lines"]:
             if e.get("status") == "unused":
