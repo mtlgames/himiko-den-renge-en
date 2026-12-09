@@ -81,3 +81,4 @@ EXE:800306D0>TACT:800ADFF4	tty	%s argument of TACT debug printf 0x800ADDD0 (its 
 EXE:800306D0>TACT:800AE0C0	tty	%s argument of TACT debug printf 0x800ADDD0
 KAKU:800A26A8	kaku_name	KAKU duel: name drawn by a direct call of the draw routine EXE 0x8001CA44
 KAKU:800A26CC	kaku_name	KAKU duel: name drawn by a direct call of the draw routine EXE 0x8001CA44
+ZMAP:8009CDDC>ZMAP:80095ACC	map_castle	place name on the map (神社, 草原, 隠れ里; tact_tut_defeat), next to the castle-name caller 0x800958B8

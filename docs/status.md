@@ -2,8 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 17: unseen bin strings 1,152 -> 693 by a static TTY rule and
-  hand ranges; probe re-run batch 1 was running at hand-off; then the rest of the unseen strings and docs/boxes.tsv).
+- **Phase:** 5. Engine spike in progress (session 18: every bin string has a group, 0 `bin:unseen`; next: split
+  the over-wide table groups, then docs/boxes.tsv with a measured shot per group).
+- **Session 18:** hand ranges in `docs/bin_ranges.tsv` for all 693 remaining unseen strings (EXE name/class/spell
+  tables, EVENT advice/castle/injury lines, ZMAP messages/prompts/name-reading table/方術 table, TACT battle lines);
+  new groups `spell_name` (TACT 方術 list), `council_help` (Ｌ２ボタンでアイテム整列, ＳＴＡＲＴで終了), `tact_msg`
+  (enemy entrance/retreat lines, up to 4 rows), `tact_result` (基本/天運/完勝), all still without a scene shot.
+  `lui_consumer` now also takes a printf whose a0 is set in the jal's delay slot (EXE `敵{0A}`; test extended).
+  `docs/bin_callers.tsv`: TACT debug printf `%s` callers -> tty, KAKU 0x800A26A8/0x800A26CC (direct calls of the
+  draw routine) -> kaku_name. Probe re-run batch 1 (`tact_tut_menu tact_tut_defeat title_menu a_00_0 zmap1_0
+  n0_1 n1_1 n2_1 n3_1`) 9/9 ok with `bt=`; batch 2 was reaped by Claude Code for low host memory after `omake_0`
+  and `omake_1`. Still on old logs: `omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00`, and evmode1 (`--frames
+  10450`). The only `ra:?:` keys left (EXE 8001DD44/8001DDB0/80025EB0/80025F5C/80026A38, memory card screens)
+  come from e_00_h00's old log; their callers are already named (menu_title/menu_list/card_msg/card_slot), so a
+  re-run of e_00_h00 clears them. `groups --fresh` over all 53 dirs: 3,312 rows, 1,789 strings, 0 unseen.
+  **Found (shots `menu_map_info` f5400/f5700):** the `ptr_tables` rule runs across record fields, so groups mix
+  boxes: `info_equip`/`info_grade` hold the 22-cell 方術 descriptions (おとりで敵を引き寄せる) while the 隊長情報
+  weapon field (Z340.abcde) has ~13 cells; `store_desc` holds the 44-cell prompt 耶牟原城を攻めてよろしいですか？;
+  `gift_name`/`info_name` hold race/class words (天空人). A group's budget must come from one box, so split these
+  before measuring (per-table hand rows, or stop `ptr_tables` at a stride that crosses fields).
+  Measured so far (in-place markers fill the JP width; 2x shots): 道具一覧 item column = 12 cells to the `x`
+  count (`marker_map_store.png`); 軍団情報 name field ~7 cells, 隊長情報 weapon/armour ~13 cells.
 - **Session 17:** `boxes_text.py groups` now adds, after probe and table rows: (1) `static:tty` = every code ref
   loads the string into a0 right before a jal to the BIOS printf stub (EXE 0x8002FEC4, found by its A0:3F words)
   or TACT's debug printf (55 strings, all debug dumps; `test_tty_only_needs_the_string_in_a0_up_to_a_printf_jal`);
@@ -88,19 +107,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  1. Re-run the probe on the 16 scenes still on old logs: `game_over tact_tut_menu tact_tut_defeat title_menu
-     a_00_0 zmap1_0 n0_1 n1_1 n2_1 n3_1 omake_0 omake_1 omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00` (title..
-     battle_e_kaku are done with the new probe), `--jobs 1`, batches of <=10, nothing else open (~1.5 min a scene):
+  1. Re-run the probe on the 5 scenes still on old logs: `omake_2 omake_01_0 omake_a_0 omake_b_0 e_00_h00`
+     (everything else is on the new probe), `--jobs 1`, nothing else open (~1.5 min a scene):
      `warp.py <scenes> --build --debugger --jobs 1 --probe tools/lua/probe_strings.lua --var
      "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with `--frames 10450` (open bug 1).
-     Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be `BIN:ADDR`, no `?:`).
-     Then hand ranges for what is still unseen (693 at session 17: ZMAP ~270, TACT ~130, EVENT ~85, EXE 8001122C..
-     800606xx name/class/magic tables): list them with the scratch approach (id + jp per binary, minus groups, tty
-     and ranges), read the blocks, add `docs/bin_ranges.tsv` rows. Leads: EXE 80060618..80060790 magic short names
-     with placeholders 魔法01-29; EXE 80011AA4..80011BA4 方術 names; EXE 8001122C..80011368 class/enemy titles;
-     TACT 800920F4.. `EVENT:兎音逃げ(z0261){0A}` labels are TTY but the dialogue between them is drawn.
-     Name the new callers in `docs/bin_callers.tsv` (`ra<TAB>group`, `skip` for copies/compares that are not
-     drawing). Strings never read: debug (`status: debug` with a reason) or find their scene.
+     Then `boxes_text.py groups --fresh $(cat work/qa/probe_dirs.txt)` (every key should be `BIN:ADDR`, no `?:`);
+     name new callers in `docs/bin_callers.tsv` (`ra<TAB>group`, `skip` for copies/compares that are not drawing).
+     Unseen strings are done (session 18: 0); a re-run only adds probe rows, ranges fill what no probe reaches.
+     Split the mixed groups (see session 18) so each group is one box.
      Known weak spots: the backtrace is 6 stack words, often stale (sprintf frames: `EXE:80046AA4`, `EXE:800425E4`,
      `EVENT/ZMAP:80095F24` are named `up` for that); `EXE:800306D0>EXE:80044854` (map message %s arg) has no real
      caller in reach, so a deeper backtrace (or one that keeps only words whose call word is a jal to sprintf) would
