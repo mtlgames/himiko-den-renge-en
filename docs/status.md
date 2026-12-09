@@ -4,6 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 5. Engine spike in progress (gate green: `boxes_text.py check` exits 0; left: finish the marker tour,
   Next 4: 198 of 241 scenes still to scan; then phase 5 is done).
+- **Session 25:** the tour runs as `sh work/qa/glyph_tour.sh` (started 15:30 by session 24; one warp.py per scene,
+  `--jobs 1`, skips scenes already probed; progress `work/qa/glyph_tour.log`, ends with `ALL DONE`). At 17:28 it was
+  at chr_03_2, every run rc=0. Before starting it again, check it is not still running (`tasklist | grep pcsx`).
+  `glyphscan.py` over the 132 probed runs: only `会議　　城` (save list; `glyph_orig` = the original-disc control run,
+  ignore it). Explained: every test card (`work/saves/*.mcd` +0x201a) holds `会議　　` written by the original
+  game, so the save list reads card data. When the tour ends: `glyphscan.py` over every run (minus glyph_orig),
+  explain any new chain, then phase 5 is done.
 - **Session 24:**
   - New leftover-Japanese probe `tools/lua/probe_glyph.lua` (hooks the glyph lookup EXE 0x8001C5C4, logs every
     Shift-JIS / half-width kana text drawn per caller chain) + `tools/glyphscan.py` (decodes the logs ->
