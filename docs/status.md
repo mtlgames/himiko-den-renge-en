@@ -3,7 +3,18 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 5. Engine spike in progress (gate green: `boxes_text.py check` exits 0; left: finish the marker tour,
-  Next 4: 198 of 241 scenes still to scan; then phase 5 is done).
+  Next 4: tour almost done, see session 26; then phase 5 is done).
+- **Session 26:** the tour (pid of `sh work/qa/glyph_tour.sh` started 15:30) was still running at 18:25, at n1_2;
+  37 scenes left in its list (n1_2..n3_2, omake_*, ren_c_*, tansaku_2). The 17 `e_00_h05..e_00_r6, e_00_0` runs
+  (48,000 frames, ~4 min each) are first in today's `glyph_todo.txt` but not in the list the running tour read at
+  15:30: run `sh work/qa/glyph_tour.sh` again after it ends (it skips probed scenes, so it does just those + n0_2).
+  Before starting it, check it is not still running (`ps -ef | grep glyph_tour`). Two failures:
+  chr_10_2 rc=1 (pcsx exit 0xC0000374 heap corruption *after* `final frame 12500`: the log is complete, keep it);
+  **n0_2 timed out** (exit 124) stuck at f10200 for 20 min while the host was low on memory (Claude Code reaped a
+  background shell for low memory at the same time); n0_1 (same N0.EVE) finished. The second tour run re-runs n0_2
+  (its log has the `probe_glyph: on` line though, so delete `work/qa/warp/n0_2/log.txt` first); if it hangs at f10200 again it is
+  an emulator/route bug, not memory. `glyphscan.py` over the 160 runs probed by 17:30 (minus glyph_orig): still only
+  `会議　　城` (3 chains, all the save list). Then: glyphscan over every run, explain any new chain, phase 5 done.
 - **Session 25:** the tour runs as `sh work/qa/glyph_tour.sh` (started 15:30 by session 24; one warp.py per scene,
   `--jobs 1`, skips scenes already probed; progress `work/qa/glyph_tour.log`, ends with `ALL DONE`). At 17:28 it was
   at chr_03_2, every run rc=0. Before starting it again, check it is not still running (`tasklist | grep pcsx`).
