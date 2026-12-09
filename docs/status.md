@@ -2,8 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike in progress (session 13: probe-log reader fixed for shared overlay addresses; the
-  probe tour must be re-run, then bin_callers.tsv and boxes.tsv).
+- **Phase:** 5. Engine spike in progress (session 14: N0 freeze fixed (wrong malloc patched); probe tour done for
+  the 44 non-N0 scenes, the 8 N0 scenes still to probe; then bin_callers.tsv and boxes.tsv).
+- **Session 14:** every N0 scene (evmode1-5/7, n0_1, menu_map_turn) froze right after the load in *every* build,
+  normal too, not only under the probe: `text.asm` patched the second malloc's size (0x80093644) instead of the
+  script buffer's (delay slot 0x80093640), so N0 (77 KB normal, 109 KB marker) overflowed 64 KB. Fixed, tested
+  (`test_asm_writes_only_its_ranges`), `docs/re/engine.md`. n0_1 now runs to the end with N0 markers on screen.
+  The probe tour of the 44 non-N0 scenes (session 13 run, 04:16-07:32, fixed probe) is valid: its logs are in
+  `work/qa/warp/<scene>/log.txt`. `insert.py` has bisect switches `INSERT_BINS=EXE,ZMAP` / `INSERT_BIN_IDS=lo:hi`
+  (env) to limit which binary strings a build edits. Scratch probes: `work/qa/pc_every.lua` (pc/ra every frame
+  from AT), `work/qa/bp_sprintf.lua`. Note: warp scenes' disc is column 2 of `scenes.tsv` (evmode1 = disc 2): a
+  `build.py --disc 1` does not change what it runs.
 - **Session 13:** the overlays (EVENT/ZMAP/TACT/KAKU.BIN) load at the same addresses, so `boxes_text.py groups`
   credited a read to every overlay's string at that address, and raw copies too: 649 strings "seen", mostly false.
   Now a read counts only when the logged bytes match that string's marker bytes (`marker_heads`, tails included;
@@ -48,11 +57,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   The probe tour of the other ~36 scenes (menus, battles, council, zmap1_0, a_00_0, e_00_h00) was stopped by Claude
   Code for low host memory (3 debugger emulators at once): rerun with `--jobs 1` or 2.
 - **Next (phase 5, in order):**
-  1. Probe tour, all 51 scenes again (fixed probe): `build.py --marker`, `boxes_text.py starts`, then
-     `warp.py $(sed 's#work/qa/warp/##g' work/qa/probe_dirs.txt) --build --debugger --jobs 1 --probe
-     tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"` (2 scenes time out under
-     the debugger, menu_map_turn and n0_1: their logs still count); then `boxes_text.py groups --fresh
-     $(cat work/qa/probe_dirs.txt)`. Name the callers in `docs/bin_callers.tsv`
+  1. Probe the 8 N0 scenes (the 44 others are done; `build/` is the fixed marker build of all 3 discs):
+     `warp.py evmode2 evmode3 evmode4 evmode5 evmode7 menu_map_turn n0_1 --build --debugger --jobs 1 --probe
+     tools/lua/probe_strings.lua --var "STARTS='<abs path>/work/qa/strings_starts.txt'"`, and evmode1 alone with
+     `--frames 10450` (open bug 1). Session 14's run was stopped by Claude Code for low host memory during
+     evmode2 (debugger runs of EVENT scenes are slow, ~20 min each): run it with nothing else open. Their old
+     logs (pre-fix, up to the freeze) are already counted. Then `boxes_text.py groups --fresh
+     $(cat work/qa/probe_dirs.txt)` (now 636 strings grouped, 41 callers; ra:8009CDDC alone spreads to ~3,000
+     pointer-table rows: check `ptr_tables` is not over-joining tables before trusting those rows). Name the callers in `docs/bin_callers.tsv`
      (`ra<TAB>group`, `skip` for copies/compares that are not drawing): one group per box (list column, help line,
      prompt window, staff roll...). Strings never read: debug (`status: debug` with a reason) or find their scene.
   2. Choice box in-game: ZMAP1's はい/いいえ is the save prompt, so try `menu_map_save` with `--shot-every 10`
@@ -145,7 +157,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - Phase 5 notes (from phase 1): `EVENT1/N0.EVE` is 58,160 bytes with 16-bit jumps, so English text must move out of
   the EVE files or jumps widen; VLZ/DVE encoders are needed for name plates/cards/UI art; free-space gaps EVENT
   0x800D99D0 and ZMAP 0x800D4FC8 need a trap-fill test; odd-address strings in `text.md`.
-- **Open bugs:** none.
+- **Open bugs:**
+  1. **evmode1 freezes at f10513 in the build** (marker and normal; the original runs to 13000 with 3 mash
+     timings). In the build the council report shows the advisor's attack advice (EVENT@8009164C, `E2.` marker,
+     f9900-10200) where the original shows none: the advice is random (EVENT 0x8009EFB0: rand()%100 < 20 per
+     general, so the longer N0 load shifts the RNG), then `以上で報告を終了します` (N0@03332, f10500), and from
+     ~f10455 the op handler 0x8009E870 (sub-op switch, table 0x80091E00) calls the advice sprintf (0x8009F12C:
+     buf 0x800D5760, fmt = table 0x80091A04[3*(advisor-1)+rand%3], arg = castle names 0x80091C9C[fp-1]) every
+     frame; the output runs away through the heap and the emulator stops. Unknown: whether the original freezes
+     too once it rolls the advice (find a seed/timing that shows it, or poke the rand compare), or what makes the
+     build re-enter the advice every frame (a breakpoint at 0x8009F12C under `--debugger` never fired before the
+     warp's timeout). Until then the evmode1 probe runs to f10450.
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (default taken, D5): keep as art the 火魅子伝 title logo, publisher logos, costume emblems (天) and
     diegetic scenery signs; translate every other image with text.
