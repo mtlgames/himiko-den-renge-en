@@ -2,10 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (phase 5 done in session 27: width gate `boxes_text.py check` exits 0, marker tour clean).
-- **Next (phase 6):** translate in batches with parallel translator agents per `$SKILL/references/translation.md`,
-  budgets from `docs/boxes.tsv` (the width gate), glossary `glossary.md`, decisions `docs/decisions.md`. Phase-5
-  hand-off items that carry forward:
+- **Phase:** 6. Translate in progress (session 28: event script 61/121 batches merged, wave 3 running).
+- **Phase 6 pipeline (session 28):** `tools/batches.py` (split/check/merge/fit/status/terms): identical Japanese is
+  batched once and merged into every copy; English is stored word-wrapped at 32 cells x 3 rows per box, extra
+  `{wait}` boxes allowed (D13); lint = control codes, ASCII, glossary tables + Avoid, honorifics after Characters
+  names, widths (run by `tests/test_batches.py` on all shipped English). Translators: `tools/tl_dispatch.py bNNN..
+  --per 4 --jobs 6` (headless `claude -p` with the plugin's translator agent, D12; reports `work/tl/reports/`).
+  Reviews: `tools/review_dispatch.py bNNN.. --per 3 --jobs 3` -> `docs/reviews/<first>.review.md`,
+  `tools/review_digest.py` prints Critical/Important; fix by editing `work/tl/bNNN.out.tsv` and `batches.py merge
+  bNNN --overwrite`; Minors go to `docs/polish.md`. Briefs: `docs/translator-brief.md` (notes from earlier batches),
+  `docs/reviewer-brief.md`; `docs/synopsis.md`, `docs/style-reference.md`, `glossary.md` (terms merged from the
+  reports' NEW TERM lines between waves, then `batches.py terms` for unstarted batches).
+- **Next (phase 6):** (1) finish wave 3 (b062-b121) and its reviews, wave-2 reviews (b007..b061); (2) the 1,558
+  drawn EXE/overlay strings: `batches.py split --bin` (limits from docs/bin_groups.tsv + boxes.tsv; names/items
+  fit their fields: check `max` bytes vs relocation in phase 7); (3) story pass per chapter (`references/
+  translation.md` §Review: a chapter writer `tools/pairs.py --chapters`, `qa_gate.py` manifest in
+  `work/qa/story/`); (4) polish pass over `docs/polish.md`. Phase-5 hand-off items that carry forward:
   - 3 STATIC rows with code evidence but no shot of their own strings (tact_popup, tact_msg, spell_name's
     `%-12s` list): phase 8 coverage (leads in session 23).
   - Save title `会議　　城` in every save/load list is read from the card (the original game wrote the test
