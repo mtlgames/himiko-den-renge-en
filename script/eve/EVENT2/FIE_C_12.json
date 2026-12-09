@@ -93,7 +93,7 @@
    "id": "EVENT2/FIE_C_12@0053F",
    "kind": "line",
    "jp": "えー、ほんとかな～\nなんだか嘘っぽ～い！{wait}",
-   "en": "Hmm, is that true~? Sounds like\na fiiib!{wait}",
+   "en": "Hmm, is that truuue? Sounds like\na liiie!{wait}",
    "spk": "0B:00B0"
   },
   {
@@ -149,7 +149,7 @@
    "id": "EVENT2/FIE_C_12@006F0",
    "kind": "line",
    "jp": "う、羽江ちゃーん\nか、体の仕組みを教えに来たよ～\nどこにいるんだ～{wait}",
-   "en": "H-Hae-chaaan, I-I came to teach\nyou how the body wooorks~ Where\nare youuu?{wait}",
+   "en": "H-Hae-chaaan, I-I came to teach\nyou how the body wooorks...\nWhere are youuu?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -184,7 +184,7 @@
    "id": "EVENT2/FIE_C_12@007AC",
    "kind": "line",
    "jp": "あ、九峪サマ\n女の子には、や・さ・し・く\n教えてあげなくちゃ、ね？{wait}",
-   "en": "Oh, Kutani-sama~ You have to\nteach a girl ve-ry gen-tly, you\nknow?{wait}",
+   "en": "Oh, Kutani-samaaa. You have to\nteach a girl ve-ry gen-tly, you\nknow?{wait}",
    "spk": "12:0108"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/FIE_C_12@00DD0",
    "kind": "line",
    "jp": "おめでとう！\n一つ大人になったね{wait}",
-   "en": "Happy birthday! You're one year\nmore grown-up now.{wait}",
+   "en": "Happy birthday! You're a year\nmore grown-up now.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT2/FIE_C_12@00E62",
    "kind": "line",
    "jp": "うん、ほんとにありがとう！\nばりばり使わせてもらうね！\nよーし、さっそく新発明だ～{wait}",
-   "en": "Yeah, thank you so much! I'm\ngonna use it like crazy!{wait}Okaaay, time for a new invention\nright away~!{wait}",
+   "en": "Yeah, thank you so much! I'm\ngonna use it like crazy!{wait}Okaaay, time for a new invention\nright awaaay!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT2/FIE_C_12@00F92",
    "kind": "line",
    "jp": "うん！\n大切に使うね！\nよーし、さっそく新発明だ～{wait}",
-   "en": "Yeah! I'll take good care of it!\nOkaaay, time for a new invention\nright away~!{wait}",
+   "en": "Yeah! I'll take good care of it!\nOkaaay, time for a new invention\nright awaaay!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT2/FIE_C_12@01632",
    "kind": "line",
    "jp": "うん\n実はわたし……\nここ結構、気に入ってるんだぁ{wait}",
-   "en": "Yeah. Actually... I kinda really\nlike it here~{wait}",
+   "en": "Yeah. Actually... I kinda really\nlike it heeere.{wait}",
    "spk": "0B:00B6"
   },
   {
@@ -1374,7 +1374,7 @@
    "id": "EVENT2/FIE_C_12@021FB",
    "kind": "choice",
    "jp": "でもありがたみにかけるような……\nああ、きれいそうだな\n実用的じゃないけどね",
-   "en": "Isn't that a bit less special?\nYeah, sounds pretty\nNot very practical, though",
+   "en": "But wouldn't it be less special?\nYeah, sounds pretty\nNot very practical, though",
    "wide": "0-15,17-26,32-37"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT2/FIE_C_12@023E4",
    "kind": "line",
    "jp": "……虹を作る機械はやーめた\n次はもっとおもしろいものを\n考えようっと{wait}",
-   "en": "...I quit the rainbow machine!\nNext I'll think up something\neven more fuuun~{wait}",
+   "en": "...I quit the rainbow machine!\nNext I'll think up something\neven more fuuun!{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -1542,7 +1542,7 @@
    "id": "EVENT2/FIE_C_12@02588",
    "kind": "line",
    "jp": "うん！\nつき合う、つき合う～{wait}",
-   "en": "Yeah! I'll hang out, I'll hang\nouuut~!{wait}",
+   "en": "Yeah! I'll hang out, I'll hang\nouuut!{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -1556,7 +1556,7 @@
    "id": "EVENT2/FIE_C_12@025C5",
    "kind": "line",
    "jp": "えへ～、なんだと思う？{wait}",
-   "en": "Ehehe~ What do you think?{wait}",
+   "en": "Ehehe... What do you think?{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -1633,7 +1633,7 @@
    "id": "EVENT2/FIE_C_12@027AD",
    "kind": "line",
    "jp": "それじゃ、一人ボケツッコミじゃん{wait}",
-   "en": "Then I'd be the whole comedy act\nall by myself!{wait}",
+   "en": "Then I'd be setting up AND\nknocking down my own joke!{wait}",
    "spk": "0B:00A7"
   },
   {
@@ -1892,7 +1892,7 @@
    "id": "EVENT2/FIE_C_12@02CAF",
    "kind": "line",
    "jp": "それはぜいたくな悩みだよ{wait}",
-   "en": "That's a pretty luxurious\nproblem to have.{wait}",
+   "en": "That's a nice problem to have.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2025,7 +2025,7 @@
    "id": "EVENT2/FIE_C_12@02F4C",
    "kind": "line",
    "jp": "だめだ！\n全ての実験を禁止しても\nいいくらいだぞ！{wait}",
-   "en": "This is unacceptable! I'd be\nwithin my rights to ban all your\nexperiments!{wait}",
+   "en": "No way! I ought to ban every one\nof your experiments!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2053,7 +2053,7 @@
    "id": "EVENT2/FIE_C_12@03009",
    "kind": "line",
    "jp": "わかりました……{wait}",
-   "en": "Understood...{wait}",
+   "en": "Okaaay...{wait}",
    "spk": "0B:00AB"
   },
   {
@@ -2536,7 +2536,7 @@
    "id": "EVENT2/FIE_C_12@039A0",
    "kind": "line",
    "jp": "夷緒姉ちゃん\n九峪さまがね、夷緒姉ちゃんの\n力強さが好きなんだって{wait}",
-   "en": "Sis Io, Kutani-sama says he\nlikes how strong you are, Sis\nIo!{wait}",
+   "en": "Sis Io! Kutani-sama says he\nlikes how strong you are!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT2/FIE_C_12@03C25",
    "kind": "choice",
    "jp": "みんながいるじゃないか\n実験で部屋にこもるからだよ\nオレが友達じゃだめかい？",
-   "en": "You've got everyone, don't you?\nYou hide away doing experiments\nWon't I do as your friend?",
+   "en": "You've got everyone, don't you?\n'Cause you hole up experimenting\nWon't I do as your friend?",
    "wide": "0-5,7-10,14,17-24,26-28,32-37"
   },
   {
@@ -2711,7 +2711,7 @@
    "id": "EVENT2/FIE_C_12@03C9E",
    "kind": "line",
    "jp": "まずは身近な仲間を大切にしようぜ\n友達はたくさんいるに\n越したことはないけどね{wait}",
-   "en": "First, take good care of the\nfriends close to you.{wait}Not that having lots of friends\nis a bad thing, though.{wait}",
+   "en": "First, take good care of the\nfriends close to you.{wait}Though the more friends you\nhave, the better.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2746,7 +2746,7 @@
    "id": "EVENT2/FIE_C_12@03D8F",
    "kind": "line",
    "jp": "しょうがないな、羽江は……\n実験は遊びと両立できる\n程度にしなよ{wait}",
-   "en": "You're hopeless, Hae... Keep the\nexperiments to a level where you\nstill have time to play.{wait}",
+   "en": "What am I gonna do with you,\nHae... Keep experimenting, but\nleave time to play too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2767,7 +2767,7 @@
    "id": "EVENT2/FIE_C_12@03E0D",
    "kind": "line",
    "jp": "ううん、ありがと{wait}",
-   "en": "Nuh-uh. Thanks.{wait}",
+   "en": "Nah, it's okay. Thanks.{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT2/FIE_C_12@03F1C",
    "kind": "line",
    "jp": "ううん、ありがと{wait}",
-   "en": "Nuh-uh. Thanks.{wait}",
+   "en": "Nah, it's okay. Thanks.{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -3075,7 +3075,7 @@
    "id": "EVENT2/FIE_C_12@043CE",
    "kind": "choice",
    "jp": "オムライスがいいな\nフランス料理だろ、この場合は\nおにぎりだろ、基本は",
-   "en": "Omurice sounds good\nFrench food, obviously\nRice balls. Back to basics",
+   "en": "Omurice sounds good\nFrench food, given the occasion\nRice balls. Back to basics",
    "wide": "0-8,10-13,16-20,23,25-31,34"
   },
   {
@@ -3208,7 +3208,7 @@
    "id": "EVENT2/FIE_C_12@04647",
    "kind": "line",
    "jp": "ふん、どれどれ……\nボロボロって……おいおい\n食べる前から崩れてきたぞ！{wait}",
-   "en": "Hmph, let's see... It's\ncrumbling...{wait}Hey, come on, it's falling apart\nbefore I've even taken a bite!{wait}",
+   "en": "Hm, let's see... It's\ncrumbling...{wait}Hey, come on, it's falling apart\nbefore I've even taken a bite!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3383,14 +3383,14 @@
    "id": "EVENT2/FIE_C_12@04A5C",
    "kind": "line",
    "jp": "そう……九峪さまが……{wait}",
-   "en": "Really... Kutani-sama did...{wait}",
+   "en": "I see... Kutani-sama did...{wait}",
    "spk": "0B:00A6"
   },
   {
    "id": "EVENT2/FIE_C_12@04A76",
    "kind": "line",
    "jp": "じゃあね……{wait}",
-   "en": "Well, goodbye...{wait}",
+   "en": "I'll be going, then...{wait}",
    "spk": "03:0037"
   },
   {

@@ -331,7 +331,7 @@
    "id": "EVENT2/REN_C_09@0092F",
    "kind": "line",
    "jp": "九峪様ぁ！\nお願いがあるんだけどぉ……{wait}",
-   "en": "Kutani-samaaa! I've got a favor\nto askkk...{wait}",
+   "en": "Kutani-samaaa! I've got a favor\nto aaask...{wait}",
    "spk": "01:000C"
   },
   {
@@ -359,14 +359,14 @@
    "id": "EVENT2/REN_C_09@009CF",
    "kind": "line",
    "jp": "いや～ん、意地悪！\nお薬くんなきゃ\n上乃グレちゃうから！{wait}",
-   "en": "Nooo, you meanie! If you don't\ngimme medicine, Agano's gonna go\nbad!{wait}",
+   "en": "Nooo, you meanie! If you don't\ngimme medicine, Agano's gonna\nturn delinquent!{wait}",
    "spk": "01:000B"
   },
   {
    "id": "EVENT2/REN_C_09@009FC",
    "kind": "line",
    "jp": "ぐ、グレちゃうって……\nおまえ……{wait}",
-   "en": "G-go bad... You...{wait}",
+   "en": "T-turn delinquent...? You...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -548,7 +548,7 @@
    "id": "EVENT2/REN_C_09@00D16",
    "kind": "line",
    "jp": "おもしろい遊びと言われてもな……{wait}",
-   "en": "Even if you ask me for fun\ngames...{wait}",
+   "en": "Fun games, huh... Put on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

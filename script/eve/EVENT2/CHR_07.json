@@ -100,7 +100,7 @@
    "id": "EVENT2/CHR_07@00712",
    "kind": "line",
    "jp": "なにが!?\nって、こいつは津波かぁ～！{wait}",
-   "en": "What is!? Wait, that's a\ntsunamiii~!{wait}",
+   "en": "Why!? Wait, that's a tsunamiii~!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -198,7 +198,7 @@
    "id": "EVENT2/CHR_07@00A3C",
    "kind": "line",
    "jp": "落ちろ、落ちろ！　落ちろ!!{wait}",
-   "en": "Fall! Fall! Fall!!{wait}",
+   "en": "Fall off! Fall off! FALL OFF!!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/CHR_07@00C8D",
    "kind": "line",
    "jp": "つまらない冗談を言うなよ{wait}",
-   "en": "Don't make lame jokes.{wait}",
+   "en": "Don't joke about that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT2/CHR_07@0159C",
    "kind": "line",
    "jp": "そういえば\n羽江が打ち上げ花火を発明したんだ\nもうすぐ打ち上げなんだけどね{wait}",
-   "en": "Oh yeah, Hae invented fireworks.\nThey're about to set them off\nsoon.{wait}",
+   "en": "Oh yeah, Hae invented fireworks.\nThey're about to set them off.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/CHR_07@01614",
    "kind": "line",
    "jp": "まだ始まらんのか{wait}",
-   "en": "Has it still not started?{wait}",
+   "en": "Hasn't it started yet?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT2/CHR_07@01ACF",
    "kind": "line",
    "jp": "やはり月見か、九峪……{wait}",
-   "en": "Moon-viewing, as I thought,\nKutani...{wait}",
+   "en": "So it's moon-viewing after all,\nKutani...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -639,14 +639,14 @@
    "id": "EVENT2/CHR_07@01C37",
    "kind": "line",
    "jp": "実はオレ、満月になると\nオオカミ男に変身しちゃうんだ！{wait}",
-   "en": "The truth is, when the moon is\nfull, I turn into a werewolf!{wait}",
+   "en": "The truth is, when the moon is\nfull, I turn into a wolf!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@01C74",
    "kind": "line",
    "jp": "オオカミ男？\nそれがどうかしたか？{wait}",
-   "en": "A werewolf? What of it?{wait}",
+   "en": "A wolf? What of it?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -660,14 +660,14 @@
    "id": "EVENT2/CHR_07@01CC3",
    "kind": "line",
    "jp": "悪かったな{wait}",
-   "en": "My apologies.{wait}",
+   "en": "Well, excuse me.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@01CD2",
    "kind": "line",
    "jp": "ところで\nオオカミ男は敵軍にもいるが\nおまえもそうなのか？{wait}",
-   "en": "By the way, the enemy army has\nwerewolves too. Are you one of\nthem?{wait}",
+   "en": "By the way, the enemy army has\nwolfmen too. Are you one of\nthem?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -828,7 +828,7 @@
    "id": "EVENT2/CHR_07@02801",
    "kind": "line",
    "jp": "やってみろ{wait}",
-   "en": "Do it.{wait}",
+   "en": "Try it.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT2/CHR_07@0281F",
    "kind": "line",
    "jp": "私が見ていてやるから\nやってみろ、そう言っているのだ\nそうすれば、理解できよう{wait}",
-   "en": "I will watch over you, so do it.\nThat is what I am saying. Then\nyou will understand.{wait}",
+   "en": "I will watch over you, so try\nit. That is what I am saying.\nThen you will understand.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -870,14 +870,14 @@
    "id": "EVENT2/CHR_07@028C4",
    "kind": "line",
    "jp": "この私が、手取り足取り\n教えてやろうというのに\nその態度はなんだ！{wait}",
-   "en": "I offer to teach you personally,\nstep by step, and this is your\nattitude!?{wait}",
+   "en": "I offer to teach you hands-on,\nstep by step, and this is your\nattitude!?{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT2/CHR_07@028FF",
    "kind": "line",
    "jp": "手取り足取りは\nちょっとうれしいかもしれんが……\n無理なものは無理だ！{wait}",
-   "en": "The personal, hands-on part\nmight be kinda nice, but...\nimpossible is impossible!{wait}",
+   "en": "The hands-on part might be kinda\nnice, but... impossible is\nimpossible!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT2/CHR_07@02E36",
    "kind": "line",
    "jp": "行くか{wait}",
-   "en": "Shall we go?{wait}",
+   "en": "Let's get going.{wait}",
    "spk": "13:FFFF"
   },
   {

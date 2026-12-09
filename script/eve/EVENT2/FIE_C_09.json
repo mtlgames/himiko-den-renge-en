@@ -289,7 +289,7 @@
    "id": "EVENT2/FIE_C_09@0097A",
    "kind": "line",
    "jp": "もう、伊万里から\nもらっちゃったも～ん{wait}",
-   "en": "I already got some from Imariii~{wait}",
+   "en": "I already got some from Imari,\nso there~{wait}",
    "spk": "01:0005"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT2/FIE_C_09@00C41",
    "kind": "line",
    "jp": "九峪様\nなにかおもしろい遊びってあった？{wait}",
-   "en": "Kutani-sama, do you know any fun\ngames?{wait}",
+   "en": "Kutani-sama, were there any fun\ngames in your world?{wait}",
    "spk": "01:0005"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/FIE_C_09@019E0",
    "kind": "line",
    "jp": "なぁーんだ\n九峪様と遠州さんが重傷を\n負ったって知らせを聞いたの{wait}",
-   "en": "Oh, geez... I heard that you,\nKutani-sama, and Enshu-san had\nbeen seriously wounded.{wait}",
+   "en": "Whew, you're fine! I heard you\nand Enshu-san were badly hurt,\nKutani-sama.{wait}",
    "spk": "01:0005"
   },
   {
@@ -1822,7 +1822,7 @@
    "id": "EVENT2/FIE_C_09@02A8E",
    "kind": "line",
    "jp": "それって危ない九峪様みたい{wait}",
-   "en": "That sounds like you when you're\nbeing dangerous, Kutani-sama.{wait}",
+   "en": "That's like you in creep mode,\nKutani-sama.{wait}",
    "spk": "01:0009"
   },
   {
@@ -1969,7 +1969,7 @@
    "id": "EVENT2/FIE_C_09@02D6C",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "Wh-What...{wait}",
+   "en": "B-But... come on...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT2/FIE_C_09@02F0B",
    "kind": "line",
    "jp": "見たわね……伊万里の裸{wait}",
-   "en": "You saw it, didn't you... Imari\nnaked.{wait}",
+   "en": "You saw her, didn't you...\nImari, naked.{wait}",
    "spk": "01:000B"
   },
   {
@@ -2074,7 +2074,7 @@
    "id": "EVENT2/FIE_C_09@02F2C",
    "kind": "choice",
    "jp": "上乃の着替えも、見せたまえ\nごめん、悪気はなかったんだ\n伊万里もよく育ったものだねぇ",
-   "en": "Now show me you changing, Agano\nSorry, I didn't mean any harm\nMy, Imari's all grown up, huh",
+   "en": "Let me see you change too, Agano\nSorry, I didn't mean any harm\nMy, Imari's all grown up, huh",
    "wide": "2,5-12,14-17,20-26,31-33,35-40"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "EVENT2/FIE_C_09@03533",
    "kind": "line",
    "jp": "そこまでは考え過ぎっ！{wait}",
-   "en": "Now you're overthinking it!{wait}",
+   "en": "You're taking it way too far!{wait}",
    "spk": "01:0019"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT2/FIE_C_09@03729",
    "kind": "choice",
    "jp": "背中をさすってやるよ\nお菓子って……おかしい？\n代わりにお菓子を食べてやる！",
-   "en": "I'll pat your back\nChoking on sweets? Not sweet!\nI'll eat the snacks for you!",
+   "en": "I'll rub your back\nChoking on sweets? Not sweet!\nI'll eat the snacks for you!",
    "wide": "2-9,11,14-22,25-28,31,34-37"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT2/FIE_C_09@04077",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "Wh-What...{wait}",
+   "en": "B-But... come on...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT2/FIE_C_09@04139",
    "kind": "line",
    "jp": "あたしも罪な女かしら……{wait}",
-   "en": "Guess I'm just a sinful woman...{wait}",
+   "en": "Am I just too sinful a woman, I\nwonder...?{wait}",
    "spk": "01:0018"
   },
   {
@@ -3411,7 +3411,7 @@
    "id": "EVENT2/FIE_C_09@049E1",
    "kind": "line",
    "jp": "……決めた！\nあたし、やめた\nおだんご、ヤセ我慢する！{wait}",
-   "en": "...I've decided! I'm not going!\nI'll tough it out and skip the\ndumplings!{wait}",
+   "en": "...I've decided! I'm giving up\ndumplings! I'll grin and bear it\nand stay slim!{wait}",
    "spk": "01:0018"
   },
   {
@@ -3509,7 +3509,7 @@
    "id": "EVENT2/FIE_C_09@04BC9",
    "kind": "line",
    "jp": "やっぱ\n九峪様と遊ぶのや～めた{wait}",
-   "en": "Forget it. I'm done hanging out\nwith you, Kutani-samaaa.{wait}",
+   "en": "Forget it. I'm sooo done hanging\nout with you, Kutani-sama.{wait}",
    "spk": "01:000B"
   },
   {

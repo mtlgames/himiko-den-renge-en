@@ -373,7 +373,7 @@
    "id": "EVENT1/FIE_C_07@00B36",
    "kind": "line",
    "jp": "いい覚悟だ\nでは、始めるか{wait}",
-   "en": "Good resolve. Now, shall we\nbegin?{wait}",
+   "en": "That's the spirit. Now, shall we\nbegin?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -401,7 +401,7 @@
    "id": "EVENT1/FIE_C_07@00B99",
    "kind": "line",
    "jp": "そう、そのまさかだ\nこの予定表にしたがって\n生活してもらおうというのだ{wait}",
-   "en": "Yes, I do mean. You will live\nyour life according to this\nschedule.{wait}",
+   "en": "Yes, I mean exactly that. You\nwill live your life by this\nschedule.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT1/FIE_C_07@00DCB",
    "kind": "line",
    "jp": "そうかぁ\nほんとはオレと二人でいたいんだろ\nこのぉ……{wait}",
-   "en": "Is that so? You really just\nwanna be alone with me, don't\nyou? Heh heh...{wait}",
+   "en": "Is that so? You really just\nwanna be alone with me, don't\nyou? You sly thing...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT1/FIE_C_07@019AB",
    "kind": "line",
    "jp": "同時に言われてもなぁ……\nそうだ！\nカエルでもくらいやがれ!!{wait}",
-   "en": "You can't both say it at once...\nI know! Eat frog, you!!{wait}",
+   "en": "You can't both say it at once...\nI know! Take this frog!!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1108,7 +1108,7 @@
    "id": "EVENT1/FIE_C_07@01D6E",
    "kind": "line",
    "jp": "血も涙もない女になるように\n訓練されてきた……{wait}",
-   "en": "I was trained to become a woman\nwithout blood or tears...{wait}",
+   "en": "I was trained to become a woman\nwith no heart and no tears...{wait}",
    "spk": "0D:00D8"
   },
   {
@@ -1122,7 +1122,7 @@
    "id": "EVENT1/FIE_C_07@01DBB",
    "kind": "line",
    "jp": "人を信じ、愛することを\n思い出させてしまう……\n……イヤなヤツだ{wait}",
-   "en": "You made me remember how to\ntrust people, and love them...\n...You're a horrible man.{wait}",
+   "en": "You made me remember how to\ntrust people, and love them...\n...You're the worst.{wait}",
    "spk": "0D:00D8"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT1/FIE_C_07@01EBA",
    "kind": "line",
    "jp": "よっ、照れるね\n頬なんか染めちゃって\nあは、あははは……{wait}",
-   "en": "Whoo, how embarrassing! Look at\nyou blushing! Aha, ahahaha...{wait}",
+   "en": "Whoo, look who's bashful! Look\nat you blushing! Aha, ahahaha...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1388,7 +1388,7 @@
    "id": "EVENT1/FIE_C_07@0230E",
    "kind": "line",
    "jp": "えーっ！\n清瑞のケチ！{wait}",
-   "en": "Whaaat!? Kiyomizu, you're so\nstingy!{wait}",
+   "en": "Whaaat!? Kiyomizu, you killjoy!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1801,7 +1801,7 @@
    "id": "EVENT1/FIE_C_07@02A6D",
    "kind": "line",
    "jp": "くそ！\nおまえには血も涙もないのか？{wait}",
-   "en": "Dammit! Don't you have any blood\nor tears in you?{wait}",
+   "en": "Dammit! Have you got no heart?\nNo tears?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2277,7 +2277,7 @@
    "id": "EVENT1/FIE_C_07@03421",
    "kind": "line",
    "jp": "なんか、はかないなあ……{wait}",
-   "en": "That sounds kinda fleeting,\nsomehow...{wait}",
+   "en": "That sounds kinda sad...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2305,7 +2305,7 @@
    "id": "EVENT1/FIE_C_07@03498",
    "kind": "line",
    "jp": "できればなにもかも\n忘れて暮らしたい{wait}",
-   "en": "If I could, I would live and\nforget everything.{wait}",
+   "en": "If I could, I would forget\neverything and simply live.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT1/FIE_C_07@03757",
    "kind": "line",
    "jp": "なんのつもりだ！{wait}",
-   "en": "What do you think you are doing!{wait}",
+   "en": "What do you think you are\ndoing?!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -3012,7 +3012,7 @@
    "id": "EVENT1/FIE_C_07@041F3",
    "kind": "line",
    "jp": "ホントに大事なことが\nわかってないのだな……{wait}",
-   "en": "You really don't understand what\ntruly matters...{wait}",
+   "en": "You truly do not understand what\nmatters...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3047,7 +3047,7 @@
    "id": "EVENT1/FIE_C_07@04298",
    "kind": "line",
    "jp": "海か\nよかろう、つきあってやるか{wait}",
-   "en": "The sea? Very well. I'll humor\nyou.{wait}",
+   "en": "The sea? Very well. I will humor\nyou.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3103,21 +3103,21 @@
    "id": "EVENT1/FIE_C_07@04378",
    "kind": "line",
    "jp": "どうやら\n誰かと勘違いしているようだな{wait}",
-   "en": "It seems you've mistaken me for\nsomeone else.{wait}",
+   "en": "It seems you have mistaken me\nfor someone else.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT1/FIE_C_07@0439B",
    "kind": "line",
    "jp": "記憶力すら欠落しているのか……\nしかも、他人に対する\n気配りすらない……{wait}",
-   "en": "So you lack even a memory... And\nnot the slightest consideration\nfor others, either...{wait}",
+   "en": "So even your memory is\nlacking... And no consideration\nfor others, either...{wait}",
    "spk": "0D:00DC"
   },
   {
    "id": "EVENT1/FIE_C_07@043D2",
    "kind": "line",
    "jp": "こんなだらしないヤツを\n護衛しなければならないとは……{wait}",
-   "en": "To think I have to guard a slob\nlike this...{wait}",
+   "en": "To think I have to guard someone\nthis careless...{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -3131,7 +3131,7 @@
    "id": "EVENT1/FIE_C_07@04415",
    "kind": "line",
    "jp": "さあ、帰るぞ\n総大将様！\n遊んでいるヒマはあるまい？{wait}",
-   "en": "Come, we're going back, O mighty\nCommander! Surely you have no\ntime to play around?{wait}",
+   "en": "Come, we are going back, O\nmighty Commander! Surely you\nhave no time to play around?{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -3194,7 +3194,7 @@
    "id": "EVENT1/FIE_C_07@04546",
    "kind": "line",
    "jp": "なんなんだ？\nやりきれんこの気持ちは……{wait}",
-   "en": "What is this? This feeling I\ncan't bear...{wait}",
+   "en": "What is this? This feeling I\ncannot bear...{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -3264,7 +3264,7 @@
    "id": "EVENT1/FIE_C_07@04684",
    "kind": "line",
    "jp": "それはそうかもしれんな……{wait}",
-   "en": "Perhaps you're right...{wait}",
+   "en": "Perhaps you are right...{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -3334,7 +3334,7 @@
    "id": "EVENT1/FIE_C_07@0478A",
    "kind": "line",
    "jp": "なにもかも忘れたい……\nそんな気分だ……{wait}",
-   "en": "I want to forget everything...\nThat's how I feel...{wait}",
+   "en": "I want to forget everything...\nThat is how I feel...{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -3376,7 +3376,7 @@
    "id": "EVENT1/FIE_C_07@04832",
    "kind": "line",
    "jp": "……すまんな{wait}",
-   "en": "...Sorry.{wait}",
+   "en": "...Thanks.{wait}",
    "spk": "0D:00D9"
   },
   {

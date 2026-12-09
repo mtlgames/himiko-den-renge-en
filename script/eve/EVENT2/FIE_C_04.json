@@ -429,7 +429,7 @@
    "id": "EVENT2/FIE_C_04@00CF1",
    "kind": "line",
    "jp": "がんばるんだったら\nたまには最後まで\n禁酒をがんばってみたらどう？{wait}",
-   "en": "If you're giving it your all,\nhow about giving staying off the\nsake your all, for once?{wait}",
+   "en": "If you're giving it your all,\nhow about going all in on\nstaying off the sake, for once?{wait}",
    "spk": "34:01A7"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT2/FIE_C_04@00D52",
    "kind": "line",
    "jp": "うう、ひどいよ！{wait}",
-   "en": "Ow! That's so mean!{wait}",
+   "en": "Uuu, that's so mean!{wait}",
    "spk": "34:01AB"
   },
   {
@@ -723,7 +723,7 @@
    "id": "EVENT2/FIE_C_04@012E7",
    "kind": "line",
    "jp": "じゃ、説明するよ……\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, here's how it goes...{wait}You make lots, and write \"King\"\non one and a number on each of\nthe rest.{wait}",
+   "en": "Okay, here's how it goes...{wait}You make lots to draw: \"King\" on\none, a number on each of the\nrest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT2/FIE_C_04@0164E",
    "kind": "line",
    "jp": "ワイングラスっていうんだ\n酒の入れ物の一種だよ{wait}",
-   "en": "It's called a wine glass. It's a\nkind of cup for drinking.{wait}",
+   "en": "It's called a wine glass. It's a\nkind of cup for booze.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1122,7 +1122,7 @@
    "id": "EVENT2/FIE_C_04@01EBD",
    "kind": "line",
    "jp": "またヒマがあるときに\n声をかけてくれよ{wait}",
-   "en": "Give me a shout when I'm free\nsometime.{wait}",
+   "en": "Ask me again sometime when I've\ngot time.{wait}",
    "spk": "06:004F"
   },
   {
@@ -1332,7 +1332,7 @@
    "id": "EVENT2/FIE_C_04@0232A",
    "kind": "line",
    "jp": "まあ、酒飲みに\n酒以外の話題を聞く方が\nヤボかも知れないな{wait}",
-   "en": "Well, asking a drinker about\nanything other than drinking is\nprobably pointless.{wait}",
+   "en": "Well, asking a drinker about\nanything besides drinking is\nprobably bad form.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1570,7 +1570,7 @@
    "id": "EVENT2/FIE_C_04@0281A",
    "kind": "line",
    "jp": "ははっ、申し訳ありません{wait}",
-   "en": "Y-yes, sir, I'm terribly sorry.{wait}",
+   "en": "Yes, sir. I'm terribly sorry.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT2/FIE_C_04@028A8",
    "kind": "line",
    "jp": "い、いつもと\n……違うでしょうか？{wait}",
-   "en": "N-not myself... you think?{wait}",
+   "en": "D-do I seem... different from\nusual?{wait}",
    "spk": "06:0050"
   },
   {
@@ -1682,7 +1682,7 @@
    "id": "EVENT2/FIE_C_04@02A3A",
    "kind": "line",
    "jp": "ちぇ、これじゃ\nデートうんぬん以前の問題だな{wait}",
-   "en": "Tch. This is way past worrying\nabout a date.{wait}",
+   "en": "Tch. Forget a date, we've got\nbigger problems.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1843,7 +1843,7 @@
    "id": "EVENT2/FIE_C_04@02D62",
    "kind": "line",
    "jp": "九峪が、あたしの大切さに\n気づいていることを……{wait}",
-   "en": "That you've realised how\nprecious I am to you, Kutani...{wait}",
+   "en": "That you've realized how\nprecious I am to you, Kutani...{wait}",
    "spk": "06:0063"
   },
   {
@@ -1899,7 +1899,7 @@
    "id": "EVENT2/FIE_C_04@02E9D",
    "kind": "line",
    "jp": "そうか……明日は雨だな\nま、ちょっと覗いてみるか{wait}",
-   "en": "Really... Guess it'll rain\ntomorrow. Well, I'll take a\npeek.{wait}",
+   "en": "Really... Wow, pigs must be\nflying. Well, I'll take a peek.{wait}",
    "spk": "13:010B"
   },
   {
@@ -1955,7 +1955,7 @@
    "id": "EVENT2/FIE_C_04@02FC4",
    "kind": "line",
    "jp": "反則試合みたいで\nその気になれないんだよ{wait}",
-   "en": "It feels like a foul play, so I\ncan't get into it.{wait}",
+   "en": "It feels like cheating, so I\ncan't get into it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1969,7 +1969,7 @@
    "id": "EVENT2/FIE_C_04@0301C",
    "kind": "line",
    "jp": "そんなこともわからず\nいい人ぶる九峪なんて\nつまらんぞ！{wait}",
-   "en": "A Kutani who can't even\nunderstand that and plays the\nnice guy is no fun at all!{wait}",
+   "en": "If you can't even get that and\njust play the nice guy, you're\nno fun at all, Kutani!{wait}",
    "spk": "06:0061"
   },
   {
@@ -2053,7 +2053,7 @@
    "id": "EVENT2/FIE_C_04@0317B",
    "kind": "line",
    "jp": "どういう関係だよ{wait}",
-   "en": "All we ever were what?{wait}",
+   "en": "What's that supposed to mean?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT2/FIE_C_04@03B5D",
    "kind": "line",
    "jp": "……九峪様の運命にカゲを\nおとす凶星を見つけたと言って\nムチャな願掛けをしたんです……{wait}",
-   "en": "...She said she'd found an ill\nstar casting a shadow on your\nfate, Kutani-sama...{wait}...and she made a reckless\nvow...{wait}",
+   "en": "...She said she'd found an ill\nstar casting a shadow on your\nfate, Kutani-sama...{wait}...and she performed a reckless\nprayer rite...{wait}",
    "spk": "34:01AB"
   },
   {
@@ -2739,7 +2739,7 @@
    "id": "EVENT2/FIE_C_04@03F0D",
    "kind": "line",
    "jp": "今度こそいいところを見せなければ\nもう後がないからな{wait}",
-   "en": "This time I must show you my\nbest side. I've got no more\nchances.{wait}",
+   "en": "This time I've gotta show you\nwhat I'm made of. I'm out of\nsecond chances.{wait}",
    "spk": "06:004F"
   },
   {
@@ -2753,7 +2753,7 @@
    "id": "EVENT2/FIE_C_04@03F5D",
    "kind": "line",
    "jp": "うう、ひどいよ藤那{wait}",
-   "en": "Ow... that's mean, Fujina.{wait}",
+   "en": "Ugh... that's mean, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
@@ -2858,7 +2858,7 @@
    "id": "EVENT2/FIE_C_04@0412C",
    "kind": "line",
    "jp": "べ、別にそんなつもりはないよ{wait}",
-   "en": "I-It's not like that.{wait}",
+   "en": "I-it's not like that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3040,7 +3040,7 @@
    "id": "EVENT2/FIE_C_04@044C3",
    "kind": "line",
    "jp": "ご、ごめんよ、藤那{wait}",
-   "en": "S-Sorry, Fujina.{wait}",
+   "en": "S-sorry, Fujina.{wait}",
    "spk": "34:01AB"
   },
   {
@@ -3138,7 +3138,7 @@
    "id": "EVENT2/FIE_C_04@04710",
    "kind": "line",
    "jp": "そ、それは……{wait}",
-   "en": "W-Well, that's...{wait}",
+   "en": "W-well, that's...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3152,7 +3152,7 @@
    "id": "EVENT2/FIE_C_04@04755",
    "kind": "line",
    "jp": "ひ、ひどいよ！\n藤那!!{wait}",
-   "en": "Th-That's so mean!\nFujina!!{wait}",
+   "en": "Th-that's so mean!\nFujina!!{wait}",
    "spk": "34:01AC"
   },
   {
@@ -3397,7 +3397,7 @@
    "id": "EVENT2/FIE_C_04@04C2B",
    "kind": "line",
    "jp": "たしかに天性の強さはあるだろうな{wait}",
-   "en": "I suppose I do have some natural\nstrength, yes.{wait}",
+   "en": "I suppose I was born able to\nhold my liquor, sure.{wait}",
    "spk": "06:0051"
   },
   {
@@ -3488,7 +3488,7 @@
    "id": "EVENT2/FIE_C_04@04DE6",
    "kind": "line",
    "jp": "おい、納得するなよ！{wait}",
-   "en": "Hey, don't agree with that!{wait}",
+   "en": "Hey, don't just nod along!{wait}",
    "spk": "06:0057"
   },
   {
@@ -3803,7 +3803,7 @@
    "id": "EVENT2/FIE_C_04@05414",
    "kind": "line",
    "jp": "九峪様も藤那もひどいよ！{wait}",
-   "en": "You're both so mean,\nKutani-sama, Fujina!{wait}",
+   "en": "Kutani-sama, Fujina, you're both\nso mean!{wait}",
    "spk": "34:01AB"
   },
   {
@@ -4167,7 +4167,7 @@
    "id": "EVENT2/FIE_C_04@05B93",
    "kind": "line",
    "jp": "べ、別に！\nコイツは捨ててあったのだ{wait}",
-   "en": "N-Nothing! Someone abandoned it,\nthat's all.{wait}",
+   "en": "N-nothing! Someone abandoned it,\nthat's all.{wait}",
    "spk": "06:0055"
   },
   {
@@ -4209,7 +4209,7 @@
    "id": "EVENT2/FIE_C_04@05C7C",
    "kind": "line",
    "jp": "う、うるさい!!\n九峪、こんなときにからかうと\n本気で怒るぞ！{wait}",
-   "en": "Sh-Shut up!! Kutani, if you mock\nme right now, I'll get mad for\nreal!{wait}",
+   "en": "Sh-shut up!! Kutani, if you mock\nme right now, I'll get mad for\nreal!{wait}",
    "spk": "06:0056"
   },
   {
@@ -4265,7 +4265,7 @@
    "id": "EVENT2/FIE_C_04@05DAD",
    "kind": "line",
    "jp": "えっ！　じょ、冗談を言うな\n捨て猫をからかってやろうと\n思っただけだ！{wait}",
-   "en": "Wha!? D-Don't joke around! I\njust thought I'd tease a stray\ncat, that's all!{wait}",
+   "en": "Wha!? D-don't joke around! I\njust thought I'd tease a stray\ncat, that's all!{wait}",
    "spk": "06:0055"
   },
   {
@@ -4468,14 +4468,14 @@
    "id": "EVENT2/FIE_C_04@061CC",
    "kind": "line",
    "jp": "ほ、本当ですか？\nありがとうございますっ！{wait}",
-   "en": "R-Really? Thank you so much!{wait}",
+   "en": "R-really? Thank you so much!{wait}",
    "spk": "47:01F5"
   },
   {
    "id": "EVENT2/FIE_C_04@061F1",
    "kind": "line",
    "jp": "あんなのほっといて行こうぜ{wait}",
-   "en": "Let's leave that one and go.{wait}",
+   "en": "Just leave that one be. Let's\ngo.{wait}",
    "spk": "06:005A"
   },
   {
@@ -4937,7 +4937,7 @@
    "id": "EVENT2/FIE_C_04@06BA2",
    "kind": "line",
    "jp": "藤那は甘えてるよ！\nそんなのでいいのか!?{wait}",
-   "en": "You're going easy on yourself,\nFujina! Are you really fine with\nthis!?{wait}",
+   "en": "You're just wallowing, Fujina!\nAre you really okay with this!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5077,7 +5077,7 @@
    "id": "EVENT2/FIE_C_04@06E30",
    "kind": "line",
    "jp": "ひどいもなにも\n事実じゃないか{wait}",
-   "en": "Awful nothing. It's the truth,\nisn't it?{wait}",
+   "en": "\"Awful,\" my foot. It's the\ntruth, isn't it?{wait}",
    "spk": "47:01F5"
   },
   {
@@ -5133,7 +5133,7 @@
    "id": "EVENT2/FIE_C_04@06F79",
    "kind": "line",
    "jp": "兵士たちにも\nちゃんと酒を分けてやるんだ\nいいな？{wait}",
-   "en": "Share the sake with the soldiers\nproperly too. Got it?{wait}",
+   "en": "Make sure you share the sake\nwith the soldiers too. Got it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5560,7 +5560,7 @@
    "id": "EVENT2/FIE_C_04@07801",
    "kind": "line",
    "jp": "わ、デ、デタラメ言うな！{wait}",
-   "en": "Wh-don't make stuff up!{wait}",
+   "en": "Wh-whoa, d-don't make stuff up!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5728,7 +5728,7 @@
    "id": "EVENT2/FIE_C_04@07BB6",
    "kind": "line",
    "jp": "とにかく今後は\nそういうことはちゃんと言え！{wait}",
-   "en": "Anyway, from now on, tell me\nabout things like that properly!{wait}",
+   "en": "Anyway, from now on, you tell me\nabout stuff like that!{wait}",
    "spk": "06:005C"
   },
   {

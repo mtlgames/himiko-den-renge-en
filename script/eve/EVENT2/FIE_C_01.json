@@ -114,7 +114,7 @@
    "id": "EVENT2/FIE_C_01@00735",
    "kind": "line",
    "jp": "……帰りたいのはやまやまだけど\n帰るのがもったいなくなってきたな{wait}",
-   "en": "...I really do want to go home,\nbut leaving's starting to feel\nlike a waste.{wait}",
+   "en": "...I really do want to go home,\nbut now I'm starting to not want\nto leave.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -135,7 +135,7 @@
    "id": "EVENT2/FIE_C_01@007DD",
    "kind": "line",
    "jp": "そうですね　九峪様は少しでも早く\n耶麻台国が復興して九峪様の世界に\n戻ることが願いなんですよね{wait}",
-   "en": "Of course. Kutani-sama, you wish\nto see Yamatai restored soon and\ngo home to your world.{wait}",
+   "en": "Yes. Kutani-sama, you want\nYamatai restored soon so you can\ngo home to your world, right?{wait}",
    "spk": "02:0033"
   },
   {
@@ -163,7 +163,7 @@
    "id": "EVENT2/FIE_C_01@00883",
    "kind": "line",
    "jp": "だったら！\nこの国にとどまればいいのに\nここなら九峪様は神の遣いです{wait}",
-   "en": "Then why not stay in this land?\nHere, Kutani-sama, you're the\nMessenger of the Gods.{wait}",
+   "en": "Then...! Why not just stay in\nthis land?{wait}Here, Kutani-sama, you're the\nMessenger of the Gods.{wait}",
    "spk": "02:0033"
   },
   {
@@ -191,7 +191,7 @@
    "id": "EVENT2/FIE_C_01@0093A",
    "kind": "line",
    "jp": "……そうでしたね\nごめんなさい\nへんなこと、言ってしまって{wait}",
-   "en": "...That's right. I'm sorry. I\nsaid something strange.{wait}",
+   "en": "...Of course. I'm sorry for\nsaying something so odd.{wait}",
    "spk": "02:0033"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT2/FIE_C_01@01126",
    "kind": "line",
    "jp": "九峪様\n来ていただけたということは\nなにか思い出したんですね{wait}",
-   "en": "Kutani-sama, if you've come,\nthat means you've remembered\nsomething?{wait}",
+   "en": "Kutani-sama, since you came, you\nmust have remembered something,\nhaven't you?{wait}",
    "spk": "02:001A"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT2/FIE_C_01@01269",
    "kind": "line",
    "jp": "はい、九峪様\nそれからわたしも……{wait}",
-   "en": "All right, Kutani-sama. And then\nme too...{wait}",
+   "en": "Here you go, Kutani-sama. And\none for me...{wait}",
    "spk": "02:001A"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT2/FIE_C_01@012AA",
    "kind": "line",
    "jp": "うわっ！\nわたしが王様です！{wait}",
-   "en": "Oh my! I'm the King!{wait}",
+   "en": "Whoa! I'm the King!{wait}",
    "spk": "02:001C"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT2/FIE_C_01@02122",
    "kind": "line",
    "jp": "そうですね\n馬に乗って狩りに行ったり……\nそれに、体を動かすのも好きです{wait}",
-   "en": "Let me think... Going hunting on\nhorseback... And I like moving\nmy body, too.{wait}",
+   "en": "Let me think... Going hunting on\nhorseback... And I like getting\nexercise, too.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT2/FIE_C_01@02619",
    "kind": "line",
    "jp": "わたしとじゃ……\nドキドキは、いや？{wait}",
-   "en": "With me... you don't like your\nheart racing?{wait}",
+   "en": "You don't like... your heart\nracing because of me?{wait}",
    "spk": "02:0031"
   },
   {
@@ -1731,7 +1731,7 @@
    "id": "EVENT2/FIE_C_01@02ABA",
    "kind": "line",
    "jp": "伊万里、お義理でいいから\n一度、つきあってくれないかな？{wait}",
-   "en": "Imari, even if it's just to be\npolite, won't you go out with me\nonce?{wait}",
+   "en": "Imari, even if it's just out of\nobligation, won't you go out\nwith me once?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1752,7 +1752,7 @@
    "id": "EVENT2/FIE_C_01@02B07",
    "kind": "line",
    "jp": "義理でつきあうほど\n安っぽい女じゃありません！\n失礼します！{wait}",
-   "en": "I'm not so cheap I'd go out with\nsomeone just to be polite!\nExcuse me!{wait}",
+   "en": "I'm not so cheap I'd go out with\nsomeone out of obligation!\nExcuse me!{wait}",
    "spk": "02:0036"
   },
   {
@@ -1941,7 +1941,7 @@
    "id": "EVENT2/FIE_C_01@02DFB",
    "kind": "line",
    "jp": "いいから、いいから！{wait}",
-   "en": "Never mind that, never mind\nthat!{wait}",
+   "en": "Just go with it, go with it!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT2/FIE_C_01@02E25",
    "kind": "line",
    "jp": "どうって……どうってことないよ\nわたしたち、トモダチでしょ？{wait}",
-   "en": "\"So\"...? It's no big deal. We're\nfriends, right?{wait}",
+   "en": "\"So\"...? So nothing. We're\nfriends, right?{wait}",
    "spk": "02:001A"
   },
   {
@@ -2137,7 +2137,7 @@
    "id": "EVENT2/FIE_C_01@03116",
    "kind": "line",
    "jp": "チッ\nしくじったか！{wait}",
-   "en": "Tch! Missed, did I!?{wait}",
+   "en": "Tch! Blew it!{wait}",
    "spk": "47:FFFF"
   },
   {
@@ -2592,7 +2592,7 @@
    "id": "EVENT2/FIE_C_01@0390C",
    "kind": "line",
    "jp": "だってしょうがないじゃないか\n女王候補がいてこその\n耶麻台国軍なんだから！{wait}",
-   "en": "Well, it can't be helped! The\nYamatai army only exists because\nof you candidates!{wait}",
+   "en": "Well, what do you expect? The\nYamatai army only exists because\nof you candidates!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3019,7 +3019,7 @@
    "id": "EVENT2/FIE_C_01@042B1",
    "kind": "line",
    "jp": "誰からですか？{wait}",
-   "en": "From whom?{wait}",
+   "en": "Who would you want one from?{wait}",
    "spk": "02:001F"
   },
   {
@@ -3313,7 +3313,7 @@
    "id": "EVENT2/FIE_C_01@047BB",
    "kind": "line",
    "jp": "伊万里が怒るのと\n九峪様が困るとこ\n見たかったのぉ！{wait}",
-   "en": "I wanted to see Imari get mad\nand Kutani-sama squirm!{wait}",
+   "en": "I wanted to see Imari get mad\nand Kutani-sama squiiirm!{wait}",
    "spk": "01:0005"
   },
   {
@@ -3509,7 +3509,7 @@
    "id": "EVENT2/FIE_C_01@04B55",
    "kind": "line",
    "jp": "……知りません！{wait}",
-   "en": "...I wouldn't know!{wait}",
+   "en": "...How should I know!{wait}",
    "spk": "02:0036"
   },
   {
@@ -3775,7 +3775,7 @@
    "id": "EVENT2/FIE_C_01@05038",
    "kind": "line",
    "jp": "わかりました\n……上乃と三人で食べましょう{wait}",
-   "en": "I see. ...Then let's eat them\ntogether with Agano, the three\nof us.{wait}",
+   "en": "I see. ...Then let's eat them\nwith Agano, the three of us.{wait}",
    "spk": "02:001B"
   },
   {
@@ -3978,7 +3978,7 @@
    "id": "EVENT2/FIE_C_01@0540E",
    "kind": "line",
    "jp": "冗談にもほどがあります！{wait}",
-   "en": "There are limits to joking!{wait}",
+   "en": "That's going too far, even for a\njoke!{wait}",
    "spk": "02:001D"
   },
   {
@@ -4356,7 +4356,7 @@
    "id": "EVENT2/FIE_C_01@05B58",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "Wh-What...{wait}",
+   "en": "B-But... come on...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4503,14 +4503,14 @@
    "id": "EVENT2/FIE_C_01@05E5B",
    "kind": "line",
    "jp": "ま、待て上乃！\n今のはオレの\n冗談のタイミングが……{wait}",
-   "en": "W-Wait, Agano! That was just my\ntiming on the joke...{wait}",
+   "en": "W-Wait, Agano! I just got the\ntiming on that joke wrong...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_01@05E89",
    "kind": "line",
    "jp": "伊万里、行こ？{wait}",
-   "en": "Imari, let's go?{wait}",
+   "en": "C'mon, Imari, let's go.{wait}",
    "spk": "01:0005"
   },
   {
@@ -4916,7 +4916,7 @@
    "id": "EVENT2/FIE_C_01@06713",
    "kind": "line",
    "jp": "そんなぁ！\nオレと伊万里の仲じゃないか！{wait}",
-   "en": "Aw, come on! Aren't we close,\nImari, you and me?{wait}",
+   "en": "Aw, come on! Imari, you and me\nare close, aren't we?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4958,7 +4958,7 @@
    "id": "EVENT2/FIE_C_01@067CB",
    "kind": "line",
    "jp": "ええ、大丈夫ですけど{wait}",
-   "en": "Yes, I am, but...{wait}",
+   "en": "Yes, that's fine. What is it?{wait}",
    "spk": "02:001A"
   },
   {

@@ -37,7 +37,7 @@
    "id": "EVENT2/CHR_10@00316",
    "kind": "line",
    "jp": "すてきな神社だと思いませんか？{wait}",
-   "en": "Don't you think it is a lovely\nshrine?{wait}",
+   "en": "Do you not think it a lovely\nshrine?{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT2/CHR_10@00EB7",
    "kind": "line",
    "jp": "よし、とりあえず亜衣さんに\n見せてあげよう！{wait}",
-   "en": "Alright, let's show it to\nAi-san!{wait}",
+   "en": "Alright, I'll go show it to\nAi-san!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -737,14 +737,14 @@
    "id": "EVENT2/CHR_10@024CC",
    "kind": "line",
    "jp": "出ました{wait}",
-   "en": "It has appeared.{wait}",
+   "en": "The result is in.{wait}",
    "spk": "09:FFFF"
   },
   {
    "id": "EVENT2/CHR_10@02502",
    "kind": "line",
    "jp": "で、どうなんだ？{wait}",
-   "en": "So? How is it?{wait}",
+   "en": "So? What's it say?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT2/CHR_10@03888",
    "kind": "line",
    "jp": "ふふ、かかりました{wait}",
-   "en": "Heh, I have a bite.{wait}",
+   "en": "Fufu, I have a bite.{wait}",
    "spk": "09:FFFF"
   },
   {

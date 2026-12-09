@@ -226,7 +226,7 @@
    "id": "EVENT2/REN_C_07@00841",
    "kind": "line",
    "jp": "わかったよ\n予定と相談してみる\nほんと、素直じゃないんだな{wait}",
-   "en": "Okay, okay. I'll check my\nschedule. Seriously, you're\nnever straight with me.{wait}",
+   "en": "Okay, okay. I'll check my\nschedule. Seriously, you can\nnever just say what you mean.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT2/REN_C_07@008B2",
    "kind": "line",
    "jp": "九峪、ちょっといいか{wait}",
-   "en": "Kutani, have you a moment?{wait}",
+   "en": "Kutani. Got a minute?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT2/REN_C_07@00CE7",
    "kind": "line",
    "jp": "どうしてそうなるんだ……{wait}",
-   "en": "How do you get from that to\nthis...{wait}",
+   "en": "How do you figure that...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT2/REN_C_07@00F30",
    "kind": "line",
    "jp": "オレがいないとだめなのか？{wait}",
-   "en": "It's no good without me?{wait}",
+   "en": "You can't do it without me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT2/REN_C_07@010BC",
    "kind": "line",
    "jp": "だらだらと時間を浪費するようでは\n耶麻台国軍の総大将はつとまらんぞ{wait}",
-   "en": "If you squander your time lazing\nabout, you won't last as\ncommander of the Yamatai Army.{wait}",
+   "en": "If you squander your time lazing\nabout, you won't last as\ncommander of the Yamatai army.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -772,14 +772,14 @@
    "id": "EVENT2/REN_C_07@011C1",
    "kind": "line",
    "jp": "では{wait}",
-   "en": "Farewell.{wait}",
+   "en": "That is all.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/REN_C_07@011D1",
    "kind": "line",
    "jp": "九峪、ちょっといいか{wait}",
-   "en": "Kutani, have you a moment?{wait}",
+   "en": "Kutani. Got a minute?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT2/REN_C_07@01451",
    "kind": "line",
    "jp": "おいおい\n会話が一方的じゃないか\nオレは鍛えてほしくなんかないぞ{wait}",
-   "en": "Hey, hey, this conversation's\npretty one-sided. I don't want\nto be whipped into shape.{wait}",
+   "en": "Whoa, whoa, this conversation's\npretty one-sided. I don't want\nto be whipped into shape.{wait}",
    "spk": "13:FFFF"
   },
   {

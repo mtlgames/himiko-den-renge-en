@@ -16,7 +16,7 @@
    "id": "EVENT2/FIE_C_02@004FC",
    "kind": "line",
    "jp": "あけまして\nおめでとうございます\n今年もよろしくお願いします{wait}",
-   "en": "Happy New Year. I look forward\nto your kindness this year as\nwell.{wait}",
+   "en": "Happy New Year. I hope we'll get\nalong just as well this year.{wait}",
    "spk": "08:008A"
   },
   {
@@ -86,7 +86,7 @@
    "id": "EVENT2/FIE_C_02@00662",
    "kind": "line",
    "jp": "そうです\n人にものを尋ねるときは\nまず自分からですよ{wait}",
-   "en": "Yes. When you ask someone\nsomething, you should answer\nfirst yourself.{wait}",
+   "en": "Yes. When you ask someone\nsomething, you should answer it\nyourself first.{wait}",
    "spk": "08:008A"
   },
   {
@@ -135,28 +135,28 @@
    "id": "EVENT2/FIE_C_02@00779",
    "kind": "line",
    "jp": "九峪さまが、フラフラしてて\nケガなんてしませんようにって{wait}",
-   "en": "That you wouldn't go wandering\nabout, Kutani-sama, and get\nyourself hurt.{wait}",
+   "en": "That you won't go gallivanting\naround and get hurt,\nKutani-sama.{wait}",
    "spk": "08:0085"
   },
   {
    "id": "EVENT2/FIE_C_02@007A1",
    "kind": "line",
    "jp": "フラフラ？{wait}",
-   "en": "Wandering about?{wait}",
+   "en": "Gallivanting?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_02@007B3",
    "kind": "line",
    "jp": "フラフラです{wait}",
-   "en": "Wandering about.{wait}",
+   "en": "Gallivanting.{wait}",
    "spk": "08:008A"
   },
   {
    "id": "EVENT2/FIE_C_02@007C2",
    "kind": "line",
    "jp": "そうかぁ\nフラフラしてるかぁ……{wait}",
-   "en": "Huh... So I wander about, do\nI...{wait}",
+   "en": "Huh... So I gallivant around, do\nI...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/FIE_C_02@00F37",
    "kind": "line",
    "jp": "そんなことをおっしゃらずに\n九峪さまも……\n一緒に踊りましょう{wait}",
-   "en": "Oh, don't say that. Kutani-sama,\nyou too... Let's dance together.{wait}",
+   "en": "Oh, don't just watch.\nKutani-sama, you too... Let's\ndance together.{wait}",
    "spk": "08:007A"
   },
   {
@@ -1507,7 +1507,7 @@
    "id": "EVENT2/FIE_C_02@0278B",
    "kind": "line",
    "jp": "そんなに申し訳なさそうにする\n必要はないよ{wait}",
-   "en": "There's no need to look so sorry\nabout it.{wait}",
+   "en": "There's no need to sound so\nsorry about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1542,7 +1542,7 @@
    "id": "EVENT2/FIE_C_02@02817",
    "kind": "line",
    "jp": "そんな……こちらこそ\nありがとうございます\n九峪さま{wait}",
-   "en": "Oh, no... Thank you,\nKutani-sama.{wait}",
+   "en": "Oh, no... I should be thanking\nyou, Kutani-sama.{wait}",
    "spk": "08:0084"
   },
   {
@@ -2319,7 +2319,7 @@
    "id": "EVENT2/FIE_C_02@0360F",
    "kind": "line",
    "jp": "それは……そんなの\nわかりません{wait}",
-   "en": "That's... I don't know that.{wait}",
+   "en": "That's... I couldn't say.{wait}",
    "spk": "08:0088"
   },
   {
@@ -2991,7 +2991,7 @@
    "id": "EVENT2/FIE_C_02@041F0",
    "kind": "line",
    "jp": "……あの、今までいろいろと\nおつきあいさせていただきましたが\nわたしはそろそろ、潮時と思います{wait}",
-   "en": "...Um, you've kept me company in\nmany ways until now...{wait}But I think the time has come to\nstop.{wait}",
+   "en": "...Um, I've been glad to spend\ntime with you in many ways until\nnow...{wait}But I think it's time we drew\nthe line.{wait}",
    "spk": "08:0077"
   },
   {
@@ -3061,7 +3061,7 @@
    "id": "EVENT2/FIE_C_02@0435B",
    "kind": "line",
    "jp": "そんな……\nわたしに魅力があるとは思えません{wait}",
-   "en": "Oh, no... I don't think there's\nanything so special about me.{wait}",
+   "en": "Oh, no... I don't think I'm all\nthat charming.{wait}",
    "spk": "08:0088"
   },
   {
@@ -3292,7 +3292,7 @@
    "id": "EVENT2/FIE_C_02@04786",
    "kind": "line",
    "jp": "そ、そんな……\nじゃあ、整理券ください……{wait}",
-   "en": "Wh-what... Then can I get a\nnumbered ticket, please...{wait}",
+   "en": "Wh-what... Then can I take a\nnumber, please...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3586,7 +3586,7 @@
    "id": "EVENT2/FIE_C_02@04D1E",
    "kind": "line",
    "jp": "志野はいい女だって\n言いたかっただけなんだけど？{wait}",
-   "en": "I just wanted to say you're a\ngreat woman, Shino. Is that bad?{wait}",
+   "en": "I just wanted to say you're a\ngreat woman, Shino...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3698,7 +3698,7 @@
    "id": "EVENT2/FIE_C_02@04FAA",
    "kind": "line",
    "jp": "九峪さまの冗談は\n笑えないんです！{wait}",
-   "en": "Your jokes are no laughing\nmatter, Kutani-sama!{wait}",
+   "en": "Your jokes just aren't funny,\nKutani-sama!{wait}",
    "spk": "08:007F"
   },
   {
@@ -3747,7 +3747,7 @@
    "id": "EVENT2/FIE_C_02@05075",
    "kind": "line",
    "jp": "えいご？{wait}",
-   "en": "\"Ing-lish\"?{wait}",
+   "en": "\"English\"? What's that?{wait}",
    "spk": "08:0078"
   },
   {
@@ -3894,7 +3894,7 @@
    "id": "EVENT2/FIE_C_02@0539B",
    "kind": "line",
    "jp": "な、なんだ愛宕！\nいたの!?{wait}",
-   "en": "Wh-What, Atago!? You were here!?{wait}",
+   "en": "Wh-what, Atago!? You were here!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3936,7 +3936,7 @@
    "id": "EVENT2/FIE_C_02@0545D",
    "kind": "line",
    "jp": "そうですよね{wait}",
-   "en": "You're right, aren't you.{wait}",
+   "en": "Yes, that's true.{wait}",
    "spk": "08:007A"
   },
   {
@@ -4377,7 +4377,7 @@
    "id": "EVENT2/FIE_C_02@05D56",
    "kind": "line",
    "jp": "い、いや……\n照れるな……{wait}",
-   "en": "Wh-Whoa... You're making me\nblush...{wait}",
+   "en": "Wh-whoa... You're making me\nblush...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4426,14 +4426,14 @@
    "id": "EVENT2/FIE_C_02@05E57",
    "kind": "line",
    "jp": "そうですか……\nその前に\n九峪様に相談があるんですけど……{wait}",
-   "en": "I see... Before that, there's\nsomething I want to ask you,\nKutani-sama...{wait}",
+   "en": "I see... Before that, there's\nsomething I'd like your advice\non, Kutani-sama...{wait}",
    "spk": "37:01D8"
   },
   {
    "id": "EVENT2/FIE_C_02@05E83",
    "kind": "line",
    "jp": "相談？\nなに？{wait}",
-   "en": "Ask me? What is it?{wait}",
+   "en": "Advice? On what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4937,7 +4937,7 @@
    "id": "EVENT2/FIE_C_02@06825",
    "kind": "line",
    "jp": "そ、そうなの？\nそうだっけ？{wait}",
-   "en": "Am I? Is that right?{wait}",
+   "en": "R-really? Was it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4951,7 +4951,7 @@
    "id": "EVENT2/FIE_C_02@06863",
    "kind": "line",
    "jp": "ご、ごめん{wait}",
-   "en": "S-Sorry.{wait}",
+   "en": "S-sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5049,7 +5049,7 @@
    "id": "EVENT2/FIE_C_02@06A2A",
    "kind": "line",
    "jp": "そうですね\nわたしは、家庭的と言われても\n正直、ピンとはこないですけど{wait}",
-   "en": "I see... To be honest, when you\nsay \"family,\" it doesn't really\nmean much to me.{wait}",
+   "en": "Let me see... To be honest,\nbeing called the domestic type\ndoesn't quite ring true for me.{wait}",
    "spk": "08:008A"
   },
   {
@@ -5140,7 +5140,7 @@
    "id": "EVENT2/FIE_C_02@06C16",
    "kind": "line",
    "jp": "わたしもです、九峪さま{wait}",
-   "en": "Mine too, Kutani-sama.{wait}",
+   "en": "Me too, Kutani-sama.{wait}",
    "spk": "08:0084"
   },
   {
@@ -5196,7 +5196,7 @@
    "id": "EVENT2/FIE_C_02@06D86",
    "kind": "line",
    "jp": "そうなりたくない……\nそう思うから……{wait}",
-   "en": "I don't want that... That's what\nI think, so...{wait}",
+   "en": "I don't want it to be like\nthat... That's why...{wait}",
    "spk": "08:0088"
   },
   {

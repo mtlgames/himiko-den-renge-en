@@ -1150,7 +1150,7 @@
    "id": "EVENT0/A_00@01946",
    "kind": "line",
    "jp": "きさま、なぜ!?{wait}",
-   "en": "You bastard, how do you know!?{wait}",
+   "en": "You! How do you know that!?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT0/A_00@019CA",
    "kind": "line",
    "jp": "はて？{wait}",
-   "en": "Oh?{wait}",
+   "en": "Hm? How's that?{wait}",
    "spk": "15:0128"
   },
   {
@@ -1213,7 +1213,7 @@
    "id": "EVENT0/A_00@01A36",
    "kind": "line",
    "jp": "いや、これは失礼\nしかし、そんなことが\nそう簡単にできるとは思えないが{wait}",
-   "en": "No, forgive me. But I hardly\nthink such a thing can be done\nso easily, my boy.{wait}",
+   "en": "No, forgive me. But I hardly\nthink such a thing can be done\nso easily.{wait}",
    "spk": "15:0126"
   },
   {
@@ -1472,7 +1472,7 @@
    "id": "EVENT0/A_00@01F06",
    "kind": "line",
    "jp": "神の遣いである九峪様が\n現れてくださった……{wait}",
-   "en": "That Kutani-sama, the Messenger\nof the Gods, has come to us at\nlast...{wait}",
+   "en": "Kutani-sama, the Messenger of\nthe Gods, has come to us at\nlast...{wait}",
    "spk": "15:0128"
   },
   {

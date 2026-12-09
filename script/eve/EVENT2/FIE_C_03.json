@@ -30,7 +30,7 @@
    "id": "EVENT2/FIE_C_03@00570",
    "kind": "line",
    "jp": "少なくとも、私にとっては\n九峪様の……{wait}",
-   "en": "At least, for me, you are,\nKutani-sama...{wait}",
+   "en": "At least, for me, it was all\nthanks to you, Kutani-sama...{wait}",
    "spk": "03:0047"
   },
   {
@@ -128,14 +128,14 @@
    "id": "EVENT2/FIE_C_03@00788",
    "kind": "line",
    "jp": "それより、星華のお願いは？{wait}",
-   "en": "More importantly, what was your\nwish, Seika?{wait}",
+   "en": "Anyway, what was your wish,\nSeika?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_03@007A5",
    "kind": "line",
    "jp": "来年も\nまたその次の年も、こうやって\n九峪様と初詣にこれたらなって{wait}",
-   "en": "That next year, and the year\nafter that...{wait}I might come to the New Year's\nshrine visit with you like this,\nKutani-sama...{wait}",
+   "en": "Next year, and the year after\nthat...{wait}I'd love to make the New Year's\nshrine visit with you like this,\nKutani-sama...{wait}",
    "spk": "03:004B"
   },
   {
@@ -170,7 +170,7 @@
    "id": "EVENT2/FIE_C_03@00846",
    "kind": "line",
    "jp": "早くしないと\nお雑煮なくなっちゃいますよぉ{wait}",
-   "en": "If you do not hurry, the New\nYear's soup will be all gone!{wait}",
+   "en": "If you don't hurry, the New\nYear's soup'll be all goooone!{wait}",
    "spk": "03:004C"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT2/FIE_C_03@00B96",
    "kind": "line",
    "jp": "いつもいつも\nかわいい女の子と見れば\n見境もなく！{wait}",
-   "en": "Always, always! Whenever you see\na cute girl, you lose all sense!{wait}",
+   "en": "Always, always! Whenever you see\na cute girl, you chase after her\nwithout a second thought!{wait}",
    "spk": "03:0041"
   },
   {
@@ -380,7 +380,7 @@
    "id": "EVENT2/FIE_C_03@00CB0",
    "kind": "line",
    "jp": "ええ\n……しかし本当に\n美しいですね……{wait}",
-   "en": "Yes. ...But they truly are\nbeautiful...{wait}",
+   "en": "Yes. ...They truly are\nbeautiful, are they not...{wait}",
    "spk": "03:0039"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT2/FIE_C_03@00CF8",
    "kind": "line",
    "jp": "そう？　私は\n「冬虫夏草（とうちゅうかそう）」\nがいいわ{wait}",
-   "en": "Is that so? I prefer \"summer\ngrass, winter worm\" myself.{wait}",
+   "en": "Is that so? I prefer \"winter\nworm, summer grass\" myself.{wait}",
    "spk": "09:008C"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT2/FIE_C_03@00E69",
    "kind": "line",
    "jp": "あっ、それって\n意味深な発言じゃありません？\n今の私たちって……{wait}",
-   "en": "Ooh, isn't that a meaningful\nremark? \"The two of us now\"...{wait}",
+   "en": "Ooh, isn't that a rather\nsuggestive thing to say? \"The\ntwo of us now\"...{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -1794,7 +1794,7 @@
    "id": "EVENT2/FIE_C_03@02D3C",
    "kind": "line",
    "jp": "なにを聞いていたんですか？\n九峪様{wait}",
-   "en": "Whatever were you listening to,\nKutani-sama?{wait}",
+   "en": "Were you not listening,\nKutani-sama?{wait}",
    "spk": "03:0044"
   },
   {
@@ -1829,7 +1829,7 @@
    "id": "EVENT2/FIE_C_03@02DAD",
    "kind": "line",
    "jp": "……九峪様、私たちの打ち合わせ\nなんです　申し訳ありませんが\nあちらへ行っていてもらえませんか{wait}",
-   "en": "...Kutani-sama, this is our\nmeeting. I am sorry, but would\nyou kindly go over there?{wait}",
+   "en": "...Kutani-sama, this is our\nmeeting.{wait}I am sorry, but would you kindly\nstep away for a while?{wait}",
    "spk": "03:0044"
   },
   {
@@ -2823,7 +2823,7 @@
    "id": "EVENT2/FIE_C_03@03FED",
    "kind": "line",
    "jp": "そういうの最低！{wait}",
-   "en": "That is the absolute worst!{wait}",
+   "en": "That's the absolute worst!{wait}",
    "spk": "03:004D"
   },
   {
@@ -3173,7 +3173,7 @@
    "id": "EVENT2/FIE_C_03@04628",
    "kind": "line",
    "jp": "まあ、九峪様ったら\n洗濯だって、大切な仕事なのに……\nもう結構です　お帰りください{wait}",
-   "en": "Really, Kutani-sama. Laundry is\nimportant work too...{wait}That is quite enough. Please go\nhome.{wait}",
+   "en": "Really, Kutani-sama. Laundry is\nimportant work too...{wait}That is quite enough. Please\nleave.{wait}",
    "spk": "03:0044"
   },
   {
@@ -3733,7 +3733,7 @@
    "id": "EVENT2/FIE_C_03@05147",
    "kind": "line",
    "jp": "なにを言っているんです\nそんな……私とあなたは\n上官と部下ですよ！{wait}",
-   "en": "What are you saying? That's...\nYou and I are superior and\nsubordinate!{wait}",
+   "en": "What are you saying? Such a\nthing... You and I are superior\nand subordinate!{wait}",
    "spk": "03:003A"
   },
   {
@@ -3803,7 +3803,7 @@
    "id": "EVENT2/FIE_C_03@052B7",
    "kind": "line",
    "jp": "九峪様、そ、そんな\nその兵士には\n私からはっきり言っておきます{wait}",
-   "en": "Kutani-sama, wh-why... I shall\nspeak to that soldier plainly\nmyself.{wait}",
+   "en": "Kutani-sama, s-such a thing... I\nshall speak to that soldier\nplainly myself.{wait}",
    "spk": "03:003C"
   },
   {
@@ -4034,7 +4034,7 @@
    "id": "EVENT2/FIE_C_03@057EA",
    "kind": "line",
    "jp": "動揺を隠すのがへたですね{wait}",
-   "en": "You are bad at hiding when\nyou're flustered.{wait}",
+   "en": "You are bad at hiding it when\nyou are flustered.{wait}",
    "spk": "03:0041"
   },
   {
@@ -4342,7 +4342,7 @@
    "id": "EVENT2/FIE_C_03@05E2C",
    "kind": "line",
    "jp": "もう……いいかげんですね{wait}",
-   "en": "Honestly... how careless of you.{wait}",
+   "en": "Honestly... how wishy-washy of\nyou.{wait}",
    "spk": "03:0044"
   },
   {
@@ -4419,7 +4419,7 @@
    "id": "EVENT2/FIE_C_03@05FD5",
    "kind": "line",
    "jp": "おいで、いらっしゃい\nもう大丈夫よ\nお姉ちゃんたちと行きましょうね{wait}",
-   "en": "Come here, little one. It's all\nright now. Let's go together\nwith big sister, shall we?{wait}",
+   "en": "Come here, little one. It's all\nright now. Let's go with big sis\nand big bro, shall we?{wait}",
    "spk": "03:004C"
   },
   {
@@ -4853,7 +4853,7 @@
    "id": "EVENT2/FIE_C_03@06897",
    "kind": "line",
    "jp": "そう……そうかもしれませんね\nすみません\n私、恋の相談って慣れてなくて……{wait}",
-   "en": "I see... Perhaps you are right.\nI'm sorry. I'm not used to\ngiving advice about love...{wait}",
+   "en": "I see... Perhaps you are right.\nI am sorry. I am not used to\ngiving advice about love...{wait}",
    "spk": "03:0037"
   },
   {
@@ -5007,7 +5007,7 @@
    "id": "EVENT2/FIE_C_03@06C0E",
    "kind": "line",
    "jp": "でも、むちゃくちゃというのは\nちょっと言い過ぎでは？{wait}",
-   "en": "But isn't \"crazy\" going a little\ntoo far?{wait}",
+   "en": "But is \"crazy\" not going a\nlittle too far?{wait}",
    "spk": "03:0037"
   },
   {
@@ -5210,7 +5210,7 @@
    "id": "EVENT2/FIE_C_03@07074",
    "kind": "line",
    "jp": "ふれぇー、ふれぇー、せ・い・か！\nあ、それ！\nガンバレ、ガンバレ、星華ー!!{wait}",
-   "en": "Hip, hip, hooray! Se-i-ka! Hey,\nho! Go, go, Seikaaa!!{wait}",
+   "en": "Rah, rah, Se-i-ka! Hey, ho! Go,\ngo, Seikaaa!!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5301,7 +5301,7 @@
    "id": "EVENT2/FIE_C_03@0722F",
    "kind": "line",
    "jp": "みんなの気持ちは受けとっておくわ\n……でも私が女王になることより\n耶麻台国の復興を第一に考えてね{wait}",
-   "en": "I gratefully accept all your\nfeelings.{wait}...But please put restoring\nYamatai first, ahead of making\nme queen.{wait}",
+   "en": "I appreciate the thought, all of\nyou.{wait}...But please put restoring\nYamatai first, ahead of making\nme queen.{wait}",
    "spk": "03:0038"
   },
   {
@@ -5385,7 +5385,7 @@
    "id": "EVENT2/FIE_C_03@073FC",
    "kind": "line",
    "jp": "ええ、大丈夫ですけど{wait}",
-   "en": "Yes, I am, but...{wait}",
+   "en": "Yes, that's fine. What is it?{wait}",
    "spk": "03:0037"
   },
   {
@@ -5441,7 +5441,7 @@
    "id": "EVENT2/FIE_C_03@074D0",
    "kind": "line",
    "jp": "わ、デ、デタラメ言うな！{wait}",
-   "en": "Wh-don't make stuff up!{wait}",
+   "en": "Wh-whoa, d-don't make stuff up!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5539,7 +5539,7 @@
    "id": "EVENT2/FIE_C_03@076DE",
    "kind": "line",
    "jp": "私がどうかしましたか？\n九峪様{wait}",
-   "en": "Is something the matter with me,\nKutani-sama?{wait}",
+   "en": "Did I say something odd,\nKutani-sama?{wait}",
    "spk": "03:0037"
   },
   {

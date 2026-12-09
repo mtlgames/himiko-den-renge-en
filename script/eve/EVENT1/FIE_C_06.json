@@ -254,7 +254,7 @@
    "id": "EVENT1/FIE_C_06@0098B",
    "kind": "line",
    "jp": "つれないなぁ{wait}",
-   "en": "Ain't that cold.{wait}",
+   "en": "Ain't you a cold one...{wait}",
    "spk": "36:01D4"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT1/FIE_C_06@026EE",
    "kind": "line",
    "jp": "そうかい\nまあ、オレもグチのひとつや\nふたつは聞いてやれるからさ{wait}",
-   "en": "Is that so? Well, I can at least\nlisten to you gripe once or\ntwice.{wait}",
+   "en": "Is that so? Well, I can at least\nhear out a gripe or two.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1773,7 +1773,7 @@
    "id": "EVENT1/FIE_C_06@02DF2",
    "kind": "line",
    "jp": "そうなのかな{wait}",
-   "en": "I guess so.{wait}",
+   "en": "Maybe so...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT1/FIE_C_06@03344",
    "kind": "line",
    "jp": "只深様は倉庫に\nいらっしゃいました{wait}",
-   "en": "Tadami-sama was in the\nstorehouse.{wait}",
+   "en": "Tadami-sama is in the\nstorehouse.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -2249,7 +2249,7 @@
    "id": "EVENT1/FIE_C_06@0361A",
    "kind": "line",
    "jp": "そんなノンキなこと言うとる場合と\nちゃいまんがな\n台所が火の車やっちゅうのに……{wait}",
-   "en": "This ain't the time to be so\ncarefree!{wait}Our coffers are burnin' up as it\nis...{wait}",
+   "en": "This ain't the time to be so\ncarefree!{wait}Our coffers are near bone-dry as\nit is...{wait}",
    "spk": "36:01D7"
   },
   {
@@ -2501,7 +2501,7 @@
    "id": "EVENT1/FIE_C_06@03B5B",
    "kind": "line",
    "jp": "あっ、やっぱり？{wait}",
-   "en": "Aw, figured as much?{wait}",
+   "en": "Aw, no dice, huh?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -3110,7 +3110,7 @@
    "id": "EVENT1/FIE_C_06@0468D",
    "kind": "line",
    "jp": "ふふふ、よくぞ聞いてくれました\n実は幻の宝石と呼ばれる\n黒いメノウを手にいれたんや{wait}",
-   "en": "Hehehe, glad ya asked!{wait}I got my hands on a black agate,\nwhat they call a phantom gem!{wait}",
+   "en": "Hehehe, glad ya asked!{wait}I got my hands on a black agate,\nwhat they call a legendary gem!{wait}",
    "spk": "36:01CA"
   },
   {
@@ -3600,7 +3600,7 @@
    "id": "EVENT1/FIE_C_06@0515E",
    "kind": "line",
    "jp": "まあ、そうかもな\n只深は違ったのかい？{wait}",
-   "en": "Well, maybe so. You don't think\nthat way, Tadami?{wait}",
+   "en": "Well, maybe so. I figured you'd\nbe all about money, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3936,7 +3936,7 @@
    "id": "EVENT1/FIE_C_06@05824",
    "kind": "line",
    "jp": "……あくどいことしまんな{wait}",
-   "en": "...That's a crooked scheme.{wait}",
+   "en": "...Now that's downright crooked.{wait}",
    "spk": "36:01C7"
   },
   {
@@ -4097,14 +4097,14 @@
    "id": "EVENT1/FIE_C_06@05B5B",
    "kind": "line",
    "jp": "じゃあ、流しそうめんのことか？{wait}",
-   "en": "Then is it flowing noodles?{wait}",
+   "en": "Then is it noodles down a bamboo\nflume?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@05B73",
    "kind": "line",
    "jp": "なんで流しそうめんやねん！\nだいたい、流しそうめんで\nなに考えるんや？{wait}",
-   "en": "Why flowin' noodles!? And what's\nthere to think about with\nflowin' noodles anyway?{wait}",
+   "en": "Why flume noodles!? And what's\nthere to think about with flume\nnoodles anyway?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -4195,7 +4195,7 @@
    "id": "EVENT1/FIE_C_06@05D43",
    "kind": "line",
    "jp": "これは、これは\n耶麻台国の総大将さま！\nなにかお買い求めいただけませんか{wait}",
-   "en": "Well, well, if it isn't\nYamatai's commander-sama! Won't\nyou buy a little somethin'?{wait}",
+   "en": "Well, well, if it isn't\nYamatai's Commander-sama! Won't\nyou buy a little somethin'?{wait}",
    "spk": "4B:020C"
   },
   {
@@ -4209,7 +4209,7 @@
    "id": "EVENT1/FIE_C_06@05DA9",
    "kind": "line",
    "jp": "いやいや\nこれは総大将様に\nお聞きしてるんだよ{wait}",
-   "en": "Now, now, I'm askin' the\ncommander here.{wait}",
+   "en": "Now, now, I'm askin'\nCommander-sama here.{wait}",
    "spk": "4B:020C"
   },
   {
@@ -4398,7 +4398,7 @@
    "id": "EVENT1/FIE_C_06@061A5",
    "kind": "line",
    "jp": "……お城はきゅうくつでかなわんね\n町ではほんとに羽根が伸ばせるわ{wait}",
-   "en": "...The castle's so cramped I\ncan't stand it. In town I can\nreally stretch my wings.{wait}",
+   "en": "...The castle's so cramped I\ncan't stand it. In town I can\nreally kick back.{wait}",
    "spk": "36:01CA"
   },
   {
@@ -4559,7 +4559,7 @@
    "id": "EVENT1/FIE_C_06@0655D",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "Wh-What...{wait}",
+   "en": "B-But... come on...{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4594,7 +4594,7 @@
    "id": "EVENT1/FIE_C_06@065F3",
    "kind": "line",
    "jp": "……それにしても九峪はんは\n融通がきかへんな{wait}",
-   "en": "...Still, Kutani-han, you sure\nare stiff.{wait}",
+   "en": "...Still, Kutani-han, you're a\nreal stickler, ain'tcha?{wait}",
    "spk": "36:01C7"
   },
   {
@@ -4664,7 +4664,7 @@
    "id": "EVENT1/FIE_C_06@06768",
    "kind": "line",
    "jp": "でもそれがわかってるちゅうことは\n九峪はんが、立派な大将てことやね{wait}",
-   "en": "But if ya understand that,\nKutani-han, that means you're a\nfine general.{wait}",
+   "en": "But if ya understand that,\nKutani-han, that means you're a\nfine leader.{wait}",
    "spk": "36:01D1"
   },
   {
@@ -4944,7 +4944,7 @@
    "id": "EVENT1/FIE_C_06@06D09",
    "kind": "choice",
    "jp": "人それぞれなんだから\n只深は一人でも十分ににぎやかだよ\nご飯でも食べに行こう",
-   "en": "Everyone's different.\nTadami's lively enough alone!\nLet's go get something to eat.",
+   "en": "Everyone's different.\nTadami, you're a one-girl crowd!\nLet's go get something to eat.",
    "wide": "1-2,4-9,13,16-17,20-26,28,30-31,34,36-37"
   },
   {
@@ -5007,7 +5007,7 @@
    "id": "EVENT1/FIE_C_06@06E99",
    "kind": "line",
    "jp": "一人でも十分にぎやか、ってことは\nバカ騒ぎしとる言うてるんでっせ{wait}",
-   "en": "\"Lively enough alone\" means\nyou're sayin' I'm raisin' a\nruckus!{wait}",
+   "en": "\"A one-girl crowd\"? That means\nyou're sayin' I'm raisin' a\nruckus!{wait}",
    "spk": "36:01C4"
   },
   {
@@ -5252,7 +5252,7 @@
    "id": "EVENT1/FIE_C_06@07385",
    "kind": "line",
    "jp": "つくづく貧乏性やな\n九峪はんて{wait}",
-   "en": "You really got a cheapskate's\ntongue, Kutani-han.{wait}",
+   "en": "You really got a poor man's\nsoul, Kutani-han.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -5686,7 +5686,7 @@
    "id": "EVENT1/FIE_C_06@07BFA",
    "kind": "line",
    "jp": "たんなるやてぇ？{wait}",
-   "en": "\"Just a simple\" one!?{wait}",
+   "en": "A \"simple mix-up,\" ya say!?{wait}",
    "spk": "36:01D7"
   },
   {

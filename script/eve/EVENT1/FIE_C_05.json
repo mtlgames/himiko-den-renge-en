@@ -107,7 +107,7 @@
    "id": "EVENT1/FIE_C_05@006A4",
    "kind": "line",
    "jp": "ほんとか!?\nやたね{wait}",
-   "en": "Really!? Yay, I did it!{wait}",
+   "en": "Really!? Yaaay!{wait}",
    "spk": "10:00FF"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT1/FIE_C_05@00ACA",
    "kind": "line",
    "jp": "やあ、香蘭に紅玉さん！\n……ほんとにきれいだね{wait}",
-   "en": "Hey, Kouran, Kogyoku-san!\n...They really are beautiful.{wait}",
+   "en": "Hey, Kouran, Kogyoku-san! ...The\nblossoms really are beautiful.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/FIE_C_05@011F9",
    "kind": "line",
    "jp": "うん\n今日は香蘭、ヒマ\n遊び行く{wait}",
-   "en": "Mm. Today Kouran free. Kouran go\nhave fun.{wait}",
+   "en": "Mm. Today Kouran free. We go\nhave fun!{wait}",
    "spk": "10:00FF"
   },
   {
@@ -1500,7 +1500,7 @@
    "id": "EVENT1/FIE_C_05@023DB",
    "kind": "line",
    "jp": "熱心は当たり前だ\nそれが母上の教えだからな{wait}",
-   "en": "Being keen is only natural. That\nis Mother's teaching, you see.{wait}",
+   "en": "Keen is natural! That is\nMother's teaching.{wait}",
    "spk": "10:00F2"
   },
   {
@@ -1514,7 +1514,7 @@
    "id": "EVENT1/FIE_C_05@02424",
    "kind": "line",
    "jp": "とんでも八分、歩いて五分だ{wait}",
-   "en": "Not a chance! Chance of rain,\neighty percent!{wait}",
+   "en": "Oh, so wrong! Chance of rain,\neighty percent!{wait}",
    "spk": "10:00F1"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT1/FIE_C_05@02590",
    "kind": "line",
    "jp": "九峪様の態度はコロコロ転ぶ{wait}",
-   "en": "Kutani-sama mood, it roll and\ntumble all the time.{wait}",
+   "en": "Kutani-sama mood, it flip-flap\nall the time.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -1773,7 +1773,7 @@
    "id": "EVENT1/FIE_C_05@0282B",
    "kind": "line",
    "jp": "九峪様、他の女の子ばかり\n追いかける\n香蘭はどうでもいいね{wait}",
-   "en": "Kutani-sama always chase other\ngirls only. Kouran, he not care\nabout.{wait}",
+   "en": "Kutani-sama always chase other\ngirls only. ...He not care about\nKouran.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT1/FIE_C_05@02D71",
    "kind": "line",
    "jp": "香蘭、大陸の子\n耶麻台国、倭の国\nホントの仲間なれない{wait}",
-   "en": "Kouran is child of continent.\nYamatai is land of Wa. I cannot\nbe real friend.{wait}",
+   "en": "Kouran is child of continent.\nYamatai is land of Wa. Kouran\ncan never truly belong.{wait}",
    "spk": "10:00FC"
   },
   {
@@ -2214,7 +2214,7 @@
    "id": "EVENT1/FIE_C_05@02F6C",
    "kind": "line",
    "jp": "ごえつどうしゅう？{wait}",
-   "en": "\"Wu and Yue in the same boat\"?{wait}",
+   "en": "\"Wu and... Yue... in the same\nboat\"?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2501,7 +2501,7 @@
    "id": "EVENT1/FIE_C_05@033AF",
    "kind": "line",
    "jp": "いや、わし、照れる……{wait}",
-   "en": "Why, my... I'm blushing...{wait}",
+   "en": "Oh... I... I blush...{wait}",
    "spk": "19:0133"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT1/FIE_C_05@03B02",
    "kind": "choice",
    "jp": "ワナを仕掛けるんだ\n猿には犬だ、犬をけしかけよう\nオレ様直々に引導を渡してやる",
-   "en": "We set a trap!\nMonkey? Sic a dog on it!\nThe great me will finish it!",
+   "en": "We set a trap!\nMonkey? Sic a dog on it!\nThe great Kutani will end it!",
    "wide": "0-2,5-8,11-12,14-15,17-23,25-26,30,33,35-38"
   },
   {
@@ -3110,7 +3110,7 @@
    "id": "EVENT1/FIE_C_05@03FB6",
    "kind": "line",
    "jp": "九峪様、やさしね\n他の女王候補思いやる\nでも九峪様一番ね！{wait}",
-   "en": "Kutani-sama so kind. You care\nfor other queen candidates. But\nKutani-sama is first!{wait}",
+   "en": "Kutani-sama so kind. You care\nfor other queen candidates. But\nKutani-sama go first!{wait}",
    "spk": "10:00FF"
   },
   {
@@ -3446,7 +3446,7 @@
    "id": "EVENT1/FIE_C_05@04680",
    "kind": "choice",
    "jp": "ラーメンは激辛が一番だね\n……まっかっかのラーメンだな\nオレより他の女王に食わせてやろう",
-   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed it to the queens, not me",
+   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed the queen hopefuls, not me",
    "wide": "0-4,7,10-11,13-26,28-31,33-34,36,38-43"
   },
   {
@@ -3502,7 +3502,7 @@
    "id": "EVENT1/FIE_C_05@047EF",
    "kind": "line",
    "jp": "おお、ほめられるほどじゃないね{wait}",
-   "en": "Oh, it not so good you must\npraise it.{wait}",
+   "en": "Oh, it not good enough for\npraise!{wait}",
    "spk": "10:00F4"
   },
   {
@@ -3761,7 +3761,7 @@
    "id": "EVENT1/FIE_C_05@04CE1",
    "kind": "line",
    "jp": "九峪様\nしかり、がんばるのこと{wait}",
-   "en": "Kutani-sama, you work hard,\nproper.{wait}",
+   "en": "Kutani-sama, you try hard,\nproperly!{wait}",
    "spk": "10:00F1"
   },
   {
@@ -3978,7 +3978,7 @@
    "id": "EVENT1/FIE_C_05@05152",
    "kind": "line",
    "jp": "どうしても行きたいね\nそういう気分ね{wait}",
-   "en": "I just really want to go. I am\nin that mood.{wait}",
+   "en": "I just really want go. That kind\nof mood.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -4097,7 +4097,7 @@
    "id": "EVENT1/FIE_C_05@0542A",
    "kind": "line",
    "jp": "……九峪様、冷たかたね{wait}",
-   "en": "...Kutani-sama was so cold.{wait}",
+   "en": "...Kutani-sama, you so cold.{wait}",
    "spk": "10:00EE"
   },
   {
@@ -4139,7 +4139,7 @@
    "id": "EVENT1/FIE_C_05@054DD",
    "kind": "line",
    "jp": "あれ？　あれれ？{wait}",
-   "en": "Huh? Huh huh?{wait}",
+   "en": "Huh? Wait, what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4930,7 +4930,7 @@
    "id": "EVENT1/FIE_C_05@06538",
    "kind": "line",
    "jp": "九峪様、ひどいね\nここはお約束ね！{wait}",
-   "en": "Kutani-sama, so mean. Here is\nthe usual routine!{wait}",
+   "en": "Kutani-sama, so mean. This part\nis usual routine!{wait}",
    "spk": "10:0100"
   },
   {

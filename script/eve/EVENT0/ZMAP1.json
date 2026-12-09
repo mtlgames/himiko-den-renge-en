@@ -177,7 +177,7 @@
    "id": "EVENT0/ZMAP1@0079C",
    "kind": "line",
    "jp": "きさま、なぜ!?{wait}",
-   "en": "You bastard, how do you know!?{wait}",
+   "en": "You! How do you know that!?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT0/ZMAP1@00820",
    "kind": "line",
    "jp": "はて？{wait}",
-   "en": "Oh?{wait}",
+   "en": "Hm? How's that?{wait}",
    "spk": "15:0128"
   },
   {
@@ -240,7 +240,7 @@
    "id": "EVENT0/ZMAP1@0088C",
    "kind": "line",
    "jp": "いや、これは失礼\nしかし、そんなことが\nそう簡単にできるとは思えないが{wait}",
-   "en": "No, forgive me. But I hardly\nthink such a thing can be done\nso easily, my boy.{wait}",
+   "en": "No, forgive me. But I hardly\nthink such a thing can be done\nso easily.{wait}",
    "spk": "15:0126"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT0/ZMAP1@00D5C",
    "kind": "line",
    "jp": "神の遣いである九峪様が\n現れてくださった……{wait}",
-   "en": "That Kutani-sama, the Messenger\nof the Gods, has come to us at\nlast...{wait}",
+   "en": "Kutani-sama, the Messenger of\nthe Gods, has come to us at\nlast...{wait}",
    "spk": "15:0128"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT0/ZMAP1@01214",
    "kind": "line",
    "jp": "……わかりました\nよいか、神の使い殿{wait}",
-   "en": "...Understood. Listen well,\nhonored Messenger of the Gods.{wait}",
+   "en": "...Understood. Listen well, O\nMessenger of the Gods.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1108,7 +1108,7 @@
    "id": "EVENT0/ZMAP1@01A8D",
    "kind": "line",
    "jp": "……許さん!!{wait}",
-   "en": "...I won't forgive you!!{wait}",
+   "en": "...You'll pay for that!!{wait}",
    "spk": "15:012B"
   },
   {
@@ -1311,7 +1311,7 @@
    "id": "EVENT0/ZMAP1@01FC3",
    "kind": "line",
    "jp": "天魔鏡を使えば藤那様や星華様\nそれに王家の血を引く三人の女性を\n見つけだすこともできよう{wait}",
-   "en": "With the Tenmakyo, you should be\nable to find Fujina-sama and\nSeika-sama...{wait}...as well as the three women of\nroyal blood.{wait}",
+   "en": "With the Tenmakyo, you should be\nable to find Fujina-sama and\nSeika-sama...{wait}...as well as three other women\nof royal blood.{wait}",
    "spk": "15:FFFF"
   },
   {
@@ -1647,7 +1647,7 @@
    "id": "EVENT0/ZMAP1@0273B",
    "kind": "line",
    "jp": "ついふらふらと、その気に\nなっちゃうかもしれないなあって\n……{wait}",
-   "en": "...that I figured I might just\nget swept up in the mood,\ny'know... ...{wait}",
+   "en": "...that I figured I might just\nget swept up in the mood,\ny'know...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1836,7 +1836,7 @@
    "id": "EVENT0/ZMAP1@02AD3",
    "kind": "line",
    "jp": "なんだって、このクソ親父ぃ！\nてめえ、金に目がくらんだのか!?{wait}",
-   "en": "What!? You lousy old man! Has\nmoney blinded you!?{wait}",
+   "en": "What!? You rotten old geezer!\nHas money blinded you!?{wait}",
    "spk": "01:000E"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT0/ZMAP1@02B35",
    "kind": "line",
    "jp": "ふざけるなっ！\nそんな恥知らずは\nあたしの親じゃないよ！{wait}",
-   "en": "Don't make me laugh! A shameless\ncreep like you is no parent of\nmine!{wait}",
+   "en": "Like hell! A shameless creep\nlike you is no parent of mine!{wait}",
    "spk": "01:000E"
   },
   {
@@ -1927,7 +1927,7 @@
    "id": "EVENT0/ZMAP1@02CF7",
    "kind": "line",
    "jp": "これから先\n狗根国がわしらに\n手を出さないと約束したのだ{wait}",
-   "en": "They promised Kukone would never\nlay a hand on us from then on.{wait}",
+   "en": "Kukone has promised never to lay\na hand on us again.{wait}",
    "spk": "3D:01EB"
   },
   {
@@ -2067,7 +2067,7 @@
    "id": "EVENT0/ZMAP1@0300D",
    "kind": "line",
    "jp": "間違いないね、九峪\nこのお姉ちゃんは\n耶麻台王家の人間だ{wait}",
-   "en": "No doubt about it, Kutani. This\nbig sis here is of the royal\nhouse of Yamatai.{wait}",
+   "en": "No doubt about it, Kutani. This\nlady here is of the royal house\nof Yamatai.{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT0/ZMAP1@03085",
    "kind": "line",
    "jp": "そして、彼……九峪は\n耶麻台国の守り神の遣いなのさ{wait}",
-   "en": "And he... Kutani, is the\nMessenger of the Gods, sent by\nYamatai's guardian deity.{wait}",
+   "en": "And he... Kutani, is the\nMessenger of the Gods, envoy of\nYamatai's guardian deity.{wait}",
    "spk": "35:01BE"
   },
   {
@@ -2634,7 +2634,7 @@
    "id": "EVENT0/ZMAP1@03C2F",
    "kind": "line",
    "jp": "お初にお目にかかります\n城主様にはご機嫌麗しく\n恐悦至極に存じまする{wait}",
-   "en": "It is an honor to meet you. We\nare overjoyed to find my lord in\nsuch fine spirits.{wait}",
+   "en": "It is an honor to meet you. We\nare overjoyed to find your\nlordship in such fine spirits.{wait}",
    "spk": "37:01D8"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT0/ZMAP1@03E5F",
    "kind": "line",
    "jp": "なんですと!?{wait}",
-   "en": "What did you say!?{wait}",
+   "en": "What's that!?{wait}",
    "spk": "40:01F1"
   },
   {
@@ -2718,7 +2718,7 @@
    "id": "EVENT0/ZMAP1@03ED3",
    "kind": "line",
    "jp": "その、まさかだ\nつい今しがた、そやつらを\n葬ってきたところよ{wait}",
-   "en": "Oh, but it can. I've only just\nfinished burying them.{wait}",
+   "en": "Oh, but it can. I've only just\nsent them to their graves.{wait}",
    "spk": "2B:018F"
   },
   {
@@ -2865,7 +2865,7 @@
    "id": "EVENT0/ZMAP1@04200",
    "kind": "line",
    "jp": "こんなところに身を隠しているとは\nきさまら、狗根国の探索方であろう{wait}",
-   "en": "Hiding out in a place like\nthis... You must be a Kukone\nscout.{wait}",
+   "en": "Hiding out in a place like\nthis... You lot must be Kukone\nscouts.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -3474,7 +3474,7 @@
    "id": "EVENT0/ZMAP1@04F41",
    "kind": "line",
    "jp": "では、二人で\nお世話になります{wait}",
-   "en": "Then the two of us are in your\ncare.{wait}",
+   "en": "Then the two of us will be in\nyour hands.{wait}",
    "spk": "08:0077"
   },
   {
@@ -3649,7 +3649,7 @@
    "id": "EVENT0/ZMAP1@05264",
    "kind": "line",
    "jp": "わしは砥部\n北の国から交易に来た{wait}",
-   "en": "Me Tobe. Come from north\ncountry, to trade.{wait}",
+   "en": "I am Tobe. Come from north\ncountry, to trade.{wait}",
    "spk": "19:0133"
   },
   {
@@ -3698,7 +3698,7 @@
    "id": "EVENT0/ZMAP1@05339",
    "kind": "line",
    "jp": "はあい、虎桃でーす\nきっときっとお役に立ちますぅ\nねっ、仲間に入れて{wait}",
-   "en": "Hiii, I'm Kotooo! I'll be\nsuper-duper useful! C'mon, let\nme join~{wait}",
+   "en": "Hiii, I'm Koto~! I'll be\nsuper-duper useful! C'mon, let\nme join~{wait}",
    "spk": "12:0107"
   },
   {
@@ -3838,7 +3838,7 @@
    "id": "EVENT0/ZMAP1@05598",
    "kind": "line",
    "jp": "……わかった\nもう「九峪」でいいよ{wait}",
-   "en": "...Okay, fine. Just \"Kutani\" is\nfine.{wait}",
+   "en": "...Okay, okay. Just \"Kutani\" is\nfine.{wait}",
    "spk": "13:0111"
   },
   {
@@ -3922,7 +3922,7 @@
    "id": "EVENT0/ZMAP1@0572E",
    "kind": "line",
    "jp": "まず、九峪の率いる軍団を\n第一軍団としよう{wait}",
-   "en": "First, let's make the army\nKutani leads the First Army.{wait}",
+   "en": "First, the army you lead,\nKutani, will be the First Army.{wait}",
    "spk": "35:01B9"
   },
   {

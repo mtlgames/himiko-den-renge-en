@@ -44,7 +44,7 @@
    "id": "EVENT2/FIE_C_13@0045C",
    "kind": "line",
    "jp": "おいおい……\n盗賊があんまり\n繁盛してもらっちゃ困るよ{wait}",
-   "en": "Hey now... I'd rather thieves\ndidn't get too much booming\nbusiness.{wait}",
+   "en": "Hey now... The last thing I need\nis business booming for thieves.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -121,7 +121,7 @@
    "id": "EVENT2/FIE_C_13@00603",
    "kind": "line",
    "jp": "それと、来年も、その次も\nまた九峪と初詣が\nできますようにってな{wait}",
-   "en": "And that next year, and the year\nafter that...{wait}I could go to New Year's prayers\nwith you again, Kutani.{wait}",
+   "en": "And that next year, and the year\nafter that...{wait}I could make the New Year's\nshrine visit with you again,\nKutani.{wait}",
    "spk": "07:0071"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT2/FIE_C_13@008A0",
    "kind": "line",
    "jp": "おれにだって\nもう帰るところはないのに……{wait}",
-   "en": "Even I ain't got anywhere left\nto go home to...{wait}",
+   "en": "And I ain't got anywhere left to\ngo home to...{wait}",
    "spk": "07:020D"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT2/FIE_C_13@00D1C",
    "kind": "line",
    "jp": "どうにも手がつけられなくて\n困ってたんだ{wait}",
-   "en": "I can't do a thing with 'em. I\nwas stuck.{wait}",
+   "en": "Couldn't do a thing with 'em. I\nwas at my wits' end.{wait}",
    "spk": "07:006B"
   },
   {
@@ -1227,7 +1227,7 @@
    "id": "EVENT2/FIE_C_13@0203A",
    "kind": "line",
    "jp": "九峪……か……{wait}",
-   "en": "Kutani... is it...{wait}",
+   "en": "Kutani... it's you...{wait}",
    "spk": "07:0075"
   },
   {
@@ -1332,7 +1332,7 @@
    "id": "EVENT2/FIE_C_13@02203",
    "kind": "line",
    "jp": "今日は素直だな、織部{wait}",
-   "en": "You're awfully sweet today,\nOribe.{wait}",
+   "en": "You're awfully honest today,\nOribe.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1472,7 +1472,7 @@
    "id": "EVENT2/FIE_C_13@0251B",
    "kind": "line",
    "jp": "どらま？\nなんの話かわからんが……{wait}",
-   "en": "TV dorama? Dunno what you're\ntalkin' about...{wait}",
+   "en": "Drah-ma? Dunno what you're\ntalkin' about...{wait}",
    "spk": "07:006B"
   },
   {
@@ -1731,7 +1731,7 @@
    "id": "EVENT2/FIE_C_13@02A92",
    "kind": "line",
    "jp": "また、九峪の世界の\n話をしてくれねえか？{wait}",
-   "en": "Won't you tell me about your\nworld again, Kutani?{wait}",
+   "en": "Mind tellin' me about your world\nagain, Kutani?{wait}",
    "spk": "07:0065"
   },
   {
@@ -1752,7 +1752,7 @@
    "id": "EVENT2/FIE_C_13@02AF9",
    "kind": "line",
    "jp": "えいが？{wait}",
-   "en": "Moovees?{wait}",
+   "en": "Moo-vies?{wait}",
    "spk": "07:006B"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT2/FIE_C_13@02CBA",
    "kind": "line",
    "jp": "ふん、どうせおれは\nその手の話、興味ねえよ\n悪かったな{wait}",
-   "en": "Hmph, I ain't interested in that\nkinda story anyway. Sorry 'bout\nthat.{wait}",
+   "en": "Hmph, I ain't interested in that\nkinda story anyway. ...Well,\nexcuse me.{wait}",
    "spk": "07:0065"
   },
   {
@@ -1941,7 +1941,7 @@
    "id": "EVENT2/FIE_C_13@02E56",
    "kind": "line",
    "jp": "しょうせつ？\nほほう、面白そうじゃねえか\nどんなものなんだい？{wait}",
-   "en": "Nah-vels? Ho ho, sounds\ninterestin'. What are they like?{wait}",
+   "en": "Naw-vels? Ho ho, sounds\ninterestin'. What are they like?{wait}",
    "spk": "07:0065"
   },
   {
@@ -2459,7 +2459,7 @@
    "id": "EVENT2/FIE_C_13@03992",
    "kind": "line",
    "jp": "無責任なことを言うなよ！{wait}",
-   "en": "Don't say such irresponsible\nstuff!{wait}",
+   "en": "Don't go sayin' irresponsible\nstuff like that!{wait}",
    "spk": "07:006A"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT2/FIE_C_13@042C1",
    "kind": "line",
    "jp": "おれは\n人の上に立つような人間じゃないよ{wait}",
-   "en": "I ain't the type to stand over\nother people.{wait}",
+   "en": "I ain't cut out to lead anybody.{wait}",
    "spk": "07:006B"
   },
   {
@@ -3012,7 +3012,7 @@
    "id": "EVENT2/FIE_C_13@04458",
    "kind": "line",
    "jp": "そんなにはしゃぐと滑るぞ！{wait}",
-   "en": "If you get that worked up,\nyou'll slip!{wait}",
+   "en": "Keep goofing around like that\nand you'll slip!{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -107,7 +107,7 @@
    "id": "EVENT2/N1@003F8",
    "kind": "line",
    "jp": "これはどうも……{wait}",
-   "en": "How kind of you...{wait}",
+   "en": "Why... thank you, I suppose...{wait}",
    "spk": "03:0037"
   },
   {
@@ -184,7 +184,7 @@
    "id": "EVENT2/N1@005D6",
    "kind": "line",
    "jp": "九峪様、とても、ありがとね！\nこれ、大切に使う！{wait}",
-   "en": "Kutani-sama, very, very thank\nyou! I use this with care!{wait}",
+   "en": "Kutani-sama, very thank you! I\nuse this with care!{wait}",
    "spk": "10:00FE"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT2/N1@008DB",
    "kind": "line",
    "jp": "え～っ！\nなにこれ～！\nいちおうもらっとくけどぉ{wait}",
-   "en": "Whaaat! What is this~? I'll take\nit, I guess...{wait}",
+   "en": "Whaaat! What is thiiis? I'll\ntake it, I guess...{wait}",
    "spk": "01:000B"
   },
   {
@@ -527,7 +527,7 @@
    "id": "EVENT2/N1@00F78",
    "kind": "line",
    "jp": "兵士たちは久しぶりの休みで\n思う存分羽が伸ばせたようです{wait}",
-   "en": "With their first leave in ages,\nthe soldiers really got to\nstretch their wings.{wait}",
+   "en": "With their first leave in ages,\nthe soldiers really got to kick\nback and let loose.{wait}",
    "spk": "02:001B"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT2/N1@042C1",
    "kind": "line",
    "jp": "九峪様！　アクセサリー展ね\n盛り上がったんだけど……\nカップルばっかでぇ、チョー悔し～{wait}",
-   "en": "Kutani-sama! The accessory show\nwas a blast, but... it was all\ncouples! Sooo frustratiiing~{wait}",
+   "en": "Kutani-sama! The accessory show\nwas a blast, but... it was all\ncouples! Sooo frustratiiing!{wait}",
    "spk": "01:000B"
   },
   {
@@ -2018,14 +2018,14 @@
    "id": "EVENT2/N1@04486",
    "kind": "line",
    "jp": "九峪様！\n合コンは盛り上がったよぉ～！\n参加した町の人にウケてたしぃ{wait}",
-   "en": "Kutani-sama! The mixer was a\nblaaast! The townsfolk who came\ntotally loved it~{wait}",
+   "en": "Kutani-sama! The mixer was a\nblaaast! The townsfolk who came\ntotally loved it!{wait}",
    "spk": "01:0005"
   },
   {
    "id": "EVENT2/N1@044C9",
    "kind": "line",
    "jp": "九峪様！　ペットコンテストだけど\n盛り上がったよ～！　あたしの\n兎が一番かわいかったけどね～！{wait}",
-   "en": "Kutani-sama! The pet contest was\na blaaast!{wait}Though my rabbit was the cutest\none there~!{wait}",
+   "en": "Kutani-sama! The pet contest was\na blaaast!{wait}Though my rabbit was the\ncuuutest one there!{wait}",
    "spk": "01:0005"
   },
   {
@@ -2452,7 +2452,7 @@
    "id": "EVENT2/N1@0551D",
    "kind": "line",
    "jp": "九峪\n戦災孤児院が完成したぜ\n子どもたちも安心してらぁ{wait}",
-   "en": "Kutani, the war orphanage is\ndone. The kids feel safe now.{wait}",
+   "en": "Kutani, the war orphanage is\ndone. The kids can rest easy\nnow, y'know.{wait}",
    "spk": "07:0067"
   },
   {
@@ -2487,7 +2487,7 @@
    "id": "EVENT2/N1@0567C",
    "kind": "line",
    "jp": "九峪！\n美術展は大成功だ！\nみんなありがたがって鑑賞してるぜ{wait}",
-   "en": "Kutani! The art exhibit's a hit!\nEverybody's gawking at it like\nit's sacred!{wait}",
+   "en": "Kutani! The art exhibit's a hit!\nEverybody's admiring it like\nit's something holy!{wait}",
    "spk": "07:0067"
   },
   {
@@ -2704,7 +2704,7 @@
    "id": "EVENT2/N1@05E02",
    "kind": "line",
    "jp": "九峪様、武術教室は大盛況！\n兵士から女性の方まで\nいろんな方が参加してくれましたよ{wait}",
-   "en": "Kutani-sama, the martial arts\nclass is packed!{wait}All sorts of people joined, from\nsoldiers to women.{wait}",
+   "en": "Kutani-sama, the martial arts\nclass is packed!{wait}All sorts of people joined,\nsoldiers and ladies alike.{wait}",
    "spk": "0E:00DE"
   },
   {
@@ -2921,7 +2921,7 @@
    "id": "EVENT2/N1@06475",
    "kind": "line",
    "jp": "うちはやったでぇ！{wait}",
-   "en": "I did it, y'know!{wait}",
+   "en": "I pulled it off, y'hear!{wait}",
    "spk": "36:01C6"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT2/N1@06560",
    "kind": "line",
    "jp": "やったね～！{wait}",
-   "en": "I did iiit~!{wait}",
+   "en": "I did iiit!{wait}",
    "spk": "01:0005"
   },
   {
@@ -3047,7 +3047,7 @@
    "id": "EVENT2/N1@066BB",
    "kind": "line",
    "jp": "あんだよ{wait}",
-   "en": "What?{wait}",
+   "en": "Whaddya want?{wait}",
    "spk": "13:010A"
   },
   {
@@ -3103,7 +3103,7 @@
    "id": "EVENT2/N1@067CF",
    "kind": "line",
    "jp": "そりゃ、大変じゃないか……{wait}",
-   "en": "That's bad, isn't it...{wait}",
+   "en": "Well, that's serious...{wait}",
    "spk": "13:010C"
   },
   {
@@ -3194,7 +3194,7 @@
    "id": "EVENT2/N1@06987",
    "kind": "line",
    "jp": "それまでに……\nなんとか耶麻台国を復興して\n火魅子を……{wait}",
-   "en": "Before then... I need you to\nrestore Yamatai somehow, and the\nHimiko...{wait}",
+   "en": "Before then... I need you to\nrestore Yamatai somehow, and\ncrown the Himiko...{wait}",
    "spk": "35:01B7"
   },
   {

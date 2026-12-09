@@ -37,7 +37,7 @@
    "id": "EVENT1/REN_C_04@0042C",
    "kind": "line",
    "jp": "待ってるからな{wait}",
-   "en": "I'll be waiting, y'hear?{wait}",
+   "en": "I'll be waiting, got it?{wait}",
    "spk": "06:005D"
   },
   {
@@ -240,7 +240,7 @@
    "id": "EVENT1/REN_C_04@007FC",
    "kind": "line",
    "jp": "まぁ、そういうことで\n待ってるからな{wait}",
-   "en": "Well, that's that, then. I'll be\nwaiting, y'hear?{wait}",
+   "en": "Well, that's that, then. I'll be\nwaiting, got it?{wait}",
    "spk": "06:004E"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT1/REN_C_04@00936",
    "kind": "line",
    "jp": "かまわん、かまわん\n九峪も肴だから……{wait}",
-   "en": "Doesn't matter, doesn't matter.\nYou'll be something to go with\nmy drink too, Kutani...{wait}",
+   "en": "Doesn't matter, doesn't matter.\nYou can be my side dish,\nKutani...{wait}",
    "spk": "06:0051"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT1/REN_C_04@00BB5",
    "kind": "line",
    "jp": "外を見てごらんって\n初雪だ{wait}",
-   "en": "Look outside, I said. It's the\nfirst snow.{wait}",
+   "en": "Go on, look outside. It's the\nfirst snow.{wait}",
    "spk": "06:004E"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT1/REN_C_04@00FFF",
    "kind": "line",
    "jp": "くやしいことに\n女のあたしじゃダメなんだ\n手を貸してもらえないか？{wait}",
-   "en": "Galling as it is, it's no good\nwith me, a woman, doing it. Can\nyou lend me a hand?{wait}",
+   "en": "Galling as it is, a woman like\nme just won't cut it. Can you\nlend me a hand?{wait}",
    "spk": "06:0056"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT1/REN_C_04@01052",
    "kind": "line",
    "jp": "そう言わずに……どうか頼むよ{wait}",
-   "en": "Don't say that... Please, I'm\nasking you.{wait}",
+   "en": "Aw, don't be like that...\nPlease, I'm asking you.{wait}",
    "spk": "06:0056"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT1/REN_C_04@01133",
    "kind": "line",
    "jp": "九峪\n日々、精進してるか？{wait}",
-   "en": "Kutani. You been working hard on\nyourself every day?{wait}",
+   "en": "Kutani. You keeping up your\ntraining every day?{wait}",
    "spk": "06:005C"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT1/REN_C_04@011A2",
    "kind": "line",
    "jp": "だ、誰が\nいつ、世話になった{wait}",
-   "en": "Wh-who ever leaned on you?\nWhen!?{wait}",
+   "en": "Wh-when did I ever lean on you!?{wait}",
    "spk": "13:FFFF"
   },
   {

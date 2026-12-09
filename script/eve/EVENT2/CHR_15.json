@@ -863,7 +863,7 @@
    "id": "EVENT2/CHR_15@02DDC",
    "kind": "line",
    "jp": "は、はははは……\nところで今の、何個目の作品なの？{wait}",
-   "en": "Ha, hahaha... So, uh, which\nnumber piece was that one?{wait}",
+   "en": "Ha, hahaha... So, uh, how many\nis that now?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1269,7 +1269,7 @@
    "id": "EVENT2/CHR_15@040FF",
    "kind": "line",
    "jp": "ようし\nじゃ、オレも負けてられないな\n食べるぞ！{wait}",
-   "en": "All right! Then I can't lose to\nyou. Let's eat!{wait}",
+   "en": "All right! Can't let you beat\nme. I'm eating too!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1423,7 +1423,7 @@
    "id": "EVENT2/CHR_15@0453C",
    "kind": "line",
    "jp": "よかった！\n（やれやれ\n　なんとか機嫌がなおったぞ）{wait}",
-   "en": "Great! (Phew... Looks like she's\nin a better mood.){wait}",
+   "en": "Great!\n(Phew...\nManaged to cheer her up.){wait}",
    "spk": "13:FFFF"
   },
   {

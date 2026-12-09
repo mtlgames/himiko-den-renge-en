@@ -142,7 +142,7 @@
    "id": "EVENT2/N0@00459",
    "kind": "line",
    "jp": "ああ、こっちこそ頼むぜ\n九峪の総大将！{wait}",
-   "en": "Yeah, same to you, Kutani, my\ncommander!{wait}",
+   "en": "Yeah, likewise, Commander\nKutani!{wait}",
    "spk": "07:0065"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/N0@0084B",
    "kind": "line",
    "jp": "へぇ～\nまあ、気にすることはないよ\nあんた、いい人そうだし……{wait}",
-   "en": "Huh~ Well, don't worry about it.\nYou seem like a good guy...{wait}",
+   "en": "Huh... Well, don't worry about\nit. You seem like a good guy...{wait}",
    "spk": "13:010A"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT2/N0@0088A",
    "kind": "line",
    "jp": "盗賊になってから\nいいひとと言われたのは初めてだ\nわしは重然　よろしく頼みもうす{wait}",
-   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Shigenari. I'm in your\ncare.{wait}",
+   "en": "That's the first time anyone's\ncalled me a good man since I\ntook up thieving.{wait}I am Shigenari. I'll serve you\nwell.{wait}",
    "spk": "14:0125"
   },
   {
@@ -436,7 +436,7 @@
    "id": "EVENT2/N0@00A78",
    "kind": "line",
    "jp": "こちらこそ\nよろしくお頼み申す！{wait}",
-   "en": "The honor is mine. I'm in your\ncare!{wait}",
+   "en": "The honor is mine. I'll serve\nyou well!{wait}",
    "spk": "14:0124"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT2/N0@00EA2",
    "kind": "line",
    "jp": "ふーん、十三年寝太郎ねえ{wait}",
-   "en": "Huh. Thirteen-Year Netaro, huh?{wait}",
+   "en": "Hmm. Thirteen-Year Netaro, huh?{wait}",
    "spk": "13:010B"
   },
   {
@@ -723,7 +723,7 @@
    "id": "EVENT2/N0@01066",
    "kind": "line",
    "jp": "いやでもなんでも\nするしかないでしょう{wait}",
-   "en": "No way or not, you have no\nchoice but to do it.{wait}",
+   "en": "Like it or not, you have no\nchoice but to do it.{wait}",
    "spk": "16:012D"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT2/N0@011B0",
    "kind": "line",
    "jp": "（へえ\n　なんか大人びた女性だな）{wait}",
-   "en": "(Whoa... She's really grown-up.){wait}",
+   "en": "(Whoa... She seems really\nmature.){wait}",
    "spk": "13:010A"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT2/N0@012A3",
    "kind": "line",
    "jp": "そう言われましても……{wait}",
-   "en": "Even if you say so...{wait}",
+   "en": "Be that as it may...{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/N0@01493",
    "kind": "line",
    "jp": "喜んでばかりもいられないぞ{wait}",
-   "en": "It's not all something to cheer\nabout, y'know.{wait}",
+   "en": "We can't just celebrate, y'know.{wait}",
    "spk": "35:01B9"
   },
   {
@@ -996,7 +996,7 @@
    "id": "EVENT2/N0@015F7",
    "kind": "line",
    "jp": "思っていたよりも狗根国の奴ら\n対応がすばやいですね……{wait}",
-   "en": "Those Kukone dogs are moving\nfaster than I thought...{wait}",
+   "en": "Kukone's men are moving faster\nthan I thought...{wait}",
    "spk": "4A:020A"
   },
   {
@@ -1234,7 +1234,7 @@
    "id": "EVENT2/N0@01C90",
    "kind": "line",
    "jp": "あやつには、罰を与えてくれる\n死ぬほど怖ろしい罰をな{wait}",
-   "en": "I shall give that one a\npunishment. A punishment\nfrightful enough to kill her.{wait}",
+   "en": "I'll punish that one... with\nsomething scarier than death!{wait}",
    "spk": "29:018D"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT2/N0@02142",
    "kind": "line",
    "jp": "あ～ら\nあたくしの顔を見忘れたかしら？{wait}",
-   "en": "Oh my~ Have you forgotten my\nface already?{wait}",
+   "en": "Oh myyy... Have you forgotten my\nface already?{wait}",
    "spk": "25:015B"
   },
   {
@@ -1647,21 +1647,21 @@
    "id": "EVENT2/N0@02590",
    "kind": "line",
    "jp": "いいえ　耶麻台国軍に加わり\n狗根国と戦うと言っているのです\nあなたの部隊の一員でもよくてよ{wait}",
-   "en": "No. I am saying I will join the\nYamatai army and fight Kukone.{wait}I don't even mind being one of\nyour troops.{wait}",
+   "en": "No. I am saying I will join the\nYamatai army and fight Kukone.{wait}I would even settle for being\none of your troops.{wait}",
    "spk": "25:015A"
   },
   {
    "id": "EVENT2/N0@025D9",
    "kind": "line",
    "jp": "……困りますよぉ……\n私のような部隊長クラスなら\nともかくねぇ……{wait}",
-   "en": "...That puts me in a spot... If\nyou were a unit-commander type\nlike me, maybe, but...{wait}",
+   "en": "...Oh, that's awkward... For a\nunit commander like me, sure,\nbut...{wait}",
    "spk": "26:0182"
   },
   {
    "id": "EVENT2/N0@0260E",
    "kind": "line",
    "jp": "今はただの一兵卒よ{wait}",
-   "en": "I'm only a common foot soldier\nnow.{wait}",
+   "en": "I am a mere foot soldier now.{wait}",
    "spk": "25:015B"
   },
   {
@@ -1934,7 +1934,7 @@
    "id": "EVENT2/N0@02BEF",
    "kind": "line",
    "jp": "味方にすれば{wait}",
-   "en": "Take her on our side.{wait}",
+   "en": "So just get her on our side.{wait}",
    "spk": "35:01BB"
   },
   {
@@ -2032,7 +2032,7 @@
    "id": "EVENT2/N0@02E13",
    "kind": "line",
    "jp": "昨日までの敵の大幹部から\nそんなふうに呼ばれると\nなんか気持ち悪いな{wait}",
-   "en": "Being called that by a top enemy\nofficer from just yesterday...\nkinda creeps me out.{wait}",
+   "en": "Being called that by someone who\nwas a top enemy officer until\nyesterday...{wait}Kinda creeps me out.{wait}",
    "spk": "13:0116"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT2/N0@02EC2",
    "kind": "line",
    "jp": "鎧は、あたくしが自分で\n選んだものを着ます\nよろしいこと？{wait}",
-   "en": "I shall wear armour of my own\nchoosing. Is that understood?{wait}",
+   "en": "I shall wear armour of my own\nchoosing. Is that acceptable?{wait}",
    "spk": "25:015B"
   },
   {
@@ -2130,7 +2130,7 @@
    "id": "EVENT2/N0@02FDD",
    "kind": "line",
    "jp": "うん、どこかで……{wait}",
-   "en": "Hmm, somewhere before...{wait}",
+   "en": "Yeah, I've seen her somewhere...{wait}",
    "spk": "02:0024"
   },
   {
@@ -2179,14 +2179,14 @@
    "id": "EVENT2/N0@030C8",
    "kind": "line",
    "jp": "（ふっふっふっ、これよ\n　これなのよ　みんなの視線が\n　突き刺さる快感！）{wait}",
-   "en": "(Hohoho, this is it! This is\nwhat I live for! The thrill of\neveryone's eyes piercing me!){wait}",
+   "en": "(Hohoho, this is it! This is it!\nThe thrill of everyone's eyes\npiercing me!){wait}",
    "spk": "25:0173"
   },
   {
    "id": "EVENT2/N0@03100",
    "kind": "line",
    "jp": "（みんなの注目を集める\n　この快感こそが\n　あたくしの生きる道よぉ）{wait}",
-   "en": "(This thrill of drawing\neveryone's attention... this is\nmy way of liiife!){wait}",
+   "en": "(The thrill of drawing\neveryone's attention... that is\nwhat I liiive for!){wait}",
    "spk": "25:0173"
   },
   {
@@ -2326,7 +2326,7 @@
    "id": "EVENT2/N0@03394",
    "kind": "line",
    "jp": "これは神のお告げでもある\nみんな耶麻台国のために\n従ってくれ{wait}",
-   "en": "This is also the will of the\ngods.{wait}For Yamatai's sake, everyone,\nplease go along with it.{wait}",
+   "en": "This is also a revelation from\nthe gods.{wait}For Yamatai's sake, everyone,\nplease go along with it.{wait}",
    "spk": "13:0117"
   },
   {
@@ -2410,14 +2410,14 @@
    "id": "EVENT2/N0@034D7",
    "kind": "line",
    "jp": "「ウソも方便」てね\nとにかくウソまでついたんだ\nしっかり働いて欲しいな{wait}",
-   "en": "\"The end justifies the means,\"\nright?{wait}Anyway, I went as far as lying\nfor you, so I hope you'll pull\nyour weight.{wait}",
+   "en": "\"Sometimes a lie's the best\npolicy,\" right?{wait}Anyway, I went as far as lying\nfor you, so I hope you'll pull\nyour weight.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/N0@0350B",
    "kind": "line",
    "jp": "わかりましたわ{wait}",
-   "en": "Understood.{wait}",
+   "en": "Very well, then.{wait}",
    "spk": "25:016C"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT2/N0@0386D",
    "kind": "line",
    "jp": "まさか!?{wait}",
-   "en": "Surely not!?{wait}",
+   "en": "Don't tell me...!?{wait}",
    "spk": "33:01A5"
   },
   {
@@ -3390,7 +3390,7 @@
    "id": "EVENT2/N0@04CDD",
    "kind": "line",
    "jp": "知ってるったら\n知ってるんだよ……{wait}",
-   "en": "I said I know, so I know,\nokay...?{wait}",
+   "en": "I know, okay? I really do\nknow...{wait}",
    "spk": "35:01B7"
   },
   {
@@ -3829,7 +3829,7 @@
    "id": "EVENT2/N0@0667B",
    "kind": "line",
    "jp": "九峪様！\n展望台を設置したいのですが？{wait}",
-   "en": "Kutani-sama! I'd like to put up\na lookout tower.{wait}",
+   "en": "Kutani-sama! I'd like to put up\nan observation tower.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -3864,7 +3864,7 @@
    "id": "EVENT2/N0@067C8",
    "kind": "line",
    "jp": "九峪様！\n乗馬教室の成果発表のため\n競馬大会を開きたいのですが？{wait}",
-   "en": "Kutani-sama! I'd like to hold a\nhorse race to show what the\nriding school has taught.{wait}",
+   "en": "Kutani-sama! I'd like a horse\nrace so the riding students can\nshow off what they've learned.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -3878,7 +3878,7 @@
    "id": "EVENT2/N0@0684B",
    "kind": "line",
    "jp": "自警団を結成しても\nよろしいですか？{wait}",
-   "en": "May they form a town watch?{wait}",
+   "en": "May they form a neighborhood\nwatch?{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -3899,7 +3899,7 @@
    "id": "EVENT2/N0@0690D",
    "kind": "line",
    "jp": "九峪様！　前に開いた弓道教室の\n成果発表のために\n弓道大会を開きたいのですが？{wait}",
-   "en": "Kutani-sama! I'd like to hold an\narchery contest to show what the\narchery class has taught.{wait}",
+   "en": "Kutani-sama! I'd like an archery\ncontest so our archery class can\nshow off what they learned.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -3920,7 +3920,7 @@
    "id": "EVENT2/N0@06A10",
    "kind": "line",
    "jp": "九峪様！\nみんなで運動会を\n開きたいのですが？{wait}",
-   "en": "Kutani-sama! I'd like to hold a\nfield day for everyone.{wait}",
+   "en": "Kutani-sama! I'd like to hold a\nsports day for everyone.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -4109,7 +4109,7 @@
    "id": "EVENT2/N0@071E9",
    "kind": "line",
    "jp": "あの……九峪さま\n寒い冬でも運動不足にならないため\nスケートリンクを造りたいのですが{wait}",
-   "en": "Um... Kutani-sama, to keep us\nactive in the cold winter, I'd\nlike to build a skating rink.{wait}",
+   "en": "Um... Kutani-sama, I would like\nto build a skating rink so we\nstay active in the cold winter.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -4781,7 +4781,7 @@
    "id": "EVENT2/N0@08D5F",
    "kind": "line",
    "jp": "九峪はん！　贅沢は世の中の敵や！\nうちが安くてうまい料理いうモンを\n教えたろ、と思ってんのやけど……{wait}",
-   "en": "Kutani-han! Luxury's the enemy\nof the people!{wait}So I'm thinkin' I'll teach folks\nhow to make cheap, tasty food...{wait}",
+   "en": "Kutani-han! Luxury's the enemy,\ny'know!{wait}So I'm thinkin' I'll teach folks\nhow to make cheap, tasty food...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -5089,7 +5089,7 @@
    "id": "EVENT2/N0@09AB9",
    "kind": "line",
    "jp": "九峪様、あたくしの美貌の秘訣を\nみなさんに伝授して差し上げるため\n美容の館を造ろうと思うんですけど{wait}",
-   "en": "Kutani-sama, I'd like to share\nmy beauty secrets with everyone,\nso let's build a beauty salon.{wait}",
+   "en": "Kutani-sama, to teach everyone\nmy beauty secrets, I'm thinking\nof building a beauty salon.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -5775,7 +5775,7 @@
    "id": "EVENT2/N0@0B6E6",
    "kind": "line",
    "jp": "九峪さまぁ　最近、町の人たちがね\nお菓子を作るのにこってるんだって\nお菓子作りの教室で教えて欲しいな{wait}",
-   "en": "Kutani-samaaa, folks in town are\nreally into making sweets\nlately!{wait}I want a sweets-making class to\nteach 'em!{wait}",
+   "en": "Kutani-samaaa, I heard folks in\ntown are really into making\nsweets lately!{wait}I wanna learn at a sweets-making\nclass!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -6104,7 +6104,7 @@
    "id": "EVENT2/N0@0C40D",
    "kind": "line",
    "jp": "九峪様、いくさから護身術まで\nありとあらゆる武術を教えるような\n武術教室を開きませんか？{wait}",
-   "en": "Kutani-sama, shall we open a\nclass covering every martial\nart, from war to self-defense?{wait}",
+   "en": "Kutani-sama, shall we open a\nclass in every martial art, from\nbattle to self-defense?{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -6153,7 +6153,7 @@
    "id": "EVENT2/N0@0C5D6",
    "kind": "line",
    "jp": "九峪サマ！\nボクが道に迷わないように\n地図を作って欲しいんだけど？{wait}",
-   "en": "Kutani-sama! Could you make a\nmap so I don't get lost?{wait}",
+   "en": "Kutani-samaaa! Could you make a\nmap so I don't get lost?{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6230,7 +6230,7 @@
    "id": "EVENT2/N0@0C8F8",
    "kind": "line",
    "jp": "九峪サマ！\nダンスパーティを開こうよ{wait}",
-   "en": "Kutani-sama! Let's throw a dance\nparty!{wait}",
+   "en": "Kutani-samaaa! Let's throw a\ndance party!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6279,7 +6279,7 @@
    "id": "EVENT2/N0@0CA67",
    "kind": "line",
    "jp": "……って言っても\nお札が足りないじゃないですか！\n……もう……{wait}",
-   "en": "...Though, we don't have enough\ntalismans, do we! ...Honestly...{wait}",
+   "en": "...You say that, but we don't\nhave enough talismans!\n...Honestly...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6426,7 +6426,7 @@
    "id": "EVENT2/N0@0CDAC",
    "kind": "line",
    "jp": "……って九峪様っ？\nお札が足りませんことよ！\n……しっかりして欲しいですわ！{wait}",
-   "en": "...Why, Kutani-sama? There\naren't enough talismans! Do pull\nyourself together!{wait}",
+   "en": "...Wait, Kutani-sama? There\naren't enough talismans! Do pull\nyourself together!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6573,7 +6573,7 @@
    "id": "EVENT2/N0@0D0FD",
    "kind": "line",
    "jp": "あー！　でも九峪サマ！\nお札が足りないよ！\n九峪サマって、ボクよりドジ……{wait}",
-   "en": "Aah! But Kutani-sama! Not enough\ntalismans! You're even more of a\nklutz than me...{wait}",
+   "en": "Aah! But Kutani-samaaa! Not\nenough talismans! You're even\nmore of a klutz than me...{wait}",
    "spk": "0C:FFFF"
   }
  ]

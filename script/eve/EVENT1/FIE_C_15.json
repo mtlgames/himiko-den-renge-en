@@ -541,7 +541,7 @@
    "id": "EVENT1/FIE_C_15@00E55",
    "kind": "line",
    "jp": "くじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "You make lots, and write \"King\"\non one and a number on each of\nthe others.{wait}",
+   "en": "You make slips, and write \"King\"\non one and a number on each of\nthe others.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/FIE_C_15@0112B",
    "kind": "line",
    "jp": "えっ、やったあ！\nわ、これすっごくかわい～！\n九峪サマ、ありがと～！{wait}",
-   "en": "Huh, yaaay! Wow, these are sooo\ncute! Thank youuu, Kutani-sama!{wait}",
+   "en": "Oh, yaaay! Wow, these are sooo\ncute! Thank youuu, Kutani-sama!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1339,7 +1339,7 @@
    "id": "EVENT1/FIE_C_15@02122",
    "kind": "line",
    "jp": "……でも、愛宕の案内じゃ\nちょっと心配かな…\nほんと？{wait}",
-   "en": "...But with you as my guide,\nAtago, I'm a little worried...\nFor real?{wait}",
+   "en": "...But with you as my guide,\nAtago, I'm a little worried...\nYou sure about that?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1885,14 +1885,14 @@
    "id": "EVENT1/FIE_C_15@02C61",
    "kind": "line",
    "jp": "あ～た～ご～～！{wait}",
-   "en": "A-ta-go-ooo!{wait}",
+   "en": "Aaa-taaa-gooo!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_15@02C7A",
    "kind": "line",
    "jp": "やっぱり？\n……ごめんね、九峪サマ{wait}",
-   "en": "Thought so? ...Sorry,\nKutani-sama.{wait}",
+   "en": "Yeah, it is, huh? ...Sorry,\nKutani-sama.{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -1920,7 +1920,7 @@
    "id": "EVENT1/FIE_C_15@02D09",
    "kind": "line",
    "jp": "おまえが納得してどうする！{wait}",
-   "en": "Don't agree with me!{wait}",
+   "en": "Don't just agree with me!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2585,7 +2585,7 @@
    "id": "EVENT1/FIE_C_15@03B0B",
    "kind": "line",
    "jp": "え？　え？\nなくすことより\n届けないことが目的だっけ？{wait}",
-   "en": "Huh? Huh? So the point is not\ndelivering it, more than losing\nit?{wait}",
+   "en": "Huh? Huh? So NOT delivering it\nmatters more than losing it?{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2949,7 +2949,7 @@
    "id": "EVENT1/FIE_C_15@04307",
    "kind": "line",
    "jp": "早く元気になって\n一緒に踊りましょうね{wait}",
-   "en": "Get well soon, and let's dance\ntogether, shall we?{wait}",
+   "en": "Cheer up soon, and let's dance\ntogether, shall we?{wait}",
    "spk": "08:0077"
   },
   {

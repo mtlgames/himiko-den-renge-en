@@ -58,7 +58,7 @@
    "id": "EVENT1/FIE_C_11@0047B",
    "kind": "choice",
    "jp": "夷緒とより親密に\n耶麻台国の復興\n他の女の子と仲良くなりたい",
-   "en": "To get closer to Io\nThe restoration of Yamatai\nTo get along with other girls",
+   "en": "To get closer to Io\nThe restoration of Yamatai\nTo get closer to some other girl",
    "wide": "2-4,7,13,18-20,22,25-29"
   },
   {
@@ -135,7 +135,7 @@
    "id": "EVENT1/FIE_C_11@00667",
    "kind": "line",
    "jp": "まあ、一応オレは総大将だからな\nそれに……耶麻台国が復興すれば\nみんな幸せになるんだもんな{wait}",
-   "en": "Well, I am the commander, after\nall.{wait}Besides... if Yamatai is\nrestored, everyone will be\nhappy, right?{wait}",
+   "en": "Well, technically, I'm the\ncommander.{wait}Besides... if Yamatai is\nrestored, everyone will be\nhappy, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT1/FIE_C_11@00B3F",
    "kind": "line",
    "jp": "わたし、みんなと遊んでくるぅ！{wait}",
-   "en": "I'm gonna go play with everyone!{wait}",
+   "en": "I'm gonna go play with\neveryoooone!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT1/FIE_C_11@01A6B",
    "kind": "line",
    "jp": "ん、ん？\nここはどこ……\nわたしは……{wait}",
-   "en": "Mm, hm? Where am I... Who am...{wait}",
+   "en": "Mm, hm? Where am I...? Who am\nI...?{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -940,7 +940,7 @@
    "id": "EVENT1/FIE_C_11@01ABD",
    "kind": "line",
    "jp": "やだ、九峪さまったら\n女の子の布団に潜り込むなんて\nいくらなんでもハレンチすぎます{wait}",
-   "en": "Ugh, Kutani-sama! Sneaking into\na girl's futon is way too\nindecent, even for you!{wait}",
+   "en": "Ugh, Kutani-sama! Sneaking into\na girl's futon is just way too\nindecent!{wait}",
    "spk": "0A:009A"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT1/FIE_C_11@01C96",
    "kind": "line",
    "jp": "ごめんなさい……わたし……\n九峪さまに、ひどいことを……\nほんとに、ごめんなさい……{wait}",
-   "en": "I'm sorry... I... I said such\nawful things to you,\nKutani-sama...{wait}I'm so, so sorry...{wait}",
+   "en": "I'm sorry... I... I was so awful\nto you, Kutani-sama...{wait}I'm so, so sorry...{wait}",
    "spk": "0A:00A1"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT1/FIE_C_11@01EC9",
    "kind": "line",
    "jp": "……わたし、こんな気持ち初めて\n悲しくて、切なくて……\n九峪さま……？{wait}",
-   "en": "...I've never felt like this\nbefore. So sad, so achy...\nKutani-sama...?{wait}",
+   "en": "...I've never felt like this\nbefore. So sad, it aches so\nmuch... Kutani-sama...?{wait}",
    "spk": "0A:00A2"
   },
   {
@@ -2319,7 +2319,7 @@
    "id": "EVENT1/FIE_C_11@0377D",
    "kind": "line",
    "jp": "ふわぁぁ！{wait}",
-   "en": "Hwaaah!{wait}",
+   "en": "*Yaaawn*!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3201,7 +3201,7 @@
    "id": "EVENT1/FIE_C_11@047DE",
    "kind": "line",
    "jp": "違います！\nわたし、あなたみたいな人\n知りません！{wait}",
-   "en": "I'm not! I don't know anyone\nlike you!{wait}",
+   "en": "You're mistaken! I don't know\nanyone like you!{wait}",
    "spk": "0A:009C"
   },
   {
@@ -3432,7 +3432,7 @@
    "id": "EVENT1/FIE_C_11@04BE6",
    "kind": "line",
    "jp": "ただ、あまりにも美しすぎる\nキミを眺め続けるのは\nとても危険なんだ{wait}",
-   "en": "It's just that to keep gazing\nupon you, so far too beautiful,\nis truly perilous.{wait}",
+   "en": "It's just that gazing too long\nupon one as beautiful as you is\ntruly perilous.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3551,7 +3551,7 @@
    "id": "EVENT1/FIE_C_11@04E02",
    "kind": "line",
    "jp": "わ、デ、デタラメ言うな！{wait}",
-   "en": "Wh-don't make stuff up!{wait}",
+   "en": "Wh-whoa, d-don't make stuff up!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3614,7 +3614,7 @@
    "id": "EVENT1/FIE_C_11@04F46",
    "kind": "line",
    "jp": "まあ！　ひどいわ\n九峪さまがこんな\n女たらしだったなんて！{wait}",
-   "en": "My! How awful! To think\nKutani-sama was such a\nwomanizer!{wait}",
+   "en": "My! How awful! To think you were\nsuch a womanizer, Kutani-sama!{wait}",
    "spk": "0A:00A5"
   },
   {

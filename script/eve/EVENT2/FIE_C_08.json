@@ -205,7 +205,7 @@
    "id": "EVENT2/FIE_C_08@00788",
    "kind": "line",
    "jp": "地味とかそういうんじゃないってぇ{wait}",
-   "en": "That's not what I meant by drab\nor whateverrr!{wait}",
+   "en": "It's not about it being drab or\nwhateverrr!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT2/FIE_C_08@01625",
    "kind": "line",
    "jp": "……今まで\n神の遣いを名乗るやからを\n山ほど見てきましたけど{wait}",
-   "en": "...I have seen heaps of riffraff\ncalling themselves Messengers of\nthe Gods until now, but...{wait}",
+   "en": "...I have seen heaps of riffraff\ncalling themselves Messengers of\nthe Gods, but...{wait}",
    "spk": "25:016C"
   },
   {
@@ -1724,7 +1724,7 @@
    "id": "EVENT2/FIE_C_08@02AA0",
    "kind": "line",
    "jp": "酔った勢いでキスしたんだな？{wait}",
-   "en": "You kissed me because you were\ndrunk and bold?{wait}",
+   "en": "So the booze gave you the nerve\nto kiss me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2179,7 +2179,7 @@
    "id": "EVENT2/FIE_C_08@0336D",
    "kind": "choice",
    "jp": "潮風にあたりに行こうよ\n浜辺をぶらつかない？\n本当はキミを見ていたいだけなんだ",
-   "en": "Let's go feel the sea breeze\nWant to stroll along the beach?\nHonestly, I just want to see you",
+   "en": "Let's go feel the sea breeze\nWant to stroll along the beach?\nReally, I just wanna look at you",
    "wide": "2-6,8-10,14,16-21,25-38"
   },
   {
@@ -2312,7 +2312,7 @@
    "id": "EVENT2/FIE_C_08@0360F",
    "kind": "line",
    "jp": "まあ、いいでしょう\nでもそんな誘い方ではあたくしを\n永遠におとせなくてよ！{wait}",
-   "en": "Well, very well. But asking like\nthat, you shall never win me\nover!{wait}",
+   "en": "Oh, very well. But asking like\nthat, you shall never win me\nover!{wait}",
    "spk": "25:016C"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT2/FIE_C_08@03954",
    "kind": "line",
    "jp": "この程度の川を引き合いに出すのは\n少なくともあたくしの前では\n失礼ですわよ{wait}",
-   "en": "Bringing up such a mediocre\nriver is rude, at least in my\npresence.{wait}",
+   "en": "Comparing me to such a mediocre\nriver is rude, at least in my\npresence.{wait}",
    "spk": "25:0177"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "EVENT2/FIE_C_08@03DD8",
    "kind": "line",
    "jp": "この世界に本屋があれば\n天目にプレゼントするんだけど……\nあ、本っていうのは書物のことだよ{wait}",
-   "en": "If this world had bookstores,\nI'd get one for you as a\npresent, Tenmoku...{wait}Oh, \"books\" means written\nscrolls, by the way.{wait}",
+   "en": "If this world had bookstores,\nI'd buy you a book, Tenmoku...{wait}Oh, a \"book\" is, like, writings\nbound together.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2830,7 +2830,7 @@
    "id": "EVENT2/FIE_C_08@04165",
    "kind": "line",
    "jp": "うーん\n意地悪だね、天目は！{wait}",
-   "en": "Ugh... You're so mean, Tenmoku!{wait}",
+   "en": "Ugh... You're such a tease,\nTenmoku!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2907,14 +2907,14 @@
    "id": "EVENT2/FIE_C_08@042B6",
    "kind": "line",
    "jp": "わ、デ、デタラメ言うな！{wait}",
-   "en": "Wh-don't make stuff up!{wait}",
+   "en": "Wh-whoa, d-don't make stuff up!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_08@042D2",
    "kind": "line",
    "jp": "ああいうのを\nじごろって言うんでしゅ！{wait}",
-   "en": "A guy like that ith called a\ngigolo!{wait}",
+   "en": "A guy like that ith called a\nplayboy!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -2935,7 +2935,7 @@
    "id": "EVENT2/FIE_C_08@04351",
    "kind": "line",
    "jp": "じごろのお兄ちゃん！\nそのお姉ちゃんも\n泣かすつもりなんでしゅか？{wait}",
-   "en": "Mithter Gigolo! Are you gonna\nmake thith lady cry too?{wait}",
+   "en": "Mithter Playboy! Are you gonna\nmake thith lady cry too?{wait}",
    "spk": "4D:0208"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT2/FIE_C_08@043CE",
    "kind": "line",
    "jp": "お姉ちゃん\nそのお兄ちゃん、本当のこと\n言われて、びびってましゅ{wait}",
-   "en": "Lady, that mithter'th thcared\n'cauth they told the truth!{wait}",
+   "en": "Lady, that mithter'th thcared\n'cauth you told him the truth!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -3166,7 +3166,7 @@
    "id": "EVENT2/FIE_C_08@04822",
    "kind": "line",
    "jp": "誰が当たり散らしてるんですって！\nあたくしは注意してるんですのよ！{wait}",
-   "en": "Who's taking what out on whom!?\nI am reprimanding him!{wait}",
+   "en": "Lashing out? Who, me!? I am\nreprimanding him!{wait}",
    "spk": "25:016E"
   },
   {
