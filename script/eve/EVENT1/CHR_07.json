@@ -835,7 +835,7 @@
    "id": "EVENT1/CHR_07@0280F",
    "kind": "line",
    "jp": "なに？{wait}",
-   "en": "What was it?{wait}",
+   "en": "What?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1654,7 +1654,7 @@
    "id": "EVENT1/CHR_07@05174",
    "kind": "line",
    "jp": "……私はおまえの護衛をしている\n近くにいるのはあたりまえだ{wait}",
-   "en": "...I'm your bodyguard. Of course\nI'm close by.{wait}",
+   "en": "...I am your bodyguard. Of\ncourse I am close by.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -1668,7 +1668,7 @@
    "id": "EVENT1/CHR_07@051D3",
    "kind": "line",
    "jp": "おまえの道楽に\nつき合ってられるか{wait}",
-   "en": "I don't have time for your\namusements.{wait}",
+   "en": "I have no time for your\namusements.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -1682,7 +1682,7 @@
    "id": "EVENT1/CHR_07@0521A",
    "kind": "line",
    "jp": "子供のお守りじゃないんだ{wait}",
-   "en": "I'm not a babysitter.{wait}",
+   "en": "I am not a babysitter.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -1696,7 +1696,7 @@
    "id": "EVENT1/CHR_07@05262",
    "kind": "line",
    "jp": "仕方ないやつだな\nまじめに見回るんだぞ{wait}",
-   "en": "You're hopeless. Patrol\nproperly, then.{wait}",
+   "en": "You are hopeless. Patrol\nproperly, then.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT1/CHR_07@052CC",
    "kind": "line",
    "jp": "見回りが終わったんだろ\n城に戻るぞ{wait}",
-   "en": "The patrol's over, isn't it?\nWe're going back to the castle.{wait}",
+   "en": "The patrol is over, is it not?\nWe are going back to the castle.{wait}",
    "spk": "0D:00D5"
   },
   {

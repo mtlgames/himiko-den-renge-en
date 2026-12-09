@@ -4,6 +4,7 @@
     python -X utf8 tools/polish.py sweep FINDINGS.md REGEX [--field en|jp|id]   one fix batch of the lines matching
     python -X utf8 tools/polish.py rename Old=New ...       one fix batch renaming every line (D14/D16 rulings)
     python -X utf8 tools/polish.py fix FIXES.tsv FINDINGS.md   one fix batch from hand-written `id<TAB>English` rows
+    python -X utf8 tools/polish.py copies FINDINGS.md JP ...  every copy of these lines, each with its scene context
     python -X utf8 tools/polish.py dispatch bNNN ... [--jobs 2] [--model opus]   translator agents (docs/polish-brief.md)
 
 prep writes, per report, work/tl/bNNN.tsv (the lines its Minors name, batch format), work/tl/bNNN.cur.tsv (their
@@ -255,9 +256,37 @@ def fix(fixes_path, findings_path):
     print(f"{name}: {len(rows)} lines; check, then merge {name} --overwrite --no-copies")
 
 
+def copies(findings_path, jps):
+    """Dedup repair: one fix batch of every copy of each Japanese line in JPS (shown form, ` / ` for newlines,
+    exact), each with its own row, and the findings file followed by each copy's context (two lines before, one
+    after, current English). The translator fits each copy to its scene; merge --overwrite --no-copies."""
+    entries, cells = B.index(), latest_out()
+    keys = list(entries)
+    pos = {k: n for n, k in enumerate(keys)}
+    want = set(jps)
+    ids = [i for i in keys if entries[i].get("en") and B.shown(entries[i]["jp"]) in want]
+    if not ids:
+        return print("no lines match")
+    ctx = []
+    for i in ids:
+        f, k = i.split("@")[0], pos[i]
+        ctx.append(f"\n### {i}")
+        for j in keys[max(0, k - 2):k + 2]:
+            if j.split("@")[0] == f:
+                e = entries[j]
+                ctx.append(f"{'>>' if j == i else '  '} {B.speaker(e)[:24]} | {B.shown(e['jp'])} | "
+                           f"{current(e, cells.get(j))}")
+    n = max(int(p.stem[1:]) for p in B.existing()) + 1
+    name = f"b{n:03d}"
+    head = Path(findings_path).read_text(encoding="utf-8")
+    write_batch(name, ids, head + "\n\n## Each copy in its scene (`>>` = the line in this batch)\n" +
+                "\n".join(ctx) + "\n", entries, cells)
+    print(f"{name}: {len(ids)} lines; dispatch it, then merge {name} --overwrite --no-copies")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "stutter", "fix", "dispatch"])
+    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "stutter", "fix", "copies", "dispatch"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--jobs", type=int, default=2)
     ap.add_argument("--model", default="opus")
@@ -274,6 +303,8 @@ def main():
         return stutter()
     if a.cmd == "fix":
         return fix(*a.names)
+    if a.cmd == "copies":
+        return copies(a.names[0], a.names[1:])
     T.REPORTS.mkdir(parents=True, exist_ok=True)
     T.agent_file()
     todo = [b for b in a.names if not T.passes(b)]

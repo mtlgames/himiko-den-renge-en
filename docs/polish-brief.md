@@ -28,7 +28,10 @@ row from the current English in `bNNN.cur.tsv`, then apply the findings:
 - A finding about a pattern ("contractions throughout", "stutter capitals") applies to the lines here that show it.
 - Never touch the speaker names, terms or control codes except as the glossary demands.
 - Lines here may repeat elsewhere in the game with the same Japanese. Your English replaces every copy, so keep a
-  generic line context-neutral.
+  generic line context-neutral. Exception: a **copies batch** (its findings file has a section "Each copy in its
+  scene") lists every copy as its own row with the lines around it, and is merged one id at a time: there, give
+  each row the English that answers the line before it and leads into the next, and keep the English already
+  there when it fits.
 
 Then run `python -X utf8 tools/batches.py check bNNN` and fix until it prints OK. Use
 `python -X utf8 tools/batches.py fit "English"` to see how a line wraps in its boxes.
