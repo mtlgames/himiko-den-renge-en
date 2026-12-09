@@ -51,7 +51,7 @@
    "id": "EVENT1/REN_C_14@00493",
    "kind": "line",
    "jp": "……九峪様\n今週もまた……遊びに来て下さいね\n……では失礼します{wait}",
-   "en": "...Kutani-sama, please come and\nvisit me again this week...\nWell, excuse me.{wait}",
+   "en": "...Kutani-sama, please come and\nvisit me again this week... I'll\ntake my leave now.{wait}",
    "spk": "0E:00E5"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT1/REN_C_14@00E23",
    "kind": "line",
    "jp": "へぇ～{wait}",
-   "en": "Huh~{wait}",
+   "en": "Huuuh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT1/REN_C_14@011A5",
    "kind": "line",
    "jp": "へぇ～、野鳥かぁ{wait}",
-   "en": "Huh~ Wild birds, huh?{wait}",
+   "en": "Ooh, wild birds, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT1/REN_C_14@012B9",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {

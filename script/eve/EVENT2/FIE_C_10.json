@@ -44,7 +44,7 @@
    "id": "EVENT2/FIE_C_10@00485",
    "kind": "line",
    "jp": "そうか……\nカラオケはないし……\n山手線も……あるわきゃないか{wait}",
-   "en": "I see... There's no karaoke...\nand the Yamanote Line... yeah,\nno way they'd have that.{wait}",
+   "en": "I see... There's no karaoke...\nand category games... yeah, no\nway they'd have that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2522,21 +2522,21 @@
    "id": "EVENT2/FIE_C_10@03D8D",
    "kind": "line",
    "jp": "ええ！\n先ほど、私の趣味の易棒が\n急に折れてしまったのです……{wait}",
-   "en": "Yes! Just now, the divining rod\nI use for my hobby suddenly\nsnapped...{wait}",
+   "en": "Yes! Just now, the divination\nstick I use for fortune-telling\nsuddenly snapped...{wait}",
    "spk": "09:0090"
   },
   {
    "id": "EVENT2/FIE_C_10@03DBD",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_10@03DC5",
    "kind": "choice",
    "jp": "いつか壊れる物だからね\n易棒が安物だったんじゃない？\nまあ、なんとかなるよ",
-   "en": "Everything breaks someday\nMaybe it was just a cheap one?\nEh, it'll work out",
+   "en": "Everything breaks someday\nWas the fortune stick cheap?\nEh, it'll work out",
    "wide": "0-2,4-5,7-10,14,17-20,22-25,27-36"
   },
   {

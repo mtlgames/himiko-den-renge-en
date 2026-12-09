@@ -30,7 +30,7 @@
    "id": "EVENT2/N0@00079",
    "kind": "line",
    "jp": "九峪……\n……ごめん……\n……ね……{wait}",
-   "en": "Kutani... ...I'm sorry...\n...'kay...{wait}",
+   "en": "Kutani... ...I'm... ...so\nsorry...{wait}",
    "spk": "35:01B7"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT2/N0@009D0",
    "kind": "line",
    "jp": "いや、知り合いもなにも……\n織部様はわしらの\nお頭だった方……{wait}",
-   "en": "Knew him? Why, Oribe-sama was\nour boss...{wait}",
+   "en": "Know her? Why, Oribe-sama was\nour boss...{wait}",
    "spk": "14:0124"
   },
   {
@@ -2144,7 +2144,7 @@
    "id": "EVENT2/N0@03018",
    "kind": "line",
    "jp": "おおう、派手な色使い\nああいうの、色モノ言うか？{wait}",
-   "en": "Ooh, very flashy colours! That\nkind, you call \"novelty act\"?{wait}",
+   "en": "Ooh, very flashy colours! That\nkind, you call \"colourful\ncharacter\"?{wait}",
    "spk": "10:00F4"
   },
   {
@@ -2228,7 +2228,7 @@
    "id": "EVENT2/N0@0320C",
    "kind": "line",
    "jp": "これ\n「昨日の敵は今日の共倒れ」\nのことか？{wait}",
-   "en": "This is \"yesterday's enemy is\ntoday's going-down-together\"\nthing?{wait}",
+   "en": "This is \"yesterday's enemy is\ntoday's fiend\" thing?{wait}",
    "spk": "10:00F2"
   },
   {
@@ -3969,7 +3969,7 @@
    "id": "EVENT2/N0@06BE5",
    "kind": "line",
    "jp": "腕飾り\n志野がお守りがわりに\n身につけている腕飾り{wait}",
-   "en": "Bracelet\nA bracelet Shino wears as a\ngood-luck charm.{wait}",
+   "en": "Bangle\nA bangle Shino wears as a\ngood-luck charm.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -4361,7 +4361,7 @@
    "id": "EVENT2/N0@07C17",
    "kind": "line",
    "jp": "仙界のお守り\n藤那が仙界で初めてつくった\n実験的なお守り{wait}",
-   "en": "Immortal Realm Charm\nAn experimental charm, Fujina's\nfirst from the Immortal Realm.{wait}",
+   "en": "Hermit Charm\nAn experimental charm, Fujina's\nfirst from the Immortal Realm.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -5362,7 +5362,7 @@
    "id": "EVENT2/N0@0A5C6",
    "kind": "line",
    "jp": "易棒\n亜衣の使い古しで\n今では傷だらけの易棒{wait}",
-   "en": "Divining Sticks\nAi's old sticks, now covered in\nscratches.{wait}",
+   "en": "Fortune Stick\nAi's old fortune sticks, now\ncovered in scratches.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -6279,7 +6279,7 @@
    "id": "EVENT2/N0@0CA67",
    "kind": "line",
    "jp": "……って言っても\nお札が足りないじゃないですか！\n……もう……{wait}",
-   "en": "...Though, we don't have enough\nbills, do we! ...Honestly...{wait}",
+   "en": "...Though, we don't have enough\ntalismans, do we! ...Honestly...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6300,7 +6300,7 @@
    "id": "EVENT2/N0@0CAD9",
    "kind": "line",
    "jp": "……でも……九峪さま\nお札が……足りません\n残念です……{wait}",
-   "en": "...But... Kutani-sama, there\naren't... enough bills. What a\nshame...{wait}",
+   "en": "...But... Kutani-sama, there\naren't... enough talismans. What\na shame...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6321,7 +6321,7 @@
    "id": "EVENT2/N0@0CB58",
    "kind": "line",
    "jp": "……って、九峪様？\nお札が足りませんよ！\nまったく……{wait}",
-   "en": "...Kutani-sama? There aren't\nenough bills! Honestly...{wait}",
+   "en": "...Kutani-sama? There aren't\nenough talismans! Honestly...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6342,7 +6342,7 @@
    "id": "EVENT2/N0@0CBC4",
    "kind": "line",
    "jp": "……とはいったものの……\nお札が足りないではないか\nしかたない、あたしは飲むとするか{wait}",
-   "en": "...That said... we're short on\nbills, aren't we? Oh well, I'll\njust go drink, then.{wait}",
+   "en": "...That said... we're short on\ntalismans, aren't we? Oh well,\nI'll just go drink, then.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6363,7 +6363,7 @@
    "id": "EVENT2/N0@0CC42",
    "kind": "line",
    "jp": "？　九峪様！\nお札、足りないね！\nせっかくの提案、ムダになたのこと{wait}",
-   "en": "? Kutani-sama! Bills, not\nenough! Good idea, all wasted!{wait}",
+   "en": "? Kutani-sama! Talismans, not\nenough! Good idea, all wasted!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6384,7 +6384,7 @@
    "id": "EVENT2/N0@0CCBB",
    "kind": "line",
    "jp": "……って\nお札が足りないやないの！\nこれだから九峪はんは信用できへん{wait}",
-   "en": "...Hold on, there ain't enough\nbills! This is why I can't trust\nya, Kutani-han.{wait}",
+   "en": "...Hold on, there ain't enough\ntalismans! This is why I can't\ntrust ya, Kutani-han.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6405,7 +6405,7 @@
    "id": "EVENT2/N0@0CD35",
    "kind": "line",
    "jp": "？　……九峪！\nお札が足りないではないか！\n全く……役に立たんヤツだ{wait}",
-   "en": "? ...Kutani! There aren't enough\nbills! Honestly... you're\nuseless.{wait}",
+   "en": "? ...Kutani! There aren't enough\ntalismans! Honestly... you're\nuseless.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6426,7 +6426,7 @@
    "id": "EVENT2/N0@0CDAC",
    "kind": "line",
    "jp": "……って九峪様っ？\nお札が足りませんことよ！\n……しっかりして欲しいですわ！{wait}",
-   "en": "...Why, Kutani-sama? There\naren't enough bills! Do pull\nyourself together!{wait}",
+   "en": "...Why, Kutani-sama? There\naren't enough talismans! Do pull\nyourself together!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6447,7 +6447,7 @@
    "id": "EVENT2/N0@0CE2A",
    "kind": "line",
    "jp": "……って\nお札が足りないじゃん！\nなに考えてんの～？{wait}",
-   "en": "...Hey, there aren't enough\nbills! What're you thinkiiing?{wait}",
+   "en": "...Hey, there aren't enough\ntalismans! What're you\nthinkiiing?{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6468,7 +6468,7 @@
    "id": "EVENT2/N0@0CE9A",
    "kind": "line",
    "jp": "……あら？　九峪様？\nお札が足りないようですよ？\n困った人ですね……{wait}",
-   "en": "...Oh? Kutani-sama? It seems we\nlack the bills. You are a\ntroublesome one...{wait}",
+   "en": "...Oh? Kutani-sama? It seems we\nlack the talismans. You are a\ntroublesome one...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6489,7 +6489,7 @@
    "id": "EVENT2/N0@0CF14",
    "kind": "line",
    "jp": "……あの、でも九峪さま？\nお札が足りませんよ！\n困ります、しっかりしてください！{wait}",
-   "en": "...Um, but Kutani-sama? We're\nshort on bills! Please, get it\ntogether!{wait}",
+   "en": "...Um, but Kutani-sama? We're\nshort on talismans! Please, get\nit together!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6510,7 +6510,7 @@
    "id": "EVENT2/N0@0CF90",
    "kind": "line",
    "jp": "あっ！　九峪さまぁ！\nお札が足りないよぉ……\n九峪さま、ひどーい！{wait}",
-   "en": "Ah! Kutani-samaaa! There aren't\nenough bills... Kutani-sama, you\nmeaniiie!{wait}",
+   "en": "Ah! Kutani-samaaa! There aren't\nenough talismans... Kutani-sama,\nyou meaniiie!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6524,14 +6524,14 @@
    "id": "EVENT2/N0@0CFEC",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT2/N0@0D001",
    "kind": "line",
    "jp": "……って、おい九峪！\nお札が足りねえじゃねえか！\nちぇっ、しっかりしろよな！{wait}",
-   "en": "...Hey, Kutani! We ain't got\nenough bills! Tch, get your act\ntogether!{wait}",
+   "en": "...Hey, Kutani! We ain't got\nenough talismans! Tch, get your\nact together!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6552,7 +6552,7 @@
    "id": "EVENT2/N0@0D07F",
    "kind": "line",
    "jp": "……あら、九峪様？\nお札が足りないようですけど……\nしっかりして下さいね……{wait}",
-   "en": "...Oh, Kutani-sama? We seem\nshort on bills... Do be more\ncareful...{wait}",
+   "en": "...Oh, Kutani-sama? We seem\nshort on talismans... Do be more\ncareful...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6573,7 +6573,7 @@
    "id": "EVENT2/N0@0D0FD",
    "kind": "line",
    "jp": "あー！　でも九峪サマ！\nお札が足りないよ！\n九峪サマって、ボクよりドジ……{wait}",
-   "en": "Aah! But Kutani-sama! Not enough\nbills! You're even more of a\nklutz than me...{wait}",
+   "en": "Aah! But Kutani-sama! Not enough\ntalismans! You're even more of a\nklutz than me...{wait}",
    "spk": "0C:FFFF"
   }
  ]

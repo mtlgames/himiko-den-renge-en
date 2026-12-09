@@ -1780,7 +1780,7 @@
    "id": "EVENT1/FIE_C_13@02AEC",
    "kind": "choice",
    "jp": "七人の盗賊\n鐘と共に去りぬ\n土偶のはらわた",
-   "en": "The Seven Thieves\nGone with the Bell\nGuts of the Clay Idol",
+   "en": "The Seven Thieves\nGone with the Bell\nThe Evil Dogu",
    "wide": "2,7,9,11-12,16-20"
   },
   {
@@ -2690,7 +2690,7 @@
    "id": "EVENT1/FIE_C_13@03DAB",
    "kind": "line",
    "jp": "よし、この赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "Okay, let's leave this baby with\nSuko and have Suko look for\nfoster parents.{wait}",
+   "en": "Okay, let's leave this baby with\nSuko and have him find foster\nparents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2732,7 +2732,7 @@
    "id": "EVENT1/FIE_C_13@03E70",
    "kind": "line",
    "jp": "……まあともかく\nこの赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "...Well, anyway, let's leave\nthis baby with Suko and have\nSuko look for foster parents.{wait}",
+   "en": "...Well, anyway, let's leave\nthis baby with Suko and have him\nfind foster parents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT1/FIE_C_13@03F6F",
    "kind": "line",
    "jp": "まあともかく\nこの赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "Well, anyway, let's leave this\nbaby with Suko and have Suko\nlook for foster parents.{wait}",
+   "en": "Well, anyway, let's leave this\nbaby with Suko and have him find\nfoster parents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2956,7 +2956,7 @@
    "id": "EVENT1/FIE_C_13@042CF",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -170,4 +170,16 @@ be in the English, and nothing from the Avoid column may be.
 | 無限の笙 | Endless Sho | | the instrument that turns out to be the ruins | Infinite Sho |
 | 天光環 | Celestial Ring | | | |
 | 魔獣界 | Demon Beast Realm | | | |
+| 姫神子 | Himemiko | | the Sky People's clan head who founded Yamatai (furigana ひめみこ); a title, not "princess-priestess" | princess-priestess |
+| 氷貴将軍 | Frost General | | Chosa; with 飛燕将軍 Flying Swallow General (Korai), 日輪将軍 Sun General (Tenmoku), 月影将軍 Moonshadow General (Kirara) | Noble Ice General |
+| 飛燕将軍 | Flying Swallow General | | | |
+| 日輪将軍 | Sun General | | | |
+| 月影将軍 | Moonshadow General | | | |
+| 上将軍 | High General | | | |
+| 出面 | Izumo | | punning place name, real reading (D11) | |
+| 山都 | Yamato | | Kukone's capital | |
+| お札 | talisman | | the weekly proposal resource (EVENT@80091D10 "talismans issued") | bills |
+| 交番 | police box | | | guard post |
+| 山手線ゲーム | category game / categories game / word game | | | Yamanote |
+| 易棒 | divination stick / fortune stick | | Ai's fortune-telling stick (not a dowsing "divining rod"); item name "Fortune Stick" | divining rod / Divining |
 | 気合 | Spirit / guts / heart | | "Spirit" for the battle gauge and its items/spells; "guts" in dialogue | |

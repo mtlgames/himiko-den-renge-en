@@ -1057,7 +1057,7 @@
   {
    "id": "EVENT@800926C0",
    "jp": "亜衣の使い古しで　　　　　　{0A}今では傷だらけの易棒",
-   "en": "Ai's well-worn divining{0A}rod, now scratched all over.",
+   "en": "Ai's old fortune stick,{0A}now scratched all over.",
    "max": 52,
    "refs": [
     "ptr@800BAAF0"
@@ -1066,7 +1066,7 @@
   {
    "id": "EVENT@800926F4",
    "jp": "易棒",
-   "en": "Divining Rod",
+   "en": "Fortune Stick",
    "max": 8,
    "refs": [
     "ptr@800BAAEC"

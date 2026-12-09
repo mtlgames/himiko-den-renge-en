@@ -800,7 +800,7 @@
    "id": "EVENT2/REN_C_02@01289",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -842,14 +842,14 @@
    "id": "EVENT2/REN_C_02@01361",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "Is it?{wait}",
+   "en": "I see...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_02@01373",
    "kind": "line",
    "jp": "今日はそこを訪ねるつもり\nなんですけど……\n……九峪さまもご一緒しませんか？{wait}",
-   "en": "I'm planning to visit there\ntoday, but... ...would you come\nwith me, Kutani-sama?{wait}",
+   "en": "I'm planning to visit them\ntoday, but... ...would you come\nwith me, Kutani-sama?{wait}",
    "spk": "08:0077"
   },
   {

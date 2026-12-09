@@ -506,7 +506,7 @@
    "id": "EVENT2/REN_C_15@00CFE",
    "kind": "line",
    "jp": "ボク、雪って初めて見るんだ！\n白くて、すっごくきれいだね～\nねぇ、ねぇ、外に遊びに行こうよ！{wait}",
-   "en": "It's my first time ever seeing\nsnow! It's all white and sooo\npretty~{wait}Hey, hey, let's go play outside!{wait}",
+   "en": "It's my first time ever seeing\nsnow! It's all white and sooo\npretty!{wait}Hey, hey, let's go play outside!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/REN_C_15@00E2F",
    "kind": "line",
    "jp": "ねぇ九峪サマ～{wait}",
-   "en": "Hey, Kutani-samaaa~{wait}",
+   "en": "Hey, Kutani-samaaa!{wait}",
    "spk": "0C:00C6"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/REN_C_15@013BC",
    "kind": "line",
    "jp": "九峪サマ～{wait}",
-   "en": "Kutani-samaaa~{wait}",
+   "en": "Kutani-samaaa!{wait}",
    "spk": "0C:00CC"
   },
   {

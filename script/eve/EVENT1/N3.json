@@ -919,7 +919,7 @@
    "id": "EVENT1/N3@014B5",
    "kind": "line",
    "jp": "じゃまをするぞ{wait}",
-   "en": "Pardon the intrusion.{wait}",
+   "en": "I'm coming in.{wait}",
    "spk": "2B:018F"
   },
   {
@@ -975,7 +975,7 @@
    "id": "EVENT1/N3@0160D",
    "kind": "line",
    "jp": "そうか、ならばよい\n今の言葉、忘れるなよ\nじゃまをしたな{wait}",
-   "en": "I see. Then very well. Do not\nforget those words. Sorry to\nhave intruded.{wait}",
+   "en": "...Then very well. Do not forget\nthose words. I'll leave you to\nit.{wait}",
    "spk": "2B:0190"
   },
   {

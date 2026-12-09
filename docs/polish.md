@@ -38,6 +38,28 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] docs/reviews/b056.review.md Minors (b056-b058, 20)
 - [ ] docs/reviews/b059.review.md Minors (b059-b061, 56)
 
+## Wave 3 reviews (Important fixes merged as b133/b134, session 30)
+- [ ] docs/reviews/b062.review.md Minors (b062-b064, 20)
+- [ ] docs/reviews/b065.review.md Minors (b065-b067, 16)
+- [ ] docs/reviews/b068.review.md Minors (b068-b070, 10)
+- [ ] docs/reviews/b071.review.md Minors (b071-b073, 13)
+- [ ] docs/reviews/b074.review.md Minors (b074-b076, 11)
+- [ ] docs/reviews/b077.review.md Minors (b077-b079, 23)
+- [ ] docs/reviews/b080.review.md Minors (b080-b082, 13)
+- [ ] docs/reviews/b083.review.md Minors (b083-b085, 11)
+- [ ] docs/reviews/b086.review.md Minors (b086-b088, 19)
+- [ ] docs/reviews/b089.review.md Minors (b089-b091, 13)
+- [ ] docs/reviews/b092.review.md Minors (b092-b094, 14)
+- [ ] docs/reviews/b095.review.md Minors (b095-b097, 52)
+- [ ] docs/reviews/b098.review.md Minors (b098-b100, 15)
+- [ ] docs/reviews/b101.review.md Minors (b101-b103, 35)
+- [ ] docs/reviews/b104.review.md Minors (b104-b106, 26)
+- [ ] docs/reviews/b107.review.md Minors (b107-b109, 10)
+- [ ] docs/reviews/b110.review.md Minors (b110-b112, 15)
+- [ ] docs/reviews/b113.review.md Minors (b113-b115, 66)
+- [ ] docs/reviews/b116.review.md Minors (b116-b118, 15; plus a Tenmoku voice row for docs/style-reference.md)
+- [ ] docs/reviews/b119.review.md Minors (b119-b121, 57)
+
 ## Sweeps
 - [ ] `~` for ～ (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
   or nothing. `grep -c "~" work/tl/*.out.tsv` found ~100 lines in session 29; fix each, merge --overwrite.
