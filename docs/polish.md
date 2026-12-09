@@ -13,3 +13,11 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] EVENT0/A_00@00611 - insistence lost: "I-I told you! Something weird!"
 - [ ] EVENT0/A_00@00D54 - pouty stretch lost: "Geez, you're such a bruuute..."
 - [ ] EVENT0/A_00@0026D - "descended" missing: "a Messenger of the Gods, who descended from another world"
+
+## Wave 1 reviews (Minor sections of each report; tick each line inside the report's list as you go)
+- [ ] work/qa/review/b002.review.md Minors (b002-b004, 16)
+- [ ] work/qa/review/b005.review.md Minors (b005, b006, b008, 12)
+- [ ] work/qa/review/b009.review.md Minors (b009, b010, b014, 19)
+- [ ] work/qa/review/b015.review.md Minors (b015-b017, 17)
+- [ ] work/qa/review/b018.review.md Minors (b018-b020, 36)
+- [ ] work/qa/review/b021.review.md Minors (b021, b024, b025, 16)

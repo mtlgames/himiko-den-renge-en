@@ -354,6 +354,8 @@ def merge(new, overwrite):
     different English unless told to, before anything is written."""
     entries = index()
     by_jp = {entries[i]["jp"]: en for i, en in new.items()}
+    # copies of a line carry the representative's old English: a fix (--overwrite) replaces them too
+    old = {entries[i]["jp"]: entries[i].get("en") for i in new if entries[i].get("en")}
     if not overwrite:
         for i, en in new.items():
             if entries[i].get("en") and entries[i]["en"] != en:
@@ -362,7 +364,8 @@ def merge(new, overwrite):
     for path, doc, lines in docs():
         touched = False
         for e in lines:
-            en = new.get(e["id"]) or (by_jp.get(e["jp"]) if not e.get("en") and needs_english(e) else None)
+            copy = needs_english(e) or (overwrite and e.get("en") and e["en"] == old.get(e["jp"]))
+            en = new.get(e["id"]) or (by_jp.get(e["jp"]) if copy else None)
             if en and e.get("en") != en:
                 e["en"] = en
                 touched = True

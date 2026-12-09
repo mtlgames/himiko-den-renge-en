@@ -64,6 +64,11 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
   and put it at a sentence break, not mid-sentence.
 - b001: drawn-out endings (ひみこぉ？, 野蛮なんだからぁ) are part of the beat: "Himikooo?", "such a bruuute...".
 - b001: Kutani's rough endings (ねえ/つかねえ/だろ) stay casual: "I've got no clue", not "I haven't the faintest".
+- b005: Kouran's subject pronoun is "I", never "Me" ("I pick up, light get strong", "I understand!").
+- b006/b018: check direction words: 気が荒い = bad-tempered (not skittish); 対九峪さま用 = anti-Kutani-sama (a
+  weapon aimed at him, not built for him).
+- b015: puns must survive into the punchline: the follow-up line has to correct what the setup line said.
+- b015: 神の遣い and 神の御遣い are both "Messenger of the Gods" (glossary), never "envoy".
 - b001: 火魅子 is one title: "the Himiko", never "these Himiko"; candidates are "Himiko candidates".
 
 ## Consistency

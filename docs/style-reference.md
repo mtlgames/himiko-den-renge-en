@@ -19,7 +19,7 @@ pairs follow; add new ones from reviewed batches.
 | Shino (志野) | graceful dancer, soft polite: ～ですわね, ～かしら | gentle and mature, a little teasing: "I wonder...", "my dear" sparingly |
 | Suzu (珠洲) | sullen girl, few words | terse, cold, monosyllables |
 | Tadami (只深) | Kansai merchant: うち, ～や, ～へん, ～はん, まいど, 儲け | breezy hustler: "Kutani-han", "ain't", "y'know", money talk, "pleasure doin' business" |
-| Kouran (香蘭) | broken Japanese: drops particles, やたよ (やった), ～あるね-like quirks | cute broken English: dropped articles and verbs, "I did it! I do good, yes?", "Kutani-sama very kind" |
+| Kouran (香蘭) | broken Japanese: drops particles, やたよ (やった), わかたね (わかった) | cute broken English: dropped articles, verb endings and particles, but the subject stays "I" (never "Me" as subject: too crude): "I did it! I do good, yes?", "I pick up, light get strong", "Kutani-sama very kind"; third person "Kouran" where she uses it |
 | Seizui (清瑞) | curt ninja: きさま, ～だ | cold, clipped, hostile until she warms up |
 | Atago (愛宕) | sing-song: 九峪サマっ, katakana サマ | flirty, bouncy: "Kutani-samaaa", exclamation marks |
 | Iga (伊雅) | old general: わし, ～じゃ, ～のう | old soldier: "my boy", "eh?", "in my day", gruff warmth |
