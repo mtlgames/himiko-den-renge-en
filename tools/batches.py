@@ -3,7 +3,8 @@
     python -X utf8 tools/batches.py split [--size 3500] [--bin]  work/tl/bNNN.tsv + build/terms_bNNN.txt (event
                                                                  lines; --bin: EXE/overlay strings)
     python -X utf8 tools/batches.py check [bNNN ...]   a batch's .out.tsv; with no batch, all shipped English (check.py)
-    python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
+    python -X utf8 tools/batches.py merge bNNN ... [--overwrite] [--no-copies]   check, then write the English into
+                                                                 script/ (--no-copies: only the named ids)
     python -X utf8 tools/batches.py fit "English" [--form dlg|choice|plate]   the boxes as the game will show them
     python -X utf8 tools/batches.py status             batches written / checked / merged, lines left
 
@@ -361,11 +362,12 @@ def check_batch(batch, entries, terms):
     return bad, stored
 
 
-def merge(new, overwrite):
+def merge(new, overwrite, copies=True):
     """Writes each line's English to it and to every untranslated line with the same Japanese. Refuses to replace
-    different English unless told to, before anything is written."""
+    different English unless told to, before anything is written. copies=False (--no-copies) writes the named
+    lines only: a field wider than the other copies of its Japanese keeps a longer form (D17)."""
     entries = index()
-    by_jp = {entries[i]["jp"]: en for i, en in new.items()}
+    by_jp = {entries[i]["jp"]: en for i, en in new.items()} if copies else {}
     # copies of a line carry the representative's old English: a fix (--overwrite) replaces them too
     old = {entries[i]["jp"]: entries[i].get("en") for i in new if entries[i].get("en")}
     if not overwrite:
@@ -423,8 +425,8 @@ def main(argv):
                 print(f"{cells(r):3d} |{r}")
         print("\n".join(width_problems(fake | {"jp": text}, text)) or "fits")
         return 0
-    overwrite = "--overwrite" in args
-    names = [a for a in args if a != "--overwrite"]
+    overwrite, copies = "--overwrite" in args, "--no-copies" not in args
+    names = [a for a in args if a not in ("--overwrite", "--no-copies")]
     entries, terms = index(), glossary()
     if cmd == "check" and not names:
         bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
@@ -443,7 +445,7 @@ def main(argv):
         for line in bad:
             print("  " + line)
         if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+            merge(rows, overwrite, copies)
             entries = index()
     return 1 if failed else 0
 

@@ -1465,7 +1465,7 @@
    "id": "EVENT0/ZMAP1@0235B",
    "kind": "line",
    "jp": "狩猟を生業にしている山人です\nわたしは伊万里{wait}",
-   "en": "We're mountain folk who live by\nhunting. I'm Imari.{wait}",
+   "en": "We're hill folk who live by\nhunting. I'm Imari.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1493,14 +1493,14 @@
    "id": "EVENT0/ZMAP1@023DF",
    "kind": "line",
    "jp": "連中に逆らっていいのか？\nまあ、あんたらがほんとうに\nただの山人だとしたらだが{wait}",
-   "en": "Is it wise to defy them? That\nis, if you really are just\nmountain folk.{wait}",
+   "en": "Is it wise to defy them? That\nis, if you really are just hill\nfolk.{wait}",
    "spk": "0D:00D2"
   },
   {
    "id": "EVENT0/ZMAP1@02418",
    "kind": "line",
    "jp": "ただの山人にも、狗根国を\n快く思わない者はいるのですよ{wait}",
-   "en": "Even among plain mountain folk,\nsome don't take kindly to\nKukone.{wait}",
+   "en": "Even among plain hill folk, some\ndon't take kindly to Kukone.{wait}",
    "spk": "02:0024"
   },
   {
@@ -1780,7 +1780,7 @@
    "id": "EVENT0/ZMAP1@02986",
    "kind": "line",
    "jp": "そんな昔のことは忘れたな\n今のわしは山人の里の村長だ\nこの村と仲間を守る義務がある{wait}",
-   "en": "I've long forgotten those days.\nNow I'm chief of this mountain\nvillage.{wait}It's my duty to protect this\nvillage and its people.{wait}",
+   "en": "I've long forgotten those days.\nNow I'm chief of this hill\nvillage.{wait}It's my duty to protect this\nvillage and its people.{wait}",
    "spk": "3D:01EB"
   },
   {
@@ -4167,7 +4167,7 @@
    "id": "EVENT0/ZMAP1@05C3A",
    "kind": "line",
    "jp": "その後、異世界から降臨した\n神の遣いに率いられた人々が\n魔人や魔物と戦い……{wait}",
-   "en": "Then people led by a Messenger\nof the Gods from another world\nfought demons and monsters...{wait}",
+   "en": "Then people led by a Messenger\nof the Gods, who descended from\nanother world,{wait}fought demons and monsters...{wait}",
    "spk": "3C:01E8"
   },
   {
@@ -4293,7 +4293,7 @@
    "id": "EVENT0/ZMAP1@05EE2",
    "kind": "line",
    "jp": "この作り、このデザイン\n当時の技術の粋を集めて作られた\n究極の一品にちがいない{wait}",
-   "en": "This make, this design... Surely\nthe ultimate piece, made with\nthe finest skill of its day.{wait}",
+   "en": "The craftsmanship, the design...{wait}Surely the ultimate piece, made\nwith the finest skill of its\nday.{wait}",
    "spk": "3C:FFFF"
   },
   {
@@ -4356,7 +4356,7 @@
    "id": "EVENT0/ZMAP1@05FDE",
    "kind": "line",
    "jp": "だ、だから\n変なものよ！{wait}",
-   "en": "I-I mean... something weird!{wait}",
+   "en": "I-I told you! Something weird!{wait}",
    "spk": "00:0001"
   },
   {

@@ -475,7 +475,7 @@
   {
    "id": "EVENT@80091D10",
    "jp": "九峪様\n今週は０枚のお札が\n発行できました{wait}",
-   "en": "Kutani-sama, this week we\nwere able to issue\n0 talismans.{wait}",
+   "en": "Kutani-sama, talismans\nissued this week: 0.{wait}",
    "max": 44,
    "refs": [
     "lui@8009EB4C+8009EB50"
@@ -922,7 +922,7 @@
   {
    "id": "EVENT@800924E4",
    "jp": "伝説秘宝地図",
-   "en": "Fabled Map",
+   "en": "Treasure Map",
    "max": 16,
    "refs": [
     "ptr@800BAB2C"
@@ -1979,7 +1979,7 @@
   {
    "id": "EVENT@80093328",
    "jp": "白熊の人形",
-   "en": "Polar Bear",
+   "en": "Bear Doll",
    "max": 12,
    "refs": [
     "ptr@800BACE8"

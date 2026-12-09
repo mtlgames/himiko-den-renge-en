@@ -473,7 +473,7 @@
   {
    "id": "KAKU@80091BFC",
    "jp": "必殺技は無効になります",
-   "en": "Special moves are disabled.",
+   "en": "the special move is cancelled.",
    "max": 24,
    "refs": [
     "ptr@800C187C"
@@ -482,7 +482,7 @@
   {
    "id": "KAKU@80091C14",
    "jp": "ただし最後の攻撃を後列にいる敵に行った場合",
-   "en": "But if the last attack hits a back-row foe,",
+   "en": "But if the last hit is on a back-row foe,",
    "max": 44,
    "refs": [
     "ptr@800C1878"
@@ -491,7 +491,7 @@
   {
    "id": "KAKU@80091C40",
    "jp": "必殺技になります",
-   "en": "it becomes a special move.",
+   "en": "become a special move.",
    "max": 20,
    "refs": [
     "ptr@800C1874"
@@ -500,7 +500,7 @@
   {
    "id": "KAKU@80091C54",
    "jp": "敵のﾋｯﾄｳｪｲﾄがあるうちに特定の順に攻撃をすると",
-   "en": "Hit in set order during enemy hitstun",
+   "en": "Attacks in a set order during hitstun",
    "max": 48,
    "refs": [
     "ptr@800C1870"
@@ -572,7 +572,7 @@
   {
    "id": "KAKU@80091D50",
    "jp": "後列にいる場合必殺技を受けません",
-   "en": "Immune to special attacks in the back row",
+   "en": "Immune to special moves in the back row",
    "max": 36,
    "refs": [
     "ptr@800C1930"
@@ -1996,7 +1996,7 @@
   {
    "id": "KAKU@80092CF4",
    "jp": "金狼牙",
-   "en": "Kinrouga",
+   "en": "Kinroga",
    "max": 8,
    "refs": [
     "ptr@800C3B74"
@@ -2077,7 +2077,7 @@
   {
    "id": "KAKU@80092D48",
    "jp": "赤狼牙",
-   "en": "Sekirouga",
+   "en": "Sekiroga",
    "max": 8,
    "refs": [
     "ptr@800C3A54"
@@ -2439,7 +2439,7 @@
   {
    "id": "KAKU@80092EAC",
    "jp": "村長",
-   "en": "Headman",
+   "en": "Chief",
    "max": 8,
    "refs": [
     "ptr@800C3014"
@@ -2466,7 +2466,7 @@
   {
    "id": "KAKU@80092ED8",
    "jp": "喪素雷打亜",
-   "en": "Moth Raider",
+   "en": "Moth Rider",
    "max": 12,
    "refs": [
     "ptr@800C2FDC"
@@ -2568,7 +2568,7 @@
   {
    "id": "KAKU@80092F58",
    "jp": "黒狼牙",
-   "en": "Kokurouga",
+   "en": "Kokuroga",
    "max": 8,
    "refs": [
     "ptr@800C2EB4"
@@ -2607,7 +2607,7 @@
   {
    "id": "KAKU@80092F84",
    "jp": "白狼牙",
-   "en": "Hakurouga",
+   "en": "Hakuroga",
    "max": 8,
    "refs": [
     "ptr@800C2E74"
@@ -2791,7 +2791,7 @@
   {
    "id": "KAKU@80093054",
    "jp": "魔狼牙",
-   "en": "Marouga",
+   "en": "Maroga",
    "max": 8,
    "refs": [
     "ptr@800C2D34"
@@ -2993,7 +2993,7 @@
   {
    "id": "KAKU@8009314C",
    "jp": "歯牙螺鬼",
-   "en": "Fang Spiral Fiend",
+   "en": "Shigaraki Fang Spiral",
    "max": 12,
    "refs": [
     "ptr@800C2BBC",

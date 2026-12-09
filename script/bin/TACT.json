@@ -81,7 +81,7 @@
   {
    "id": "TACT@80091250",
    "jp": "両部隊の方術耐性を上げる",
-   "en": "Boosts sorcery resistance",
+   "en": "Both sides resist sorcery",
    "max": 28,
    "refs": [
     "ptr@800BC98C"
@@ -1533,7 +1533,7 @@
   {
    "id": "TACT@80093628",
    "jp": "前・次の部隊を捕捉します",
-   "en": "Locks onto prev/next unit",
+   "en": "Targets previous/next unit",
    "max": 28,
    "refs": [
     "lui@800B6EB0+800B6EB4"
@@ -1551,7 +1551,7 @@
   {
    "id": "TACT@80093660",
    "jp": "前・次の部隊に変更します",
-   "en": "selection to prev/next unit",
+   "en": "selection back and forth",
    "max": 28,
    "refs": [
     "lui@800B6F0C+800B6F10"
@@ -1605,7 +1605,7 @@
   {
    "id": "TACT@800936FC",
    "jp": "前・次の敵部隊を捕捉します",
-   "en": "Locks onto prev/next enemy",
+   "en": "Targets previous/next enemy",
    "max": 28,
    "refs": [
     "lui@800B6FC8+800B6FCC"

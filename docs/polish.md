@@ -4,15 +4,15 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 `[x]`: fixed, or `waived: reason`. The release script refuses to run while a line is unticked.
 
 ## b001 (review docs/reviews/b001.review.md)
-- [ ] EVENT0/A_00@00FB1 - "the royal girls" drops "blood"; split the box: "...you'll meet the girls of royal blood!"
-- [ ] EVENT0/A_00@010DB - "can become her" awkward; "Only an exceptional woman recognized by the gods of Yamatai can become the Himiko."
-- [ ] EVENT0/A_00@00C66 - ひみこぉ？ double take: "Himikooo?"
-- [ ] EVENT0/A_00@0141A - "shows up in me" vague: "if a girl's reflected in me"
-- [ ] EVENT0/A_00@012D7 - too formal for Kutani: "I've got no clue."
-- [ ] EVENT0/A_00@00515 - "This make" unnatural: "The craftsmanship, the design..."
-- [ ] EVENT0/A_00@00611 - insistence lost: "I-I told you! Something weird!"
-- [ ] EVENT0/A_00@00D54 - pouty stretch lost: "Geez, you're such a bruuute..."
-- [ ] EVENT0/A_00@0026D - "descended" missing: "a Messenger of the Gods, who descended from another world"
+- [x] EVENT0/A_00@00FB1 - "the royal girls" drops "blood"; split the box: "...you'll meet the girls of royal blood!"
+- [x] EVENT0/A_00@010DB - "can become her" awkward; "Only an exceptional woman recognized by the gods of Yamatai can become the Himiko."
+- [x] EVENT0/A_00@00C66 - ひみこぉ？ double take: "Himikooo?"
+- [x] EVENT0/A_00@0141A - "shows up in me" vague: "if a girl's reflected in me"
+- [x] EVENT0/A_00@012D7 - too formal for Kutani: "I've got no clue."
+- [x] EVENT0/A_00@00515 - "This make" unnatural: "The craftsmanship, the design..."
+- [x] EVENT0/A_00@00611 - insistence lost: "I-I told you! Something weird!"
+- [x] EVENT0/A_00@00D54 - pouty stretch lost: "Geez, you're such a bruuute..."
+- [x] EVENT0/A_00@0026D - "descended" missing: "a Messenger of the Gods, who descended from another world"
 
 ## Wave 1 reviews (Minor sections of each report; tick each line inside the report's list as you go)
 - [ ] docs/reviews/b002.review.md Minors (b002-b004, 16)
@@ -59,6 +59,13 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] docs/reviews/b113.review.md Minors (b113-b115, 66)
 - [ ] docs/reviews/b116.review.md Minors (b116-b118, 15; plus a Tenmoku voice row for docs/style-reference.md)
 - [ ] docs/reviews/b119.review.md Minors (b119-b121, 57)
+
+## EXE/overlay and fix-batch reviews (Important fixes merged as b177/b178, session 31)
+- [ ] docs/reviews/b122.review.md Minors (b122-b124, 20)
+- [ ] docs/reviews/b125.review.md Minors (b125-b127, 13)
+- [ ] docs/reviews/b128.review.md Minors (b128-b130, 22)
+- [ ] docs/reviews/b131.review.md Minors (b131-b133, 13)
+- [ ] docs/reviews/b134.review.md Minors (b134, 1)
 
 ## Sweeps
 - [ ] `~` for ～ (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters

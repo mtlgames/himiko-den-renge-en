@@ -1,0 +1,216 @@
+"""Polish pass (docs/polish.md): turn each review report's Minor findings into a fix batch a translator agent edits.
+
+    python -X utf8 tools/polish.py prep [REPORT ...]        one fix batch per unticked report line in docs/polish.md
+    python -X utf8 tools/polish.py sweep FINDINGS.md REGEX [--field en|jp|id]   one fix batch of the lines matching
+    python -X utf8 tools/polish.py rename Old=New ...       one fix batch renaming every line (D14/D16 rulings)
+    python -X utf8 tools/polish.py dispatch bNNN ... [--jobs 2] [--model opus]   translator agents (docs/polish-brief.md)
+
+prep writes, per report, work/tl/bNNN.tsv (the lines its Minors name, batch format), work/tl/bNNN.cur.tsv (their
+current English as a translator would write it) and work/tl/polish/bNNN.md (the report's Minor section), numbering on
+from the last batch; work/tl/polish/map.tsv records report -> batch. Ids come from full ids in the Minor section and
+from bare offsets (`041F3`) matched against the batches the polish.md line names. dispatch runs the plugin's
+translator agent on each (tools/tl_dispatch.py machinery); then `batches.py check`/`merge bNNN --overwrite` yourself
+and tick the polish.md line.
+"""
+import argparse
+import re
+import shutil
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import batches as B  # noqa: E402
+import tl_dispatch as T  # noqa: E402
+
+ROOT = B.ROOT
+POLISH = ROOT / "docs/polish.md"
+OUT = B.TL / "polish"
+FULL_ID = re.compile(r"\b[A-Z][A-Z0-9_]*(?:/[A-Z0-9_]+)*@[0-9A-Fa-f]{4,8}(?:\.\d+)?")
+BARE = re.compile(r"(?<![@0-9A-Za-z_])@?([0-9A-F]{5}|8[0-9A-F]{7})(?:\.\d+)?(?![0-9A-Za-z])")  # 041F3, `, @031B6`
+
+
+def batch_names(spec):
+    """'b113-b115' / 'b005, b006, b008' -> names."""
+    names = []
+    for a, b in re.findall(r"b(\d{3})(?:-b(\d{3}))?", spec):
+        names += [f"b{n:03d}" for n in range(int(a), int(b or a) + 1)]
+    return names
+
+
+def report_lines():
+    """(report path, batches named, polish.md line) per unticked report line."""
+    for line in POLISH.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"- \[ \] (docs/reviews/\S+\.review\.md) Minors \(([^)]*)\)", line)
+        if m:
+            yield ROOT / m[1], batch_names(m[2]), line
+
+
+def minor_section(text):
+    m = re.search(r"^#+ *Minor.*?$(.*?)(?=^#+ |\Z)", text, re.S | re.M)
+    return m[1].strip() if m else ""
+
+
+def latest_out():
+    """id -> the newest translator cell (the highest batch's .out.tsv that holds it)."""
+    cell = {}
+    for p in B.existing():
+        out = p.with_name(p.stem + ".out.tsv")
+        if out.exists():
+            for r in B.read_tsv(out):
+                cell[r[0]] = "\t".join(r[1:])
+    return cell
+
+
+def current(entry, cell):
+    """The English as a translator cell: the newest .out.tsv cell if it still gives the stored text, else the
+    stored text unwrapped (wrap rows joined by spaces, choice options by ' / ')."""
+    en = entry.get("en", "")
+    if cell is not None and B.to_stored(entry, cell) == en:
+        return cell
+    if B.form_of(entry) == "dlg":
+        return "{wait}".join(" ".join(box.split("\n")) for box in en.split("{wait}"))
+    if B.form_of(entry) == "choice":
+        return " / ".join(en.split("\n"))
+    return en.replace("\n", "\\n")
+
+
+def ids_for(minors, names, entries):
+    """The translated ids a Minor section names: full ids, FILE@OFF short forms (the named batches' line first,
+    else every disc's copy) and bare offsets in the named batches."""
+    pool = [r[0] for b in names if (B.TL / f"{b}.tsv").exists() for r in B.read_tsv(B.TL / f"{b}.tsv")]
+    tail = lambda x: x.rsplit("/", 1)[-1].upper()  # noqa: E731
+    ids = []
+    for i in FULL_ID.findall(minors):
+        if i in entries:
+            ids.append(i)
+        else:
+            ids += [x for x in pool if tail(x) == i.upper()] or [x for x in entries if tail(x) == i.upper()]
+    for off in BARE.findall(minors):
+        ids += [i for i in pool if re.fullmatch(re.escape(off) + r"(?:\.\d+)?", i.split("@")[1], re.I)]
+    return list(dict.fromkeys(i for i in ids if entries[i].get("en")))
+
+
+def prep(only):
+    entries = B.index()
+    cells = latest_out()
+    OUT.mkdir(parents=True, exist_ok=True)
+    mp = OUT / "map.tsv"
+    done = {r[0] for r in B.read_tsv(mp)} if mp.exists() else set()
+    n = max((int(p.stem[1:]) for p in B.existing()), default=0)
+    rows = []
+    for report, names, _ in report_lines():
+        rel = report.relative_to(ROOT).as_posix()
+        if rel in done or (only and report.name not in only and rel not in only):
+            continue
+        minors = minor_section(report.read_text(encoding="utf-8"))
+        ids = ids_for(minors, names, entries)
+        if not ids:
+            print(f"{rel}: no ids found, nothing written")
+            continue
+        n += 1
+        name = f"b{n:03d}"
+        write_batch(name, ids, f"# Minor findings from {rel} (batches {' '.join(names)})\n\n{minors}\n",
+                    entries, cells)
+        rows.append(f"{rel}\t{name}\t{len(ids)}")
+        print(f"{rel} -> {name}: {len(ids)} lines")
+    with mp.open("a", encoding="utf-8", newline="\n") as f:
+        f.writelines(r + "\n" for r in rows)
+
+
+def write_batch(name, ids, findings, entries, cells):
+    tsv = [f"{i}\t{B.speaker(entries[i])}\t{B.form_of(entries[i])}\t{B.limit_label(entries[i])}\t"
+           f"{B.shown(entries[i]['jp'])}" for i in ids]
+    (B.TL / f"{name}.tsv").write_text("\n".join(tsv) + "\n", encoding="utf-8", newline="\n")
+    cur = [f"{i}\t{current(entries[i], cells.get(i))}" for i in ids]
+    (B.TL / f"{name}.cur.tsv").write_text("\n".join(cur) + "\n", encoding="utf-8", newline="\n")
+    (OUT / f"{name}.md").write_text(findings, encoding="utf-8", newline="\n")
+    B.write_terms(name)
+
+
+def sweep(findings_path, pattern, field):
+    """One fix batch of every translated line whose `field` (en or jp) matches the regex; the findings file says
+    what to do with them. Identical Japanese is listed once."""
+    entries, cells = B.index(), latest_out()
+    seen, ids = set(), []
+    for i, e in entries.items():
+        if e.get("en") and re.search(pattern, i if field == "id" else e.get(field, "")) and e["jp"] not in seen:
+            seen.add(e["jp"])
+            ids.append(i)
+    if not ids:
+        return print("no lines match")
+    n = max(int(p.stem[1:]) for p in B.existing()) + 1
+    OUT.mkdir(parents=True, exist_ok=True)
+    write_batch(f"b{n:03d}", ids, Path(findings_path).read_text(encoding="utf-8"), entries, cells)
+    print(f"b{n:03d}: {len(ids)} lines")
+
+
+def run(name, model):
+    prompt = f"Read docs/polish-brief.md and follow it for fix batch {name}."
+    exe = shutil.which("claude") or sys.exit("claude not on PATH")
+    cmd = [exe, "-p", "--agents", str(T.REPORTS / "agents.json"), "--agent", "translator", "--model", model,
+           "--permission-mode", "dontAsk", "--allowedTools", "Read(./**)", "Glob(./**)", "Grep(./**)",
+           "Edit(work/tl/**)", "Bash(python -X utf8 tools/batches.py check:*)",
+           "Bash(python -X utf8 tools/batches.py fit:*)"]
+    r = subprocess.run(cmd, input=prompt.encode("utf-8"), cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    (OUT / f"{name}.report.md").write_bytes(f"# {name} (exit {r.returncode})\n\n".encode() + r.stdout)
+    ok = T.passes(name)
+    print(f"{name}: exit {r.returncode}, {'passing' if ok else 'FAILING'}", flush=True)
+    return ok
+
+
+def rename(pairs):
+    """A rename ruling (D14, D16): one fix batch of every line whose English has an OLD name as a word (every
+    copy listed, since copies may differ by field), its .out.tsv written with NEW; merge it with
+    `--overwrite --no-copies`. A pair `rouga=roga` with no capital also matches inside words."""
+    entries, cells = B.index(), latest_out()
+    subs = []
+    for p in pairs:
+        old, new = p.split("=", 1)
+        pat = re.compile(rf"\b{re.escape(old)}\b") if old[0].isupper() else re.compile(re.escape(old))
+        subs.append((pat, new))
+    ids = [i for i, e in entries.items() if e.get("en") and any(p.search(e["en"]) for p, _ in subs)]
+    if not ids:
+        return print("no lines match")
+    n = max(int(p.stem[1:]) for p in B.existing()) + 1
+    name = f"b{n:03d}"
+    OUT.mkdir(parents=True, exist_ok=True)
+    write_batch(name, ids, f"# Rename ({' '.join(pairs)}): generated by polish.py rename\n", entries, cells)
+    rows = []
+    for i in ids:
+        en = current(entries[i], cells.get(i))
+        for p, new in subs:
+            en = p.sub(new, en)
+        rows.append(f"{i}\t{en}")
+    (B.TL / f"{name}.out.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+    print(f"{name}: {len(ids)} lines; check, then merge {name} --overwrite --no-copies")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["prep", "sweep", "rename", "dispatch"])
+    ap.add_argument("names", nargs="*")
+    ap.add_argument("--jobs", type=int, default=2)
+    ap.add_argument("--model", default="opus")
+    ap.add_argument("--field", default="en", choices=["en", "jp", "id"])
+    a = ap.parse_args()
+    if a.cmd == "prep":
+        return prep(set(a.names))
+    if a.cmd == "sweep":
+        return sweep(*a.names, a.field)
+    if a.cmd == "rename":
+        return rename(a.names)
+    T.REPORTS.mkdir(parents=True, exist_ok=True)
+    T.agent_file()
+    todo = [b for b in a.names if not T.passes(b)]
+    print(f"{len(todo)} fix batches, {a.jobs} at a time", flush=True)
+    with ThreadPoolExecutor(a.jobs) as pool:
+        ok = sum(pool.map(lambda b: run(b, a.model), todo))
+    print(f"ALL DONE: {ok}/{len(todo)} passing")
+    return 0 if ok == len(todo) else 1
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.exit(main())

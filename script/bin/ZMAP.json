@@ -560,7 +560,7 @@
   {
    "id": "ZMAP@80091C64",
    "jp": "を\n持っていきなさい{wait}",
-   "en": ".\nTake them with you.{wait}",
+   "en": ".\nThey're all yours.{wait}",
    "max": 24,
    "refs": [
     "lui@800A5834+800A583C"
@@ -1987,7 +1987,7 @@
   {
    "id": "ZMAP@8009283C",
    "jp": "天光還",
-   "en": "Heaven's Ray",
+   "en": "Heaven Ring",
    "max": 8,
    "refs": [
     "ptr@800C9520",
@@ -2359,7 +2359,7 @@
   {
    "id": "ZMAP@80092A74",
    "jp": "白熊の人形",
-   "en": "Polar Bear",
+   "en": "Bear Doll",
    "max": 12,
    "refs": [
     "ptr@800C947C"
@@ -3524,7 +3524,7 @@
   {
    "id": "ZMAP@800932F4",
    "jp": "伝説秘宝地図",
-   "en": "Fabled Map",
+   "en": "Treasure Map",
    "max": 16,
    "refs": [
     "ptr@800C97EC"
