@@ -10,7 +10,9 @@
 prep writes, per report, work/tl/bNNN.tsv (the lines its Minors name, batch format), work/tl/bNNN.cur.tsv (their
 current English as a translator would write it) and work/tl/polish/bNNN.md (the report's Minor section), numbering on
 from the last batch; work/tl/polish/map.tsv records report -> batch. Ids come from full ids in the Minor section and
-from bare offsets (`041F3`) matched against the batches the polish.md line names. dispatch runs the plugin's
+from bare offsets (`041F3`) matched against the batches the polish.md line names. A story report line
+(`- [ ] docs/reviews/story/CHAPTER.md Minors (story)`) takes offsets in the chapter's own file plus their copies on
+the other discs, and a chapter's _pN reports share one batch. dispatch runs the plugin's
 translator agent on each (tools/tl_dispatch.py machinery); then `batches.py check`/`merge bNNN --overwrite` yourself
 and tick the polish.md line.
 """
@@ -42,11 +44,46 @@ def batch_names(spec):
 
 
 def report_lines():
-    """(report path, batches named, polish.md line) per unticked report line."""
+    """(report path, batches named, polish.md line) per unticked report line. A story report
+    (`docs/reviews/story/CHAPTER.md Minors (story)`) names no batches: None."""
     for line in POLISH.read_text(encoding="utf-8").splitlines():
         m = re.match(r"- \[ \] (docs/reviews/\S+\.review\.md) Minors \(([^)]*)\)", line)
         if m:
             yield ROOT / m[1], batch_names(m[2]), line
+        m = re.match(r"- \[ \] (docs/reviews/story/\S+\.md) Minors \(story\)", line)
+        if m:
+            yield ROOT / m[1], None, line
+
+
+def story_ids(minors, chapter, entries):
+    """The ids a story report's Minors name: full ids, and offsets (`0x01121`, `@06A42`, `06A42`) in the
+    chapter's own file (EVENT1_FIE_C_02_p3 -> EVENT1/FIE_C_02), then their copies on the other discs."""
+    disc, name = re.sub(r"_p\d+$", "", chapter).split("_", 1)
+    ids = [i for i in FULL_ID.findall(minors) if i in entries]
+    for off in re.findall(r"(?:0x|@|\b)([0-9A-F]{5})\b", minors):
+        if f"{disc}/{name}@{off}" in entries:
+            ids.append(f"{disc}/{name}@{off}")
+    return with_counterparts([i for i in dict.fromkeys(ids) if entries[i].get("en")], entries)
+
+
+def with_counterparts(ids, entries):
+    """ids plus the copy of each in the same-named file on every other disc: the same offset, or where that
+    file is shifted (EVENT2/FIE_C_03), the line with the same Japanese and the same Japanese on each side."""
+    fname = lambda x: x.rsplit("/", 1)[-1].split("@")[0].upper()  # noqa: E731
+    keys = [i for i in entries if entries[i].get("en")]
+    pos = {k: n for n, k in enumerate(keys)}
+    near = lambda i: tuple(entries[keys[p]]["jp"] if 0 <= p < len(keys) and fname(keys[p]) == fname(i)  # noqa: E731
+                           else None for p in (pos[i] - 1, pos[i], pos[i] + 1))
+    out = list(ids)
+    for i in ids:
+        if "/" not in i:  # EXE/overlay strings have no disc copies
+            continue
+        tail = i.split("/", 1)[1]
+        same = [k for k in keys if k.split("/", 1)[-1] == tail and k != i and entries[k]["jp"] == entries[i]["jp"]]
+        have = {i.split("/")[0]} | {k.split("/")[0] for k in same}
+        ctx = near(i)
+        out += same + [k for k in keys if fname(k) == fname(i) and k.split("/")[0] not in have and near(k) == ctx]
+    return list(dict.fromkeys(out))
 
 
 def minor_section(text):
@@ -101,22 +138,31 @@ def prep(only):
     mp = OUT / "map.tsv"
     done = {r[0] for r in B.read_tsv(mp)} if mp.exists() else set()
     n = max((int(p.stem[1:]) for p in B.existing()), default=0)
-    rows = []
+    rows, groups = [], {}
     for report, names, _ in report_lines():
         rel = report.relative_to(ROOT).as_posix()
         if rel in done or (only and report.name not in only and rel not in only):
             continue
         minors = minor_section(report.read_text(encoding="utf-8"))
-        ids = ids_for(minors, names, entries)
+        if names is None:  # story report: one batch per chapter, its _pN parts together
+            ids = story_ids(minors, report.stem, entries)
+            head = f"## {rel} (chapter work/qa/story/chapters/{report.stem}.txt)"
+        else:
+            ids = ids_for(minors, names, entries)
+            head = f"# Minor findings from {rel} (batches {' '.join(names)})"
         if not ids:
             print(f"{rel}: no ids found, nothing written")
             continue
+        g = groups.setdefault(re.sub(r"_p\d+$", "", report.stem) if names is None else rel, [])
+        g.append((rel, ids, f"{head}\n\n{minors}\n"))
+    for parts in groups.values():
         n += 1
         name = f"b{n:03d}"
-        write_batch(name, ids, f"# Minor findings from {rel} (batches {' '.join(names)})\n\n{minors}\n",
-                    entries, cells)
-        rows.append(f"{rel}\t{name}\t{len(ids)}")
-        print(f"{rel} -> {name}: {len(ids)} lines")
+        ids = list(dict.fromkeys(i for _, ii, _ in parts for i in ii))
+        write_batch(name, ids, "\n".join(t for _, _, t in parts), entries, cells)
+        for rel, ii, _ in parts:
+            rows.append(f"{rel}\t{name}\t{len(ii)}")
+            print(f"{rel} -> {name}: {len(ii)} lines")
     with mp.open("a", encoding="utf-8", newline="\n") as f:
         f.writelines(r + "\n" for r in rows)
 
@@ -238,11 +284,6 @@ def fix(fixes_path, findings_path):
     Writes the batch and its .out.tsv; merge it with `--overwrite --no-copies`."""
     entries, cells = B.index(), latest_out()
     tail = lambda x: x.rsplit("/", 1)[-1].upper()  # noqa: E731
-    fname = lambda x: x.rsplit("/", 1)[-1].split("@")[0].upper()  # noqa: E731
-    keys = [i for i in entries if entries[i].get("en")]
-    pos = {k: n for n, k in enumerate(keys)}
-    near = lambda i: tuple(entries[keys[p]]["jp"] if 0 <= p < len(keys) and fname(keys[p]) == fname(i)  # noqa: E731
-                           else None for p in (pos[i] - 1, pos[i], pos[i] + 1))
     rows = []
     for r in B.read_tsv(Path(fixes_path)):
         if not r or not r[0].strip() or r[0].startswith("#"):
@@ -252,10 +293,7 @@ def fix(fixes_path, findings_path):
         if not ids or any(not entries[i].get("en") for i in ids):
             sys.exit(f"{key}: no translated line with that id")
         if key not in entries:  # shifted copies on other discs
-            have = {i.split("/")[0] for i in ids}
-            ctx = near(ids[0])
-            ids += [i for i in keys if fname(i) == fname(ids[0]) and i.split("/")[0] not in have
-                    and near(i) == ctx]
+            ids = with_counterparts(ids[:1], entries)
         rows += [(i, en) for i in ids]
     if len({i for i, _ in rows}) != len(rows):
         sys.exit("an id is listed twice")
