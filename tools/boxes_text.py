@@ -7,7 +7,7 @@
     python -X utf8 tools/boxes_text.py check             # text, then boxes.py on it with docs/boxes.tsv
 
 Groups (docs/boxes.tsv rows): event lines -> `event` (window 2, 32 cells x 3 rows, wraps by itself), choices ->
-`choice` (one row per option), printf left out (op F5 prints to the TTY, never drawn); script/bin strings take their group from docs/bin_groups.tsv (id, group, how: the
+`choice` (op 87, one row per option) or `choice_plate` (op C0, ids `.0 .1 .2`), printf left out (op F5 prints to the TTY, never drawn); script/bin strings take their group from docs/bin_groups.tsv (id, group, how: the
 probe's reading code `pc/ra`, or `hand` with a reason). A bin string with no row is in group `bin:unseen`, which has
 no box row, so boxes.py fails until every string is seen or waived.
 """
@@ -374,6 +374,10 @@ def text_rows():
             if e.get("kind") == "printf":   # op F5 = printf to the TTY (debug), never drawn: docs/re/engine.md
                 continue
             group = "choice" if e.get("kind") == "choice" else "event"
+            if group == "choice" and re.search(r"\.\d$", e["id"]):
+                # op C0: one option per entry (`.0 .1 .2`), drawn on fixed-width plates (docs/boxes.tsv)
+                rows.append((e["id"], "choice_plate", e["jp"], e.get("en", "")))
+                continue
             for k, jp in enumerate(e["jp"].split("\n") if group == "choice" else [e["jp"]]):
                 en = e.get("en", "").split("\n")[k] if group == "choice" and e.get("en") else e.get("en", "")
                 rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, jp, en))

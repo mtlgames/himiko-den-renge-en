@@ -168,3 +168,13 @@ def test_a_hand_row_replaces_the_probe_rows_of_its_string(tmp_path, monkeypatch)
     monkeypatch.setattr(boxes_text, "read_logs", lambda dirs: [(a, "80020000", "s", ())])
     boxes_text.cmd_groups(type("A", (), {"logdir": [], "fresh": True})())
     assert boxes_text.load_groups()[a] == ["my_box"]
+
+
+def test_op_c0_options_are_plates_and_op_87_options_a_box(monkeypatch):
+    """Op C0 (three fixed-width plates, ids `.0 .1 .2`) and op 87 (one centred box, all options in one entry) are
+    different boxes: `choice_plate` and `choice`."""
+    monkeypatch.setattr(boxes_text, "bin_entries", lambda: [])
+    rows = {r[0]: r[1] for r in boxes_text.text_rows()}
+    assert rows["EVENT1/CHR_10@003D9.2"] == "choice_plate"
+    assert rows["EVENT1/CHR_04@03081#opt0"] == "choice"
+    assert rows["EVENT1/CHR_04@03081#opt5"] == "choice"
