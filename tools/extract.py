@@ -42,7 +42,11 @@ DISCS = (1, 2, 3)
 EXE_NAME = {1: "SLPS_018.90", 2: "SLPS_018.91", 3: "SLPS_018.92"}
 EXE_BASE, EXE_HDR = 0x80010000, 0x800
 OVL_BASE = 0x800911B0
-BINS = {"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN",
+# EXE words that look like pointers into an overlay but are not text refs: the overlay table's 8 entry words
+# (0x800528A8 + 36*i + 32; STAFF's 0x800911E8 fell inside a TACT string and a repoint hung the staff roll) and every
+# use of the load base OVL_BASE itself (overlay loader / heap set-up).
+EXE_NOT_REFS = {0x800528A8 + 36 * i + 32 for i in range(8)}
+BINS ={"EXE": None, "EVENT": "EVENT.BIN", "ZMAP": "ZMAP.BIN", "TACT": "TACT.BIN", "KAKU": "KAKU.BIN",
         "GRED": "GRED.BIN", "OPENING": "OPENING.BIN", "STAFF": "STAFF.BIN", "TCCMN": "TACTDATA/TCCMN.LZD"}
 UNUSED = {"GRED"}  # developer graphics editor, no loader found (docs/re/text.md)
 TCCMN_BASE = 0x800C0468      # verified: TCCMN@800CEA72 (時増期丙) read there in a real battle (battle_n_move RAM)
@@ -196,7 +200,8 @@ def bin_strings(name, t, exe_refs=None):
     if name != "EXE":  # the EXE's own code may point into the overlay area too
         exe_base, exe, _ = bin_data("EXE", t)
         for a, r in (exe_refs or ref_sites(exe_base, exe)).items():
-            if base <= a < base + len(data):
+            r = [x for x in r if int(x.split("@")[1].split("+")[0], 16) not in EXE_NOT_REFS]
+            if base <= a < base + len(data) and a != OVL_BASE and r:
                 refs.setdefault(a, []).extend("exe:" + x for x in r)
     found = {}
     skip = set()  # bytes of waived strings

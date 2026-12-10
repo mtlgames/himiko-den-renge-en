@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; session 47).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; session 48).
 - **Session 47 (phase 8):** **VLZ encoder** `tools/vlzenc.py` (format read from EXE 0x8001B330: `docs/re/graphics.md`
   §VLZ format; Python decoder matches the EXE; all 770 disc-1 VLZ blocks re-encode to the same pixels/CLUT, never
   larger, same history length; `tests/test_vlz.py`). Group `vlz` in `tools/gfx.py` (`gfx/vlz.tsv`: file, hex offset +
@@ -13,8 +13,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   f28800, disc 2). `build.stage` now fills sectors a shrunk file frees with a dummy (they were raw zero sectors).
   All 3 discs built, check green (69 tests; the log shows "Windows fatal exception: access violation" lines from
   unicorn during tests, which still pass). Readings to confirm: game-over names Kaisei (回青), Jakatsu (蛇渇).
-- **Resume here (phase 8, session 48+):** (1) **open bug 2 below (staff1 hangs on the disc-1 build)**: fix it, then
-  the credits shots. (2) Shots of the other game-over cards (4 more reasons: the run that loses by time, or poke the
+- **Session 48 (phase 8):** **open bug 2 fixed** (staff1 hang): the extractor had taken EXE words pointing into the
+  overlay area for TACT text refs; one was the overlay table's STAFF entry word 0x800529C4 (= 0x800911E8, inside
+  TACT@800911D4), so relocating the "string" TACT@800911E8 repointed STAFF's entry to 0x800923B7 and the CPU ran
+  garbage (disc 3 too, but its staff3 warp worked by luck of the bytes there). Found with `tools/lua/probe_trace.lua`
+  (new: first hits of a PC list, `--var 'PCS="ADDR,.."'`). `extract.EXE_NOT_REFS` drops the 8 table entry words and
+  the load base; TACT.json lost its 6 `exe:` refs and the bogus entry; `test_no_exe_ref_into_overlay_table`. The
+  overlay table is now identical to the original on all 3 discs. `warp.py --cue` (new) boots any experiment image
+  (a padded original data track ran the roll fine: the CD-DA track shift was not the cause). Credits English in game:
+  `docs/screenshots/phase8/credits_1.png`, `credits_2.png`, `credits_end.png` (staff1 f16200/f27900/f29100; roll
+  ~f10500-29100, then the clear-save screen). All 3 discs built, check green (70 tests), smoke ok.
+- **Resume here (phase 8, session 49+):** (1) staff3 credits shot on disc 3 (slot 437). (2) Shots of the other game-over cards (4 more reasons: the run that loses by time, or poke the
   card index) and of KSSTATE2 (the duel result falls between shots at f27360-27420 of `game_over`: re-run with
   `--shot-every 10`, or `--as`). (3) Rest of VLZ (graphics.md §Still to do): KSSTATE (気 防 攻 中, コンボ可, status
   kanji), KSSTATE2's 9 glowing status kanji (速遅元疲鋭鈍硬軟封: decide abbreviations; same set in KSSTATE), KSP000,
@@ -660,14 +669,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      warp's timeout). Until then the evmode1 probe runs to f10450. Likely the same: `n0_2` (disc 3 N0) under
      `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
-  2. **staff1 hangs on the disc-1 build** (session 47): `warp.py staff1 --build` logs `warp f9279` and then the
-     emulator stops producing frames after f9300, before STAFF.BIN (overlay 7) is in RAM; on `rom/` it logs
-     `loaded f9366 ovl 7` and runs on. staff3 on the disc-3 build loads (`loaded f9343`). Not STAFF.CHM: a disc-1
-     build without `gfx/staff.tsv` hangs the same way; not the freed sector (dummy added, still hangs). Lead: disc 1
-     is the only disc with CD-DA (tracks 2-3) and its data track grew 11,308 sectors (relocated EVE files), so the
-     audio tracks start later; no hard-coded MSF/LBA of track 2/3 found in the EXE or overlays (only odd-offset
-     coincidences). Next: probe under `--debugger` (CD commands / the STAFF.BIN load), or build with the relocated
-     files packed into free room so the data track keeps its size, and see if the hang follows the track shift.
+  2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;

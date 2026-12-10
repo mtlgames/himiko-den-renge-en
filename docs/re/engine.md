@@ -38,7 +38,9 @@
   (`docs/screenshots/phase5/`), so the menu drawers take ASCII like the event box.
 - The linker shares string tails: `TACT@800911E8` (する) is the last 4 bytes of `TACT@800911D4`. A string inside
   the one before it is skipped by the marker (it shows the tail of its parent's marker); it can't take its own
-  English in place.
+  English in place. (Session 48: TACT@800911E8 was never a string: its only ref was the EXE overlay table's STAFF
+  entry word 0x800529C4 = 0x800911E8; repointing it hung the staff roll. `extract.EXE_NOT_REFS` drops the 8 table
+  entry words and the load base 0x800911B0 from the EXE's refs into overlays; the entry is gone.)
 - String drawer EXE 0x8001CA44(x, y, colour, a3): a3 is a pointer to a list of string pointers, not a string, and
   the map lists do not go through it. Probe `tools/lua/probe_strings.lua` (read breakpoints over the string
   ranges, LuaJIT: keep addresses positive) logs the first read of each string start per caller `ra`;

@@ -9,10 +9,7 @@
    "en": "Sends both units far apart",
    "max": 28,
    "refs": [
-    "ptr@800BC9A8",
-    "exe:ptr@80010020",
-    "exe:ptr@80011BD8",
-    "exe:lui@8002EE00+8002EE04"
+    "ptr@800BC9A8"
    ]
   },
   {
@@ -31,15 +28,6 @@
    "max": 28,
    "refs": [
     "ptr@800BC9A0"
-   ]
-  },
-  {
-   "id": "TACT@800911E8",
-   "jp": "する",
-   "en": "Does",
-   "max": 8,
-   "refs": [
-    "exe:ptr@800529C4"
    ]
   },
   {
@@ -1515,10 +1503,7 @@
    "en": "Press {12} to select the",
    "max": 28,
    "refs": [
-    "lui@800B6E80+800B6E84",
-    "exe:ptr@800528C8",
-    "exe:ptr@80052910",
-    "exe:ptr@8005297C"
+    "lui@800B6E80+800B6E84"
    ]
   },
   {

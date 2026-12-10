@@ -44,6 +44,19 @@ def test_sjis_codec():
     assert codec.sjis_valid(raw[:-1]) and not codec.sjis_valid(raw)
 
 
+def test_no_exe_ref_into_overlay_table():
+    """The EXE overlay table's entry words are code addresses, never text refs: repointing STAFF's (0x800529C4,
+    taken for TACT@800911E8) hung the disc-1 staff roll (session 48)."""
+    import json
+    import extract
+    for p in (ROOT / "script/bin").glob("*.json"):
+        for e in json.loads(p.read_text(encoding="utf-8"))["lines"]:
+            for r in e.get("refs", []):
+                if r.startswith("exe:"):
+                    a = int(r.split("@")[1].split("+")[0], 16)
+                    assert a not in extract.EXE_NOT_REFS, (e["id"], r)
+
+
 TREES = [ROOT / "work/build" / f"disc{d}" / "tree" for d in (1, 2, 3)]
 
 

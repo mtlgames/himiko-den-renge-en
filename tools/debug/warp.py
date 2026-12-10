@@ -90,7 +90,7 @@ def run(sc, args):
     title = not sc["eve"] and not sc["ovl"] and not sc["sav"]
     load = not sc["eve"] and not sc["ovl"] and not title
     route = "title.txt" if title else "loadgame.txt" if load else "newgame.txt"
-    cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue(disc, args.build)),
+    cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), args.cue or str(cue(disc, args.build)),
            "--out", str(out), "--route", str(ROOT / "tools/routes" / route),
            "--frames", str(frames), "--mash", str(args.mash), "--mash-key", "circle",
            "--shot-every", str(args.shot_every), "--timeout", str(timeout), "--script", str(ROOT / "tools/debug/warp.lua"),
@@ -160,6 +160,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--frames", type=int, help="override every scene's frame count")
     ap.add_argument("--build", action="store_true", help="warp on build/ discs instead of rom/")
+    ap.add_argument("--cue", help="boot this .cue instead (an experiment image; files still from rom/ or --build)")
     ap.add_argument("--state", action="store_true", help="save work/states/<scene>.sstate at the end")
     ap.add_argument("--sav", help="PS1 memory card for slot 1 (overrides the scene's sav column)")
     ap.add_argument("--list", action="store_true")
