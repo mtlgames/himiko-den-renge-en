@@ -76,6 +76,25 @@ def test_chm_build_keeps_evcgdata_layout():
             assert b[i][0] == a[i][0] and b[i][1] <= a[i][1] or b[i][0] >= len(orig)
 
 
+@pytest.mark.parametrize("disc", [1, 3])
+def test_staff_build(disc, monkeypatch):
+    """STAFF.CHM (offset table, no sizes): an empty TSV rebuilds it byte for byte; the full one passes verify_staff
+    (no growth: maybe loaded whole); a block grown past the original is caught."""
+    tree = ROOT / f"work/disc{disc}/tree"
+    if not (tree / "STAFF.CHM").exists():
+        pytest.skip("disc not extracted")
+    orig = (tree / "STAFF.CHM").read_bytes()
+    new = gfx.staff_build(orig)
+    assert gfx.verify("STAFF.CHM", orig, new) == []
+    assert len(gfx.staff_rows()) == 414
+    monkeypatch.setattr(gfx, "staff_rows", lambda: {})
+    assert gfx.staff_build(orig) == orig
+    tab = gfx.staff_table(orig)
+    big = orig + bytes(8)
+    assert gfx.verify("STAFF.CHM", orig, big)                    # grew
+    assert len(tab) == 443
+
+
 def test_every_name_fits_the_bar():
     for idx, _jp, en in gfx.names_rows():
         t = gfx.plate_lettering(en)

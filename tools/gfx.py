@@ -237,7 +237,8 @@ def names_blocks(chm):
 # colour, no rim, e.g. the coloured 一二三 marks of 239; s = scroll: t with each '/' piece a paragraph, word-wrapped
 # to the box, for the 4-bit story scrolls 87/167, which EVENT pans rightward (the image's right end enters first,
 # so their paragraphs are laid out right to left, one box each; graphics.md §Story scrolls); u = o set along the
-# box's height and turned to read top to bottom, for the narrow vertical location strips 222-227/251/253).
+# box's height and turned to read top to bottom, for the narrow vertical location strips 222-227/251/253; q = b
+# set along the box's height and turned to read top to bottom, for 180's white-on-dark columns (翌日 caption, N3)).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
@@ -366,10 +367,10 @@ def letter_card(img, piece, ink=None):
     bx, by, bw, bh = piece["box"]
     text_card = piece["style"] in ("t", "s")
     just = "l" if piece["align"] == "l" and text_card else "c"
-    vert = piece["style"] in ("v", "u")       # set along the box's height, turned to read top to bottom
+    vert = piece["style"] in ("v", "u", "q")  # set along the box's height, turned to read top to bottom
     fw, fh = (bh, bw) if vert else (bw, bh)
     low = 8 if piece["style"] == "u" else 9   # the boss plates' 24 px columns take two lines only at 9
-    t = fit(piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], low, -1),
+    t = fit(piece.get("lines") or piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], low, -1),
             gap=-2 if text_card else 0, just=just, wrap=piece["style"] == "s")
     cov = np.asarray(t.im, float) / 255
     if vert:
@@ -379,7 +380,7 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if text_card:                             # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "s", "d", "b", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "s", "d", "b", "q", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -415,7 +416,7 @@ def render_card_image(blob, pieces):
     pastes = [p for p in pieces if p["style"] == "p"]
     pieces = [p for p in pieces if p["style"] != "p"]
     for p in pieces:
-        if p["style"] in ("t", "s", "b"):
+        if p["style"] in ("t", "s", "b", "q"):
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
@@ -424,7 +425,7 @@ def render_card_image(blob, pieces):
     ink = None
     bgs = []                                  # (rect, background index) of each cleared rect
     for p in pieces:
-        if p["style"] not in ("t", "s", "b"):
+        if p["style"] not in ("t", "s", "b", "q"):
             continue
         x, y, ww, hh = p["erase"]
         vals, cnt = np.unique(idx[y:y + hh, x:x + ww], return_counts=True)
@@ -442,7 +443,7 @@ def render_card_image(blob, pieces):
         pink = ink
         if p["style"] in ("d", "n", "v"):     # the darkest colour of the Japanese ink
             pink = tuple(sub[sub.sum(axis=1).argmin()])
-        if p["style"] == "b":                 # the brightest colour of the Japanese ink (coloured plates)
+        if p["style"] in ("b", "q"):          # the brightest colour of the Japanese ink (coloured plates)
             pink = tuple(sub[sub.sum(axis=1).argmax()])
         if p["style"] == "r":                 # the commonest colour of the coloured ink
             core = sub[(sub.max(axis=1) >= 150) & (sub.max(axis=1) - sub.min(axis=1) >= 100)
@@ -498,6 +499,101 @@ def cards_blocks(chm):
         b = dveb(w, h, mode, clut, pix.tobytes(), blob[12:16])
         out[i] = min(a, b, key=len)
     return out
+
+
+# ---- group: staff (STAFF.CHM credit plates, 192x16 4-bit; graphics.md §Credits) ----
+#
+# STAFF.CHM is not a CHM of (offset, size) pairs: it is a u32 offset table (443 slots: 20 illustrations 160x168,
+# slot 20 the 完 card 88x88, slots 30-442 one 192x16 plate each; slots 0/11/21-29 share one block), then the DVE
+# blocks back to back. gfx/staff.tsv: slot, jp, en, style (cards styles: b = name on black, w = heading on its
+# green glow); the whole plate is the erase rect, the English is centred in it.
+
+STAFF = GFX / "staff.tsv"
+
+
+def staff_table(data):
+    n = struct.unpack_from("<I", data, 0)[0] // 4
+    return list(struct.unpack_from("<%dI" % n, data, 0))
+
+
+def staff_blocks_of(data):
+    """{offset: block} for every distinct offset in the table (a block runs to the next one)."""
+    offs = sorted(set(staff_table(data))) + [len(data)]
+    return {o: data[o:offs[k + 1]] for k, o in enumerate(offs[:-1])}
+
+
+def staff_rows():
+    rows = [l.rstrip("\n").split("\t") for l in STAFF.open(encoding="utf-8")][1:]
+    for r in rows:
+        assert len(r) == 4, r
+    return {int(r[0]): dict(jp=r[1], en=r[2], style=r[3]) for r in rows if r[2]}
+
+
+STAFF_SEAL = (18, 18, 38, 34)   # the 完 card's kanji, inside its red seal (centre ~36,35, radius ~31)
+STAFF_SIZE = 11   # 12 grew the archive by 4 KB (it must not grow); 11 is near the Japanese plates' own height
+
+
+def staff_render(blob, row):
+    w, h = struct.unpack_from("<2H", blob, 4)
+    if w == 192:    # a plate: one line, '/' is text here (A/R Studio)
+        piece = dict(jp=row["jp"], en=row["en"], lines=[row["en"]], erase=(0, 0, w, h), box=(1, 0, w - 2, h),
+                     align="c", size=STAFF_SIZE, style=row["style"])
+    else:           # the 完 card (88x88, white brush on a red seal): '/' breaks lines, inside the seal only
+        piece = dict(jp=row["jp"], en=row["en"], erase=STAFF_SEAL, box=STAFF_SEAL, align="c", size=16,
+                     style=row["style"])
+    w, h, mode, clut, pix = render_card_image(blob, [piece])
+    raw = pack4(pix.tobytes()) if not mode else pix.tobytes()
+    return dve.encode(w, h, mode, clut, raw, blob[12:16])
+
+
+def staff_build(data):
+    """STAFF.CHM with every staff.tsv slot's plate relettered: blocks rewritten in their original order, the table
+    pointed at the new offsets (shared blocks stay shared)."""
+    tab = staff_table(data)
+    blocks = staff_blocks_of(data)
+    new = {}
+    for slot, row in staff_rows().items():
+        o = tab[slot]
+        assert tab.count(o) == 1, f"staff slot {slot} shares its block"
+        new[o] = staff_render(blocks[o], row)
+    out = bytearray(len(tab) * 4)
+    where = {}
+    for o in sorted(blocks):
+        if len(out) < o and not where:          # keep the original header padding
+            out += bytes(o - len(out))
+        b = new.get(o, blocks[o])
+        b += bytes(-len(b) % 4)
+        where[o] = len(out)
+        out += b
+    struct.pack_into("<%dI" % len(tab), out, 0, *(where[o] for o in tab))
+    return bytes(out)
+
+
+def verify_staff(rel, orig, new):
+    """STAFF.CHM: same slot count and sharing, untouched slots byte for byte, relettered ones decode to the same
+    size/mode/CLUT, and the file does not grow (it is under WHOLE_MAX: maybe loaded whole)."""
+    ta, tb = staff_table(orig), staff_table(new)
+    if len(ta) != len(tb):
+        return [f"{rel}: {len(tb)} slots, original {len(ta)}"]
+    errs = []
+    if len(new) > len(orig):
+        errs.append(f"{rel}: grew from {len(orig)} to {len(new)} bytes")
+    if [ta.index(o) for o in ta] != [tb.index(o) for o in tb]:
+        errs.append(f"{rel}: slot sharing changed")
+    ba, bb = staff_blocks_of(orig), staff_blocks_of(new)
+    for i, (oa, ob) in enumerate(zip(ta, tb)):
+        x, y = ba[oa], bb[ob]
+        if x == y or x.rstrip(b"\0") == y.rstrip(b"\0"):
+            continue
+        try:
+            w, h, m, clut, _ = dve.decode_raw(x)
+            w2, h2, m2, clut2, _ = dve.decode_raw(y)
+        except Exception as e:  # noqa: BLE001 - any decoder fault is a broken block
+            errs.append(f"{rel} slot {i}: does not decode ({e})")
+            continue
+        if (w, h, m, clut) != (w2, h2, m2, clut2):
+            errs.append(f"{rel} slot {i}: size/mode/CLUT changed")
+    return errs
 
 
 GROUPS = {"names": ("NAMEDATA.CHM", names_blocks, NAMES),
@@ -789,6 +885,8 @@ def patches(disc, tree, prior=None):
         repl.setdefault(rel, {}).update(new)
     for rel, r in repl.items():
         out[rel] = chm_build((tree / rel).read_bytes(), r)
+    if STAFF.exists() and (tree / "STAFF.CHM").exists():
+        out["STAFF.CHM"] = staff_build((tree / "STAFF.CHM").read_bytes())
     rel = exe_name(tree)
     exe = bytearray(prior.get(rel) or (tree / rel).read_bytes())
     for off, b in loading_patch((tree / rel).read_bytes()).items():
@@ -802,6 +900,8 @@ def patches(disc, tree, prior=None):
 def verify(rel, orig, new):
     """Problems with a rebuilt archive: entry count, untouched entries byte for byte, replaced entries decode to the
     original's size, mode and CLUT, and the file does not grow (the loader's buffer is unchecked)."""
+    if rel.endswith("STAFF.CHM"):
+        return verify_staff(rel, orig, new)
     errs = []
     a, b = chm_entries(orig), chm_entries(new)
     if len(a) != len(b):
@@ -840,6 +940,9 @@ def preview(groups):
         if name == "seals":
             seals_preview(tree)
             continue
+        if name == "staff":
+            staff_preview(tree)
+            continue
         rel, make, _ = GROUPS[name]
         orig = (tree / rel).read_bytes()
         new = chm_build(orig, make(orig))
@@ -868,6 +971,38 @@ def preview(groups):
             sheet = sheet.resize((sheet.width * 2, sheet.height * 2), Image.NEAREST)
             sheet.save(d / "compare.png")
         print(f"{name}: {len(pairs)} images -> {d}  ({len(orig)} -> {len(new)} bytes)")
+
+
+def staff_preview(tree):
+    """work/gfx/out/staff/compare_N.png: original | English per plate, 2x, 60 plates a page."""
+    from PIL import Image
+    orig = (tree / "STAFF.CHM").read_bytes()
+    new = staff_build(orig)
+    ta, tb = staff_table(orig), staff_table(new)
+    ba, bb = staff_blocks_of(orig), staff_blocks_of(new)
+    d = OUT / "staff"
+    d.mkdir(parents=True, exist_ok=True)
+    pairs = []
+    for s in sorted(staff_rows()):
+        row = []
+        for blob in (ba[ta[s]], bb[tb[s]]):
+            w, h, m, clut, raw = dve.decode_raw(blob)
+            pix = raw if m else bytes(v for b in raw for v in (b & 15, b >> 4))
+            to_rgb_png(w, h, pix, clut, d / "_tmp.png")
+            row.append(Image.open(d / "_tmp.png").convert("RGB"))
+        pairs.append((s, row))
+    for page in range(0, len(pairs), 60):
+        chunk = pairs[page:page + 60]
+        W = max(a.width + b.width for _, (a, b) in chunk) + 4
+        H = sum(max(a.height, b.height) + 2 for _, (a, b) in chunk)
+        sheet = Image.new("RGB", (W, H), (60, 0, 60))
+        y = 0
+        for _, (a, b) in chunk:
+            sheet.paste(a, (0, y))
+            sheet.paste(b, (a.width + 4, y))
+            y += max(a.height, b.height) + 2
+        sheet.resize((W * 2, H * 2), Image.NEAREST).save(d / f"compare_{page // 60 + 1}.png")
+    print(f"staff: {len(pairs)} plates -> {d}  ({len(orig)} -> {len(new)} bytes)")
 
 
 def seals_preview(tree):
@@ -916,7 +1051,7 @@ def main():
     ap.add_argument("groups", nargs="*")
     a = ap.parse_args()
     if a.cmd == "preview":
-        preview(a.groups or list(GROUPS) + ["seals"])
+        preview(a.groups or list(GROUPS) + ["seals", "staff"])
         return 0
     return check()
 

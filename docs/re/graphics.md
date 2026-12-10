@@ -121,10 +121,26 @@ Japanese paragraph, laid right to left. In game: `docs/screenshots/phase8/scroll
 background card shown first (222/74, 223-224/93, 226-227/98, 251-253/209, 41/40, 101/100, 103/102, 129/128,
 159/158, 161/160, 163/162, 174/173, 176/175). Columns come from the scripts' 9B ops (B_00, C_00, N3, ZMAP1; 174
 and 176 measured from the filler): every column is lettered on its own, turned to read top to bottom (style u).
-In game: `docs/screenshots/phase8/strips.png` (scenes `strip_N`). Not done: 180 (翌日 狗根国軍から 天目の姿が
-消えた, tiles out of order) and 225 (320x239). Session 44: omake event-art menus 649-663 (style n, grow 2), 239's
+In game: `docs/screenshots/phase8/strips.png` (scenes `strip_N`). 180 (session 46) is the same kind: N3 0x1723
+(disc 3) shows card 523, `9A 0 0 180`, then four 9B columns (u 0/24/40/64, widths 24/16/24/24, heights
+48/112/88/56) read right to left: 翌日 / 狗根国軍から / 天目の姿が / 消えた, white on a flat dark ground (style q: b
+turned vertical): "Next day, / Tenmoku was gone / from the Kukone / army."; in game `strip_180.png` (scene
+`strip_180`). 225 (320x239) is Himiko's portrait with no text: kept. Session 44: omake event-art menus 649-663 (style n, grow 2), 239's
 coloured 一二三 marks -> coloured 1 2 3 (style c: coloured ink told from the wood by hue); scenes evcg_649/653/660/239. Calling the
 ZMAP1 tutorial sections straight from a warp (`s0x0=07 lo hi`) stalls the emulator, hence the OMAKE_B route.
+
+## Credits (STAFF.CHM, session 46)
+
+Not a (offset, size) CHM: a u32 offset table of 443 slots, then DVE blocks back to back. Slots 0-19 and 21-29 are
+160x168 illustrations (0/11/21-29 share one block; disc 3's differ), slot 20 the 完 card (88x88 red seal), slots
+30-442 one 192x16 4-bit plate per credit line (white Mincho on black; the green glow behind headings is drawn
+separately). Disc 3 differs only in the illustrations and slot 437 (編曲 白川 雅, re-encoded), so the same TSV serves
+every disc. `gfx/staff.tsv` (slot, jp, en, style): `gfx.staff_build` reletters each plate (style b, PT Sans Bold
+11, whole plate) and rewrites the blocks in order, the table re-pointed; `gfx.verify_staff` (via `gfx.verify`)
+checks slots, sharing, untouched blocks, size/mode/CLUT and that the file does not grow (size 12 grew it by 4 KB).
+English: roles in English, names given-name first (D1) in Hepburn (D2), cast as "Role: Actor" with the glossary's
+role names; readings of real names are best guesses where no romanisation is published (list in `docs/polish.md`).
+Dump plates with `tools/staff_dump.py SLOT..`. Scene `staff1` plays the roll.
 
 ## Still to do (later phases)
 

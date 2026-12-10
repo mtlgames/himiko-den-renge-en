@@ -324,3 +324,7 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 ## Graphics minors (session 45)
 - [ ] EVCG 163 (Kirara's boss plate, C_00 disc 3): 16 px columns: 九洲占領軍 is "Occupation Army" (flagged: no room for "Kyushu"), 四天王 "Big Four", 月影将軍 two lines at 9 px (hard to read, `docs/screenshots/phase8/strips.png`). Options: wider columns (patch C_00's 9B w/x args and re-cut the art) or accept
 - [ ] Boss plates use "Big Four" for 四天王 (glossary allows it) because "Four Heavenly Kings" does not fit a 20-32 px column; check it reads well next to the dialogue's usage
+
+## Credits (session 46, `gfx/staff.tsv`)
+- [ ] Credit name readings are best guesses where no published romanisation was checked (real staff; D2 Hepburn): uncertain ones are 80 畔 大 (Dai Aze), 81 吉原 恒朗 (Tsuneaki), 89 音宮 つばさ (Tsubasa Otomiya, Himiko's voice), 96 芝原 チャコ (Chako Shibahara), 166 岩舘 伴泰, 192 輿石 豪士, 233 小森 佳容, 248/262 繁沢 敬二, 256 伊井 蔵, 277 銅玄 直也, 296 英里泰 ミクダナー (Eritai Mikudana), 331 川 保行, 386 片岳 大, 428/437 白川 雅 (Masashi). Companies: 65 ジークス (Zeeks), 307 文成動画 (Bunsei Doga), 308 サムタック企画, 390 ソーファイブ (So Five). Check against a published credit list if one turns up.
+- [ ] Credit plates are PT Sans Bold 11 against the original's thin Mincho: a regular weight (PT Sans Regular, OFL) would match better if the archive size still fits (12 bold grew it by 4 KB).
