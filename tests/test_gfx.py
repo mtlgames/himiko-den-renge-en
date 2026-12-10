@@ -37,6 +37,12 @@ def test_groups_rebuild_and_verify():
             assert new != orig
         elif rel in gfx.vlz_files():          # VLZ images (tests/test_vlz.py)
             assert gfx.verify_vlz(rel, orig, new) == []
+        elif rel in gfx.VLZ_EMBED:            # EVENT.BIN: only its VLZ block changes, and it still decodes
+            spans = gfx.vlz_spans(rel, orig)
+            diff = [i for i in range(len(orig)) if orig[i] != new[i]]
+            assert diff and all(any(a <= i < b for a, b in spans) for i in diff)
+            for a, b in spans:
+                assert gfx.verify_vlz(rel, orig[a:b], new[a:b]) == []
         else:                                 # the EXE: only the loading images' pixels change
             spans = gfx.loading_spans(orig)
             diff = [i for i in range(len(orig)) if orig[i] != new[i]]

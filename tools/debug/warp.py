@@ -83,7 +83,7 @@ def run(sc, args):
     # wall-clock limit: ~10 fps floor, since 6 parallel jobs run well under 60 fps
     timeout = max(400, frames // 10)
     tree = Tree(disc, args.build)
-    out = ROOT / "work/qa/warp" / (args.as_ or sc["scene"])
+    out = ROOT / "work/qa" / args.root / (args.as_ or sc["scene"])
     # No eve and no ovl: a load scene. The route loads the card's first save; the poke column is then what must
     # hold in RAM after the load (warp.lua EXPECT), not something to write.
     # No card either: a title scene. Cold boot to the title logo (tools/routes/title.txt), then the PRESS route.
@@ -171,6 +171,8 @@ def main():
     ap.add_argument("--debugger", action="store_true", help="emu.py --debugger (interpreter; probes with breakpoints)")
     ap.add_argument("--as", dest="as_", help="output dir name under work/qa/warp (one scene; for trying --var PRESS=..."
                     " variants side by side); not written to summary.tsv")
+    ap.add_argument("--root", default="warp", help="output root under work/qa (default warp; the screen tour uses"
+                    " tour for the build and tour_jp for the original)")
     args = ap.parse_args()
     rows = load_scenes()
     if args.list:
@@ -195,7 +197,7 @@ def main():
         return 0 if r[1] == "ok" else 1
     with ThreadPoolExecutor(args.jobs) as ex:
         res = list(ex.map(lambda s: run(s, args), todo))
-    summ = ROOT / "work/qa/warp/summary.tsv"
+    summ = ROOT / "work/qa" / args.root / "summary.tsv"
     old = {}
     if summ.exists():
         for line in summ.read_text(encoding="utf-8").splitlines()[1:]:

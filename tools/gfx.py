@@ -661,17 +661,46 @@ def vlz_pack(data, repl):
     return bytes(out)
 
 
+# Executables with a VLZ block inside (EVENT.BIN 0x28468: the council money plate, [bag] digits 枚). The block is
+# rewritten in place over the text build's copy of the file, zero-filled to the original block's size; romdiff
+# allows exactly those bytes (vlz_spans) and build.verify_bins checks the block decodes to the same size and CLUT.
+VLZ_EMBED = {"EVENT.BIN"}
+
+
 def vlz_files():
-    return {rel for rel, _ in vlz_rows()} if VLZ_TSV.exists() else set()
+    """Files rebuilt whole as VLZ packs (the embedded ones are checked by vlz_spans instead)."""
+    return {rel for rel, _ in vlz_rows()} - VLZ_EMBED if VLZ_TSV.exists() else set()
 
 
-def vlz_patch(tree):
-    """{disc path: new bytes} for every file in gfx/vlz.tsv."""
+def vlz_spans(rel, orig):
+    """[(start, end)] of the VLZ blocks gfx/vlz.tsv rewrites in place in an executable."""
+    import vlzenc
+    if rel not in VLZ_EMBED or not VLZ_TSV.exists():
+        return []
+    return [(off, off + vlzenc.block_size(orig[off:])) for r, off in vlz_rows() if r == rel]
+
+
+def vlz_patch(tree, prior=None):
+    """{disc path: new bytes} for every file in gfx/vlz.tsv (`prior`: the text build's copies of embedded files)."""
+    import vlzenc
     by_file = {}
     for (rel, off), pieces in vlz_rows().items():
         data = (tree / rel).read_bytes()
         by_file.setdefault(rel, {})[off] = vlz_render(data[off:], pieces)
-    return {rel: vlz_pack((tree / rel).read_bytes(), r) for rel, r in by_file.items()}
+    out = {}
+    for rel, r in by_file.items():
+        orig = (tree / rel).read_bytes()
+        if rel not in VLZ_EMBED:
+            out[rel] = vlz_pack(orig, r)
+            continue
+        buf = bytearray((prior or {}).get(rel) or orig)
+        for off, blk in r.items():
+            n = vlzenc.block_size(orig[off:])
+            assert len(blk) <= n, f"vlz: {rel}@{off:#x} grew from {n} to {len(blk)} bytes"
+            assert buf[off:off + n] == orig[off:off + n], f"vlz: {rel}@{off:#x} already patched by the text build"
+            buf[off:off + n] = blk + bytes(n - len(blk))
+        out[rel] = bytes(buf)
+    return out
 
 
 def verify_vlz(rel, orig, new):
@@ -1114,7 +1143,7 @@ def patches(disc, tree, prior=None):
     if SEALS.exists():
         out.update(seals_patch(tree))
     if VLZ_TSV.exists():
-        new = vlz_patch(tree)
+        new = vlz_patch(tree, prior)
         assert not set(new) & set(out), "vlz: a file another group already patches"
         out.update(new)
     return out

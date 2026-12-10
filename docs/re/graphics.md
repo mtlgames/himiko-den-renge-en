@@ -171,8 +171,9 @@ count, size and CLUT, file not larger). Done: the five game-over cards (GAMEOVER
 
 - Tour-based check at the marker build (phase 5/8): every screen whose Japanese did not change is either in this
   list or font text. Runtime-drawn labels in the overlays (menus built from the font) are text work.
-- Which VRAM slot / palette each element uses. VLZ rows still Japanese: KAKU KSSTATE/KSSTATE2/KSP000 (duel UI),
-  PUPPET HMK_EQP/HMK_NAI/HMK_PREZ (ZMAP/ETC.DAT 0x3060/0x10140/0x15C10 done session 51, D24: style a on 0x10140
+- Which VRAM slot / palette each element uses. VLZ rows done since: KAKU KSSTATE/KSSTATE2/KSP000 (duel UI),
+  PUPPET HMK_EQP/HMK_NAI/HMK_PREZ and EVENT.BIN 枚 (session 52, D25; EVENT.BIN's block rewritten in place:
+  `gfx.VLZ_EMBED`, romdiff span `gfx.vlz_spans`) (ZMAP/ETC.DAT 0x3060/0x10140/0x15C10 done session 51, D24: style a on 0x10140
   because inpainted style w grew the block past the original and ETC.DAT may not grow; style h = pixel font on a
-  textured ground, ground voted from mid-tone colours only), EVENT.BIN 枚 (in place: EVENT.BIN
-  is also text-patched), OPENING0 disclaimer (check it is reachable).
+  textured ground, ground voted from mid-tone colours only). Still Japanese: OPENING0 disclaimer (check it is
+  reachable).

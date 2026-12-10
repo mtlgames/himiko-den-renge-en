@@ -116,6 +116,11 @@ def verify_bins(disc, tree, out, logs=None):
     import gfx  # the loading images' pixels (tools/gfx.py, group "loading")
     spans.setdefault(EXE_NAME[disc], []).extend(gfx.loading_spans((tree / EXE_NAME[disc]).read_bytes()))
     errs = []
+    for rel in gfx.VLZ_EMBED & set(out):  # VLZ blocks rewritten in place inside an executable (gfx.vlz_patch)
+        orig = (tree / rel).read_bytes()
+        for lo, hi in gfx.vlz_spans(rel, orig):
+            spans.setdefault(rel, []).append((lo, hi))
+            errs += [f"disc{disc} {b}" for b in gfx.verify_vlz(f"{rel}@{lo:#x}", orig[lo:hi], out[rel][lo:hi])]
     for rel, new in sorted(out.items()):
         if rel.endswith(".EVE"):
             errs += [f"disc{disc} {rel}: {b}" for b in eve_structure(tree / rel, new)]
@@ -293,12 +298,22 @@ def main():
     check_rom.check()
     want = original_sha1()
     differ = []
+    # build/build.sha1: every built track's SHA-1 (sha1sum format), the --build file of the visual-QA manifest
+    # (qa_gate.py records one file's hash; this one changes whenever any disc does).
+    stamp = ROOT / "build" / "build.sha1"
+    sums = {}
+    if stamp.exists():
+        for ln in stamp.read_text(encoding="utf-8").splitlines():
+            sha, name = ln.split("  ", 1)
+            sums[name] = sha
     for disc in args.disc or (1, 2, 3):
         for orig, sha in build(disc):
             same = sha == want[orig.name]
             print(f"build/{orig.name}  {sha}  {'identical' if same else 'changed'}")
+            sums[orig.name] = sha
             if not same:
                 differ.append(orig.name)
+    stamp.write_text("".join(f"{sums[n]}  {n}\n" for n in sorted(sums)), encoding="utf-8")
     if args.verify and differ:
         sys.exit(f"not identical: {differ}")
 
