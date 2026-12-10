@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, TACT seals/banners; session 45).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits; session 46).
+- **Session 46 (phase 8):** EVCG 180 found (N3 0x1723, disc 3: card 523 + `9A` + four `9B` columns; new card style
+  q = b turned vertical, white on a flat dark ground): "Next day, / Tenmoku was gone / from the Kukone / army." in
+  game `docs/screenshots/phase8/strip_180.png` (scene `strip_180`). 225 is Himiko's portrait, no text (kept).
+  **Credits (item 2) done in data:** STAFF.CHM is a u32 offset table (443 slots), not a CHM (`docs/re/graphics.md`
+  §Credits); group `staff` (`gfx/staff.tsv`, 413 plates + the 完 card "The End"; `gfx.staff_build`,
+  `verify_staff` in `gfx.verify`, test `test_staff_build` discs 1/3; `tools/staff_dump.py SLOT..`). PT Sans Bold 11
+  (12 grew the archive by 4 KB; it must not grow). Readings to confirm: `docs/polish.md` §Credits. TACT unit seals:
+  still no screen found (tutorial menu/defeat runs and the default `tact` battle run 40k frames: no engagement,
+  no seal; TCFILE.DAT names only HMS*.TIM, nothing names NME/NMP: find their loader in TACT.BIN or drive two
+  units into contact). Check green (66 tests).
 - **Session 45 (phase 8):** story scrolls 87 and 167 found (op `9E 08` / `9E 07`, task 21, hex literals 0x57/0xA7;
   pan rightward, right end first: `docs/re/graphics.md` §Story scrolls): `gfx.render_card_image` takes 4-bit cards,
   new card style s (word-wrapped paragraph boxes, right to left); English in game `scroll_87.png`, `scroll_167.png`
@@ -10,7 +20,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   163/174/176 (op 9A load + 9B per column; each uses its background card's CLUT): style u (o turned vertical), one
   row per column; all 16 in game `docs/screenshots/phase8/strips.png` (scenes `strip_N`, drawn at test positions over
   their own background card). 163's tiny column is a polish line. All 3 discs built, check green (64 tests).
-- **Resume here (phase 8, session 46+):** EVCG 180 (88x112, 翌日 / 狗根国軍から / 天目の姿が / 消えた, tiles stored
+- **Resume here (phase 8, session 47+):** credits in-game shot (not taken in s46: the run was stopped by the host
+  for low memory before its first frame): `build.py` all discs first (build/ disc 1 predates the "The End" card),
+  then `warp.py staff1 --build --frames 60000 --shot-every 300` (the roll starts near f10500), zoomed shots into
+  `docs/screenshots/phase8/credits_*.png`, and staff3 on disc 3 (slot 437); VLZ (item 4: write the VLZ encoder,
+  decoder EXE 0x8001B330, test by unicorn round trip like `dve.py`; OPENING 18 incl. prologue cards + game over,
+  KAKU 16 incl. KSSTATE2 消耗率/敗北, PUPPET 13, ZMAP 4, EVENT.BIN 1); the TACT seal screen; then the rest of the
+  phase-8 list (screen tour + visual QA sheets via review_agent.py, inkbox, stress saves, textcover).
+- **(done s46 but the seal shot) was: Resume here (phase 8, session 46+):** EVCG 180 (88x112, 翌日 / 狗根国軍から / 天目の姿が / 消えた, tiles stored
   out of order: find its 9A/9B or loader caller and how the tiles are laid out) and 225 (320x239: look at it first);
   find the TACT screen that shows a unit seal and shoot it; then STAFF.CHM credits (item 2), VLZ (item 4), then the
   rest of the phase-8 list (screen tour + visual QA sheets via review_agent.py, inkbox, stress saves, textcover).
