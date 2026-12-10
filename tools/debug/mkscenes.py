@@ -99,6 +99,15 @@ for _name, _aim, _cmd, _note in (
          "6 circle;150 -;300 -", "battle_e_kaku run on: every duel lost -> game over (滅, 耶麻台国復興の夢はついえた)")):
     HAND.append((_name, 2, 1, "", "", {"battle_e_kaku": 20000, "game_over": 26500}.get(_name, 16000), "v0.5=4660",
                  _ATK + _aim + _GO + _cmd, "work/saves/edit_rich.mcd", _note))
+# battle_n_move with 九峪 given abilities and spells (docs/re/flow.md "Battle generals"; held from the first frame:
+# poked after the battle starts is too late): the command cross's 方術 (right) list of TCCMN ability names.
+_SKILLS = ("!v0.70=3,0x80053797=0,0x80053798=12,0x80053799=24,0x8005379A=51,0x8005379B=57,0x8005379C=54,"
+           "0x8005379D=40,0x8005391F=32,0x80053920=36,0x80053921=33,0x80053922=45,0x80053923=42,0x80053924=39,"
+           "0x80053925=40;")
+HAND.append(("battle_skill", 2, 1, "", "", 16000, "v0.5=4660", _SKILLS + _ATK + "20 up" + _GO.split("@")[0]
+             + "@+0x800608E0=3;300 -;300 -;6 start;300 -;6 circle;90 -;6 right;30 -;6 circle;120 -;6 down;30 -;"
+             "6 down;30 -;6 down;30 -", "work/saves/edit_rich.mcd",
+             "real TACT battle, 九峪 with abilities: 方術 list (TCCMN ability names) and help lines"))
 # Disc 1 map tutorial (ZMAP1, New Game state): wait for its 移動先 prompt (ZMAP prompt flag 0x800BE288 = 1, index
 # 0x800D0AE8 = 0), move the cursor from 隠れ里 to the right-hand node, circle; the tutorial then starts the practice
 # TACT battle (練習面). Circle on the unit opens the command cross 情報 (up) 道具 (left) 移動 (centre) 方術 (right)

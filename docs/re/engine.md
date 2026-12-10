@@ -48,14 +48,15 @@
   drawn, per caller chain; `tools/glyphscan.py` decodes a tour's logs (marker tour: `warp.py --all --build
   --debugger --probe tools/lua/probe_glyph.lua`). Text drawn as graphics does not pass through it.
 
-## Relocated strings (phase 7, session 34; static analysis, not yet seen in game)
+## Relocated strings (phase 7, session 34; seen in game session 35: EVENT, ZMAP, TACT, KAKU warps on the build)
 
 - `insert.bin_patches`: a string longer than its room moves (`tools/relocplan.py` dry-runs it, `--tsv` lists the
   new addresses). Room = the whole slot of every moved string + the tail of every shrunk one (coalesced), plus RAM
   past the file end for EVENT (to its heap 0x800DD000), KAKU (to 0x800D99D0, the next heap base in its table EXE
   0x80011BC8; entry 2's heap base, EXE word 0x80011BDC = KAKU's old end, is moved past the growth) and ZMAP (to
   0x800D5900; its first own reference past its end is 0x800D59F0). `strrefs.ref_index` finds no other reference
-  into those ranges. **Check in game**: the overlay loader must take the longer files (a warp per overlay).
+  into those ranges. The loader takes the longer files (session 35: e_00_0, tact_tut_menu, battle_n_move with
+  the 方術 list, battle_e_kaku, menu_map_items warped on the build, all ran through).
 - References rewritten: `ptr` words (the word must hold the old address), `exe:` words queued to the EXE (built
   last), lui pairs: the low half always; the lui only when it feeds that one instruction (`_lui_own`: nothing
   between reads rt or branches, except a branch whose delay slot is L; after L, rt is rewritten before any read).
@@ -64,7 +65,8 @@
 - 4-aligned (the copy routine, e.g. ZMAP 0x800A358C, takes a word path when both ends are aligned); unaligned only
   when no aligned gap is left.
 - TACT can't grow (its unit table 0x800C6C70 starts at its file end), so it compacts (`COMPACT`: every translated
-  string with in-file refs moves). It is still ~160 bytes short: see `docs/status.md`.
+  string with in-file refs moves); every TACT string places.
+- TCCMN (LZSS, no pointers into it) is rebuilt instead: `insert.tccmn_rebuild` (`docs/re/text.md` TCCMN).
 
 ## Disc layout: grown files
 

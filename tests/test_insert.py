@@ -104,6 +104,43 @@ def test_bin_patches_marker_in_place():
     z = out["ZMAP.BIN"]
     assert z[0x8009125C - 0x800911B0:][:4] == b"Z1.a"     # ZMAP entry 1, 攻撃: 4 bytes in place
 
+@pytest.mark.skipif(not (DISC1 / "ZMAP.BIN").is_file(), reason="disc 1 not unpacked")
+def test_tccmn_rebuild():
+    """Identity without texts; with the English, every name reads back through the header and offset tables, the
+    fields after each name are unchanged, and battle-map names fit the 16-byte plate copy at 0x800BEAB0."""
+    import struct
+    dec = insert.lzd.decompress((DISC1 / "TACTDATA/TCCMN.LZD").read_bytes())[0]
+    assert insert.tccmn_rebuild(dec, {}) == dec
+    doc = dict(insert.bin_docs())["TCCMN"]
+    texts = {int(e["id"].split("@")[1], 16) - 0x800C0468: (insert.codec.sjis_encode(e["jp"]),
+                                                             insert.codec.sjis_encode(e["en"]))
+             for e in doc["lines"] if e.get("en")}
+    assert texts
+    new = insert.tccmn_rebuild(dec, texts)
+
+    def records(d):
+        out = []
+        for k in (3, 4):
+            off, size = struct.unpack_from("<2I", d, 0x0C + 8 * k)
+            total, n = struct.unpack_from("<2H", d, off)
+            assert total == size and off % 4 == 0
+            offs = struct.unpack_from(f"<{n}H", d, off + 4)
+            for o, end in zip(offs, list(offs[1:]) + [size // 2]):
+                rec = d[off + 2 * o:off + 2 * end]
+                nl = rec.index(b"\0")
+                out.append((k, off + 2 * o, rec[:nl], rec[(nl + 2) & ~1:]))
+        return out
+
+    old, got = records(dec), records(new)
+    assert [r[3] for r in old] == [r[3] for r in got]
+    s3 = struct.unpack_from("<I", dec, 0x0C + 8 * 3)[0]
+    assert new[0x34:s3] == dec[0x34:s3] and new[:0x24] == dec[:0x24]  # sections 0-2 and their header entries
+    for (k, o, jp, _), (_, _, name, _) in zip(old, got):
+        assert name == texts.get(o, (jp, jp))[1]
+        if k == 4:
+            assert len(name) <= 15, name
+
+
 def test_bin_patches_relocates_with_refs():
     """A string longer than its room moves and its references follow (INSERT_BINS keeps TCCMN out: phase 7)."""
     import os

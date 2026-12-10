@@ -27,7 +27,14 @@ records with a name pointer) and from +0xEAAC the battle-map records (u16 offset
 fields each; 無し, 練習面, 隠れ里１ .. 暗黒神殿; the current battle's name is copied to 0x800BEAB0 for the top-left
 plate). All kanji: the kana-requiring run scan missed them (checked: every other binary's kanji-only runs are noise).
 Extracted as `script/bin/TCCMN.json` (82 strings, ids = RAM address), written back re-encoded by `tools/lzd.py`.
-Names grow only by rewriting the records (map: and the offset table) or repointing the RAM table (phase 7). The
+**Layout (session 35, verified in game):** header u32 1, u32 0x0C, u32 5, then 5 (offset, size) pairs; sections 3
+(abilities, +0xE5BC) and 4 (maps, +0xEAAC) each start u16 byte size, u16 count, u16 record offsets in halfwords.
+TACT's CMNDATA init (0x800A36BC) unpacks the file into a scratch buffer (`[0x800BCFBC] - 0x20000 - size`), turns the
+section offsets into pointers (0x80093860) and copies each section into the heap (malloc 0x80095eac, memcpy
+0x8002fe94): 0x800CEA24 is that heap copy, not a fixed load address, so the file may grow.
+`insert.tccmn_rebuild` rewrites both sections with the English names (+90 bytes); the 方術 list and the map plate
+show them on the build. Map names go to a 16-byte buffer at 0x800BEAB0 (next variable 0x800BEAC0): at most 15
+bytes (`tests/test_insert.py`). The
 other LZD files hold no text (all decompressed and scanned). `GRED.BIN` is a
 developer graphics editor (ランダム作成, セーブ, ロード, スケール; no code references found, likely unused). The
 OPENING.BIN/STAFF.BIN runs are noise.

@@ -407,6 +407,20 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
             orig = lzd.decompress(orig)[0]
         data = bytearray(orig)
         base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
+        if name == "TCCMN":
+            texts = {}
+            for k, e in enumerate(doc["lines"]):
+                if e.get("status") == "unused" or (lo_hi and not lo_hi[0] <= k < lo_hi[1]):
+                    continue
+                text = overrides.get(e["id"]) if e["id"] in overrides else (
+                    bin_marker(e, f"{BIN_TAG[name]}{k}") if mode == "marker" else e.get("en") or None)
+                if text is not None:
+                    texts[int(e["id"].split("@")[1], 16) - base + foff] = (codec.sjis_encode(e["jp"]),
+                                                                         codec.sjis_encode(text))
+            data = tccmn_rebuild(orig, texts)
+            if data != orig:
+                out[rel] = lzd.compress(data)
+            continue
         addr = lambda o: o - foff + base  # noqa: E731
         written_to, parent = -1, None
         free, movers, pinned = [], [], set()
@@ -520,6 +534,63 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
         if data != orig:
             out[rel] = lzd.compress(bytes(data)) if name in LZD_BINS else bytes(data)
     return out
+
+
+# TCCMN (decompressed): u32 1 (tables), u32 0x0C (table offset), u32 5 (entries), then at 0x0C one (offset, size)
+# pair per section. TACT
+# (CMNDATA init, 0x800A36BC) unpacks it into a scratch buffer, turns the offsets into pointers (0x80093860) and copies
+# each section into the heap (0x80095eac + 0x8002fe94), so nothing points at fixed places inside the file. Sections
+# 3 (方術 abilities) and 4 (battle maps) hold the text: u16 byte size, u16 record count, u16 record offsets in
+# halfwords from the section start, then records: name + NUL padded to even, then fixed fields.
+TCCMN_TEXT = (3, 4)
+TCCMN_GROW = 0x400          # sanity bound on growth (the scratch buffer sits under [0x800BCFBC] - 0x20000)
+
+
+def tccmn_rebuild(dec, texts):
+    """Rewrite TCCMN's text sections with new names. `texts`: file offset of a record's name -> (jp bytes, new
+    bytes). Sections keep their order; the header gets the new offsets and sizes."""
+    one, at, count = struct.unpack_from("<3I", dec, 0)
+    assert (one, at) == (1, 0x0C), (one, at)
+    secs = [list(struct.unpack_from("<2I", dec, at + 8 * k)) for k in range(count)]
+    assert all(secs[k][0] + secs[k][1] <= secs[k + 1][0] for k in range(count - 1)) and TCCMN_TEXT == (3, 4) \
+        and count == 5 and secs[4][0] + secs[4][1] == len(dec), secs
+    out = bytearray(dec[:secs[3][0]])
+    used = set()
+    for k in TCCMN_TEXT:
+        off, size = secs[k]
+        out += bytes(-len(out) % 4)
+        sec = dec[off:off + size]
+        total, n = struct.unpack_from("<2H", sec, 0)
+        offs = list(struct.unpack_from(f"<{n}H", sec, 4))
+        assert total == size and offs[0] * 2 == 4 + 2 * n, (k, total, size, offs[0])
+        body = bytearray()
+        new_offs = []
+        for o, end in zip(offs, offs[1:] + [size // 2]):
+            rec = sec[2 * o:2 * end]
+            nl = rec.index(b"\0")
+            room = (nl + 2) & ~1
+            jp, new = texts.get(off + 2 * o, (rec[:nl], rec[:nl]))
+            if jp != rec[:nl]:
+                raise ValueError(f"TCCMN {off + 2 * o:#x}: disc bytes differ from script/bin")
+            if b"\0" in new:
+                raise ValueError(f"TCCMN {off + 2 * o:#x}: NUL inside a name")
+            used.add(off + 2 * o)
+            new_offs.append((4 + 2 * n + len(body)) // 2)
+            body += new + bytes(((len(new) + 2) & ~1) - len(new)) + rec[room:]
+        new_size = 4 + 2 * n + len(body)
+        if new_size > 0xFFFF:
+            raise ValueError(f"TCCMN section {k}: {new_size} bytes")
+        secs[k] = [len(out), new_size]
+        out += struct.pack(f"<2H{n}H", new_size, n, *new_offs) + body
+    out += bytes(-len(out) % 4)
+    missing = set(texts) - used
+    if missing:
+        raise ValueError(f"TCCMN: no record name at {sorted(hex(m) for m in missing)}")
+    if len(out) - len(dec) > TCCMN_GROW:
+        raise ValueError(f"TCCMN grows {len(out) - len(dec)} bytes (bound {TCCMN_GROW})")
+    for k, (o, s) in enumerate(secs):
+        struct.pack_into("<2I", out, at + 8 * k, o, s)
+    return bytes(out)
 
 
 def _exe_in_place(doc, overrides):
