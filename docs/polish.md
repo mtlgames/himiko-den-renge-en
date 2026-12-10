@@ -66,6 +66,8 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [x] docs/reviews/b128.review.md Minors (fix batch b190, report work/tl/polish/b190.report.md; b128-b130, 22)
 - [x] docs/reviews/b131.review.md Minors (fix batch b191, report work/tl/polish/b191.report.md; b131-b133, 13)
 - [x] docs/reviews/b134.review.md Minors (fix batch b192, report work/tl/polish/b192.report.md; b134, 1)
+- [ ] docs/reviews/b175.review.md Minors (b175-b177, 12; its 2 Importants fixed in b294, session 34)
+- [ ] docs/reviews/b178.review.md Minors (b178-b180, 3)
 
 ## Sweeps
 - [x] `~` for ～ (b193 by agent, b195; 0 `~` left in shipped English) (b053 review, Important there): the punctuation map allows `~` only for ♪; ～ is stretched letters
