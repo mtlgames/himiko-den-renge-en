@@ -8,8 +8,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   garbled ASCII, and castle-name mode words ("Hisakajima Castle") overran the 20-cell slot line. Title strings back
   to Japanese, mode word left out of it, old `run_order` patch removed (that code is the card title, not the list),
   slot line `%-10s .. C%02d` with the list copy widened to 21, the save-only castle table drops "Castle". English QA
-  cards `work/saves/{base_n0,edit_ok,stress_max}_en.mcd`; menu_save re-toured (tour, tour/stress) with them, not
-  yet re-reviewed.
+  cards `work/saves/{base_n0,edit_ok,stress_max}_en.mcd`; menu_save re-toured (tour, tour/stress) with them and
+  reviewed ok. Gate `vqa.py check`: **13 not ok** (7 red 対: game_over/vqa_4,6,7, game_over_3/vqa_6,7,
+  game_over_4/vqa_4,6,7; 3 staff band: e_00_h03/vqa_16, e_00_h04/vqa_10,11; omake_0 + title FMV credits).
+  Check green (72 tests), smoke ok. Next: the Resume list below, minus the save title.
 - **Session 55 (phase 8):** (1) Re-toured the s54 fixes (c_14_2, c_15_2, evmode3, fie_c_02/04/05_2): all ok.
   (2) **"Kutan" fixed:** ZMAP name records carry a plate size byte (docs/re/engine.md §Name plates), still the kanji
   count; `insert.zmap_plates` (called in `build.patches`, spans in `build.ASM_RANGES`, test in test_insert) sets it
