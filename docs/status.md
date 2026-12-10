@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; session 52).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; original-disc tour 280/280, build tour 96/280; session 53).
+- **Session 53 (phase 8):** tours only: `tour_jp` finished (280/280), build tour 96/280, then stopped again for low
+  memory (BLOCKING under Waiting on the user). Resume list below is unchanged.
 - **Session 52 (phase 8):** (1) **Council menu art English (D25)** in `gfx/vlz.tsv`: PUPPET HMK_NAI (menu plates
   Equip/Gifts/Heart Mirror/Info/Save/End, money plate 枚 dropped, date plate 年/月 -> "／", 週 dropped), HMK_EQP
   (Remove, Equip tab, ATK/DEF/AGI cells, Attack/Defense/Agility), HMK_PREZ (Gifts), and EVENT.BIN's money plate
@@ -770,13 +772,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
   3. (fixed session 50: the VLZ encoder dropped the UAD sprite-rect table; see Session 50.)
 - **Waiting on the user:**
-  - BLOCKING (session 52): Claude Code twice stopped the background emulator tours "because the system is running
-    low on memory" (6 jobs, then 3 jobs; ~4.7 GB of 15.8 GB free with no emulator running, so other programs hold
+  - BLOCKING (session 52, again session 53): Claude Code stops emulator tours "because the system is running
+    low on memory" (6 jobs, then 3 jobs; ~4.5 GB of 15.8 GB free with no emulator running, so other programs hold
     most of it), and its notice forbids the agent restarting them. Phase 8's screen tour, visual QA and stress runs
     all need these runs. To unblock, do one of: start Claude Code with `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`
-    in its environment (setting it from a shell command does nothing), free host memory, or tell the agent to run
-    the tours in the foreground at `--jobs 2`. State: `work/qa/tour_jp` holds 161 of 280 original-disc scenes; the
-    build re-tour (build 55ad493d..) and stress runs did not start (command list in Session 52 below).
+    in its environment (setting it from a shell command does nothing), free host memory, or tell the agent to keep
+    going. Session 53 ran foreground batches at `--jobs 3`, each under the 10-minute tool limit (~9 s/scene):
+    `work/qa/tour_jp` is now complete (280/280) and `work/qa/tour` (build 55ad493d.., current HEAD) holds 96/280;
+    one batch overran 10 min, was moved to the background and was stopped there for low memory. Remaining: the
+    build-tour scenes without `after.png` in batches of <=50 (`warp.py <scenes> --build --root tour --jobs 3`),
+    then the stress runs (command list in Session 52 below).
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;
     Biwajima battle maps are "Biwajima Out 1".."6" / "Biwajima Inner" (16-cell "Outer Biwajima 1" hits PUSH START).
