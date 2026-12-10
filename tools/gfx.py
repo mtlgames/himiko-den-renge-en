@@ -260,7 +260,7 @@ PIX = {c: rows.split() for c, rows in {
     "0": "### #.# #.# #.# ###", "1": ".#. ##. .#. .#. ###", "2": "##. ..# .#. #.. ###", "3": "##. ..# .#. ..# ##.",
     "4": "#.# #.# ### ..# ..#", "5": "### #.. ##. ..# ##.", "6": ".## #.. ### #.# ###", "7": "### ..# .#. .#. .#.",
     "8": "### #.# ### #.# ###", "9": "### #.# ### ..# ##.", "+": "... .#. ### .#. ...", "-": "... ... ### ... ...",
-    "!": "# # # . #", ".": ". . . . #", " ": ".. .. .. .. ..",
+    "!": "# # # . #", ".": ". . . . #", " ": ".. .. .. .. ..", "／": "..# ..# .#. #.. #..",  # a slash (plain / splits lines)
     "[": "####### #.....# #.###.# #.###.# .#.#.#. ..#.#.. ...#...",
     "]": ".....## ....### ...###. #.###.. .###... ..#.... .#.#...",
 }.items()}
@@ -271,7 +271,7 @@ def pixel_text(lines):
     import numpy as np
     ims = []
     for line in lines:
-        glyphs = [PIX[c] for c in line.upper()]
+        glyphs = [PIX[c] for c in line.upper()] or [PIX[" "]]   # empty: the rect is only cleared
         h = max(len(g) for g in glyphs)
         w = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
         im = np.zeros((h, w))
@@ -426,7 +426,7 @@ def letter_card(img, piece, ink=None):
     vert = piece["style"] in ("v", "u", "q")  # set along the box's height, turned to read top to bottom
     fw, fh = (bh, bw) if vert else (bw, bh)
     low = 8 if piece["style"] == "u" else 9   # the boss plates' 24 px columns take two lines only at 9
-    if piece["style"] == "m":
+    if piece["style"] in ("m", "h"):
         cov = pixel_text(piece["en"].split("/"))
         assert cov.shape[1] <= bw and cov.shape[0] <= bh, ("does not fit", piece["en"], cov.shape, piece["box"])
     else:
@@ -440,7 +440,7 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if text_card:                             # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "s", "d", "b", "q", "e", "r", "i", "n", "v", "c", "m", "a"):  # no rim: `ink` on ground
+    if piece["style"] in ("t", "s", "d", "b", "q", "e", "r", "i", "n", "v", "c", "m", "h", "a"):  # no rim: `ink` on ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -485,8 +485,9 @@ def render_card_pixels(idx, clut, pieces, clear0=False):
     clear = np.zeros((h, w), bool)
     pastes = [p for p in pieces if p["style"] == "p"]
     pieces = [p for p in pieces if p["style"] != "p"]
+    cleared = ("t", "s", "b", "q", "e", "m", "h", "a")
     for p in pieces:
-        if p["style"] in ("t", "s", "b", "q", "e", "m", "a"):
+        if p["style"] in cleared:
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
@@ -495,15 +496,19 @@ def render_card_pixels(idx, clut, pieces, clear0=False):
     ink = None
     bgs = []                                  # (rect, background index) of each cleared rect
     for p in pieces:
-        if p["style"] not in ("t", "s", "b", "q", "e", "m", "a"):
+        if p["style"] not in cleared:
             continue
         x, y, ww, hh = p["erase"]
         sub = idx[y:y + hh, x:x + ww]
-        if p["style"] in ("e", "m", "a"):     # the ground on the rect's border (the ink fills most of the rect)
+        if p["style"] in ("e", "m", "h", "a"):  # the ground on the rect's border (the ink fills most of the rect)
             sub = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
         if p["style"] == "m":                 # m's ink is the brightest colour: never the ground (うしろ's ink
             lum = pal[sub].astype(int).sum(axis=1)  # covers most of its border)
             sub = sub[lum < lum.max()] if (lum < lum.max()).any() else sub
+        if p["style"] == "h":                 # h: m on a mid-tone textured ground whose border is ground + black
+            lum = pal[sub].astype(int).sum(axis=1)  # shadow: neither a near-black nor a near-white is the ground
+            keep = (lum > 96) & (lum < 600)
+            sub = sub[keep] if keep.any() else sub
         vals, cnt = np.unique(sub, return_counts=True)
         bg = vals[cnt.argmax()]               # the rect's own ground (b plates sit on art)
         img[y:y + hh, x:x + ww] = (0, 0, 0) if clear0 and bg == 0 else pal[bg]
@@ -521,7 +526,7 @@ def render_card_pixels(idx, clut, pieces, clear0=False):
         pink = ink
         if p["style"] in ("d", "n", "v"):     # the darkest colour of the Japanese ink
             pink = tuple(sub[sub.sum(axis=1).argmin()])
-        if p["style"] in ("b", "q", "m", "a"):  # the brightest colour of the Japanese ink (coloured plates)
+        if p["style"] in ("b", "q", "m", "h", "a"):  # the brightest colour of the Japanese ink (coloured plates)
             pink = tuple(sub[sub.sum(axis=1).argmax()])
         if p["style"] == "e":                 # the commonest colour that is not the ground
             g = pal[next(b for r, b in bgs if r == p["erase"])].astype(int)

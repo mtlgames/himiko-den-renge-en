@@ -143,6 +143,13 @@ for _name, _aim, _cmd, _note in (
          "6 circle;150 -;300 -", "battle_e_kaku run on: every duel lost -> game over (滅, 耶麻台国復興の夢はついえた)")):
     HAND.append((_name, 2, 1, "", "", {"battle_e_kaku": 20000, "game_over": 26500}.get(_name, 16000), "v0.5=4660",
                  _ATK + _aim + _GO + _cmd, "work/saves/edit_rich.mcd", _note))
+    if _name == "game_over":
+        # The other four game-over cards: OPENING 0x80094448 picks GAMEOVER.DAT entry (halfword 0x80086048) - 1, which
+        # the loss sets to 1; held from the end of the route, so the card load reads N (run to ~f29000).
+        for _k in range(2, 6):
+            HAND.append((f"game_over_{_k}", 2, 1, "", "", 29000, "v0.5=4660",
+                         _ATK + _aim + _GO + _cmd + f";!0x80086048={_k}", "work/saves/edit_rich.mcd",
+                         f"game_over with GAMEOVER.DAT card {_k} (index poked)"))
 # battle_n_move with 九峪 given abilities and spells (docs/re/flow.md "Battle generals"; held from the first frame:
 # poked after the battle starts is too late): the command cross's 方術 (right) list of TCCMN ability names.
 _SKILLS = ("!v0.70=3,0x80053797=0,0x80053798=12,0x80053799=24,0x8005379A=51,0x8005379B=57,0x8005379C=54,"

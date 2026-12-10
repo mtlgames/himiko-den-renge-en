@@ -2,7 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; KAKU duel HUD art KSSTATE/KSSTATE2/KSP000 in game; session 50).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; session 51).
+- **Session 51 (phase 8):** (1) **Game-over cards all in game:** scenes `game_over_2`..`_5` (mkscenes: the
+  `game_over` route + held poke `!0x80086048=N`; OPENING 0x80094448 picks GAMEOVER.DAT entry halfword
+  0x80086048 - 1), shots `docs/screenshots/phase8/gameover_2..5.png` (f29000). (2) **ZMAP/ETC.DAT map UI (D24)** in
+  `gfx/vlz.tsv`: 0x10140 army plates, Army/Captain/Sorcery/Soldier Info tabs, stat labels (style a: the inpainted
+  style w grew the block 23248 -> 26660 and the build refuses a larger ETC.DAT; a = 20964); 0x15C10 STA/ATK/DEF/AGI;
+  0x3060 date "1 / 4 / 1" and talisman "[icon] 0" (new style h = m with the ground voted from mid-tone colours only;
+  PIX glyph "／" for a slash, since "/" splits lines; empty en clears the rect). In game (build a421863..):
+  `map_info_captain.png`, `map_info_sorcery.png`, `map_info_army.png`, `map_hud_date.png`. Not yet seen in game:
+  the army-name plates (九峪軍団.., a roster screen) and the 0x15C10 STA/ATK panel. (3) **Open bug 1 narrowed**
+  (below). Check green (70 tests), smoke ok.
+- **Resume here (phase 8, session 52+):** (1) find the screens that show ETC.DAT's army plates and the 0x15C10
+  panel (体攻防俊 + 民 meter; 民 kept as an icon row), shoot them. (2) Duel command menu shots (s50 item 1: ATTACK..
+  RETREAT, status cells, COMBO OK, Low Spirit!, FORE/REAR). (3) PUPPET HMK_EQP/NAI/PREZ, EVENT.BIN 枚 (in place;
+  drop it or match D24). (4) TACT seal screen, then the phase-8 list (screen tour + visual QA via review_agent.py,
+  inkbox, stress saves, textcover). N0 council QA is no longer blocked (bug 1 only affects `--debugger` runs).
 - **Session 50 (phase 8):** **open bug 3 fixed.** The VLZ header word 0x3C (VLZ2 and VLZ3) points at a `UAD\0`
   table the decoder never reads but KAKU does: the sprite rects (u, v, w, h, anchor; 32-byte entries, length =
   BE u16 at +10) it cuts the HUD from the sheet with. `vlzenc.encode` dropped it (and 0x3C kept a stale offset past
@@ -705,7 +720,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   the EVE files or jumps widen; VLZ/DVE encoders are needed for name plates/cards/UI art; free-space gaps EVENT
   0x800D99D0 and ZMAP 0x800D4FC8 need a trap-fill test; odd-address strings in `text.md`.
 - **Open bugs:**
-  1. **evmode1 freezes at f10513 in the build** (marker and normal; the original runs to 13000 with 3 mash
+  1. **Session 51: no longer reproduces without the debugger.** On the current build evmode1 runs to f11500
+     (plain) and f13000 (`--mash 45`) and rests on 以上で報告を終了します / "That concludes the report." exactly like
+     the original with the same settings (runs `evm_s51c`, `evm_s51m`, `evm_s51mo`); castle names, the advice
+     format table 0x80091A04 and buffer 0x800D5760 are intact in RAM dumps. Left: `n0_2 --build --debugger` still
+     stops at f10200 right after the talisman line ("new talismans this week: 3.", run `n02_s51d`) where the original
+     under the debugger passes f10600 (`n02_s51o`); the patched digit store 0x8009EC1C matches the original's shape
+     and the word before the castle table (0x80091C98) is unchanged. Next lead: `probe_trace.lua` on 0x8009EC1C ..
+     0x8009F12C under `--debugger`. Old notes:
+     **evmode1 freezes at f10513 in the build** (marker and normal; the original runs to 13000 with 3 mash
      timings). In the build the council report shows the advisor's attack advice (EVENT@8009164C, `E2.` marker,
      f9900-10200) where the original shows none: the advice is random (EVENT 0x8009EFB0: rand()%100 < 20 per
      general, so the longer N0 load shifts the RNG), then `以上で報告を終了します` (N0@03332, f10500), and from
