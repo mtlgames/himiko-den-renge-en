@@ -124,3 +124,12 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   circle every 40 frames meanwhile (talk between two prompts). The log has `press wait fN step K COND`.
   A step `!ITEMS` (POKE items) pokes them on every frame from then to the end of the run (log `press hold`);
   `*ITEMS` pokes them once (log `press poke`), e.g. `*0x800BCDB4=1` in a running battle = victory (session 23).
+
+## Text coverage (`tools/cover.py`, `tools/lua/probe_cover.lua`)
+
+The readers (tools/asm/text.asm) copy each op-85 line into a line buffer (interpreter 1 0x8002D4A4, interpreter 2
+0x8002E47C) that holds it while it types and waits, so a per-frame probe sees every line without `--debugger`.
+The key is `h*31 + byte mod 2^32` over the buffer bytes (= `insert.eve_line_bytes`), so it ignores where the bank
+put the line; identical lines share a key. Session 60: the 282-scene tour with the probe showed 4,777 / 37,827
+lines (the scenes stop after ~3000 frames of script and take one branch per run). Choices (op 87/C0) and printf
+are not in the line buffers and not in `strings.tsv`.

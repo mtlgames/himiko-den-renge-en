@@ -3,6 +3,21 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: inkbox on choice boxes, text coverage, s51 leftovers).
+- **Session 60 (phase 8):** (1) **inkbox done** (shots `docs/screenshots/phase8/inkbox_*.png`): council menu
+  plates centred (25/24, 25/24, 5/5, 25/23, 27/26 px). The others are left-aligned by the game itself, matched
+  against the original's shot of the same box: op-87 box (chr_04_1 v3.1=14, f11300) left 18 / right 15, original
+  18 / 8, top/bottom 7/10 in both; op-C0 plates (chr_10_1 v3.1=4, f11160) left 2-4 like the original's 2-3, plates
+  sized to the longest option; map menu 17/6 vs original 17/7; map Yes/No 17/12 vs 17/7 (cursor column, minimum
+  frame width). (2) **Text coverage started:** `tools/cover.py` + `tools/lua/probe_cover.lua` (no debugger; docs/re/
+  flow.md §Text coverage). All 282 scenes with the probe (`--root cover`, 9 batches of <=500k frames, ~6 min
+  each, list `work/qa/cover_batches.txt`): **4,777 / 37,827** event lines shown; per file `cover.py files`.
+  **Resume here:** close the gap with a line walker (plan below), then waive what stays unreachable, then choices
+  (op 87/C0, 500, not in the line buffers) and bin strings (`probe_strings.lua`, --debugger). Then (4) the s51
+  leftovers, phase-8 done-when, phase 9. **Walker plan:** a probe that, a few frames after each new line shows,
+  sets the interpreter's script pointer (0x8002D48C / 0x8002E464) to the next op-85 start in the loaded file whose
+  bank string is unseen; targets per built EVE from scanning `85 1F lo hi 00` (count must equal the file's lines),
+  files told apart by a hash of their first bytes at the script base (+0x10). Unknown: whether a jump made while a
+  line waits is taken cleanly (test on chr_04_1 first). ~16k distinct keys, so about 1M frames in all.
 - **Session 59 (phase 8):** **Opening movie credits in English** (`tools/fmv.py`, `gfx/fmv.tsv`, docs/re/graphics.md
   §Opening movie credits): all 8 cards of `MOVIE/HMM_20.STR` (V1-V4 drifting vertical cards, H1-H4 blocks)
   inpainted and re-lettered, 470 frames re-encoded by jPSXdec, held by `fmv.verify` in `build.verify_bins`, cached
