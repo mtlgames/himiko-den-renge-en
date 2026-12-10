@@ -604,7 +604,7 @@
    "id": "EVENT0/ZMAP1@00F3C",
    "kind": "line",
    "jp": "女忍者は疑わしそうな顔してたけど\n根が単純な伊雅なんか\n完全に信じ切ってたもん{wait}",
-   "en": "The lady ninja looked\nsuspicious, but simple old Iga\ntotally bought it.{wait}",
+   "en": "The lady ninja looked doubtful,\nbut simple old Iga totally\nbought it.{wait}",
    "spk": "35:01B8"
   },
   {
@@ -1346,7 +1346,7 @@
    "id": "EVENT0/ZMAP1@020D0",
    "kind": "line",
    "jp": "悔しくないはずがなかろう！{wait}",
-   "en": "How could it not!{wait}",
+   "en": "Of course it does!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1703,7 +1703,7 @@
    "id": "EVENT0/ZMAP1@0281B",
    "kind": "line",
    "jp": "ああ……{wait}",
-   "en": "Yeah...{wait}",
+   "en": "Yes...{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -2067,7 +2067,7 @@
    "id": "EVENT0/ZMAP1@0300D",
    "kind": "line",
    "jp": "間違いないね、九峪\nこのお姉ちゃんは\n耶麻台王家の人間だ{wait}",
-   "en": "No doubt about it, Kutani. This\nlady here is of the royal house\nof Yamatai.{wait}",
+   "en": "No doubt about it, Kutani. This\ngirl here is of the royal house\nof Yamatai.{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT0/ZMAP1@03085",
    "kind": "line",
    "jp": "そして、彼……九峪は\n耶麻台国の守り神の遣いなのさ{wait}",
-   "en": "And he... Kutani, is the\nMessenger of the Gods, envoy of\nYamatai's guardian deity.{wait}",
+   "en": "And he... Kutani, is the\nMessenger of the Gods, sent by\nYamatai's guardian deity.{wait}",
    "spk": "35:01BE"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT0/ZMAP1@03800",
    "kind": "line",
    "jp": "国府城から連れてこられたのに\n国府城に戻ることはできないだろ\n狗根国の兵士がいるんだから{wait}",
-   "en": "They were taken from Kokubu\nCastle. They can't go back, with\nKukone soldiers in it.{wait}",
+   "en": "They were taken from Kokubu\nCastle, but they cannot go back,\nnot with Kukone soldiers in it.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2585,7 +2585,7 @@
    "id": "EVENT0/ZMAP1@03A8C",
    "kind": "line",
    "jp": "……胸を張るな{wait}",
-   "en": "...That's nothing to brag about.{wait}",
+   "en": "...That is nothing to brag\nabout.{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -2599,7 +2599,7 @@
    "id": "EVENT0/ZMAP1@03AD8",
    "kind": "line",
    "jp": "よし、きまった！\n国府城解放まででかまわない\n協力してくれ！{wait}",
-   "en": "All right, it's settled! Just\nuntil Kokubu Castle is liberated\nis fine. Lend us a hand!{wait}",
+   "en": "All right, it's settled! Even if\nit's just until Kokubu Castle is\nfree, lend us a hand!{wait}",
    "spk": "13:0118"
   },
   {
@@ -2830,7 +2830,7 @@
    "id": "EVENT0/ZMAP1@0415C",
    "kind": "line",
    "jp": "ここは、旧国府城だ\n耶麻台国が滅んでから住む者もなく\n今は廃城になっている{wait}",
-   "en": "This is the old Kokubu Castle.\nNo one's lived here since\nYamatai fell. It's a ruin now.{wait}",
+   "en": "This is the old Kokubu Castle.\nNo one has lived here since\nYamatai fell. It is a ruin now.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2844,7 +2844,7 @@
    "id": "EVENT0/ZMAP1@041AF",
    "kind": "line",
    "jp": "……しっ！　静かに！\n中に誰かいる{wait}",
-   "en": "...Shh! Quiet! Someone's inside.{wait}",
+   "en": "...Shh! Quiet! Someone is\ninside.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -3845,7 +3845,7 @@
    "id": "EVENT0/ZMAP1@055B8",
    "kind": "line",
    "jp": "そうか\nそれならそう呼ばせてもらおう\n……九峪{wait}",
-   "en": "I see. Then that is what I'll\ncall you. ...Kutani.{wait}",
+   "en": "I see. Then that is what I shall\ncall you. ...Kutani.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -4433,14 +4433,14 @@
    "id": "EVENT0/ZMAP1@0617E",
    "kind": "line",
    "jp": "ああ？\nひょっとして、あれか？\n発掘された銅鏡！{wait}",
-   "en": "Huh? Wait, you don't mean...\nthat thing? The bronze mirror\nthey dug up!{wait}",
+   "en": "Huh? Is it maybe... that thing?\nThe bronze mirror they dug up!{wait}",
    "spk": "13:0113"
   },
   {
    "id": "EVENT0/ZMAP1@061A7",
    "kind": "line",
    "jp": "ひょっとしなくても、そうさ{wait}",
-   "en": "No \"wait\" about it. That's the\none!{wait}",
+   "en": "No \"maybe\" about it. That's the\none!{wait}",
    "spk": "35:01B9"
   },
   {

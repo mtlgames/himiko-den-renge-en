@@ -100,7 +100,7 @@
    "id": "EVENT2/FIE_C_05@0068E",
    "kind": "line",
    "jp": "もちろん、いいぜ{wait}",
-   "en": "Sure, of course.{wait}",
+   "en": "Sure, you got it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT2/FIE_C_05@0181A",
    "kind": "line",
    "jp": "今日はとても楽しかた……\nまた誘うね、九峪様{wait}",
-   "en": "Today very fun... Ask Kouran\nagain, Kutani-sama.{wait}",
+   "en": "Today very fun... Kouran invite\nyou again, Kutani-sama.{wait}",
    "spk": "10:00FF"
   },
   {
@@ -1206,7 +1206,7 @@
    "id": "EVENT2/FIE_C_05@01FEB",
    "kind": "line",
    "jp": "まだ、うまくいってないよな{wait}",
-   "en": "Still not going well, huh.{wait}",
+   "en": "Guess things still aren't going\nwell between us, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1843,7 +1843,7 @@
    "id": "EVENT2/FIE_C_05@029E9",
    "kind": "line",
    "jp": "……そりゃ、毒にも薬にもだよ{wait}",
-   "en": "...It's \"no harm and no good,\"\nKouran.{wait}",
+   "en": "...It's \"neither harm nor good,\"\nKouran.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2333,14 +2333,14 @@
    "id": "EVENT2/FIE_C_05@03222",
    "kind": "line",
    "jp": "つまりだな、同じ目的のために\n仲の悪い呉と越が\n同じ船に乗っている……{wait}",
-   "en": "In other words, Wu and Yue, who\ndon't get along, are in the same\nboat for the same goal...{wait}",
+   "en": "In other words, Wu and Yue, who\ndo not get along, are in the\nsame boat for the same goal...{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT2/FIE_C_05@03254",
    "kind": "line",
    "jp": "今の九峪と香蘭様が\nそういう状態だと\n彼女は言ってるんだ！{wait}",
-   "en": "She's saying that's where you\nand Kouran-sama stand right now,\nKutani!{wait}",
+   "en": "She is saying that is where you\nand Kouran-sama stand right now,\nKutani!{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2480,7 +2480,7 @@
    "id": "EVENT2/FIE_C_05@03443",
    "kind": "line",
    "jp": "砥部のことが好き{wait}",
-   "en": "I like Tobe.{wait}",
+   "en": "like Tobe.{wait}",
    "spk": "10:00EF"
   },
   {
@@ -3306,7 +3306,7 @@
    "id": "EVENT2/FIE_C_05@044A2",
    "kind": "choice",
    "jp": "腰を揉む\n気を揉む\n胸を揉む",
-   "en": "Work on her back\nWork myself up\nWork on her chest",
+   "en": "Work on her back\nWring my hands\nWork on her chest",
    "wide": "1,3,6,8,11,13"
   },
   {
@@ -3348,7 +3348,7 @@
    "id": "EVENT2/FIE_C_05@0457F",
    "kind": "line",
    "jp": "えぇと、気を揉んでる……{wait}",
-   "en": "Uh, I'm... working myself up...{wait}",
+   "en": "Uh, I'm... wringing my hands...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3397,7 +3397,7 @@
    "id": "EVENT2/FIE_C_05@0466C",
    "kind": "line",
    "jp": "九峪様とてつもなくいやらしいね！{wait}",
-   "en": "Kutani-sama, you unbelievably\ndirty!{wait}",
+   "en": "Kutani-sama, you unbelievable\npervert!{wait}",
    "spk": "10:0100"
   },
   {
@@ -3446,7 +3446,7 @@
    "id": "EVENT2/FIE_C_05@0476A",
    "kind": "choice",
    "jp": "ラーメンは激辛が一番だね\n……まっかっかのラーメンだな\nオレより他の女王に食わせてやろう",
-   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed the queen hopefuls, not me",
+   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed the other queens, not me",
    "wide": "0-4,7,10-11,13-26,28-31,33-34,36,38-43"
   },
   {
@@ -4160,7 +4160,7 @@
    "id": "EVENT2/FIE_C_05@05620",
    "kind": "line",
    "jp": "九峪様……\n一瞬でも尊敬した私\nバカだったね{wait}",
-   "en": "Kutani-sama... I respect you\neven one moment... I was fool.{wait}",
+   "en": "Kutani-sama... I respected you,\neven one moment... I was big\nfool.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -4559,7 +4559,7 @@
    "id": "EVENT2/FIE_C_05@05E9F",
    "kind": "line",
    "jp": "香蘭まだまだ子供\nわし、ときどき大陸のこと話す\n香蘭、疲れとれる{wait}",
-   "en": "Kouran still little girl.{wait}Sometimes I tell her of\ncontinent. Then her tiredness go\naway.{wait}",
+   "en": "Kouran still a child.{wait}Sometimes I tell her of\ncontinent. Then her tiredness go\naway.{wait}",
    "spk": "19:0133"
   },
   {
@@ -4881,7 +4881,7 @@
    "id": "EVENT2/FIE_C_05@0658E",
    "kind": "line",
    "jp": "そういえば\nこのあいだも香蘭と海に来たよな{wait}",
-   "en": "Come to think of it, Kouran and\nI came to the beach the other\nday too, huh?{wait}",
+   "en": "Come to think of it, Kouran, you\nand I came to the beach the\nother day too, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4930,7 +4930,7 @@
    "id": "EVENT2/FIE_C_05@06658",
    "kind": "line",
    "jp": "九峪様、ひどいね\nここはお約束ね！{wait}",
-   "en": "Kutani-sama, so mean. This part\nis usual routine!{wait}",
+   "en": "Kutani-sama, so mean! This line\nis classic bit, I must say it!{wait}",
    "spk": "10:0100"
   },
   {
@@ -5000,7 +5000,7 @@
    "id": "EVENT2/FIE_C_05@06831",
    "kind": "line",
    "jp": "ええ、そうなんです\nそこでオレと一緒に\n香蘭を元気づけてもらえればと……{wait}",
-   "en": "Yes, that's right. So I was\nhoping you could help me cheer\nKouran up...{wait}",
+   "en": "Yes, that's right. So I was\nhoping you could come with me\nand help cheer Kouran up...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5063,7 +5063,7 @@
    "id": "EVENT2/FIE_C_05@06989",
    "kind": "line",
    "jp": "香蘭に元気がないので\n私に励ましてほしいって……{wait}",
-   "en": "He asked me to cheer you up,\nKouran, because you were feeling\ndown...{wait}",
+   "en": "Kutani-sama asked me to cheer\nyou up, Kouran, since you were\nfeeling down...{wait}",
    "spk": "11:0101"
   },
   {

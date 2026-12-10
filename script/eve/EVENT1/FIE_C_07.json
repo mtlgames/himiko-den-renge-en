@@ -142,7 +142,7 @@
    "id": "EVENT1/FIE_C_07@0060E",
    "kind": "line",
    "jp": "くだらんことだ……\n忍びの私にとってはな\nさぁ、いくぞ{wait}",
-   "en": "Something foolish... For a\nshinobi like me, at least. Come,\nlet's go.{wait}",
+   "en": "Something foolish... For a ninja\nlike me, at least. Come, let us\ngo.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -163,7 +163,7 @@
    "id": "EVENT1/FIE_C_07@00680",
    "kind": "line",
    "jp": "まったく……\nきびきび動け！\nこれでは、今年も思いやられるぞ{wait}",
-   "en": "Honestly... Move it! At this\nrate, this year looks hopeless\ntoo.{wait}",
+   "en": "Honestly... Move it! At this\nrate, this year will be a trial\ntoo.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/FIE_C_07@00A67",
    "kind": "line",
    "jp": "そうだな{wait}",
-   "en": "Yeah.{wait}",
+   "en": "Indeed.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -527,7 +527,7 @@
    "id": "EVENT1/FIE_C_07@00EB8",
    "kind": "line",
    "jp": "ふん、すまんな\n……なかなかの逸品ではないか\n礼を言うぞ、九峪{wait}",
-   "en": "Hmph, thanks... ...This is quite\na fine piece, isn't it? You have\nmy thanks, Kutani.{wait}",
+   "en": "Hmph, thanks... ...This is quite\na fine piece, isn't it? I am\ngrateful, Kutani.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT1/FIE_C_07@01A4E",
    "kind": "line",
    "jp": "あっ、こら待て！\nちぇっ、逃げられたか{wait}",
-   "en": "Hey, wait, you! Dang, it got\naway.{wait}",
+   "en": "Hey, wait, you! Dang, she got\naway.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1353,7 +1353,7 @@
    "id": "EVENT1/FIE_C_07@0228C",
    "kind": "line",
    "jp": "……忙しいんだから\nふざけるのはやめてくれ{wait}",
-   "en": "...I'm busy, so stop fooling\naround.{wait}",
+   "en": "...I am busy, so stop fooling\naround.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -1437,7 +1437,7 @@
    "id": "EVENT1/FIE_C_07@023E9",
    "kind": "line",
    "jp": "忙しいんだから\nからかうのは止めてくれ{wait}",
-   "en": "I'm busy, so stop teasing me.{wait}",
+   "en": "I am busy, so stop teasing me.{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT1/FIE_C_07@025CD",
    "kind": "line",
    "jp": "邪魔するならあっちにいってくれ！{wait}",
-   "en": "If you're going to get in the\nway, go over there!{wait}",
+   "en": "If you are going to get in the\nway, go over there!{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -1577,7 +1577,7 @@
    "id": "EVENT1/FIE_C_07@02659",
    "kind": "line",
    "jp": "私の腹は減っていない{wait}",
-   "en": "My stomach isn't empty.{wait}",
+   "en": "I am not hungry.{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1591,7 +1591,7 @@
    "id": "EVENT1/FIE_C_07@02686",
    "kind": "line",
    "jp": "……訓練の邪魔はしないでくれ{wait}",
-   "en": "...Don't get in the way of my\ntraining.{wait}",
+   "en": "...Do not get in the way of my\ntraining.{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1661,7 +1661,7 @@
    "id": "EVENT1/FIE_C_07@02804",
    "kind": "line",
    "jp": "なんの用だ？\n私は忙しいのだ{wait}",
-   "en": "What do you want? I'm busy.{wait}",
+   "en": "What do you want? I am busy.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2473,7 +2473,7 @@
    "id": "EVENT1/FIE_C_07@03816",
    "kind": "line",
    "jp": "なんだ？{wait}",
-   "en": "What?{wait}",
+   "en": "What is it?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -2606,7 +2606,7 @@
    "id": "EVENT1/FIE_C_07@03A86",
    "kind": "line",
    "jp": "今日はなかなか決まっているな{wait}",
-   "en": "You are rather impressive today.{wait}",
+   "en": "That was rather well said today.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "EVENT1/FIE_C_07@03B7F",
    "kind": "line",
    "jp": "ちょっとムシが\nよすぎるのではないか？{wait}",
-   "en": "Is that not a little too\nconvenient?{wait}",
+   "en": "Is that not asking a little too\nmuch?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2760,7 +2760,7 @@
    "id": "EVENT1/FIE_C_07@03D4E",
    "kind": "line",
    "jp": "よいな！{wait}",
-   "en": "Is that clear!{wait}",
+   "en": "Is that clear?!{wait}",
    "spk": "0D:00DB"
   },
   {
@@ -3124,7 +3124,7 @@
    "id": "EVENT1/FIE_C_07@043F8",
    "kind": "line",
    "jp": "あ、あの……\n清瑞……さん？{wait}",
-   "en": "Um, uh... Kiyomizu... -san?{wait}",
+   "en": "Um, uh... Kiyomizu...-san?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3383,7 +3383,7 @@
    "id": "EVENT1/FIE_C_07@04841",
    "kind": "line",
    "jp": "（なんとか気を\n　取り直してくれたか……）{wait}",
-   "en": "(Looks like she's pulled herself\ntogether... sort of.){wait}",
+   "en": "(Looks like she's managed to\npull herself together...){wait}",
    "spk": "13:FFFF"
   }
  ]

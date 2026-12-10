@@ -121,14 +121,14 @@
    "id": "EVENT0/OMAKE_07@00449",
    "kind": "line",
    "jp": "私ひとりでは\n貧相なモノしか\nもらえないからな……{wait}",
-   "en": "On my own, I'd only have been\ngiven some shabby blade...{wait}",
+   "en": "On my own, I would only have\nbeen given some shabby blade...{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@00478",
    "kind": "line",
    "jp": "それでは誰かさんの護衛は\nつとまらん{wait}",
-   "en": "And that won't do for guarding a\ncertain someone.{wait}",
+   "en": "And that will not do for\nguarding a certain someone.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT0/OMAKE_07@00677",
    "kind": "line",
    "jp": "それがいかんのだ、それが！\n第一、街の雑踏の中では\n警護もままならん！{wait}",
-   "en": "That's exactly the problem!\nBesides, I can barely guard you\nin the crowded streets!{wait}",
+   "en": "That is exactly the problem!\nBesides, I can barely guard you\nin the crowded streets!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -247,7 +247,7 @@
    "id": "EVENT0/OMAKE_07@006BC",
    "kind": "line",
    "jp": "そうだ\n注意しろよ{wait}",
-   "en": "Exactly. Be careful.{wait}",
+   "en": "I do. Be careful.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT0/OMAKE_07@01697",
    "kind": "line",
    "jp": "おっと、逃がさんぞ{wait}",
-   "en": "Oh no you don't. You're not\ngetting away.{wait}",
+   "en": "Oh no you do not. You are not\ngetting away.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -646,7 +646,7 @@
    "id": "EVENT0/OMAKE_07@01F6D",
    "kind": "line",
    "jp": "安心しろ、これはやらなくてよい\n煙を上げその間に逃げられればいい{wait}",
-   "en": "Relax, you need not do that.\nRaise the smoke and escape under\nits cover. That's all.{wait}",
+   "en": "Relax, you need not do that.\nRaise the smoke and escape under\nits cover. That is all.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT0/OMAKE_07@0209E",
    "kind": "line",
    "jp": "コホ、コホ、コホ！\n煙幕のたきすぎだ\nバカもの！{wait}",
-   "en": "*Cough, cough, cough!* That's\nfar too much smoke, you fool!{wait}",
+   "en": "*Cough, cough, cough!* That is\nfar too much smoke, you fool!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -765,7 +765,7 @@
    "id": "EVENT0/OMAKE_07@025EC",
    "kind": "line",
    "jp": "おお……{wait}",
-   "en": "Ohhh...{wait}",
+   "en": "Ugh...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -996,14 +996,14 @@
    "id": "EVENT0/OMAKE_07@032E6",
    "kind": "line",
    "jp": "油断するなよ{wait}",
-   "en": "Don't let your guard down.{wait}",
+   "en": "Do not let your guard down.{wait}",
    "spk": "0D:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@03300",
    "kind": "line",
    "jp": "清瑞が護衛なら大丈夫だろ？{wait}",
-   "en": "With Kiyomizu guarding me, I'm\nfine, right?{wait}",
+   "en": "With you guarding me, Kiyomizu,\nI'm fine, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1031,14 +1031,14 @@
    "id": "EVENT0/OMAKE_07@03399",
    "kind": "line",
    "jp": "実はオレ、満月になると\nオオカミ男に変身しちゃうんだ！{wait}",
-   "en": "The truth is, when the moon is\nfull, I turn into a wolf!{wait}",
+   "en": "The truth is, when the moon is\nfull, I turn into a wolfman!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_07@033D6",
    "kind": "line",
    "jp": "オオカミ男？\nそれがどうかしたか？{wait}",
-   "en": "A wolf? What of it?{wait}",
+   "en": "A wolfman? What of it?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1465,7 +1465,7 @@
    "id": "EVENT0/OMAKE_07@04606",
    "kind": "line",
    "jp": "だから、なにか違わないか！\nなにかが！{wait}",
-   "en": "Like I said, isn't something off\nhere? Something!?{wait}",
+   "en": "I'm telling you, isn't something\noff here? Something!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1507,7 +1507,7 @@
    "id": "EVENT0/OMAKE_07@046D2",
    "kind": "line",
    "jp": "清瑞の奴、なんだかんだいって\n実は楽しんでないか？\nまぁ、それならそれでいいけど……{wait}",
-   "en": "For all her griping, isn't\nKiyomizu having fun? Well, if\nso, that's fine by me...{wait}",
+   "en": "For all her talk, isn't Kiyomizu\nactually having fun? Well, if\nso, that's fine by me...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT0/OMAKE_07@04C09",
    "kind": "line",
    "jp": "気にするな……{wait}",
-   "en": "Don't worry about it...{wait}",
+   "en": "Do not worry about it...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1577,7 +1577,7 @@
    "id": "EVENT0/OMAKE_07@04C60",
    "kind": "line",
    "jp": "どうも、変だと思わんか\nこの浜辺……{wait}",
-   "en": "Don't you think something is\nstrange about this beach...?{wait}",
+   "en": "Do you not think something is\nstrange about this beach...?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1626,7 +1626,7 @@
    "id": "EVENT0/OMAKE_07@04EAA",
    "kind": "line",
    "jp": "どこに危険が\n潜んでいるともわからん……\nまったく、油断ならんな{wait}",
-   "en": "There's no telling where danger\nmay lurk... Truly, one can never\nlet one's guard down.{wait}",
+   "en": "There is no telling where danger\nmay lurk... Truly, one can never\nlet one's guard down.{wait}",
    "spk": "0D:FFFF"
   },
   {

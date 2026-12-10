@@ -79,14 +79,14 @@
    "id": "EVENT2/REN_C_01@00514",
    "kind": "line",
    "jp": "そうですね　山に登っても\nなかなか、狩りの獲物に\n出会わなくなりました{wait}",
-   "en": "Yes, it is. Even up in the\nmountains, the game for hunting\nhas gotten hard to find.{wait}",
+   "en": "It is. Even up in the mountains,\ngame's gotten hard to find.{wait}",
    "spk": "02:001E"
   },
   {
    "id": "EVENT2/REN_C_01@00547",
    "kind": "line",
    "jp": "ああ、そうか\n気がつくと冬か……\nあんまりのんびりもしてられないな{wait}",
-   "en": "Oh, right. Before I knew it,\nit's winter... Can't afford to\ntake it too easy.{wait}",
+   "en": "Oh, right. Winter's already\nhere, huh... Can't afford to\ntake it too easy.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/REN_C_01@00FA3",
    "kind": "line",
    "jp": "薪ねえ……\n伊万里と二人だけなら\n行ってもいいかな{wait}",
-   "en": "Firewood, huh... If it's just me\nand Imari, I might go.{wait}",
+   "en": "Firewood, huh... If it's just\nyou and me, Imari, I might go.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT2/REN_C_01@0100F",
    "kind": "line",
    "jp": "それは来てのお楽しみですよ{wait}",
-   "en": "That's a surprise you'll see\nwhen you come!{wait}",
+   "en": "You'll just have to come and\nfind out!{wait}",
    "spk": "02:001B"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT2/REN_C_01@010B3",
    "kind": "line",
    "jp": "今日はそこを訪ねるつもり\nなんですけど……\n……九峪様もご一緒しません？{wait}",
-   "en": "I'm planning to visit them\ntoday, but... ...would you come\nwith me, Kutani-sama?{wait}",
+   "en": "I'm planning to visit them\ntoday... Would you come with me,\nKutani-sama?{wait}",
    "spk": "02:001A"
   },
   {

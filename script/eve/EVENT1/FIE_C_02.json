@@ -289,7 +289,7 @@
    "id": "EVENT1/FIE_C_02@00A88",
    "kind": "line",
    "jp": "オレを……{wait}",
-   "en": "Me...?{wait}",
+   "en": "They need... me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT1/FIE_C_02@0204E",
    "kind": "line",
    "jp": "……\nもう帰りませんか、九峪さま……{wait}",
-   "en": "... Shall we go back now,\nKutani-sama...?{wait}",
+   "en": "...Shall we go back now,\nKutani-sama...?{wait}",
    "spk": "08:0081"
   },
   {
@@ -1738,7 +1738,7 @@
    "id": "EVENT1/FIE_C_02@02BDA",
    "kind": "line",
    "jp": "志野は優しいからな\n他人を思いやってばかりいないで\nたまには自分のことも気にしろよ{wait}",
-   "en": "You're too kind, Shino.{wait}Quit always looking out for\nothers and think about yourself\nonce in a while.{wait}",
+   "en": "You're always so kind, Shino.{wait}Quit looking out for others all\nthe time and think about\nyourself once in a while.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2116,7 +2116,7 @@
    "id": "EVENT1/FIE_C_02@031EE",
    "kind": "line",
    "jp": "九峪さま……\n実はわたし、女王候補なんて\nもうやめたいと思ってるんです{wait}",
-   "en": "Kutani-sama... The truth is, I'm\nthinking I'd like to stop being\na candidate.{wait}",
+   "en": "Kutani-sama... The truth is, I'd\nlike to stop being a candidate\nfor queen.{wait}",
    "spk": "08:0080"
   },
   {
@@ -3068,7 +3068,7 @@
    "id": "EVENT1/FIE_C_02@04287",
    "kind": "line",
    "jp": "そんなことはないさ\nみんな志野の踊りを\nまた見たいって待っているんだ{wait}",
-   "en": "Sure there is. Everyone's\nwaiting to see Shino dance\nagain.{wait}",
+   "en": "That's not true. Everyone's\nwaiting to see Shino dance\nagain.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3544,7 +3544,7 @@
    "id": "EVENT1/FIE_C_02@04B33",
    "kind": "line",
    "jp": "なに？{wait}",
-   "en": "What?{wait}",
+   "en": "What is it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3572,7 +3572,7 @@
    "id": "EVENT1/FIE_C_02@04B9C",
    "kind": "line",
    "jp": "ありがとうございます\n元気が出てきました{wait}",
-   "en": "Thank you very much. That cheers\nme up.{wait}",
+   "en": "Thank you. That cheers me up.{wait}",
    "spk": "08:0085"
   },
   {
@@ -3593,7 +3593,7 @@
    "id": "EVENT1/FIE_C_02@04C26",
    "kind": "line",
    "jp": "まあ……ありがとうございます\n元気が出てきました{wait}",
-   "en": "Oh my... Thank you very much.\nThat cheers me up.{wait}",
+   "en": "Oh my... Thank you so much. That\ncheers me up.{wait}",
    "spk": "08:007A"
   },
   {
@@ -3656,7 +3656,7 @@
    "id": "EVENT1/FIE_C_02@04DB7",
    "kind": "line",
    "jp": "志野は優しいねって\n言ったんだけど？{wait}",
-   "en": "I said you're so kind, Shino.\nWhat?{wait}",
+   "en": "All I said was that you're kind,\nShino...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3677,7 +3677,7 @@
    "id": "EVENT1/FIE_C_02@04E0F",
    "kind": "line",
    "jp": "……ありがとうございます{wait}",
-   "en": "...Thank you very much.{wait}",
+   "en": "...Thank you.{wait}",
    "spk": "08:0086"
   },
   {
@@ -3908,7 +3908,7 @@
    "id": "EVENT1/FIE_C_02@052C8",
    "kind": "line",
    "jp": "ありがとうございます\nでも……{wait}",
-   "en": "Thank you very much. But...{wait}",
+   "en": "Thank you. But...{wait}",
    "spk": "08:0080"
   },
   {
@@ -3950,7 +3950,7 @@
    "id": "EVENT1/FIE_C_02@05380",
    "kind": "line",
    "jp": "うふふ\nありがとうございます{wait}",
-   "en": "Ufufu... Thank you very much.{wait}",
+   "en": "Ufufu... Thank you so much.{wait}",
    "spk": "08:0085"
   },
   {
@@ -4069,7 +4069,7 @@
    "id": "EVENT1/FIE_C_02@0560F",
    "kind": "line",
    "jp": "だって志野って\n「橋が転がってもおかしい」\n年頃だろ？{wait}",
-   "en": "I mean, Shino, aren't you at\nthat age where you laugh at\nanything, even a pier?{wait}",
+   "en": "I mean, Shino, you're at the age\nwhere you giggle at anything,\neven a pier, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4160,7 +4160,7 @@
    "id": "EVENT1/FIE_C_02@05817",
    "kind": "line",
    "jp": "九峪さま、ありがとうございます{wait}",
-   "en": "Kutani-sama, thank you very\nmuch.{wait}",
+   "en": "Kutani-sama, thank you so much.{wait}",
    "spk": "08:007A"
   },
   {
@@ -4342,7 +4342,7 @@
    "id": "EVENT1/FIE_C_02@05B86",
    "kind": "line",
    "jp": "ありがとうございます{wait}",
-   "en": "Thank you very much.{wait}",
+   "en": "Thank you.{wait}",
    "spk": "08:007A"
   },
   {
@@ -4517,7 +4517,7 @@
    "id": "EVENT1/FIE_C_02@05EE9",
    "kind": "line",
    "jp": "ありがとうございます\n九峪さま{wait}",
-   "en": "Thank you very much,\nKutani-sama.{wait}",
+   "en": "Thank you, Kutani-sama.{wait}",
    "spk": "08:0084"
   },
   {
@@ -4664,14 +4664,14 @@
    "id": "EVENT1/FIE_C_02@0617A",
    "kind": "line",
    "jp": "しません！{wait}",
-   "en": "No, I am not!{wait}",
+   "en": "I do not!{wait}",
    "spk": "08:007F"
   },
   {
    "id": "EVENT1/FIE_C_02@061A6",
    "kind": "line",
    "jp": "そうでしょうか？{wait}",
-   "en": "Is it?{wait}",
+   "en": "Do you think so?{wait}",
    "spk": "08:0078"
   },
   {
@@ -4685,7 +4685,7 @@
    "id": "EVENT1/FIE_C_02@061D8",
    "kind": "line",
    "jp": "まあ……\nありがとうございます{wait}",
-   "en": "Oh my... Thank you very much.{wait}",
+   "en": "Oh my... How kind of you.{wait}",
    "spk": "08:0085"
   },
   {
@@ -4762,7 +4762,7 @@
    "id": "EVENT1/FIE_C_02@06322",
    "kind": "choice",
    "jp": "便秘が治りますように\nいい男と出会えますように\n早く戦争が終わりますように",
-   "en": "Relief from your constipation\nTo meet a nice guy\nFor the war to end soon",
+   "en": "Relief from your constipation\nTo meet a good man\nFor the war to end soon",
    "wide": "2,4-9,11-12,14,17-22,25,28,30-36"
   },
   {
@@ -4825,7 +4825,7 @@
    "id": "EVENT1/FIE_C_02@06462",
    "kind": "line",
    "jp": "オレは志野にとっての\nいい男になりたいんだよ{wait}",
-   "en": "I wanna be a nice guy for you,\nShino.{wait}",
+   "en": "I wanna be a good man for you,\nShino.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4972,7 +4972,7 @@
    "id": "EVENT1/FIE_C_02@06745",
    "kind": "line",
    "jp": "ひどいです！{wait}",
-   "en": "That's awful!{wait}",
+   "en": "How could you!{wait}",
    "spk": "08:008B"
   },
   {
@@ -5420,7 +5420,7 @@
    "id": "EVENT1/FIE_C_02@070C8",
    "kind": "line",
    "jp": "ええ……\n……ありがとうございます{wait}",
-   "en": "Yes... ...Thank you very much.{wait}",
+   "en": "Yes... ...Thank you.{wait}",
    "spk": "08:0085"
   }
  ]

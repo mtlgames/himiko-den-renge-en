@@ -282,7 +282,7 @@
    "id": "EVENT1/REN_C_05@00867",
    "kind": "line",
    "jp": "おひまなら来てよね{wait}",
-   "en": "If you've got the time, come on\nby, won't you?{wait}",
+   "en": "If you're free, do come by~{wait}",
    "spk": "10:00FF"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/REN_C_05@00905",
    "kind": "line",
    "jp": "それは仲秋だろ、香蘭{wait}",
-   "en": "It's the harvest moon, Kouran.{wait}",
+   "en": "That's the mid-autumn moon,\nKouran. Not the Kyushu moon.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -618,14 +618,14 @@
    "id": "EVENT1/REN_C_05@00E3C",
    "kind": "line",
    "jp": "お～い\n半殺しもだめだぞ……{wait}",
-   "en": "He-ey... No half-killing\neither...{wait}",
+   "en": "Heyyy... No half-killing\neither...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_05@00E5B",
    "kind": "line",
    "jp": "だめあるか？\nなら、泣かすくらいで勘弁ね{wait}",
-   "en": "Not okay? Then I just make them\ncry, I go easy.{wait}",
+   "en": "Not okay? Then I go easy. I just\nmake them cry.{wait}",
    "spk": "10:00F4"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT1/REN_C_05@0108F",
    "kind": "line",
    "jp": "お～い、香蘭ってば{wait}",
-   "en": "He-ey, come on, Kouran...{wait}",
+   "en": "Heyyy, come on, Kouran...{wait}",
    "spk": "13:FFFF"
   },
   {

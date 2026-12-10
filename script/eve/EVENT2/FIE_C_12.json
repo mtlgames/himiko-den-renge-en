@@ -198,7 +198,7 @@
    "id": "EVENT2/FIE_C_12@007F4",
    "kind": "line",
    "jp": "ふふふ\nそれじゃあ、羽江さん{wait}",
-   "en": "Fufufu. Well then, Ue-san...{wait}",
+   "en": "Fufufu. I'll be off, then,\nUe-san.{wait}",
    "spk": "12:0107"
   },
   {
@@ -1633,7 +1633,7 @@
    "id": "EVENT2/FIE_C_12@027AD",
    "kind": "line",
    "jp": "それじゃ、一人ボケツッコミじゃん{wait}",
-   "en": "Then I'd be setting up AND\nknocking down my own joke!{wait}",
+   "en": "Then I'd be the inventor AND the\ntest pilot! A one-girl comedy\nact!{wait}",
    "spk": "0B:00A7"
   },
   {
@@ -1892,7 +1892,7 @@
    "id": "EVENT2/FIE_C_12@02CAF",
    "kind": "line",
    "jp": "それはぜいたくな悩みだよ{wait}",
-   "en": "That's a nice problem to have.{wait}",
+   "en": "Now you're just being picky.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1969,7 +1969,7 @@
    "id": "EVENT2/FIE_C_12@02E0C",
    "kind": "line",
    "jp": "仕方ないな{wait}",
-   "en": "It can't be helped.{wait}",
+   "en": "Oh well. Can't be helped.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT2/FIE_C_12@03C25",
    "kind": "choice",
    "jp": "みんながいるじゃないか\n実験で部屋にこもるからだよ\nオレが友達じゃだめかい？",
-   "en": "You've got everyone, don't you?\n'Cause you hole up experimenting\nWon't I do as your friend?",
+   "en": "You've got everyone, don't you?\nYou stay shut in to experiment\nCan't I be your friend?",
    "wide": "0-5,7-10,14,17-24,26-28,32-37"
   },
   {
@@ -2802,7 +2802,7 @@
    "id": "EVENT2/FIE_C_12@03ECD",
    "kind": "line",
    "jp": "でしょ、気持ちはうれしいけど\nそんな関係じゃないよ\n九峪さまとはね{wait}",
-   "en": "Riiight? I'm happy you care, but\nyou and me aren't that kind of\nclose, Kutani-sama.{wait}",
+   "en": "Riiight? I'm happy you care, but\nyou and me aren't that kind of\nfriends, Kutani-sama.{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -2851,7 +2851,7 @@
    "id": "EVENT2/FIE_C_12@03FBB",
    "kind": "choice",
    "jp": "ほんとにできるの？\nオレも手伝おうか\nへんなモノができたら困るからダメ",
-   "en": "Can you really do that?\nWant me to help?\nNo, it might come out weird",
+   "en": "Can you really do that?\nWant me to help?\nNo. What if it comes out weird?",
    "wide": "0-8,10-12,15-17,19-28,30-34"
   },
   {
@@ -3341,7 +3341,7 @@
    "id": "EVENT2/FIE_C_12@04990",
    "kind": "line",
    "jp": "ううん、いいのよ……\nそれよりも大丈夫なの？{wait}",
-   "en": "No, it's all right... More to\nthe point, are you well?{wait}",
+   "en": "No, never mind that... Are you\nall right?{wait}",
    "spk": "03:0038"
   },
   {

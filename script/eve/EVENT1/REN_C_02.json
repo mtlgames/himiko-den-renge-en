@@ -317,7 +317,7 @@
    "id": "EVENT1/REN_C_02@009A1",
    "kind": "line",
    "jp": "そうか\nわかったよ{wait}",
-   "en": "Okay. Got it.{wait}",
+   "en": "Oh, okay. Sure thing.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -527,14 +527,14 @@
    "id": "EVENT1/REN_C_02@00D77",
    "kind": "line",
    "jp": "はい、すいません\nそんなことないです{wait}",
-   "en": "Yeah, sorry. Not at all,\nactually.{wait}",
+   "en": "Okay, sorry. I'm not, really.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_02@00D96",
    "kind": "line",
    "jp": "ふふ{wait}",
-   "en": "Hm hm.{wait}",
+   "en": "Hee hee.{wait}",
    "spk": "08:007A"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT1/REN_C_02@01411",
    "kind": "line",
    "jp": "どうしたの？{wait}",
-   "en": "What's wrong?{wait}",
+   "en": "What's up?{wait}",
    "spk": "13:FFFF"
   },
   {

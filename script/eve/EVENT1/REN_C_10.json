@@ -51,7 +51,7 @@
    "id": "EVENT1/REN_C_10@00459",
    "kind": "line",
    "jp": "……九峪様\n今週もまた遊びに来て下さいね\n……では失礼します{wait}",
-   "en": "...Kutani-sama. Please come\nvisit me again this week.\n...Well, I'll be going now.{wait}",
+   "en": "...Kutani-sama. Please come\nvisit me again this week.\n...Now, if you will excuse me.{wait}",
    "spk": "09:0092"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT1/REN_C_10@00597",
    "kind": "line",
    "jp": "そうか、初詣か……\nそうだね、考えておくよ{wait}",
-   "en": "A New Year's shrine visit,\nhuh... Yeah, I'll think about\nit.{wait}",
+   "en": "A shrine visit, huh... Yeah,\nI'll think about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT1/REN_C_10@0090D",
    "kind": "line",
    "jp": "はい\n今回ほどの雪を見るのは\n私も初めてですけれど……{wait}",
-   "en": "Yes. I have never seen this much\nsnow either...{wait}",
+   "en": "Yes. I have never seen this much\nsnow before myself...{wait}",
    "spk": "09:008C"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT1/REN_C_10@00CE6",
    "kind": "line",
    "jp": "あの子たちったら\nかわやの掃除をこの姉に押しつけて\nどこかへ消えてしまったのです{wait}",
-   "en": "Those girls pushed cleaning the\nprivy onto their own big sister\nand vanished somewhere!{wait}",
+   "en": "Those girls stuck their own big\nsister with cleaning the privy\nand vanished somewhere!{wait}",
    "spk": "09:008E"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/REN_C_10@01022",
    "kind": "line",
    "jp": "ということで\n運動不足は体によくありません{wait}",
-   "en": "Therefore: a lack of exercise is\nbad for the body.{wait}",
+   "en": "So, that settles it. A lack of\nexercise is bad for the body.{wait}",
    "spk": "09:008C"
   },
   {

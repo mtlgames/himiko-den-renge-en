@@ -37,7 +37,7 @@
    "id": "EVENT1/B_00@002CC",
    "kind": "line",
    "jp": "くっくっくっ\nそう心配なさることも\nありますまい{wait}",
-   "en": "Heh heh heh... Surely there's no\nneed for such worry.{wait}",
+   "en": "Heh heh heh... Surely there is\nno need for such worry.{wait}",
    "spk": "2B:018F"
   },
   {
@@ -86,7 +86,7 @@
    "id": "EVENT1/B_00@004BC",
    "kind": "line",
    "jp": "残党ごときだからこそ\nわざわざ我らの手を汚すことは\nないと申しておるのじゃよ{wait}",
-   "en": "It is precisely because they are\nmere remnants that we needn't\ndirty our own hands, I say.{wait}",
+   "en": "It is precisely because they are\nmere remnants that we need not\ndirty our own hands, I say.{wait}",
    "spk": "2B:018F"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT1/B_00@005D5",
    "kind": "line",
    "jp": "あたくし、蛇渇殿がどうしたなんて\nこれっぽっちも言ってなくってよ{wait}",
-   "en": "I never said a single word about\nyou, Jakatsu-dono.{wait}",
+   "en": "Why, I never once said it was\nyou, Jakatsu-dono.{wait}",
    "spk": "25:014A"
   },
   {
@@ -149,7 +149,7 @@
    "id": "EVENT1/B_00@00642",
    "kind": "line",
    "jp": "なんですってえ？\nこの腐れじじい！{wait}",
-   "en": "What did you say? You rotten old\ngeezer!{wait}",
+   "en": "Excuuuse me!? You rotten old\ngeezer!{wait}",
    "spk": "25:014C"
   },
   {
@@ -240,7 +240,7 @@
    "id": "EVENT1/B_00@00832",
    "kind": "line",
    "jp": "蛇渇殿が魔人を喚ぶのなら\n我らの出番など、万が一にも\nありませんでしょう{wait}",
-   "en": "If Jakatsu-dono is summoning\ndemons, surely we'll never be\nneeded at all.{wait}",
+   "en": "If Jakatsu-dono is summoning\ndemons, surely we shall not be\nneeded, not in a thousand years.{wait}",
    "spk": "25:0148"
   },
   {
@@ -275,7 +275,7 @@
    "id": "EVENT1/B_00@008DE",
    "kind": "line",
    "jp": "出よ、魔界の住人たちよ\n漆黒の闇の炎に導かれて\n我と結べ、魂の契約を{wait}",
-   "en": "Come forth, dwellers of the\nDemon World! Led by flames of\njet-black darkness...{wait}...bind your souls to me in\npact!{wait}",
+   "en": "Come forth, dwellers of the\nDemon World! Led by flames of\njet-black darkness...{wait}...seal with me a pact of souls!{wait}",
    "spk": "2B:FFFF"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT1/B_00@009F5",
    "kind": "line",
    "jp": "でしゃばり女の出る幕なぞないわ\n魔人が、魔人どもがすべてを\n食らい尽してくれよう{wait}",
-   "en": "That meddling woman has no part\nto play! The demons, my demons\nshall devour all!{wait}",
+   "en": "That meddling woman has no part\nto play! The demons, my demons,\nshall devour all!{wait}",
    "spk": "2B:FFFF"
   }
  ]

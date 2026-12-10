@@ -352,14 +352,14 @@
    "id": "EVENT1/FIE_C_06@00B7E",
    "kind": "line",
    "jp": "さみしいんや……{wait}",
-   "en": "I'm lonely...{wait}",
+   "en": "I'm gonna be lonely...{wait}",
    "spk": "36:01D3"
   },
   {
    "id": "EVENT1/FIE_C_06@00B8F",
    "kind": "line",
    "jp": "うち、ほんまはさみしいんや{wait}",
-   "en": "Truth is, I'm lonely.{wait}",
+   "en": "Truth is, I'll miss ya somethin'\nawful.{wait}",
    "spk": "36:01D3"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT1/FIE_C_06@0106C",
    "kind": "line",
    "jp": "これは、伊万里、星華、それに志野\nこっちには香蘭……{wait}",
-   "en": "This is Imari, Seika, and\nShino... And over here,\nKouran...{wait}",
+   "en": "These are Imari, Seika, and\nShino... And over here,\nKouran...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT1/FIE_C_06@015C5",
    "kind": "line",
    "jp": "はいな{wait}",
-   "en": "Yup?{wait}",
+   "en": "Uh-huh.{wait}",
    "spk": "36:01CE"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT1/FIE_C_06@018D6",
    "kind": "line",
    "jp": "うわ、めっちゃかわいい\n財布やないんか！\nええんか、こんなんもろて{wait}",
-   "en": "Whoa, ain't this a real cute\npurse! You sure it's okay for me\nto take somethin' like this?{wait}",
+   "en": "Whoa, ain't this a real cute\nwallet! You sure it's okay for\nme to take somethin' like this?{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1213,7 +1213,7 @@
    "id": "EVENT1/FIE_C_06@020A2",
    "kind": "line",
    "jp": "……そうやね！{wait}",
-   "en": "...Yeah, ain't that right!{wait}",
+   "en": "...Yeah, let's!{wait}",
    "spk": "36:01D1"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT1/FIE_C_06@02798",
    "kind": "line",
    "jp": "「でんがな、まんがな」\nこっちへ来て、こんなひびきの\n言葉を聞くとは思わなかったな{wait}",
-   "en": "\"Ain't it, y'know, ain'tcha\"...{wait}Never thought I'd hear talk that\nsounds like that after coming\nhere.{wait}",
+   "en": "\"Y'know,\" \"ain'tcha\"...{wait}Never thought I'd hear talk that\nsounds like that after coming\nhere.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1612,7 +1612,7 @@
    "id": "EVENT1/FIE_C_06@02A7D",
    "kind": "line",
    "jp": "ええ{wait}",
-   "en": "Yes.{wait}",
+   "en": "Yeah.{wait}",
    "spk": "36:01D1"
   },
   {
@@ -2109,7 +2109,7 @@
    "id": "EVENT1/FIE_C_06@03440",
    "kind": "line",
    "jp": "いえいえ{wait}",
-   "en": "Nah, nah.{wait}",
+   "en": "Nah, don't mention it.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -2312,7 +2312,7 @@
    "id": "EVENT1/FIE_C_06@03756",
    "kind": "line",
    "jp": "女の子の尻を追いかけるばかりで\nなに一つご自分の務めを\n果たそうともしてへんやないの{wait}",
-   "en": "All you do is chase girls'\nbehinds!{wait}You ain't even tryin' to do one\nbit of your own job!{wait}",
+   "en": "All you do is chase skirts!{wait}You ain't even tryin' to do one\nbit of your own job!{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT1/FIE_C_06@03AA6",
    "kind": "line",
    "jp": "まあ！{wait}",
-   "en": "My!{wait}",
+   "en": "Ooh!{wait}",
    "spk": "36:01C1"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT1/FIE_C_06@0432A",
    "kind": "line",
    "jp": "おおきに{wait}",
-   "en": "Thanks a bunch.{wait}",
+   "en": "Much obliged.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -3334,7 +3334,7 @@
    "id": "EVENT1/FIE_C_06@04B9A",
    "kind": "line",
    "jp": "ははは、ばれた？{wait}",
-   "en": "Hahaha, you caught me?{wait}",
+   "en": "Hahaha, busted?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3565,7 +3565,7 @@
    "id": "EVENT1/FIE_C_06@0507D",
    "kind": "line",
    "jp": "う、うーん\n……難しい問題だなぁ\nじゃ、また今度ね、只深！{wait}",
-   "en": "Uh, umm... ...That's a tough\none. Well, see you next time,\nTadami!{wait}",
+   "en": "Uh, umm... That's a tough one.\nWell, see you next time, Tadami!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3600,7 +3600,7 @@
    "id": "EVENT1/FIE_C_06@0515E",
    "kind": "line",
    "jp": "まあ、そうかもな\n只深は違ったのかい？{wait}",
-   "en": "Well, maybe so. I figured you'd\nbe all about money, Tadami?{wait}",
+   "en": "Well, maybe so. Wait, so you're\nnot all about money, Tadami?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3957,7 +3957,7 @@
    "id": "EVENT1/FIE_C_06@05887",
    "kind": "line",
    "jp": "山を崩したろ？\nその土で、海を埋め立てるんだよ{wait}",
-   "en": "We leveled the mountains, right?\nYou use that dirt to fill in the\nsea.{wait}",
+   "en": "So you've leveled the mountains,\nright? Then you use that dirt to\nfill in the sea.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4405,7 +4405,7 @@
    "id": "EVENT1/FIE_C_06@061D7",
    "kind": "line",
    "jp": "す、すみません\nちょっといいですか？{wait}",
-   "en": "Ex-excuse me. Do you have a\nmoment?{wait}",
+   "en": "E-excuse me. Do you have a\nmoment?{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4447,7 +4447,7 @@
    "id": "EVENT1/FIE_C_06@062F3",
    "kind": "line",
    "jp": "ちょっと待って、九峪はん……\nせめて一度\nみんなと相談せんとあきませんて！{wait}",
-   "en": "Hold on, Kutani-han... We gotta\nat least talk it over with\neverybody once!{wait}",
+   "en": "Hold on, Kutani-han... We gotta\nat least run it by everybody\nfirst!{wait}",
    "spk": "36:01CF"
   },
   {
@@ -4559,7 +4559,7 @@
    "id": "EVENT1/FIE_C_06@0655D",
    "kind": "line",
    "jp": "そ、そんな……{wait}",
-   "en": "B-but... come on...{wait}",
+   "en": "B-but that's...{wait}",
    "spk": "47:01F5"
   },
   {
@@ -4909,7 +4909,7 @@
    "id": "EVENT1/FIE_C_06@06C30",
    "kind": "line",
    "jp": "うん……他の女王候補と違うて\nお供してくれる人がいないんで\nけっこう、ひまなんですわ{wait}",
-   "en": "Yeah... Unlike the other\ncandidates, I got nobody waitin'\non me,{wait}so I got a lotta free time.{wait}",
+   "en": "Yeah... Unlike the other\ncandidates, I got nobody taggin'\nalong with me,{wait}so I got a lotta free time.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -4944,7 +4944,7 @@
    "id": "EVENT1/FIE_C_06@06D09",
    "kind": "choice",
    "jp": "人それぞれなんだから\n只深は一人でも十分ににぎやかだよ\nご飯でも食べに行こう",
-   "en": "Everyone's different.\nTadami, you're a one-girl crowd!\nLet's go get something to eat.",
+   "en": "Everyone's different.\nTadami, you're loud as a crowd!\nLet's go get something to eat.",
    "wide": "1-2,4-9,13,16-17,20-26,28,30-31,34,36-37"
   },
   {
@@ -5007,7 +5007,7 @@
    "id": "EVENT1/FIE_C_06@06E99",
    "kind": "line",
    "jp": "一人でも十分にぎやか、ってことは\nバカ騒ぎしとる言うてるんでっせ{wait}",
-   "en": "\"A one-girl crowd\"? That means\nyou're sayin' I'm raisin' a\nruckus!{wait}",
+   "en": "\"Loud as a crowd\"? That means\nyou're sayin' I'm raisin' a\nruckus!{wait}",
    "spk": "36:01C4"
   },
   {
@@ -5224,7 +5224,7 @@
    "id": "EVENT1/FIE_C_06@072DA",
    "kind": "line",
    "jp": "……そうやな{wait}",
-   "en": "...Yeah, right.{wait}",
+   "en": "...Yeah, I guess.{wait}",
    "spk": "36:01CC"
   },
   {
@@ -5301,7 +5301,7 @@
    "id": "EVENT1/FIE_C_06@07466",
    "kind": "line",
    "jp": "もしもし？{wait}",
-   "en": "Hello? Anyone home?{wait}",
+   "en": "Uh, hello? Excuse me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5462,7 +5462,7 @@
    "id": "EVENT1/FIE_C_06@0775E",
    "kind": "line",
    "jp": "え？　そうかな\nうち、喜んでもらえると\n思とったのに{wait}",
-   "en": "Huh? You think so? I figured\nyou'd be happy about it...{wait}",
+   "en": "Huh? Really? I figured you'd be\nhappy about it...{wait}",
    "spk": "36:01CE"
   },
   {
@@ -5630,7 +5630,7 @@
    "id": "EVENT1/FIE_C_06@07AD8",
    "kind": "line",
    "jp": "よし決まった\nそれじゃ、いこうぜ\nオレたちの青春の海へ！{wait}",
-   "en": "All right, it's settled! Let's\ngo, to the sea of our youth!{wait}",
+   "en": "All right, it's settled! Let's\ngo to the sea of our youth!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5882,7 +5882,7 @@
    "id": "EVENT1/FIE_C_06@07FFC",
    "kind": "line",
    "jp": "只深様に元気がないので\n私に励ますようにと……{wait}",
-   "en": "He said Tadami-sama was feeling\ndown, and asked me to cheer her\nup...{wait}",
+   "en": "Kutani-sama said you were\nfeeling down, Tadami-sama, and\nasked me to cheer you up...{wait}",
    "spk": "16:012D"
   },
   {

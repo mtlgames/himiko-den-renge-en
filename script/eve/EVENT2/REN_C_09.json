@@ -23,7 +23,7 @@
    "id": "EVENT2/REN_C_09@0039F",
    "kind": "line",
    "jp": "……九峪様\n近頃ぜんぜん遊びに来てくれないね{wait}",
-   "en": "...Kutani-sama, you never come\nhang out with me lately.{wait}",
+   "en": "...Kutani-sama, you haven't come\nto hang out with me at all\nlately.{wait}",
    "spk": "01:0018"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT2/REN_C_09@00590",
    "kind": "line",
    "jp": "おっ、いきなりだな、上乃\n潮干狩りか……\nどうしようかな{wait}",
-   "en": "Whoa, that's out of nowhere,\nAgano. Clam digging, huh... What\nshould I do...{wait}",
+   "en": "Whoa, that's out of nowhere,\nAgano. Clam digging, huh... Hmm,\nshould I go?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT2/REN_C_09@00751",
    "kind": "line",
    "jp": "したんですよぉ\nね、一緒に泳ぎません？{wait}",
-   "en": "It did! Hey, wanna go swimming\ntogether?{wait}",
+   "en": "It diiid! Hey, wanna go swimming\ntogether?{wait}",
    "spk": "01:0005"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/REN_C_09@00830",
    "kind": "line",
    "jp": "ヤダー\n年寄りみたいなこと言って！\nそれよりも外を見てってば！{wait}",
-   "en": "Ew, you sound like an old man!\nMore importantly, look outside\nalready!{wait}",
+   "en": "Ew, you sound like an old man!\nForget that, look outside\nalready!{wait}",
    "spk": "01:0009"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT2/REN_C_09@008E9",
    "kind": "line",
    "jp": "じゃ、お待ちしていますね！{wait}",
-   "en": "Well then, I'll be waiting!{wait}",
+   "en": "Well then, I'll be expecting\nyou~!{wait}",
    "spk": "01:0005"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT2/REN_C_09@0090E",
    "kind": "line",
    "jp": "って、あいつ\nなにするつもりなんだろ？{wait}",
-   "en": "Hey, wait... What's she\nplanning?{wait}",
+   "en": "...And she's gone. What's she\nplanning?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT2/REN_C_09@00BC6",
    "kind": "line",
    "jp": "したいって、おまえなあ……{wait}",
-   "en": "\"I wanna,\" she says... Come\non...{wait}",
+   "en": "\"'Cause you wanna\"? Come on,\nyou...{wait}",
    "spk": "13:FFFF"
   },
   {

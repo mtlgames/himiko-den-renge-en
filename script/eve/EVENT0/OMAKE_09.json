@@ -717,21 +717,21 @@
    "id": "EVENT0/OMAKE_09@018C4",
    "kind": "line",
    "jp": "ああ、まあね\nなんか、悪いなぁ～って{wait}",
-   "en": "Yeah, well...\nI kinda feel bad, y'know.{wait}",
+   "en": "Yeah, well... I kinda feel bad,\ny'know.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@018E6",
    "kind": "line",
    "jp": "今日はやけに素直なんだ{wait}",
-   "en": "You're awfully honest today.{wait}",
+   "en": "You're awfully agreeable today.{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@018FE",
    "kind": "line",
    "jp": "そうだな\n上乃にはかなわないからな{wait}",
-   "en": "Yeah, well... I can never win\nagainst you, Agano.{wait}",
+   "en": "Guess so. I can never win\nagainst you, Agano.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -759,7 +759,7 @@
    "id": "EVENT0/OMAKE_09@01B30",
    "kind": "line",
    "jp": "なんだか、絶好調だな\n上乃は……{wait}",
-   "en": "Agano sure is in top form\ntoday...{wait}",
+   "en": "You're sure in top form today,\nAgano...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -836,7 +836,7 @@
    "id": "EVENT0/OMAKE_09@01D04",
    "kind": "line",
    "jp": "だからさぁ……\nすてきな人と\n二人っきりじゃないの？{wait}",
-   "en": "Like I said... Wouldn't you be\nalone with a cute guy?{wait}",
+   "en": "I mean, come on... Aren't you\nalone with a great guy right\nnow?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -906,7 +906,7 @@
    "id": "EVENT0/OMAKE_09@01F77",
    "kind": "line",
    "jp": "さてと……九峪様\nそろそろ行こ？{wait}",
-   "en": "Okay then... Kutani-sama, let's\nget going?{wait}",
+   "en": "Okay then... Kutani-sama, wanna\nget going?{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -1046,7 +1046,7 @@
    "id": "EVENT0/OMAKE_09@0299E",
    "kind": "line",
    "jp": "まぁ、お約束だもんなぁ\nしかたないけどさ……{wait}",
-   "en": "Well, it was bound to happen...\nCan't be helped, I guess...{wait}",
+   "en": "Well, it's the classic gag...\nCan't be helped, I guess...{wait}",
    "spk": "13:FFFF"
   },
   {

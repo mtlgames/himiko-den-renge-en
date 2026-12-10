@@ -30,7 +30,7 @@
    "id": "EVENT1/B_02@000F4",
    "kind": "line",
    "jp": "まったく……\n女と見ればすぐそれだ{wait}",
-   "en": "Honestly... The moment he sees a\nwoman, it's always that.{wait}",
+   "en": "Honestly... The moment he sees a\nwoman, he is at it again.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT1/B_02@00358",
    "kind": "line",
    "jp": "まあ、そのときはそのとき！\nとりあえず本隊に戻って九峪様の\n指示をあおぎましょうよ{wait}",
-   "en": "Eh, we'll deal with that if it\nhappens! Let's go back and let\nKutani-sama decide.{wait}",
+   "en": "Eh, we'll cross that bridge when\nwe get to it! Let's go back and\nlet Kutani-sama decide.{wait}",
    "spk": "01:0005"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT1/B_02@008A4",
    "kind": "line",
    "jp": "ええっ!?{wait}",
-   "en": "Whaaat!?{wait}",
+   "en": "What!?{wait}",
    "spk": "05:003C"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT1/B_02@00BBC",
    "kind": "line",
    "jp": "そう……伊雅様が……{wait}",
-   "en": "I see... Iga-sama did...{wait}",
+   "en": "I see... Iga-sama worried about\nme...{wait}",
    "spk": "03:003E"
   },
   {
@@ -541,7 +541,7 @@
    "id": "EVENT1/B_02@00D15",
    "kind": "line",
    "jp": "もう、星華って呼んでいいわよ\n私も耶麻台国軍に参加します\nあなたたちも協力してくれるわね？{wait}",
-   "en": "You may call me Seika now. I am\njoining the Yamatai army. You\nwill help too, won't you?{wait}",
+   "en": "You can call me Seika now. I am\njoining the Yamatai army. You\nwill help too, won't you?{wait}",
    "spk": "03:0037"
   },
   {
@@ -618,14 +618,14 @@
    "id": "EVENT1/B_02@00ED5",
    "kind": "line",
    "jp": "あの人たち\nあなたを連れてくると言って\nこの城に向かったはずですが……{wait}",
-   "en": "They set off for this castle,\nsaying they'd bring you here...{wait}",
+   "en": "They set off for this castle,\nsaying they'd come and fetch\nyou...{wait}",
    "spk": "02:001A"
   },
   {
    "id": "EVENT1/B_02@00F0A",
    "kind": "line",
    "jp": "まあ、亜衣たちがこちらに……\nでは、あの３人と合流してから\nあなた方の軍の本隊に向かいます{wait}",
-   "en": "Oh my, Ai and the others are\nhere...?{wait}Then I shall meet up with the\nthree of them and head for your\narmy's main force.{wait}",
+   "en": "Oh my, so Ai and the others came\nthis way...?{wait}Then I shall meet up with the\nthree of them and head for your\narmy's main force.{wait}",
    "spk": "05:0044"
   },
   {
@@ -667,21 +667,21 @@
    "id": "EVENT1/B_02@01015",
    "kind": "line",
    "jp": "では、あなたが\n久指間（くしま）城にいた\n三姉妹が言っていた方ですね？{wait}",
-   "en": "Then you must be the one the\nthree sisters at Kushima Castle\nspoke of?{wait}",
+   "en": "Then are you the one the three\nsisters at Kushima Castle spoke\nof?{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/B_02@0104C",
    "kind": "line",
    "jp": "あの人たち\nあなたを連れてくると言って\nこの城に向かったはずですが……{wait}",
-   "en": "They set off for this castle,\nsaying they'd bring you here...{wait}",
+   "en": "They set off for this castle,\nsaying they'd come and fetch\nyou...{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT1/B_02@01081",
    "kind": "line",
    "jp": "まあ、亜衣たちがこちらに……\nでは、あの３人と合流してから\nあなた方の軍の本隊に向かいます{wait}",
-   "en": "Oh my, Ai and the others are\nhere...?{wait}Then I shall meet up with the\nthree of them and head for your\narmy's main force.{wait}",
+   "en": "Oh my, so Ai and the others came\nthis way...?{wait}Then I shall meet up with the\nthree of them and head for your\narmy's main force.{wait}",
    "spk": "05:0044"
   },
   {

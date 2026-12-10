@@ -44,7 +44,7 @@
    "id": "EVENT1/N3@000BE",
    "kind": "line",
    "jp": "どこが「寝太郎」なんだ？{wait}",
-   "en": "How is that a \"Netaro\"?{wait}",
+   "en": "How is that a \"Netaro\"? That's\nno boy!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT1/N3@00AA4",
    "kind": "line",
    "jp": "わかたよ\nでも母上、顔色よくない\nだいじょぶか？{wait}",
-   "en": "I understand. But Mother, face\ncolor not good. You okay?{wait}",
+   "en": "I got it. But Mother, face color\nnot good. You okay?{wait}",
    "spk": "10:00EB"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT1/N3@014B5",
    "kind": "line",
    "jp": "じゃまをするぞ{wait}",
-   "en": "I'm coming in.{wait}",
+   "en": "I shall intrude.{wait}",
    "spk": "2B:018F"
   },
   {
@@ -975,7 +975,7 @@
    "id": "EVENT1/N3@0160D",
    "kind": "line",
    "jp": "そうか、ならばよい\n今の言葉、忘れるなよ\nじゃまをしたな{wait}",
-   "en": "...Then very well. Do not forget\nthose words. I'll leave you to\nit.{wait}",
+   "en": "...Then very well. Do not forget\nthose words. I shall leave you\nto it.{wait}",
    "spk": "2B:0190"
   },
   {
@@ -1416,7 +1416,7 @@
    "id": "EVENT1/N3@02048",
    "kind": "line",
    "jp": "反乱軍の奴らめ\n思ったよりもやりおる{wait}",
-   "en": "Those rebels... They're better\nthan I thought.{wait}",
+   "en": "Those rebels... They are better\nthan I thought.{wait}",
    "spk": "31:019E"
   },
   {
@@ -1437,7 +1437,7 @@
    "id": "EVENT1/N3@0209F",
    "kind": "line",
    "jp": "……やつら、ここまで来るな{wait}",
-   "en": "...They'll make it this far.{wait}",
+   "en": "...They will make it this far.{wait}",
    "spk": "31:019E"
   },
   {
@@ -1451,7 +1451,7 @@
    "id": "EVENT1/N3@020C6",
    "kind": "line",
    "jp": "内部へは四つのロックを\nすべて外さなければ入れません\n不可能でしょう{wait}",
-   "en": "All four locks must be released\nto get inside. It's impossible.{wait}",
+   "en": "All four locks must be released\nto get inside. That would be\nimpossible.{wait}",
    "spk": "45:01FB"
   },
   {

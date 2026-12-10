@@ -44,7 +44,7 @@
    "id": "EVENT2/N0@0024D",
    "kind": "line",
    "jp": "キミかい？{wait}",
-   "en": "That's you?{wait}",
+   "en": "So you're the one?{wait}",
    "spk": "13:0110"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT2/N0@003AA",
    "kind": "line",
    "jp": "だから、おれは仇を討ちたい\nそのために参加したいんだ\nこんな理由じゃ、ダメか？{wait}",
-   "en": "So I want revenge. That's why I\nwanna join. That reason no good?{wait}",
+   "en": "So I want revenge. That's why I\nwanna join. That not good enough\nfor ya?{wait}",
    "spk": "07:0065"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT2/N0@00AFF",
    "kind": "line",
    "jp": "わたしの名は土岐\n仙族の者だ……{wait}",
-   "en": "My name is Toki. I am of the\nImmortal clan...{wait}",
+   "en": "The name's Toki. I am of the\nImmortal clan...{wait}",
    "spk": "18:0130"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/N0@00B33",
    "kind": "line",
    "jp": "いったい何用かな？{wait}",
-   "en": "What business do you have with\nme?{wait}",
+   "en": "And what do you want?{wait}",
    "spk": "18:0130"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/N0@00C20",
    "kind": "line",
    "jp": "わたしは人間の世界のことに\n興味がなくてね\n特にいくさのことなど……{wait}",
-   "en": "I have no interest in the\naffairs of the human world.\nLeast of all in war...{wait}",
+   "en": "I have no interest in human\naffairs. Least of all war...{wait}",
    "spk": "18:0131"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT2/N0@00C83",
    "kind": "line",
    "jp": "意味がよくわからないが？{wait}",
-   "en": "I don't quite follow your\nmeaning.{wait}",
+   "en": "I don't follow.{wait}",
    "spk": "18:0130"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT2/N0@012D3",
    "kind": "line",
    "jp": "九峪くん……ですか？\n……やはり総大将様に対しては\n使いにくいですね{wait}",
-   "en": "Kutani-kun... you mean?\n...That's rather hard to say to\nthe commander.{wait}",
+   "en": "Kutani-kun...? ...I'd find that\nrather hard to call the\ncommander.{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT2/N0@01449",
    "kind": "line",
    "jp": "はい！\n何者かが城主を殺害し\n城を乗っ取ったようです！{wait}",
-   "en": "Yes! Someone killed the lord of\nthe castle and seized it!{wait}",
+   "en": "Yes! It seems someone killed the\nlord of the castle and seized\nit!{wait}",
    "spk": "47:01F5"
   },
   {
@@ -1003,7 +1003,7 @@
    "id": "EVENT2/N0@01620",
    "kind": "line",
    "jp": "耶麻台国が来てくれさえすれば\n勝機はあります！　なんとしても\nそれまで持ちこたえましょう！{wait}",
-   "en": "If only Yamatai comes, we'll\nhave a chance of victory!{wait}We must hold out until then, no\nmatter what!{wait}",
+   "en": "If only the Yamatai army gets\nhere, we'll have a chance of\nvictory!{wait}We must hold out until then, no\nmatter what!{wait}",
    "spk": "17:012F"
   },
   {
@@ -1206,7 +1206,7 @@
    "id": "EVENT2/N0@01BCF",
    "kind": "line",
    "jp": "……ごめんな、九峪はん\nすぐに元気になるから……今だけ…\n……今だけひとりにさせてな……{wait}",
-   "en": "...Sorry, Kutani-han. I'll be\nback to my old self real soon...{wait}Just for now... ...just for now,\nleave me be, y'know?{wait}",
+   "en": "...Sorry, Kutani-han. I'll be\nback to my old self real soon...{wait}Just for now... ...just for now,\nlet me be alone, okay?{wait}",
    "spk": "36:01CA"
   },
   {
@@ -2172,7 +2172,7 @@
    "id": "EVENT2/N0@030A1",
    "kind": "line",
    "jp": "すっごい鎧\n修理代、ようけかかりそやなあ{wait}",
-   "en": "Some armor! Bet repairs on\nthat'd cost a fortune, y'know.{wait}",
+   "en": "Now that's some armor! Bet\nrepairs on that'd cost a\nfortune.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2837,7 +2837,7 @@
    "id": "EVENT2/N0@03F28",
    "kind": "line",
    "jp": "……この人たちか？{wait}",
-   "en": "...Are these the people?{wait}",
+   "en": "...These two?{wait}",
    "spk": "13:010A"
   },
   {
@@ -2900,7 +2900,7 @@
    "id": "EVENT2/N0@04066",
    "kind": "line",
    "jp": "そうです\n「元」天空人ですが{wait}",
-   "en": "That's right. \"Former\" Sky\nPeople, that is.{wait}",
+   "en": "That is right. \"Former\" Sky\nPeople, to be precise.{wait}",
    "spk": "32:01A0"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT2/N0@0411B",
    "kind": "line",
    "jp": "話せば長くなりますが\n聞きたいですか？{wait}",
-   "en": "It's a long story. Do you want\nto hear it?{wait}",
+   "en": "It is a long story. Do you wish\nto hear it?{wait}",
    "spk": "32:01A0"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT2/N0@04310",
    "kind": "line",
    "jp": "ところが、わたしと妹の率いる隊は\n決戦に遅れてしまったのです{wait}",
-   "en": "However, the unit led by my\nsister and me was late for the\ndecisive battle.{wait}",
+   "en": "However, the units led by my\nsister and me were late for the\ndecisive battle.{wait}",
    "spk": "32:FFFF"
   },
   {
@@ -3348,7 +3348,7 @@
    "id": "EVENT2/N0@04C02",
    "kind": "line",
    "jp": "それが……わからないのです{wait}",
-   "en": "That's just it... we don't know.{wait}",
+   "en": "That is just it... we do not\nknow.{wait}",
    "spk": "32:01A0"
   },
   {
@@ -3586,21 +3586,21 @@
    "id": "EVENT2/N0@0512B",
    "kind": "line",
    "jp": "こいつは……驚いたな\n九峪の戦闘力が上がってる\n七支刀が九峪を認めたんだ！{wait}",
-   "en": "Well... this is a surprise!\nKutani's fighting power went up!{wait}The Seven-Branched Sword\naccepted Kutani!{wait}",
+   "en": "Well, I'll be... Kutani's\nfighting power went up!{wait}The Seven-Branched Sword\naccepted Kutani!{wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT2/N0@05173",
    "kind": "line",
    "jp": "（そうか、鈴か\n　討魔の鈴から……）{wait}",
-   "en": "(I see, the bell... It's from\nthe Demon-Quelling Bell...){wait}",
+   "en": "(I see... the bell. It's because\nof the Demon-Quelling Bell...){wait}",
    "spk": "35:FFFF"
   },
   {
    "id": "EVENT2/N0@051B4",
    "kind": "line",
    "jp": "……火魅子を即位させるためには\n耶牟原城を解放しなければ\nならないって言ってたよな{wait}",
-   "en": "...You said that to crown the\nHimiko, we have to liberate\nYanbaru Castle, right?{wait}",
+   "en": "...You said that to crown a\nHimiko, we have to liberate\nYanbaru Castle, right?{wait}",
    "spk": "13:011C"
   },
   {
@@ -3614,7 +3614,7 @@
    "id": "EVENT2/N0@05235",
    "kind": "line",
    "jp": "あの城が解放されない限り\n女王火魅子の即位はありえない{wait}",
-   "en": "Unless that castle is liberated,\nthere's no way Queen Himiko can\nbe crowned.{wait}",
+   "en": "Unless that castle is liberated,\nno Himiko can ever be crowned\nqueen.{wait}",
    "spk": "35:01B9"
   },
   {
@@ -4130,7 +4130,7 @@
    "id": "EVENT2/N0@072DF",
    "kind": "line",
    "jp": "あの……九峪さま、病気や\nケガをした兵士たちが休めるように\n保養所を造りたいのですが？{wait}",
-   "en": "Um... Kutani-sama, I'd like to\nbuild a rest home where sick and\nwounded soldiers can recover.{wait}",
+   "en": "Um... Kutani-sama, I would like\nto build a rest home for sick\nand wounded soldiers.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -4942,7 +4942,7 @@
    "id": "EVENT2/N0@09426",
    "kind": "line",
    "jp": "九峪　いつもと違う訓練は\n応用力を確認できるいい機会だ\n球技大会とやらをやってみるか？{wait}",
-   "en": "Kutani. A change of training is\na good test of adaptability.{wait}Shall we try this 'ball game\ntournament' thing?{wait}",
+   "en": "Kutani. A change of training is\na good test of adaptability.{wait}Shall we try this \"ball game\ntournament\" thing?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -5047,7 +5047,7 @@
    "id": "EVENT2/N0@09914",
    "kind": "line",
    "jp": "これを九峪様に差し上げますわ\n大切にして下さいね{wait}",
-   "en": "I'll give this to you,\nKutani-sama. Do treasure it,\nwon't you?{wait}",
+   "en": "I shall bestow this upon you,\nKutani-sama. Do treasure it,\nwon't you?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -5089,7 +5089,7 @@
    "id": "EVENT2/N0@09AB9",
    "kind": "line",
    "jp": "九峪様、あたくしの美貌の秘訣を\nみなさんに伝授して差し上げるため\n美容の館を造ろうと思うんですけど{wait}",
-   "en": "Kutani-sama, to teach everyone\nmy beauty secrets, I'm thinking\nof building a beauty salon.{wait}",
+   "en": "Kutani-sama, to bestow my beauty\nsecrets on everyone, I am minded\nto build a beauty salon.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -6398,21 +6398,21 @@
    "id": "EVENT2/N0@0CD1A",
    "kind": "line",
    "jp": "仕方あるまいな……{wait}",
-   "en": "It can't be helped...{wait}",
+   "en": "It cannot be helped...{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT2/N0@0CD35",
    "kind": "line",
    "jp": "？　……九峪！\nお札が足りないではないか！\n全く……役に立たんヤツだ{wait}",
-   "en": "? ...Kutani! There aren't enough\ntalismans! Honestly... you're\nuseless.{wait}",
+   "en": "? ...Kutani! There are not\nenough talismans! Honestly...\nyou are useless.{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT2/N0@0CD7B",
    "kind": "line",
    "jp": "さすが九峪様ですわ{wait}",
-   "en": "Just as I'd expect of you,\nKutani-sama.{wait}",
+   "en": "Just as I would expect of you,\nKutani-sama.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -6468,7 +6468,7 @@
    "id": "EVENT2/N0@0CE9A",
    "kind": "line",
    "jp": "……あら？　九峪様？\nお札が足りないようですよ？\n困った人ですね……{wait}",
-   "en": "...Oh? Kutani-sama? It seems we\nlack the talismans. You are a\ntroublesome one...{wait}",
+   "en": "...Oh? Kutani-sama? It seems we\nlack the talismans. What a\ntroublesome man you are...{wait}",
    "spk": "0C:FFFF"
   },
   {

@@ -408,7 +408,7 @@
    "id": "EVENT0/OMAKE_06@007EC",
    "kind": "line",
    "jp": "誰も只深が傷ついた姿なんて\n見たくないから……\n無理はすんなよ{wait}",
-   "en": "None of us wants to see Tadami\nget hurt... So don't push\nyourself too hard.{wait}",
+   "en": "None of us wants to see you get\nhurt, Tadami... So don't push\nyourself too hard.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -548,7 +548,7 @@
    "id": "EVENT0/OMAKE_06@00DC6",
    "kind": "line",
    "jp": "お、お、お宝がぁ\n由緒正しい古代のツボがぁ{wait}",
-   "en": "M-M-my treasure! My genuine\nancient pot!{wait}",
+   "en": "M-m-my treasure! My genuine\nancient pot!{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1241,7 +1241,7 @@
    "id": "EVENT0/OMAKE_06@02624",
    "kind": "line",
    "jp": "まだ、ちょっとな……\nなんか、家族なんて\nこそばゆくて……{wait}",
-   "en": "It's just... still...\nFamily and all,\nit kinda tickles...{wait}",
+   "en": "It's just... still...\nFamily and all, it makes me\nkinda squirmy...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1430,7 +1430,7 @@
    "id": "EVENT0/OMAKE_06@02DF5",
    "kind": "line",
    "jp": "ふぅ～\nなにやってるんやろ……\nうち……{wait}",
-   "en": "Haaah...\nWhat am I even doin'...\nme...{wait}",
+   "en": "Haaah...\nWhat am I even doin'...?{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1696,14 +1696,14 @@
    "id": "EVENT0/OMAKE_06@03BDB",
    "kind": "line",
    "jp": "そうか……{wait}",
-   "en": "I see...{wait}",
+   "en": "Is that so...?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_06@03BED",
    "kind": "line",
    "jp": "寒い～、とか言うとったやん{wait}",
-   "en": "You were whinin' \"It's so\ncooold\" and all.{wait}",
+   "en": "You were whinin' \"Brrr, it's\nfreezing\" and all.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1829,7 +1829,7 @@
    "id": "EVENT0/OMAKE_06@03FF1",
    "kind": "line",
    "jp": "そうかぁ？{wait}",
-   "en": "Oh, really?{wait}",
+   "en": "Oh, really now?{wait}",
    "spk": "13:FFFF"
   },
   {

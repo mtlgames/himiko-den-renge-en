@@ -191,7 +191,7 @@
    "id": "EVENT2/N1@0061B",
    "kind": "line",
    "jp": "おおきにな！\nこれは一生大切にするで……{wait}",
-   "en": "Much obliged! I'll treasure this\nforever...{wait}",
+   "en": "Much obliged! I'm gonna treasure\nthis forever, y'know...{wait}",
    "spk": "36:01D2"
   },
   {
@@ -226,7 +226,7 @@
    "id": "EVENT2/N1@006FA",
    "kind": "line",
    "jp": "ありがたい……\n大切にするぞ{wait}",
-   "en": "I'm grateful... I'll take care\nof it.{wait}",
+   "en": "I am grateful... I will take\ncare of it.{wait}",
    "spk": "0D:00D7"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT2/N1@00798",
    "kind": "line",
    "jp": "あ～ら、九峪様\nありがとうございます！\n一生大切にしてあげますわ！{wait}",
-   "en": "Ohh my, Kutani-sama! Thank you!\nI'll treasure it forever, as a\nfavor to you!{wait}",
+   "en": "Ohh my, Kutani-sama! Thank you!\nI shall treasure it forever, as\na favor to you!{wait}",
    "spk": "25:017D"
   },
   {
@@ -1416,7 +1416,7 @@
    "id": "EVENT2/N1@02E8C",
    "kind": "line",
    "jp": "優勝したのはこの人の組ね{wait}",
-   "en": "Winner is this person team!{wait}",
+   "en": "Winner is this person!{wait}",
    "spk": "10:00EE"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT2/N1@035D1",
    "kind": "line",
    "jp": "九峪……水泳訓練のことだが……\n泳げなかった兵士たちも\nずいぶん泳げるようになったぞ{wait}",
-   "en": "Kutani... about the swimming\ndrills...{wait}Even the soldiers who couldn't\nswim can swim fairly well now.{wait}",
+   "en": "Kutani... about the swimming\ndrills...{wait}Even the soldiers who could not\nswim can swim fairly well now.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1668,21 +1668,21 @@
    "id": "EVENT2/N1@037CE",
    "kind": "line",
    "jp": "九峪……　図書館が完成したぞ\nムダとは思うが……九峪も少しは\n図書館で頭を鍛えたらどうだ？{wait}",
-   "en": "Kutani... the library is\nfinished.{wait}It's probably pointless, but...\nwhy not train that head of yours\nthere a little?{wait}",
+   "en": "Kutani... the library is\nfinished.{wait}It is probably pointless, but...\nwhy not train that head of yours\nthere a little?{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT2/N1@03820",
    "kind": "line",
    "jp": "九峪……\n体力増強のための施設が完成したぞ\n兵たちは私が鍛え直しておく{wait}",
-   "en": "Kutani... the stamina-training\nfacility is finished.{wait}I'll whip the soldiers back into\nshape myself.{wait}",
+   "en": "Kutani... the stamina-training\nfacility is finished.{wait}I will whip the soldiers back\ninto shape myself.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT2/N1@03866",
    "kind": "line",
    "jp": "九峪\n戦略や戦術を教える場ができて\n兵の能力が飛躍的に向上しているぞ{wait}",
-   "en": "Kutani. Now there's a place to\nteach strategy and tactics,{wait}the soldiers' skills are\nimproving by leaps and bounds.{wait}",
+   "en": "Kutani. Now that there is a\nplace to teach strategy and\ntactics,{wait}the soldiers' skills are\nimproving by leaps and bounds.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1696,7 +1696,7 @@
    "id": "EVENT2/N1@038E9",
    "kind": "line",
    "jp": "九峪！　町の人たちの協力を得て\n消防隊が結成されたぞ!!\nこれで、一安心だな{wait}",
-   "en": "Kutani! With the townspeople's\nhelp, a fire brigade has been\nformed!! That's a relief.{wait}",
+   "en": "Kutani! With the townspeople's\nhelp, a fire brigade has been\nformed!! That is a relief.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2452,7 +2452,7 @@
    "id": "EVENT2/N1@0551D",
    "kind": "line",
    "jp": "九峪\n戦災孤児院が完成したぜ\n子どもたちも安心してらぁ{wait}",
-   "en": "Kutani, the war orphanage is\ndone. The kids can rest easy\nnow, y'know.{wait}",
+   "en": "Kutani, the war orphanage is\ndone. The kids can rest easy\nnow.{wait}",
    "spk": "07:0067"
   },
   {
@@ -2837,7 +2837,7 @@
    "id": "EVENT2/N1@062D8",
    "kind": "line",
    "jp": "やったぁ！　優勝ですよ!!{wait}",
-   "en": "Yay! We won!!{wait}",
+   "en": "Yay! First place!!{wait}",
    "spk": "02:001B"
   },
   {
@@ -2942,7 +2942,7 @@
    "id": "EVENT2/N1@064DA",
    "kind": "line",
    "jp": "ああっ！　もっと注目してっ！{wait}",
-   "en": "Ahh! Look at me more!{wait}",
+   "en": "Ahh! Gaze upon me! More!{wait}",
    "spk": "25:016B"
   },
   {
@@ -3103,7 +3103,7 @@
    "id": "EVENT2/N1@067CF",
    "kind": "line",
    "jp": "そりゃ、大変じゃないか……{wait}",
-   "en": "Well, that's serious...{wait}",
+   "en": "Whoa, that's bad news...{wait}",
    "spk": "13:010C"
   },
   {
@@ -3194,7 +3194,7 @@
    "id": "EVENT2/N1@06987",
    "kind": "line",
    "jp": "それまでに……\nなんとか耶麻台国を復興して\n火魅子を……{wait}",
-   "en": "Before then... I need you to\nrestore Yamatai somehow, and\ncrown the Himiko...{wait}",
+   "en": "Before then... I need you to\nrestore Yamatai somehow, and\ncrown a Himiko...{wait}",
    "spk": "35:01B7"
   },
   {

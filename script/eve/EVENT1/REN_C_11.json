@@ -408,7 +408,7 @@
    "id": "EVENT1/REN_C_11@00B7D",
    "kind": "line",
    "jp": "そうなんだ……\n夷緒は今でも十分\n女の子らしいと思うけどね{wait}",
-   "en": "I see... I think you're plenty\ngirly already, Io.{wait}",
+   "en": "I see... I think you're plenty\nfeminine already, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/REN_C_11@00D91",
    "kind": "line",
    "jp": "へー、毎日走ってるんだ\n感心、感心{wait}",
-   "en": "Huh, you run every day?\nImpressive, impressive.{wait}",
+   "en": "Huh, you run every day? Good for\nyou!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -765,7 +765,7 @@
    "id": "EVENT1/REN_C_11@012AF",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Yes?{wait}",
    "spk": "0A:00A4"
   },
   {

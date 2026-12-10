@@ -114,7 +114,7 @@
    "id": "EVENT2/FIE_C_01@00735",
    "kind": "line",
    "jp": "……帰りたいのはやまやまだけど\n帰るのがもったいなくなってきたな{wait}",
-   "en": "...I really do want to go home,\nbut now I'm starting to not want\nto leave.{wait}",
+   "en": "...I really do want to go home,\nbut leaving's starting to feel\nlike a waste.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT2/FIE_C_01@009B8",
    "kind": "line",
    "jp": "え!?　……このぉ!!\n九峪様のうわき者！　だったら\nその子と初詣に来なさいよ！{wait}",
-   "en": "Wha!? ...Why, you!! Kutani-sama,\nyou two-timer! Then go to the\nshrine with HER!{wait}",
+   "en": "Wha!? ...Why, you!! Kutani-sama,\nyou two-timer! Then go to the\nshrine with one of THEM!{wait}",
    "spk": "02:0036"
   },
   {
@@ -989,7 +989,7 @@
    "id": "EVENT2/FIE_C_01@01D82",
    "kind": "line",
    "jp": "はい！{wait}",
-   "en": "Yes, let's!{wait}",
+   "en": "Yes!{wait}",
    "spk": "02:001B"
   },
   {
@@ -1325,7 +1325,7 @@
    "id": "EVENT2/FIE_C_01@023DE",
    "kind": "line",
    "jp": "伊万里ってつめたいよな……{wait}",
-   "en": "Imari's so cold...{wait}",
+   "en": "You're so cold, Imari...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT2/FIE_C_01@0267F",
    "kind": "line",
    "jp": "そっそれでは、九峪様\nわたしは軍に戻ります！{wait}",
-   "en": "W-well then, Kutani-sama, I'll\nbe returning to the army!{wait}",
+   "en": "W-well then, Kutani-sama, I'll\nbe getting back to my duties!{wait}",
    "spk": "02:002F"
   },
   {
@@ -2606,7 +2606,7 @@
    "id": "EVENT2/FIE_C_01@03996",
    "kind": "line",
    "jp": "ええ、どうせわたしは\n嫌な奴ですよ！{wait}",
-   "en": "Yes, well, I'm just a jerk\nanyway!{wait}",
+   "en": "Yes, well, I'm just a horrible\nperson anyway!{wait}",
    "spk": "02:0023"
   },
   {
@@ -3026,7 +3026,7 @@
    "id": "EVENT2/FIE_C_01@042C2",
    "kind": "line",
    "jp": "伊万里……\n誰からって……\n……他にいるのと思うのか？{wait}",
-   "en": "Imari... \"From whom\"... You\nthink there's anyone else?{wait}",
+   "en": "Imari... \"Who from\"... You think\nthere's anyone else?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3929,7 +3929,7 @@
    "id": "EVENT2/FIE_C_01@05340",
    "kind": "line",
    "jp": "忍びだからな{wait}",
-   "en": "I'm a ninja.{wait}",
+   "en": "I am a ninja.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -3950,7 +3950,7 @@
    "id": "EVENT2/FIE_C_01@05385",
    "kind": "line",
    "jp": "ウワサを流した敵の乱破は\n既に捕らえたぞ{wait}",
-   "en": "I've already caught the enemy\nspy who spread the rumor.{wait}",
+   "en": "I have already caught the enemy\nspy who spread the rumor.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -3964,7 +3964,7 @@
    "id": "EVENT2/FIE_C_01@053BF",
    "kind": "line",
    "jp": "忍びだからな{wait}",
-   "en": "I'm a ninja.{wait}",
+   "en": "I am a ninja.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -4279,7 +4279,7 @@
    "id": "EVENT2/FIE_C_01@05A09",
    "kind": "line",
    "jp": "それでは{wait}",
-   "en": "Well then, I'll take my leave.{wait}",
+   "en": "We'll be off, then.{wait}",
    "spk": "02:001B"
   },
   {
@@ -4818,7 +4818,7 @@
    "id": "EVENT2/FIE_C_01@064CE",
    "kind": "choice",
    "jp": "オレ、伊万里にじゃれつきたいよ！\n上乃とはこういうわけだ！\n伊万里がいけないんだ！",
-   "en": "I wanna snuggle up to Imari!\nThis is how it is with Agano!\nIt's Imari's fault!",
+   "en": "I wanna snuggle up to Imari!\nAgano and I are an item!\nIt's Imari's fault!",
    "wide": "0-2,6,8-15,19-28,33-40"
   },
   {
@@ -5028,7 +5028,7 @@
    "id": "EVENT2/FIE_C_01@068D8",
    "kind": "line",
    "jp": "ちょっと、九峪様ぁ？\n今のってどういう意味かしら！{wait}",
-   "en": "Excuse me, Kutani-samaaa? Just\nwhat was that supposed to mean!{wait}",
+   "en": "Excuse me, Kutani-samaaa? Just\nwhat was that supposed to mean!?{wait}",
    "spk": "02:001D"
   },
   {
@@ -5147,7 +5147,7 @@
    "id": "EVENT2/FIE_C_01@06B6D",
    "kind": "line",
    "jp": "でも、あんまり\n九峪様らしくないですね{wait}",
-   "en": "But that doesn't sound much like\nyou, Kutani-sama.{wait}",
+   "en": "But talking like that doesn't\nsound much like you,\nKutani-sama.{wait}",
    "spk": "02:0035"
   },
   {
@@ -5546,7 +5546,7 @@
    "id": "EVENT2/FIE_C_01@0731F",
    "kind": "line",
    "jp": "ええ、ありがとうございます{wait}",
-   "en": "Yes. Thank you very much.{wait}",
+   "en": "Yes... thank you.{wait}",
    "spk": "02:001B"
   },
   {

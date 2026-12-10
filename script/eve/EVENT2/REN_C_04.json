@@ -156,7 +156,7 @@
    "id": "EVENT2/REN_C_04@0065D",
    "kind": "line",
    "jp": "どうせヒマだろうから\n……九峪も来たらどうだ\nでは待ってるぞ{wait}",
-   "en": "You're bound to be bored anyway,\nso... why not come along,\nKutani? I'll be waiting, then.{wait}",
+   "en": "You've got nothing better to do,\nso... why not come along,\nKutani? I'll be waiting, then.{wait}",
    "spk": "06:004E"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT2/REN_C_04@00936",
    "kind": "line",
    "jp": "かまわん、かまわん\n九峪も肴だから……{wait}",
-   "en": "Doesn't matter, doesn't matter.\nYou can be my side dish,\nKutani...{wait}",
+   "en": "Doesn't matter, doesn't matter.\nYou'll be what goes with it,\nKutani...{wait}",
    "spk": "06:0051"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT2/REN_C_04@00AD3",
    "kind": "line",
    "jp": "ああ、わかったよ{wait}",
-   "en": "Okay, sure.{wait}",
+   "en": "Sure, sounds good.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT2/REN_C_04@01380",
    "kind": "line",
    "jp": "九峪！\n退屈だから遊びに来てやったぞ\nなにか楽しめる遊びはないか？{wait}",
-   "en": "Kutani! I'm bored, so I came by\nto play. Know any fun games?{wait}",
+   "en": "Kutani! I'm bored, so I've\ngraced you with a visit. Know\nany fun games?{wait}",
    "spk": "06:005A"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT2/REN_C_04@0140F",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Put on the spot like that, I\ncan't think of any...{wait}",
    "spk": "13:FFFF"
   },
   {

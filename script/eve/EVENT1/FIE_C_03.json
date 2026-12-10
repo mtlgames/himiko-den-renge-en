@@ -310,7 +310,7 @@
    "id": "EVENT1/FIE_C_03@00B4E",
    "kind": "line",
    "jp": "そうですよね\n九峪様は、いつも……\nいつも、いつも、いつも！{wait}",
-   "en": "Of course. Kutani-sama, you are\nalways... always, always,\nalways!{wait}",
+   "en": "I knew it. Kutani-sama, you are\nalways... always, always,\nalways!{wait}",
    "spk": "03:0044"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT1/FIE_C_03@01173",
    "kind": "line",
    "jp": "えっ？\n……はい！{wait}",
-   "en": "Huh? ...Okay!{wait}",
+   "en": "Oh! ...Yes!{wait}",
    "spk": "03:003C"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT1/FIE_C_03@01C2F",
    "kind": "line",
    "jp": "ええ\n今日は特になにもないので\nかまいませんが{wait}",
-   "en": "Sure. I don't have anything in\nparticular today, so I don't\nmind.{wait}",
+   "en": "Very well. I have nothing in\nparticular today, so I do not\nmind.{wait}",
    "spk": "03:0037"
   },
   {
@@ -1241,7 +1241,7 @@
    "id": "EVENT1/FIE_C_03@02144",
    "kind": "line",
    "jp": "……\nもう帰りましょう、九峪様……{wait}",
-   "en": "... Let's go back now,\nKutani-sama...{wait}",
+   "en": "...Let us go back now,\nKutani-sama...{wait}",
    "spk": "03:0041"
   },
   {
@@ -1297,14 +1297,14 @@
    "id": "EVENT1/FIE_C_03@022FE",
    "kind": "line",
    "jp": "ごめんなさい\nこれから訓練があるので……{wait}",
-   "en": "I'm sorry. I have training\nnow...{wait}",
+   "en": "I am sorry. I have training\nnow...{wait}",
    "spk": "03:003A"
   },
   {
    "id": "EVENT1/FIE_C_03@02320",
    "kind": "line",
    "jp": "ごめんなさい\nこれから会議があるので……{wait}",
-   "en": "I'm sorry. I have a meeting\nnow...{wait}",
+   "en": "I am sorry. I have a meeting\nnow...{wait}",
    "spk": "03:003A"
   },
   {
@@ -1640,7 +1640,7 @@
    "id": "EVENT1/FIE_C_03@02A87",
    "kind": "line",
    "jp": "な、話し合いって大事だろ？{wait}",
-   "en": "S-see? Talking things over is\nimportant, right?{wait}",
+   "en": "See? Talking things over is\nimportant, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT1/FIE_C_03@03213",
    "kind": "line",
    "jp": "あっ、いいえ、私はまた後ほど{wait}",
-   "en": "Oh, no, I'll come back later.{wait}",
+   "en": "Oh, no, I shall return later.{wait}",
    "spk": "09:008C"
   },
   {
@@ -3075,14 +3075,14 @@
    "id": "EVENT1/FIE_C_03@042AD",
    "kind": "line",
    "jp": "やあ、星華\nおや、三人も一緒か\nどこかにお出かけ？{wait}",
-   "en": "Hey, Seika. Oh, you three are\nwith her too. Going somewhere?{wait}",
+   "en": "Hey, Seika. Oh, you three too?\nGoing somewhere?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_03@042DA",
    "kind": "line",
    "jp": "私たち、星華様と一緒に\n洗濯に行くところなんです{wait}",
-   "en": "We're on our way to do the\nlaundry with Seika-sama.{wait}",
+   "en": "We are on our way to do the\nlaundry with Seika-sama.{wait}",
    "spk": "09:008C"
   },
   {
@@ -3915,7 +3915,7 @@
    "id": "EVENT1/FIE_C_03@053C0",
    "kind": "line",
    "jp": "九峪様……\nなんだか、羽江が元気ないんです\n私、心配で……{wait}",
-   "en": "Kutani-sama... Ue seems to be\nout of sorts lately. I'm\nworried...{wait}",
+   "en": "Kutani-sama... Ue seems to be\nout of sorts lately. I am\nworried...{wait}",
    "spk": "03:003B"
   },
   {
@@ -4006,7 +4006,7 @@
    "id": "EVENT1/FIE_C_03@0561F",
    "kind": "line",
    "jp": "そんなことでいいんですか？\n微妙な年頃なんですから！{wait}",
-   "en": "Is that really good enough?\nShe's at a delicate age!{wait}",
+   "en": "Is that really good enough? She\nis at a delicate age!{wait}",
    "spk": "03:003A"
   },
   {
@@ -4020,7 +4020,7 @@
    "id": "EVENT1/FIE_C_03@05674",
    "kind": "line",
    "jp": "九峪様\n明らかに面倒臭がってますね{wait}",
-   "en": "Kutani-sama, you clearly can't\nbe bothered.{wait}",
+   "en": "Kutani-sama, you clearly cannot\nbe bothered.{wait}",
    "spk": "03:0041"
   },
   {
@@ -4391,7 +4391,7 @@
    "id": "EVENT1/FIE_C_03@05DE3",
    "kind": "line",
    "jp": "九峪様ったら……\n……あら？\n子供が泣いていますよ{wait}",
-   "en": "Oh, Kutani-sama... ...Hm?\nThere's a child crying.{wait}",
+   "en": "Oh, Kutani-sama... ...Hm? There\nis a child crying.{wait}",
    "spk": "03:0046"
   },
   {
@@ -4461,7 +4461,7 @@
    "id": "EVENT1/FIE_C_03@05F4A",
    "kind": "line",
    "jp": "あ、ああ、そうだったな\nけっこうチェック厳しいね{wait}",
-   "en": "Oh, uh, right, there's that.\nYou're pretty strict about it,\nhuh?{wait}",
+   "en": "Oh, uh, right, there's that.\nYou're a pretty tough critic,\nhuh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4776,7 +4776,7 @@
    "id": "EVENT1/FIE_C_03@0653F",
    "kind": "line",
    "jp": "実は……恋の相談なんです{wait}",
-   "en": "Well... it's about love.{wait}",
+   "en": "Well... it is about love.{wait}",
    "spk": "03:003B"
   },
   {
@@ -4965,14 +4965,14 @@
    "id": "EVENT1/FIE_C_03@0697B",
    "kind": "choice",
    "jp": "星華は女王にふさわしいよ！\n今は耶麻台国復興を考えよう\n女王は他の娘かもね",
-   "en": "You're fit to be queen, Seika!\nFocus on restoring Yamatai\nMaybe another girl'll be queen",
+   "en": "You're fit to be queen, Seika!\nFocus on restoring Yamatai\nMaybe another girl will be queen",
    "wide": "2-3,5-12,15,22,24-26,28,30,32,34-36"
   },
   {
    "id": "EVENT1/FIE_C_03@069E1",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Do you really mean that?{wait}",
    "spk": "03:003B"
   },
   {
@@ -5238,14 +5238,14 @@
    "id": "EVENT1/FIE_C_03@06F75",
    "kind": "line",
    "jp": "九峪様に頼んだ私たちが……{wait}",
-   "en": "It seems asking Kutani-sama...{wait}",
+   "en": "We who asked Kutani-sama...{wait}",
    "spk": "09:008C"
   },
   {
    "id": "EVENT1/FIE_C_03@06F94",
    "kind": "line",
    "jp": "バカだったみたいね……{wait}",
-   "en": "...was a dumb idea, huh...{wait}",
+   "en": "...were the fools, it seems.{wait}",
    "spk": "0A:0099"
   },
   {
@@ -5413,7 +5413,7 @@
    "id": "EVENT1/FIE_C_03@072D3",
    "kind": "line",
    "jp": "うふふ……{wait}",
-   "en": "Hehe...{wait}",
+   "en": "Ufufu...{wait}",
    "spk": "03:0038"
   },
   {
@@ -5504,7 +5504,7 @@
    "id": "EVENT1/FIE_C_03@0745B",
    "kind": "line",
    "jp": "九峪様が女たらしだったなんて！{wait}",
-   "en": "To think you were a womaniser,\nKutani-sama!{wait}",
+   "en": "To think you were a womanizer,\nKutani-sama!{wait}",
    "spk": "03:003C"
   },
   {
@@ -5679,7 +5679,7 @@
    "id": "EVENT1/FIE_C_03@077D0",
    "kind": "choice",
    "jp": "星華も機嫌をなおせよ\nそうだ！　おまえもマジメにやれ！\n当たり散らすのはやめろよ",
-   "en": "Seika, cheer up already\nYeah! You shape up too!\nQuit taking it out on him",
+   "en": "Seika, calm down already\nYeah! You shape up too!\nQuit taking it out on him",
    "wide": "2,5-9,11-20,22-26,29-30,32-39"
   },
   {
@@ -5931,7 +5931,7 @@
    "id": "EVENT1/FIE_C_03@07D69",
    "kind": "line",
    "jp": "星華様が元気がないので\n私に励ますようにと\nおっしゃって……{wait}",
-   "en": "He said Seika-sama was feeling\nlow, and asked me to cheer her\nup...{wait}",
+   "en": "He said you were feeling low,\nSeika-sama, and asked me to\ncheer you up...{wait}",
    "spk": "09:008C"
   },
   {

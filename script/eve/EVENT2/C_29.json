@@ -54,7 +54,7 @@
    "id": "EVENT2/C_29@001FA",
    "kind": "line",
    "jp": "ああ……{wait}",
-   "en": "Yeah...{wait}",
+   "en": "Yes...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -145,7 +145,7 @@
    "id": "EVENT2/C_29@003EE",
    "kind": "line",
    "jp": "……わかった{wait}",
-   "en": "...Understood.{wait}",
+   "en": "...All right.{wait}",
    "spk": "13:011C"
   },
   {
@@ -166,7 +166,7 @@
    "id": "EVENT2/C_29@0042C",
    "kind": "line",
    "jp": "生きて帰れたら……ね{wait}",
-   "en": "If I make it back alive... that\nis.{wait}",
+   "en": "If I get back alive, that is.{wait}",
    "spk": "25:016C"
   },
   {
@@ -243,7 +243,7 @@
    "id": "EVENT2/C_29@00644",
    "kind": "line",
    "jp": "大陸にでも逃げれば助かったものを\nよりによって\nわしの前に現われるとは{wait}",
-   "en": "You could have saved yourself by\nfleeing to the continent.{wait}Yet of all things, you show\nyourself before me.{wait}",
+   "en": "You could have saved yourself by\nfleeing to the continent.{wait}Yet you show yourself before me,\nof all people.{wait}",
    "spk": "29:FFFF"
   },
   {
@@ -390,7 +390,7 @@
    "id": "EVENT2/C_29@009F0",
    "kind": "line",
    "jp": "墓碑銘はわしが刻んでやる\n「最後の出面王族、ここに眠る」\n……とな{wait}",
-   "en": "I'll be the one carving the\nepitaph:{wait}\"Here lies the last of the Izumo\nroyals.\" ...Just like that.{wait}",
+   "en": "No, I'll be the one carving the\ntombstone:{wait}\"Here lies the last of the Izumo\nroyals.\" ...Just like that.{wait}",
    "spk": "29:FFFF"
   },
   {
@@ -670,7 +670,7 @@
    "id": "EVENT2/C_29@01015",
    "kind": "line",
    "jp": "だから、違うってばよ{wait}",
-   "en": "For the last time, it's \"strap\"!{wait}",
+   "en": "It's helmet STRAP! Who puts a\ndiaper on a helmet!?{wait}",
    "spk": "13:0111"
   },
   {

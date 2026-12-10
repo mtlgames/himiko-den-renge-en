@@ -86,7 +86,7 @@
    "id": "EVENT1/CHR_03@004D8",
    "kind": "line",
    "jp": "おおらかでいいよ\nこういうのって{wait}",
-   "en": "Stuff like this is nice.\nLaid-back.{wait}",
+   "en": "Things are so easygoing here. I\nlike it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -135,7 +135,7 @@
    "id": "EVENT1/CHR_03@00615",
    "kind": "line",
    "jp": "って、茶化さないでください{wait}",
-   "en": "Oh, please do not tease me.{wait}",
+   "en": "W-wait, please do not tease me!{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/CHR_03@012D4",
    "kind": "line",
    "jp": "しょぼーん{wait}",
-   "en": "*sniffle*{wait}",
+   "en": "*droop*{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT1/CHR_03@015FC",
    "kind": "line",
    "jp": "今、一瞬考えただろ？{wait}",
-   "en": "You just had to think about it,\ndidn't you?{wait}",
+   "en": "You hesitated for a second\nthere, didn't you?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -709,7 +709,7 @@
    "id": "EVENT1/CHR_03@02137",
    "kind": "line",
    "jp": "そうですねぇ……でも\nそのときはもっと広い居間とか\n子供部屋とか、ほしいですねぇ{wait}",
-   "en": "Hmm, perhaps... But then I would\nwant a larger living room, and a\nroom for the children...{wait}",
+   "en": "Hmm, perhaps... But when that\nday comes, I would want a bigger\nliving room, and a nursery...{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT1/CHR_03@025E8",
    "kind": "line",
    "jp": "九峪様って\nけっこう、意地悪なんですね{wait}",
-   "en": "Kutani-sama, you can be rather\nmean, can't you?{wait}",
+   "en": "Kutani-sama, you can be rather\nmean, you know.{wait}",
    "spk": "03:FFFF"
   },
   {

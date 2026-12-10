@@ -58,14 +58,14 @@
    "id": "EVENT1/B_05@00100",
    "kind": "line",
    "jp": "こんなところって……\nここ、どこ？{wait}",
-   "en": "A place like this...? Where is\nthis?{wait}",
+   "en": "A place like this...? Where am\nI, anyway?{wait}",
    "spk": "0C:00C1"
   },
   {
    "id": "EVENT1/B_05@00118",
    "kind": "line",
    "jp": "ここは……って\nいくさをやってるんだぜ！\n危ないところなんだよ！{wait}",
-   "en": "Where is th-- There's a battle\ngoing on here! It's dangerous!{wait}",
+   "en": "This is-- Wait, there's a battle\ngoing on here! It's dangerous!{wait}",
    "spk": "13:010C"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT1/B_05@003AD",
    "kind": "line",
    "jp": "オレがここの総大将、九峪だ{wait}",
-   "en": "I'm the commander around here,\nKutani.{wait}",
+   "en": "Name's Kutani. I'm the commander\naround here.{wait}",
    "spk": "13:010A"
   },
   {
@@ -289,14 +289,14 @@
    "id": "EVENT1/B_05@0048C",
    "kind": "line",
    "jp": "ま、あまりむずかしく考えるなよ{wait}",
-   "en": "Hey, don't overthink it.{wait}",
+   "en": "Eh, don't make a big deal of it.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/B_05@004A9",
    "kind": "line",
    "jp": "これからミー君ともども\nよろしく～！{wait}",
-   "en": "From now on, take good care of\nme and Mii-kun toooo!{wait}",
+   "en": "From now on, me and Mii-kun are\ncounting on youuu!{wait}",
    "spk": "0C:00C2"
   },
   {

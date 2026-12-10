@@ -65,7 +65,7 @@
    "id": "EVENT1/FIE_C_13@004A6",
    "kind": "line",
    "jp": "や、やっぱり内緒だ！\nそれより九峪はなにを祈ったんだ？{wait}",
-   "en": "Y-yeah, on second thought, it's\na secret! Anyway, what'd you\npray for, Kutani?{wait}",
+   "en": "O-on second thought, it's a\nsecret! Anyway, what'd you pray\nfor, Kutani?{wait}",
    "spk": "07:0070"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT1/FIE_C_13@00C35",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until we've got real\npeace, nobody can really enjoy\nthe harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -660,7 +660,7 @@
    "id": "EVENT1/FIE_C_13@01179",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make some\nslips, write \"King\" on one and\nnumbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/FIE_C_13@011BB",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone there draws one.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1332,7 +1332,7 @@
    "id": "EVENT1/FIE_C_13@02191",
    "kind": "line",
    "jp": "今日は素直だな、織部{wait}",
-   "en": "You're awfully honest today,\nOribe.{wait}",
+   "en": "You're awfully agreeable today,\nOribe.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1584,7 +1584,7 @@
    "id": "EVENT1/FIE_C_13@026B4",
    "kind": "choice",
    "jp": "義賊として誇りを持てよ！\n職業選択の自由だぜ、アハハン\nオレらには織部の能力が必要なんだ",
-   "en": "Be proud you were a noble thief!\nChoose any job you like, ahahan\nWe need your skills, Oribe",
+   "en": "Be proud you were a noble thief!\nFreedom to choose jobs, ahahan\nWe need your skills, Oribe",
    "wide": "2-4,6-7,9-11,17,20,22-26,28-32,35,38,41-43"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT1/FIE_C_13@02C42",
    "kind": "line",
    "jp": "ふん、どうせおれは\nその手の話、興味ねえよ\n悪かったな{wait}",
-   "en": "Hmph, I ain't interested in that\nkinda story anyway. ...Well,\nexcuse me.{wait}",
+   "en": "Hmph, a gal like me ain't into\nthat kinda story anyway. Sorry\n'bout that.{wait}",
    "spk": "07:0065"
   },
   {
@@ -2494,7 +2494,7 @@
    "id": "EVENT1/FIE_C_13@039CB",
    "kind": "line",
    "jp": "そうか……\nオレは軽率だったな{wait}",
-   "en": "I see... That was thoughtless of\nme.{wait}",
+   "en": "I see... Guess that was\nthoughtless of me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2585,7 +2585,7 @@
    "id": "EVENT1/FIE_C_13@03B89",
    "kind": "line",
    "jp": "これは……\n九峪！　こっちだ！\n赤ん坊の泣き声！{wait}",
-   "en": "This is... Kutani! Over here! A\nbaby cryin'!{wait}",
+   "en": "This is... Kutani! Over here!\nA baby cryin'!{wait}",
    "spk": "07:006B"
   },
   {
@@ -2620,7 +2620,7 @@
    "id": "EVENT1/FIE_C_13@03BEF",
    "kind": "choice",
    "jp": "まるでかぐや姫だな\n織部、おっぱい出るかい？\nオレにも子供が欲しいな",
-   "en": "Just like Princess Kaguya\nOribe, can you make milk?\nI'd like a kid of my own, too",
+   "en": "Just like Princess Kaguya\nOribe, can you breastfeed?\nI'd like a kid of my own, too",
    "wide": "0-3,5,7-8,12-16,18-21,23-26,29,31-33"
   },
   {
@@ -2690,7 +2690,7 @@
    "id": "EVENT1/FIE_C_13@03DAB",
    "kind": "line",
    "jp": "よし、この赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "Okay, let's leave this baby with\nTakatora and have him find\nfoster parents.{wait}",
+   "en": "Okay, let's leave this baby with\nTakatora to find it foster\nparents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2732,7 +2732,7 @@
    "id": "EVENT1/FIE_C_13@03E70",
    "kind": "line",
    "jp": "……まあともかく\nこの赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "...Well, anyway, let's leave\nthis baby with Takatora and have\nhim find foster parents.{wait}",
+   "en": "...Well, anyway, let's leave\nthis baby with Takatora to find\nit foster parents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT1/FIE_C_13@03F6F",
    "kind": "line",
    "jp": "まあともかく\nこの赤ん坊は嵩虎に預けて\n里親を探させよう{wait}",
-   "en": "Well, anyway, let's leave this\nbaby with Takatora and have him\nfind foster parents.{wait}",
+   "en": "Well, anyway, let's leave this\nbaby with Takatora to find it\nfoster parents.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3033,7 +3033,7 @@
    "id": "EVENT1/FIE_C_13@0442B",
    "kind": "line",
    "jp": "ほら、あぶないって！{wait}",
-   "en": "Look out, I told you it's\ndangerous!{wait}",
+   "en": "Whoa, careful, I told you!{wait}",
    "spk": "13:FFFF"
   },
   {

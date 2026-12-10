@@ -163,7 +163,7 @@
    "id": "EVENT2/REN_C_07@006F8",
    "kind": "line",
    "jp": "……\nとにかく、待っているぞ{wait}",
-   "en": "... Anyway, I'll be waiting.{wait}",
+   "en": "... Anyway, I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT2/REN_C_07@00975",
    "kind": "line",
    "jp": "では、待っているからな{wait}",
-   "en": "Then I'll be waiting.{wait}",
+   "en": "Then I will be waiting.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -331,14 +331,14 @@
    "id": "EVENT2/REN_C_07@009F8",
    "kind": "line",
    "jp": "私はそうは思わんが……\nまぁ、たまには、な\nとにかく、護衛が必要だな……{wait}",
-   "en": "I wouldn't say so, but... well,\nonce in a while, then. In any\ncase, you'll need a guard...{wait}",
+   "en": "It is hardly rare, but... well,\nonce in a while, then. Anyway,\nyou will need a guard...{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/REN_C_07@00A2C",
    "kind": "line",
    "jp": "って、それはつまり\n「私も夏祭りに連れてって」って\nことじゃないのか{wait}",
-   "en": "Wait, so that means \"Take me to\nthe summer festival too,\" right?{wait}",
+   "en": "Wait, so that means \"Take me to\nthe summer festival with you,\"\nright?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT2/REN_C_07@00AB5",
    "kind": "line",
    "jp": "では、待ってるからな{wait}",
-   "en": "Then I'll be waiting.{wait}",
+   "en": "Then I will be waiting.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -436,7 +436,7 @@
    "id": "EVENT2/REN_C_07@00C08",
    "kind": "line",
    "jp": "行くのなら\n一声かけてくれ\n護衛が必要だからな{wait}",
-   "en": "If you are, let me know. You'll\nneed a guard.{wait}",
+   "en": "If you go, tell me. You will\nneed a guard.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/REN_C_07@00D32",
    "kind": "line",
    "jp": "では、待っているぞ{wait}",
-   "en": "Then I'll be waiting.{wait}",
+   "en": "Then I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -597,7 +597,7 @@
    "id": "EVENT2/REN_C_07@00EBB",
    "kind": "line",
    "jp": "よかろう\nでは待っているぞ{wait}",
-   "en": "Very well. Then I'll be waiting.{wait}",
+   "en": "Very well. Then I will be\nwaiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/REN_C_07@00F4A",
    "kind": "line",
    "jp": "そういうことだ\nでは待ってるからな{wait}",
-   "en": "That's right. Then I'll be\nwaiting.{wait}",
+   "en": "That's right. Then I will be\nwaiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT2/REN_C_07@01050",
    "kind": "line",
    "jp": "よし！\nでは待っているぞ{wait}",
-   "en": "Good! Then I'll be waiting.{wait}",
+   "en": "Good! Then I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -730,14 +730,14 @@
    "id": "EVENT2/REN_C_07@01104",
    "kind": "line",
    "jp": "私が、九峪のために\n一肌、脱いでやろうというのだ{wait}",
-   "en": "So I have decided to take you in\nhand, Kutani, for your own sake.{wait}",
+   "en": "So I shall strip away my reserve\nand help you, Kutani, for your\nown sake.{wait}",
    "spk": "0D:00D5"
   },
   {
    "id": "EVENT2/REN_C_07@0112B",
    "kind": "line",
    "jp": "それって……{wait}",
-   "en": "Take me in hand... You mean...{wait}",
+   "en": "Strip away... You mean...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT2/REN_C_07@01189",
    "kind": "line",
    "jp": "とにかく、待ってるからな{wait}",
-   "en": "In any case, I'll be waiting.{wait}",
+   "en": "In any case, I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT2/REN_C_07@01380",
    "kind": "line",
    "jp": "待っているからな{wait}",
-   "en": "I'll be waiting.{wait}",
+   "en": "I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -940,7 +940,7 @@
    "id": "EVENT2/REN_C_07@014D2",
    "kind": "line",
    "jp": "では、待っているぞ{wait}",
-   "en": "Then I'll be waiting.{wait}",
+   "en": "Then I will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {

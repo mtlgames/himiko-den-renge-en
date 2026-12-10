@@ -23,7 +23,7 @@
    "id": "EVENT1/CHR_05@004E8",
    "kind": "line",
    "jp": "おかげで大漁ね{wait}",
-   "en": "Thanks to tide, big catch!{wait}",
+   "en": "Thanks to water go out, big\ncatch!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -86,7 +86,7 @@
    "id": "EVENT1/CHR_05@0063C",
    "kind": "line",
    "jp": "あぶないかぁ……\n地元の人がねぇ{wait}",
-   "en": "Dangerous, huh...\nThe locals said that...{wait}",
+   "en": "Dangerous, huh... Coming from\nthe locals...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/CHR_05@00C7F",
    "kind": "line",
    "jp": "あのさ、香蘭……\nまさか、みんな\n星になったなんて言うんじゃ……{wait}",
-   "en": "Um, Kouran... You're not gonna\ntell me they all became stars,\nare you...?{wait}",
+   "en": "Um, Kouran... You're not gonna\ntell me they're all up in heaven\nnow, are you...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -576,7 +576,7 @@
    "id": "EVENT1/CHR_05@0171E",
    "kind": "line",
    "jp": "そうだよな\n香蘭を見てくれてるんだよな{wait}",
-   "en": "Yeah, that's right.\nHe's watching over you, Kouran.{wait}",
+   "en": "Yeah, that's right. Your dad's\nwatching over you, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -625,14 +625,14 @@
    "id": "EVENT1/CHR_05@0182E",
    "kind": "line",
    "jp": "あはは、たしかに\n香蘭はあんなにまるくないよな{wait}",
-   "en": "Ahaha, that's true.\nKouran's not THAT round.{wait}",
+   "en": "Ahaha, that's true. You're not\nTHAT round, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_05@01854",
    "kind": "line",
    "jp": "そうね\n失礼のこと……{wait}",
-   "en": "That's right.\nVery rude...{wait}",
+   "en": "Is right. Very rude...{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT1/CHR_05@03253",
    "kind": "line",
    "jp": "ここは、オレ？\nどこは、誰？{wait}",
-   "en": "Here is... me?\nWhere is... who?{wait}",
+   "en": "Where am... who? Who am...\nwhere?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1346,7 +1346,7 @@
    "id": "EVENT1/CHR_05@0475B",
    "kind": "line",
    "jp": "いないね{wait}",
-   "en": "There is none.{wait}",
+   "en": "Is nobody!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1409,7 +1409,7 @@
    "id": "EVENT1/CHR_05@0489F",
    "kind": "line",
    "jp": "返り討ちね！{wait}",
-   "en": "I beat you back!{wait}",
+   "en": "I send you home crying!{wait}",
    "spk": "10:FFFF"
   },
   {

@@ -93,7 +93,7 @@
    "id": "EVENT2/C_14@002F5",
    "kind": "line",
    "jp": "あんさん、無事やったか……\nうちらは耶麻台国軍のモンや{wait}",
-   "en": "You made it out okay, huh...\nWe're with the Yamatai army.{wait}",
+   "en": "Glad ya made it out in one\npiece... We're with the Yamatai\narmy.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -121,21 +121,21 @@
    "id": "EVENT2/C_14@003DF",
    "kind": "line",
    "jp": "いやあ、気にしなくていいよ\nそれよりも、こっちの方も\n城を落とす手間がはぶけたんだ{wait}",
-   "en": "Hey, don't worry about it.\nBesides, you saved us the\ntrouble of taking the castle.{wait}",
+   "en": "Nah, don't worry about it.\nHonestly, you saved us the\ntrouble of taking the castle.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_14@00412",
    "kind": "line",
    "jp": "こっちの方こそ助かったよ{wait}",
-   "en": "If anything, you helped us out.{wait}",
+   "en": "If anything, we should be\nthanking you.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_14@0042D",
    "kind": "line",
    "jp": "そういえば自己紹介がまだでしたね\n私の名前は遠州\n私の父も耶麻台国に仕えてました{wait}",
-   "en": "Oh, I haven't introduced myself\nyet. My name is Enshu. My father\nalso served Yamatai.{wait}",
+   "en": "Oh, I haven't introduced myself\nyet. My name is Enshu. My father\nserved Yamatai too.{wait}",
    "spk": "17:012E"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT2/C_14@00610",
    "kind": "line",
    "jp": "では、あなた方が……{wait}",
-   "en": "So you are the ones...{wait}",
+   "en": "Then you must be the ones...{wait}",
    "spk": "17:012F"
   },
   {

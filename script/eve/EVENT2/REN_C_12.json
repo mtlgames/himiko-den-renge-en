@@ -44,14 +44,14 @@
    "id": "EVENT2/REN_C_12@0041E",
    "kind": "line",
    "jp": "たまにはわたしのところに\n遊びに来てね{wait}",
-   "en": "Come play with me sometime.{wait}",
+   "en": "Come play with me sometime,\nokay...?{wait}",
    "spk": "0B:00AA"
   },
   {
    "id": "EVENT2/REN_C_12@00442",
    "kind": "line",
    "jp": "……九峪さま\n今週もまた、遊びに来てね！\n……待ってるよ！{wait}",
-   "en": "...Kutani-sama, come play again\nthis week! ...I'll be waiting!{wait}",
+   "en": "...Kutani-sama, come play again\nthis week! ...I'll be waitiiing!{wait}",
    "spk": "0B:00B6"
   },
   {
@@ -261,7 +261,7 @@
    "id": "EVENT2/REN_C_12@00808",
    "kind": "line",
    "jp": "だから、そのお姉ちゃんたちが\nだめだったから\n九峪さまのとこに来てるんじゃない{wait}",
-   "en": "That's the thing, my sisters\nsaid no, so I came to you,\nKutani-sama!{wait}",
+   "en": "That's the thing, my big sisters\nsaid no, so I came to you,\nKutani-sama!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT2/REN_C_12@00B25",
    "kind": "line",
    "jp": "……オレにいのちを捨てろと？{wait}",
-   "en": "...You want me to throw my life\naway?{wait}",
+   "en": "...So you want me to die?{wait}",
    "spk": "13:FFFF"
   },
   {

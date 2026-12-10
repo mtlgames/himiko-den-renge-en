@@ -135,7 +135,7 @@
    "id": "EVENT1/FIE_C_15@00637",
    "kind": "line",
    "jp": "うん、一応オレは総大将だからな\nオレが頑張らないと、いつまで\nたってもいくさは終わらないだろ{wait}",
-   "en": "Yeah, I'm the commander, after\nall. If I don't work hard, this\nwar will never end.{wait}",
+   "en": "Yeah, I'm the commander, sort\nof. If I don't work hard, this\nwar will never end.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT1/FIE_C_15@009D4",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real peace\ncomes, we can't truly celebrate\nthe harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT1/FIE_C_15@00E91",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone there draws a\nslip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT1/FIE_C_15@00F9D",
    "kind": "line",
    "jp": "ねえ……{wait}",
-   "en": "C'mooon...{wait}",
+   "en": "Please...?{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -639,7 +639,7 @@
    "id": "EVENT1/FIE_C_15@01056",
    "kind": "line",
    "jp": "どういたしまして\n喜んでもらえて\nオレもうれしいよ{wait}",
-   "en": "You're welcome. I'm glad you\nlike it.{wait}",
+   "en": "You're welcome. Seeing you happy\nmakes me happy too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -737,7 +737,7 @@
    "id": "EVENT1/FIE_C_15@01261",
    "kind": "line",
    "jp": "うん\n今日はヒマだし、いいよ{wait}",
-   "en": "Sure! I'm free today, so okay!{wait}",
+   "en": "Sure! I'm free today!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT1/FIE_C_15@01C45",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "Yeah...{wait}",
+   "en": "Hmm...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1178,7 +1178,7 @@
    "id": "EVENT1/FIE_C_15@01E01",
    "kind": "line",
    "jp": "うん……{wait}",
-   "en": "Okay...{wait}",
+   "en": "Yeah...{wait}",
    "spk": "0C:00CA"
   },
   {
@@ -1640,7 +1640,7 @@
    "id": "EVENT1/FIE_C_15@026F5",
    "kind": "line",
    "jp": "ムッ　九峪サマ\nなんでボクと話してるのに\n志野サマの話するの？{wait}",
-   "en": "Hmph! Kutani-sama, why are you\ntalking about Shino-sama when\nyou're talking to me?{wait}",
+   "en": "Hmph! Kutani-sama, why bring up\nShino-sama when you're talking\nto me?{wait}",
    "spk": "0C:00CD"
   },
   {
@@ -1997,7 +1997,7 @@
    "id": "EVENT1/FIE_C_15@02EC4",
    "kind": "line",
    "jp": "うん、そうだね\n気にしない！\n気にしない！{wait}",
-   "en": "Yeah, you're right! Don't worry!\nDon't worry!{wait}",
+   "en": "Yeah, you're right! Not gonna\nworry! Not gonna worry!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2606,7 +2606,7 @@
    "id": "EVENT1/FIE_C_15@03B88",
    "kind": "line",
    "jp": "うん……\nボク、ドジだから自信ないよ{wait}",
-   "en": "Yeah... I'm a klutz, so I'm not\nsure I can...{wait}",
+   "en": "Mmm... I'm a klutz, so I'm not\nsure I can...{wait}",
    "spk": "0C:00CA"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "EVENT1/FIE_C_15@03CA2",
    "kind": "line",
    "jp": "だってボク南国育ちだモン！\nこれでも、十分寒いよ！{wait}",
-   "en": "But I grew up in the south seas!\nFor me, this is plenty cold!{wait}",
+   "en": "But I grew up down south where\nit's warm! For me, this is\nplenty cold!{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT1/FIE_C_15@03F56",
    "kind": "line",
    "jp": "そうかな……\nわかった\nじゃ、焚き火しよう{wait}",
-   "en": "You think so... Okay. Then let's\nmake a campfire!{wait}",
+   "en": "Do you think so...? Okay. Then\nlet's make a campfire!{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -2858,7 +2858,7 @@
    "id": "EVENT1/FIE_C_15@040BE",
    "kind": "line",
    "jp": "はい、町の方へいかれました{wait}",
-   "en": "Yes, she went toward town.{wait}",
+   "en": "She went toward town, sir.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -2872,7 +2872,7 @@
    "id": "EVENT1/FIE_C_15@040F1",
    "kind": "line",
    "jp": "愛宕はどうも元気がないな……\n誘っても大丈夫かな……\nとりあえず、行くだけ行ってみるか{wait}",
-   "en": "Atago seems really down... Is it\nokay to ask her out...{wait}Well, I'll at least go and see.{wait}",
+   "en": "Atago seems really down... Is it\nokay to invite her out...?{wait}Well, I'll at least go and see.{wait}",
    "spk": "13:010B"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT1/FIE_C_15@0439B",
    "kind": "line",
    "jp": "愛宕さんが元気がないので\nわたしに励ますようにって……{wait}",
-   "en": "He said Atago-san was feeling\ndown, and asked me to cheer you\nup...{wait}",
+   "en": "He said you were feeling down,\nAtago-san, and asked me to cheer\nyou up...{wait}",
    "spk": "08:0077"
   },
   {

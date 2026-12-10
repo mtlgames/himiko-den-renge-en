@@ -303,7 +303,7 @@
    "id": "EVENT1/TANSAKU@0096D",
    "kind": "line",
    "jp": "はっ\nさっそく、調べて参ります{wait}",
-   "en": "Sir! I'll look into it at once!{wait}",
+   "en": "Understood! I'll look into it at\nonce!{wait}",
    "spk": "47:01F5"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/TANSAKU@01154",
    "kind": "line",
    "jp": "温泉を発見するなんて\n耶麻台国もやることが粋よね……{wait}",
-   "en": "Finding a hot spring... Yamatai\nsure knows how to do things in\nstyle...{wait}",
+   "en": "Discovering a hot spring... My,\nYamatai certainly does things\nwith style...{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT1/TANSAKU@01198",
    "kind": "line",
    "jp": "さあて、明日のためにも\nこの体をきれいにしなくっちゃ{wait}",
-   "en": "Well now, I'd better get this\nbody nice and clean for\ntomorrow.{wait}",
+   "en": "Well now, for tomorrow's sake, I\nsimply must make this body of\nmine spotless.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -2137,7 +2137,7 @@
    "id": "EVENT1/TANSAKU@0333D",
    "kind": "line",
    "jp": "へえ……{wait}",
-   "en": "Wow...{wait}",
+   "en": "Huh...{wait}",
    "spk": "13:011B"
   },
   {
@@ -2326,7 +2326,7 @@
    "id": "EVENT1/TANSAKU@036B5",
    "kind": "line",
    "jp": "あの年頃の女の子っちゅうのは\nたいがい、多少はませとるモンや\nせやけど、只深はんはちゃうで{wait}",
-   "en": "Girls that age, see, mostly act\na bit older than they are. But\nTadami-han ain't like that.{wait}",
+   "en": "Girls that age mostly act a bit\nolder than they are, see. But\nTadami-han's different.{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2529,7 +2529,7 @@
    "id": "EVENT1/TANSAKU@03A89",
    "kind": "line",
    "jp": "まあ、早く言えば気まぐれですわ{wait}",
-   "en": "Well, to put it short, she's\nfickle.{wait}",
+   "en": "Well, long story short, she's\nfickle.{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT1/TANSAKU@04098",
    "kind": "line",
    "jp": "たぶん、振り飛ばされるか\n思いっきり殴り飛ばされるか……{wait}",
-   "en": "Ya'd likely get thrown clear\nacross the room... or punched...{wait}",
+   "en": "Ya'd likely get thrown clear\nacross the room... or punched\ninto next week...{wait}",
    "spk": "42:01F8"
   },
   {
@@ -3159,7 +3159,7 @@
    "id": "EVENT1/TANSAKU@045AA",
    "kind": "line",
    "jp": "まあ、せいぜい\n気をつけて下さいや？{wait}",
-   "en": "Well, do watch yourself, eh?{wait}",
+   "en": "Well, you just watch yourself,\neh?{wait}",
    "spk": "42:01F8"
   },
   {
@@ -3201,7 +3201,7 @@
    "id": "EVENT1/TANSAKU@04687",
    "kind": "line",
    "jp": "愛宕はんでっか？\nあの方はドジでんなぁ{wait}",
-   "en": "Atago-han, is it? That one's a\nklutz, ain't she.{wait}",
+   "en": "Atago-han, is it? That one's a\nklutz, ain't she?{wait}",
    "spk": "42:01F8"
   },
   {

@@ -219,7 +219,7 @@
    "id": "EVENT1/FIE_C_08@00787",
    "kind": "line",
    "jp": "い、痛い……痛いぞ！\nみ、皆さんの眼差しがぁ\nて、天目ぅ……{wait}",
-   "en": "O-ouch... It hurts! E-everyone's\nstares... T-Tenmokuuu...{wait}",
+   "en": "Th-these stares... they sting!\nE-everyone's looking at us...\nT-Tenmokuuu...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/FIE_C_08@010F5",
    "kind": "line",
    "jp": "そうですわね{wait}",
-   "en": "Let me see...{wait}",
+   "en": "I suppose so.{wait}",
    "spk": "25:0178"
   },
   {
@@ -1906,7 +1906,7 @@
    "id": "EVENT1/FIE_C_08@02B59",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "Yeah...{wait}",
+   "en": "Let's see...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2270,7 +2270,7 @@
    "id": "EVENT1/FIE_C_08@0316C",
    "kind": "line",
    "jp": "髪が傷みそうですわ！{wait}",
-   "en": "It looks like it'll ruin my\nhair!{wait}",
+   "en": "This sea breeze will ruin my\nhair!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT1/FIE_C_08@034C2",
    "kind": "line",
    "jp": "どうしてですの？{wait}",
-   "en": "Why is that?{wait}",
+   "en": "Why do you say that?{wait}",
    "spk": "25:0170"
   },
   {
@@ -2557,7 +2557,7 @@
    "id": "EVENT1/FIE_C_08@03735",
    "kind": "line",
    "jp": "あたくしに限ってはね！{wait}",
-   "en": "In my case, at least!{wait}",
+   "en": "In MY case, certainly!{wait}",
    "spk": "25:016C"
   },
   {
@@ -2683,7 +2683,7 @@
    "id": "EVENT1/FIE_C_08@039F8",
    "kind": "choice",
    "jp": "派手な服の作り方、かなぁ\n美容と健康について、かなぁ\n押し花図鑑、かなぁ",
-   "en": "How to make flashy clothes?\nOn beauty and health, maybe?\nA guide to pressed flowers?",
+   "en": "How to make flashy clothes?\nA book on beauty and health?\nA guide to pressed flowers?",
    "wide": "2,4,6,8-10,15,18-24,28,32-34"
   },
   {
@@ -2781,7 +2781,7 @@
    "id": "EVENT1/FIE_C_08@03BFA",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2795,14 +2795,14 @@
    "id": "EVENT1/FIE_C_08@03C36",
    "kind": "line",
    "jp": "そうだったの？{wait}",
-   "en": "Is that what it is?{wait}",
+   "en": "Wait, you're into that?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_08@03C44",
    "kind": "line",
    "jp": "ああ、そのような書物があれば\nあたくし、身も心も九峪様に\n捧げてしまうのですけれど……{wait}",
-   "en": "Ahh, if only I had such a book,\nI would give myself to you,\nKutani-sama, body and soul...{wait}",
+   "en": "Ahh, should you give me such a\nbook, I would give you my body\nand soul, Kutani-sama...{wait}",
    "spk": "25:0173"
   },
   {
@@ -2872,7 +2872,7 @@
    "id": "EVENT1/FIE_C_08@03D76",
    "kind": "line",
    "jp": "……ってわけさ{wait}",
-   "en": "...So that's how it is.{wait}",
+   "en": "...And that's how it went!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT1/FIE_C_08@03FBF",
    "kind": "line",
    "jp": "はい、町の方へ行かれたようですが{wait}",
-   "en": "Yes, it seems she went into\ntown.{wait}",
+   "en": "Ah, she seems to have gone into\ntown.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -3166,7 +3166,7 @@
    "id": "EVENT1/FIE_C_08@042E8",
    "kind": "line",
    "jp": "誰が当たり散らしてるんですって！\nあたくしは注意してるんですのよ！{wait}",
-   "en": "Lashing out? Who, me!? I am\nreprimanding him!{wait}",
+   "en": "Taking it out on him? Who, me!?\nI am reprimanding him!{wait}",
    "spk": "25:016E"
   },
   {

@@ -30,7 +30,7 @@
    "id": "EVENT1/CHR_04@002DF",
    "kind": "line",
    "jp": "サザエを肴に一献\n想像するだけで、酒がすすむ{wait}",
-   "en": "Turban shells to go with sake...\nJust picturing it gets me\ndrinking.{wait}",
+   "en": "Turban shells with my sake...\nJust picturing it makes me\nthirsty.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -142,7 +142,7 @@
    "id": "EVENT1/CHR_04@00505",
    "kind": "line",
    "jp": "まだ、たくさん残っているからな\n九峪のために心をこめて作った\nあたしのアサリの味噌汁……{wait}",
-   "en": "There's plenty left, y'know. My\nclam miso soup, made with love\njust for you, Kutani...{wait}",
+   "en": "And there's plenty more! My clam\nmiso soup, made with love just\nfor you, Kutani...{wait}",
    "spk": "06:0063"
   },
   {
@@ -184,14 +184,14 @@
    "id": "EVENT1/CHR_04@006EC",
    "kind": "line",
    "jp": "ああ、今宵の酒もまた格別{wait}",
-   "en": "Yes, and tonight's sake is\nexceptional too.{wait}",
+   "en": "Yeah, and tonight's sake is\nsomething special too.{wait}",
    "spk": "06:FFFF"
   },
   {
    "id": "EVENT1/CHR_04@00706",
    "kind": "line",
    "jp": "これだけきれいに星が見える\nってのは圧巻だな{wait}",
-   "en": "Seeing the stars this clearly is\njust breathtaking.{wait}",
+   "en": "Stars this beautiful, this\nclear... it's just breathtaking.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/CHR_04@00EA3",
    "kind": "line",
    "jp": "そうかぁ……残念だな{wait}",
-   "en": "Is that so... Too bad.{wait}",
+   "en": "Aww... Too bad.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT1/CHR_04@01035",
    "kind": "line",
    "jp": "おまえも肴だと言ったろう\n九峪が沈んでいれば\nこっちも酒がまずくなる{wait}",
-   "en": "I told you, you go with my sake\ntoo. If you're glum, Kutani, my\nsake turns sour.{wait}",
+   "en": "I told you, your face goes with\nmy sake too. If you're glum,\nKutani, my sake turns sour.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -961,7 +961,7 @@
    "id": "EVENT1/CHR_04@0328D",
    "kind": "line",
    "jp": "甘い！\n時の運で、勝ったり負けたりしたら\n戦ってる兵士はたまらん！{wait}",
-   "en": "Too naive! If victory came down\nto luck, the soldiers in the\nfight would never stand for it!{wait}",
+   "en": "Naive! If victory came down to\nluck, the soldiers in the fight\nwould never stand for it!{wait}",
    "spk": "06:FFFF"
   },
   {

@@ -30,7 +30,7 @@
    "id": "EVENT1/CHR_10@002E7",
    "kind": "line",
    "jp": "そ、それにしても……\nずいぶんと古い神社だね……{wait}",
-   "en": "B-but still... This is a really\nold shrine, huh...{wait}",
+   "en": "A-anyway... This is a really old\nshrine, huh...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT1/CHR_10@01362",
    "kind": "line",
    "jp": "（なんとなく\n　亜衣さんのセンスが\n　わかってきた気がする……）{wait}",
-   "en": "(I think I'm starting to get\nAi-san's sense of taste...){wait}",
+   "en": "(I think I'm starting to get\nAi-san's sense of beauty...){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT1/CHR_10@017FB",
    "kind": "line",
    "jp": "まぁ、九峪さまったら\nこんなよどんだ海で泳ごうなんて\nす・て・き{wait}",
-   "en": "My, Kutani-sama, going for a\nswim in such murky water... How\nwon-der-ful.{wait}",
+   "en": "My, Kutani-sama, going for a\nswim in such murky water... How\nlove-ly.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -625,14 +625,14 @@
    "id": "EVENT1/CHR_10@02020",
    "kind": "line",
    "jp": "どうですか？\nとても精かんな\nすばらしい雪像でしょう？{wait}",
-   "en": "What do you think? Is it not a\nwonderfully fierce snow\nsculpture?{wait}",
+   "en": "What do you think? Is it not a\nwonderfully dashing snow\nsculpture?{wait}",
    "spk": "09:FFFF"
   },
   {
    "id": "EVENT1/CHR_10@02069",
    "kind": "line",
    "jp": "えっ？　そ、そうだな……\n精かんというよりは\n巨漢……て感じかな{wait}",
-   "en": "Huh? W-well... It's less fierce\nand more... huge, I'd say.{wait}",
+   "en": "Huh? W-well... It's less dashing\nand more... hulking, I'd say.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -793,7 +793,7 @@
    "id": "EVENT1/CHR_10@02652",
    "kind": "line",
    "jp": "でも、おもしろいから黙ってましょ{wait}",
-   "en": "But this is amusing, so I shall\nkeep quiet.{wait}",
+   "en": "But this is too much fun. I'll\nkeep it to myself.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT1/CHR_10@02EB9",
    "kind": "line",
    "jp": "九峪様にもこのセンスのよさが\nおわかりにならないようですね{wait}",
-   "en": "It seems even you cannot\nappreciate its fine taste,\nKutani-sama.{wait}",
+   "en": "It seems you, too, cannot\nappreciate its fine taste,\nKutani-sama.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT1/CHR_10@032FF",
    "kind": "line",
    "jp": "いや、オレが興味あるのは\n亜衣さんがどんなに変わった\n盆栽を作ったのかの方さ{wait}",
-   "en": "Nah, I'm curious just how weird\nthe bonsai Ai-san made are.{wait}",
+   "en": "Nah, I'm curious just how weird\nyour bonsai are, Ai-san.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT1/CHR_10@03829",
    "kind": "line",
    "jp": "うっ、なんだこのルアーは！\nまあ……亜衣さんのものじゃな\nでもこんなんじゃ１匹も釣れや……{wait}",
-   "en": "Ugh, what IS this lure!?{wait}Well... they're Ai-san's, after\nall. But you'll never catch a\nsingle fish with...{wait}",
+   "en": "Ugh, what IS this lure!?{wait}Well... it IS Ai-san's, after\nall. But you'll never catch a\nsingle fish with...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT1/CHR_10@03DCD",
    "kind": "line",
    "jp": "あ、それ賛成{wait}",
-   "en": "Oh, I'm all for that.{wait}",
+   "en": "Oh, I'm all for talking.{wait}",
    "spk": "13:FFFF"
   },
   {

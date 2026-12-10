@@ -93,7 +93,7 @@
    "id": "EVENT1/REN_C_14@00568",
    "kind": "line",
    "jp": "そうですね……{wait}",
-   "en": "Indeed...{wait}",
+   "en": "That's true...{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -310,14 +310,14 @@
    "id": "EVENT1/REN_C_14@0092D",
    "kind": "line",
    "jp": "ってそれはつまり\n夏祭りに行きませんかってことだな{wait}",
-   "en": "Wait, so you're asking if I want\nto go to the summer festival.{wait}",
+   "en": "Wait, so you're asking if I want\nto go to the summer festival?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_14@00956",
    "kind": "line",
    "jp": "うふふ、そうです！\nお待ちしてますので\nよろしくおねがいしますね{wait}",
-   "en": "Hehe, that's right! I'll be\nwaiting for you, so please don't\nlet me down.{wait}",
+   "en": "Hehe, that's right! I'll be\nwaiting for you, so I hope\nyou'll come!{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/REN_C_14@00BF2",
    "kind": "line",
    "jp": "そんなことばかり言ってないで\nせっかくの雪ですから\n少し外に出てみませんか？{wait}",
-   "en": "Stop saying things like that.{wait}It's not every day we get snow,\nso why not step outside for a\nbit?{wait}",
+   "en": "Don't just sit there grumbling.{wait}It's not every day we get snow,\nso why not step outside for a\nbit?{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT1/REN_C_14@00C5B",
    "kind": "line",
    "jp": "また、そんなこと言って！\nお待ちしていますからね！{wait}",
-   "en": "There you go again! I'll be\nwaiting for you, you hear!{wait}",
+   "en": "There you go again! I'll be\nwaiting for you, all right?{wait}",
    "spk": "0E:00DD"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT1/REN_C_14@0136B",
    "kind": "line",
    "jp": "音羽さんか……\nどうしたの？{wait}",
-   "en": "Otoha-san... What's wrong?{wait}",
+   "en": "Otoha-san... What's up?{wait}",
    "spk": "13:FFFF"
   },
   {

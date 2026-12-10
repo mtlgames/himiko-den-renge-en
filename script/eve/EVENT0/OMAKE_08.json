@@ -244,7 +244,7 @@
    "id": "EVENT0/OMAKE_08@00515",
    "kind": "line",
    "jp": "ようし\nじゃオレも負けてられないな\n食べるぞ！{wait}",
-   "en": "Alright, then I can't lose\neither. Time to eat!{wait}",
+   "en": "Alright, then I can't let you\noutdo me. Time to eat!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -279,7 +279,7 @@
    "id": "EVENT0/OMAKE_08@0062A",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the lady\nwho was just here?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -370,7 +370,7 @@
    "id": "EVENT0/OMAKE_08@008AC",
    "kind": "line",
    "jp": "まあ、今日はやけに\n素直なんですのね{wait}",
-   "en": "My, you are awfully honest\ntoday.{wait}",
+   "en": "My, you are awfully agreeable\ntoday.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -384,7 +384,7 @@
    "id": "EVENT0/OMAKE_08@0090D",
    "kind": "line",
    "jp": "うふふ……\nわかってるじゃありませんの{wait}",
-   "en": "Ufufu... So you do understand.{wait}",
+   "en": "Ufufu... My, you do know what's\nwhat.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -440,7 +440,7 @@
    "id": "EVENT0/OMAKE_08@00D7E",
    "kind": "line",
    "jp": "そういえば\n羽江が打ち上げ花火を\n発明したんだ{wait}",
-   "en": "Oh yeah, Ue invented fireworks.{wait}",
+   "en": "Oh yeah, Ue invented skyrockets.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -489,7 +489,7 @@
    "id": "EVENT0/OMAKE_08@00E81",
    "kind": "line",
    "jp": "ま、まだまだ\nあたくしの足下にも\n及ばないわねぇ{wait}",
-   "en": "W-well, they are still nowhere\nnear my level.{wait}",
+   "en": "W-well, they still cannot hold a\ncandle to me.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -629,7 +629,7 @@
    "id": "EVENT0/OMAKE_08@018AE",
    "kind": "line",
    "jp": "おーっほほほ！\nおわかりになって？{wait}",
-   "en": "Ohohoho! Do you understand now?{wait}",
+   "en": "Ohohoho! Now do you see?{wait}",
    "spk": "25:FFFF"
   },
   {

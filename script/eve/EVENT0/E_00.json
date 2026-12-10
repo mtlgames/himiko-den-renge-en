@@ -800,7 +800,7 @@
    "id": "EVENT0/E_00@012D2",
    "kind": "line",
    "jp": "って、おい、そうだよ、キョウ！\n時の御柱とか天穴とかって\nいったいどうなってるんだ!?{wait}",
-   "en": "...Wait, hey, that's right, Kyo!{wait}What's going on with the Pillar\nof Time and the Tenketsu and all\nthat!?{wait}",
+   "en": "...Wait, hey, that reminds\nme--Kyo!{wait}What's going on with the Pillar\nof Time and the Tenketsu and all\nthat!?{wait}",
    "spk": "13:0114"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT0/E_00@0146B",
    "kind": "line",
    "jp": "だったら、耶麻台国が復興して\n火魅子が擁立できただけ\nよかったじゃないか～{wait}",
-   "en": "So isn't it great that at least\nYamatai got restored and we\ncrowned a Himiko?{wait}",
+   "en": "So at least Yamatai got restored\nand we crowned a Himiko. Isn't\nthat grea~t?{wait}",
    "spk": "35:01B9"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT0/E_00@02735",
    "kind": "line",
    "jp": "九峪にこれを……\n返さなければと思ってな{wait}",
-   "en": "I figured I ought to give this\nback to you, Kutani...{wait}",
+   "en": "I thought I should return this\nto you, Kutani...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1983,7 +1983,7 @@
    "id": "EVENT0/E_00@02793",
    "kind": "line",
    "jp": "九峪には大事なものなんだろ\n返しておくぞ{wait}",
-   "en": "It matters to you, doesn't it,\nKutani? Take it back.{wait}",
+   "en": "It is important to you, is it\nnot, Kutani? Take it back.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1997,14 +1997,14 @@
    "id": "EVENT0/E_00@027CD",
    "kind": "line",
    "jp": "……じつは\n火魅子様から聞いたのだが{wait}",
-   "en": "...Truth is, I heard it from\nHimiko-sama.{wait}",
+   "en": "...In truth, I heard it from\nHimiko-sama.{wait}",
    "spk": "0D:00CE"
   },
   {
    "id": "EVENT0/E_00@027F2",
    "kind": "line",
    "jp": "……九峪、神の世界へ\n戻れなくなったとか{wait}",
-   "en": "...Kutani. I hear you can't go\nback to the world of the gods.{wait}",
+   "en": "...Kutani. I am told you cannot\ngo back to the world of the\ngods.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2067,7 +2067,7 @@
    "id": "EVENT0/E_00@028F7",
    "kind": "line",
    "jp": "わからないんだ！{wait}",
-   "en": "I don't understand it!{wait}",
+   "en": "I just don't understand!{wait}",
    "spk": "0D:00D1"
   },
   {
@@ -2235,7 +2235,7 @@
    "id": "EVENT0/E_00@02BE5",
    "kind": "line",
    "jp": "失礼しますわ！{wait}",
-   "en": "Excuse me!{wait}",
+   "en": "Do excuse me!{wait}",
    "spk": "25:0176"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT0/E_00@030E2",
    "kind": "line",
    "jp": "そのことを、心のどこかで\n喜んでしまう自分の愚かさに！{wait}",
-   "en": "My own foolishness, for being\nglad of it somewhere in my\nheart!{wait}",
+   "en": "...my own foolishness, for being\nglad of it somewhere in my\nheart!{wait}",
    "spk": "09:0090"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT0/E_00@03852",
    "kind": "line",
    "jp": "そのことを……\nおれは喜んでるんだ{wait}",
-   "en": "And that... I'm glad about it.{wait}",
+   "en": "And me... I'm glad about it.{wait}",
    "spk": "07:006D"
   },
   {
@@ -3418,7 +3418,7 @@
    "id": "EVENT0/E_00@04046",
    "kind": "line",
    "jp": "……そうか！　討魔の鈴が九峪に\n触発されて、真の火魅子の力が\n流れ込んできたんだ{wait}",
-   "en": "...That's it! The Demon-Quelling\nBell was stirred by Kutani...{wait}...and the power of the true\nHimiko flowed into it.{wait}",
+   "en": "...That's it! The Demon-Quelling\nBell was stirred by Kutani...{wait}...and the power of the real\nHimiko flowed into it.{wait}",
    "spk": "35:01BA"
   },
   {
@@ -3593,7 +3593,7 @@
    "id": "EVENT0/E_00@04452",
    "kind": "line",
    "jp": "……後はおいらが火魅子を\n連れ還るだけだった……\n……なのに{wait}",
-   "en": "...All that was left was for me\nto bring the Himiko back...\n...But.{wait}",
+   "en": "...All that was left was for me\nto bring the Himiko back...\n...And yet.{wait}",
    "spk": "35:01B7"
   },
   {
@@ -4034,7 +4034,7 @@
    "id": "EVENT0/E_00@04E34",
    "kind": "line",
    "jp": "早くしないと時の御柱が\n閉じてしまうのでは\nありませんか!?{wait}",
-   "en": "If we don't hurry, won't the\nPillar of Time close!?{wait}",
+   "en": "If we do not hurry, the Pillar\nof Time will close, will it\nnot!?{wait}",
    "spk": "03:0044"
   },
   {
@@ -4076,7 +4076,7 @@
    "id": "EVENT0/E_00@04F25",
    "kind": "line",
    "jp": "すみません……\n……今のお話は聞いてしまいました{wait}",
-   "en": "I'm sorry... I overheard what\nyou were just saying.{wait}",
+   "en": "Forgive me... I overheard what\nyou were just saying.{wait}",
    "spk": "03:0044"
   },
   {
@@ -4356,7 +4356,7 @@
    "id": "EVENT0/E_00@05548",
    "kind": "line",
    "jp": "わかたね{wait}",
-   "en": "I understand!{wait}",
+   "en": "I understand, yes!{wait}",
    "spk": "10:00F1"
   },
   {
@@ -4482,7 +4482,7 @@
    "id": "EVENT0/E_00@057FF",
    "kind": "line",
    "jp": "わかりました{wait}",
-   "en": "Understood.{wait}",
+   "en": "You got it.{wait}",
    "spk": "36:01CF"
   },
   {
@@ -4636,7 +4636,7 @@
    "id": "EVENT0/E_00@05B31",
    "kind": "line",
    "jp": "……よかった……です……{wait}",
-   "en": "...I'm... glad... for you...{wait}",
+   "en": "...I am... glad... for you...{wait}",
    "spk": "03:0042"
   },
   {
@@ -4930,7 +4930,7 @@
    "id": "EVENT0/E_00@06057",
    "kind": "line",
    "jp": "……神の国へ……\n……還っちまうんだな……{wait}",
-   "en": "...So you're going back... to\nthe land of the gods...{wait}",
+   "en": "...So you're really goin'\nback... to the land of the\ngods...{wait}",
    "spk": "07:0065"
   },
   {
@@ -5231,7 +5231,7 @@
    "id": "EVENT0/E_00@06694",
    "kind": "line",
    "jp": "そんな……\nそんなこと……{wait}",
-   "en": "Oh... You mustn't say such\nthings...{wait}",
+   "en": "Oh my... Saying such things...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -5539,7 +5539,7 @@
    "id": "EVENT0/E_00@06D84",
    "kind": "line",
    "jp": "羽江、オレはずうっと\n羽江みたいな妹が欲しかったんだ\nオレがいっしょじゃ、ダメかい？{wait}",
-   "en": "Ue, I've always wanted a little\nsister like you. Is it no good\nif I stay with you?{wait}",
+   "en": "Ue, I've always wanted a little\nsister like you. Would it be so\nbad if I stayed with you?{wait}",
    "spk": "13:FFFF"
   },
   {

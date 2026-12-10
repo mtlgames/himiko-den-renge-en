@@ -37,7 +37,7 @@
    "id": "EVENT1/CHR_12@00E2A",
    "kind": "line",
    "jp": "大丈夫！\n対潮干狩り用特別掘削機銀次郎に\nまかせてあるから{wait}",
-   "en": "It's fine! I left it to Ginjiro,\nmy special clam-digging\nexcavator!{wait}",
+   "en": "It's fine! I left it to Ginjiro,\nmy Special Clam-Digging\nExcavator!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -65,7 +65,7 @@
    "id": "EVENT1/CHR_12@00F25",
    "kind": "line",
    "jp": "そういうときは\n銀次郎を手動操作にして\n貝をとるもん{wait}",
-   "en": "When that happens, I switch\nGinjiro to manual and dig up\nclams myself!{wait}",
+   "en": "When I get bored, I switch\nGinjiro to manual and dig up\nclams myself!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -142,7 +142,7 @@
    "id": "EVENT1/CHR_12@01238",
    "kind": "line",
    "jp": "ふー\n助かった……{wait}",
-   "en": "Phew... I'm saved...{wait}",
+   "en": "Phew... That was close...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT1/CHR_12@01967",
    "kind": "line",
    "jp": "用意……周到だな……{wait}",
-   "en": "Well... aren't you prepared...{wait}",
+   "en": "Wow... you really came\nprepared...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/CHR_12@0330F",
    "kind": "line",
    "jp": "てへへ、じゃない！\nそれよりも\n早くどいてくれ……{wait}",
-   "en": "Don't \"ehehe\" me! More\nimportantly, get off me\nalready...{wait}",
+   "en": "Don't \"ehehe\" me! Never mind\nthat, just get off me already...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT1/CHR_12@03772",
    "kind": "line",
    "jp": "大丈夫だって言ったろ？\nそれよりも……\nなかなかうまくできてるじゃないか{wait}",
-   "en": "Told you it's fine, didn't I?\nMore importantly... these turned\nout pretty good!{wait}",
+   "en": "Told you it's fine, didn't I?\nAnyway... these turned out\npretty good!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -856,7 +856,7 @@
    "id": "EVENT1/CHR_12@03BEB",
    "kind": "line",
    "jp": "うーん\n似合ってないこともないんだけど\n設定的にどうかな……なんて{wait}",
-   "en": "Hmm... It's not like it doesn't\nsuit you, but is it really in\nyour character profile...?{wait}",
+   "en": "Hmm... It's not like it doesn't\nsuit you, but does it really fit\nyour character design...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT1/CHR_12@03D9F",
    "kind": "line",
    "jp": "きゃっ、つめたーい！{wait}",
-   "en": "Eek, that's cold!{wait}",
+   "en": "Eek, it's coooold!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT1/CHR_12@03EDE",
    "kind": "line",
    "jp": "羽江には\nちょっと早いシチュエーションだな{wait}",
-   "en": "A situation like this is a\nlittle too grown-up for Ue.{wait}",
+   "en": "This kind of situation's a\nlittle too grown-up for you, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {

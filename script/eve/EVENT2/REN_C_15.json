@@ -16,7 +16,7 @@
    "id": "EVENT2/REN_C_15@003BB",
    "kind": "line",
    "jp": "……ヒマがあったら\nボクのところに遊びに来てね！{wait}",
-   "en": "...if you've got free time, come\nplay with me, 'kay!{wait}",
+   "en": "...if you've got free time, come\nhang out with me, 'kay!{wait}",
    "spk": "0C:00C6"
   },
   {
@@ -30,7 +30,7 @@
    "id": "EVENT2/REN_C_15@00407",
    "kind": "line",
    "jp": "……ヒマがあったら\nまたボクのところに遊びに来てね！\n……待ってるから！{wait}",
-   "en": "...if you've got free time, come\nplay with me again! ...I'll be\nwaiting!{wait}",
+   "en": "...if you've got free time, come\nhang out with me again! ...I'll\nbe waiting!{wait}",
    "spk": "0C:00C7"
   },
   {
@@ -44,14 +44,14 @@
    "id": "EVENT2/REN_C_15@00460",
    "kind": "line",
    "jp": "……ヒマがあったら\nボクのところに遊びに来てね{wait}",
-   "en": "...If you've got free time, come\nplay with me.{wait}",
+   "en": "...if you've got free time, come\nhang out with me.{wait}",
    "spk": "0C:00C6"
   },
   {
    "id": "EVENT2/REN_C_15@00488",
    "kind": "line",
    "jp": "……九峪サマ！\n今週もまた遊びに来てね！\n……待ってるよ！{wait}",
-   "en": "...Kutani-sama! Come play with\nme again this week! ...I'll be\nwaiting!{wait}",
+   "en": "...Kutani-sama! Come hang out\nwith me again this week! ...I'll\nbe waiting!{wait}",
    "spk": "0C:00C8"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT2/REN_C_15@007D8",
    "kind": "line",
    "jp": "えどっこ？{wait}",
-   "en": "A cock-what?{wait}",
+   "en": "A what-ney?{wait}",
    "spk": "0C:00CA"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/REN_C_15@00C61",
    "kind": "line",
    "jp": "ああ、そうだね{wait}",
-   "en": "Yeah, that's right.{wait}",
+   "en": "Yeah, let's do that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT2/REN_C_15@010BA",
    "kind": "line",
    "jp": "ちがうもん！\nボクだって、そういっつもいっつも\n転んでばっかりいないもん！{wait}",
-   "en": "No, I didn't! I don't go\ntripping over all the time,\nevery single time, y'know!{wait}",
+   "en": "That's not true! I don't go\ntripping over every single time,\ny'know!{wait}",
    "spk": "0C:00C9"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT2/REN_C_15@014AC",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "You can't just spring that on\nme...{wait}",
    "spk": "13:FFFF"
   },
   {

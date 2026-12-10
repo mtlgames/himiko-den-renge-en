@@ -100,7 +100,7 @@
    "id": "EVENT1/B_03@00287",
    "kind": "line",
    "jp": "やぁ！　九峪が神の遣いだってのは\nほんとだよ{wait}",
-   "en": "Hey there! Kutani being the\nMessenger of the Gods? That's\nthe truth!{wait}",
+   "en": "Hey there! Kutani really is the\nMessenger of the Gods, y'know!{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT1/B_03@0032B",
    "kind": "line",
    "jp": "星華様があなたがたに\n協力されているのだから\n言うまでもありません{wait}",
-   "en": "If Seika-sama is assisting you,\nthen it goes without saying.{wait}",
+   "en": "Since Seika-sama is lending you\nher aid, that goes without\nsaying.{wait}",
    "spk": "09:008C"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT1/B_03@00800",
    "kind": "line",
    "jp": "あなたが軍の総大将ですね？{wait}",
-   "en": "You must be the commander of\nthis army?{wait}",
+   "en": "You are the commander of this\narmy, I take it?{wait}",
    "spk": "09:008C"
   },
   {
@@ -429,7 +429,7 @@
    "id": "EVENT1/B_03@009E2",
    "kind": "line",
    "jp": "誰？　あなたたちは？{wait}",
-   "en": "Who... who are you people?{wait}",
+   "en": "Who are you people?{wait}",
    "spk": "02:001A"
   },
   {

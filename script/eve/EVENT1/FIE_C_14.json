@@ -128,7 +128,7 @@
    "id": "EVENT1/FIE_C_14@005CE",
    "kind": "line",
    "jp": "そうでしたっけ？{wait}",
-   "en": "Did we?{wait}",
+   "en": "Did I?{wait}",
    "spk": "0E:00E1"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT1/FIE_C_14@00ABC",
    "kind": "line",
    "jp": "そうですか……\nよ～くわかりました{wait}",
-   "en": "I see... I understand perfectly.{wait}",
+   "en": "I see... I understand\nper-fect-ly.{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -660,7 +660,7 @@
    "id": "EVENT1/FIE_C_14@01149",
    "kind": "line",
    "jp": "こいつも、音羽さんに\n助けてもらってよかったな\nオレもあやかりたいよ……{wait}",
-   "en": "Lucky you, little guy, getting\nsaved by Otoha-san. I wish I\ncould be that lucky...{wait}",
+   "en": "Lucky you, little guy, getting\nsaved by Otoha-san. I wouldn't\nmind being in your place...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT1/FIE_C_14@0189A",
    "kind": "line",
    "jp": "……それで\nどこに行くのかしら？{wait}",
-   "en": "...So, where are we going, I\nwonder?{wait}",
+   "en": "...So, where are we going?{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -1045,7 +1045,7 @@
    "id": "EVENT1/FIE_C_14@01C5E",
    "kind": "line",
    "jp": "そうね{wait}",
-   "en": "Yes, true.{wait}",
+   "en": "Yes, let's.{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT1/FIE_C_14@01E6D",
    "kind": "line",
    "jp": "そうね{wait}",
-   "en": "Yes, true.{wait}",
+   "en": "Yes, let's.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT1/FIE_C_14@01F79",
    "kind": "line",
    "jp": "またお時間があるときに\n声をかけて下さいね{wait}",
-   "en": "Please ask me again when I have\ntime.{wait}",
+   "en": "Please ask me again when you\nhave time.{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -2032,7 +2032,7 @@
    "id": "EVENT1/FIE_C_14@031E9",
    "kind": "line",
    "jp": "違いますよ\nだいたい、わたしは\nそんなにきれいじゃありません{wait}",
-   "en": "Wrong. Besides, I'm not that\nbeautiful.{wait}",
+   "en": "That's not it. Besides, I'm not\nthat beautiful.{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -2277,7 +2277,7 @@
    "id": "EVENT1/FIE_C_14@036B8",
    "kind": "line",
    "jp": "もう……知らない！{wait}",
-   "en": "Ugh... I don't care anymore!{wait}",
+   "en": "Hmph... I'm not talking to you!{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -2473,7 +2473,7 @@
    "id": "EVENT1/FIE_C_14@03A48",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Really?{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT1/FIE_C_14@04100",
    "kind": "line",
    "jp": "もう……変なこと言うからよ{wait}",
-   "en": "Honestly... That's what you get\nfor saying strange things.{wait}",
+   "en": "Geez... That's what you get for\nsaying strange things.{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT1/FIE_C_14@0449F",
    "kind": "line",
    "jp": "まあね{wait}",
-   "en": "I guess.{wait}",
+   "en": "Heh, you bet.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3012,7 +3012,7 @@
    "id": "EVENT1/FIE_C_14@04586",
    "kind": "line",
    "jp": "……わたしにはよくわかりませんが\n九峪様がそうおっしゃるんでしたら\nそうします{wait}",
-   "en": "...I don't really understand,\nbut if that's what you say,\nKutani-sama, I'll do as you say.{wait}",
+   "en": "...I don't really understand,\nbut if that's your wish,\nKutani-sama, I'll do so.{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -3446,7 +3446,7 @@
    "id": "EVENT1/FIE_C_14@04E07",
    "kind": "line",
    "jp": "でもって、わたしの仕事は\n外で戦うことよっ、なんて……{wait}",
-   "en": "\"And my job is fighting out\nthere!\" or something like\nthat...{wait}",
+   "en": "And you'd go, \"My job is\nfighting out there!\" or\nsomething...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3880,7 +3880,7 @@
    "id": "EVENT1/FIE_C_14@05679",
    "kind": "line",
    "jp": "あれ、こなかったっけ？{wait}",
-   "en": "Huh, didn't we?{wait}",
+   "en": "Huh, you didn't come?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4125,14 +4125,14 @@
    "id": "EVENT1/FIE_C_14@05ACE",
    "kind": "line",
    "jp": "ええ\nですけど……{wait}",
-   "en": "Yes. However...{wait}",
+   "en": "Yes. But...{wait}",
    "spk": "0E:00E4"
   },
   {
    "id": "EVENT1/FIE_C_14@05AE0",
    "kind": "line",
    "jp": "ですけど？{wait}",
-   "en": "However?{wait}",
+   "en": "But what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4230,7 +4230,7 @@
    "id": "EVENT1/FIE_C_14@05CA9",
    "kind": "line",
    "jp": "（なんとか気を\n　取り直してくれたかな）{wait}",
-   "en": "(Looks like she's cheered up a\nbit.){wait}",
+   "en": "(Think I managed to cheer her up\na little?){wait}",
    "spk": "13:FFFF"
   }
  ]

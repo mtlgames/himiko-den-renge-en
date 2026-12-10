@@ -37,7 +37,7 @@
    "id": "EVENT1/REN_C_03@0042E",
    "kind": "line",
    "jp": "楽しみにしています{wait}",
-   "en": "I'll be looking forward to it.{wait}",
+   "en": "I shall look forward to it.{wait}",
    "spk": "03:0046"
   },
   {
@@ -135,7 +135,7 @@
    "id": "EVENT1/REN_C_03@0061B",
    "kind": "line",
    "jp": "……初日の出を見に行きません？{wait}",
-   "en": "...Would you go and see the\nfirst sunrise of the year with\nme?{wait}",
+   "en": "...Shall we go see the first\nsunrise of the year?{wait}",
    "spk": "03:0039"
   },
   {
@@ -198,14 +198,14 @@
    "id": "EVENT1/REN_C_03@00739",
    "kind": "line",
    "jp": "近くの桜並木が\nちょうど満開なので\nお花見に行くところなんです{wait}",
-   "en": "The row of cherry trees nearby\nis in full bloom, so I'm going\nto see the blossoms.{wait}",
+   "en": "The row of cherry trees nearby\nis in full bloom, so I am going\nto see the blossoms.{wait}",
    "spk": "03:0039"
   },
   {
    "id": "EVENT1/REN_C_03@00769",
    "kind": "line",
    "jp": "よろしかったら\n九峪様もいらしてくださいね{wait}",
-   "en": "If you'd like, please come too,\nKutani-sama.{wait}",
+   "en": "If you would like, please come\ntoo, Kutani-sama.{wait}",
    "spk": "03:0039"
   },
   {
@@ -261,7 +261,7 @@
    "id": "EVENT1/REN_C_03@00881",
    "kind": "line",
    "jp": "わかった\nなるべく都合つけて行くよ{wait}",
-   "en": "Got it. I'll try my best to make\ntime and go.{wait}",
+   "en": "Got it. I'll try my best to make\ntime for it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT1/REN_C_03@008CC",
    "kind": "line",
    "jp": "もうすぐ七夕ですよね\nよろしかったら\n七夕の夜を一緒に過ごしませんか{wait}",
-   "en": "Tanabata is coming soon, is it\nnot? If you like, perhaps we\ncould spend that night together.{wait}",
+   "en": "Tanabata is coming soon, is it\nnot?{wait}If you would like, perhaps we\ncould spend Tanabata evening\ntogether.{wait}",
    "spk": "03:0039"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT1/REN_C_03@009B5",
    "kind": "line",
    "jp": "セミの声が聞こえる季節に\nなりましたね{wait}",
-   "en": "It's the season when you can\nhear the cicadas again.{wait}",
+   "en": "It is the season when you can\nhear the cicadas again.{wait}",
    "spk": "03:0038"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT1/REN_C_03@009F3",
    "kind": "line",
    "jp": "きれいな砂浜をみつけたんです\nそこで、ひと泳ぎしたいなと\n思っているのですが……{wait}",
-   "en": "I found a lovely sandy beach,\nand I was thinking I'd like to\ngo for a swim there...{wait}",
+   "en": "I found a lovely sandy beach,\nand I was thinking I would like\nto go for a swim there...{wait}",
    "spk": "03:0038"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT1/REN_C_03@00A71",
    "kind": "line",
    "jp": "ふふふ、そうですね\nよろしかったら、いらして下さい{wait}",
-   "en": "Hm hm hm, indeed. Please come,\nif you would like.{wait}",
+   "en": "Fufu, indeed. Please come, if\nyou would like.{wait}",
    "spk": "03:0039"
   },
   {
@@ -387,7 +387,7 @@
    "id": "EVENT1/REN_C_03@00AAA",
    "kind": "line",
    "jp": "九峪様\nもうすぐ、夏祭りですよね{wait}",
-   "en": "Kutani-sama, the summer festival\nis coming soon, isn't it?{wait}",
+   "en": "Kutani-sama, the summer festival\nis coming soon, is it not?{wait}",
    "spk": "03:0038"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT1/REN_C_03@00C72",
    "kind": "line",
    "jp": "その日は晴れそうですから\nきっと\nきれいな満月が見られますよ{wait}",
-   "en": "It looks like it will be clear\nthat day, so I'm sure we'll see\na beautiful full moon.{wait}",
+   "en": "It looks like it will be clear\nthat day, so I am sure we will\nsee a beautiful full moon.{wait}",
    "spk": "03:0038"
   },
   {

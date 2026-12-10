@@ -44,7 +44,7 @@
    "id": "EVENT1/N0@002D3",
    "kind": "line",
    "jp": "キミかい？{wait}",
-   "en": "That's you?{wait}",
+   "en": "So you're the one?{wait}",
    "spk": "13:0110"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT1/N0@00430",
    "kind": "line",
    "jp": "だから、おれは仇を討ちたい\nそのために参加したいんだ\nこんな理由じゃ、ダメか？{wait}",
-   "en": "So I want revenge. That's why I\nwanna join. That reason no good?{wait}",
+   "en": "So I want revenge. That's why I\nwanna join. That not good enough\nfor ya?{wait}",
    "spk": "07:0065"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT1/N0@00B85",
    "kind": "line",
    "jp": "わたしの名は土岐\n仙族の者だ……{wait}",
-   "en": "My name is Toki. I am of the\nImmortal clan...{wait}",
+   "en": "The name's Toki. I am of the\nImmortal clan...{wait}",
    "spk": "18:0130"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT1/N0@00BB9",
    "kind": "line",
    "jp": "いったい何用かな？{wait}",
-   "en": "What business do you have with\nme?{wait}",
+   "en": "And what do you want?{wait}",
    "spk": "18:0130"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT1/N0@00CA6",
    "kind": "line",
    "jp": "わたしは人間の世界のことに\n興味がなくてね\n特にいくさのことなど……{wait}",
-   "en": "I have no interest in the\naffairs of the human world.\nLeast of all in war...{wait}",
+   "en": "I have no interest in human\naffairs. Least of all war...{wait}",
    "spk": "18:0131"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/N0@00D09",
    "kind": "line",
    "jp": "意味がよくわからないが？{wait}",
-   "en": "I don't quite follow your\nmeaning.{wait}",
+   "en": "I don't follow.{wait}",
    "spk": "18:0130"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT1/N0@01359",
    "kind": "line",
    "jp": "九峪くん……ですか？\n……やはり総大将様に対しては\n使いにくいですね{wait}",
-   "en": "Kutani-kun... you mean?\n...That's rather hard to say to\nthe commander.{wait}",
+   "en": "Kutani-kun...? ...I'd find that\nrather hard to call the\ncommander.{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -1178,7 +1178,7 @@
    "id": "EVENT1/N0@0191B",
    "kind": "line",
    "jp": "そう言われましても……{wait}",
-   "en": "Be that as it may...{wait}",
+   "en": "Well, sir, you see...{wait}",
    "spk": "16:012D"
   },
   {
@@ -1297,7 +1297,7 @@
    "id": "EVENT1/N0@01B15",
    "kind": "line",
    "jp": "私、嵩虎と申します！\n以後、お見知りおきを……{wait}",
-   "en": "I am called Takatora! I hope you\nwill remember me...{wait}",
+   "en": "My name is Takatora! Pleased to\nmake your acquaintance...{wait}",
    "spk": "16:012D"
   },
   {
@@ -1703,7 +1703,7 @@
    "id": "EVENT1/N0@022BD",
    "kind": "line",
    "jp": "そうだな……{wait}",
-   "en": "Yeah...{wait}",
+   "en": "Hmm, well...{wait}",
    "spk": "13:0110"
   },
   {
@@ -2571,7 +2571,7 @@
    "id": "EVENT1/N0@0329D",
    "kind": "line",
    "jp": "ご褒美はなしよ……{wait}",
-   "en": "But no reward for you...{wait}",
+   "en": "No reward for you, though...{wait}",
    "spk": "3B:01E6"
   },
   {
@@ -2592,7 +2592,7 @@
    "id": "EVENT1/N0@032F7",
    "kind": "line",
    "jp": "では、勝負よ\nかかっておいでなさい！{wait}",
-   "en": "Then let us have our match. Come\nat me!{wait}",
+   "en": "Then let's settle this. Come at\nme!{wait}",
    "spk": "3B:01E6"
   },
   {
@@ -2662,14 +2662,14 @@
    "id": "EVENT1/N0@034C2",
    "kind": "line",
    "jp": "まあまあ、いいじゃん\nこの調子なら、思ってたより早く\n耶麻台国を復興できそうだし{wait}",
-   "en": "C'mon, c'mon, who cares? At this\nrate, we might restore Yamatai\nsooner than we thought!{wait}",
+   "en": "C'mon, c'mon, who cares? At this\nrate, we might restore Yamatai\nsooner than we expected!{wait}",
    "spk": "35:01B8"
   },
   {
    "id": "EVENT1/N0@03502",
    "kind": "line",
    "jp": "思ってたより早く、な{wait}",
-   "en": "\"Sooner than we thought,\" yes.{wait}",
+   "en": "\"Sooner than we expected,\" yes.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2837,7 +2837,7 @@
    "id": "EVENT1/N0@038EC",
    "kind": "line",
    "jp": "で、こっちが九峪、知っての通り\n耶麻台国の守り神の遣いだ{wait}",
-   "en": "And this here's Kutani.{wait}As you know, he's the Messenger\nof the Gods, sent by Yamatai's\nguardian deity.{wait}",
+   "en": "And this here's Kutani.{wait}As you know, he's the Messenger\nof the Gods who protect Yamatai.{wait}",
    "spk": "35:01B4"
   },
   {
@@ -3796,7 +3796,7 @@
    "id": "EVENT1/N0@04E1C",
    "kind": "line",
    "jp": "ああ、そう、確かに映った\nこの娘には「火魅子」の資質がある{wait}",
-   "en": "Yeah, she sure did. This girl\nhas what it takes to be the\n\"Himiko.\"{wait}",
+   "en": "Yeah, she sure did. This girl\nhas the makings of a Himiko.{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -3908,7 +3908,7 @@
    "id": "EVENT1/N0@050BF",
    "kind": "line",
    "jp": "そうだ！　戦いはつらく厳しいが\nくじけずにオレといっしょに進もう\nあの女王の星を目指して！{wait}",
-   "en": "That's the spirit! The fight is\nhard and harsh, but don't give\nup. March on with me!{wait}Aim for that star, the queen's\ncrown!{wait}",
+   "en": "That's the spirit! The fight is\nhard and harsh, but don't give\nup. March on with me!{wait}Reach for that star... the star\nof the queen!{wait}",
    "spk": "13:0118"
   },
   {
@@ -4461,7 +4461,7 @@
    "id": "EVENT1/N0@05D72",
    "kind": "line",
    "jp": "志野\nそんな無茶なこと言っても……{wait}",
-   "en": "Shino, saying something that\ncrazy won't help...{wait}",
+   "en": "Shino... that's crazy talk...{wait}",
    "spk": "37:01DC"
   },
   {
@@ -4482,7 +4482,7 @@
    "id": "EVENT1/N0@05E02",
    "kind": "line",
    "jp": "ね、ね？　わ、わ、わしは？\nわしなんか、どう？　上乃ちゃん？{wait}",
-   "en": "H-hey, hey! Wh-wh-what about me,\neh? How 'bout an old fella like\nme, Agano-chan?{wait}",
+   "en": "H-hey, hey! Wh-wh-what about me?\nHow 'bout me, Agano-chan?{wait}",
    "spk": "16:012D"
   },
   {
@@ -5187,7 +5187,7 @@
    "id": "EVENT1/N0@081EA",
    "kind": "line",
    "jp": "あの……九峪さま、病気や\nケガをした兵士たちが休めるように\n保養所を造りたいのですが？{wait}",
-   "en": "Um... Kutani-sama, I'd like to\nbuild a rest home where sick and\nwounded soldiers can recover.{wait}",
+   "en": "Um... Kutani-sama, I would like\nto build a rest home for sick\nand wounded soldiers.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -5999,7 +5999,7 @@
    "id": "EVENT1/N0@0A331",
    "kind": "line",
    "jp": "九峪　いつもと違う訓練は\n応用力を確認できるいい機会だ\n球技大会とやらをやってみるか？{wait}",
-   "en": "Kutani. A change of training is\na good test of adaptability.{wait}Shall we try this 'ball game\ntournament' thing?{wait}",
+   "en": "Kutani. A change of training is\na good test of adaptability.{wait}Shall we try this \"ball game\ntournament\" thing?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -6104,7 +6104,7 @@
    "id": "EVENT1/N0@0A81F",
    "kind": "line",
    "jp": "これを九峪様に差し上げますわ\n大切にして下さいね{wait}",
-   "en": "I'll give this to you,\nKutani-sama. Do treasure it,\nwon't you?{wait}",
+   "en": "I shall bestow this upon you,\nKutani-sama. Do treasure it,\nwon't you?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -6146,7 +6146,7 @@
    "id": "EVENT1/N0@0A9C4",
    "kind": "line",
    "jp": "九峪様、あたくしの美貌の秘訣を\nみなさんに伝授して差し上げるため\n美容の館を造ろうと思うんですけど{wait}",
-   "en": "Kutani-sama, to teach everyone\nmy beauty secrets, I'm thinking\nof building a beauty salon.{wait}",
+   "en": "Kutani-sama, to bestow my beauty\nsecrets on everyone, I am minded\nto build a beauty salon.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -7455,21 +7455,21 @@
    "id": "EVENT1/N0@0DC25",
    "kind": "line",
    "jp": "仕方あるまいな……{wait}",
-   "en": "It can't be helped...{wait}",
+   "en": "It cannot be helped...{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0DC40",
    "kind": "line",
    "jp": "？　……九峪！\nお札が足りないではないか！\n全く……役に立たんヤツだ{wait}",
-   "en": "? ...Kutani! There aren't enough\ntalismans! Honestly... you're\nuseless.{wait}",
+   "en": "? ...Kutani! There are not\nenough talismans! Honestly...\nyou are useless.{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0DC86",
    "kind": "line",
    "jp": "さすが九峪様ですわ{wait}",
-   "en": "Just as I'd expect of you,\nKutani-sama.{wait}",
+   "en": "Just as I would expect of you,\nKutani-sama.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7525,7 +7525,7 @@
    "id": "EVENT1/N0@0DDA5",
    "kind": "line",
    "jp": "……あら？　九峪様？\nお札が足りないようですよ？\n困った人ですね……{wait}",
-   "en": "...Oh? Kutani-sama? It seems we\nlack the talismans. You are a\ntroublesome one...{wait}",
+   "en": "...Oh? Kutani-sama? It seems we\nlack the talismans. What a\ntroublesome man you are...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7678,7 +7678,7 @@
    "id": "EVENT1/N0@0E2DC",
    "kind": "line",
    "jp": "せっかく会えたんや\n話だけでも聞いてや\nなあ、なあ、ええやろ、なあ、なあ{wait}",
-   "en": "Now that we've finally met, at\nleast hear me out. C'mon, c'mon,\nit's fine, right? C'mon, c'mon!{wait}",
+   "en": "Now that we've finally met, at\nleast hear me out. C'mon, c'mon,\nwhaddya say? C'mon, c'mon!{wait}",
    "spk": "04:FFFF"
   },
   {

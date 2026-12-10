@@ -142,7 +142,7 @@
    "id": "EVENT1/FIE_C_09@00699",
    "kind": "line",
    "jp": "そうなる……かな{wait}",
-   "en": "I guess... I will.{wait}",
+   "en": "I guess... that's right.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -170,7 +170,7 @@
    "id": "EVENT1/FIE_C_09@006E0",
    "kind": "line",
    "jp": "なにがだよ……上乃{wait}",
-   "en": "What isn't, Agano...?{wait}",
+   "en": "What's no fun, Agano...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT1/FIE_C_09@01597",
    "kind": "line",
    "jp": "うん、そだね{wait}",
-   "en": "Yeah, sure.{wait}",
+   "en": "Yeah, we did.{wait}",
    "spk": "01:0012"
   },
   {
@@ -1822,7 +1822,7 @@
    "id": "EVENT1/FIE_C_09@02A04",
    "kind": "line",
    "jp": "それって危ない九峪様みたい{wait}",
-   "en": "That's like you in creep mode,\nKutani-sama.{wait}",
+   "en": "That's just like Dangerous\nKutani-sama.{wait}",
    "spk": "01:0009"
   },
   {
@@ -2333,7 +2333,7 @@
    "id": "EVENT1/FIE_C_09@0341D",
    "kind": "line",
    "jp": "こうして彼は上乃と結婚し\nなぜか兎小屋に住む生活が\nスタートする……{wait}",
-   "en": "And so he married Agano, and for\nsome reason began a life living\nin a rabbit hutch...{wait}",
+   "en": "And so the guy married Agano,\nand for some reason began a life\nliving in a rabbit hutch...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2459,14 +2459,14 @@
    "id": "EVENT1/FIE_C_09@03678",
    "kind": "line",
    "jp": "あ、馬鹿だな\nお菓子をノドにつまらせたな！\nこういうときは……{wait}",
-   "en": "Oh, you dummy, you've got a\nsnack stuck in your throat! At a\ntime like this...{wait}",
+   "en": "Oh, you dummy, you've got a\nsweet stuck in your throat! At a\ntime like this...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_09@0369F",
    "kind": "choice",
    "jp": "背中をさすってやるよ\nお菓子って……おかしい？\n代わりにお菓子を食べてやる！",
-   "en": "I'll rub your back\nChoking on sweets? Not sweet!\nI'll eat the snacks for you!",
+   "en": "I'll rub your back\nChoking on sweets? How unsweet!\nI'll eat the sweets for you!",
    "wide": "2-9,11,14-22,25-28,31,34-37"
   },
   {
@@ -2487,7 +2487,7 @@
    "id": "EVENT1/FIE_C_09@0372F",
    "kind": "line",
    "jp": "んんんぐぅぅっ！\nはぁ、はぁ、はぁぁぁぁ……\nふう、助かったぁ{wait}",
-   "en": "Mmmgghhh! Hah, hah, haaah...\nPhew, that saved me.{wait}",
+   "en": "Mmmgghhh! Hah, hah, haaah...\nPhew, you saved me.{wait}",
    "spk": "01:0008"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT1/FIE_C_09@040AF",
    "kind": "line",
    "jp": "あたしも罪な女かしら……{wait}",
-   "en": "Am I just too sinful a woman, I\nwonder...?{wait}",
+   "en": "Guess I'm just criminally cute,\nhuh...?{wait}",
    "spk": "01:0018"
   },
   {
@@ -3033,7 +3033,7 @@
    "id": "EVENT1/FIE_C_09@0420D",
    "kind": "line",
    "jp": "そんな……{wait}",
-   "en": "Oh, you...{wait}",
+   "en": "But...{wait}",
    "spk": "01:000A"
   },
   {
@@ -3054,7 +3054,7 @@
    "id": "EVENT1/FIE_C_09@04286",
    "kind": "line",
    "jp": "ええっ？\nそんなことしたら\nおなかこわしちゃうじゃん！{wait}",
-   "en": "Whaaat? If I do that, I'll get a\nstomachache!{wait}",
+   "en": "Whaaat? If I do that, I'll upset\nmy stomach!{wait}",
    "spk": "01:000A"
   },
   {
@@ -3747,7 +3747,7 @@
    "id": "EVENT1/FIE_C_09@04FE2",
    "kind": "line",
    "jp": "誰が当たり散らしてるの!?\nあたしは注意してるの！{wait}",
-   "en": "Who's taking anything out on\nanyone!? I'm warning him!{wait}",
+   "en": "Who's taking anything out on\nanyone!? I'm just setting him\nstraight!{wait}",
    "spk": "01:000B"
   },
   {

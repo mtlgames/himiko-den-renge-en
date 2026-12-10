@@ -30,7 +30,7 @@
    "id": "EVENT2/FIE_C_11@003F7",
    "kind": "line",
    "jp": "そうですね……{wait}",
-   "en": "Indeed...{wait}",
+   "en": "You're right...{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT2/FIE_C_11@00A02",
    "kind": "line",
    "jp": "ほんとだぁ！{wait}",
-   "en": "It's truuue!{wait}",
+   "en": "It really iiis!{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT2/FIE_C_11@01832",
    "kind": "line",
    "jp": "そうですね！{wait}",
-   "en": "Indeed!{wait}",
+   "en": "Yes, let's!{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT2/FIE_C_11@01D5D",
    "kind": "line",
    "jp": "あの夜、九峪さまが部屋に来て\n勝手に嵩虎さんの布団を奪って\n寝ちゃったって……{wait}",
-   "en": "That night, Kutani-sama, you\ncame to Takatora-san's room...{wait}And you took his futon without\nasking and went to sleep...{wait}",
+   "en": "That night, Kutani-sama, you\ncame to the room...{wait}And you took Takatora-san's\nfuton without asking and went to\nsleep...{wait}",
    "spk": "0A:00A2"
   },
   {
@@ -1388,7 +1388,7 @@
    "id": "EVENT2/FIE_C_11@0243A",
    "kind": "choice",
    "jp": "お嫁に行けるのか？\nどうしてこんなに筋肉があるのか？\n姉と妹のことで悩んでるっ！",
-   "en": "If you'll ever get married?\nWhy you've got so much muscle?\nYour big and little sisters!",
+   "en": "If you'll ever get married?\nWhy you've got so much muscle?\nYour two sisters?",
    "wide": "0,2,4-8,10-17,20-25,28,30-33,35-39"
   },
   {
@@ -1535,7 +1535,7 @@
    "id": "EVENT2/FIE_C_11@0272F",
    "kind": "line",
    "jp": "ええ、かまいませんよ{wait}",
-   "en": "Yes, I do not mind.{wait}",
+   "en": "Sure, I don't mind.{wait}",
    "spk": "0A:009E"
   },
   {
@@ -2949,7 +2949,7 @@
    "id": "EVENT2/FIE_C_11@0441A",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Really?{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -2963,7 +2963,7 @@
    "id": "EVENT2/FIE_C_11@04447",
    "kind": "line",
    "jp": "もう、いけません！{wait}",
-   "en": "Honestly, you mustn't!{wait}",
+   "en": "No, you mustn't!{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -2984,14 +2984,14 @@
    "id": "EVENT2/FIE_C_11@044B6",
    "kind": "line",
    "jp": "もう\nどうしてそんなこと言うんですか{wait}",
-   "en": "Honestly! Why would you say\nsomething like that?{wait}",
+   "en": "Oh, really! Why would you say\nsomething like that?{wait}",
    "spk": "0A:00A5"
   },
   {
    "id": "EVENT2/FIE_C_11@044D2",
    "kind": "line",
    "jp": "え？\n違うの？{wait}",
-   "en": "Huh? It's not?{wait}",
+   "en": "Huh? You're not?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3208,7 +3208,7 @@
    "id": "EVENT2/FIE_C_11@048AB",
    "kind": "line",
    "jp": "やっぱりそうなの？{wait}",
-   "en": "So it's true?{wait}",
+   "en": "So you do have a boyfriend?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3285,7 +3285,7 @@
    "id": "EVENT2/FIE_C_11@049D7",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Hehe.{wait}",
+   "en": "Ufufu.{wait}",
    "spk": "4A:0204"
   },
   {
@@ -3313,7 +3313,7 @@
    "id": "EVENT2/FIE_C_11@04A29",
    "kind": "line",
    "jp": "うふふ{wait}",
-   "en": "Hehe.{wait}",
+   "en": "Ufufu.{wait}",
    "spk": "4A:0204"
   },
   {
@@ -3334,7 +3334,7 @@
    "id": "EVENT2/FIE_C_11@04ACA",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Really?{wait}",
    "spk": "0A:00A5"
   },
   {

@@ -9,7 +9,7 @@
    "id": "EVENT1/CHR_08@00218",
    "kind": "line",
    "jp": "なんだいないのか\n天目のやつ……{wait}",
-   "en": "Huh, she's not here? Tenmoku,\ngeez...{wait}",
+   "en": "Huh, she's not here? Where'd\nTenmoku get to...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -37,7 +37,7 @@
    "id": "EVENT1/CHR_08@002B5",
    "kind": "line",
    "jp": "やはりあたくしの美貌は\nこうやって見ていただかないと！{wait}",
-   "en": "Yes, my beauty must be seen like\nthis!{wait}",
+   "en": "Of course! My beauty simply must\nbe admired like this!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT1/CHR_08@00CA2",
    "kind": "line",
    "jp": "そうじゃないってば……{wait}",
-   "en": "That's not it...{wait}",
+   "en": "That's not it, I keep telling\nyou...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -247,7 +247,7 @@
    "id": "EVENT1/CHR_08@00E97",
    "kind": "line",
    "jp": "打ち上げ花火？{wait}",
-   "en": "Skyrockets?{wait}",
+   "en": "Fireworks?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT1/CHR_08@01526",
    "kind": "line",
    "jp": "おーっほほほ！\nおわかりになって？{wait}",
-   "en": "Ohohoho! Do you understand now?{wait}",
+   "en": "Ohohoho! Do you see now?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT1/CHR_08@0255D",
    "kind": "line",
    "jp": "まあ、今日はやけに\n素直なんですのね{wait}",
-   "en": "My, you are awfully honest\ntoday.{wait}",
+   "en": "My, you are awfully agreeable\ntoday.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/CHR_08@0273E",
    "kind": "line",
    "jp": "そうかしら\nまあ、それほどでもないわよ\nでも諦めずに、またいらっしゃいね{wait}",
-   "en": "Do you think so? Oh, it is\nnothing, really. But do not give\nup--come again, won't you?{wait}",
+   "en": "Do you think so? Oh, you flatter\nme. But do not give up hope--do\ncome again, won't you?{wait}",
    "spk": "25:FFFF"
   },
   {

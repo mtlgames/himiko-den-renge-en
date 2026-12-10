@@ -107,7 +107,7 @@
    "id": "EVENT2/REN_C_13@00582",
    "kind": "line",
    "jp": "お、おい……\n今年は稼がなくていいからな{wait}",
-   "en": "H-hey... Sit out this year's\nhaul, okay?{wait}",
+   "en": "H-hey... You can skip the haul\nthis year, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT2/REN_C_13@0091F",
    "kind": "line",
    "jp": "楽しみにしてるからな！{wait}",
-   "en": "I'm looking forward to it, okay!{wait}",
+   "en": "I'll be looking forward to it!{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT2/REN_C_13@00D9B",
    "kind": "line",
    "jp": "おれが手を貸してる\n耶麻台国軍の総大将を\n紹介してやりたくってな{wait}",
-   "en": "I wanna introduce him to the\ncommander of the Yamatai army\nI'm helping out.{wait}",
+   "en": "I wanna show my old man the\ncommander of the Yamatai army\nI'm lending a hand to.{wait}",
    "spk": "07:006B"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/REN_C_13@00DE3",
    "kind": "line",
    "jp": "九峪は総大将だ\nそうそうヒマでもないと思うが\n来れるようだったら、頼むぜ{wait}",
-   "en": "You're the commander, Kutani.\nYou can't have much free time.{wait}But if you can make it, I'm\ncounting on you.{wait}",
+   "en": "You're the commander, Kutani.\nCan't be swimming in free time.{wait}But if you can make it, I'm\ncounting on you.{wait}",
    "spk": "07:006B"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT2/REN_C_13@01328",
    "kind": "line",
    "jp": "実は戦争で両親を亡くしてしまった\n子どもたちのために\n施設をつくったんだよ……{wait}",
-   "en": "Thing is, a home's been set up\nfor kids who lost their parents\nin the war...{wait}",
+   "en": "Thing is, I set up a home for\nkids who lost their parents in\nthe war...{wait}",
    "spk": "07:0065"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/REN_C_13@01421",
    "kind": "line",
    "jp": "どうも最近退屈なんだが……\n部下相手にヒマをつぶせるような\nなにかおもしろい遊びはないか？{wait}",
-   "en": "I've been bored lately... Know\nany fun games I could kill time\nwith alongside my guys?{wait}",
+   "en": "I've been bored lately... Know\nany fun games me and my guys\ncould kill time with?{wait}",
    "spk": "07:006B"
   },
   {

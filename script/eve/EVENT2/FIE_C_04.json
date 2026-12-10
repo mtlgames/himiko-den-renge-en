@@ -1045,7 +1045,7 @@
    "id": "EVENT2/FIE_C_04@01CB1",
    "kind": "line",
    "jp": "……\nもう帰るぞ、九峪……{wait}",
-   "en": "... I'm going back now,\nKutani...{wait}",
+   "en": "...I'm going back now, Kutani...{wait}",
    "spk": "06:0064"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT2/FIE_C_04@022EA",
    "kind": "line",
    "jp": "なーんだ{wait}",
-   "en": "Aww, is that all?{wait}",
+   "en": "Oh, so that's it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1535,7 +1535,7 @@
    "id": "EVENT2/FIE_C_04@0279C",
    "kind": "line",
    "jp": "不愉快だ\n酒がまずくなるから\nあっちで飲むぞ{wait}",
-   "en": "You're spoiling my mood. You're\nmaking my sake taste bad, so\nI'll drink over there.{wait}",
+   "en": "How unpleasant. You're ruining\nmy sake, so I'll drink over\nthere.{wait}",
    "spk": "06:0064"
   },
   {
@@ -1794,7 +1794,7 @@
    "id": "EVENT2/FIE_C_04@02CAC",
    "kind": "line",
    "jp": "やあ、藤那\nキミのほうは……\n今日も、ごきげんだね{wait}",
-   "en": "Hey, Fujina. And you're... in a\ngood mood again today, huh.{wait}",
+   "en": "Hey, Fujina. Looks like\nyou're... in a good mood again\ntoday, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2053,7 +2053,7 @@
    "id": "EVENT2/FIE_C_04@0317B",
    "kind": "line",
    "jp": "どういう関係だよ{wait}",
-   "en": "What's that supposed to mean?{wait}",
+   "en": "What kind of relationship is\nthat!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2095,7 +2095,7 @@
    "id": "EVENT2/FIE_C_04@0322F",
    "kind": "line",
    "jp": "あいにく、今日はボクを相手に\nとことん飲むのだと申しております\nお引き取り下さい{wait}",
-   "en": "Unfortunately, she says she's\ngoing to drink all day with me\ntoday. Please go home.{wait}",
+   "en": "Unfortunately, she says she\nintends to drink all day with me\ntoday. I must ask you to leave.{wait}",
    "spk": "34:01AA"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT2/FIE_C_04@03AFB",
    "kind": "line",
    "jp": "……さま……九峪様！{wait}",
-   "en": "...-sama... Kutani-sama!{wait}",
+   "en": "...tani-sama... Kutani-sama!{wait}",
    "spk": "34:FFFF"
   },
   {
@@ -3166,7 +3166,7 @@
    "id": "EVENT2/FIE_C_04@047A7",
    "kind": "line",
    "jp": "九峪も閑谷のように使ってやろうか{wait}",
-   "en": "How about I use you like Kanya\ntoo, Kutani?{wait}",
+   "en": "How about I put you to work like\nKanya too, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
@@ -3327,7 +3327,7 @@
    "id": "EVENT2/FIE_C_04@04AC9",
    "kind": "line",
    "jp": "って、食べて\nまだ、酒飲むわけかい{wait}",
-   "en": "Wait, after eating you're still\ngonna drink?{wait}",
+   "en": "Wait, you've eaten and you're\nstill drinking?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5105,7 +5105,7 @@
    "id": "EVENT2/FIE_C_04@06EE2",
    "kind": "line",
    "jp": "やかましいな\nなんのさわぎだ、こりゃ{wait}",
-   "en": "Such a racket. What's all this\nfuss?{wait}",
+   "en": "What a racket. What the heck's\nall this fuss?{wait}",
    "spk": "06:005B"
   },
   {
@@ -5161,7 +5161,7 @@
    "id": "EVENT2/FIE_C_04@0701A",
    "kind": "line",
    "jp": "やかましいな\nなんのさわぎだ、こりゃ{wait}",
-   "en": "Such a racket. What's all this\nfuss?{wait}",
+   "en": "What a racket. What the heck's\nall this fuss?{wait}",
    "spk": "06:005B"
   },
   {
@@ -5231,7 +5231,7 @@
    "id": "EVENT2/FIE_C_04@0717A",
    "kind": "line",
    "jp": "わかった\nそれはオレから兵士に言っておく{wait}",
-   "en": "Got it. I'll tell the soldiers\nthat myself.{wait}",
+   "en": "Got it. I'll have a word with\nthe soldiers myself.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5266,7 +5266,7 @@
    "id": "EVENT2/FIE_C_04@07227",
    "kind": "line",
    "jp": "かばってもらう必要はないが\n女王候補のメンツは考えて欲しいな{wait}",
-   "en": "I don't need defending, but\nthink of a queen candidate's\npride, will you?{wait}",
+   "en": "I don't need defending, but\nthink of a queen candidate's\nreputation, will you?{wait}",
    "spk": "06:005A"
   },
   {
@@ -5385,7 +5385,7 @@
    "id": "EVENT2/FIE_C_04@074C6",
    "kind": "line",
    "jp": "やったぁ！\n九峪、えらいっ!!\nさあ、じゃんじゃん飲もう！{wait}",
-   "en": "Yay! Kutani, you're the best!!\nCome on, let's guzzle away!{wait}",
+   "en": "All right! Kutani, you're the\nbest!! Come on, let's guzzle\naway!{wait}",
    "spk": "06:0051"
   },
   {
@@ -5434,7 +5434,7 @@
    "id": "EVENT2/FIE_C_04@075E2",
    "kind": "line",
    "jp": "えっ？　本当かい？\nやったぁ！\n閑谷ぁ、酒もってこい！{wait}",
-   "en": "Huh? Really? Yay! Kanyaaa, bring\nthe sake!{wait}",
+   "en": "Huh? Really? All right! Kanyaaa,\nbring the sake!{wait}",
    "spk": "06:0051"
   },
   {
@@ -5448,7 +5448,7 @@
    "id": "EVENT2/FIE_C_04@0762D",
    "kind": "line",
    "jp": "しまった……{wait}",
-   "en": "Dang it...{wait}",
+   "en": "Crap...{wait}",
    "spk": "06:0050"
   },
   {
@@ -5476,7 +5476,7 @@
    "id": "EVENT2/FIE_C_04@076B4",
    "kind": "line",
    "jp": "ひ、ひえええ！{wait}",
-   "en": "Eeeeek!{wait}",
+   "en": "Y-yeeeek!{wait}",
    "spk": "06:0050"
   },
   {
@@ -5518,7 +5518,7 @@
    "id": "EVENT2/FIE_C_04@0775B",
    "kind": "line",
    "jp": "ああ、かまわんぞ\nつき合ってやろう{wait}",
-   "en": "Sure, why not. I'll come along.{wait}",
+   "en": "Sure, why not. I'll humor you.{wait}",
    "spk": "06:004E"
   },
   {
@@ -5595,7 +5595,7 @@
    "id": "EVENT2/FIE_C_04@078C1",
    "kind": "line",
    "jp": "どうなんだ！{wait}",
-   "en": "Well, which is it!?{wait}",
+   "en": "Well? Is it true!?{wait}",
    "spk": "06:0058"
   },
   {
