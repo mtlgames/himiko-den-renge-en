@@ -94,7 +94,8 @@ entry by entry, so they may grow: the date-spot banner 143 is appended); NAMEDAT
 not grow; its plates outgrow their slots one by one) is repacked compactly. Text-card styles: t (whole card
 redrawn: ending cards 248-258, in game `docs/screenshots/phase8/ending_card_tadami.png`, e_00_0 f13440; Oribe's
 letter 240, not yet seen: OMAKE_13 on disc 1 stops at the disc-3 prompt, try chr_13_1 on disc 2) and d (dark ink on
-paper: 143 This Week's Date Spot, FIE_C_* on discs 2/3, not yet seen).
+paper: 143 This Week's Date Spot, FIE_C_* on discs 2/3, not yet seen). Session 42 styles p, b, r, o, i, x (see
+`gfx.py` cards comment): disc swap 646-648, YOU LOST 142, army cards 665-667, HUD tutorial 230/231 (previews only).
 
 ## Still to do (later phases)
 

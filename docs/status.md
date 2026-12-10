@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening cards done; session 41).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening/ending/army/HUD/disc-swap cards drawn; session 42).
+- **Session 42 (phase 8, cards):** new card styles in `tools/gfx.py` (documented at `cards_rows`): p (paste: move
+  original pixels, e.g. the coloured DISC digit), b (bright plate, cleared to its own ground), r (red/green brush on
+  dark art, never blue, with its black outline), o (white with thick black outline), i (in-game menu text in a
+  screenshot), x (pale ink over a flame, dark rim). Drawn (preview only, **not yet seen in game**): 646-648 "Please
+  insert DISC n", 142 YOU LOST, 665-667 army cards (Unit Captain / First..Third Army / Leader / names), 230/231
+  battle-HUD tutorial (Kutani, Info/Item/Move/Cast/Flee as in TACT, Orders, Battle Map, Getting Ready, Ready!).
+  Previews `docs/screenshots/phase8/*_preview.png`; `tools/evcg_dump.py IDX..` dumps original entries. Warp
+  `zmap1_0 --build --frames 40000 --mash 40` did not reach the army cards (stops in a dialogue near f19000): find
+  the ZMAP1 offset of `89 99 02` (665) and warp/poke nearer. Disc 1 builds, smoke ok, check green (63 tests).
+- **Resume here (phase 8, session 43+):** in-game shots of 646-648/142/665-667/230/231 (zoomed, into
+  `docs/screenshots/phase8/`); then the rest of the cards list below (omake menus 238/239 + 649-663, story cards
+  87/167 4-bit, 180, vertical titles, boss plates), then STAFF.CHM, TACTDATA, VLZ.
 - **Session 41 (phase 8, EVCGDATA cards):** group `cards` (`gfx/cards.tsv`, one row per text piece: erase rect,
   text box, align, size, style w/k; renderer `gfx.render_card_image`: mask + onion-peel inpaint + outlined PT Sans
   Bold quantised to the card's CLUT; DVE or raw DVEB, whichever is smaller). Done: entries 0 (date card), 2

@@ -204,11 +204,18 @@ def names_blocks(chm):
 # size tried; smaller ones follow down to 10), style (the card's own: w = white ink, dark rim; k = black ink,
 # white rim; t = a text card: the erase rect is cleared to the card's background colour, the ink is the card's
 # brightest grey, no rim, lines 2 px tighter; the block is centred in the box and align l left-justifies its
-# lines; d = dark ink straight on paper: the dark pixels are inpainted, the ink is the darkest colour there).
+# lines; d = dark ink straight on paper: the dark pixels are inpainted, the ink is the darkest colour there;
+# p = paste: no text, the original pixels of the erase rect are copied to box x,y after everything else, e.g. to
+# move a coloured digit the font can't draw; b = bright plate: the erase rect is cleared to its own commonest
+# colour and lettered in the brightest colour of the Japanese ink, no rim; r = bright coloured brush ink on dark
+# art: the saturated bright pixels (not blue ones) are inpainted, the ink is their commonest colour, no rim; o = w
+# whose thick black outline is erased too; i = in-game menu text in a screenshot: every bright pixel is inpainted,
+# the ink is the commonest bright colour (white, the yellow cursor word, grey), no rim; x = pale ink, not red or
+# orange, with its dark outline, over a flame: the ink is its commonest colour, dark rim).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
-CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE)}   # (ink, rim)
+CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE), "o": (WHITE, DARK), "x": (None, DARK)}   # (ink, rim)
 
 
 def cards_rows():
@@ -233,6 +240,32 @@ def text_mask(rgb, rect, style="w", grow=2):
     core = (lum >= 100) & (sat < 48)        # 168 left a dim antialias pixel of 年 on card 0
     if style == "d":                        # dark ink straight on paper
         core, grow = lum < 120, 1
+    if style == "r":                        # bright coloured ink (red/green brush) on dark art, never blue
+        core = (lum >= 150) & (sat >= 100) & (sub[..., 2] < sub[..., :2].max(axis=2))
+        near = core.copy()                  # its black outline, if any: dark pixels within 3 px
+        for _ in range(3):
+            g = near.copy()
+            g[1:] |= near[:-1]
+            g[:-1] |= near[1:]
+            g[:, 1:] |= near[:, :-1]
+            g[:, :-1] |= near[:, 1:]
+            near = g
+        core |= near & (lum < 36)
+    if style == "i":                        # any bright ink (white, yellow, grey menu text) on a dark textured panel
+        core, grow = lum >= 100, 1
+    if style == "x":                        # pale (green/grey) ink with a dark outline over a warm flame
+        core = (lum >= 100) & (sub[..., 1] >= sub[..., 0] - 10)
+        near = core.copy()
+        for _ in range(2):
+            g = near.copy()
+            g[1:] |= near[:-1]
+            g[:-1] |= near[1:]
+            g[:, 1:] |= near[:, :-1]
+            g[:, :-1] |= near[:, 1:]
+            near = g
+        core, grow = core | (near & (lum < 48)), 1
+    if style == "o":                        # white ink with a thick black outline on dark art
+        core, grow = core | (lum < 36), 1
     if style == "k":
         core |= lum < 56
     m = np.zeros(rgb.shape[:2], bool)
@@ -308,12 +341,13 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if piece["style"] == "t":                 # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "d"):          # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "d", "b", "r", "i"):  # no rim: `ink` straight on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
         return img
-    ink, rim_c = CARD_STYLE[piece["style"]]
+    ink_c, rim_c = CARD_STYLE[piece["style"]]
+    ink = ink_c or ink                        # None: the colour found in the Japanese
     rim = np.zeros((th + 2, tw + 2))
     for dy in range(3):
         for dx in range(3):
@@ -338,37 +372,64 @@ def render_card_image(blob, pieces):
     used = set(np.unique(idx).tolist())
     mask = np.zeros((h, w), bool)
     clear = np.zeros((h, w), bool)
+    pastes = [p for p in pieces if p["style"] == "p"]
+    pieces = [p for p in pieces if p["style"] != "p"]
     for p in pieces:
-        if p["style"] == "t":
+        if p["style"] in ("t", "b"):
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
             mask |= text_mask(rgb, p["erase"], p["style"])
     img = inpaint(rgb, mask)
     ink = None
+    bgs = []                                  # (rect, background index) of each cleared rect
+    for p in pieces:
+        if p["style"] not in ("t", "b"):
+            continue
+        x, y, ww, hh = p["erase"]
+        vals, cnt = np.unique(idx[y:y + hh, x:x + ww], return_counts=True)
+        bg = vals[cnt.argmax()]               # the rect's own ground (b plates sit on art)
+        img[y:y + hh, x:x + ww] = pal[bg]
+        bgs.append((p["erase"], bg))
     if clear.any():
-        vals, cnt = np.unique(idx, return_counts=True)
-        bg = vals[cnt.argmax()]
-        img[clear] = pal[bg]
         sub = rgb[clear].astype(int)
         grey = sub[(sub.max(axis=1) - sub.min(axis=1)) < 32]
         ink = tuple(grey[grey.sum(axis=1).argmax()])
         mask |= clear
     for p in pieces:
+        x, y, ww, hh = p["erase"]
+        sub = rgb[y:y + hh, x:x + ww].reshape(-1, 3).astype(int)
+        pink = ink
         if p["style"] == "d":                 # the darkest colour of the Japanese ink
-            x, y, ww, hh = p["erase"]
-            sub = rgb[y:y + hh, x:x + ww].reshape(-1, 3).astype(int)
-            ink = tuple(sub[sub.sum(axis=1).argmin()])
-        img = letter_card(img, p, ink)
+            pink = tuple(sub[sub.sum(axis=1).argmin()])
+        if p["style"] == "b":                 # the brightest colour of the Japanese ink (coloured plates)
+            pink = tuple(sub[sub.sum(axis=1).argmax()])
+        if p["style"] == "r":                 # the commonest colour of the coloured ink
+            core = sub[(sub.max(axis=1) >= 150) & (sub.max(axis=1) - sub.min(axis=1) >= 100)
+                       & (sub[:, 2] < sub[:, :2].max(axis=1))]
+            vals, cnt = np.unique(core, axis=0, return_counts=True)
+            pink = tuple(vals[cnt.argmax()])
+        if p["style"] in ("i", "x"):          # the commonest bright colour (the text's own: white, yellow, grey)
+            keep = sub.max(axis=1) >= 100
+            if p["style"] == "x":
+                keep &= sub[:, 1] >= sub[:, 0] - 10
+            vals, cnt = np.unique(sub[keep], axis=0, return_counts=True)
+            pink = tuple(vals[cnt.argmax()])
+        img = letter_card(img, p, pink)
     new = quantize(img, clut, used)
-    if clear.any():
-        new[clear & (img == pal[bg]).all(axis=2)] = bg
+    for (x, y, ww, hh), bg in bgs:
+        reg = new[y:y + hh, x:x + ww]
+        reg[(img[y:y + hh, x:x + ww] == pal[bg]).all(axis=2)] = bg
     # pixels nothing touched keep their original index (quantize could pick a twin colour)
     touched = mask.copy()
     for p in pieces:
         bx, by, bw, bh = p["box"]
         touched[max(0, by - 1):by + bh + 1, max(0, bx - 1):bx + bw + 1] = True
     new[~touched] = idx[~touched]
+    for p in pastes:                          # original pixels moved, indices exact
+        sx, sy, sw, sh = p["erase"]
+        dx, dy = p["box"][:2]
+        new[dy:dy + sh, dx:dx + sw] = idx[sy:sy + sh, sx:sx + sw]
     return w, h, mode, clut, new
 
 
