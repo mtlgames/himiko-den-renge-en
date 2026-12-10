@@ -211,7 +211,9 @@ def names_blocks(chm):
 # art: the saturated bright pixels (not blue ones) are inpainted, the ink is their commonest colour, no rim; o = w
 # whose thick black outline is erased too; i = in-game menu text in a screenshot: every bright pixel is inpainted,
 # the ink is the commonest bright colour (white, the yellow cursor word, grey), no rim; x = pale ink, not red or
-# orange, with its dark outline, over a flame: the ink is its commonest colour, dark rim).
+# orange, with its dark outline, over a flame: the ink is its commonest colour, dark rim; n = black ink on a wooden
+# plate: only near-black pixels are inpainted (the wood is dark too), the ink is the darkest colour there, no rim;
+# v = n set along the box's height and turned to read top to bottom, for the vertical plates of the omake menu).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
@@ -266,6 +268,8 @@ def text_mask(rgb, rect, style="w", grow=2):
         core, grow = core | (near & (lum < 48)), 1
     if style == "o":                        # white ink with a thick black outline on dark art
         core, grow = core | (lum < 36), 1
+    if style in ("n", "v"):                 # black ink on a wooden plate (the wood itself is lum 48-120)
+        core, grow = lum < 40, 1
     if style == "k":
         core |= lum < 56
     m = np.zeros(rgb.shape[:2], bool)
@@ -333,15 +337,19 @@ def letter_card(img, piece, ink=None):
     import numpy as np
     bx, by, bw, bh = piece["box"]
     just = "l" if piece["align"] == "l" and piece["style"] == "t" else "c"
-    t = fit(piece["en"].split("/"), bw - 2, bh - 2, range(piece["size"], 9, -1),
+    vert = piece["style"] == "v"              # set along the box's height, turned to read top to bottom
+    fw, fh = (bh, bw) if vert else (bw, bh)
+    t = fit(piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], 9, -1),
             gap=-2 if piece["style"] == "t" else 0, just=just)
     cov = np.asarray(t.im, float) / 255
+    if vert:
+        cov = np.rot90(cov, -1)
     th, tw = cov.shape
     x0 = {"l": bx + 1, "c": bx + (bw - tw) // 2, "r": bx + bw - 1 - tw}[piece["align"]]
     y0 = by + (bh - th) // 2
     if piece["style"] == "t":                 # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "d", "b", "r", "i"):  # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "d", "b", "r", "i", "n", "v"):  # no rim: `ink` straight on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -400,7 +408,7 @@ def render_card_image(blob, pieces):
         x, y, ww, hh = p["erase"]
         sub = rgb[y:y + hh, x:x + ww].reshape(-1, 3).astype(int)
         pink = ink
-        if p["style"] == "d":                 # the darkest colour of the Japanese ink
+        if p["style"] in ("d", "n", "v"):     # the darkest colour of the Japanese ink
             pink = tuple(sub[sub.sum(axis=1).argmin()])
         if p["style"] == "b":                 # the brightest colour of the Japanese ink (coloured plates)
             pink = tuple(sub[sub.sum(axis=1).argmax()])

@@ -95,7 +95,15 @@ not grow; its plates outgrow their slots one by one) is repacked compactly. Text
 redrawn: ending cards 248-258, in game `docs/screenshots/phase8/ending_card_tadami.png`, e_00_0 f13440; Oribe's
 letter 240, not yet seen: OMAKE_13 on disc 1 stops at the disc-3 prompt, try chr_13_1 on disc 2) and d (dark ink on
 paper: 143 This Week's Date Spot, FIE_C_* on discs 2/3, not yet seen). Session 42 styles p, b, r, o, i, x (see
-`gfx.py` cards comment): disc swap 646-648, YOU LOST 142, army cards 665-667, HUD tutorial 230/231 (previews only).
+`gfx.py` cards comment): disc swap 646-648, YOU LOST 142, army cards 665-667, HUD tutorial 230/231. Session 43
+styles n (black ink on a wooden plate) and v (n turned to read top to bottom): omake menu 238 (Music / Event Art /
+Movies / Extras plates) and 239 (its plate sprites; the kanji-numeral cells 一..九 〇 become digits 1..9 0).
+
+In-game proof for any card: scene `evcg_N` (`tools/debug/mkscenes.py`) warps to OMAKE_B (the disc-swap prompt) with
+its card op at 0x4F patched to `89 N`, so EVCG entry N shows full screen. In game so far (zoomed shots
+`docs/screenshots/phase8/`): 0, 2, 4, 5, 143, 230, 231, 238, 240, 248-258, 646-648 (`disc_swap_N.png`), 665-667.
+142 is a sprite sheet (KAKU composes YOU WON / 負け from it): needs the duel-loss frame of `game_over`. Calling the
+ZMAP1 tutorial sections straight from a warp (`s0x0=07 lo hi`) stalls the emulator, hence the OMAKE_B route.
 
 ## Still to do (later phases)
 

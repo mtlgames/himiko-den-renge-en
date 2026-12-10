@@ -202,3 +202,7 @@ be in the English, and nothing from the Avoid column may be.
 | 山手線ゲーム | category game / categories game / word game | | | Yamanote |
 | 易棒 | divination stick / fortune stick | | Ai's fortune-telling stick (not a dowsing "divining rod"); item name "Fortune Stick" | divining rod / Divining |
 | 気合 | Spirit / guts / heart | | "Spirit" for the battle gauge and its items/spells; "guts" in dialogue | |
+| おまけもーど | Extras | | omake (bonus) menu plate, EVCG 238 | Bonus Mode / Omake |
+| おんがく | Music | | omake menu plate | |
+| イベント絵 | Event Art | | omake menu plate and gallery header (EVCG 238/239, 649-663) | Event CG |
+| ムービー | Movies | | omake menu plate | |

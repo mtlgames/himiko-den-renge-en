@@ -2,7 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening/ending/army/HUD/disc-swap cards drawn; session 42).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening/ending/army/HUD/disc-swap/omake-menu cards; session 43).
+- **Session 43 (phase 8, cards in game):** scene `evcg_N` (OMAKE_B with its card op patched, `docs/re/graphics.md`)
+  shows any EVCG entry full screen: in game and zoomed into `docs/screenshots/phase8/`: 143 (`evcg_143.png`), 230,
+  231, 240, 665-667 (`evcg_N.png`), 646-648 (`disc_swap_N.png`), 238. New card styles n / v (black ink on wood,
+  v turned vertical): omake menu 238 (Music / Event Art / Movies / Extras, glossary) and 239 (plate sprites + the
+  numeral cells as digits). `warp.lua` now applies `s0x` script patches to ZMAP-run scripts too (`spokes`), but
+  calling ZMAP1's tutorial sections from a warp stalls the emulator. All 3 discs built (disc 1 again after 238/239),
+  check green (63 tests). **Not done:** 142 (YOU WON / 負け is a KAKU sprite sheet): the `game_over` run on the
+  disc-2 build (f26000-26500) passes the duel loss between shots: look at `work/qa/warp/game_over_dense/` (shots
+  every 30 frames to f26700) or rerun it so. 239's coloured 一二三 marks (blue/green/red, x 160-180, y 64-112)
+  still Japanese. The game-over screen (滅 / 耶麻台国復興の夢はついえた, f27000+) is OPENING VLZ (item 4 below).
+- **Resume here (phase 8, session 44+):** 142 shot (above); omake event-picture menus 649-663 (15 x 320x248, three
+  header plates イベント絵 / 顔絵 / 前のメニュー = Event Art / Portraits / Back, then 2 x 6 title plates, style n;
+  transcriptions in `docs/re/graphics_text.tsv` rows 66-80 have gaps: read the zoomed dumps, `evcg_dump.py 649`);
+  239's coloured marks; then story cards 87/167 (4-bit), 180, vertical titles 222-227/251/253 (seen as small
+  vertical captions in `omake_0`), boss plates; then STAFF.CHM, TACTDATA, VLZ.
 - **Session 42 (phase 8, cards):** new card styles in `tools/gfx.py` (documented at `cards_rows`): p (paste: move
   original pixels, e.g. the coloured DISC digit), b (bright plate, cleared to its own ground), r (red/green brush on
   dark art, never blue, with its black outline), o (white with thick black outline), i (in-game menu text in a
@@ -12,7 +27,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Previews `docs/screenshots/phase8/*_preview.png`; `tools/evcg_dump.py IDX..` dumps original entries. Warp
   `zmap1_0 --build --frames 40000 --mash 40` did not reach the army cards (stops in a dialogue near f19000): find
   the ZMAP1 offset of `89 99 02` (665) and warp/poke nearer. Disc 1 builds, smoke ok, check green (63 tests).
-- **Resume here (phase 8, session 43+):** in-game shots of 646-648/142/665-667/230/231 (zoomed, into
+- **(done s43 but 142) was: Resume here (phase 8, session 43+):** in-game shots of 646-648/142/665-667/230/231 (zoomed, into
   `docs/screenshots/phase8/`); then the rest of the cards list below (omake menus 238/239 + 649-663, story cards
   87/167 4-bit, 180, vertical titles, boss plates), then STAFF.CHM, TACTDATA, VLZ.
 - **Session 41 (phase 8, EVCGDATA cards):** group `cards` (`gfx/cards.tsv`, one row per text piece: erase rect,

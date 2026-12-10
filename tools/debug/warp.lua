@@ -42,6 +42,20 @@ local function pokes(spec)
 end
 
 local f, prev, done = 0, nil, false
+-- The "s0xOFF=HEX" POKE items, written into the script at BASE: EVENT.BIN's buffer on the load proof, or ZMAP's
+-- when ZMAP loads a ZMAP-run script itself (ZMAP1 on disc 1).
+local function spokes(base)
+  for item in string.gmatch(POKE or "", "[^,]+") do
+    local off, hex = item:match("^%s*s(0x%x+)=(%x+)%s*$")
+    if off then
+      for i = 0, #hex / 2 - 1 do
+        w8(base + tonumber(off) + i, tonumber(hex:sub(2 * i + 1, 2 * i + 2), 16))
+      end
+      L.log(string.format("script patch f%d +%s=%s (op pointer %08X)", f, off, hex,
+        u8(0x8002D48C) + u8(0x8002D48D) * 256 + u8(0x8002D48E) * 65536 + u8(0x8002D48F) * 16777216))
+    end
+  end
+end
 WARPED = false   -- other hook scripts can test this
 -- LOADGAME: no warp; the route loads a save from the card (tools/routes/loadgame.txt). Proof of the load: once
 -- OPENING hands over, every EXPECT item ("vB.I=V" or "0xADDR=V", as POKE) holds in RAM, so the edited save
@@ -102,16 +116,7 @@ L.on_frame(function()
       if table.concat(t) == HEAD then
         LOADED = f
         L.log(string.format("loaded f%d %s", f, EVE or ""))
-        for item in string.gmatch(POKE or "", "[^,]+") do
-          local off, hex = item:match("^%s*s(0x%x+)=(%x+)%s*$")
-          if off then
-            for i = 0, #hex / 2 - 1 do
-              w8(0x80000000 + p + tonumber(off) + i, tonumber(hex:sub(2 * i + 1, 2 * i + 2), 16))
-            end
-            L.log(string.format("script patch f%d +%s=%s (op pointer %08X)", f, off, hex,
-              u8(0x8002D48C) + u8(0x8002D48D) * 256 + u8(0x8002D48E) * 65536 + u8(0x8002D48F) * 16777216))
-          end
-        end
+        spokes(0x80000000 + p)
       end
     end
   end
@@ -140,6 +145,7 @@ L.on_frame(function()
       if same then
         ZDONE = f
         L.log(string.format("zmap script f%d loaded by ZMAP itself -> %08X", f, b))
+        spokes(b)
       end
     end
   end
@@ -147,6 +153,7 @@ L.on_frame(function()
     local fh = assert(io.open(ZFILE, "rb")); local data = fh:read("*a"); fh:close()
     local buf = u8(0x800D190C) + u8(0x800D190D) * 256 + u8(0x800D190E) * 65536 + 0x80000000
     for i = 1, #data do w8(buf + i - 1, data:byte(i)) end
+    spokes(buf)
     pokes(POKE)  -- again: ZMAP's own init may have reset variables since the warp
     local function w32(a, v) for i = 0, 3 do w8(a + i, math.floor(v / 256 ^ i) % 256) end end
     if ZKIND == 2 then           -- FIE_C_nn (field talk), ZIDX = nn
