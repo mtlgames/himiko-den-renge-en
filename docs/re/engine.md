@@ -139,7 +139,9 @@ track grows; its CD-DA track files keep their size (the cue is per-track files) 
   (the typewriter, one character per 6 frames; circle completes the box) lays text out into a 40-byte x 3-row grid
   at 0x800D5810 (rows +0x28, +0x50), NUL after the last cell: bytes < 0x80 take one cell, x += 6 px; Shift-JIS
   x += 12; it wraps by itself when x + 6 passes the window width and moves 14 px down on 0x0D; 0x15 = end of box
-  (0x0C clears).
+  (0x0C clears). A 0x15 with more text after it waits for the button but does **not** clear: the text types on in
+  the same row. `insert.paged` writes 0x0C after every such 0x15 (an extra English box, D13; verified session 53,
+  E_00@0013B: the box clears and the next part starts at the top left).
 - **The event box wraps by itself after 32 cells (192 px)** and shows 3 rows: English budget 32 x 3 per box
   (measured: `docs/screenshots/phase5/torture_ruler.png`, a 32-digit ruler ends inside the frame). A 4th row is not
   shown, so English must be pre-wrapped at 32 with at most 2 `\n` per box.

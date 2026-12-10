@@ -6,7 +6,7 @@
   {
    "id": "ZMAP@80091254",
    "jp": "探索",
-   "en": "Search",
+   "en": " Search",
    "max": 8,
    "refs": [
     "ptr@800BE27C"
@@ -15,7 +15,7 @@
   {
    "id": "ZMAP@8009125C",
    "jp": "攻撃",
-   "en": "Attack",
+   "en": " Attack",
    "max": 8,
    "refs": [
     "ptr@800BE278"
@@ -24,7 +24,7 @@
   {
    "id": "ZMAP@80091264",
    "jp": "偵察",
-   "en": "Scout",
+   "en": " Scout",
    "max": 8,
    "refs": [
     "ptr@800BE274"
@@ -33,7 +33,7 @@
   {
    "id": "ZMAP@8009126C",
    "jp": "練兵",
-   "en": "Train",
+   "en": " Train",
    "max": 8,
    "refs": [
     "ptr@800BE270"
@@ -42,7 +42,7 @@
   {
    "id": "ZMAP@80091274",
    "jp": "祈導",
-   "en": "Pray",
+   "en": "  Pray",
    "max": 8,
    "refs": [
     "ptr@800BE26C"
@@ -51,7 +51,7 @@
   {
    "id": "ZMAP@8009127C",
    "jp": "鍛冶",
-   "en": "Smith",
+   "en": " Smith",
    "max": 8,
    "refs": [
     "ptr@800BE268"
@@ -60,7 +60,7 @@
   {
    "id": "ZMAP@80091284",
    "jp": "移動",
-   "en": "Move",
+   "en": "  Move",
    "max": 8,
    "refs": [
     "ptr@800BE264"
@@ -69,7 +69,7 @@
   {
    "id": "ZMAP@8009128C",
    "jp": "誘い",
-   "en": "Invite",
+   "en": " Invite",
    "max": 8,
    "refs": [
     "ptr@800BE260"
@@ -78,7 +78,7 @@
   {
    "id": "ZMAP@80091294",
    "jp": "編成",
-   "en": "Form",
+   "en": "  Form",
    "max": 8,
    "refs": [
     "ptr@800BE25C"
@@ -87,7 +87,7 @@
   {
    "id": "ZMAP@8009129C",
    "jp": "情報",
-   "en": "Info",
+   "en": "  Info",
    "max": 8,
    "refs": [
     "ptr@800BE258"

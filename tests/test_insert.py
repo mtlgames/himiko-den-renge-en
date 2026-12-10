@@ -12,6 +12,11 @@ import insert  # noqa: E402
 TREE = ROOT / "work/build/disc2/tree"
 
 
+def test_paged_clears_after_mid_wait():
+    assert insert.paged(insert.encode_en("A.{wait}B{wait}")) == b"A.\x15\x0cB\x15"
+    assert insert.paged(b"A\x15\x0cB\x15") == b"A\x15\x0cB\x15"
+
+
 def test_encode_en():
     assert insert.encode_en("Hi!\nOK{wait}") == b"Hi!\rOK\x15"
     assert insert.encode_en("{12}x") == b"\x12x"

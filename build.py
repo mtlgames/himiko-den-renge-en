@@ -90,7 +90,9 @@ ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
                       (0x800272FC, 0x10), (0x80027314, 4)],          # save-list "Run 2" order
               "EVENT.BIN": [(0x80093640, 4), (0x8009EC1C, 8)],       # script buffer; talisman digit
               # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
-              "ZMAP.BIN": [(0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4),
+              # map command ring label: x shift, scroll step/gap, other string, clip width, plate pieces
+              "ZMAP.BIN": [(0x800981B4, 4), (0x80098298, 12), (0x8009834C, 4), (0x800983A4, 4), (0x80098498, 4),
+                           (0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4),
                            (0x800B09C8, 4), (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4),
                            # 隊長情報 level x and panel calls; 兵士情報 class/HP x and row panel calls
                            (0x800B0014, 4), (0x800B0514, 4), (0x800B055C, 4), (0x800AEED4, 4), (0x800AEF34, 4),

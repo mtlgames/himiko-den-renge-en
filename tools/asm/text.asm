@@ -106,6 +106,22 @@ run_order:
 ; cells and each class 12 (docs/re/engine.md §Wider panels).
 PANEL_SHIFT equ 0x2E
 .open ZMAPBIN, 0x800911B0
+; World-map command ring label (ZMAP 0x80098148..): the label scrolls through a clip window (draw area x+8, w 0x18)
+; on a plate of an 8 px cap, 2 middle pieces of 12 px and an 8 px cap; the strings are 0x24 px apart and move 3 px
+; a step (a0 1..12). English needs 8 cells (script/bin/ZMAP.json pads the labels with leading spaces to centre them): window 0x30,
+; 4 middle pieces, strings 0x3C apart moving 5 px a step, the whole label 12 px further left so it stays centred.
+    .org 0x800981B4
+    addiu   v0, v0, -0x20         ; was -0x14
+    .org 0x80098298
+    sll     v1, a0, 2             ; 5 * a0 (was 3 * a0)
+    addu    v1, v1, a0
+    addiu   a0, zero, 0x3C        ; was 0x24
+    .org 0x8009834C
+    addiu   a0, a0, -0x3C         ; the other string (was -0x24)
+    .org 0x800983A4
+    addiu   v0, zero, 0x30        ; clip width (was 0x18)
+    .org 0x80098498
+    slti    v0, fp, 4             ; middle plate pieces (was 2)
     .org 0x800AEAB8
     addiu   a0, zero, 0x7C - PANEL_SHIFT ; the selection arrow left of the panels (cursor mode 1, 0x800D19E9)
     .org 0x800B07FC

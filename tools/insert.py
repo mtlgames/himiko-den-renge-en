@@ -114,13 +114,25 @@ def marker(e, width=32):
     return text
 
 
+def paged(b):
+    """A mid-line 0x15 (an extra English box, D13) waits for the button but does not clear the box: the next text
+    types on after it. Follow each 0x15 that has more text after it with 0x0C (clear the box; verified in game,
+    session 53). The Japanese has no mid-line 0x15."""
+    out = bytearray()
+    for i, c in enumerate(b):
+        out.append(c)
+        if c == 0x15 and i + 1 < len(b) and b[i + 1] != 0x0C:
+            out.append(0x0C)
+    return bytes(out)
+
+
 def eve_line_bytes(e, raw, mode, overrides):
     if e["id"] in overrides:
-        return encode_en(overrides[e["id"]])
+        return paged(encode_en(overrides[e["id"]]))
     if mode == "marker":
-        return encode_en(marker(e))
+        return paged(encode_en(marker(e)))
     if e.get("en"):
-        return encode_en(e["en"])
+        return paged(encode_en(e["en"]))
     return expand(raw)
 
 
