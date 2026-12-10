@@ -1,14 +1,19 @@
 ### Issues
-#### Critical
+
+#### Critical (continuity break, reveal given away, wrong speaker)
 None.
 
-#### Important
-- `EVENT0/OMAKE_09@01D04` - JP: "Like I said... you'd be alone with someone wonderful, right?" - Problem: this line should point back to Agano's own wish at 01BD4 ("just me and the one I love"). The Japanese also repeats すてきな人 on purpose. Agano has just said the island would have no すてきな人 (01CAB), and Kutani throws the same words back at her: the person she loves would be there, so what's the problem? The English adds "right now" and makes Kutani mean himself. That breaks the link to her wish, and Kutani comes across as vain instead of catching her contradiction. Agano's "different story" (01D36) and Kutani's "not different at all" (01D4C) then argue a different point. Suggested EN: `I mean, come on... You'd be alone / with the guy you love! Isn't that / the whole point?{wait}`
+#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
+None.
 
-#### Minor
-- `EVENT0/OMAKE_09@00E36` / `00E8B` - 合コン (group mixer) → 合同コント pun - "It's a double!" is not natural English for a double date, so the first half of the pun is weak. The current version works, but there is an option that is a real idiom: keep "a double!" and pay it off as `Sure it's a double. A "double act"!` If you do that, the aside at 00F01 has to change too, e.g. `(And a double act's a comedy duo, / not a skit...)`. Alternatively, leave it as it is.
-- `EVENT0/OMAKE_09@00F90` - なんでやね～ん (the classic Kansai comedy retort, here said by Agano, which is the gag) - "Oh, come ooon!" is weaker than a real comedy-duo retort. Suggested EN: `Why would it beee!?{wait}` or `Get outta heeere!{wait}`
-- `EVENT0/OMAKE_09@00C04` - あほか！ - "Are ya stupid!?" is a little harsh for a comedy-duo retort. Suggested EN: `Ya big dummy!`
+#### Minor (deferred to the polish pass)
+- EVENT0/OMAKE_09@00E8B (and its follow-ups @00E36, @00ED9, @00F01). JP: a 合コン is a 合同コント (joint comedy skit), not a 合同コンパ (group date). Problem: the "double" pun works, but "double skit" isn't idiomatic English. "Double act" is the real English term for a comedy duo, so the turn from double date to double act would land harder. If this changes, Kutani's aside @00F01 needs a new point, because a manzai routine *is* a double act. Suggested EN:
+  - @00E8B "Huh? Sure it's a double. A 'double act'!"
+  - @00ED9 "A d-double act? That's the / 'double' you were talking about, / Agano?"
+  - @00F01 "(Besides, an act? That was just / her saying dumb stuff and / Tadami yelling at her.)". Or keep the current aside and only change @00E8B/@00ED9, accepting a looser fit.
+- EVENT0/OMAKE_09@00913. JP: ひどい目に会いましてねぇ～ (the manzai opener's sing-song ending). Problem: "of iiit" is an odd word to stretch and reads like a typo. Suggested EN: "Well, y'see, the other day I had / a real awful time, I tell yaaa."
+- EVENT0/OMAKE_09@00C04. JP: あほか！ (tsukkomi). Problem: "Are ya stupid!?" sounds harsher than the stock Kansai straight-man jab. Suggested EN: "Ya dummy! Anybody coulda / figured that out! Ya gotta be / more careful, y'know."
+- EVENT0/OMAKE_09@00AD8. JP: なんや、バイオレンスな展開やね. Problem: Tadami's Kansai flavor goes slightly neutral here. Suggested EN: "Whoa, now ain't that a violent / turn of events."
 
 ### Assessment
-`issue`: at 01D04 the English drops the callback to Agano's "me and the one I love" wish, so the island conversation now argues about Kutani instead of her contradiction. The rest of the chapter holds up: Agano's and Tadami's voices are steady, and the comedy-duo, tsunami and yakisoba punchlines all land.
+`ok`: all the sketches hang together and their callbacks land: the boat insult and the "something mean" line, the beach/mountain mix-up and its closing tsukkomi, the unpaid-bill punchline, and the wet clothes from @02E72 coming back at @02F3F. Agano's voice stays breezy and Tadami's Kansai voice holds throughout, so only small polish items remain.

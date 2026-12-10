@@ -4,23 +4,42 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_07@02659** - JP: 私の腹は減っていない ("my stomach isn't empty"). This is her literal-minded reply to Kutani's proverb 腹が減ってはいくさができぬ ("you can't fight on an empty stomach"). Problem: the English "I am not hungry." leaves Kutani's next line, 0266F "Oh... It isn't, huh.", with no "it" to refer to. The exchange reads like a mistake, and her deadpan comeback to the proverb is lost. Suggested EN: `My stomach is not empty.{wait}` This keeps 0266F as it is.
+None.
 
-#### Minor (for the polish pass)
-- **00FBB** - JP: 感謝するぞ、九峪 ("thank you, Kutani"). Problem: she uses a contraction while calm. It also clashes with the matching gift line 00EB8, "I am grateful, Kutani." Suggested EN: `Oh, this is... Hmph, quite / practical. I am grateful, Kutani.{wait}`
-- **009DF / 01FC4 / 00C6A** - Problem: contractions in Kiyomizu's calm, on-duty lines go against her no-contraction voice. Suggested EN: `Kutani. I am coming with you.` / `...I am / planning to scout the enemy.` / `I will continue!`
-- **015D0** - JP: も、もしかすると……あんまり気に入ってないな……？ ("m-maybe... [you] don't really like it...?"). Problem: Kutani says this out loud with Kiyomizu standing beside him, and she answers it in 0160C ("Do as you please..."). "She" makes it sound like he's talking about her as if she weren't there. Suggested EN: `M-maybe... you don't like it / much...? W-well, anyway, I'm / gonna have fun today.{wait}`
-- **0092E** - JP: そいつが刺客なら ("if that person were an assassin"). UNSURE: this seems to be her reaction to the third prayer choice, "To get close to other girls". If so, そいつ means the girl, and "If that had been an assassin" is vague. Possible EN: `What!? ...You fool! If she had / been an assassin, this is what / you'd look like right now!{wait}`
-- **02BAE / 03757** - Problem: "?!" goes against the punctuation map, which uses "!?". Suggested EN: `you!?` / `doing!?`
+#### Minor
+- **EVENT1/FIE_C_07@02632** (also @02659)
+  - **JP gist:** Kutani quotes the proverb 腹が減ってはいくさができぬ ("you can't fight on an empty stomach"). Kiyomizu answers literally: "My stomach is not empty."
+  - **Problem:** The English swaps in "an army marches on its stomach", which never mentions an empty stomach. Her literal comeback then lands only loosely.
+  - **Suggested EN:** "Yeah, but you know what they say... / you can't fight on an empty stomach..."
+- **Kiyomizu's contractions:** EVENT1/FIE_C_07@009DF, @00C6A, @00FBB, @0162F, @01540, @01756, @01825, @01BEF, @01FC4
+  - **JP gist:** Her plain, curt ～だ / ～ぞ register. She is calm in all of these lines.
+  - **Problem:** Her style-reference row says no contractions unless she is flustered. Elsewhere in this chapter she keeps full forms ("I am busy", "So that is the extent of your concern"). These calm lines slip into contractions, so her voice is uneven across scenes.
+  - **Suggested EN:**
+    - @009DF: "Kutani. I will come with you."
+    - @00C6A: "...I will continue!"
+    - @00FBB: "...I am grateful, Kutani."
+    - @0162F: "... I am going back now, / Kutani..."
+    - @01540, @01756, @01825, @01BEF: "I will keep you company"
+    - @01FC4: "...I am planning to scout the enemy."
+  - **Leave as is:** the flustered lines @008AC, @01A82 and @01EE0 are fine.
+- **EVENT1/FIE_C_07@01E26**
+  - **JP gist:** ……バカまでうつってしまうとはな ("even your baka rubbed off on me").
+  - **Problem:** This sets up Kutani's comeback at @01E3F ("Yeah, I'm an idiot! ... be an idiot with me"). Later lines also use "idiot" (@02A5F "Idiot...", @03570 "An idiot like you"). "Stupidity" weakens the link to the next line.
+  - **Suggested EN:** "...And your idiocy even rubbed off / on me."
+- **EVENT1/FIE_C_07@01EBA**
+  - **JP gist:** よっ、照れるね / 頬なんか染めちゃって (teasing her for blushing).
+  - **Problem:** "Look" is repeated in two back-to-back sentences, so the line reads clumsily at its comic peak.
+  - **Suggested EN:** "Whoo, look who's bashful! Cheeks / all pink, too! Aha, ahahaha..."
+- **EVENT1/FIE_C_07@02BAE and @03757**
+  - **JP gist:** These lines end in ！ (@02BAE: どうしたんだ！; @03757: なんのつもりだ！).
+  - **Problem:** The English uses "?!", but the house punctuation map uses "!?".
+  - **Suggested EN:**
+    - @02BAE: "Hey, what's really wrong with / you!? Y-you're not acting like / the usual Kutani!"
+    - @03757: "What do you think you are / doing!?"
 
 ### Assessment
-`issue` - one broken exchange: at 02659 the English "I am not hungry" leaves Kutani's "It isn't, huh" pointing at nothing and loses her reply to his proverb.
+`ok`: The chapter's continuity, callbacks and emotional beats survive in English:
+- **Callbacks:** her fear of frogs comes back in the scouting talk; "no heart and no tears" links the match-girl scene to her confession; "remember this" leads to "I'll never forget this memory"; Kutani mimics her "Hmph. Is that so."
+- **Emotional beats:** the confession and the "I'm killing you after all" punchline land.
 
-Otherwise the chapter holds up. Kiyomizu sounds like the same person throughout: curt and mostly without contractions, and she only cracks in the confession (01D1B to 01E26) and the frog scene. The callbacks work:
-- Her frog phobia comes back in 01AB0 and 021A3.
-- 01B20 "I won't let you forget this!" sets up 01B32 "I'll never forget this memory."
-- "No heart, no tears" appears in both 01D6E and 02A6D.
-- When Kutani plays emotionless (02ACE, 02B5D, 02B95), he copies her own lines.
-- 031E3 echoes the earlier gag scene.
-
-The localized puns (02846, 02866, 02898) stay lame on purpose, so her "Frankly, that was exhausting..." still lands. Nothing gives away a later reveal.
+Only Minor issues remain: one weakened joke, uneven contractions in Kiyomizu's voice, and some punctuation.

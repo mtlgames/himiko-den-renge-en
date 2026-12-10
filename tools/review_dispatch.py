@@ -60,6 +60,14 @@ def run(group, spec):
 STORY = ROOT / "work/qa/story"
 
 
+def story_verdict(tail):
+    """The verdict word the brief asks for: the first `ok`/`issue` (backticked or bold) after the
+    Assessment heading. Prose like "not a translation issue" inside an ok Assessment does not count.
+    No marked word -> issue (a report the controller must read)."""
+    m = re.search(r"[`*]+\s*(ok|issue)\b", tail, re.I)
+    return m.group(1).lower() if m else "issue"
+
+
 def run_story(chapter, spec):
     """One chapter (tools/pairs.py chapters) -> docs/reviews/story/<chapter>.md and the verdict
     work/qa/story/verdicts/<chapter>.tsv (`chapter<TAB>ok|issue<TAB>note` from the Assessment)."""
@@ -79,7 +87,7 @@ def run_story(chapter, spec):
         return False
     text = out.read_text(encoding="utf-8")
     tail = text[text.rfind("Assessment"):] if "Assessment" in text else ""
-    verdict = "issue" if re.search(r"\bissue\b", tail, re.I) or not re.search(r"\bok\b", tail, re.I) else "ok"
+    verdict = story_verdict(tail)
     note = " ".join(tail.split("\n", 1)[-1].split())[:200]
     (STORY / "verdicts").mkdir(parents=True, exist_ok=True)
     (STORY / "verdicts" / f"{chapter}.tsv").write_text(f"{chapter}\t{verdict}\t{note}\n", encoding="utf-8")

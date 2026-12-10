@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,27 +6,11 @@ None.
 None.
 
 #### Minor
-- `EVENT1/CHR_09@02425` / `@02459`
-  - **JP gist:** Agano says it's a 合コン (group date). Kutani asks how this is a group date.
-  - **Problem:** The joke is a misdirection: the player should assume a group date before the "double skit" reveal. "A double" on its own doesn't make anyone think of dating, so the player is confused rather than misled. The punchline at 0254F still lands, but the setup is weak.
-  - **Suggested EN for 02459:** "A double? Since when is this a date?"
-  - Keep 0247A, 024C8 and 0254F as they are.
-- `EVENT1/CHR_09@00CFE`
-  - **JP gist:** "Like I said... wouldn't you be alone with a すてきな人?" Kutani turns her own words back on her.
-  - **Problem:** Kutani never said it before, so "Like I said" doesn't fit. "A cute guy" also doesn't clearly point back to "the one I love" at 00BCE, which blurs the joke's logic.
-  - **Suggested EN:** "I mean... you'd have the one you love right there with you, wouldn't you?"
-- `EVENT1/CHR_09@0062A`
-  - **JP gist:** "Waah, I got wet anyway."
-  - **Problem:** "They" refers back to "clothes" from two lines earlier, with Kutani's line in between, so it reads oddly.
-  - **Suggested EN:** "Waaah, I got all wet anywaaay..."
-- `EVENT1/CHR_09@030EA`
-  - **JP gist:** Agano stresses ス・タ・イ・ル syllable by syllable: "Face and fi-gu-re, I only date good-looking guys."
-  - **Problem:** "Face and fi-gure, both--" is clumsy. The emphasis should read as Agano showing off.
-  - **Suggested EN:** "Face AND fig-ure--I only go out with guys who are good-looking."
-- `EVENT1/CHR_09@02ED9`
-  - **JP gist:** 素直 (going along with her, compliant).
-  - **Problem:** "Honest" misses the sense. Kutani has just given in, not told the truth.
-  - **Suggested EN:** "You're awfully agreeable today."
+- `EVENT1/CHR_09@00678` - 続きしよ ("let's pick up where we left off", meaning the clam digging) - Right after the line about the tsunami, "let's keep going" can read as "keep running". The comic callback to the clam digging is blurred. - `Guess so! Okay, the tsunami's / over... so let's get back to / digging!{wait}`
+- `EVENT1/CHR_09@021F3` - あほか！ (the stock affectionate retort in a comedy duo) - "Are ya stupid!?" is harsher than the playful Kansai retort and sounds like a real insult in the middle of the routine. - `Ya dummy! Anybody coulda / figured that out! Ya gotta be / more careful, y'know.{wait}`
+- `EVENT1/CHR_09@02B50` - じゃオレも負けてられないな - "I can't lose either" is stiff for Kutani, and the competitive tease that sets up Agano's "Is that sarcasm?" is lost. - `Alright, then I can't let you / beat me. Time to eat!{wait}`
+- `EVENT1/CHR_09@02EF1` - そうだな / 上乃にはかなわないからな - Kutani says "Yeah, well..." three times in four lines (02EB7, 02EF1, 02F34). The repetition reads as a translation tic. 02F34 repeats 02EB7's ああ、まあね on purpose, so vary only this middle line. - `Guess so... I can never win / against you, Agano.{wait}`
+- `EVENT1/CHR_09@02ED9` - 今日はやけに素直なんだ (素直 = docile, agreeable) - "honest" misses the sense: Agano is noticing that Kutani is giving in to her, which leads into his "I can never win against you". - `You're awfully agreeable today.{wait}`
 
 ### Assessment
-`ok` - The voices hold all chapter: Kutani stays a casual teen, Agano breezy and teasing, Tadami's Kansai hustle intact. Callbacks and running gags work: "you're heavier" leads to "you said something mean", the "We're here all weeek!" sign-off is used twice, and "the beach!" pays off. The only weak spots are the minor ones above.
+`ok`: the chapter holds together. The tsunami setup (tide out, the locals' warning) pays off, and both comedy routines with Tadami land: "that's the beach!" is called back and the closing "We're here all week!" line repeats. The "double / double skit / double date" pun works. Agano stays breezy and teasing in every scene, Tadami keeps her Kansai hustler voice, and Kutani sounds like a relaxed teen throughout. Only minor wording polish remains.

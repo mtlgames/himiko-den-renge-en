@@ -54,11 +54,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `polish.py dispatch b135..b174 --jobs 2` runs translator agents (reports `work/tl/polish/bNNN.report.md`).
     Then: `batches.py merge b135 .. b174 --overwrite`, tick their polish.md lines; `polish.py prep` again for
     the b122-b134 reports (5 lines added to polish.md).
-  - **D16 rename** (decisions.md; glossary not yet edited, so running polish checks don't trip): after the polish
-    merges, edit `glossary.md` rows (EN + Avoid), `batches.py` SPEAKERS, `docs/translator-brief.md`,
-    `docs/style-reference.md`, `docs/synopsis.md`, then `polish.py rename Suko=Takatora Imase=Kinose
-    Shigenari=Juzen Shizutani=Kanya Mido=Mizuchi Hae=Ue Iki=Ichiki Shio=Shibi rouga=roga`, check, merge
-    `--overwrite --no-copies`.
+  - **D16 rename** (decisions.md): done (glossary rows + Avoid entries, SPEAKERS, briefs, `polish.py rename`).
   - `~` sweep: `polish.py sweep work/tl/polish/findings-tilde.md '~'` then dispatch it (after the rename).
   - **Phase-7 items from the EXE reviews** (engine/field work, English chosen): talisman count EVENT@80091D10
     (is the digit patched at a fixed byte offset? English now ends "...this week: 0."; check with `--qa`);

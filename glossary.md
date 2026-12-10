@@ -110,6 +110,15 @@ be in the English, and nothing from the Avoid column may be.
 | 火魅子候補 | Himiko candidate | | one of the girls of royal blood | |
 | 神の御遣い / 神の遣い | Messenger of the Gods | | Kutani's title | |
 | 天魔鏡 | Tenmakyo | | the mirror that brought Kutani | |
+| 時の御柱 | Pillar of Time | | moves once there is a queen; opens the Tenketsu | |
+| 天穴 | Tenketsu | | the hole between worlds the Pillar of Time opens | |
+| 神の世界 | world of the gods / world of gods | | where Kutani came from; "world of gods" only in Kouran's broken speech | |
+| 倭 | Wa | | the old name for Japan | |
+| 初詣 | New Year's shrine visit / shrine visit / New Year's prayers / New Year / shrine / pray for victory | | dialogue varies the phrase by speaker; FIE_C_01/03@007A2/008AD fold 戦勝祈願で初詣 into "pray for victory" (they are already at the shrine) | |
+| 稲妻落とし | Lightning Drop | | | |
+| 緑青病 | Verdigris Disease | | | |
+| 十三年寝太郎 | Thirteen-Year Netaro | | | |
+| 戦車 | tank / Chariot | | "tanks" for the units dropped from the fortress (EVENT1/B_99); KAKU@80092EF0 is a special-move name, "Chariot" | |
 | 天空人 | Sky People | | | |
 | 魔兎族 | Demon Rabbit | | "the Demon Rabbit clan" | |
 | 方術 | sorcery / Cast | | "Cast" only as the 4-cell battle command | |

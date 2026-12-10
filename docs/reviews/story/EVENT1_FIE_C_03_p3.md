@@ -4,20 +4,14 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_03@06F75 + @06F94** - Ai and Io: "we who asked Kutani-sama... were fools, it seems" - This is the punchline of the cheering gag (Kutani's "Rah, rah, Se-i-ka!", then Seika walks in). It now reads stiffly. "We who asked Kutani-sama..." is clumsy English. Io's half is a casual バカだったみたいね, and "were the fools, it seems" makes it formal and flat, so the joke falls short. - Suggested EN: Ai `Asking Kutani-sama, of all people...{wait}` / Io `...was pretty dumb of us, huh.{wait}`
+None.
 
 #### Minor
-- **@07D69** - Ai: "he told me to cheer you up" (honorific おっしゃって) - Kutani is standing right there. Ai calls him "He" in front of him and her lady, which drops her formal courtesy. - `Kutani-sama said you were feeling low, / Seika-sama, and asked me to / cheer you up...{wait}`
-- **@079EA** - Seika: "who's taking it out on anyone, I'm reprimanding" - "Who is taking anything out on anyone!?" is wordy. It should echo the choice text "Quit taking it out on him" more directly. - `Who is taking it out on him!? / I am reprimanding him!{wait}`
-- **@0717E** - Kutani: それは違うぞ - "You're wrong!" is an odd answer to Ai's "That is too much!" What he means is "no, my point stands". - `No, it's not! In the end, it's / her people's hard work that wins / Seika support!{wait}`
-- **@0759A** - Kutani: ああ、そうだね (he hadn't decided where to go) - "Oh, right." sounds as if he's remembering something, when he's really making it up on the spot. - `Uh, let's see... Let's go play / down by the river today.{wait}`
-
-The rest of the chapter holds up:
-- **Callbacks:** "crazy" carries from @06A3F to @06A94. The bad mood after the playboy scene comes back at @076D9.
-- **Running gag:** the kids' "playboy" gag keeps its punchline (@07354, @073C5).
-- **Textbook joke:** the "English textbook" joke at @07501 works in English.
-- **Choice branches:** every branch follows on from its choice.
-- **Voices:** Seika stays proper and contraction-light, Ue is bubbly, and Kutani is casual all chapter.
+- `EVENT1/FIE_C_03@0717E` - JP: "That's not it! In the end, it's your effort as her retainers that brings Seika support." Kutani is telling the sisters to stop campaigning and do their work. - Problem: "it's her people's hard work that wins Seika support!" can read as praise for the campaigning itself. That makes Io's "That's true, but...", "No excuses!" and Ue's "so meeean!" land oddly. "You're wrong!" is also a stiff answer to "That is too much!" - Suggested EN: `That's not it! In the end, it's / her people doing their jobs that / wins Seika support!`
+- `EVENT1/FIE_C_03@079EA` - JP: "Who's lashing out!? I'm reprimanding him!" - Problem: "Who is taking anything out on anyone!?" is clumsy, and her retort loses its snap. - Suggested EN: `I am not taking anything out on / him! I am reprimanding him!`
+- `EVENT1/FIE_C_03@074E7` / `@07501` - JP: the stock textbook exchange "Fine. And you?" / "I'm fine too." - Problem: the joke works, but it would be sharper if both lines followed the stock "I am fine, thank you. And you?" pattern. Seika's "I am well" breaks the echo. - Suggested EN: Seika `I am fine, thank you. And you, / Kutani-sama?`; Kutani `I am fine, too... Geez, we sound / like an English textbook...`
+- `EVENT1/FIE_C_03@07D69` - JP: "Since Seika-sama was feeling low, he [Kutani, honorific おっしゃって] told me to cheer you up..." - Problem: Kutani is standing right there, and a bare "He said" is too casual for Ai's formal courtesy. - Suggested EN: `Kutani-sama told me you were / feeling low, Seika-sama, and / asked me to cheer you up...`
+- `EVENT1/FIE_C_03@0727C` - JP: "Yes, I'm free, but..." - Problem: "What is it?" is added and isn't in the JP. Minor only, since Seika's softer register in this scene allows the contraction. - Suggested EN: `Yes, I am free. Why do you ask?{wait}`
 
 ### Assessment
-`issue` - The Ai/Io line pair that ends the cheering gag is stilted, and Io's casual voice goes formal and flat there, which weakens the scene's comic payoff.
+`ok`: no Critical or Important issues. Each branch (queen doubts, the sisters' campaign, the "playboy" kid, the river date, the soldier scolding, Ai cheering her up) follows its choice. Seika stays proper with no contractions when scolding and softens only in private. The sisters' voices hold, and the "playboy" running gag and the "Something like that?" self-parody both keep their punchlines.
