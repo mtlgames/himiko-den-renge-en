@@ -142,9 +142,31 @@ English: roles in English, names given-name first (D1) in Hepburn (D2), cast as 
 role names; readings of real names are best guesses where no romanisation is published (list in `docs/polish.md`).
 Dump plates with `tools/staff_dump.py SLOT..`. Scene `staff1` plays the roll.
 
+## VLZ format and encoder (session 47, `tools/vlzenc.py`)
+
+Read from the decoder EXE 0x8001B330 (state block 0x8001BCC0, CLUT out 0x8001BAC0, history-list base pointer
+0x8001BAB0 / limit 0x8001BAB4 / callback 0x8001BAB8 set by 0x8001B9BC/0x8001B9D8). Header: `VLZ2`/`VLZ3`, u16 w
+0x14, h 0x16, u16 0x18 (0 = CLUT entries 0, 16, .., 240 forced to 0, i.e. transparent), u32 offsets from the header:
+0x20 CLUT (RGB888 -> 15-bit, a colour that comes out 0 becomes 1), 0x24 literals, 0x28 bit stream A, 0x2C u16 LE
+refs, 0x30 bit stream C, 0x34 bit stream B, 0x38 2-bit stream. VLZ3: 0x44 STP bit stream over the CLUT (0 = none),
+u16 at 0x48..0x4E (kept), 0x50 colour count (VLZ2: 256). Bit streams MSB first. Per 4x4 block, block rows top
+down: A = 1 new block (its output address goes on the history list): B = 0 16 literal bytes, B = 1 a 2-bit block
+(C = 1 reads a new 4-byte palette from the literals first, C = 0 keeps the last), 4 bytes, leftmost pixel in bits
+7-6. A = 0 copies history entry r, 2-bit code: 0 = last r, 1 = the one before, 2 = last + 1, 3 = u16 from refs.
+The encoder (exact-match dedup, palette blocks for <= 4 colours) re-encodes all 770 disc-1 VLZ blocks to the same
+pixels and CLUT (`vlzenc.py test`, unicorn), never larger and with the same history length (the game's history
+buffer size is not known, so a redrawn image should not add many new blocks).
+
+Packs (`OPENING/*.DAT`, `ZMAP/ETC.DAT`, GAMEOVER.DAT) are a u32 offset table (count = first offset / 4) then the
+blocks. Group `vlz` (`gfx/vlz.tsv`: file, hex offset, then the cards columns) reletters any block with the cards
+renderer (`gfx.render_card_pixels`) and rebuilds the pack (`gfx.vlz_pack`, checked by `gfx.verify_vlz`: same entry
+count, size and CLUT, file not larger). Done: the five game-over cards (GAMEOVER.DAT: 滅 x4 with the 耶麻台国復興の夢
+は / ついえた line plus the reason, 失 = time ran out), new style g for paragraphs over the dark red art.
+
 ## Still to do (later phases)
 
 - Tour-based check at the marker build (phase 5/8): every screen whose Japanese did not change is either in this
   list or font text. Runtime-drawn labels in the overlays (menus built from the font) are text work.
-- Which VRAM slot / palette each element uses, and the VLZ encoder (KAKU/PUPPET/ZMAP/OPENING images). DVEB
-  (uncompressed 8-bit) needs no encoder; TACTDATA TIMs go through `lzd.compress`.
+- Which VRAM slot / palette each element uses. VLZ rows still Japanese: KAKU KSSTATE/KSSTATE2/KSP000 (duel UI),
+  ZMAP/ETC.DAT 0x3060/0x10140/0x15C10 (map UI), PUPPET HMK_EQP/HMK_NAI/HMK_PREZ, EVENT.BIN 枚 (in place: EVENT.BIN
+  is also text-patched), OPENING0 disclaimer (check it is reachable).

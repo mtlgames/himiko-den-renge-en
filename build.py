@@ -124,6 +124,9 @@ def verify_bins(disc, tree, out, logs=None):
             import gfx
             errs += [f"disc{disc} {b}" for b in gfx.verify(rel, (tree / rel).read_bytes(), new)]
             continue
+        if rel in gfx.vlz_files():  # VLZ images re-lettered by gfx group "vlz"
+            errs += [f"disc{disc} {b}" for b in gfx.verify_vlz(rel, (tree / rel).read_bytes(), new)]
+            continue
         if rel.endswith(".LZD") and rel.split("/")[-1] in gfx.seals_rows():  # re-lettered seal TIMs (gfx "seals")
             errs += [f"disc{disc} {b}" for b in gfx.verify_tim_lzd(rel, (tree / rel).read_bytes(), new)]
             continue
@@ -213,6 +216,15 @@ def stage(disc, src, edits, relocate=True):
             parent.insert(list(parent).index(f) + 1, hole)
             f.set("offs", dummy.get("offs"))
             dummy.set("offs", str(int(dummy.get("offs")) + need))
+        elif -(-len(data) // SECTOR) < -(-orig // SECTOR) and f.get("offs"):
+            # A file that shrinks by a sector leaves its freed sectors to mkpsxiso, which writes them as all-zero
+            # raw sectors: the staff roll hung reading STAFF.CHM (266 of its 267 sectors) on disc 1. Fill them
+            # with a valid empty dummy, as for a moved file above.
+            need = -(-len(data) // SECTOR)
+            hole = ET.Element("dummy", {"sectors": str(-(-orig // SECTOR) - need), "type": "0",
+                                        "offs": str(int(f.get("offs")) + need)})
+            parent = next(p for p in tree.iter() if f in list(p))
+            parent.insert(list(parent).index(f) + 1, hole)
         dest = stage_dir / key
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(data)

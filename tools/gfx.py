@@ -238,11 +238,14 @@ def names_blocks(chm):
 # to the box, for the 4-bit story scrolls 87/167, which EVENT pans rightward (the image's right end enters first,
 # so their paragraphs are laid out right to left, one box each; graphics.md §Story scrolls); u = o set along the
 # box's height and turned to read top to bottom, for the narrow vertical location strips 222-227/251/253; q = b
-# set along the box's height and turned to read top to bottom, for 180's white-on-dark columns (翌日 caption, N3)).
+# set along the box's height and turned to read top to bottom, for 180's white-on-dark columns (翌日 caption, N3));
+# g = w whose mask also takes the grey antialias (unsaturated from lum 56), for the game-over paragraphs (VLZ group)
+# over dark red art with no grey of its own (not over the brown 滅/失 kanji); e = b whose ground is the commonest
+# colour on the erase rect's border, for a label with no plate whose ink fills most of the rect (KSSTATE2 消耗率).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
-CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE), "o": (WHITE, DARK), "u": (WHITE, DARK),
+CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE), "o": (WHITE, DARK), "u": (WHITE, DARK), "g": (WHITE, DARK),
               "x": (None, DARK)}   # (ink, rim)
 
 
@@ -292,6 +295,8 @@ def text_mask(rgb, rect, style="w", grow=2):
             g[:, :-1] |= near[:, 1:]
             near = g
         core, grow = core | (near & (lum < 48)), 1
+    if style == "g":                        # pale grey ink and its grey antialias on dark saturated art (game over)
+        core = (lum >= 56) & (sat < 40)
     if style in ("o", "u"):                 # white ink with a thick black outline on dark art
         core, grow = core | (lum < 36), 1
     if style == "c":                        # coloured ink on wood, told from the orange wood by hue (sat overlaps)
@@ -380,7 +385,7 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if text_card:                             # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "s", "d", "b", "q", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "s", "d", "b", "q", "e", "r", "i", "n", "v", "c"):  # no rim: `ink` on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -408,6 +413,14 @@ def render_card_image(blob, pieces):
     if not mode:
         raw = bytes(v for b in raw for v in (b & 15, b >> 4))
     idx = np.frombuffer(raw, np.uint8).reshape(h, w)
+    return w, h, mode, clut, render_card_pixels(idx, clut, pieces)
+
+
+def render_card_pixels(idx, clut, pieces):
+    """New indices (h x w uint8) of the image `idx` (CLUT `clut`, PS1 15-bit words) with every piece erased and
+    lettered: the cards renderer for any decoded image (DVE cards, VLZ images)."""
+    import numpy as np
+    h, w = idx.shape
     pal = np.array([_rgb(c) for c in clut], np.uint8)
     rgb = pal[idx]
     used = set(np.unique(idx).tolist())
@@ -416,7 +429,7 @@ def render_card_image(blob, pieces):
     pastes = [p for p in pieces if p["style"] == "p"]
     pieces = [p for p in pieces if p["style"] != "p"]
     for p in pieces:
-        if p["style"] in ("t", "s", "b", "q"):
+        if p["style"] in ("t", "s", "b", "q", "e"):
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
@@ -425,10 +438,13 @@ def render_card_image(blob, pieces):
     ink = None
     bgs = []                                  # (rect, background index) of each cleared rect
     for p in pieces:
-        if p["style"] not in ("t", "s", "b", "q"):
+        if p["style"] not in ("t", "s", "b", "q", "e"):
             continue
         x, y, ww, hh = p["erase"]
-        vals, cnt = np.unique(idx[y:y + hh, x:x + ww], return_counts=True)
+        sub = idx[y:y + hh, x:x + ww]
+        if p["style"] == "e":                 # the ground on the rect's border (the ink fills most of the rect)
+            sub = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
+        vals, cnt = np.unique(sub, return_counts=True)
         bg = vals[cnt.argmax()]               # the rect's own ground (b plates sit on art)
         img[y:y + hh, x:x + ww] = pal[bg]
         bgs.append((p["erase"], bg))
@@ -445,6 +461,10 @@ def render_card_image(blob, pieces):
             pink = tuple(sub[sub.sum(axis=1).argmin()])
         if p["style"] in ("b", "q"):          # the brightest colour of the Japanese ink (coloured plates)
             pink = tuple(sub[sub.sum(axis=1).argmax()])
+        if p["style"] == "e":                 # the commonest colour that is not the ground
+            g = pal[next(b for r, b in bgs if r == p["erase"])].astype(int)
+            vals, cnt = np.unique(sub[(sub != g).any(axis=1)], axis=0, return_counts=True)
+            pink = tuple(vals[cnt.argmax()])
         if p["style"] == "r":                 # the commonest colour of the coloured ink
             core = sub[(sub.max(axis=1) >= 150) & (sub.max(axis=1) - sub.min(axis=1) >= 100)
                        & (sub[:, 2] < sub[:, :2].max(axis=1))]
@@ -475,7 +495,7 @@ def render_card_image(blob, pieces):
         sx, sy, sw, sh = p["erase"]
         dx, dy = p["box"][:2]
         new[dy:dy + sh, dx:dx + sw] = idx[sy:sy + sh, sx:sx + sw]
-    return w, h, mode, clut, new
+    return new
 
 
 def dveb(w, h, mode, clut, raw, tail):
@@ -499,6 +519,135 @@ def cards_blocks(chm):
         b = dveb(w, h, mode, clut, pix.tobytes(), blob[12:16])
         out[i] = min(a, b, key=len)
     return out
+
+
+# ---- group: vlz (VLZ2/VLZ3 images: OPENING/KAKU/PUPPET/ZMAP; codec tools/vlzenc.py, graphics.md §VLZ format) ----
+#
+# gfx/vlz.tsv: file (disc path), offset (hex, of the VLZ block in the file), then the cards columns (jp, en, erase,
+# box, align, size, style; same styles and renderer). A file that is one VLZ block (*.VLY) is replaced whole; an
+# offset-table pack (u32 offsets, count = first offset / 4: GAMEOVER.DAT, OPENING*.DAT, ZMAP/ETC.DAT) is rebuilt
+# with its blocks back to back, each 4-aligned. The file must not grow (the loaders read it into a fixed buffer).
+
+VLZ_TSV = GFX / "vlz.tsv"
+
+
+def vlz_rows():
+    out = {}
+    rect = lambda s: tuple(int(v) for v in s.split(","))  # noqa: E731
+    for r in [l.rstrip("\n").split("\t") for l in VLZ_TSV.open(encoding="utf-8")][1:]:
+        assert len(r) == 9, r
+        out.setdefault((r[0], int(r[1], 16)), []).append(
+            dict(jp=r[2], en=r[3], erase=rect(r[4]), box=rect(r[5]), align=r[6], size=int(r[7]), style=r[8]))
+    return out
+
+
+def vlz_image(blob):
+    """(w, h, indices h x w uint8, CLUT as the decoder builds it: PS1 15-bit words, colour 0 -> 1, and entries
+    0, 16, .., 240 -> 0 when u16 0x18 is 0). The STP bits (VLZ3) do not change colours and are left out."""
+    import numpy as np
+    import vlzenc
+    w, h, pix, _ = vlzenc.decode(blob)
+    off, = struct.unpack_from("<I", blob, 0x20)
+    ncol = struct.unpack_from("<H", blob, 0x50)[0] if blob[:4] == b"VLZ3" else 256
+    clut = []
+    for k in range(ncol):
+        r, g, b = blob[off + 3 * k:off + 3 * k + 3]
+        clut.append((r >> 3) | (g >> 3) << 5 | (b >> 3) << 10 or 1)
+    if not struct.unpack_from("<H", blob, 0x18)[0]:
+        for k in range(0, ncol, 16):
+            clut[k] = 0
+    return w, h, np.frombuffer(pix, np.uint8).reshape(h, w), clut + [1] * (256 - ncol)
+
+
+def vlz_render(blob, pieces):
+    """New VLZ block: the image relettered with the cards renderer, encoded on the original header and CLUT."""
+    import vlzenc
+    _w, _h, idx, clut = vlz_image(blob)
+    new = render_card_pixels(idx, clut, pieces)
+    return vlzenc.encode(blob, new.tobytes())[0]
+
+
+def vlz_entries(data):
+    """[(offset, end)] of a pack's entries, or [(0, len)] for a file that is one VLZ block."""
+    if data[:4] in (b"VLZ2", b"VLZ3"):
+        return [(0, len(data))]
+    n = struct.unpack_from("<I", data, 0)[0] // 4
+    offs = list(struct.unpack_from("<%dI" % n, data, 0))
+    assert offs == sorted(offs) and offs[-1] <= len(data), "not an offset-table pack"
+    return list(zip(offs, offs[1:] + [len(data)]))
+
+
+def vlz_pack(data, repl):
+    """The file with blocks {entry offset: new block} swapped in."""
+    ents = vlz_entries(data)
+    if ents == [(0, len(data))]:
+        return repl.get(0, data)
+    out = bytearray(4 * len(ents))
+    for k, (o, e) in enumerate(ents):
+        struct.pack_into("<I", out, 4 * k, len(out))
+        out += repl.get(o, data[o:e])
+        while len(out) % 4 and k + 1 < len(ents):
+            out.append(0)
+    return bytes(out)
+
+
+def vlz_files():
+    return {rel for rel, _ in vlz_rows()} if VLZ_TSV.exists() else set()
+
+
+def vlz_patch(tree):
+    """{disc path: new bytes} for every file in gfx/vlz.tsv."""
+    by_file = {}
+    for (rel, off), pieces in vlz_rows().items():
+        data = (tree / rel).read_bytes()
+        by_file.setdefault(rel, {})[off] = vlz_render(data[off:], pieces)
+    return {rel: vlz_pack((tree / rel).read_bytes(), r) for rel, r in by_file.items()}
+
+
+def verify_vlz(rel, orig, new):
+    """Problems with a rebuilt VLZ file: same entry count, untouched entries byte for byte, changed ones decode to
+    the original's size and CLUT, and the file is not larger."""
+    errs = []
+    if len(new) > len(orig):
+        errs.append(f"{rel}: grew from {len(orig)} to {len(new)} bytes")
+    a, b = vlz_entries(orig), vlz_entries(new)
+    if len(a) != len(b):
+        return errs + [f"{rel}: {len(b)} entries, original {len(a)}"]
+    for (oa, ea), (ob, eb) in zip(a, b):
+        x, y = orig[oa:ea], new[ob:eb]
+        if x.rstrip(b"\0") == y.rstrip(b"\0"):
+            continue
+        try:
+            w, h, _, clut = vlz_image(x)
+            w2, h2, _, clut2 = vlz_image(y)
+        except Exception as e:  # noqa: BLE001 - any decoder fault is a broken block
+            errs.append(f"{rel}@{oa:#x}: does not decode ({e})")
+            continue
+        if (w, h, clut) != (w2, h2, clut2):
+            errs.append(f"{rel}@{oa:#x}: size/CLUT changed")
+    return errs
+
+
+def vlz_preview(tree):
+    """work/gfx/out/vlz/<file>_<off>.png: original above English, 2x."""
+    from PIL import Image
+    d = OUT / "vlz"
+    d.mkdir(parents=True, exist_ok=True)
+    rows = vlz_rows()
+    for (rel, off), pieces in rows.items():
+        blob = (tree / rel).read_bytes()[off:]
+        ims = []
+        for b in (blob, vlz_render(blob, pieces)):
+            w, h, idx, clut = vlz_image(b)
+            to_rgb_png(w, h, idx.tobytes(), clut, d / "_tmp.png")
+            ims.append(Image.open(d / "_tmp.png").convert("RGB"))
+        w, h = ims[0].size
+        sheet = Image.new("RGB", (w, 2 * h + 4), (60, 0, 60))
+        sheet.paste(ims[0], (0, 0))
+        sheet.paste(ims[1], (0, h + 4))
+        name = rel.replace("/", "_").rsplit(".", 1)[0]
+        sheet.resize((w * 2, sheet.height * 2), Image.NEAREST).save(d / f"{name}_{off:x}.png")
+    print(f"vlz: {len(rows)} images -> {d}")
 
 
 # ---- group: staff (STAFF.CHM credit plates, 192x16 4-bit; graphics.md §Credits) ----
@@ -894,6 +1043,10 @@ def patches(disc, tree, prior=None):
     out[rel] = bytes(exe)
     if SEALS.exists():
         out.update(seals_patch(tree))
+    if VLZ_TSV.exists():
+        new = vlz_patch(tree)
+        assert not set(new) & set(out), "vlz: a file another group already patches"
+        out.update(new)
     return out
 
 
@@ -942,6 +1095,9 @@ def preview(groups):
             continue
         if name == "staff":
             staff_preview(tree)
+            continue
+        if name == "vlz":
+            vlz_preview(tree)
             continue
         rel, make, _ = GROUPS[name]
         orig = (tree / rel).read_bytes()
@@ -1039,6 +1195,8 @@ def check():
             errs += verify(rel, (tree / rel).read_bytes(), new)
         if rel.endswith(".LZD"):
             errs += verify_tim_lzd(rel, (tree / rel).read_bytes(), new)
+        if rel in vlz_files():
+            errs += verify_vlz(rel, (tree / rel).read_bytes(), new)
     for e in errs:
         print(e)
     print("gfx check: %d problems" % len(errs))
@@ -1051,7 +1209,7 @@ def main():
     ap.add_argument("groups", nargs="*")
     a = ap.parse_args()
     if a.cmd == "preview":
-        preview(a.groups or list(GROUPS) + ["seals", "staff"])
+        preview(a.groups or list(GROUPS) + ["seals", "staff", "vlz"])
         return 0
     return check()
 

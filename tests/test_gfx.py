@@ -35,6 +35,8 @@ def test_groups_rebuild_and_verify():
         elif rel.endswith(".LZD"):              # TACTDATA seals and result banners: pixels only
             assert gfx.verify_tim_lzd(rel, orig, new) == []
             assert new != orig
+        elif rel in gfx.vlz_files():          # VLZ images (tests/test_vlz.py)
+            assert gfx.verify_vlz(rel, orig, new) == []
         else:                                 # the EXE: only the loading images' pixels change
             spans = gfx.loading_spans(orig)
             diff = [i for i in range(len(orig)) if orig[i] != new[i]]

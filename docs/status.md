@@ -2,7 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits; session 46).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; session 47).
+- **Session 47 (phase 8):** **VLZ encoder** `tools/vlzenc.py` (format read from EXE 0x8001B330: `docs/re/graphics.md`
+  §VLZ format; Python decoder matches the EXE; all 770 disc-1 VLZ blocks re-encode to the same pixels/CLUT, never
+  larger, same history length; `tests/test_vlz.py`). Group `vlz` in `tools/gfx.py` (`gfx/vlz.tsv`: file, hex offset +
+  cards columns; packs rebuilt by `vlz_pack`, checked by `verify_vlz` in `gfx.py check` and `build.verify_bins`;
+  `render_card_image` split so `render_card_pixels` serves any decoded image). Done in data: the 5 game-over cards
+  (GAMEOVER.DAT; new style g) and KSSTATE2 plates DRAW / TIME UP / VICTORY / DEFEAT / LOSSES / ESCAPE (style b; new
+  style e for 消耗率). In game: `docs/screenshots/phase8/gameover_1.png` (warp `game_over --build --frames 28800`,
+  f28800, disc 2). `build.stage` now fills sectors a shrunk file frees with a dummy (they were raw zero sectors).
+  All 3 discs built, check green (69 tests; the log shows "Windows fatal exception: access violation" lines from
+  unicorn during tests, which still pass). Readings to confirm: game-over names Kaisei (回青), Jakatsu (蛇渇).
+- **Resume here (phase 8, session 48+):** (1) **open bug 2 below (staff1 hangs on the disc-1 build)**: fix it, then
+  the credits shots. (2) Shots of the other game-over cards (4 more reasons: the run that loses by time, or poke the
+  card index) and of KSSTATE2 (the duel result falls between shots at f27360-27420 of `game_over`: re-run with
+  `--shot-every 10`, or `--as`). (3) Rest of VLZ (graphics.md §Still to do): KSSTATE (気 防 攻 中, コンボ可, status
+  kanji), KSSTATE2's 9 glowing status kanji (速遅元疲鋭鈍硬軟封: decide abbreviations; same set in KSSTATE), KSP000,
+  ZMAP/ETC.DAT map UI, PUPPET HMK_EQP/NAI/PREZ, EVENT.BIN 枚 (in place). (4) TACT seal screen, then the rest of the
+  phase-8 list (screen tour + visual QA via review_agent.py, inkbox, stress saves, textcover).
 - **Session 46 (phase 8):** EVCG 180 found (N3 0x1723, disc 3: card 523 + `9A` + four `9B` columns; new card style
   q = b turned vertical, white on a flat dark ground): "Next day, / Tenmoku was gone / from the Kukone / army." in
   game `docs/screenshots/phase8/strip_180.png` (scene `strip_180`). 225 is Himiko's portrait, no text (kept).
@@ -20,7 +37,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   163/174/176 (op 9A load + 9B per column; each uses its background card's CLUT): style u (o turned vertical), one
   row per column; all 16 in game `docs/screenshots/phase8/strips.png` (scenes `strip_N`, drawn at test positions over
   their own background card). 163's tiny column is a polish line. All 3 discs built, check green (64 tests).
-- **Resume here (phase 8, session 47+):** credits in-game shot (not taken in s46: the run was stopped by the host
+- **(credits shot blocked by open bug 2) was: Resume here (phase 8, session 47+):** credits in-game shot (not taken in s46: the run was stopped by the host
   for low memory before its first frame): `build.py` all discs first (build/ disc 1 predates the "The End" card),
   then `warp.py staff1 --build --frames 60000 --shot-every 300` (the roll starts near f10500), zoomed shots into
   `docs/screenshots/phase8/credits_*.png`, and staff3 on disc 3 (slot 437); VLZ (item 4: write the VLZ encoder,
@@ -643,6 +660,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      warp's timeout). Until then the evmode1 probe runs to f10450. Likely the same: `n0_2` (disc 3 N0) under
      `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
+  2. **staff1 hangs on the disc-1 build** (session 47): `warp.py staff1 --build` logs `warp f9279` and then the
+     emulator stops producing frames after f9300, before STAFF.BIN (overlay 7) is in RAM; on `rom/` it logs
+     `loaded f9366 ovl 7` and runs on. staff3 on the disc-3 build loads (`loaded f9343`). Not STAFF.CHM: a disc-1
+     build without `gfx/staff.tsv` hangs the same way; not the freed sector (dummy added, still hangs). Lead: disc 1
+     is the only disc with CD-DA (tracks 2-3) and its data track grew 11,308 sectors (relocated EVE files), so the
+     audio tracks start later; no hard-coded MSF/LBA of track 2/3 found in the EXE or overlays (only odd-offset
+     coincidences). Next: probe under `--debugger` (CD commands / the STAFF.BIN load), or build with the relocated
+     files packed into free room so the data track keeps its size, and see if the hang follows the track shift.
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;

@@ -328,3 +328,7 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 ## Credits (session 46, `gfx/staff.tsv`)
 - [ ] Credit name readings are best guesses where no published romanisation was checked (real staff; D2 Hepburn): uncertain ones are 80 畔 大 (Dai Aze), 81 吉原 恒朗 (Tsuneaki), 89 音宮 つばさ (Tsubasa Otomiya, Himiko's voice), 96 芝原 チャコ (Chako Shibahara), 166 岩舘 伴泰, 192 輿石 豪士, 233 小森 佳容, 248/262 繁沢 敬二, 256 伊井 蔵, 277 銅玄 直也, 296 英里泰 ミクダナー (Eritai Mikudana), 331 川 保行, 386 片岳 大, 428/437 白川 雅 (Masashi). Companies: 65 ジークス (Zeeks), 307 文成動画 (Bunsei Doga), 308 サムタック企画, 390 ソーファイブ (So Five). Check against a published credit list if one turns up.
 - [ ] Credit plates are PT Sans Bold 11 against the original's thin Mincho: a regular weight (PT Sans Regular, OFL) would match better if the archive size still fits (12 bold grew it by 4 KB).
+
+## VLZ images (session 47, `gfx/vlz.tsv`)
+- [ ] Game-over cards (GAMEOVER.DAT): set horizontally in PT Sans Bold over the vertical layout; the two long reason paragraphs (Higashiyama / Kaisei) cover the clan emblem. Check the readings Kaisei (回青) and Jakatsu (蛇渇) against the glossary's dialogue usage, and that "The dream of a reborn Yamatai came to nothing—" matches the story's ending tone
+- [ ] KSSTATE2: 消耗率 as "LOSSES" (the % beside it is the army's attrition); 逃走 "ESCAPE" as on the TACT banner
