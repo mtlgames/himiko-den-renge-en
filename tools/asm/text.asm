@@ -108,6 +108,103 @@ PANEL_SHIFT equ 0x2E
     addiu   s0, s0, 0xC4
     .org 0x800B0C28
     j       army_panel            ; delay slot (sw v0, 0x34(sp)) stays
+
+; 隊長情報 panel (ZMAP 0x800AFF78..0x800B0590): the `Lv` label is baked into the panel texture (u 0x58, v 0x26,
+; 0x9A wide, tpage 0x140) right after a 9-cell class bar. cap_panel runs in place of the panel's sprite call and
+; first draws two pieces of the same texture over it (drawn earlier = on top; the texts come before both): the
+; class bar's end, CAP_SHIFT px further right (covers the old `Lv`), and `Lv` with the level bar, CAP_SHIFT px
+; right. The level digits move with them, so the class gets 12 cells (x+0x2C .. x+0x74).
+CAP_SHIFT equ 16
+    .org 0x800B0014
+    addiu   a0, s4, 0x76 + CAP_SHIFT ; level `%2d`
+    .org 0x800B0514
+    jal     cap_panel             ; general's panel (h 0x8A); then 0x800B055C draws its bottom edge (v 0xD0)
+    .org 0x800B055C
+    jal     cap_panel             ; s7 == 0: the leader's tall panel (h 0xAE); else the bottom edge, passed on
+
+; 兵士情報 row panels (ZMAP 0x800AED60..0x800AF47C, three rows 0x24 apart, sprite u 0, v 0x68, 0x80 x 0x23, tpage
+; 0x180): the class field ran 10 cells from x+8 to the baked `体`. Now the class starts at x+4 and `体` moves 9 px
+; right, so it gets 12 cells (x+4 .. x+0x4C); the HP `%3d` moves 3 px right and still ends before the troop icon
+; (x+0x6C). sol_panel draws the class bar's end 12 px further right and `体` 9 px right over each row panel.
+    .org 0x800AEED4
+    addiu   v0, s0, 4             ; class name x ([sp+0x40], all three rows)
+    .org 0x800AEF34
+    addiu   v0, s0, 0x5A          ; HP x ([sp+0x44])
+    .org 0x800AF3A0
+    jal     sol_panel
+    .org 0x800AF3EC
+    jal     sol_panel
+    .org 0x800AF44C
+    jal     sol_panel
+
+; Past ZMAP's end: RAM to 0x800D59F0 is unreferenced (tools/insert.py GROW_LIMIT keeps strings below ZMAP_CODE).
+ZMAP_CODE equ 0x800D5800
+    .org ZMAP_CODE
+    .area 0x100, 0
+cap_panel:                        ; a0 = x, a1 = y 0x2A, a2/a3 = u/v, [sp+10]/[sp+14] = w/h; s0, s5, s6 are free
+    li      v0, 0x26
+    bne     a3, v0, @@plain       ; the bottom edge: draw it as is
+    move    s5, ra
+    move    s0, a0
+    lw      s6, 0x14(sp)          ; the panel's height (no load delay issue: s6 is read at the end)
+    addiu   a0, s0, 61 + CAP_SHIFT ; piece 1: texture columns 61..100 (class bar end) at x+77
+    li      a1, 0x2A + 19         ; rows 19..30 (the second bar row)
+    li      a2, 0x58 + 61
+    li      a3, 0x26 + 19
+    li      v0, 40
+    sw      v0, 0x10(sp)
+    li      v0, 12
+    jal     0x8009B25C
+    sw      v0, 0x14(sp)
+    addiu   a0, s0, 101 + CAP_SHIFT ; piece 2: columns 101..135 (`Lv`, level bar) at x+117
+    li      a1, 0x2A + 19
+    li      a2, 0x58 + 101
+    li      a3, 0x26 + 19
+    li      v0, 35
+    jal     0x8009B25C
+    sw      v0, 0x10(sp)
+    move    a0, s0                ; the panel itself, as the caller set it up
+    li      a1, 0x2A
+    li      a2, 0x58
+    li      a3, 0x26
+    li      v0, 0x9A
+    sw      v0, 0x10(sp)
+    sw      s6, 0x14(sp)
+    move    ra, s5
+@@plain:
+    j       0x8009B25C            ; returns to the caller
+    nop
+
+sol_panel:                        ; a0 = x, a1 = y, [sp+10]/[sp+14] = w/h (also in s2/s1); s3, s4, s6 are free
+    move    s3, ra
+    move    s4, a0
+    move    s6, a1
+    addiu   a0, s4, 30 + 12       ; piece 1: texture columns 30..64 (class bar end) 12 px right
+    addiu   a1, s6, 1             ; rows 1..15 (the first row, under the top edge)
+    li      a2, 30
+    li      a3, 0x68 + 1
+    li      v0, 35
+    sw      v0, 0x10(sp)
+    li      v0, 15
+    jal     0x8009B25C
+    sw      v0, 0x14(sp)
+    addiu   a0, s4, 68 + 9        ; piece 2: columns 68..81 (`体`) 9 px right, over the HP bar's start
+    addiu   a1, s6, 1
+    li      a2, 68
+    li      a3, 0x68 + 1
+    li      v0, 14
+    jal     0x8009B25C
+    sw      v0, 0x10(sp)
+    move    a0, s4                ; the row panel, as the caller set it up
+    move    a1, s6
+    move    a2, zero
+    li      a3, 0x68
+    sw      s2, 0x10(sp)
+    sw      s1, 0x14(sp)
+    move    ra, s3
+    j       0x8009B25C
+    nop
+    .endarea
 .close
 
 ; EVENT.BIN's script buffer: malloc(0x10000) -> 0x20000 (the bank doubles the file; heap is 0x11B000 bytes).

@@ -8,6 +8,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import build  # noqa: E402
+import insert  # noqa: E402
 
 HAVE_ROM = all((ROOT / "rom" / (build.NAME.format(d) + ".cue")).is_file() for d in (1, 2, 3))
 
@@ -74,7 +75,12 @@ ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
 ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093640, 4)],
               # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
               "ZMAP.BIN": [(0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4), (0x800B09C8, 4),
-                           (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4)]}
+                           (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4),
+                           # 隊長情報 level x and panel calls; 兵士情報 class/HP x and row panel calls
+                           (0x800B0014, 4), (0x800B0514, 4), (0x800B055C, 4), (0x800AEED4, 4), (0x800AEF34, 4),
+                           (0x800AF3A0, 4), (0x800AF3EC, 4), (0x800AF44C, 4),
+                           (insert.GROW_LIMIT["ZMAP"], 0x100)]}   # cap_panel/sol_panel past ZMAP's end
+ZMAP_CODE_END = insert.GROW_LIMIT["ZMAP"] + 0x100  # the stubs' .area end: armips pads the file to it
 
 
 def changed_runs(a, b):
@@ -98,8 +104,11 @@ def test_asm_writes_only_its_ranges():
     for rel, new in out.items():
         key = "EXE" if rel == build.EXE_NAME[1] else rel
         orig = (tree / rel).read_bytes()
-        assert len(new) == len(orig), rel
         base, ranges = ASM_BASE[key], ASM_RANGES[key]
+        if key == "ZMAP.BIN":  # grows to the stubs' end (zeros between its end and them)
+            assert len(new) == max(len(orig), ZMAP_CODE_END - base), rel
+            orig = orig.ljust(len(new), b"\0")
+        assert len(new) == len(orig), rel
         runs = changed_runs(orig, new)
         assert runs, f"{rel}: asm changed nothing"
         for s, e in runs:

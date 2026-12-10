@@ -2,7 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: in progress (session 36: 軍団情報 wide panel; info_class relayout left).
+- **Phase:** 7. Insert, fit, check: in progress (session 37: box gate green, info_class 12 everywhere).
+- **Session 37:** 隊長情報 and 兵士情報 class fields are 12 cells (`tools/asm/text.asm` `cap_panel`/`sol_panel` at
+  ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` ZMAP now 0x800D5800; `docs/re/engine.md` §Wider panels):
+  `Lv`+level move 16 px right, `体` 9 px right and the soldier class starts at x+4. Shots (12 W via `--qa`):
+  `docs/screenshots/phase7/info_captain_wide.png`, `info_soldier_wide.png`. `docs/boxes.tsv` info_class = 12,
+  `boxes_text.py check` 0 problems. All 3 discs build, check green (test_build allows the new asm ranges and ZMAP's
+  growth to the stubs' end), disc 1 smoke ok, `menu_map_info --build` warp ok.
+- **Resume here (phase 7, session 38):** item 3 below (talisman digit, 周目 "Run 2", "Castles %02d", Biwajima labels,
+  TACT △・□, ZMAP `、`), then the build lint/romdiff green (`references/pipeline.md` §Checks). Then phase 7 is done.
 - **Session 36:** D18: the 軍団情報 row panel is 54 px wider (`tools/asm/text.asm` now also patches ZMAP.BIN; stub
   `army_panel` in the old reader's spare EXE bytes; `docs/re/engine.md` §Wider panels). Name 12 cells, troop class
   12; arrow moved; shot `docs/screenshots/phase7/info_army_wide.png` (warp `menu_map_info --build`, **disc 2**: the
@@ -10,7 +18,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   baked `Lv` = 9 cells, 兵士情報 to `体` = 10). New probes: `tools/lua/probe_word.lua` (RAM word), `probe_regs.lua`
   (registers + stack args at an exec breakpoint, `--var AT=.. DISTINCT=1`, needs `--debugger`). All 3 discs build,
   check green, disc 1 smoke ok.
-- **Resume here (phase 7, session 37):** `info_class`: real general classes reach 12 (Demon Rabbit, Rabbit Queen,
+- **(done s37) was: Resume here (phase 7, session 37):** `info_class`: real general classes reach 12 (Demon Rabbit, Rabbit Queen,
   Snakecharmer, Ex-Big Four 11, Mainlander/Sky People/Dragonfolk 10). 隊長情報: find the panel's sprite call (the
   panel texture is ETC.DAT VLZ 0x10140, `tools/vlz.py work/disc2/tree/ZMAP/ETC.DAT --off 10140 --png F`; `Lv` at
   about (188,57)); cover the old `Lv` with a bar piece, draw `Lv` from the texture ~3 cells right, move the `%2d`
@@ -27,8 +35,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `INSERT_BINS=EVENT,ZMAP,TACT,KAKU,EXE python -X utf8 build.py --disc 1` builds and passes the smoke boot.
 - **Resume here (phase 7):**
   1. (done s35) TCCMN; 2. (done s35) overlay warps on the build, disc 2/3 builds.
-  **Box gate** (`tools/boxes_text.py check`): event rows count `{wait}` as a box break; left: `info_class` (see
-  Session 36 above).
+  **Box gate** (`tools/boxes_text.py check`): green since session 37 (event rows count `{wait}` as a box break).
   3. The items below (Session 31 details: talisman count digit, 周目 "Run 2"
   reorder, save slot "Castles %02d", Biwajima map labels, TACT △・□ widen, ZMAP `、` separator check; Session 30:
   軍団情報/隊長情報 name (7) and class (9) field relayout), then the build lint/romdiff green

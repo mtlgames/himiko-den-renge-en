@@ -83,9 +83,14 @@
   cells, class 12. MIPS I load delay: an `addu` right after `lh` reads the old register (first try drew piece 2 at
   a garbage x).
 - 隊長情報 (ZMAP 0x800AFF78..: name s4+0x2C row 1, class s4+0x2C row 2, level `%2d` (ZMAP 0x80093824) at s4+0x76)
-  and 兵士情報: the `Lv` and `体` labels are baked into the panel textures (ETC.DAT VLZ 0x10140 at ~(188,57), and
-  0x15C10), so their class fields (9 and 10 cells) widen only by covering the old label with a bar piece and drawing
-  the label from the texture further right (sprite calls, as above), or in the phase-8 panel redraw. Not done yet.
+  and 兵士情報 (ZMAP 0x800AED60..: class [sp+0x40] = x+8, HP `%3d` [sp+0x44] = x+0x57, troop icon x+0x6C; three
+  row panels u 0 v 0x68 0x80x0x23 tpage 0x180, sprite calls 0x800AF3A0/3EC/44C): the `Lv` and `体` labels are baked
+  into the panel textures (ETC.DAT VLZ 0x10140, panel at u 0x58 v 0x26; VLZ 0x15C10). Done (phase 7 session 37,
+  shots `docs/screenshots/phase7/info_captain_wide.png`, `info_soldier_wide.png`, 12 W): the panel sprite calls go
+  to `cap_panel` / `sol_panel` (ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` keeps strings below it),
+  which first draw pieces of the same texture over the panel (drawn earlier = on top): the class bar's end further
+  right (covers the old label) and the label (with the level bar for `Lv`) further right. 隊長情報: `Lv` and level
+  +16 px, class 12 cells; 兵士情報: class from x+4, `体` +9 px, HP +3 px (3 digits end at x+0x6C), class 12 cells.
 
 ## Disc layout: grown files
 

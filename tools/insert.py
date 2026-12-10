@@ -333,7 +333,8 @@ def bin_docs():
 # RAM there is unreferenced up to the limit (the overlay's heap base; checked by tests/test_insert.py).
 GROW_LIMIT = {"EVENT": 0x800DD000,  # EVENT's heap base (lui pair at EVENT 0x80093604)
               "KAKU": 0x800D99D0,   # the next heap base in KAKU's table EXE 0x80011BC8 (entries 4/5)
-              "ZMAP": 0x800D5900}   # ZMAP's first own reference past its end is 0x800D59F0 (lui); heap 0x800E0000
+              "ZMAP": 0x800D5800}   # ZMAP's first own reference past its end is 0x800D59F0 (lui); heap 0x800E0000;
+#                                     0x800D5800..0x800D5900 holds code from tools/asm/text.asm (ZMAP_CODE)
 KAKU_HEAP_WORD = 0x80011BDC         # EXE word: KAKU table entry 2's heap base, = KAKU's file end; moved past growth
 OVL_END = {"EVENT": 0x800D99D0, "KAKU": 0x800D8618, "ZMAP": 0x800D4FC8}
 # can't grow (TACT's unit table starts at its file end; the EXE ends in its BSS): every translated string with
