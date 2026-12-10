@@ -54,6 +54,42 @@ def line_keys():
                 yield e["id"], doc["file"], key(insert.eve_line_bytes(e, raw, "normal", {}))
 
 
+def sig(b: bytes) -> int:
+    """Hash of a built EVE's first 64 bytes: how probe_walk.lua tells the loaded file apart."""
+    h = 0
+    for c in b[:64]:
+        h = (h * 31 + c) % 4294967296
+    return h
+
+
+def cmd_targets(_):
+    """work/qa/cover/targets.txt for tools/lua/probe_walk.lua: per built EVE `F <sig> <name>`, then the file offsets
+    of its op-85 starts (`85 1F lo hi 00`), as many as the file has lines (else the file is left out)."""
+    import re
+    import build
+    import eve as _eve
+    out, bad, sigs = [], [], {}
+    for disc in (1, 2, 3):
+        for rel, data in sorted(insert.eve_patches(disc, lambda d: build.unpack(d) / "tree").items()):
+            name = rel.replace("\\", "/")
+            if name in sigs.values():
+                continue
+            doc = next(d for d in insert.eve_docs() if any(c.endswith(name) for c in d["copies"]))
+            want = sum(1 for e in doc["lines"] if e["kind"] == "line")
+            offs = [m.start() for m in re.finditer(rb"\x85\x1F..\x00", data, re.S)]
+            s = sig(data)   # EVENT1/EVENT2 copies can share it: the probe checks every target of each candidate
+            if len(offs) != want:
+                bad.append(f"{name}: {len(offs)} matches, {want} lines")
+                continue
+            sigs[name + "#"] = name
+            out.append(f"F {s:08X} {name}\n" + "".join(f"{o:X}\n" for o in offs))
+    _ = _eve
+    (COVER / "targets.txt").write_text("".join(out), encoding="utf-8")
+    print(f"{len(sigs)} files -> {COVER / 'targets.txt'}; left out: {len(bad)}")
+    for b in bad:
+        print("  ", b)
+
+
 def cmd_strings(_):
     COVER.mkdir(parents=True, exist_ok=True)
     rows = list(line_keys())
@@ -100,6 +136,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("strings").set_defaults(fn=cmd_strings)
     sub.add_parser("files").set_defaults(fn=cmd_files)
+    sub.add_parser("targets").set_defaults(fn=cmd_targets)
     p = sub.add_parser("report")
     p.add_argument("--list", action="store_true")
     p.set_defaults(fn=cmd_report)

@@ -11,13 +11,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   frame width). (2) **Text coverage started:** `tools/cover.py` + `tools/lua/probe_cover.lua` (no debugger; docs/re/
   flow.md §Text coverage). All 282 scenes with the probe (`--root cover`, 9 batches of <=500k frames, ~6 min
   each, list `work/qa/cover_batches.txt`): **4,777 / 37,827** event lines shown; per file `cover.py files`.
-  **Resume here:** close the gap with a line walker (plan below), then waive what stays unreachable, then choices
-  (op 87/C0, 500, not in the line buffers) and bin strings (`probe_strings.lua`, --debugger). Then (4) the s51
-  leftovers, phase-8 done-when, phase 9. **Walker plan:** a probe that, a few frames after each new line shows,
-  sets the interpreter's script pointer (0x8002D48C / 0x8002E464) to the next op-85 start in the loaded file whose
-  bank string is unseen; targets per built EVE from scanning `85 1F lo hi 00` (count must equal the file's lines),
-  files told apart by a hash of their first bytes at the script base (+0x10). Unknown: whether a jump made while a
-  line waits is taken cleanly (test on chr_04_1 first). ~16k distinct keys, so about 1M frames in all.
+  (3) **Line walker works** (`tools/lua/probe_walk.lua`, targets `cover.py targets` -> work/qa/cover/targets.txt,
+  182 built EVEs, every file's `85 1F lo hi 00` count = its lines): DWELL 8 frames after each new line it sets the
+  script pointer to the next op-85 whose key is unseen; boxes keep drawing (`work/qa/cover/walk_chr04`, f19800).
+  Test: chr_04_1, 20000 frames: 123 new lines, ~80 frames a line, reached 125/179. The file is matched by a hash
+  of its first 64 bytes, then re-checked every 30 frames until all targets are in RAM (the head loads first).
+  **Resume here:** (a) add a SEEN file to probe_walk (keys already shown in work/qa/cover/**/log.txt, written by a
+  new `cover.py seen`) so a run walks only unseen lines; (b) one walker run per EVE file with unseen lines, using a
+  scene of that file (scenes.tsv eve column; ZMAP1 runs under interpreter 2, scene zmap1_0) with frames = 10000 +
+  90 * unseen lines (`--root cover --as walk_<file>`, batches under 10 min); EVENT2 copies share most keys with
+  EVENT1. Command: `warp.py SCENE --build --root cover --as walk_X --probe tools/lua/probe_walk.lua --var
+  "TARGETS='<abs path>/work/qa/cover/targets.txt'" --frames N`. (c) `cover.py report --list`, waive the rest with
+  reasons in docs/text_unshown.tsv; (d) choices (op 87/C0, 500, not in the line buffers) and bin strings
+  (`probe_strings.lua`, --debugger). Then (4) the s51 leftovers, phase-8 done-when, phase 9.
 - **Session 59 (phase 8):** **Opening movie credits in English** (`tools/fmv.py`, `gfx/fmv.tsv`, docs/re/graphics.md
   §Opening movie credits): all 8 cards of `MOVIE/HMM_20.STR` (V1-V4 drifting vertical cards, H1-H4 blocks)
   inpainted and re-lettered, 470 frames re-encoded by jPSXdec, held by `fmv.verify` in `build.verify_bins`, cached
