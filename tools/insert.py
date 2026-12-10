@@ -328,15 +328,77 @@ def bin_docs():
         yield name, json.loads((SCRIPT / "bin" / f"{name}.json").read_text(encoding="utf-8"))
 
 
-def bin_patches(disc, tree_of, mode="normal", overrides=None):
-    """{disc path: bytes} for the EXE and overlays whose strings change, each written in place (within `max`).
-    A string longer than its room needs relocation (phase 7) and is refused."""
+# Relocation (docs/re/engine.md §Relocated strings). A string longer than its room moves into the room other strings
+# left (a relocated string's whole slot, the tail of one that shrank) or, for these overlays, past the file's end:
+# RAM there is unreferenced up to the limit (the overlay's heap base; checked by tests/test_insert.py).
+GROW_LIMIT = {"EVENT": 0x800DD000,  # EVENT's heap base (lui pair at EVENT 0x80093604)
+              "KAKU": 0x800D99D0,   # the next heap base in KAKU's table EXE 0x80011BC8 (entries 4/5)
+              "ZMAP": 0x800D5900}   # ZMAP's first own reference past its end is 0x800D59F0 (lui); heap 0x800E0000
+KAKU_HEAP_WORD = 0x80011BDC         # EXE word: KAKU table entry 2's heap base, = KAKU's file end; moved past growth
+OVL_END = {"EVENT": 0x800D99D0, "KAKU": 0x800D8618, "ZMAP": 0x800D4FC8}
+# can't grow (TACT's unit table starts at its file end; the EXE ends in its BSS): every translated string with
+# in-file refs moves, so the room comes free as whole runs
+COMPACT = {"TACT", "EXE"}
+BIN_ORDER = ["EVENT", "ZMAP", "TACT", "KAKU", "TCCMN", "EXE"]  # EXE last: overlays queue writes to EXE words
+
+
+def _hi(a, ori=False):
+    return a >> 16 if ori else ((a + 0x8000) >> 16) & 0xFFFF
+
+
+def _lui_own(data, base, foff, ref):
+    """True if a `lui@H+L` pair's lui feeds only L: L is `addiu/ori x, rt, lo`, nothing between H and L touches rt
+    or branches (a branch right before L is fine: L runs in its delay slot), and after L rt is written again before
+    anything reads it, with no branch in between (or L itself overwrites rt). Then the lui may take a new high half."""
+    kind, loc = ref.split("@")
+    if kind != "lui":
+        return False
+    h, lo_at = (int(x, 16) for x in loc.split("+"))
+    w = lambda a: struct.unpack_from("<I", data, a - base + foff)[0]  # noqa: E731
+    flow = lambda x: (x >> 26) in (1, 2, 3, 4, 5, 6, 7) or ((x >> 26) == 0 and (x & 0x3F) in (8, 9))  # noqa: E731
+    rt = (w(h) >> 16) & 31
+    lw = w(lo_at)
+    if lw >> 26 not in (0x09, 0x0D) or (lw >> 21) & 31 != rt:
+        return False
+    for a in range(h + 4, lo_at, 4):
+        x = w(a)
+        if flow(x) and a != lo_at - 4:
+            return False
+        if rt in ((x >> 21) & 31, (x >> 16) & 31, (x >> 11) & 31):
+            return False
+    if (lw >> 16) & 31 == rt or flow(w(lo_at - 4)):
+        return (lw >> 16) & 31 == rt
+    for a in range(lo_at + 4, lo_at + 4 * 9, 4):
+        x = w(a)
+        op = x >> 26
+        if flow(x):
+            return False
+        if op == 0:
+            reads, dest = ((x >> 21) & 31, (x >> 16) & 31), (x >> 11) & 31
+        elif 0x08 <= op <= 0x0F or 0x20 <= op <= 0x26:
+            reads, dest = ((x >> 21) & 31,) if op != 0x0F else (), (x >> 16) & 31
+        else:
+            reads, dest = ((x >> 21) & 31, (x >> 16) & 31), None
+        if rt in reads:
+            return False
+        if dest == rt:
+            return True
+    return False
+
+
+def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
+    """{disc path: bytes} for the EXE and overlays whose strings change. A string that fits its room (`max`, through
+    the NUL padding) is written in place; a longer one is relocated and every `refs` entry rewritten (ptr words;
+    lui pairs keep their lui, so the new address keeps the high half). `plan`, if a dict, gets id -> new address."""
     overrides = overrides or {}
-    out = {}
+    out, exe_words = {}, {}  # exe_words: EXE address -> (expected word, new word), queued by overlays
     # debug bisection: INSERT_BINS=EXE,ZMAP edits only those binaries; INSERT_BIN_IDS=lo:hi only entries k in [lo, hi)
     only = os.environ.get("INSERT_BINS")
     lo_hi = [int(x) for x in os.environ["INSERT_BIN_IDS"].split(":")] if os.environ.get("INSERT_BIN_IDS") else None
-    for name, doc in bin_docs():
+    docs = dict(bin_docs())
+    exe_copies = {} if mode == "marker" else _exe_in_place(docs["EXE"], overrides)
+    for name in BIN_ORDER:
+        doc = docs[name]
         if only is not None and name not in only.split(","):
             continue
         rel = EXE_NAME[disc] if name == "EXE" else BIN_FILES[name]
@@ -345,7 +407,10 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
             orig = lzd.decompress(orig)[0]
         data = bytearray(orig)
         base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
-        written_to = -1     # end of the last string written: a string inside it is a tail the linker shared
+        addr = lambda o: o - foff + base  # noqa: E731
+        written_to, parent = -1, None
+        free, movers, pinned = [], [], set()
+        copies = {}  # bytes -> file offset of a string already written: an identical mover points there
         for k, e in enumerate(doc["lines"]):
             if e.get("status") == "unused":
                 continue
@@ -353,30 +418,169 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None):
             off = int(e["id"].split("@")[1], 16) - base + foff
             if orig[off:off + len(jp) + 1] != jp + b"\0":
                 raise ValueError(f"disc{disc} {e['id']}: disc bytes differ from script/bin")
-            if off < written_to:
-                if e["id"] in overrides or (mode != "marker" and e.get("en")):
-                    raise ValueError(f"{e['id']}: shares its bytes with the string before it (relocate, phase 7)")
-                continue
-            if lo_hi and not lo_hi[0] <= k < lo_hi[1]:
-                continue
+            inner = off < written_to  # a tail the linker shared with the string before it
+            text = None
             if e["id"] in overrides:
                 text = overrides[e["id"]]
             elif mode == "marker":
-                text = bin_marker(e, f"{BIN_TAG[name]}{k}")
+                text = None if inner else bin_marker(e, f"{BIN_TAG[name]}{k}")
             elif e.get("en"):
                 text = e["en"]
+            if lo_hi and not lo_hi[0] <= k < lo_hi[1]:
+                text = None
+            if inner:
+                if text is None:
+                    pinned.add(parent)  # its parent's bytes must stay where they are
+                    continue
             else:
-                continue
+                parent, written_to = off, off + e["max"]
+                if text is None:
+                    continue
             new = codec.sjis_encode(text)
             if b"\0" in new:
                 raise ValueError(f"{e['id']}: NUL inside a string")
-            if len(new) + 1 > e["max"]:
-                raise ValueError(f"{e['id']}: {len(new)} bytes, room for {e['max'] - 1} in place")
-            data[off:off + e["max"]] = new + bytes(e["max"] - len(new))
-            written_to = off + e["max"]
+            compact = (mode != "marker" and name in COMPACT and e.get("refs")
+                       and not any(r.startswith("exe:") for r in e["refs"]))
+            if not inner and len(new) + 1 <= e["max"] and not compact:
+                data[off:off + e["max"]] = new + bytes(e["max"] - len(new))
+                free.append((off + len(new) + 1, off + e["max"]))
+                if off % 4 == 0:
+                    copies.setdefault(new, off)
+            else:
+                movers.append((off, 0 if inner else e["max"], e, new))
+        for off, room, e, new in movers:
+            if not e.get("refs"):
+                raise ValueError(f"{e['id']}: {len(new)} bytes, room for {max(room - 1, 0)} in place, and no "
+                                 "known reference to relocate it")
+            if room and off not in pinned:
+                data[off:off + room] = bytes(room)
+                free.append((off, off + room))
+        end = len(data)
+        if name in GROW_LIMIT and movers:
+            assert addr(end) == OVL_END[name], (name, hex(addr(end)))
+            free.append((end, GROW_LIMIT[name] - base + foff))
+        merged = []
+        for a, b in sorted((a, b) for a, b in free if b > a):
+            if merged and a <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(b, merged[-1][1]))
+            else:
+                merged.append((a, b))
+        free = merged
+        # largest first, each into the smallest gap that takes it; a lui-referenced string keeps its high half
+        for off, room, e, new in sorted(movers, key=lambda m: -len(m[3])):
+            old = addr(off)
+            luis = [r for r in e["refs"] if r.split("@")[0].endswith("lui") and not _lui_own(data, base, foff, r)]
+            s = copies.get(new)
+            if s is None and name not in ("EXE", "TCCMN") and new in exe_copies:
+                s = exe_copies[new] - base + foff  # the EXE stays loaded under every overlay
+            if s is not None and not (luis and (_hi(addr(s)) != _hi(old) or _hi(addr(s), True) != _hi(old, True))):
+                if plan is not None:
+                    plan[e["id"]] = addr(s)
+                for r in e["refs"]:
+                    _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"])
+                continue
+            best = None
+            # 4-aligned like the linker's strings (the copy routines take a word path when both ends are aligned);
+            # the last few may sit unaligned (byte path), only where no aligned gap is left
+            align = 3 if name not in COMPACT and any(((a + 3) & ~3) + len(new) + 1 <= b for a, b in free) else 0
+            for g, (a, b) in enumerate(free):
+                s = (a + align) & ~align
+                if s + len(new) + 1 > b:
+                    continue
+                if luis and any(_hi(addr(s)) != _hi(old) or _hi(addr(s), True) != _hi(old, True) for _ in luis):
+                    continue
+                if best is None or b - a < free[best][1] - free[best][0]:
+                    best = g
+            if best is None:
+                gaps = sorted((b - a for a, b in free), reverse=True)
+                raise ValueError(f"{e['id']}: no room to relocate {len(new) + 1} bytes (lui-bound {bool(luis)}; "
+                                 f"{len(gaps)} gaps, largest {gaps[:5]}, {sum(gaps)} bytes)")
+            a, b = free[best]
+            s = (a + align) & ~align
+            if s + len(new) + 1 > len(data):
+                data += bytes(s + len(new) + 1 - len(data))
+            data[s:s + len(new) + 1] = new + b"\0"
+            copies.setdefault(new, s)
+            free[best:best + 1] = [x for x in ((a, s), (s + len(new) + 1, b)) if x[1] > x[0]]
+            if plan is not None:
+                plan[e["id"]] = addr(s)
+            for r in e["refs"]:
+                _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"])
+        if len(data) > end:
+            data += bytes(-len(data) % 4)
+            if name == "KAKU":
+                exe_words[KAKU_HEAP_WORD] = (OVL_END["KAKU"], (addr(len(data)) + 15) & ~15)
+        if name == "EXE":
+            for a, (want, new_word) in exe_words.items():
+                o = a - base + foff
+                got = struct.unpack_from("<I", data, o)[0]
+                if got != want:
+                    raise ValueError(f"EXE word {a:08X}: {got:08X}, expected {want:08X}")
+                struct.pack_into("<I", data, o, new_word)
         if data != orig:
             out[rel] = lzd.compress(bytes(data)) if name in LZD_BINS else bytes(data)
     return out
+
+
+def _exe_in_place(doc, overrides):
+    """bytes -> address of each EXE string whose English is written at its own (4-aligned) address."""
+    out, written_to = {}, -1
+    for e in doc["lines"]:
+        a = int(e["id"].split("@")[1], 16)
+        if e.get("status") == "unused" or a < written_to:
+            continue
+        written_to = a + e["max"]
+        text = overrides.get(e["id"], e.get("en"))
+        if text and a % 4 == 0:
+            new = codec.sjis_encode(text)
+            if len(new) + 1 <= e["max"]:
+                out.setdefault(new, a)
+    return out
+
+
+def _reloc(name, data, base, foff, exe_words, ref, old, new, sid):
+    """Point one reference (`ptr@A`, `lui@H+L`, `exe:` prefix = a word in the EXE) at `new` instead of `old`."""
+    kind, loc = ref.split("@")
+    in_exe = kind.startswith("exe:") or name == "EXE"
+    kind = kind.split(":")[-1]
+
+    def word(a):
+        if in_exe and name != "EXE":
+            return exe_words.get(a, (None, None))[1]
+        return struct.unpack_from("<I", data, a - base + foff)[0]
+
+    def put(a, want, w):
+        if in_exe and name != "EXE":
+            if exe_words.get(a, (want, w)) != (want, w):
+                raise ValueError(f"{sid}: {ref}: EXE word {a:08X} already moved by another overlay")
+            exe_words[a] = (want, w)
+        else:
+            got = struct.unpack_from("<I", data, a - base + foff)[0]
+            if got != want:
+                raise ValueError(f"{sid}: {ref}: word {got:08X}, expected {want:08X}")
+            struct.pack_into("<I", data, a - base + foff, w)
+
+    if kind == "ptr":
+        a = int(loc, 16)
+        put(a, old, new)
+        return
+    if kind != "lui":
+        raise ValueError(f"{sid}: unknown reference {ref}")
+    h, lo_at = (int(x, 16) for x in loc.split("+"))
+    if in_exe and name != "EXE":
+        raise ValueError(f"{sid}: {ref}: EXE code pair to an overlay string (relocate by hand)")
+    lw = word(lo_at)
+    op = lw >> 26
+    hw = word(h)
+    if hw >> 26 != 0xF or (hw & 0xFFFF) != _hi(old, op == 0x0D):
+        raise ValueError(f"{sid}: {ref}: lui {hw:08X} does not give {old:08X}")
+    if (lw & 0xFFFF) != (old & 0xFFFF):
+        raise ValueError(f"{sid}: {ref}: low half {lw:08X} is not {old & 0xFFFF:04X}")
+    if _hi(new, op == 0x0D) != hw & 0xFFFF:
+        if not _lui_own(data, base, foff, ref):
+            raise ValueError(f"{sid}: {ref}: shared lui {hw:08X} cannot reach {new:08X}")
+        put(h, hw, (hw & 0xFFFF0000) | _hi(new, op == 0x0D))
+    put(lo_at, lw, (lw & 0xFFFF0000) | (new & 0xFFFF))
 
 
 def main():

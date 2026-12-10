@@ -103,5 +103,20 @@ def test_bin_patches_marker_in_place():
     assert c[0x800CEA72 - 0x800C0468:][:9] == b"C0.abcde\0"  # TCCMN entry 0, 時増期丙: 8 bytes in place
     z = out["ZMAP.BIN"]
     assert z[0x8009125C - 0x800911B0:][:4] == b"Z1.a"     # ZMAP entry 1, 攻撃: 4 bytes in place
-    with pytest.raises(ValueError, match="room for"):
-        insert.bin_patches(1, lambda d: TREE.parents[1] / f"disc{d}/tree", "normal", {"ZMAP@8009125C": "Attack!!"})
+
+def test_bin_patches_relocates_with_refs():
+    """A string longer than its room moves and its references follow (INSERT_BINS keeps TCCMN out: phase 7)."""
+    import os
+    os.environ["INSERT_BINS"] = "ZMAP"
+    try:
+        plan = {}
+        out = insert.bin_patches(1, lambda d: TREE.parents[1] / f"disc{d}/tree", "normal",
+                                 {"ZMAP@8009125C": "Attack, everyone!!"}, plan)
+    finally:
+        del os.environ["INSERT_BINS"]
+    z, new = out["ZMAP.BIN"], plan["ZMAP@8009125C"]
+    off = new - 0x800911B0
+    assert z[off:off + 19] == b"Attack, everyone!!\0"
+    orig = (DISC1 / "ZMAP.BIN").read_bytes()
+    words = [k for k in range(0, len(orig) - 3, 4) if orig[k:k + 4] == (0x8009125C).to_bytes(4, "little")]
+    assert words and all(z[k:k + 4] == new.to_bytes(4, "little") for k in words)

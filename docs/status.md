@@ -2,9 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phase 6 done in session 33: story gate
-  `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` exits 0, 120/120 chapters ok/fixed).
-- **Resume here (phase 7):** the phase-7 items below (Session 31 details: talisman count digit, 周目 "Run 2"
+- **Phase:** 7. Insert, fit, check: in progress (session 34: EXE/overlay string relocation works for EXE, EVENT,
+  ZMAP, TACT, KAKU; TCCMN left, so `build.py` still fails without `INSERT_BINS`).
+- **Session 34:** phase-6 review fixed (the 10 b293 chapters re-reviewed by the review agent: all ok; story gate
+  120/120; `review_dispatch.story_verdict` reads the marked word; glossary rows for Pillar of Time, Tenketsu, Wa,
+  初詣, 戦車 tank/Chariot...; b175-b180 reviewed, b294 fixes its 2 Importants). Relocation in `insert.bin_patches`
+  (`docs/re/engine.md` §Relocated strings; dry run `tools/relocplan.py --bins EVENT,ZMAP,TACT,KAKU,EXE --tsv F`):
+  `INSERT_BINS=EVENT,ZMAP,TACT,KAKU,EXE python -X utf8 build.py --disc 1` builds and passes the smoke boot.
+- **Resume here (phase 7):**
+  1. **TCCMN** (44 names over their room, no pointers: `docs/re/text.md` TCCMN paragraph): rewrite the records
+     (ability records: name padded to even + 20 bytes, walked in order by TACT into RAM table 0x800D9764; map
+     records: u16 offset table + name + 12 bytes) with longer names, or repoint TACT's RAM table name pointers.
+     Check the decompressed size still fits its load buffer (0x800C0468, inside TACT's BSS) and the LZD its sectors.
+  2. Warp one scene per grown overlay on the build (`warp.py SCENE --build`): EVENT (any event), ZMAP (map menu
+     道具 list), KAKU (battle_e_kaku), TACT (battle_n_move 方術/道具) — the loader must take the longer files, and
+     relocated strings must show. Then disc 2/3 builds.
+  3. Then the items below (Session 31 details: talisman count digit, 周目 "Run 2"
   reorder, save slot "Castles %02d", Biwajima map labels, TACT △・□ widen, ZMAP `、` separator check; Session 30:
   軍団情報/隊長情報 name (7) and class (9) field relayout), then the build lint/romdiff green
   (`references/pipeline.md` §Checks). Every script edit after phase 6 costs its chapter its story verdict:
