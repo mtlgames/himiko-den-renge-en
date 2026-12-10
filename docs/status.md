@@ -2,7 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; session 48).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; KAKU duel HUD art KSSTATE/KSSTATE2 status/KSP000; session 49).
+- **Session 49 (phase 8):** KAKU duel HUD art English in data (D23, glossary): KSSTATE (気 tab SP, コンボ可
+  COMBO OK, 小中大 S/M/L twice, 防/攻 shield/sword icons at the stance bar, 9 status cells FAST/SLOW/SP+/SP-/
+  ATK+/ATK-/DEF+/DEF-/SEAL, 気力不足！ Low Spirit!, 斬 SLASH, red 〇..九 -> 0..9, command menu ATTACK..RETREAT),
+  KSSTATE2's 9 glowing status kanji (same set), KSP000 spell labels (遅早元疲禁攻防). `tools/gfx.py`: style m (own
+  3x5 pixel font `PIX`, ground from the rect's border, `[`/`]` = shield/sword icons), style a (b with the border
+  ground), and VLZ rendering with `clear0` (index 0 is see-through in KAKU: a cleared rect on it is lettered over
+  black and stays index 0; index 0 is never the ink). Left Japanese in KSSTATE: まえ/うしろ (row tags at
+  64..94,127..133, ~10 + 21 px: needs the KAKU sprite rects or an in-game sighting to size "FRONT"/"BACK").
+  Polish: combo numerals 0 and 4 took an orange highlight (others red); KSSTATE2 status glow colours flattened to
+  white. **Parked, not in the build (open bug 3):** a build with these rows (and `clear0=True`) lost the whole duel
+  HUD in game (`warp.py game_over --build --frames 27400 --shot-every 200 --as kaku_s49`: f26400+ no panels, SP,
+  bars; f27200 an opaque blue-grey block = index 0's CLUT colour 0x4188 drawn solid), where the s48 build (KSSTATE2
+  plates only) drew it (`go_dense` f27200). All three files shrank (KSSTATE 23864 -> 17755, KSSTATE2 22594 ->
+  17694, KSP000 8848 -> 6042), so not a buffer overflow. The rows are in `gfx/vlz_pending.tsv` (whole vlz.tsv with
+  them; the build reads only `gfx/vlz.tsv`), and `vlz_render` passes `clear0=False`: the build is back to s48's
+  bytes (KSSTATE2 22594). build/ was built WITH the parked rows: rebuild before any warp.
+- **Resume here (phase 8, session 50+):** (1) open bug 3: find why KAKU drops the HUD. Leads: index 0 is not
+  see-through by CLUT (KSSTATE's u16 0x18 != 0, clut[0] = 0x4188), so transparency must come from the VLZ3 STP data
+  `vlz_image` leaves out, or from how KAKU uploads the sheet (its own copy of the decoder? a fixed packed size or
+  block count read from the header?); add one sheet at a time (KSP000 first, smallest; then KSSTATE without
+  clear0; then clear0) and warp `game_over --build --frames 27400` after each; compare VRAM with a `ppudump`-style
+  probe if needed. Then size まえ/うしろ, take `docs/screenshots/phase8/kaku_hud.png` (f27000 crop 0,150,320,90 zoom 3) and shots of the command menu / status popups. (2)-(4) as in session
+  48's Resume below (game-over cards, rest of VLZ: ZMAP/ETC.DAT, PUPPET, EVENT.BIN 枚; TACT seal screen; tour).
 - **Session 47 (phase 8):** **VLZ encoder** `tools/vlzenc.py` (format read from EXE 0x8001B330: `docs/re/graphics.md`
   §VLZ format; Python decoder matches the EXE; all 770 disc-1 VLZ blocks re-encode to the same pixels/CLUT, never
   larger, same history length; `tests/test_vlz.py`). Group `vlz` in `tools/gfx.py` (`gfx/vlz.tsv`: file, hex offset +
@@ -673,6 +696,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
   2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
+  3. KAKU duel HUD vanishes when KSSTATE/KSP000 (and KSSTATE2 with clear0) are relettered: Session 49, rows
+     parked in `gfx/vlz_pending.tsv`.
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;

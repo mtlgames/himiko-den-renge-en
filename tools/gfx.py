@@ -241,7 +241,58 @@ def names_blocks(chm):
 # set along the box's height and turned to read top to bottom, for 180's white-on-dark columns (翌日 caption, N3));
 # g = w whose mask also takes the grey antialias (unsaturated from lum 56), for the game-over paragraphs (VLZ group)
 # over dark red art with no grey of its own (not over the brown 滅/失 kanji); e = b whose ground is the commonest
-# colour on the erase rect's border, for a label with no plate whose ink fills most of the rect (KSSTATE2 消耗率).
+# colour on the erase rect's border, for a label with no plate whose ink fills most of the rect (KSSTATE2 消耗率);
+# m = b whose ground is taken from the rect's border (as e), set in the 3x5 pixel font PIX (crisp, no antialias),
+# for cells too small for the TTF faces (KAKU duel HUD
+# status cells 16x16, command menu rows 8 px; '[' / ']' draw the shield / sword icons that stand for 防 / 攻);
+# a = b whose ground is taken from the rect's border (as e), for a label half over the see-through ground (KSSTATE
+# 小中大 on the wooden wedges).
+
+# 3x5 capitals and digits (own design), a few wider letters and two 7-row icons; '#' = ink.
+PIX = {c: rows.split() for c, rows in {
+    "A": ".#. #.# ### #.# #.#", "B": "##. #.# ##. #.# ##.", "C": ".## #.. #.. #.. .##", "D": "##. #.# #.# #.# ##.",
+    "E": "### #.. ##. #.. ###", "F": "### #.. ##. #.. #..", "G": ".## #.. #.# #.# .##", "H": "#.# #.# ### #.# #.#",
+    "I": "# # # # #", "J": "..# ..# ..# #.# .#.", "K": "#.# #.# ##. #.# #.#", "L": "#.. #.. #.. #.. ###",
+    "M": "#.# ### #.# #.# #.#", "N": "#..# ##.# #.## #..# #..#", "O": ".#. #.# #.# #.# .#.",
+    "P": "##. #.# ##. #.. #..", "Q": ".#. #.# #.# ##. .##", "R": "##. #.# ##. #.# #.#", "S": ".## #.. .#. ..# ##.",
+    "T": "### .#. .#. .#. .#.", "U": "#.# #.# #.# #.# ###", "V": "#.# #.# #.# #.# .#.", "W": "#.# #.# #.# ### #.#",
+    "X": "#.# #.# .#. #.# #.#", "Y": "#.# #.# .#. .#. .#.", "Z": "### ..# .#. #.. ###",
+    "0": "### #.# #.# #.# ###", "1": ".#. ##. .#. .#. ###", "2": "##. ..# .#. #.. ###", "3": "##. ..# .#. ..# ##.",
+    "4": "#.# #.# ### ..# ..#", "5": "### #.. ##. ..# ##.", "6": ".## #.. ### #.# ###", "7": "### ..# .#. .#. .#.",
+    "8": "### #.# ### #.# ###", "9": "### #.# ### ..# ##.", "+": "... .#. ### .#. ...", "-": "... ... ### ... ...",
+    "!": "# # # . #", ".": ". . . . #", " ": ".. .. .. .. ..",
+    "[": "####### #.....# #.###.# #.###.# .#.#.#. ..#.#.. ...#...",
+    "]": ".....## ....### ...###. #.###.. .###... ..#.... .#.#...",
+}.items()}
+
+
+def pixel_text(lines):
+    """Coverage (0/1 float array) of `lines` in PIX, 1 px between letters and between lines, lines centred."""
+    import numpy as np
+    ims = []
+    for line in lines:
+        glyphs = [PIX[c] for c in line.upper()]
+        h = max(len(g) for g in glyphs)
+        w = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
+        im = np.zeros((h, w))
+        x = 0
+        for g in glyphs:
+            top = (h - len(g)) // 2 if len(g) > 5 or h == 5 else h - len(g)  # icons centred, letters on the baseline
+            for yy, row in enumerate(g):
+                for xx, ch in enumerate(row):
+                    if ch == "#":
+                        im[top + yy, x + xx] = 1
+            x += len(g[0]) + 1
+        ims.append(im)
+    w = max(i.shape[1] for i in ims)
+    out = np.zeros((sum(i.shape[0] for i in ims) + len(ims) - 1, w))
+    y = 0
+    for i in ims:
+        x = (w - i.shape[1]) // 2
+        out[y:y + i.shape[0], x:x + i.shape[1]] = i
+        y += i.shape[0] + 1
+    return out
+
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
@@ -375,9 +426,13 @@ def letter_card(img, piece, ink=None):
     vert = piece["style"] in ("v", "u", "q")  # set along the box's height, turned to read top to bottom
     fw, fh = (bh, bw) if vert else (bw, bh)
     low = 8 if piece["style"] == "u" else 9   # the boss plates' 24 px columns take two lines only at 9
-    t = fit(piece.get("lines") or piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], low, -1),
-            gap=-2 if text_card else 0, just=just, wrap=piece["style"] == "s")
-    cov = np.asarray(t.im, float) / 255
+    if piece["style"] == "m":
+        cov = pixel_text(piece["en"].split("/"))
+        assert cov.shape[1] <= bw and cov.shape[0] <= bh, ("does not fit", piece["en"], cov.shape, piece["box"])
+    else:
+        t = fit(piece.get("lines") or piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], low, -1),
+                gap=-2 if text_card else 0, just=just, wrap=piece["style"] == "s")
+        cov = np.asarray(t.im, float) / 255
     if vert:
         cov = np.rot90(cov, -1)
     th, tw = cov.shape
@@ -385,7 +440,7 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if text_card:                             # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "s", "d", "b", "q", "e", "r", "i", "n", "v", "c"):  # no rim: `ink` on the ground
+    if piece["style"] in ("t", "s", "d", "b", "q", "e", "r", "i", "n", "v", "c", "m", "a"):  # no rim: `ink` on ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -416,9 +471,11 @@ def render_card_image(blob, pieces):
     return w, h, mode, clut, render_card_pixels(idx, clut, pieces)
 
 
-def render_card_pixels(idx, clut, pieces):
+def render_card_pixels(idx, clut, pieces, clear0=False):
     """New indices (h x w uint8) of the image `idx` (CLUT `clut`, PS1 15-bit words) with every piece erased and
-    lettered: the cards renderer for any decoded image (DVE cards, VLZ images)."""
+    lettered: the cards renderer for any decoded image (DVE cards, VLZ images). clear0: index 0 is see-through (VLZ
+    sprite sheets: KAKU draws it transparent, whatever its CLUT word): a cleared rect whose ground is index 0 is
+    lettered over black, so the antialias edges go dark rather than toward index 0's colour, and stays index 0."""
     import numpy as np
     h, w = idx.shape
     pal = np.array([_rgb(c) for c in clut], np.uint8)
@@ -429,7 +486,7 @@ def render_card_pixels(idx, clut, pieces):
     pastes = [p for p in pieces if p["style"] == "p"]
     pieces = [p for p in pieces if p["style"] != "p"]
     for p in pieces:
-        if p["style"] in ("t", "s", "b", "q", "e"):
+        if p["style"] in ("t", "s", "b", "q", "e", "m", "a"):
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
@@ -438,15 +495,15 @@ def render_card_pixels(idx, clut, pieces):
     ink = None
     bgs = []                                  # (rect, background index) of each cleared rect
     for p in pieces:
-        if p["style"] not in ("t", "s", "b", "q", "e"):
+        if p["style"] not in ("t", "s", "b", "q", "e", "m", "a"):
             continue
         x, y, ww, hh = p["erase"]
         sub = idx[y:y + hh, x:x + ww]
-        if p["style"] == "e":                 # the ground on the rect's border (the ink fills most of the rect)
+        if p["style"] in ("e", "m", "a"):     # the ground on the rect's border (the ink fills most of the rect)
             sub = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
         vals, cnt = np.unique(sub, return_counts=True)
         bg = vals[cnt.argmax()]               # the rect's own ground (b plates sit on art)
-        img[y:y + hh, x:x + ww] = pal[bg]
+        img[y:y + hh, x:x + ww] = (0, 0, 0) if clear0 and bg == 0 else pal[bg]
         bgs.append((p["erase"], bg))
     if clear.any():
         sub = rgb[clear].astype(int)
@@ -456,10 +513,12 @@ def render_card_pixels(idx, clut, pieces):
     for p in pieces:
         x, y, ww, hh = p["erase"]
         sub = rgb[y:y + hh, x:x + ww].reshape(-1, 3).astype(int)
+        if clear0:                            # index 0 is see-through, never the ink
+            sub = sub[idx[y:y + hh, x:x + ww].reshape(-1) != 0]
         pink = ink
         if p["style"] in ("d", "n", "v"):     # the darkest colour of the Japanese ink
             pink = tuple(sub[sub.sum(axis=1).argmin()])
-        if p["style"] in ("b", "q"):          # the brightest colour of the Japanese ink (coloured plates)
+        if p["style"] in ("b", "q", "m", "a"):  # the brightest colour of the Japanese ink (coloured plates)
             pink = tuple(sub[sub.sum(axis=1).argmax()])
         if p["style"] == "e":                 # the commonest colour that is not the ground
             g = pal[next(b for r, b in bgs if r == p["erase"])].astype(int)
@@ -484,7 +543,8 @@ def render_card_pixels(idx, clut, pieces):
     new = quantize(img, clut, used)
     for (x, y, ww, hh), bg in bgs:
         reg = new[y:y + hh, x:x + ww]
-        reg[(img[y:y + hh, x:x + ww] == pal[bg]).all(axis=2)] = bg
+        ground = (0, 0, 0) if clear0 and bg == 0 else pal[bg]
+        reg[(img[y:y + hh, x:x + ww] == ground).all(axis=2)] = bg
     # pixels nothing touched keep their original index (quantize could pick a twin colour)
     touched = mask.copy()
     for p in pieces:
@@ -563,7 +623,8 @@ def vlz_render(blob, pieces):
     """New VLZ block: the image relettered with the cards renderer, encoded on the original header and CLUT."""
     import vlzenc
     _w, _h, idx, clut = vlz_image(blob)
-    new = render_card_pixels(idx, clut, pieces)
+    # clear0=True is parked with gfx/vlz_pending.tsv (status session 49: the KAKU HUD broke in game with it)
+    new = render_card_pixels(idx, clut, pieces, clear0=False)
     return vlzenc.encode(blob, new.tobytes())[0]
 
 
