@@ -380,7 +380,8 @@ def text_rows():
                 continue
             for k, jp in enumerate(e["jp"].split("\n") if group == "choice" else [e["jp"]]):
                 en = e.get("en", "").split("\n")[k] if group == "choice" and e.get("en") else e.get("en", "")
-                rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, jp, en))
+                rows.append((e["id"] + (f"#opt{k}" if group == "choice" else ""), group, eve_drawn(jp),
+                             eve_drawn(en)))
     groups = load_groups()
     for _, e in bin_entries():
         # tty (printed to the TTY only, like op F5), debug, nontext: never drawn (NOT_DRAWN)
@@ -395,6 +396,14 @@ def as_drawn(s):
     descriptions, TACT messages), a pad-button icon `{10}`-`{13}` takes one full-width cell, `{wait}` (0x15, wait
     for a button) takes none."""
     return re.sub(r"\{1[0-3]\}", "＊", s.replace("{0A}", "\n").replace("{wait}", ""))
+
+
+def eve_drawn(s):
+    """An event line as the window draws it: `{wait}` (0x15) ends the box, so the next box starts a new row; a
+    pad-button icon `{10}`-`{13}` takes one full-width cell; other codes ({09}) draw nothing (as tools/batches.py
+    counts them)."""
+    s = re.sub(r"\{1[0-3]\}", "＊", s.replace("{wait}", "\n"))
+    return re.sub(r"\{[^{}\n]*\}", "", s).rstrip("\n")
 
 
 def esc(s):

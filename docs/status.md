@@ -14,6 +14,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `INSERT_BINS=EVENT,ZMAP,TACT,KAKU,EXE python -X utf8 build.py --disc 1` builds and passes the smoke boot.
 - **Resume here (phase 7):**
   1. (done s35) TCCMN; 2. (done s35) overlay warps on the build, disc 2/3 builds.
+  **Box gate** (`tools/boxes_text.py check`): event rows now count `{wait}` as a box break (it counted it as 6
+  letters: 7350 false overflows); left: `info_name` (25 over 7) and `info_class` (20 over 9) = the D15 relayout.
+  **軍団情報 row drawer** (ZMAP 0x800B07D8.., draw call 0x8009CDA0(x, y, str, a3, [sp+0x10])): row 1 general name
+  at (x+0x28, y+3) from army table 0x80053778 + id*0x38 (+0 name ptr), troop slot 1 class (+0x0C id -> table
+  0x80053F58 + id*16, word 0) at (x+0x54, y+5), its count at (x+0x8E, y+5) (0x8009383C/40), row 2 (y + 0x13) slot
+  2 (+0x0D) class at x+0x54 or `－－－－` (0x80093844) and count at x+0x8E. Row 2 left of x+0x54 is empty; the row
+  panel is a textured sprite (dark field bars), so widening means graphics. Seen on the build:
+  `work/qa/warp/s35_info_build` p29 ("Kiyomizu" runs into "Thief"), p34 (隊長情報: name fits, class 9 to `Lv`).
+  Candidate: name alone on row 1 (17 cells to the count), slot classes on row 2 / a third row, or move `Lv` right on
+  隊長情報 (~3 cells free). Pick one, patch (tools/asm), `--qa` shot, then set boxes.tsv budgets.
   3. The items below (Session 31 details: talisman count digit, 周目 "Run 2"
   reorder, save slot "Castles %02d", Biwajima map labels, TACT △・□ widen, ZMAP `、` separator check; Session 30:
   軍団情報/隊長情報 name (7) and class (9) field relayout), then the build lint/romdiff green
