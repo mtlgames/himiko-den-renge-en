@@ -2,14 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (story pass: 120/120 chapters reviewed, every Important fixed (b199-b206);
-  story Minors polish batches b207-b292 being translated).
+- **Phase:** 6. Translate in progress (story pass: every Important fixed (b199-b206), story Minors polished
+  (b207-b292, merged, polish.md all ticked); second story review of the 116 changed chapters running).
 - **Resume here (session 33):**
-  1. Story Minors polish: `docs/polish.md` §Story pass lists each report; `polish.py prep` made b207-b292 (one
-     per chapter, its `_pN` parts together, disc-2 copies included). `polish.py dispatch b207 .. b292 --jobs 3`
-     (resumes: passing batches are skipped; log `work/logs/polish-dispatch-s33.log`). Then `batches.py check`
-     and `merge bNNN --overwrite --no-copies` for each, tick the polish.md lines (`fixed in bNNN`).
-  2. Then check disc drift (EVENT1/EVENT2 same-file lines with the same JP and neighbours must keep the same
+  1. Done: story Minors polish b207-b292 (one batch per chapter, `_pN` parts together, disc-2 copies included),
+     1242 lines merged, every polish.md line ticked.
+  2. Disc drift is 0 after the merge (check again after each fix batch) (EVENT1/EVENT2 same-file lines with the same JP and neighbours must keep the same
      English; b204 had missed 37 disc-2 copies at shifted offsets, fixed in b205, and `polish.py fix`/`prep` now
      add them).
   3. `pairs.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`;
