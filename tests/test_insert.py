@@ -1,4 +1,5 @@
 """Inserter: rebuilt EVE files keep every op and jump, and each bank reference yields the right line."""
+import struct
 import sys
 from pathlib import Path
 
@@ -15,6 +16,21 @@ TREE = ROOT / "work/build/disc2/tree"
 def test_paged_clears_after_mid_wait():
     assert insert.paged(insert.encode_en("A.{wait}B{wait}")) == b"A.\x15\x0cB\x15"
     assert insert.paged(b"A\x15\x0cB\x15") == b"A\x15\x0cB\x15"
+
+
+def test_zmap_plates_fit_english_names():
+    assert insert.cells(b"Kutani\0") == 6 and insert.cells("九峪".encode("cp932") + b"\0x") == 4
+    if not (TREE / "ZMAP.BIN").exists():
+        pytest.skip("disc 2 not unpacked")
+    orig = (TREE / "ZMAP.BIN").read_bytes()
+    assert insert.zmap_plates(orig, orig) == orig  # the original's sizes already fit its kanji
+    new = bytearray(orig)
+    rec = insert.PLATE_TABLE - 0x800911B0
+    ptr = struct.unpack_from("<I", new, rec)[0] - 0x800911B0
+    new[ptr:ptr + 7] = b"Kutani\0"
+    out = insert.zmap_plates(orig, bytes(new))
+    assert out[rec + 8] == 3 and out[rec + 9] == 3  # name 2 -> 3 (36 px), reading stays 3
+    assert sum(a != b for a, b in zip(out, new)) == 1
 
 
 def test_encode_en():

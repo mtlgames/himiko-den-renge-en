@@ -109,6 +109,11 @@
   (0x8002FE64, a2 = 0x15) into the save header at 0x80085445; the list draws it into the 23 spaces of
   `%1d<23 spaces>Lv%02d %02d:%02d` (EXE 0x80010E58). "Castles %02d" needs 26: it stays "C%02d" (status.md).
 - **、 separator** (ZMAP@80091C5C) is ", ": the same 2 bytes, so no buffer can overflow.
+- **Name plates** (session 55): ZMAP name records at 0x800C90DC, 12 bytes each (u32 name, u32 kana reading, u8 name
+  plate size, u8 reading plate size, in 12 px units; 0-35 generals, 37-65 castles, 68-75 places). The drawers at
+  ZMAP 0x80095D50 (reading instead when 0x800C1D7C is set), 0x800969B4, 0x800973A4 (portrait label), 0x80097894
+  draw the text at x - size*6 and the plate as size*12 px plus 8 px caps. `insert.zmap_plates` sets both sizes
+  from the English widths (never below the original's), so "Kutani" no longer runs off its 24 px plate.
 - **Battle-name plate** (TCCMN map records): sized to the name; 14 cells end just before the PUSH START plate,
   16 overlap it (`docs/screenshots/phase7/tact_map_14.png`). PUSH START's x is not an immediate in TACT's code
   nor a (x, y) halfword pair in its data.

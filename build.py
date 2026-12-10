@@ -98,6 +98,8 @@ ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
                            (0x800B0014, 4), (0x800B0514, 4), (0x800B055C, 4), (0x800AEED4, 4), (0x800AEF34, 4),
                            (0x800AF3A0, 4), (0x800AF3EC, 4), (0x800AF44C, 4),
                            (0x800D5800, 0x100)]}   # cap_panel/sol_panel past ZMAP's end (insert.GROW_LIMIT ZMAP)
+import insert as _insert  # noqa: E402
+ASM_RANGES["ZMAP.BIN"][-1:-1] = _insert.plate_spans()  # name record plate sizes (insert.zmap_plates); stub stays last
 
 
 def verify_bins(disc, tree, out, logs=None):
@@ -187,6 +189,7 @@ def patches(disc):
     out, logs = insert.eve_patches(disc, tree_of, MODE, OVERRIDES), {}
     out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES, logs=logs))
     out.update(asm(disc, tree, out))
+    out["ZMAP.BIN"] = insert.zmap_plates((tree / "ZMAP.BIN").read_bytes(), out["ZMAP.BIN"])
     import gfx
     out.update(gfx.patches(disc, tree, out))
     verify_bins(disc, tree, out, logs)

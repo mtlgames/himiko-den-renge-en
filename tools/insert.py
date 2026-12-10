@@ -598,6 +598,45 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None, logs=No
     return out
 
 
+# ZMAP name records (docs/re/engine.md §Name plates): 12 bytes each from 0x800C90DC, u32 name, u32 kana reading, u8
+# name plate size, u8 reading plate size (12 px units). Records 0-35 generals, 37-65 castles, 68-75 places. Four
+# drawers (ZMAP 0x80095D50, 0x800969B4, 0x800973A4, 0x80097894) centre the name at x - size*6 and draw the plate
+# size*12 px plus 8 px caps, so a size left at the kanji count cut "Kutani" to "Kutan" under the portrait.
+PLATE_TABLE, PLATE_RECORDS = 0x800C90DC, 76
+
+
+def cells(raw):
+    """Half-width cells of an encoded string up to its NUL: ASCII and half-width kana 1, Shift-JIS 2."""
+    n = i = 0
+    while i < len(raw) and raw[i]:
+        wide = 0x81 <= raw[i] <= 0x9F or 0xE0 <= raw[i] <= 0xFC
+        n, i = n + (2 if wide else 1), i + (2 if wide else 1)
+    return n
+
+
+def plate_spans():
+    """ZMAP RAM addresses (start, length) of every record's two size bytes."""
+    return [(PLATE_TABLE + 12 * k + 8, 2) for k in range(PLATE_RECORDS)]
+
+
+def zmap_plates(orig, new, base=0x800911B0):
+    """ZMAP.BIN `new` with each name record's plate sizes set from its (English) strings: ceil(cells / 2), never
+    below the original's. Checks the table is where it was found (record 0 = 九峪 / クタニ, size 2 / 3)."""
+    at = lambda a: a - base  # noqa: E731
+    if orig[at(PLATE_TABLE) + 8:at(PLATE_TABLE) + 10] != b"\x02\x03":
+        raise SystemExit("zmap_plates: ZMAP name records not at 0x800C90DC")
+    out = bytearray(new)
+    for k in range(PLATE_RECORDS):
+        rec = at(PLATE_TABLE + 12 * k)
+        for field in range(2):
+            ptr = struct.unpack_from("<I", out, rec + 4 * field)[0]
+            if not base <= ptr < base + len(out):
+                continue
+            need = (cells(out[at(ptr):at(ptr) + 64]) + 1) // 2
+            out[rec + 8 + field] = max(orig[rec + 8 + field], need)
+    return bytes(out)
+
+
 def bin_allowed(disc, tree_of):
     """{disc path: [(lo, hi) file-offset spans]} where bin_patches may change bytes (decompressed for LZD files):
     each string's room, every reference word (ptr word, lui and its low half, `exe:` words in the EXE), the room

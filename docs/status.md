@@ -2,7 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 54: gate 26 not ok).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 55: gate 14 not ok).
+- **Session 55 (phase 8):** (1) Re-toured the s54 fixes (c_14_2, c_15_2, evmode3, fie_c_02/04/05_2): all ok.
+  (2) **"Kutan" fixed:** ZMAP name records carry a plate size byte (docs/re/engine.md §Name plates), still the kanji
+  count; `insert.zmap_plates` (called in `build.patches`, spans in `build.ASM_RANGES`, test in test_insert) sets it
+  from the English. menu_map_train, battle_skill, fie_c_04_2, menu_map_ring re-toured: ok. (3) Not bugs, in
+  `work/qa/verdicts/recheck_2.tsv`: c_22_2 (1 px glyph bearing), menu_map_turn (the advisor line shows at f5040
+  and the route dismisses it: `docs/screenshots/phase8/turn_advisor.png`), game_over/vqa_9 (滅 watermark kept, D26).
+  (4) **Staff-roll yellow band** (company headings): a fixed glow at x 196-235 in both builds; the original gives
+  long company names (無錫馬良動画有限公司 slot 270, 東京アニメーションセンター 294) **no** glow. Fix to do: drop the
+  glow for English company lines wider than the band (Group TAC Digital Lab 315/355, Takahashi Production T2 Studio
+  323/362, Music Production Support, Concept, Original Story & Scenario). The per-line glow flag is not found yet:
+  STAFF.BIN holds no u16 slot list (searched slot, slot-29/-30); next, watch the CHM slot reads or the glow
+  sprite's caller under `--debugger` on e_00_h03 (~f42900). Gate `vqa.py check`: **14 not ok** (8 red 対, 3 staff
+  band, menu_save title, omake_0 + title FMV credits). Check green (72 tests), smoke ok.
 - **Session 54 (phase 8):** (1) **Heart Mirror title plate** found: `PUPPET/HMK_SIN.VLY` (plate at 48..120, 208..224
   of the 672x232 sheet, beside the arrow buttons), row in `gfx/vlz.tsv`. Style a/t/b grew the file by ~212 bytes and
   `verify_vlz` refuses growth; style h (pixel caps "HEART MIRROR") encodes 76 bytes smaller. (2) ZMAP@80093870
@@ -51,8 +64,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   are written as ok in `work/qa/verdicts/recheck_1.tsv`, so 33 remain (`work/qa/issues2.txt`). Strip plates
   reworded after it (gfx/cards.tsv, preview checked, not yet re-toured): 163 "Kyushu Occupiers" (was "Occupation
   Army"), 180 "Next day, / the Kukone army / found Tenmoku / gone.".
-- **Resume here (phase 8, session 55+):** done in s54: strip_163/180 re-run (ok), Heart Mirror title, 重丘城,
-  "Enemy Units". Remaining as below. (1) Re-run anything fixed next (`warp.py
+- **Resume here (phase 8, session 56+):** done in s54/s55: strip_163/180, Heart Mirror title, 重丘城, "Enemy
+  Units", "Kutan" plate, c_22_2 / menu_map_turn / 滅 (not bugs or D26). Left: the 14 in Session 55 (4); the
+  items below that name them are the open ones. (1) Re-run anything fixed next (`warp.py
   <scenes> --build --root tour --jobs 3`, batches that end within 10 min: the e_00_* endings are 48000 frames),
   `vqa.py sheets <scenes>`, `vqa.py init`, `vqa.py todo`, `vqa.py run <new chunks>`, then `vqa.py check` until it
   exits 0. Open issues still to fix: **save title** 会議 / 城 in the save list (stress card; make a save in the
