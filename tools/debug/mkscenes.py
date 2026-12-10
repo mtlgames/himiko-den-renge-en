@@ -27,7 +27,7 @@ HAND = [
 # it wants; from a warp it takes the 648 (DISC 3) branch, whose op at 0x4F (89 88 02) is patched to show N. Used for
 # cards whose own scene is hard to reach: the ZMAP1 tutorial ones (army 665-667, HUD 230/231) stall the emulator
 # when its sections are called straight from a warp.
-for _h in (646, 647, 142, 143, 230, 231, 238, 240, 665, 666, 667):
+for _h in (646, 647, 142, 143, 230, 231, 238, 240, 665, 666, 667, 649, 653, 660, 239):
     HAND.append((f"evcg_{_h}", 1, 0, "OMAKE_B", "", 12000, f"s0x4F=89{_h & 0xFF:02X}{_h >> 8:02X}", "", "",
                  f"OMAKE_B patched to show EVCGDATA entry {_h}"))
 # EVENT.BIN sub-screens: its mode byte 0x80060119 picks the handler (docs/re/flow.md); blank card in slot 1.

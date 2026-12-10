@@ -213,7 +213,9 @@ def names_blocks(chm):
 # the ink is the commonest bright colour (white, the yellow cursor word, grey), no rim; x = pale ink, not red or
 # orange, with its dark outline, over a flame: the ink is its commonest colour, dark rim; n = black ink on a wooden
 # plate: only near-black pixels are inpainted (the wood is dark too), the ink is the darkest colour there, no rim;
-# v = n set along the box's height and turned to read top to bottom, for the vertical plates of the omake menu).
+# v = n set along the box's height and turned to read top to bottom, for the vertical plates of the omake menu;
+# c = coloured ink on wood (blue, green or deep red, told from the orange wood by hue): the ink is its commonest
+# colour, no rim, e.g. the coloured 一二三 marks of 239).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
@@ -268,8 +270,11 @@ def text_mask(rgb, rect, style="w", grow=2):
         core, grow = core | (near & (lum < 48)), 1
     if style == "o":                        # white ink with a thick black outline on dark art
         core, grow = core | (lum < 36), 1
-    if style in ("n", "v"):                 # black ink on a wooden plate (the wood itself is lum 48-120)
-        core, grow = lum < 40, 1
+    if style == "c":                        # coloured ink on wood, told from the orange wood by hue (sat overlaps)
+        r, g, b = sub[..., 0], sub[..., 1], sub[..., 2]
+        core, grow = (b > r) | (g > r) | (r - g >= 90), 2   # 1 left a blue/green speck by the 1 and 2
+    if style in ("n", "v"):                 # black ink on a wooden plate (the wood itself is lum 48-120); grow 2:
+        core, grow = lum < 40, 2            # with 1 the grey antialias of 夏 stayed as a ghost stroke (card 649)
     if style == "k":
         core |= lum < 56
     m = np.zeros(rgb.shape[:2], bool)
@@ -349,7 +354,7 @@ def letter_card(img, piece, ink=None):
     y0 = by + (bh - th) // 2
     if piece["style"] == "t":                 # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "d", "b", "r", "i", "n", "v"):  # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "d", "b", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -416,6 +421,10 @@ def render_card_image(blob, pieces):
             core = sub[(sub.max(axis=1) >= 150) & (sub.max(axis=1) - sub.min(axis=1) >= 100)
                        & (sub[:, 2] < sub[:, :2].max(axis=1))]
             vals, cnt = np.unique(core, axis=0, return_counts=True)
+            pink = tuple(vals[cnt.argmax()])
+        if p["style"] == "c":                 # the commonest colour of the coloured ink (same hue test as text_mask)
+            r, g, b = sub[:, 0], sub[:, 1], sub[:, 2]
+            vals, cnt = np.unique(sub[(b > r) | (g > r) | (r - g >= 90)], axis=0, return_counts=True)
             pink = tuple(vals[cnt.argmax()])
         if p["style"] in ("i", "x"):          # the commonest bright colour (the text's own: white, yellow, grey)
             keep = sub.max(axis=1) >= 100
