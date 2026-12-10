@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 58: staff glow fixed, gate 2 not ok: opening FMV credits x2).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: inkbox on choice boxes, text coverage, s51 leftovers).
+- **Session 59 (phase 8):** **Opening movie credits in English** (`tools/fmv.py`, `gfx/fmv.tsv`, docs/re/graphics.md
+  §Opening movie credits): all 8 cards of `MOVIE/HMM_20.STR` (V1-V4 drifting vertical cards, H1-H4 blocks)
+  inpainted and re-lettered, 470 frames re-encoded by jPSXdec, held by `fmv.verify` in `build.verify_bins`, cached
+  in `work/fmv/cache/` (Java/jPSXdec/OpenCV only needed when the tsv, script or fonts change; `pip install
+  opencv-python-headless`). New test `tests/test_fmv.py`. title + omake_0 re-toured and reviewed ok; H1-H4 (past
+  the tour's end) shot in game, `docs/screenshots/phase8/fmv_credits.png`, review agent ok after fixes (leftover
+  ー strokes, logo-mark bleed, H1 label on bright leaves, H2 near the right edge). Gate `vqa.py check`: 859 sheets,
+  **0 not ok**. Check green (75 tests), smoke ok, build disc 1 track 1 sha1 8b0b5db7.
+  **Resume here:** the rest of the Session 56+ Resume list below: (2) inkbox on choice boxes, (3) text coverage,
+  (4) the s51 leftovers. Then the phase-8 done-when (stress saves' menu sheets, textcover.py) and phase 9.
 - **Session 58 (phase 8):** (1) **Staff-roll glow fixed:** the per-line glow is a type byte in STAFF.BIN's line
   table (0 name, 1 section, 2 heading, 3 company) picking a strip of `STAFF_BG.DVE`; `gfx.glow_patch` widens the
   green and yellow strips to x 6-185 (docs/re/graphics.md §Credits, Glows). e_00_h03/h04 re-toured, 14/14 ok.
@@ -10,10 +20,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (2) **Opening FMV credits (the last 2 gate issues, title/vqa + omake_0/vqa): researched, not fixed.** They are in
   `MOVIE/HMM_20.STR` (disc 1 only); cards, frame ranges, English, the verified jPSXdec export/replace commands and
   the plan are in docs/re/graphics.md §Opening movie credits. jPSXdec v2.0 is unpacked in `tools/jpsxdec/`
-  (gitignored), Java 17 in `~/.jdks/`. **Resume here:** write `tools/fmv.py` + `gfx/fmv.tsv` per that plan, hook it
-  into build.py with its verify, re-tour `title` and `omake_0` (+ `tour_jp` unchanged), `vqa.py sheets/init/todo/
-  run/check` until it exits 0. Then the rest of the Session 56+ Resume list below: (2) inkbox on choice boxes,
-  (3) text coverage, (4) the s51 leftovers.
+  (gitignored), Java 17 in `~/.jdks/`. (Done in session 59.)
 - **Session 57 (phase 8):** (1) **Duel intro 対 -> "VS"** (gfx group `versus`): a raw 48x48 4-bit image in
   TCCMN.LZD (docs/re/graphics.md §Duel intro 対), redrawn by `gfx.versus_patch` over the text build's TCCMN,
   span allowed in `build.verify_bins`, tested in test_gfx. Shot `docs/screenshots/phase8/duel_versus.png`. New probe

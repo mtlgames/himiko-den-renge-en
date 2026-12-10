@@ -135,6 +135,10 @@ def verify_bins(disc, tree, out, logs=None):
             import gfx
             errs += [f"disc{disc} {b}" for b in gfx.verify(rel, (tree / rel).read_bytes(), new)]
             continue
+        if rel == "MOVIE/HMM_20.STR":  # opening movie credits re-encoded (tools/fmv.py): video chunks of its frames
+            import fmv
+            errs += [f"disc{disc} {b}" for b in fmv.verify((tree / rel).read_bytes(), new)]
+            continue
         if rel == gfx.STAFF_BG:  # staff-roll heading glows widened (gfx.glow_patch)
             errs += [f"disc{disc} {b}" for b in gfx.verify_glow(rel, (tree / rel).read_bytes(), new)]
             continue
@@ -197,6 +201,9 @@ def patches(disc):
     out["ZMAP.BIN"] = insert.zmap_plates((tree / "ZMAP.BIN").read_bytes(), out["ZMAP.BIN"])
     import gfx
     out.update(gfx.patches(disc, tree, out))
+    if disc == 1:  # opening movie credits (tools/fmv.py, gfx/fmv.tsv)
+        import fmv
+        out[fmv.REL] = fmv.build((tree / fmv.REL).read_bytes())
     verify_bins(disc, tree, out, logs)
     return out
 

@@ -193,13 +193,26 @@ item 1 = XA), export `-x h.idx -i 0 -vf png -noaud -dir out` (10 s, `HMM_20.STR[
 (also `<partial-replace frame=".." tolerance=".." rect="x,y,w,h">` re-encodes only changed macroblocks). Tested on a
 copy: the file keeps its size and only that frame's ~9 sectors change. ffmpeg's psxstr demuxer needs 2352-byte
 sectors (add sync + header per sector) and is not needed.
-**Plan:** `tools/fmv.py` + `gfx/fmv.tsv` (card, frames, region, English lines): per frame, mask = bright
-low-saturation pixels in the card's region minus the logo, dilated 1 px; inpaint (cv2 TELEA) to a clean plate;
-track the text by fitting x(t) linear to the mask centroids of the solid frames; alpha(t) = projection of
-(frame - plate) on the key frame's; draw the English (PT Sans, white, ~8 px) at the tracked offset with alpha(t).
-Write the frames + XML, run jPSXdec on a copy of the original, cache it under `work/fmv/` keyed by the inputs'
-hash, `out["MOVIE/HMM_20.STR"]` in build.py, and verify: same size, XA sectors byte-identical, only video sectors
-of listed frames changed.
+**Done (session 59):** `tools/fmv.py` + `gfx/fmv.tsv` (one row per card: frames, search rect, logo keep rects,
+English area, drift s/d, font, lines). Pinned ranges (jPSXdec indices, fades included): V1 12-75, V2 60-120,
+V3 104-165, V4 150-206, H1 1140-1195, H2 1192-1253, H3 1254-1299 (hard cut in), H4 1300-1349. What worked:
+- Text = white top-hat (9x9) > 28, near-neutral (max-min < 32) and bright (> 110): the forest is green, so plain
+  "bright low-saturation" or a top-hat alone grab leaves and bark. Bracket strokes and the thin ー of vertical text
+  are dimmer: pixels lit in >= 70% of the solid frames (drift-compensated) within 5 px of the text join the mask.
+- Fades are too dim to detect alone over bark: the mask of a fading frame is the nearest solid frame's, moved by
+  the fitted drift (x linear in the frame, ~2 px/frame for V1-V3, 1.66 for V4), and the English alpha is the mean
+  top-hat under that predicted shape over the solid frames' (minus a floor of 6).
+- The logo (lit pixels of frame 8 inside the keep rects) is restored from frame 8 before inpainting; left as it
+  was, Japanese strokes crossing its side marks bled white into the fill.
+- English: PT Sans Bold 10 (H2 PT Sans Narrow Bold 10), white with a soft down-right shadow (holds over the bright
+  leaves); drifting cards drift with the Japanese, shifted as a whole to stay left of the logo. ゲーム演出 =
+  "Scene Direction", 発行 = "Published by" (company logos kept, D5).
+- jPSXdec `-replaceframes` re-encodes the 470 frames in ~15 s; 3545 video sectors change, XA audio untouched.
+  `fmv.verify` (build.verify_bins) holds it to that; the result is cached in `work/fmv/cache/<key>.STR` (key =
+  original + tsv + script + fonts), so builds need Java/jPSXdec/OpenCV (`pip install opencv-python-headless`) only
+  when one of those changes.
+- In game: scenes `title`/`omake_0` reach V1-V4; H1-H4 play at ~f14160-14880 of `warp.py title --frames 15100`.
+  Shot `docs/screenshots/phase8/fmv_credits.png` (review agent: ok).
 
 ## VLZ format and encoder (session 47, `tools/vlzenc.py`)
 
