@@ -2,7 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: starting (phase 7 done in session 38).
+- **Phase:** 8. QA in the emulator: starting (phase 7 done in session 38; its review fixed in session 39).
+- **Session 39 (phase-7 review, `.harness/reviews/himiko-den-renge-en-phase7.md`: all 6 Importants fixed):**
+  1. `%s` linted at its longest value: `docs/bin_vars.tsv` (castle 10 / name 12 / item 13, `batches.with_vars`,
+     used by `batches.py check` and `boxes_text.py`); a drawn `%s` with no row fails. 2. map_message measured
+     (`--qa ZMAP@800917B0`, warp `menu_map_train`): hard wrap after 32 cells, a 32-cell row + `\n` draws no blank
+     row -> budget 32 (`docs/screenshots/phase7/map_message_*.png`); castle panel plate grows to "Hisakajima
+     Unscouted" (21, warp `zmap3` **disc 3**) -> budget 21. 3. Balanced wrap (`batches.wrap_box`), lint fails a
+     paragraph ending on a row under 6 cells; `batches.py rewrap --write` re-wrapped 1965 event entries (words
+     unchanged); story verdicts carried by `tools/storywaive.py` (111 chapters, line breaks only; gate 120/120).
+     4. Box gate runs in `check.py` (`tests/test_batches.py`). 5. romdiff gets `insert.WriteLog` (every string and
+     ref word bin_patches writes; freed room must be zeros; moved strings take only free room); every built `.EVE`
+     re-parsed (`build.eve_structure`); a patched file with no spans/log fails (`docs/re/engine.md` §Build romdiff
+     gate). 6. `tools/jpleft.py` (jp_left --sjis --orig, every disc's EXE/overlays, TCCMN decompressed): 324 runs,
+     all tty/debug strings or the 7 data runs in `docs/jp_known.tsv`; exit 0. Minors: WIDENED gone; D19 flags
+     "C%02d"; blank padding (40 strings, `tools/blanks.py`) and C05 are `docs/polish.md` lines for phase 8 shots.
+     All 3 discs build, check green (56 tests).
 - **Session 38 (phase 7 done):** build lint/romdiff green: `build.verify_bins` romdiffs every patched EXE/overlay
   on every build against `insert.bin_allowed` + `build.ASM_RANGES` (`docs/re/engine.md` §Build romdiff gate;
   `tests/test_build.py` proves it catches a stray byte). Item 3: talisman count is an ASCII digit at byte 38
@@ -14,7 +29,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   gate 120/120, disc 1 smoke ok, warps tact_tut_menu/menu_save/menu_map_info on the build ok.
 - **Resume here (phase 8):** `references/emulator-qa.md`; screen tour + visual QA sheets via the review agent
   (`review_agent.py`, claude), graphics-text rows English in cold-boot shots, inkbox on choice/centred menus,
-  stress saves, `textcover.py`. Include a lap-2 save card line ("Run 2") and the weekly talisman report.
+  stress saves, `textcover.py`. Include a lap-2 save card line ("Run 2") and the weekly talisman report. Settle
+  the `docs/polish.md` "Phase-7 review minors" lines with shots (memcard dialogs, save list, TACT popups).
+  Release gates to wire into `tools/release.py` (phase 9): `tools/jpleft.py`, `boxes_text.py check`, story gate.
 - **Session 37:** 隊長情報 and 兵士情報 class fields are 12 cells (`tools/asm/text.asm` `cap_panel`/`sol_panel` at
   ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` ZMAP now 0x800D5800; `docs/re/engine.md` §Wider panels):
   `Lv`+level move 16 px right, `体` 9 px right and the soldier class starts at x+4. Shots (12 W via `--qa`):

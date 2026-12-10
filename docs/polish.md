@@ -316,3 +316,7 @@ Minor review findings, deferred to one pass at the end of phase 6 (`references/t
 - [ ] docs/reviews/story/EVENT2_N0_p2.md Minors (story)
 - [ ] docs/reviews/story/EVENT2_N3_p1.md Minors (story)
 - [ ] docs/reviews/story/EVENT2_N3_p2.md Minors (story)
+
+## Phase-7 review minors (`.harness/reviews/himiko-den-renge-en-phase7.md`; settle each with a phase-8 shot)
+- [ ] EXE@80010ED0 - save slot castle count "C%02d" is a flagged abbreviation (D19): look at the save list, use a label-free or header layout if it reads clearly within 21 bytes
+- [ ] blank padding - 40 drawn bin strings drop the JP's leading/trailing blanks (list: `python -X utf8 tools/blanks.py`). Restore centring/column padding where a shot shows it matters: memcard_msg (EXE@80010910/24/34, 80010A64/84/A4/C4: centred in the dialog, Yes/No column), tact_popup Win/Lose/Draw (TACT@80093394/9C/A4), save_slot "Clear"/"Council" (EXE@80010EA4/B0: trailing blank may be the separator before the next field), menu_title "Select a save file." (EXE@80010888, 6-cell indent), memory card slot list (EXE@80010838/50, 1-cell indent), council_help (EVENT@80092EB0, 7 trailing: clears a wider old line?), tact_label "Help ON" (TACT@80093808); keep with a reason: castle names (trailing 　, English already wider), EXE@8001082C "---" (all-blank JP slot), card_slot "Castles"
