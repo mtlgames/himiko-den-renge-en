@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics pipeline + name-plate pilot done in session 40).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening cards done; session 41).
+- **Session 41 (phase 8, EVCGDATA cards):** group `cards` (`gfx/cards.tsv`, one row per text piece: erase rect,
+  text box, align, size, style w/k; renderer `gfx.render_card_image`: mask + onion-peel inpaint + outlined PT Sans
+  Bold quantised to the card's CLUT; DVE or raw DVEB, whichever is smaller). Done: entries 0 (date card), 2
+  (Excavation Site), 4, 5 (Kyushu Sogo University / Institute of Archaeology, D21); in game
+  `docs/screenshots/phase8/cards_a00.png`. `chm_build` now keeps the archive layout (EVCGDATA is out of index order
+  and shares blocks); `gfx.py check` skips the EXE (it crashed on it). EVCGDATA inventory (78 survey rows ->
+  entries): story cards 87 (400x240 4-bit), 167 (640x240 4-bit), 180, 240, endings 248/250/252/254/256/258; boss
+  plates 41, 101, 103, 129, 159, 161, 163, 174, 176; small vertical brush titles 222-227, 251, 253 (24-40 px
+  wide: English needs a wider image or horizontal plate, check how they are drawn); army cards 665-667; HUD
+  230/231; YOU WON 142; date spot 143; omake 238/239 and 649-663 (15 event-picture menus); disc swap 646-648.
+  Art to keep (D5 proposal): 天 emblems 12-16/261, scenery signs 111, 228, 249, 272, 363, 393, 402, 431, 432,
+  438, 451, 459, 468, 569, 602.
 - **Session 40 (phase 8, graphics pilot):** `tools/dve.py`: DVE encoder (format in `docs/re/graphics.md` §DVE; all
   2,583 disc-1 DVE blocks re-encode to identical pixels/CLUT at about the original size; the game's decoder also
   takes raw 8-bit `DVEB`). `tools/gfx.py`: one TSV per group under `gfx/`, renderer per group, `chm_build`, build hook

@@ -48,6 +48,19 @@ def test_verify_catches_a_broken_block():
     assert gfx.verify("NAMEDATA.CHM", orig, new)
 
 
+@pytest.mark.skipif(not (TREE / "EVCGDATA.CHM").exists(), reason="disc 1 not extracted")
+def test_chm_build_keeps_evcgdata_layout():
+    """EVCGDATA is not in index order and shares blocks: a rebuild changes only the replaced slots."""
+    orig = (TREE / "EVCGDATA.CHM").read_bytes()
+    assert gfx.chm_build(orig, {}) == orig
+    new = gfx.chm_build(orig, gfx.cards_blocks(orig))
+    assert len(new) == len(orig)
+    a, b = gfx.chm_entries(orig), gfx.chm_entries(new)
+    rows = gfx.cards_rows()
+    assert all(a[i][0] == b[i][0] for i in range(len(a)))     # every block where it was
+    assert all(a[i] == b[i] for i in range(len(a)) if i not in rows)
+
+
 def test_every_name_fits_the_bar():
     for idx, _jp, en in gfx.names_rows():
         t = gfx.plate_lettering(en)

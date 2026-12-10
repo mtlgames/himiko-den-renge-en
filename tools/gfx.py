@@ -2,6 +2,7 @@
 
 Groups (one TSV each under gfx/, one renderer each here):
   names   gfx/names.tsv  NAMEDATA.CHM dialogue name plates (96x32 4-bit DVE): idx, offset, jp, en ('/' = line break)
+  cards   gfx/cards.tsv  EVCGDATA.CHM text over art (8-bit DVE/DVEB), one row per text piece (see cards_rows)
 
     python -X utf8 tools/gfx.py preview [GROUP]   -> work/gfx/out/<group>/NN.png + compare.png (original | English)
     python -X utf8 tools/gfx.py check             render every group, rebuild its archive, verify (no disc writes)
@@ -30,16 +31,46 @@ def chm_entries(data):
     return [struct.unpack_from("<2I", data, 8 * i) for i in range(first // 8)]
 
 
-def chm_build(data, replace):
-    """Archive with entries `replace` {index: block} swapped in; every other block kept byte for byte, in order."""
+def chm_repack(data, replace):
+    """Every block back to back in index order, `replace` swapped in (a small archive whose new blocks outgrow
+    their slots). Shared blocks are written once and stay shared; empty entries point at the header's end."""
     ents = chm_entries(data)
     head = 8 * len(ents)
-    blocks = [replace.get(i, data[o:o + s]) for i, (o, s) in enumerate(ents)]
     out = bytearray(head)
-    for i, b in enumerate(blocks):
-        b = bytes(b) + bytes(-len(b) % 4)
+    shared = {}
+    for i, (o, s) in enumerate(ents):
+        if i not in replace and (s == 0 or (o, s) in shared):
+            struct.pack_into("<2I", out, 8 * i, *(shared[(o, s)] if s else (head, 0)))
+            continue
+        b = bytes(replace.get(i, data[o:o + s]))
+        b += bytes(-len(b) % 4)
         struct.pack_into("<2I", out, 8 * i, len(out), len(b))
+        if i not in replace:
+            shared[(o, s)] = (len(out), len(b))
         out += b
+    return bytes(out)
+
+
+def chm_build(data, replace):
+    """Archive with entries `replace` {index: block} swapped in, original layout kept: a new block goes into its
+    entry's own slot when it fits (rest of the slot zeroed), else at the end of the file (4-aligned). Every other
+    byte, the order (EVCGDATA's is not by index), shared blocks and gaps stay as they were."""
+    ents = chm_entries(data)
+    out = bytearray(data)
+    if any(len(b) > ents[i][1] for i, b in replace.items()):
+        packed = chm_repack(data, replace)
+        if len(packed) <= len(data):
+            return packed        # NAMEDATA: plates outgrow their slots one by one but the whole file shrinks
+    for i, b in sorted(replace.items()):
+        o, s = ents[i]
+        shares = any(j != i and ents[j] == (o, s) for j in range(len(ents)))
+        if len(b) <= s and not shares:
+            out[o:o + s] = bytes(b) + bytes(s - len(b))
+            struct.pack_into("<2I", out, 8 * i, o, len(b))
+        else:
+            out += bytes(-len(out) % 4)
+            struct.pack_into("<2I", out, 8 * i, len(out), len(b))
+            out += b
     return bytes(out)
 
 
@@ -161,7 +192,166 @@ def names_blocks(chm):
     return out
 
 
-GROUPS = {"names": ("NAMEDATA.CHM", names_blocks, NAMES)}
+# ---- group: cards (EVCGDATA.CHM text over art: location/date cards) ----
+#
+# gfx/cards.tsv, one row per text piece: idx, jp, en ('/' = line break), erase x,y,w,h (the Japanese inside it is
+# masked and inpainted), box x,y,w,h (the English is fitted and placed in it), align l/c/r, size (largest point
+# size tried; smaller ones follow down to 10), style (the card's own: w = white ink, dark rim; k = black ink,
+# white rim).
+
+CARDS = GFX / "cards.tsv"
+WHITE, DARK = (248, 248, 248), (16, 8, 8)
+CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE)}   # (ink, rim)
+
+
+def cards_rows():
+    rows = [l.rstrip("\n").split("\t") for l in CARDS.open(encoding="utf-8")][1:]
+    out = {}
+    for r in rows:
+        assert len(r) == 8, r
+        rect = lambda s: tuple(int(v) for v in s.split(","))  # noqa: E731
+        out.setdefault(int(r[0]), []).append(
+            dict(jp=r[1], en=r[2], erase=rect(r[3]), box=rect(r[4]), align=r[5], size=int(r[6]), style=r[7]))
+    return out
+
+
+def text_mask(rgb, rect, style="w", grow=2):
+    """Pixels of the lettering inside rect: bright unsaturated ones (white ink, or the white rim of black ink, whose
+    near-black core joins them), grown by `grow` to take the rim and the antialias."""
+    import numpy as np
+    x, y, w, h = rect
+    sub = rgb[y:y + h, x:x + w].astype(int)
+    lum = sub.max(axis=2)
+    sat = sub.max(axis=2) - sub.min(axis=2)
+    core = (lum >= 100) & (sat < 48)        # 168 left a dim antialias pixel of 年 on card 0
+    if style == "k":
+        core |= lum < 56
+    m = np.zeros(rgb.shape[:2], bool)
+    m[y:y + h, x:x + w] = core
+    for _ in range(grow):
+        g = m.copy()
+        g[1:] |= m[:-1]
+        g[:-1] |= m[1:]
+        g[:, 1:] |= m[:, :-1]
+        g[:, :-1] |= m[:, 1:]
+        m = g
+    return m
+
+
+def inpaint(rgb, mask):
+    """Onion-peel fill: each masked pixel, from the edge in, takes the mean of its known 8-neighbours."""
+    import numpy as np
+    img = rgb.astype(float)
+    known = ~mask
+    h, w = known.shape
+    while not known.all():
+        acc = np.zeros_like(img)
+        cnt = np.zeros((h, w))
+        for dy in (-1, 0, 1):
+            for dx in (-1, 0, 1):
+                if dx == dy == 0:
+                    continue
+                ys = slice(max(0, dy), h + min(0, dy))
+                yd = slice(max(0, -dy), h + min(0, -dy))
+                xs = slice(max(0, dx), w + min(0, dx))
+                xd = slice(max(0, -dx), w + min(0, -dx))
+                k = known[ys, xs]
+                acc[yd, xd] += img[ys, xs] * k[..., None]
+                cnt[yd, xd] += k
+        front = ~known & (cnt > 0)
+        if not front.any():
+            break
+        img[front] = acc[front] / cnt[front][:, None]
+        known = known | front
+    return img
+
+
+def quantize(img, clut):
+    """RGB float image -> CLUT indices (nearest colour). A CLUT word 0 is transparent on the PS1: used only for
+    exact black."""
+    import numpy as np
+    pal = np.array([_rgb(c) for c in clut], float)
+    pal[[i for i, c in enumerate(clut) if c == 0]] = 1e6
+    flat = img.reshape(-1, 3)
+    out = np.empty(len(flat), np.uint8)
+    for s in range(0, len(flat), 4096):
+        d = ((flat[s:s + 4096, None, :] - pal[None]) ** 2).sum(axis=2)
+        out[s:s + 4096] = d.argmin(axis=1)
+    zero = [i for i, c in enumerate(clut) if c == 0]
+    if zero:
+        out[(flat == 0).all(axis=1)] = zero[0]
+    return out.reshape(img.shape[:2])
+
+
+def letter_card(img, piece):
+    """Draw piece['en'] into piece['box'] on the float RGB image, antialiased, with a 1 px rim (CARD_STYLE)."""
+    import numpy as np
+    ink, rim_c = CARD_STYLE[piece["style"]]
+    bx, by, bw, bh = piece["box"]
+    t = fit(piece["en"].split("/"), bw - 2, bh - 2, range(piece["size"], 9, -1), gap=0)
+    cov = np.asarray(t.im, float) / 255
+    th, tw = cov.shape
+    x0 = {"l": bx + 1, "c": bx + (bw - tw) // 2, "r": bx + bw - 1 - tw}[piece["align"]]
+    y0 = by + (bh - th) // 2
+    rim = np.zeros((th + 2, tw + 2))
+    for dy in range(3):
+        for dx in range(3):
+            rim[dy:dy + th, dx:dx + tw] = np.maximum(rim[dy:dy + th, dx:dx + tw], cov)
+    reg = img[y0 - 1:y0 + th + 1, x0 - 1:x0 + tw + 1]
+    a = np.clip(rim * 1.4, 0, 1)[..., None]
+    reg[:] = reg * (1 - a) + np.array(rim_c) * a
+    reg = img[y0:y0 + th, x0:x0 + tw]
+    a = cov[..., None]
+    reg[:] = reg * (1 - a) + np.array(ink) * a
+    return img
+
+
+def render_card_image(blob, pieces):
+    """(w, h, mode, clut, 8-bit indices) of the card with every piece erased and lettered."""
+    import numpy as np
+    w, h, mode, clut, raw = dve.decode_raw(blob)
+    assert mode, "cards are 8-bit"
+    idx = np.frombuffer(raw, np.uint8).reshape(h, w)
+    pal = np.array([_rgb(c) for c in clut], np.uint8)
+    rgb = pal[idx]
+    mask = np.zeros((h, w), bool)
+    for p in pieces:
+        mask |= text_mask(rgb, p["erase"], p["style"])
+    img = inpaint(rgb, mask)
+    for p in pieces:
+        img = letter_card(img, p)
+    new = quantize(img, clut)
+    # pixels nothing touched keep their original index (quantize could pick a twin colour)
+    touched = mask.copy()
+    for p in pieces:
+        bx, by, bw, bh = p["box"]
+        touched[max(0, by - 1):by + bh + 1, max(0, bx - 1):bx + bw + 1] = True
+    new[~touched] = idx[~touched]
+    return w, h, mode, clut, new
+
+
+def dveb(w, h, mode, clut, raw, tail):
+    """Uncompressed 8-bit block (the decoder copies it when header byte 3 is not ' '): header, big-endian CLUT,
+    pixels. Noisy art can compress worse than this."""
+    assert mode and len(raw) == w * h
+    return b"DVEB" + struct.pack("<4H", w, h, mode, len(clut)) + tail + struct.pack(">%dH" % len(clut), *clut) + raw
+
+
+def cards_blocks(chm):
+    ents = chm_entries(chm)
+    out = {}
+    for i, pieces in cards_rows().items():
+        o, s = ents[i]
+        blob = chm[o:o + s]
+        w, h, mode, clut, pix = render_card_image(blob, pieces)
+        a = dve.encode(w, h, mode, clut, pix.tobytes(), blob[12:16])
+        b = dveb(w, h, mode, clut, pix.tobytes(), blob[12:16])
+        out[i] = min(a, b, key=len)
+    return out
+
+
+GROUPS = {"names": ("NAMEDATA.CHM", names_blocks, NAMES),
+          "cards": ("EVCGDATA.CHM", cards_blocks, CARDS)}
 
 
 # ---- group: loading (two TIMs inside the EXE, same offsets on all three discs) ----
@@ -287,12 +477,16 @@ def patches(disc, tree, prior=None):
     """{disc path: bytes} for every group whose TSV exists (all discs carry the same image archives), plus the
     loading images in the EXE, written over `prior`'s copy of the EXE when the text build already patched it."""
     prior = prior or {}
-    out = {}
+    out, repl = {}, {}
     for name, (rel, make, tsv) in GROUPS.items():
         if not tsv.exists() or not (tree / rel).exists():
             continue
-        orig = (tree / rel).read_bytes()
-        out[rel] = chm_build(orig, make(orig))
+        new = make((tree / rel).read_bytes())
+        clash = set(repl.get(rel, {})) & set(new)
+        assert not clash, f"{name}: {rel} entries {sorted(clash)} already replaced by another group"
+        repl.setdefault(rel, {}).update(new)
+    for rel, r in repl.items():
+        out[rel] = chm_build((tree / rel).read_bytes(), r)
     rel = exe_name(tree)
     exe = bytearray(prior.get(rel) or (tree / rel).read_bytes())
     for off, b in loading_patch((tree / rel).read_bytes()).items():
@@ -314,7 +508,7 @@ def verify(rel, orig, new):
         x, y = orig[oa:oa + sa], new[ob:ob + sb]
         if x == y:
             continue
-        if x[:4] != b"DVE " or y[:4] != b"DVE ":
+        if x[:4] not in (b"DVE ", b"DVEB") or y[:4] not in (b"DVE ", b"DVEB"):
             errs.append(f"{rel} #{i}: changed, not a DVE block")
             continue
         try:
@@ -373,7 +567,8 @@ def check():
     tree = ROOT / "work/disc1/tree"
     errs = []
     for rel, new in patches(1, tree).items():
-        errs += verify(rel, (tree / rel).read_bytes(), new)
+        if rel.endswith(".CHM"):     # the EXE's loading pixels are span-checked by build.verify_bins
+            errs += verify(rel, (tree / rel).read_bytes(), new)
     for e in errs:
         print(e)
     print("gfx check: %d problems" % len(errs))

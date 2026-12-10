@@ -78,6 +78,11 @@ the loader buffer is not yet checked). `gfx.py preview` writes original | Englis
 |---|---|---|---|
 | names (NAMEDATA.CHM, 78 plates) | `gfx/names.tsv` | done (pilot, session 40) | The dialogue box shows only the top 16 rows (kanji row) inside its red bar (`a_00_0` f9900; shot `docs/screenshots/phase8/plate_himiko.png`). English: PT Sans Narrow Bold 14, the kanji row's grey ramp (0/2/5) + shadow 14, ink within x 5..90; the kana band gets the same name in gold (1/3/6). Entry 76 is the bar (kept). |
 | loading (EXE TIMs 0x41140 card 64x96 8-bit, 0x42C18 banner 136x16 4-bit; same offsets on all discs) | code (`LOADING`) | card done (shot `docs/screenshots/phase8/loading_card.png`, a_00_0 f9300); banner drawn, **not yet seen in game** (find its screen: memory card / save?) | Card: the text column is rebuilt from the disc's radial colour profile, "Loading" PT Sans Narrow Bold 13 in the text's greys. Banner: diamonds kept, "Loading" PT Sans Bold with the per-glyph sheen (index 1 bottom-left .. 15 top-right). Pixels are written in place; `verify_bins` allows exactly the two pixel spans (`gfx.loading_spans`). |
+| cards (EVCGDATA.CHM text over art, one TSV row per text piece) | `gfx/cards.tsv` | opening cards 0 (date), 2 (Excavation Site), 4, 5 (university) done, shot `docs/screenshots/phase8/cards_a00.png` (a_00_0 --build, f9600-f11400) | Erase rect: bright unsaturated pixels (style w: white ink; style k: also near-black, for black ink in a white rim) grown 2 px, inpainted onion-peel from the edge in; English PT Sans Bold, fitted into the box, 1 px rim, blended in RGB then quantised to the card's own CLUT (CLUT word 0 = transparent, used only for exact black). Untouched pixels keep their index. A block is stored as DVE or raw DVEB, whichever is smaller (noisy art: DVE can exceed raw). |
+
+`chm_build` keeps the archive's layout (EVCGDATA is not in index order, entries 6/7 share a block, 16 gaps): a
+new block goes back into its own slot when it fits, else at the end; NAMEDATA (whose plates outgrow their slots one
+by one) is repacked compactly when that is not larger than the original.
 
 ## Still to do (later phases)
 
