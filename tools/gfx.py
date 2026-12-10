@@ -1113,6 +1113,81 @@ def verify_tim_lzd(rel, orig, new):
     return []
 
 
+# ---- group: versus (the 対 between the two cards of the TACT -> KAKU duel intro) ----
+# TACTDATA/TCCMN.LZD, decompressed: section 2 (image records u16 flag, u16 ?, u32 size, x, y, w, h, then pixels)
+# holds a 48x48 4-bit image for VRAM 576,64 (record 0x2F8 of the section: 0, 1392, 1152, 576, 64, 12, 48). The
+# CLUT is a warm ramp and the gradient is in the indices: 15 (yellow) at the top down to 5 (red) at the foot, lower
+# indices for the darker antialiased edges, 0 clear. Found by VRAM dumps on `game_over` f16700 (tools/lua/
+# probe_vram.lua) and a shape match; the text build rewrites TCCMN's text sections, so this writes over its copy.
+TCCMN = "TACTDATA/TCCMN.LZD"
+VERSUS_OFF, VERSUS_W, VERSUS_H = 0xDD08, 48, 48
+VERSUS_SHA1 = "768071235b2175c8252cefa856fee9c51daaeae4"   # the original 1152 bytes (checked: the right block)
+VERSUS = "VS"
+
+
+def versus_ramp(pix):
+    """Per-row index of the original's solid strokes: the median of its 3 brightest pixels in each row with ink."""
+    import numpy as np
+    ramp = []
+    for row in pix:
+        ink = np.sort(row[row > 0])
+        ramp.append(int(np.median(ink[-3:])) if len(ink) else 0)
+    ramp = np.array(ramp, float)
+    have = np.nonzero(ramp)[0]
+    return np.interp(np.arange(len(ramp)), have, ramp[have])
+
+
+def render_versus(block, en=VERSUS):
+    """New 1152 bytes for the 48x48 image: `en` in PT Sans Bold, sheared like a brush stroke, each pixel's index
+    the original's row ramp times its coverage (antialiased edges take the lower, darker indices)."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFont
+    w, h = VERSUS_W, VERSUS_H
+    pix = np.array([v for b in block for v in (b & 15, b >> 4)], np.uint8).reshape(h, w)
+    ramp = versus_ramp(pix)
+    rows = np.nonzero(pix.any(axis=1))[0]
+    top, foot = int(rows[0]), int(rows[-1])
+    scale = 4
+    for size in range(44, 20, -1):
+        f = ImageFont.truetype(str(SANS_BOLD), size * scale)
+        im = Image.new("L", (w * 2 * scale, h * 2 * scale), 0)
+        ImageDraw.Draw(im).text((w * scale // 2, h * scale // 2), en, font=f, fill=255)
+        im = im.transform(im.size, Image.AFFINE, (1, -0.22, 0.22 * im.height / 2, 0, 1, 0), Image.BICUBIC)
+        im = im.crop(im.getbbox())
+        tw, th = -(-im.width // scale), -(-im.height // scale)
+        if tw <= w - 4 and th <= foot - top + 1:
+            break
+    im = im.resize((tw, th), Image.LANCZOS)
+    cov = np.asarray(im, float) / 255
+    out = np.zeros((h, w), np.uint8)
+    x0, y0 = (w - tw) // 2, top + (foot - top + 1 - th) // 2
+    for y in range(th):
+        for x in range(tw):
+            c = cov[y, x]
+            if c >= 0.12:
+                out[y0 + y, x0 + x] = max(1, min(15, round(ramp[y0 + y] * min(1.0, c * 1.25))))
+    flat = out.reshape(-1)
+    return bytes(int(flat[i]) | int(flat[i + 1]) << 4 for i in range(0, len(flat), 2))
+
+
+def versus_patch(tree, prior=None):
+    """{TCCMN path: new .LZD bytes}: the text build's TCCMN (or the disc's) with the 対 image redrawn."""
+    import hashlib
+    import lzd
+    src = (prior or {}).get(TCCMN) or (tree / TCCMN).read_bytes()
+    dec = bytearray(lzd.decompress(src)[0])
+    orig = lzd.decompress((tree / TCCMN).read_bytes())[0]
+    block = orig[VERSUS_OFF:VERSUS_OFF + VERSUS_W * VERSUS_H // 2]
+    assert hashlib.sha1(block).hexdigest() == VERSUS_SHA1, "TCCMN: the 対 image is not where expected"
+    dec[VERSUS_OFF:VERSUS_OFF + len(block)] = render_versus(block)
+    return {TCCMN: lzd.compress(bytes(dec))}
+
+
+def versus_spans():
+    """Decompressed TCCMN byte span the versus group may change (build.verify_bins)."""
+    return [(VERSUS_OFF, VERSUS_OFF + VERSUS_W * VERSUS_H // 2)]
+
+
 # ---- build hooks ----
 
 def exe_name(tree):
@@ -1142,6 +1217,8 @@ def patches(disc, tree, prior=None):
     out[rel] = bytes(exe)
     if SEALS.exists():
         out.update(seals_patch(tree))
+    if (tree / TCCMN).exists():
+        out.update(versus_patch(tree, prior))
     if VLZ_TSV.exists():
         new = vlz_patch(tree, prior)
         assert not set(new) & set(out), "vlz: a file another group already patches"

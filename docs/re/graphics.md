@@ -129,6 +129,16 @@ turned vertical): "Next day, / Tenmoku was gone / from the Kukone / army."; in g
 coloured 一二三 marks -> coloured 1 2 3 (style c: coloured ink told from the wood by hue); scenes evcg_649/653/660/239. Calling the
 ZMAP1 tutorial sections straight from a warp (`s0x0=07 lo hi`) stalls the emulator, hence the OMAKE_B route.
 
+## Duel intro 対 (TCCMN, session 57)
+
+The red 対 between the two cards of the TACT -> KAKU duel intro is a raw 48x48 4-bit image (no TIM header, so the
+sweep missed it) inside `TACTDATA/TCCMN.LZD`, decompressed offset 0xDD08: section 2 is a list of image records
+(u16 flag, u16 ?, u32 size, x, y, w, h in VRAM words) and this one goes to VRAM 576,64 (12x48 words). The gradient
+lives in the indices (15 yellow top .. 5 red foot, low indices = dark edges). Found by VRAM dumps on `game_over`
+f16700 (`tools/lua/probe_vram.lua`; the card shows ~f16650-16900, then a frozen copy at VRAM 512,256) and a shape
+match of the screen's warm pixels against every 4/8-bit view of VRAM. `gfx.versus_patch` redraws it as "VS" over
+the text build's TCCMN (`build.verify_bins` allows only that span); shot `docs/screenshots/phase8/duel_versus.png`.
+
 ## Credits (STAFF.CHM, session 46)
 
 Not a (offset, size) CHM: a u32 offset table of 443 slots, then DVE blocks back to back. Slots 0-19 and 21-29 are

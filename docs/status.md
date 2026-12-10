@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 55: gate 14 not ok).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 57: gate 5 not ok: staff band x3, opening FMV credits x2).
+- **Session 57 (phase 8):** (1) **Duel intro 対 -> "VS"** (gfx group `versus`): a raw 48x48 4-bit image in
+  TCCMN.LZD (docs/re/graphics.md §Duel intro 対), redrawn by `gfx.versus_patch` over the text build's TCCMN,
+  span allowed in `build.verify_bins`, tested in test_gfx. Shot `docs/screenshots/phase8/duel_versus.png`. New probe
+  `tools/lua/probe_vram.lua` (VRAM + RAM dumps at frames). game_over, game_over_3/4, battle_e_kaku re-toured and
+  reviewed: all ok (2 flags on "focus attack" were a unit's weapon crossing the box: `verdicts/recheck_3.tsv`).
+  (2) **Staff band, not solved:** STAFF.BIN loads at 0x800911B0; STAFF.CHM is in RAM at 0x80168FF0 during the roll
+  (staff1 f23000, build). No u16 slot run in RAM either (a 300..330 u16 run at 0x8005EB16 is an EXE table, not the
+  roll); a pointer list at 0x80158124.. holds slot-table addresses (slots 0, 267-274, 291-310, 320) between other
+  heap pointers, likely allocator bookkeeping. Next: `--debugger` read watch on the slot table entries 0x80168FF0 +
+  4*315 / 4*323 (`probe_watch.lua`) around staff1 f22900-23000 to find the line reader, then its glow decision.
+  Gate `vqa.py check`: **5 not ok** (e_00_h03/vqa_16, e_00_h04/vqa_10,11 staff band; omake_0/vqa, title/vqa: FMV
+  credits). Check green (72 tests), smoke ok.
 - **Session 56 (phase 8):** (1) **Save title fixed (D27):** the 会議/城 in menu_save came from an original-game
   card. An English-build save showed the real bugs: the BIOS card title (EXE 0x800271DC, SJIS only) came out
   garbled ASCII, and castle-name mode words ("Hisakajima Castle") overran the 20-cell slot line. Title strings back

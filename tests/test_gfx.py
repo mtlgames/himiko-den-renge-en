@@ -32,6 +32,13 @@ def test_groups_rebuild_and_verify():
         orig = (TREE / rel).read_bytes()
         if rel.endswith(".CHM"):
             assert gfx.verify(rel, orig, new) == []
+        elif rel == gfx.TCCMN:                  # the 対 image only, same decompressed length, sectors kept
+            import lzd
+            a, b = lzd.decompress(orig)[0], lzd.decompress(new)[0]
+            diff = [i for i in range(len(a)) if a[i] != b[i]]
+            assert len(a) == len(b) and diff
+            assert all(any(lo <= i < hi for lo, hi in gfx.versus_spans()) for i in diff)
+            assert -(-len(new) // 2048) <= -(-len(orig) // 2048)
         elif rel.endswith(".LZD"):              # TACTDATA seals and result banners: pixels only
             assert gfx.verify_tim_lzd(rel, orig, new) == []
             assert new != orig

@@ -120,6 +120,7 @@ def verify_bins(disc, tree, out, logs=None):
         spans.setdefault(rel, []).extend((a - ASM_BASE[key], a - ASM_BASE[key] + n) for a, n in ranges)
     import gfx  # the loading images' pixels (tools/gfx.py, group "loading")
     spans.setdefault(EXE_NAME[disc], []).extend(gfx.loading_spans((tree / EXE_NAME[disc]).read_bytes()))
+    spans.setdefault(gfx.TCCMN, []).extend(gfx.versus_spans())  # the 対 image (gfx group "versus")
     errs = []
     for rel in gfx.VLZ_EMBED & set(out):  # VLZ blocks rewritten in place inside an executable (gfx.vlz_patch)
         orig = (tree / rel).read_bytes()
