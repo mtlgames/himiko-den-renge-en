@@ -212,6 +212,7 @@ PUPPET/23110B.VLY	0x0	VLZ	640x224	mixed	other	センター 143,123 (small dev la
 PUPPET/28110A.VLY	0x0	VLZ	200x96	mixed	other	40.0 ライト (red vertical bar, looks like a debug/light label)
 PUPPET/HMK_EQP.VLY	0x0	VLZ	352x184	jp	menu label	外す / 装備 / 攻 防 俊 / 攻撃力 防御力 俊敏
 PUPPET/HMK_NAI.VLY	0x0	VLZ	96x192	jp	menu label	装備 / 贈り物 / 心鏡 / 情報 / 記録 / 終了 / 枚 / 年 月 週
+PUPPET/HMK_SIN.VLY	0x0	VLZ	672x232	jp	menu label	心鏡 (Heart Mirror screen title plate, bottom left; s54)
 PUPPET/HMK_PREZ.VLY	0x0	VLZ	480x64	jp	menu label	贈り物 (red plate under the face strip; small icon glyphs beside it)
 PUPPET/HMK_TE01.VLY	0x0	VLZ	584x240	jp	other	single kanji on gold round tokens (illegible at this size)
 PUPPET/ITEMPIC.PCK	0x148c4	VLZ	144x96	jp	other	handwritten-style text in the open book (illegible)

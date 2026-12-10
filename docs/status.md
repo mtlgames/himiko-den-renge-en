@@ -2,7 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 53).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 54: gate 26 not ok).
+- **Session 54 (phase 8):** (1) **Heart Mirror title plate** found: `PUPPET/HMK_SIN.VLY` (plate at 48..120, 208..224
+  of the 672x232 sheet, beside the arrow buttons), row in `gfx/vlz.tsv`. Style a/t/b grew the file by ~212 bytes and
+  `verify_vlz` refuses growth; style h (pixel caps "HEART MIRROR") encodes 76 bytes smaller. (2) ZMAP@80093870
+  敵部隊数 "Enemy Units" -> "Enemies" (fits the 8-cell plate; fixes fie_c_0*/zmap3). (3) Rebellion map cards
+  (乱 kept as art): EVCG 228 重丘城 "Shigeoka", 249 貴千穂城 "Takachiho" (style w), new scenes `evcg_228`/`evcg_249`
+  (mkscenes). (4) Re-toured those scenes, strip_163/180 and stress menu_kokoro; review agent: 12/12 ok. Gate
+  `vqa.py check`: 854 sheets, 0 without a verdict, **26 not ok**. Check green (71 tests), smoke ok.
+  **The red 対 (duel intro card, game_over*)**: not in TCCMN (no TIMs), KAKU.BIN/TACT.BIN (no TIM/VLZ), KSEFF,
+  KSMG, ZMAP ETC, nor the graphics survey. Next lead: `probe_cdlog.lua` under `--debugger` on `game_over` (which
+  file loads just before the 対 card, ~row 3 of vqa_4), or a VRAM dump at that frame; KAKU/*.UPL are polygon
+  lists, KP006.UPL unchecked.
 - **Session 53 (phase 8):** (1) **Tours done** in the foreground at `--jobs 3`, in batches that each finish inside
   the 10-minute tool limit (40 build scenes ~7 min; background runs get killed for low host memory): `tour_jp`
   280/280, `tour` 280/280, both stress dirs 12/12. (2) **Visual QA round 1**: 852 sheets in 71 chunks of 12
@@ -40,7 +51,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   are written as ok in `work/qa/verdicts/recheck_1.tsv`, so 33 remain (`work/qa/issues2.txt`). Strip plates
   reworded after it (gfx/cards.tsv, preview checked, not yet re-toured): 163 "Kyushu Occupiers" (was "Occupation
   Army"), 180 "Next day, / the Kukone army / found Tenmoku / gone.".
-- **Resume here (phase 8, session 54+):** (1) Re-run `strip_163 strip_180` and anything fixed next (`warp.py
+- **Resume here (phase 8, session 55+):** done in s54: strip_163/180 re-run (ok), Heart Mirror title, 重丘城,
+  "Enemy Units". Remaining as below. (1) Re-run anything fixed next (`warp.py
   <scenes> --build --root tour --jobs 3`, batches that end within 10 min: the e_00_* endings are 48000 frames),
   `vqa.py sheets <scenes>`, `vqa.py init`, `vqa.py todo`, `vqa.py run <new chunks>`, then `vqa.py check` until it
   exits 0. Open issues still to fix: **save title** 会議 / 城 in the save list (stress card; make a save in the
