@@ -98,28 +98,64 @@ ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
                            (0x800D5800, 0x100)]}   # cap_panel/sol_panel past ZMAP's end (insert.GROW_LIMIT ZMAP)
 
 
-def verify_bins(disc, tree, out):
-    """romdiff every patched EXE/overlay against the original: a changed byte outside the strings' rooms, their
-    reference words, the overlay growth room and ASM_RANGES fails the build. Event files (.EVE) are rebuilt whole
-    and checked by their roundtrip tests instead."""
+def verify_bins(disc, tree, out, logs=None):
+    """romdiff every patched EXE/overlay against the original. With bin_patches' write log for a file (`logs`,
+    insert.WriteLog), every string and reference word it wrote is checked (original bytes as expected, no overlap,
+    not overwritten later) and the bytes it gave up must be zeros; any other changed byte outside ASM_RANGES fails.
+    TCCMN (rebuilt whole) is held to insert.bin_allowed's spans. Event files (.EVE) are rebuilt whole and checked
+    by eve_structure; any other patched file with no spans or log fails."""
     import insert
     import lzd
     import romdiff
-    spans = insert.bin_allowed(disc, lambda d: tree if d == disc else unpack(d) / "tree")
+    logs = logs or {}
+    spans = {rel: s for rel, s in insert.bin_allowed(disc, lambda d: tree if d == disc else unpack(d) / "tree").items()
+             if rel not in logs}
     for key, ranges in ASM_RANGES.items():
         rel = EXE_NAME[disc] if key == "EXE" else key
         spans.setdefault(rel, []).extend((a - ASM_BASE[key], a - ASM_BASE[key] + n) for a, n in ranges)
     errs = []
     for rel, new in sorted(out.items()):
-        if rel not in spans:
+        if rel.endswith(".EVE"):
+            errs += [f"disc{disc} {rel}: {b}" for b in eve_structure(tree / rel, new)]
+            continue
+        if rel not in spans and rel not in logs:
+            errs.append(f"disc{disc} {rel}: patched, but no allowed spans or write log (add it to verify_bins)")
             continue
         orig = (tree / rel).read_bytes()
         if rel.endswith(".LZD"):
             orig, new = lzd.decompress(orig)[0], lzd.decompress(new)[0]
-        bad, _ = romdiff.check(orig, new, [range(lo, hi) for lo, hi in spans[rel]], [])
+        writes = logs[rel].entries(len(new)) if rel in logs else []
+        bad, _ = romdiff.check(orig, new, [range(lo, hi) for lo, hi in spans.get(rel, [])], writes)
         errs += [f"disc{disc} {rel}: {b}" for b in bad]
     if errs:
         sys.exit("romdiff: writes outside the allowed ranges:\n  " + "\n  ".join(errs[:40]))
+
+
+def eve_structure(orig_path, new):
+    """Re-parse a built EVE file against its original: the same op codes in order, every jump landing on the same
+    op as before, every text argument a bank reference into the file. [] when it holds, else error lines."""
+    import eve
+    import insert
+    data, dialect = orig_path.read_bytes(), eve.dialect_for(orig_path)
+    ops, r, nops = eve.parse(data, dialect), eve.Reader(new, dialect=dialect), []
+    try:
+        for _ in ops:
+            nops.append(eve.parse_op(r))
+    except Exception as x:  # noqa: BLE001 (any parse failure is the finding)
+        return [f"re-parse stops after {len(nops)} of {len(ops)} ops: {x}"]
+    code_len, errs = r.p, []
+    if [o.code for o in nops] != [o.code for o in ops]:
+        errs.append("op codes differ from the original")
+    old_ix = {o.off: i for i, o in enumerate(ops)} | {len(data): len(ops)}
+    new_ix = {o.off: i for i, o in enumerate(nops)} | {code_len: len(nops)}
+    for o, n in zip(ops, nops):
+        if [old_ix.get(t) for _, t in o.jumps] != [new_ix.get(t) for _, t in n.jumps]:
+            errs.append(f"op at {n.off:#x}: jumps to other ops than the original's (at {o.off:#x})")
+        if n.text:
+            raw = n.text[1]
+            if len(raw) != 3 or raw[0] != insert.REF or not code_len <= (raw[1] | raw[2] << 8) * 2 < len(new):
+                errs.append(f"op at {n.off:#x}: text argument is not a bank reference")
+    return errs[:5]
 
 
 def patches(disc):
@@ -129,10 +165,10 @@ def patches(disc):
     import insert
     tree = unpack(disc) / "tree"
     tree_of = lambda d: unpack(d) / "tree"  # noqa: E731
-    out = insert.eve_patches(disc, tree_of, MODE, OVERRIDES)
-    out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES))
+    out, logs = insert.eve_patches(disc, tree_of, MODE, OVERRIDES), {}
+    out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES, logs=logs))
     out.update(asm(disc, tree, out))
-    verify_bins(disc, tree, out)
+    verify_bins(disc, tree, out, logs)
     return out
 
 

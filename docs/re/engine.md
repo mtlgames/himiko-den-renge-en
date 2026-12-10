@@ -113,10 +113,15 @@
 
 ## Build romdiff gate
 
-`build.verify_bins` runs after every build's patches: each EXE/overlay (TCCMN decompressed) may differ from the
-disc's only inside `insert.bin_allowed` (string rooms, ref words incl. `exe:` ones, growth room to `GROW_LIMIT`,
-the KAKU heap word, TCCMN's header and text sections) and `build.ASM_RANGES`; anything else exits with the
-offsets. Event files are rebuilt whole and covered by the roundtrip tests instead.
+`build.verify_bins` runs after every build's patches. `insert.bin_patches` logs every write per file
+(`insert.WriteLog`): each string (in place or moved) and each reference word (incl. EXE words queued by overlays
+and the KAKU heap word) with the bytes it replaces; room a string gives up (padding after it, a moved string's old
+room, growth to `GROW_LIMIT`) is logged as free and must end as zeros, and a moved string may only take free room
+(`take` raises otherwise). romdiff then fails on a wrong original byte, overlapping writes, a write overwritten
+later (e.g. by the asm) and any changed byte outside the log and `build.ASM_RANGES`. TCCMN (rebuilt whole) keeps
+`insert.bin_allowed`'s header + text-section spans. Every built `.EVE` is re-parsed against its original
+(`build.eve_structure`: same op codes, each jump to the same op, every text argument a bank reference). A patched
+file with neither spans nor a log fails. Tests: `tests/test_build.py` (stray byte, freed room, moved jump).
 
 ## Disc layout: grown files
 

@@ -87,6 +87,46 @@ def test_verify_bins_catches_a_stray_write():
         build.verify_bins(1, tree, out)
 
 
+def test_write_log_takes_only_free_room():
+    log = insert.WriteLog(b"\0" * 32)
+    log.freed(0, 8)
+    log.freed(8, 12)                             # adjacent free spans join
+    log.take(4, 10, "a")
+    assert sorted(log.free) == [(0, 4), (10, 12)]
+    with pytest.raises(ValueError, match="not free"):
+        log.take(11, 14, "b")
+    log.wrote(4, b"abc\0", "a")
+    assert (4, b"\0" * 4, b"abc\0", "a") in log.entries(32)
+
+
+@pytest.mark.skipif(not (ROOT / "work/build/disc1/tree/EVENT.BIN").is_file(), reason="disc 1 not unpacked")
+def test_verify_bins_checks_the_write_log():
+    """With the log, a string's freed room is no longer allowed wholesale: a stray byte there fails."""
+    tree = ROOT / "work/build/disc1/tree"
+    logs = {}
+    out = insert.bin_patches(1, lambda d: ROOT / f"work/build/disc{d}/tree", "normal", logs=logs)
+    build.verify_bins(1, tree, out, logs)
+    lo, hi = max(logs["EVENT.BIN"].free, key=lambda s: s[1] - s[0])
+    ev = bytearray(out["EVENT.BIN"])
+    ev[lo] ^= 0x41                                # inside a room a string gave up
+    out["EVENT.BIN"] = bytes(ev)
+    with pytest.raises(SystemExit, match="romdiff"):
+        build.verify_bins(1, tree, out, logs)
+
+
+@pytest.mark.skipif(not (ROOT / "work/build/disc1/tree/EVENT0/E_00.EVE").is_file(), reason="disc 1 not unpacked")
+def test_eve_structure_catches_a_changed_op():
+    tree = ROOT / "work/build/disc1/tree"
+    new = insert.eve_patches(1, lambda d: ROOT / f"work/build/disc{d}/tree")["EVENT0/E_00.EVE"]
+    assert build.eve_structure(tree / "EVENT0/E_00.EVE", new) == []
+    import eve
+    first_jump = next(o for o in eve.parse(new[:200]) if o.jumps)
+    at = first_jump.jumps[0][0]
+    bad = bytearray(new)
+    bad[at] ^= 0x02                               # a jump lands elsewhere
+    assert build.eve_structure(tree / "EVENT0/E_00.EVE", bytes(bad))
+
+
 def changed_runs(a, b):
     runs, i = [], 0
     while i < len(a):

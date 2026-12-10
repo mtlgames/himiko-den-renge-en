@@ -387,10 +387,49 @@ def _lui_own(data, base, foff, ref):
     return False
 
 
-def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
+class WriteLog:
+    """Every byte bin_patches changes in one file, for romdiff's write check (build.verify_bins): strings and
+    reference words are writes; room a string gives up (the padding after an in-place string, a moved string's old
+    room, overlay growth) is free and must end as zeros. A relocated string may only take free room, so two strings
+    never share bytes, and a later write over an earlier one shows as a mismatch."""
+
+    def __init__(self, orig):
+        self.orig, self.writes, self.free = orig, [], []
+
+    def wrote(self, off, new, by):
+        self.writes.append((off, bytes(new), by))
+
+    def freed(self, lo, hi):
+        if hi > lo:
+            self.free.append((lo, hi))
+
+    def take(self, lo, hi, by):
+        """Carve [lo, hi) out of free room; it must be free end to end (adjacent free spans join)."""
+        hit = sorted(s for s in self.free if s[0] < hi and s[1] > lo)
+        at = lo
+        for a, b in hit:
+            if a > at:
+                break
+            at = max(at, b)
+        if at < hi:
+            raise ValueError(f"{by}: bytes {lo:#x}..{hi:#x} are not free room")
+        self.free = [s for s in self.free if s not in hit] + [
+            x for a, b in hit for x in ((a, min(b, lo)), (max(a, hi), b)) if x[1] > x[0]]
+
+    def entries(self, size):
+        """romdiff writes: (offset, original bytes, new bytes, by); past the original end the original reads 0xFF."""
+        def orig(lo, hi):
+            return self.orig[lo:hi] + b"\xff" * max(0, hi - max(lo, len(self.orig)))
+        out = [(off, orig(off, off + len(new)), new, by) for off, new, by in self.writes]
+        return out + [(lo, orig(lo, min(hi, size)), bytes(min(hi, size) - lo), "free room")
+                      for lo, hi in self.free if lo < size]
+
+
+def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None, logs=None):
     """{disc path: bytes} for the EXE and overlays whose strings change. A string that fits its room (`max`, through
     the NUL padding) is written in place; a longer one is relocated and every `refs` entry rewritten (ptr words;
-    lui pairs keep their lui, so the new address keeps the high half). `plan`, if a dict, gets id -> new address."""
+    lui pairs keep their lui, so the new address keeps the high half). `plan`, if a dict, gets id -> new address.
+    `logs`, if a dict, gets disc path -> WriteLog (not for TCCMN, which is rebuilt whole)."""
     overrides = overrides or {}
     out, exe_words = {}, {}  # exe_words: EXE address -> (expected word, new word), queued by overlays
     # debug bisection: INSERT_BINS=EXE,ZMAP edits only those binaries; INSERT_BIN_IDS=lo:hi only entries k in [lo, hi)
@@ -423,6 +462,7 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
                 out[rel] = lzd.compress(data)
             continue
         addr = lambda o: o - foff + base  # noqa: E731
+        log = WriteLog(orig)
         written_to, parent = -1, None
         free, movers, pinned = [], [], set()
         copies = {}  # bytes -> file offset of a string already written: an identical mover points there
@@ -459,6 +499,8 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
             if not inner and len(new) + 1 <= e["max"] and not compact:
                 data[off:off + e["max"]] = new + bytes(e["max"] - len(new))
                 free.append((off + len(new) + 1, off + e["max"]))
+                log.wrote(off, new + b"\0", e["id"])
+                log.freed(off + len(new) + 1, off + e["max"])
                 if off % 4 == 0:
                     copies.setdefault(new, off)
             else:
@@ -470,10 +512,12 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
             if room and off not in pinned:
                 data[off:off + room] = bytes(room)
                 free.append((off, off + room))
+                log.freed(off, off + room)
         end = len(data)
         if name in GROW_LIMIT and movers:
             assert addr(end) == OVL_END[name], (name, hex(addr(end)))
             free.append((end, GROW_LIMIT[name] - base + foff))
+            log.freed(end, GROW_LIMIT[name] - base + foff)
         merged = []
         for a, b in sorted((a, b) for a, b in free if b > a):
             if merged and a <= merged[-1][1]:
@@ -492,7 +536,7 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
                 if plan is not None:
                     plan[e["id"]] = addr(s)
                 for r in e["refs"]:
-                    _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"])
+                    _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"], log)
                 continue
             best = None
             # 4-aligned like the linker's strings (the copy routines take a word path when both ends are aligned);
@@ -515,12 +559,14 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
             if s + len(new) + 1 > len(data):
                 data += bytes(s + len(new) + 1 - len(data))
             data[s:s + len(new) + 1] = new + b"\0"
+            log.take(s, s + len(new) + 1, e["id"])
+            log.wrote(s, new + b"\0", f"{e['id']} (moved)")
             copies.setdefault(new, s)
             free[best:best + 1] = [x for x in ((a, s), (s + len(new) + 1, b)) if x[1] > x[0]]
             if plan is not None:
                 plan[e["id"]] = addr(s)
             for r in e["refs"]:
-                _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"])
+                _reloc(name, data, base, foff, exe_words, r, old, addr(s), e["id"], log)
         if len(data) > end:
             data += bytes(-len(data) % 4)
             if name == "KAKU":
@@ -532,8 +578,11 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
                 if got != want:
                     raise ValueError(f"EXE word {a:08X}: {got:08X}, expected {want:08X}")
                 struct.pack_into("<I", data, o, new_word)
+                log.wrote(o, struct.pack("<I", new_word), f"EXE word {a:08X} (queued by an overlay)")
         if data != orig:
             out[rel] = lzd.compress(bytes(data)) if name in LZD_BINS else bytes(data)
+            if logs is not None:
+                logs[rel] = log
     return out
 
 
@@ -646,8 +695,9 @@ def _exe_in_place(doc, overrides):
     return out
 
 
-def _reloc(name, data, base, foff, exe_words, ref, old, new, sid):
-    """Point one reference (`ptr@A`, `lui@H+L`, `exe:` prefix = a word in the EXE) at `new` instead of `old`."""
+def _reloc(name, data, base, foff, exe_words, ref, old, new, sid, log=None):
+    """Point one reference (`ptr@A`, `lui@H+L`, `exe:` prefix = a word in the EXE) at `new` instead of `old`;
+    `log` (WriteLog) records each word written into this file."""
     kind, loc = ref.split("@")
     in_exe = kind.startswith("exe:") or name == "EXE"
     kind = kind.split(":")[-1]
@@ -667,6 +717,8 @@ def _reloc(name, data, base, foff, exe_words, ref, old, new, sid):
             if got != want:
                 raise ValueError(f"{sid}: {ref}: word {got:08X}, expected {want:08X}")
             struct.pack_into("<I", data, a - base + foff, w)
+            if log is not None:
+                log.wrote(a - base + foff, struct.pack("<I", w), f"{sid} {ref}")
 
     if kind == "ptr":
         a = int(loc, 16)
