@@ -13,9 +13,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/manifest.tsv` with `--build build/build.sha1`, which build.py now writes for all tracks; `run` sends a
   chunk to the review agent with `docs/visual-qa-brief.md` and writes `work/qa/verdicts/<chunk>.tsv`). Stress card
   `work/saves/stress_max.mcd` (recipe in vqa.py's docstring: money 9999, every store item and gift 99).
-  (3) A 6-job tour was killed by Claude Code for low host memory (the build tour had finished 280/280); re-running
-  at `--jobs 3`: tour_jp, tour (build 55ad493d..), stress runs into `tour/stress` and `tour_jp/stress`.
-- **Resume here (phase 8, session 53+):** (1) when the tours are done: `vqa.py sheets`, `vqa.py sheets --root
+  (3) A 6-job tour was killed by Claude Code for low host memory (the build tour had finished 280/280 on the
+  previous build, then deleted for the re-run); the 3-job re-run was killed too, after 161/280 tour_jp scenes
+  (BLOCKING under Waiting on the user). The chain to run: `warp.py --all --root tour_jp --jobs 3` (or only the
+  scenes missing from work/qa/tour_jp), `warp.py --all --build --root tour --jobs 3`, then for the stress card
+  `warp.py menu_equip menu_gift menu_kokoro menu_save menu_end menu_gift_list menu_map menu_map_items
+  menu_map_save menu_map_info menu_map_store menu_map_ring --sav work/saves/stress_max.mcd --root tour_jp/stress`
+  and the same with `--build --root tour/stress`.
+- **Resume here (phase 8, session 53+):** (0) the tours (BLOCKING above; the chain is in Session 52 item 3).
+  (1) when the tours are done: `vqa.py sheets`, `vqa.py sheets --root
   tour/stress`, `vqa.py init`, `vqa.py todo`, `vqa.py run work/qa/chunks/chunk_*.txt --jobs 3`, fix each issue,
   re-run its scene, add `verdicts/recheck_N.tsv`, until `vqa.py check` exits 0. (2) inkbox on choice boxes (op 87
   CHR_04 horse race, op C0 plates CHR_10, map はい/いいえ menu_map_turn) and the centred council/map menus.
@@ -763,7 +769,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
   2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
   3. (fixed session 50: the VLZ encoder dropped the UAD sprite-rect table; see Session 50.)
-- **Waiting on the user:** nothing blocking.
+- **Waiting on the user:**
+  - BLOCKING (session 52): Claude Code twice stopped the background emulator tours "because the system is running
+    low on memory" (6 jobs, then 3 jobs; ~4.7 GB of 15.8 GB free with no emulator running, so other programs hold
+    most of it), and its notice forbids the agent restarting them. Phase 8's screen tour, visual QA and stress runs
+    all need these runs. To unblock, do one of: start Claude Code with `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`
+    in its environment (setting it from a shell command does nothing), free host memory, or tell the agent to run
+    the tours in the foreground at `--jobs 2`. State: `work/qa/tour_jp` holds 161 of 280 original-disc scenes; the
+    build re-tour (build 55ad493d..) and stress runs did not start (command list in Session 52 below).
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;
     Biwajima battle maps are "Biwajima Out 1".."6" / "Biwajima Inner" (16-cell "Outer Biwajima 1" hits PUSH START).
