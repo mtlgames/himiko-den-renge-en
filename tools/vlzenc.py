@@ -4,7 +4,8 @@ Format (decoder EXE 0x8001B330, docs/re/graphics.md §VLZ format). Header: magic
 u16 at 0x18 (0 = CLUT entries 0, 16, .., 240 forced to 0 = transparent), then u32 offsets from the header start:
 0x20 CLUT (RGB888; VLZ2 256 entries, VLZ3 u16 count at 0x50; a colour that maps to 0 becomes 1),
 0x24 literal bytes, 0x28 bit stream A, 0x2C u16 LE refs, 0x30 bit stream C, 0x34 bit stream B, 0x38 2-bit stream.
-VLZ3 adds 0x44 (an STP bit stream over the CLUT, 0 = none) and four u16 at 0x48..0x4E (kept as they are).
+VLZ3 adds 0x44 (an STP bit stream over the CLUT, 0 = none), four u16 at 0x48..0x4E (kept as they are) and 0x3C
+(a "UAD\0" table the decoder skips but KAKU reads: its sprite rects; 0 = none; kept byte for byte, see uad()).
 Bit streams are MSB first; the 2-bit stream reads bits 7-6 first.
 
 Per 4x4 block, rows of blocks left to right:
@@ -152,35 +153,63 @@ def encode_streams(w, h, pix):
             0x2C: bytes(refs), 0x24: bytes(lit)}, nhist
 
 
+def uad(blob):
+    """(offset, length) of the block's "UAD\\0" table (header 0x3C, VLZ2 and VLZ3; 0 or no magic = none), or None.
+    The EXE's decoder never reads it; KAKU does (sprite rects of its duel HUD), and dropping it lost the whole HUD
+    in game (status session 50, bug 3). Length: big-endian u16 at +10 (checked on all 1470 tables of the 3 discs:
+    each ends at the next section, the file end, the next VLZ block or zero padding)."""
+    at, = struct.unpack_from("<I", blob, 0x3C)
+    if not at or blob[at:at + 4] != b"UAD\0":
+        return None
+    return at, struct.unpack_from(">H", blob, at + 10)[0]
+
+
 def block_size(blob):
-    """Bytes the VLZ block at blob[0] spans (header, CLUT, every stream)."""
+    """Bytes the VLZ block at blob[0] spans (header, CLUT, every stream, UAD table)."""
     _, _, _, ends = decode(blob)
     clut, = struct.unpack_from("<I", blob, 0x20)
     v3 = blob[:4] == b"VLZ3"
     ncol = struct.unpack_from("<H", blob, 0x50)[0] if v3 else 256
     stp = struct.unpack_from("<I", blob, 0x44)[0] if v3 else 0
-    return max(max(ends.values()), clut + 3 * ncol, stp + (ncol + 7) // 8 if stp else 0)
+    u = uad(blob)
+    end = max(max(ends.values()), clut + 3 * ncol, stp + (ncol + 7) // 8 if stp else 0, sum(u) if u else 0)
+    return end + -end % 4                     # blocks end 4-aligned (encode pads the same way)
 
 
 def encode(orig, pix):
-    """Re-encode pix (w*h indices, same size and CLUT as orig) into a VLZ block built on orig's header, CLUT and
-    (VLZ3) STP stream: the header (up to the first offset) is kept, then CLUT, STP and the streams follow."""
+    """Re-encode pix (w*h indices, same size and CLUT as orig) into a VLZ block built on orig's header, CLUT, UAD
+    table and (VLZ3) STP stream, in the originals' order: header (up to the first offset), CLUT, the streams, UAD,
+    STP."""
     w, h = struct.unpack_from("<2H", orig, 0x14)
     v3 = orig[:4] == b"VLZ3"
     ncol = struct.unpack_from("<H", orig, 0x50)[0] if v3 else 256
     clut, = struct.unpack_from("<I", orig, 0x20)
     stp = struct.unpack_from("<I", orig, 0x44)[0] if v3 else 0
-    first = min([struct.unpack_from("<I", orig, k)[0] for k in STREAMS] + [clut] + ([stp] if stp else []))
+    u = uad(orig)
+    first = min([struct.unpack_from("<I", orig, k)[0] for k in STREAMS] + [clut] + ([stp] if stp else [])
+                + ([u[0]] if u else []))
     streams, nhist = encode_streams(w, h, pix)
+
+    # Every section starts on a 4-byte boundary and the block ends on one, as in every original (1965 blocks).
+    def align(buf):
+        buf += bytes(-len(buf) % 4)
     out = bytearray(orig[:first])
+    align(out)
     struct.pack_into("<I", out, 0x20, len(out))
     out += orig[clut:clut + 3 * ncol]
-    if stp:
-        struct.pack_into("<I", out, 0x44, len(out))
-        out += orig[stp:stp + (ncol + 7) // 8]
     for k in (0x28, 0x34, 0x30, 0x38, 0x2C, 0x24):
+        align(out)
         struct.pack_into("<I", out, k, len(out))
         out += streams[k]
+    if u:
+        align(out)
+        struct.pack_into("<I", out, 0x3C, len(out))
+        out += orig[u[0]:u[0] + u[1]]
+    if stp:
+        align(out)
+        struct.pack_into("<I", out, 0x44, len(out))
+        out += orig[stp:stp + (ncol + 7) // 8]
+    align(out)
     return bytes(out), nhist
 
 

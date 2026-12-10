@@ -501,6 +501,9 @@ def render_card_pixels(idx, clut, pieces, clear0=False):
         sub = idx[y:y + hh, x:x + ww]
         if p["style"] in ("e", "m", "a"):     # the ground on the rect's border (the ink fills most of the rect)
             sub = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
+        if p["style"] == "m":                 # m's ink is the brightest colour: never the ground (うしろ's ink
+            lum = pal[sub].astype(int).sum(axis=1)  # covers most of its border)
+            sub = sub[lum < lum.max()] if (lum < lum.max()).any() else sub
         vals, cnt = np.unique(sub, return_counts=True)
         bg = vals[cnt.argmax()]               # the rect's own ground (b plates sit on art)
         img[y:y + hh, x:x + ww] = (0, 0, 0) if clear0 and bg == 0 else pal[bg]
@@ -623,7 +626,8 @@ def vlz_render(blob, pieces):
     """New VLZ block: the image relettered with the cards renderer, encoded on the original header and CLUT."""
     import vlzenc
     _w, _h, idx, clut = vlz_image(blob)
-    # clear0=True is parked with gfx/vlz_pending.tsv (status session 49: the KAKU HUD broke in game with it)
+    # clear0 stays False: the KAKU sheets letter cleanly without it (session 50, docs/screenshots/phase8/kaku_hud.png);
+    # the s49 HUD loss was the encoder dropping the UAD table (vlzenc.uad), not clear0
     new = render_card_pixels(idx, clut, pieces, clear0=False)
     return vlzenc.encode(blob, new.tobytes())[0]
 

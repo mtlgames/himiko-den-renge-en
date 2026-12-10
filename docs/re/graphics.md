@@ -149,7 +149,11 @@ Read from the decoder EXE 0x8001B330 (state block 0x8001BCC0, CLUT out 0x8001BAC
 0x14, h 0x16, u16 0x18 (0 = CLUT entries 0, 16, .., 240 forced to 0, i.e. transparent), u32 offsets from the header:
 0x20 CLUT (RGB888 -> 15-bit, a colour that comes out 0 becomes 1), 0x24 literals, 0x28 bit stream A, 0x2C u16 LE
 refs, 0x30 bit stream C, 0x34 bit stream B, 0x38 2-bit stream. VLZ3: 0x44 STP bit stream over the CLUT (0 = none),
-u16 at 0x48..0x4E (kept), 0x50 colour count (VLZ2: 256). Bit streams MSB first. Per 4x4 block, block rows top
+u16 at 0x48..0x4E (kept), 0x50 colour count (VLZ2: 256). 0x3C (VLZ2 and VLZ3; 0 = none): a `UAD\0` table the
+decoder never reads but the game does (KAKU: the sprite rects of the duel HUD; length = big-endian u16 at +10,
+true for all 1470 tables on the 3 discs). Originals lay out header, CLUT, streams, UAD, STP, every section and the
+block end 4-aligned; the encoder copies UAD and STP and keeps that layout (session 50: dropping UAD lost the whole
+KAKU HUD, open bug 3). Bit streams MSB first. Per 4x4 block, block rows top
 down: A = 1 new block (its output address goes on the history list): B = 0 16 literal bytes, B = 1 a 2-bit block
 (C = 1 reads a new 4-byte palette from the literals first, C = 0 keeps the last), 4 bytes, leftmost pixel in bits
 7-6. A = 0 copies history entry r, 2-bit code: 0 = last r, 1 = the one before, 2 = last + 1, 3 = u16 from refs.

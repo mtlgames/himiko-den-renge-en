@@ -2,7 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; KAKU duel HUD art KSSTATE/KSSTATE2 status/KSP000; session 49).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over + KSSTATE2; credits in game; KAKU duel HUD art KSSTATE/KSSTATE2/KSP000 in game; session 50).
+- **Session 50 (phase 8):** **open bug 3 fixed.** The VLZ header word 0x3C (VLZ2 and VLZ3) points at a `UAD\0`
+  table the decoder never reads but KAKU does: the sprite rects (u, v, w, h, anchor; 32-byte entries, length =
+  BE u16 at +10) it cuts the HUD from the sheet with. `vlzenc.encode` dropped it (and 0x3C kept a stale offset past
+  the shrunk file), so the whole HUD vanished. The encoder now copies UAD and STP in the originals' order (header,
+  CLUT, streams, UAD, STP) with every section 4-aligned (`vlzenc.uad`, `docs/re/graphics.md` §VLZ format, test in
+  `tests/test_vlz.py`). Untouched re-encodes grow by 4 bytes (188 of 770 blocks; 12 on one), relettered ones
+  shrink. The parked rows are live (`gfx/vlz_pending.tsv` removed); clear0 stays off (not needed). In game:
+  `docs/screenshots/phase8/kaku_hud.png` (warp `game_over --build --frames 27400 --as kaku_s50c`, f27200; f27400
+  shows LOSSES / DEFEAT). Row tags まえ/うしろ sized from the UAD (two 16x8 sprites at 64,128 / 80,128): FORE /
+  REAR (style m; m's border ground now skips the ink colour, else REAR came out a white block). FORE/REAR and the
+  command menu / status popups are not yet seen in game (need a duel where the player picks commands).
+  Check green (70 tests).
+- **Resume here (phase 8, session 51+):** (1) shots of the duel command menu (ATTACK..RETREAT), the status cells,
+  COMBO OK, Low Spirit!, FORE/REAR: drive a duel with input (the `game_over` warp idles; find a warp or route
+  where the player commands a duel). (2) Game-over cards: shots of the other 4 reasons. (3) Rest of VLZ:
+  ZMAP/ETC.DAT map UI, PUPPET HMK_EQP/NAI/PREZ, EVENT.BIN 枚 (in place). The UAD table also gives sprite sizes for
+  every other VLZ sheet: use it to size labels. (4) TACT seal screen, then the rest of the phase-8 list (screen
+  tour + visual QA via review_agent.py, inkbox, stress saves, textcover). Open bug 1 still blocks N0 council QA.
 - **Session 49 (phase 8):** KAKU duel HUD art English in data (D23, glossary): KSSTATE (気 tab SP, コンボ可
   COMBO OK, 小中大 S/M/L twice, 防/攻 shield/sword icons at the stance bar, 9 status cells FAST/SLOW/SP+/SP-/
   ATK+/ATK-/DEF+/DEF-/SEAL, 気力不足！ Low Spirit!, 斬 SLASH, red 〇..九 -> 0..9, command menu ATTACK..RETREAT),
@@ -19,7 +37,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   17694, KSP000 8848 -> 6042), so not a buffer overflow. The rows are in `gfx/vlz_pending.tsv` (whole vlz.tsv with
   them; the build reads only `gfx/vlz.tsv`), and `vlz_render` passes `clear0=False`: the build is back to s48's
   bytes (KSSTATE2 22594). build/ was built WITH the parked rows: rebuild before any warp.
-- **Resume here (phase 8, session 50+):** (1) open bug 3: find why KAKU drops the HUD. Leads: index 0 is not
+- **Session 49's resume (item 1 done in session 50):** (1) open bug 3: find why KAKU drops the HUD. Leads: index 0 is not
   see-through by CLUT (KSSTATE's u16 0x18 != 0, clut[0] = 0x4188), so transparency must come from the VLZ3 STP data
   `vlz_image` leaves out, or from how KAKU uploads the sheet (its own copy of the decoder? a fixed packed size or
   block count read from the header?); add one sheet at a time (KSP000 first, smallest; then KSSTATE without
@@ -696,8 +714,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
   2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
-  3. KAKU duel HUD vanishes when KSSTATE/KSP000 (and KSSTATE2 with clear0) are relettered: Session 49, rows
-     parked in `gfx/vlz_pending.tsv`.
+  3. (fixed session 50: the VLZ encoder dropped the UAD sprite-rect table; see Session 50.)
 - **Waiting on the user:** nothing blocking.
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;

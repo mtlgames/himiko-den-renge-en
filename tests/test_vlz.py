@@ -50,6 +50,12 @@ def test_game_images_reencode_through_the_exe_decoder():
         enc, nh = vlzenc.encode(blob, pix)
         assert dec.decode(enc)[2:] == dec.decode(blob)[2:], rel    # same pixels and CLUT
         assert len(enc) <= vlzenc.block_size(blob) and nh <= vlzenc.history(blob), rel
+        if vlzenc.uad(blob):                                      # the UAD (sprite-rect) table rides along (bug 3)
+            (a, n), (b, m) = vlzenc.uad(blob), vlzenc.uad(enc)
+            assert enc[b:b + m] == blob[a:a + n] and b % 4 == 0, rel
+        keys = (0x20, 0x24, 0x28, 0x2C, 0x30, 0x34, 0x38) + ((0x3C, 0x44) if enc[:4] == b"VLZ3" else ())
+        offs = [struct.unpack_from("<I", enc, k)[0] for k in keys]
+        assert all(o % 4 == 0 for o in offs) and len(enc) % 4 == 0, rel             # sections 4-aligned
 
 
 @pytest.mark.skipif(not (TREE / "OPENING").exists(), reason="disc 1 not extracted")
