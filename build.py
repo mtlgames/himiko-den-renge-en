@@ -113,6 +113,8 @@ def verify_bins(disc, tree, out, logs=None):
     for key, ranges in ASM_RANGES.items():
         rel = EXE_NAME[disc] if key == "EXE" else key
         spans.setdefault(rel, []).extend((a - ASM_BASE[key], a - ASM_BASE[key] + n) for a, n in ranges)
+    import gfx  # the loading images' pixels (tools/gfx.py, group "loading")
+    spans.setdefault(EXE_NAME[disc], []).extend(gfx.loading_spans((tree / EXE_NAME[disc]).read_bytes()))
     errs = []
     for rel, new in sorted(out.items()):
         if rel.endswith(".EVE"):
@@ -173,7 +175,7 @@ def patches(disc):
     out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES, logs=logs))
     out.update(asm(disc, tree, out))
     import gfx
-    out.update(gfx.patches(disc, tree))
+    out.update(gfx.patches(disc, tree, out))
     verify_bins(disc, tree, out, logs)
     return out
 

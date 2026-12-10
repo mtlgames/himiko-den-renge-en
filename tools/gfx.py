@@ -164,16 +164,140 @@ def names_blocks(chm):
 GROUPS = {"names": ("NAMEDATA.CHM", names_blocks, NAMES)}
 
 
+# ---- group: loading (two TIMs inside the EXE, same offsets on all three discs) ----
+
+LOAD_CARD = 0x41140      # 64x96 8-bit: 読み込み中… down a red disc (scene loads)
+LOAD_BANNER = 0x42C18    # 136x16 4-bit: ◆読み込み中◆, per-glyph sheen (index 1 bright orange .. 15 dark red)
+LOADING = "Loading"
+
+
+def tim_parts(data, off):
+    """(bpp, width px, height, clut list, pixel data offset, pixel byte count) of the TIM at `off`."""
+    flags = struct.unpack_from("<I", data, off + 4)[0]
+    p = off + 8
+    clut = []
+    if flags & 8:
+        blen, _x, _y, cw, ch = struct.unpack_from("<I4H", data, p)
+        clut = list(struct.unpack_from("<%dH" % (cw * ch), data, p + 12))
+        p += blen
+    blen, _x, _y, w16, h = struct.unpack_from("<I4H", data, p)
+    bpp = {0: 4, 1: 8, 2: 16}[flags & 7]
+    return bpp, w16 * 16 // bpp, h, clut, p + 12, blen - 12
+
+
+def _rgb(c):
+    return ((c & 31) << 3, ((c >> 5) & 31) << 3, ((c >> 10) & 31) << 3)
+
+
+def render_banner(data):
+    bpp, w, h, clut, p, n = tim_parts(data, LOAD_BANNER)
+    assert (bpp, w, h) == (4, 136, 16)
+    pix = [v for b in data[p:p + n] for v in (b & 15, b >> 4)]
+    for y in range(h):                      # clear between the diamonds (x 8..22 and 113..127 keep theirs)
+        for x in range(23, 113):
+            pix[y * w + x] = 0
+    from PIL import ImageFont
+    t = fit([LOADING], 84, 15, (16, 15, 14), (SANS_BOLD,), gap=0)
+    f = ImageFont.truetype(str(t.font), t.size)
+    x0 = 23 + (90 - t.im.width) // 2
+    y0 = (BAND_H - (t.base - t.cap_top)) // 2 - t.cap_top
+    y0 = max(0, min(y0, h - t.im.height))
+    # letter boxes along the word, for the per-glyph sheen
+    edges, acc = [], t.box[0]
+    for ch in LOADING:
+        adv = f.getlength(ch)
+        edges.append((acc - t.box[0], acc + adv - t.box[0]))
+        acc += adv
+    c = t.im.load()
+    for y in range(t.im.height):
+        for x in range(t.im.width):
+            if c[x, y] < 110:
+                continue
+            lx0, lx1 = next(((a, b) for a, b in edges if a <= x + 1 < b + 1), edges[-1])
+            u = (x - lx0) / max(1, lx1 - lx0)          # 0 left .. 1 right
+            v = y / max(1, t.im.height - 1)            # 0 top .. 1 bottom
+            s = (u + (1 - v)) / 2                      # 0 bottom-left (bright) .. 1 top-right (dark)
+            pix[(y0 + y) * w + x0 + x] = 1 + min(14, int(s * 15))
+    return {p: bytes(pix[i] | pix[i + 1] << 4 for i in range(0, len(pix), 2))}
+
+
+def render_card(data):
+    """Inpaint the vertical text off the red disc (each covered pixel takes the commonest colour at its radius
+    from the uncovered ring), then letter LOADING across the disc in the text's own greys."""
+    import math
+    bpp, w, h, clut, p, n = tim_parts(data, LOAD_CARD)
+    assert (bpp, w, h) == (8, 64, 96)
+    pix = list(data[p:p + n])
+    rgb = [_rgb(c) for c in clut]
+    grey = lambda i: max(rgb[i]) - min(rgb[i]) < 40 and max(rgb[i]) >= 64  # noqa: E731 - text greys
+    # the whole text column (grey pixels' x range + 2): its reddish antialias rims are not grey
+    xs = [x for y in range(h) for x in range(w) if grey(pix[y * w + x])]
+    cx0, cx1 = min(xs) - 2, max(xs) + 2
+    text = {(x, y) for y in range(h) for x in range(cx0, cx1 + 1)}
+    reds = [(x, y) for y in range(h) for x in range(w) if (x, y) not in text and rgb[pix[y * w + x]][0] > 60]
+    cx = (min(x for x, _ in reds) + max(x for x, _ in reds)) / 2 - 0.5
+    cy = (min(y for _, y in reds) + max(y for _, y in reds)) / 2
+    by_r = {}
+    for x, y in ((x, y) for y in range(h) for x in range(w) if (x, y) not in text):
+        by_r.setdefault(round(2 * math.hypot(x - cx, y - cy)), []).append(pix[y * w + x])
+    for x, y in text:
+        r = round(2 * math.hypot(x - cx, y - cy))
+        ring = by_r[min(by_r, key=lambda k: abs(k - r))]   # nearest sampled radius (the centre has none)
+        pix[y * w + x] = max(set(ring), key=ring.count)
+    # ink: the brightest text grey; antialias: a mid grey; both from the original's text pixels
+    greys = sorted({i for i in range(len(rgb)) if grey(i)}, key=lambda i: -sum(rgb[i]))
+    ink, mid = greys[0], greys[len(greys) // 2]
+    t = fit([LOADING], 44, 16, (13, 12), (NARROW_BOLD,), gap=0)
+    x0 = round(cx + 0.5 - t.im.width / 2)
+    y0 = round(cy) - (t.base - t.cap_top) // 2 - t.cap_top
+    c = t.im.load()
+    for y in range(t.im.height):
+        for x in range(t.im.width):
+            v = c[x, y]
+            if v >= 150:
+                pix[(y0 + y) * w + x0 + x] = ink
+            elif v >= 70:
+                pix[(y0 + y) * w + x0 + x] = mid
+    return {p: bytes(pix)}
+
+
+def loading_patch(exe):
+    """{file offset: new pixel bytes} for both loading images (same length as the original pixels)."""
+    out = {}
+    out.update(render_banner(exe))
+    out.update(render_card(exe))
+    return out
+
+
+def loading_spans(exe):
+    spans = []
+    for off in (LOAD_CARD, LOAD_BANNER):
+        *_, p, n = tim_parts(exe, off)
+        spans.append((p, p + n))
+    return spans
+
+
 # ---- build hooks ----
 
-def patches(disc, tree):
-    """{disc path: bytes} for every group whose TSV exists (all discs carry the same image archives)."""
+def exe_name(tree):
+    return next(p.name for p in tree.glob("SLPS_*"))
+
+
+def patches(disc, tree, prior=None):
+    """{disc path: bytes} for every group whose TSV exists (all discs carry the same image archives), plus the
+    loading images in the EXE, written over `prior`'s copy of the EXE when the text build already patched it."""
+    prior = prior or {}
     out = {}
     for name, (rel, make, tsv) in GROUPS.items():
         if not tsv.exists() or not (tree / rel).exists():
             continue
         orig = (tree / rel).read_bytes()
         out[rel] = chm_build(orig, make(orig))
+    rel = exe_name(tree)
+    exe = bytearray(prior.get(rel) or (tree / rel).read_bytes())
+    for off, b in loading_patch((tree / rel).read_bytes()).items():
+        exe[off:off + len(b)] = b
+    out[rel] = bytes(exe)
     return out
 
 

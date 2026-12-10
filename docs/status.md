@@ -9,8 +9,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`build.patches` -> `gfx.patches`) and `gfx.verify` in `verify_bins` (untouched entries byte-identical, replaced ones
   same size/mode/CLUT, archive not larger). Fonts: PT Sans (Narrow) Bold, OFL, in `fonts/` (`docs/fonts.md`).
   Pilot: **names** (NAMEDATA.CHM, 78 plates, `gfx/names.tsv`, D20): in game only the top 16 rows show inside the
-  red bar; shot `docs/screenshots/phase8/plate_himiko.png` (warp `a_00_0 --build`, f9900). Disc 1 builds, check green
-  (62 tests). Discs 2/3 not rebuilt this session (same archive; run `build.py` before any disc-2/3 warp).
+  red bar; shot `docs/screenshots/phase8/plate_himiko.png` (warp `a_00_0 --build`, f9900). Second group:
+  **loading** (EXE TIMs: 読み込み中 card done in game, `loading_card.png`; the ◆読み込み中◆ banner is drawn but its
+  screen is not found yet). Disc 1 builds, smoke ok, check green. Discs 2/3 not rebuilt this session (same archive
+  and EXE offsets; run `build.py` before any disc-2/3 warp).
 - **Resume here (phase 8, session 41+):** graphics groups next, in-thread with `tools/gfx.py` (Orca: no subagents),
   each = TSV + renderer + `gfx.py preview` + a zoomed warp shot into `docs/screenshots/phase8/`:
   1. `EVCGDATA.CHM` cards (location/date/boss/ending cards, omake menu, battle HUD art; DVE + DVEB, some cards
@@ -20,7 +22,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   3. `TACTDATA/*.LZD` TIMs (122: unit seals, 勝利/敗北): `lzd.compress`; add `.LZD` TIM support to gfx.verify.
   4. VLZ images (OPENING 18 incl. prologue cards + game over, KAKU 16, PUPPET 13, ZMAP 4, EVENT.BIN 1): write the
      VLZ encoder first (decoder EXE 0x8001B330, same approach as dve.py: test by unicorn round trip).
-  5. EXE TIMs: 読み込み中 loading card (vertical + horizontal).
+  5. (done but one shot) find the screen that shows the ◆Loading◆ banner (EXE TIM 0x42C18) and take its shot.
   Then the rest of the phase-8 list below (screen tour sheets + `qa_gate.py`, inkbox, stress saves, textcover,
   polish lines, open bug 1 evmode1 freeze).
 - **Session 39 (phase-7 review, `.harness/reviews/himiko-den-renge-en-phase7.md`: all 6 Importants fixed):**

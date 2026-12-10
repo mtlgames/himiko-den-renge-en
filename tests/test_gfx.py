@@ -29,7 +29,13 @@ def test_groups_rebuild_and_verify():
     out = gfx.patches(1, TREE)
     assert "NAMEDATA.CHM" in out
     for rel, new in out.items():
-        assert gfx.verify(rel, (TREE / rel).read_bytes(), new) == []
+        orig = (TREE / rel).read_bytes()
+        if rel.endswith(".CHM"):
+            assert gfx.verify(rel, orig, new) == []
+        else:                                   # the EXE: only the loading images' pixels change
+            spans = gfx.loading_spans(orig)
+            diff = [i for i in range(len(orig)) if orig[i] != new[i]]
+            assert diff and all(any(a <= i < b for a, b in spans) for i in diff)
 
 
 @pytest.mark.skipif(not (TREE / "NAMEDATA.CHM").exists(), reason="disc 1 not extracted")
