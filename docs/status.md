@@ -22,8 +22,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   overlay table is now identical to the original on all 3 discs. `warp.py --cue` (new) boots any experiment image
   (a padded original data track ran the roll fine: the CD-DA track shift was not the cause). Credits English in game:
   `docs/screenshots/phase8/credits_1.png`, `credits_2.png`, `credits_end.png` (staff1 f16200/f27900/f29100; roll
-  ~f10500-29100, then the clear-save screen). All 3 discs built, check green (70 tests), smoke ok.
-- **Resume here (phase 8, session 49+):** (1) staff3 credits shot on disc 3 (slot 437). (2) Shots of the other game-over cards (4 more reasons: the run that loses by time, or poke the
+  ~f10500-29100, then the clear-save screen). Disc 3 too: `credits_disc3.png` (staff3 f28500, slot 437 line).
+  `game_over --shot-every 20` (run `go_dense`) shows no KSSTATE2 plate at f27200-27600: f27400 is KSSTATE (防/気
+  still Japanese, item 3), then black; the result plate may not show in this run (try a duel won/lost by time).
+  All 3 discs built, check green (70 tests), smoke ok.
+- **Resume here (phase 8, session 49+):** (1) done s48 (credits both discs). (2) Shots of the other game-over cards (4 more reasons: the run that loses by time, or poke the
   card index) and of KSSTATE2 (the duel result falls between shots at f27360-27420 of `game_over`: re-run with
   `--shot-every 10`, or `--as`). (3) Rest of VLZ (graphics.md §Still to do): KSSTATE (気 防 攻 中, コンボ可, status
   kanji), KSSTATE2's 9 glowing status kanji (速遅元疲鋭鈍硬軟封: decide abbreviations; same set in KSSTATE), KSP000,
