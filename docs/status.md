@@ -14,7 +14,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   shows LOSSES / DEFEAT). Row tags まえ/うしろ sized from the UAD (two 16x8 sprites at 64,128 / 80,128): FORE /
   REAR (style m; m's border ground now skips the ink colour, else REAR came out a white block). FORE/REAR and the
   command menu / status popups are not yet seen in game (need a duel where the player picks commands).
-  Check green (70 tests).
+  Scene `kaku` (debug setup menu -> battle) with `--build --state --mash 60` ends on the command menu: ATTACK /
+  FORMATION tab, S/M/L button icons in the special list, combo 10, shield/sword icons all English
+  (`docs/screenshots/phase8/kaku_cmd.png`, run `kaku_s50m`, state `work/states/kaku.sstate`, play session
+  `work/play/kaku50`: one `down` did not move the tab; the menu's buttons are still unknown).
+  Check green (70 tests), smoke ok on the 9b8f797 build.
 - **Resume here (phase 8, session 51+):** (1) shots of the duel command menu (ATTACK..RETREAT), the status cells,
   COMBO OK, Low Spirit!, FORE/REAR: drive a duel with input (the `game_over` warp idles; find a warp or route
   where the player commands a duel). (2) Game-over cards: shots of the other 4 reasons. (3) Rest of VLZ:
