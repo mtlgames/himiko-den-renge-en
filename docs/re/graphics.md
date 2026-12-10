@@ -80,9 +80,21 @@ the loader buffer is not yet checked). `gfx.py preview` writes original | Englis
 | loading (EXE TIMs 0x41140 card 64x96 8-bit, 0x42C18 banner 136x16 4-bit; same offsets on all discs) | code (`LOADING`) | card done (shot `docs/screenshots/phase8/loading_card.png`, a_00_0 f9300); banner drawn, **not yet seen in game** (find its screen: memory card / save?) | Card: the text column is rebuilt from the disc's radial colour profile, "Loading" PT Sans Narrow Bold 13 in the text's greys. Banner: diamonds kept, "Loading" PT Sans Bold with the per-glyph sheen (index 1 bottom-left .. 15 top-right). Pixels are written in place; `verify_bins` allows exactly the two pixel spans (`gfx.loading_spans`). |
 | cards (EVCGDATA.CHM text over art, one TSV row per text piece) | `gfx/cards.tsv` | opening cards 0 (date), 2 (Excavation Site), 4, 5 (university) done, shot `docs/screenshots/phase8/cards_a00.png` (a_00_0 --build, f9600-f11400) | Erase rect: bright unsaturated pixels (style w: white ink; style k: also near-black, for black ink in a white rim) grown 2 px, inpainted onion-peel from the edge in; English PT Sans Bold, fitted into the box, 1 px rim, blended in RGB then quantised to the card's own CLUT (CLUT word 0 = transparent, used only for exact black). Untouched pixels keep their index. A block is stored as DVE or raw DVEB, whichever is smaller (noisy art: DVE can exceed raw). |
 
+Event op `0x89 h` shows EVCGDATA entry h (A_00: `89 00 00` date card, `89 02 00` Excavation Site...). Entries
+never named by a literal 0x89 (story cards 87/167/180, boss plates, the small vertical titles 222-227/251/253) are
+reached another way (an expression argument or another op): find it before redrawing them. Found by literal:
+143 date spot (FIE_C_01..15, discs 2/3), 230/231 battle HUD and 665-667 army cards (ZMAP1), 240 Oribe's letter
+(OMAKE_13, CHR_13), 248-258 ending cards (E_00), 646-648 disc swap (OMAKE, OMAKE_B, C_29 disc 3, B_99 disc 2,
+ZMAP1). Boss plates (41, 101, 103, 129, 159-176) are vertical name strips with grey filler blocks: the code
+composites them; read that code before laying English out.
+
 `chm_build` keeps the archive's layout (EVCGDATA is not in index order, entries 6/7 share a block, 16 gaps): a
-new block goes back into its own slot when it fits, else at the end; NAMEDATA (whose plates outgrow their slots one
-by one) is repacked compactly when that is not larger than the original.
+new block goes back into its own slot when it fits, else at the end (archives over `gfx.WHOLE_MAX` = 1 MB are read
+entry by entry, so they may grow: the date-spot banner 143 is appended); NAMEDATA (43 KB, maybe loaded whole: must
+not grow; its plates outgrow their slots one by one) is repacked compactly. Text-card styles: t (whole card
+redrawn: ending cards 248-258, in game `docs/screenshots/phase8/ending_card_tadami.png`, e_00_0 f13440; Oribe's
+letter 240, not yet seen: OMAKE_13 on disc 1 stops at the disc-3 prompt, try chr_13_1 on disc 2) and d (dark ink on
+paper: 143 This Week's Date Spot, FIE_C_* on discs 2/3, not yet seen).
 
 ## Still to do (later phases)
 

@@ -31,6 +31,11 @@ def chm_entries(data):
     return [struct.unpack_from("<2I", data, 8 * i) for i in range(first // 8)]
 
 
+# Archives up to this size may be loaded whole (NAMEDATA, 43 KB: buffer unchecked), so they must not grow; bigger
+# ones (EVCGDATA 22 MB, more than the PS1's RAM) can only be read entry by entry, so an appended block is fine.
+WHOLE_MAX = 1 << 20
+
+
 def chm_repack(data, replace):
     """Every block back to back in index order, `replace` swapped in (a small archive whose new blocks outgrow
     their slots). Shared blocks are written once and stay shared; empty entries point at the header's end."""
@@ -57,7 +62,7 @@ def chm_build(data, replace):
     byte, the order (EVCGDATA's is not by index), shared blocks and gaps stay as they were."""
     ents = chm_entries(data)
     out = bytearray(data)
-    if any(len(b) > ents[i][1] for i, b in replace.items()):
+    if len(data) <= WHOLE_MAX and any(len(b) > ents[i][1] for i, b in replace.items()):
         packed = chm_repack(data, replace)
         if len(packed) <= len(data):
             return packed        # NAMEDATA: plates outgrow their slots one by one but the whole file shrinks
@@ -81,7 +86,7 @@ class Lettering:
     `base` are the rows of the first line's cap height and the last line's baseline inside `im`: lay text out by
     them, not by the ink, so names with and without descenders sit on one baseline."""
 
-    def __init__(self, lines, font, size, gap):
+    def __init__(self, lines, font, size, gap, just="c"):
         from PIL import Image, ImageDraw, ImageFont
         f = ImageFont.truetype(str(font), size)
         asc, desc = f.getmetrics()
@@ -92,7 +97,7 @@ class Lettering:
         dr = ImageDraw.Draw(im)
         y = 0
         for t, tw in zip(lines, widths):
-            dr.text(((w - tw) // 2 + 1, y), t, font=f, fill=255)
+            dr.text(((w - tw) // 2 + 1 if just == "c" else 1, y), t, font=f, fill=255)
             y += asc + desc + gap
         self.box = im.getbbox() or (0, 0, 1, 1)
         x0, y0, x1, y1 = self.box
@@ -102,12 +107,12 @@ class Lettering:
         self.font, self.size = font, size
 
 
-def fit(lines, max_w, max_h, sizes, fonts=(SANS_BOLD, NARROW_BOLD), gap=-2):
+def fit(lines, max_w, max_h, sizes, fonts=(SANS_BOLD, NARROW_BOLD), gap=-2, just="c"):
     """First Lettering in order whose ink fits max_w x max_h; the regular font is tried before the narrow one at
-    each size."""
+    each size. just: c = lines centred on each other, l = left-justified."""
     for size in sizes:
         for font in fonts:
-            t = Lettering(lines, font, size, gap)
+            t = Lettering(lines, font, size, gap, just)
             if t.im.width <= max_w and t.im.height <= max_h:
                 return t
     raise ValueError("does not fit: %r" % (lines,))
@@ -197,7 +202,9 @@ def names_blocks(chm):
 # gfx/cards.tsv, one row per text piece: idx, jp, en ('/' = line break), erase x,y,w,h (the Japanese inside it is
 # masked and inpainted), box x,y,w,h (the English is fitted and placed in it), align l/c/r, size (largest point
 # size tried; smaller ones follow down to 10), style (the card's own: w = white ink, dark rim; k = black ink,
-# white rim).
+# white rim; t = a text card: the erase rect is cleared to the card's background colour, the ink is the card's
+# brightest grey, no rim, lines 2 px tighter; the block is centred in the box and align l left-justifies its
+# lines; d = dark ink straight on paper: the dark pixels are inpainted, the ink is the darkest colour there).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
@@ -224,6 +231,8 @@ def text_mask(rgb, rect, style="w", grow=2):
     lum = sub.max(axis=2)
     sat = sub.max(axis=2) - sub.min(axis=2)
     core = (lum >= 100) & (sat < 48)        # 168 left a dim antialias pixel of 年 on card 0
+    if style == "d":                        # dark ink straight on paper
+        core, grow = lum < 120, 1
     if style == "k":
         core |= lum < 56
     m = np.zeros(rgb.shape[:2], bool)
@@ -266,12 +275,14 @@ def inpaint(rgb, mask):
     return img
 
 
-def quantize(img, clut):
+def quantize(img, clut, used=None):
     """RGB float image -> CLUT indices (nearest colour). A CLUT word 0 is transparent on the PS1: used only for
     exact black."""
     import numpy as np
     pal = np.array([_rgb(c) for c in clut], float)
     pal[[i for i, c in enumerate(clut) if c == 0]] = 1e6
+    if used is not None:          # only colours the original image uses (unused CLUT slots can be anything)
+        pal[[i for i in range(len(clut)) if i not in used]] = 1e6
     flat = img.reshape(-1, 3)
     out = np.empty(len(flat), np.uint8)
     for s in range(0, len(flat), 4096):
@@ -283,16 +294,26 @@ def quantize(img, clut):
     return out.reshape(img.shape[:2])
 
 
-def letter_card(img, piece):
-    """Draw piece['en'] into piece['box'] on the float RGB image, antialiased, with a 1 px rim (CARD_STYLE)."""
+def letter_card(img, piece, ink=None):
+    """Draw piece['en'] into piece['box'] on the float RGB image, antialiased, with a 1 px rim (CARD_STYLE; style t:
+    `ink`, no rim)."""
     import numpy as np
-    ink, rim_c = CARD_STYLE[piece["style"]]
     bx, by, bw, bh = piece["box"]
-    t = fit(piece["en"].split("/"), bw - 2, bh - 2, range(piece["size"], 9, -1), gap=0)
+    just = "l" if piece["align"] == "l" and piece["style"] == "t" else "c"
+    t = fit(piece["en"].split("/"), bw - 2, bh - 2, range(piece["size"], 9, -1),
+            gap=-2 if piece["style"] == "t" else 0, just=just)
     cov = np.asarray(t.im, float) / 255
     th, tw = cov.shape
     x0 = {"l": bx + 1, "c": bx + (bw - tw) // 2, "r": bx + bw - 1 - tw}[piece["align"]]
     y0 = by + (bh - th) // 2
+    if piece["style"] == "t":                 # the block centred; align chose the lines' justification
+        x0 = bx + (bw - tw) // 2
+    if piece["style"] in ("t", "d"):          # no rim: `ink` straight on the ground
+        reg = img[y0:y0 + th, x0:x0 + tw]
+        a = cov[..., None]
+        reg[:] = reg * (1 - a) + np.array(ink) * a
+        return img
+    ink, rim_c = CARD_STYLE[piece["style"]]
     rim = np.zeros((th + 2, tw + 2))
     for dy in range(3):
         for dx in range(3):
@@ -314,13 +335,34 @@ def render_card_image(blob, pieces):
     idx = np.frombuffer(raw, np.uint8).reshape(h, w)
     pal = np.array([_rgb(c) for c in clut], np.uint8)
     rgb = pal[idx]
+    used = set(np.unique(idx).tolist())
     mask = np.zeros((h, w), bool)
+    clear = np.zeros((h, w), bool)
     for p in pieces:
-        mask |= text_mask(rgb, p["erase"], p["style"])
+        if p["style"] == "t":
+            x, y, ww, hh = p["erase"]
+            clear[y:y + hh, x:x + ww] = True
+        else:
+            mask |= text_mask(rgb, p["erase"], p["style"])
     img = inpaint(rgb, mask)
+    ink = None
+    if clear.any():
+        vals, cnt = np.unique(idx, return_counts=True)
+        bg = vals[cnt.argmax()]
+        img[clear] = pal[bg]
+        sub = rgb[clear].astype(int)
+        grey = sub[(sub.max(axis=1) - sub.min(axis=1)) < 32]
+        ink = tuple(grey[grey.sum(axis=1).argmax()])
+        mask |= clear
     for p in pieces:
-        img = letter_card(img, p)
-    new = quantize(img, clut)
+        if p["style"] == "d":                 # the darkest colour of the Japanese ink
+            x, y, ww, hh = p["erase"]
+            sub = rgb[y:y + hh, x:x + ww].reshape(-1, 3).astype(int)
+            ink = tuple(sub[sub.sum(axis=1).argmin()])
+        img = letter_card(img, p, ink)
+    new = quantize(img, clut, used)
+    if clear.any():
+        new[clear & (img == pal[bg]).all(axis=2)] = bg
     # pixels nothing touched keep their original index (quantize could pick a twin colour)
     touched = mask.copy()
     for p in pieces:
@@ -502,7 +544,7 @@ def verify(rel, orig, new):
     a, b = chm_entries(orig), chm_entries(new)
     if len(a) != len(b):
         return [f"{rel}: {len(b)} entries, original {len(a)}"]
-    if len(new) > len(orig):
+    if len(new) > len(orig) and len(orig) <= WHOLE_MAX:
         errs.append(f"{rel}: grew from {len(orig)} to {len(new)} bytes")
     for i, ((oa, sa), (ob, sb)) in enumerate(zip(a, b)):
         x, y = orig[oa:oa + sa], new[ob:ob + sb]

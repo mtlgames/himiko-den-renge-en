@@ -54,11 +54,14 @@ def test_chm_build_keeps_evcgdata_layout():
     orig = (TREE / "EVCGDATA.CHM").read_bytes()
     assert gfx.chm_build(orig, {}) == orig
     new = gfx.chm_build(orig, gfx.cards_blocks(orig))
-    assert len(new) == len(orig)
     a, b = gfx.chm_entries(orig), gfx.chm_entries(new)
     rows = gfx.cards_rows()
-    assert all(a[i][0] == b[i][0] for i in range(len(a)))     # every block where it was
-    assert all(a[i] == b[i] for i in range(len(a)) if i not in rows)
+    for i in range(len(a)):
+        if i not in rows:
+            assert a[i] == b[i]                               # untouched: same slot, same bytes
+            assert new[b[i][0]:b[i][0] + b[i][1]] == orig[a[i][0]:a[i][0] + a[i][1]]
+        else:                                                 # in its own slot, or appended past the end
+            assert b[i][0] == a[i][0] and b[i][1] <= a[i][1] or b[i][0] >= len(orig)
 
 
 def test_every_name_fits_the_bar():

@@ -14,7 +14,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   wide: English needs a wider image or horizontal plate, check how they are drawn); army cards 665-667; HUD
   230/231; YOU WON 142; date spot 143; omake 238/239 and 649-663 (15 event-picture menus); disc swap 646-648.
   Art to keep (D5 proposal): 天 emblems 12-16/261, scenery signs 111, 228, 249, 272, 363, 393, 402, 431, 432,
-  438, 451, 459, 468, 569, 602.
+  438, 451, 459, 468, 569, 602. Later in the session: styles t (text card, whole card redrawn) and d (dark ink on
+  paper); done 248-258 (ending cards, "And so X, / who fought with distinction / ... / as the thirteenth
+  Himiko—"), 240 (Oribe's father's letter), 143 (This Week's Date Spot). Event op `0x89 h` = show EVCG entry h
+  (`docs/re/graphics.md` lists which scripts show which entry). In game: ending card (e_00_0 f13440,
+  `docs/screenshots/phase8/ending_card_tadami.png`); **not yet seen**: 240 (try warp chr_13_1, disc 2) and 143
+  (FIE_C_*, discs 2/3): rebuild discs 2/3 first. Disc 1 builds, smoke ok, check green.
+- **Resume here (phase 8, session 42+):** cards group, in order: 646-648 disc swap ("Please insert DISC n": keep
+  the logo; the digit is a blue sprite, move it), 142 YOU WON!!/負け (YOU WON is English already: only 負け ->
+  "You Lost"), 230/231 battle HUD (ZMAP1), 665-667 army cards (ZMAP1), 238/239 + 649-663 omake menus (OMAKE*),
+  story cards 87/167 (4-bit: extend render_card_image to mode 0) and 180 (tiles out of order), the small vertical
+  titles 222-227/251/253 and boss plates (find how they are drawn first: no literal 0x89). Then STAFF.CHM, TACTDATA,
+  VLZ images (list below), then the rest of the phase-8 list.
 - **Session 40 (phase 8, graphics pilot):** `tools/dve.py`: DVE encoder (format in `docs/re/graphics.md` §DVE; all
   2,583 disc-1 DVE blocks re-encode to identical pixels/CLUT at about the original size; the game's decoder also
   takes raw 8-bit `DVEB`). `tools/gfx.py`: one TSV per group under `gfx/`, renderer per group, `chm_build`, build hook
@@ -25,7 +36,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   **loading** (EXE TIMs: 読み込み中 card done in game, `loading_card.png`; the ◆読み込み中◆ banner is drawn but its
   screen is not found yet). Disc 1 builds, smoke ok, check green. Discs 2/3 not rebuilt this session (same archive
   and EXE offsets; run `build.py` before any disc-2/3 warp).
-- **Resume here (phase 8, session 41+):** graphics groups next, in-thread with `tools/gfx.py` (Orca: no subagents),
+- **Graphics plan from session 40 (item 1 in progress, see Resume above):** graphics groups next, in-thread with `tools/gfx.py` (Orca: no subagents),
   each = TSV + renderer + `gfx.py preview` + a zoomed warp shot into `docs/screenshots/phase8/`:
   1. `EVCGDATA.CHM` cards (location/date/boss/ending cards, omake menu, battle HUD art; DVE + DVEB, some cards
      store tiles out of order: `graphics_text.tsv` rows); scenes `a_00_0` (date + 発掘現場 cards), `e_00_r*`.
