@@ -7,6 +7,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   table (0 name, 1 section, 2 heading, 3 company) picking a strip of `STAFF_BG.DVE`; `gfx.glow_patch` widens the
   green and yellow strips to x 6-185 (docs/re/graphics.md §Credits, Glows). e_00_h03/h04 re-toured, 14/14 ok.
   Shot `docs/screenshots/phase8/staff_glow.png`. Check green (72 tests).
+  (2) **Opening FMV credits (the last 2 gate issues, title/vqa + omake_0/vqa): researched, not fixed.** They are in
+  `MOVIE/HMM_20.STR` (disc 1 only); cards, frame ranges, English, the verified jPSXdec export/replace commands and
+  the plan are in docs/re/graphics.md §Opening movie credits. jPSXdec v2.0 is unpacked in `tools/jpsxdec/`
+  (gitignored), Java 17 in `~/.jdks/`. **Resume here:** write `tools/fmv.py` + `gfx/fmv.tsv` per that plan, hook it
+  into build.py with its verify, re-tour `title` and `omake_0` (+ `tour_jp` unchanged), `vqa.py sheets/init/todo/
+  run/check` until it exits 0. Then the rest of the Session 56+ Resume list below: (2) inkbox on choice boxes,
+  (3) text coverage, (4) the s51 leftovers.
 - **Session 57 (phase 8):** (1) **Duel intro 対 -> "VS"** (gfx group `versus`): a raw 48x48 4-bit image in
   TCCMN.LZD (docs/re/graphics.md §Duel intro 対), redrawn by `gfx.versus_patch` over the text build's TCCMN,
   span allowed in `build.verify_bins`, tested in test_gfx. Shot `docs/screenshots/phase8/duel_versus.png`. New probe

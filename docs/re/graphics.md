@@ -161,6 +161,46 @@ the plate centre to x 6-185 (English heading ink reaches 13-178), checked by `gf
 the strips (u 192-255 only; rows 48+ hold other images), so one width per type. Shot
 `docs/screenshots/phase8/staff_glow.png`.
 
+## Opening movie credits (MOVIE/HMM_20.STR, session 58)
+
+The boot/title intro (scenes `title`, `omake_0`) is `MOVIE/HMM_20.STR`, **disc 1 only**: 320x160 MDEC v2, 1365
+frames at 15 fps, 10 sectors/frame, 2336-byte "mixed" sectors as dumpsxiso writes them (XA audio interleaved,
+stride 8). HMM_19 (end: forest, no text) plays just before it. Credits burned in, white on the dark forest; frame
+numbers below are jPSXdec export indices (0-based):
+- vertical cards, small stepped kanji drifting sideways ~2 px/frame, with fades: V1 総合プロデューサー 広井王子
+  (~f6-60, top right, left of the logo, drifts left), V2 原作/シナリオ 舞阪洸 (~f50-110, drifts right),
+  V3 キャラクター原案 大暮維人 (~f130-200, drifts left), V4 ゲーム音楽 林哲司 (~f180-260, drifts right, a road-sign
+  collage fades in behind it). The 火魅子伝 vertical logo with 恋---解 (x ~255-305, y ~40-85) stays (D5 art), so
+  any mask must exclude it.
+- horizontal blocks on the right, static with fades: H1 (~f1146-1195) ゲーム制作 チャイム / ゲーム監督 松本憲之 /
+  プログラム 吉田寛次 / ゲーム演出 茂木昌夫; H2 (~f1196-1255) アニメーション制作 グループ・タック / アニメーション監督
+  外山草 / キャラクターデザイン 作画監督 東出太 / ビジュアルデザイン 小倉宏昌; H3 (~f1255-1300) 主題歌 「Pure Snow」 /
+  作詞 佐々木ゆう子・山本英美 / 作曲 木根尚登 / 編曲 西脇辰弥 / 歌 佐々木ゆう子 / (パイオニアLDC); H4 (~f1301-1347)
+  発行 over pink blossoms beside the 博報堂/アミューズ/RED logos (D5: logos stay; 発行 small, decide).
+  English names and roles: `gfx/staff.tsv` (General Producer Oji Hiroi, Original Story & Scenario Ko Maisaka,
+  Original Character Design Ito Ogure, Game Music Tetsuji Hayashi, Game Development Chime, Game Director Noriyuki
+  Matsumoto, Programming Kanji Yoshida, Masao Mogi, Group TAC, Animation Director So Toyama, Character Design &
+  Animation Supervisor Futoshi Higashide, Visual Design Hiromasa Ogura, Theme Song "Pure Snow", Lyrics Yuko Sasaki
+  & Hidemi Yamamoto, Music Naoto Kine, Arrangement Tatsuya Nishiwaki, Vocals Yuko Sasaki, (Pioneer LDC)).
+- Ranges above are approximate: pin them by scanning each frame's white pixels (min channel > ~100, max-min < 40)
+  in the card's region; bboxes every 6 frames were V1 x 250->200 over f24-54, V2 x 41->117 over f74-110.
+
+**Tool chain (verified):** jPSXdec v2.0 in `tools/jpsxdec/jpsxdec_v2.0/` (gitignored; from
+github.com/m35/jpsxdec/releases v2.0 `jpsxdec_v2.0.zip`), Java 17 at `~/.jdks/ms-17.0.21.0.2/bin/java.exe`. It reads
+the 2336-byte file directly (no 2352 conversion): `java -jar jpsxdec.jar -f HMM_20.STR -x h.idx` (item 0 = video,
+item 1 = XA), export `-x h.idx -i 0 -vf png -noaud -dir out` (10 s, `HMM_20.STR[0][NNNN].png`), replace `-x h.idx -i 0
+-replaceframes r.xml` with `<str-replace version="0.3"><replace frame="1160">f.png</replace></str-replace>`
+(also `<partial-replace frame=".." tolerance=".." rect="x,y,w,h">` re-encodes only changed macroblocks). Tested on a
+copy: the file keeps its size and only that frame's ~9 sectors change. ffmpeg's psxstr demuxer needs 2352-byte
+sectors (add sync + header per sector) and is not needed.
+**Plan:** `tools/fmv.py` + `gfx/fmv.tsv` (card, frames, region, English lines): per frame, mask = bright
+low-saturation pixels in the card's region minus the logo, dilated 1 px; inpaint (cv2 TELEA) to a clean plate;
+track the text by fitting x(t) linear to the mask centroids of the solid frames; alpha(t) = projection of
+(frame - plate) on the key frame's; draw the English (PT Sans, white, ~8 px) at the tracked offset with alpha(t).
+Write the frames + XML, run jPSXdec on a copy of the original, cache it under `work/fmv/` keyed by the inputs'
+hash, `out["MOVIE/HMM_20.STR"]` in build.py, and verify: same size, XA sectors byte-identical, only video sectors
+of listed frames changed.
+
 ## VLZ format and encoder (session 47, `tools/vlzenc.py`)
 
 Read from the decoder EXE 0x8001B330 (state block 0x8001BCC0, CLUT out 0x8001BAC0, history-list base pointer
