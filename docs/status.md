@@ -2,9 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; original-disc tour 280/280, build tour 96/280; session 53).
-- **Session 53 (phase 8):** tours only: `tour_jp` finished (280/280), build tour 96/280, then stopped again for low
-  memory (BLOCKING under Waiting on the user). Resume list below is unchanged.
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 53).
+- **Session 53 (phase 8):** (1) **Tours done** in the foreground at `--jobs 3`, in batches that each finish inside
+  the 10-minute tool limit (40 build scenes ~7 min; background runs get killed for low host memory): `tour_jp`
+  280/280, `tour` 280/280, both stress dirs 12/12. (2) **Visual QA round 1**: 852 sheets in 71 chunks of 12
+  (`vqa.py run` 15-18 chunks per call at `--jobs 3`, ~6 min), 103 issues, 8 sheets with no verdict (evcg_142/143/
+  230/231/238/239/240, strip_180: rerun them). Issue list: `work/qa/issues1.txt`. (3) **Fixed: extra English boxes
+  typed on in the same box.** 1230 lines split a box with a mid-line `{wait}` (D13), but 0x15 alone waits without
+  clearing; `insert.paged` writes 0x15 0x0C (verified in game, E_00@0013B). This also fixes the mid-word wraps
+  (e_00_h00, e_00_r5, fie_c_03_2, tansaku, tact_tut_*). (4) **Fixed: map command ring labels cut to 4 cells**
+  ("Atta", "Scou", "Invi"): `text.asm` widens the ring's clip window 24 -> 48 px, its plate to 4 middle pieces, the
+  scroll gap/step, and shifts it 12 px left; ZMAP.json centres the 10 labels with leading spaces; boxes.tsv
+  ring_cmd 8. Shot `docs/screenshots/phase8/ring_attack.png`. (5) Save list heading centred (7 leading spaces, the
+  original has 6 before 22 cells).
+  **Not bugs** (write them as ok in a recheck file with these reasons): omake_1/2 black tile (the English menu
+  shows at f9690, timing only: `work/qa/warp/omake1_dense`); "Ninja Suord" (reads "Sword" at full size, a downscale
+  misread); speaker plate on chr_05_2, chr_13_2, ren_c_05_1, e_00_h06 (the next line's plate goes up for a few
+  frames while the last box is still shown: `work/qa/warp/c5dense` f12160-12200); "R-right." on black (fade).
 - **Session 52 (phase 8):** (1) **Council menu art English (D25)** in `gfx/vlz.tsv`: PUPPET HMK_NAI (menu plates
   Equip/Gifts/Heart Mirror/Info/Save/End, money plate 枚 dropped, date plate 年/月 -> "／", 週 dropped), HMK_EQP
   (Remove, Equip tab, ATK/DEF/AGI cells, Attack/Defense/Agility), HMK_PREZ (Gifts), and EVENT.BIN's money plate
@@ -22,10 +36,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `warp.py menu_equip menu_gift menu_kokoro menu_save menu_end menu_gift_list menu_map menu_map_items
   menu_map_save menu_map_info menu_map_store menu_map_ring --sav work/saves/stress_max.mcd --root tour_jp/stress`
   and the same with `--build --root tour/stress`.
-- **Resume here (phase 8, session 53+):** (0) the tours (BLOCKING above; the chain is in Session 52 item 3).
-  (1) when the tours are done: `vqa.py sheets`, `vqa.py sheets --root
-  tour/stress`, `vqa.py init`, `vqa.py todo`, `vqa.py run work/qa/chunks/chunk_*.txt --jobs 3`, fix each issue,
-  re-run its scene, add `verdicts/recheck_N.tsv`, until `vqa.py check` exits 0. (2) inkbox on choice boxes (op 87
+  (6) **Recheck round** (issue scenes re-run on the fixed build, 14 chunks): 103 -> 48 not ok; the non-bugs above
+  are written as ok in `work/qa/verdicts/recheck_1.tsv`, so 33 remain (`work/qa/issues2.txt`). Strip plates
+  reworded after it (gfx/cards.tsv, preview checked, not yet re-toured): 163 "Kyushu Occupiers" (was "Occupation
+  Army"), 180 "Next day, / the Kukone army / found Tenmoku / gone.".
+- **Resume here (phase 8, session 54+):** (1) Re-run `strip_163 strip_180` and anything fixed next (`warp.py
+  <scenes> --build --root tour --jobs 3`, batches that end within 10 min: the e_00_* endings are 48000 frames),
+  `vqa.py sheets <scenes>`, `vqa.py init`, `vqa.py todo`, `vqa.py run <new chunks>`, then `vqa.py check` until it
+  exits 0. Open issues still to fix: **save title** 会議 / 城 in the save list (stress card; make a save in the
+  English build and check, status Session 27 notes), c_22_2/vqa_2 (Higashiyama box lines 2-3 look 6 px left of line
+  1: zoom in), **art** still Japanese: the red 対 on the KAKU duel intro card (battle_e_kaku,
+  game_over*), the Heart Mirror screen title 心鏡 (menu_kokoro, evmode3), 重丘城 castle label on the 乱 rebellion map
+  card (c_14_2, c_15_2), strip_163 plate shows "Occupation Army" without "Kyushu" and a squeezed "Moonshadow
+  General" plate, "Enemy Units" plate too tight on the Kunimi castle panel (fie_c_0*, zmap3), staff-roll heading
+  colour band narrower than long English headings (e_00_h03/h04), faint 滅 behind game-over card 1 (game_over/vqa_9,
+  probably art: decide and note). **FMV**: the opening movie (title, omake_0 movie) has burned-in Japanese staff
+  credits (原作/シナリオ 舞阪洸 ..., MOVIE/*.STR): per D3/ the one-shot answers, translate with jPSXdec
+  `-replaceframes` (references/platform-ps1.md). **Other**: portrait name label shows "Kutan" on some frames
+  (menu_map_train, battle_skill; not the ring's clip: find its drawer); menu_map_turn: the English never shows
+  Takatora's 会議のお時間です on the map (check with dense shots); kaku debug menu's 振動 lines (debug only: waive);
+  load2 council menu caught mid-animation (recheck). (2) inkbox on choice boxes (op 87
   CHR_04 horse race, op C0 plates CHR_10, map はい/いいえ menu_map_turn) and the centred council/map menus.
   (3) Text coverage (not started): 37.8k of 41.4k strings are event lines; plan: `probe_strings.lua` already logs
   TEXT for bin strings under `--debugger`; event lines need the reader hook (`probe_text.lua`, 0x8002D3D0) to log
@@ -772,16 +802,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. (fixed session 48: overlay-table word repointed as a TACT text ref; see Session 48.)
   3. (fixed session 50: the VLZ encoder dropped the UAD sprite-rect table; see Session 50.)
 - **Waiting on the user:**
-  - BLOCKING (session 52, again session 53): Claude Code stops emulator tours "because the system is running
-    low on memory" (6 jobs, then 3 jobs; ~4.5 GB of 15.8 GB free with no emulator running, so other programs hold
-    most of it), and its notice forbids the agent restarting them. Phase 8's screen tour, visual QA and stress runs
-    all need these runs. To unblock, do one of: start Claude Code with `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1`
-    in its environment (setting it from a shell command does nothing), free host memory, or tell the agent to keep
-    going. Session 53 ran foreground batches at `--jobs 3`, each under the 10-minute tool limit (~9 s/scene):
-    `work/qa/tour_jp` is now complete (280/280) and `work/qa/tour` (build 55ad493d.., current HEAD) holds 96/280;
-    one batch overran 10 min, was moved to the background and was stopped there for low memory. Remaining: the
-    build-tour scenes without `after.png` in batches of <=50 (`warp.py <scenes> --build --root tour --jobs 3`),
-    then the stress runs (command list in Session 52 below).
+  - Non-blocking (session 53, resolved by the user's "Continue"): Claude Code kills *background* emulator runs
+    when host memory is low (~4.5 GB of 15.8 GB free). Run tours in the foreground in batches that finish within
+    10 minutes; a batch that overruns is moved to the background and may be killed. Starting Claude Code with
+    `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1` in its environment turns the reaping off.
   - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
     21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;
     Biwajima battle maps are "Biwajima Out 1".."6" / "Biwajima Inner" (16-cell "Outer Biwajima 1" hits PUSH START).
