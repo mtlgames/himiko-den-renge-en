@@ -317,7 +317,7 @@
    "id": "EVENT1/REN_C_10@00977",
    "kind": "line",
    "jp": "まあ、せっかく積もったのですから\n少し見に行ってみませんか？{wait}",
-   "en": "Still, since it has piled up so\nnicely, shall we go and have a\nlook?{wait}",
+   "en": "Still, since it has\npiled up so nicely, shall\nwe go and have a look?{wait}",
    "spk": "09:008C"
   },
   {
@@ -646,7 +646,7 @@
    "id": "EVENT1/REN_C_10@00FF6",
    "kind": "line",
    "jp": "と、突然なにを……\nそうだなぁ\nそう言われてみると……{wait}",
-   "en": "Wh-where's this coming from...?\nWell... now that you mention\nit...{wait}",
+   "en": "Wh-where's this coming\nfrom...? Well... now\nthat you mention it...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -660,14 +660,14 @@
    "id": "EVENT1/REN_C_10@01045",
    "kind": "line",
    "jp": "って、なんにも言ってないって{wait}",
-   "en": "Hey, I haven't said anything\nyet!{wait}",
+   "en": "Hey, I haven't\nsaid anything yet!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_10@01061",
    "kind": "line",
    "jp": "いいえ\n私の占いにもそうでています{wait}",
-   "en": "No, my divination says so as\nwell.{wait}",
+   "en": "No, my divination\nsays so as well.{wait}",
    "spk": "09:008C"
   },
   {

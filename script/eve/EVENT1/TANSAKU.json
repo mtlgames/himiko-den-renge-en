@@ -51,7 +51,7 @@
    "id": "EVENT1/TANSAKU@002D6",
    "kind": "line",
    "jp": "魔兎族を捕獲できるのですか？\nお会いしてみたいですね{wait}",
-   "en": "He can capture the Demon\nRabbits? I would like to meet\nhim.{wait}",
+   "en": "He can capture the\nDemon Rabbits? I would\nlike to meet him.{wait}",
    "spk": "08:0077"
   },
   {
@@ -72,7 +72,7 @@
    "id": "EVENT1/TANSAKU@0037E",
    "kind": "line",
    "jp": "魔兎族つかまえられる？\n香蘭、行く！{wait}",
-   "en": "Can catch Demon Rabbits? Kouran\ngo!{wait}",
+   "en": "Can catch Demon\nRabbits? Kouran go!{wait}",
    "spk": "10:00EB"
   },
   {
@@ -205,7 +205,7 @@
    "id": "EVENT1/TANSAKU@006B7",
    "kind": "line",
    "jp": "ありがとな\nもろてくで！{wait}",
-   "en": "Thanks a bunch! I'll be takin'\nthis!{wait}",
+   "en": "Thanks a bunch!\nI'll be takin' this!{wait}",
    "spk": "36:01CD"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT1/TANSAKU@008BF",
    "kind": "line",
    "jp": "寝たままでは\nどうしようもないだろうが……\nもっと詳しく調べてみろ{wait}",
-   "en": "Can't do a thing if they're\nstill asleep... Look into it\nmore.{wait}",
+   "en": "Can't do a thing if\nthey're still asleep...\nLook into it more.{wait}",
    "spk": "06:004E"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT1/TANSAKU@0096D",
    "kind": "line",
    "jp": "はっ\nさっそく、調べて参ります{wait}",
-   "en": "Understood! I'll look into it at\nonce!{wait}",
+   "en": "Understood! I'll\nlook into it at once!{wait}",
    "spk": "47:01F5"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT1/TANSAKU@009BB",
    "kind": "line",
    "jp": "そうか、温泉か！\n温泉ファンも喜ぶぞ！{wait}",
-   "en": "Really, a hot spring! The\nhot-spring fans are gonna love\nthis!{wait}",
+   "en": "Really, a hot spring!\nThe hot-spring fans\nare gonna love this!{wait}",
    "spk": "13:0116"
   },
   {
@@ -814,14 +814,14 @@
    "id": "EVENT1/TANSAKU@01713",
    "kind": "line",
    "jp": "だれか\n女の子がいると思ったのに！{wait}",
-   "en": "I thought there'd be a girl\nhere!{wait}",
+   "en": "I thought there'd\nbe a girl here!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/TANSAKU@0175A",
    "kind": "line",
    "jp": "このあたりに\nすご腕の鍛冶屋がいる、という\n情報を入手しました！{wait}",
-   "en": "We've received word that there's\na hotshot blacksmith around\nhere!{wait}",
+   "en": "We've received word\nthat there's a hotshot\nblacksmith around here!{wait}",
    "spk": "47:01F5"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT1/TANSAKU@018A2",
    "kind": "line",
    "jp": "すごい火事？\n行たほうがいい？{wait}",
-   "en": "Hot shot? Big fire? Better we\ngo?{wait}",
+   "en": "Hot shot? Big\nfire? Better we go?{wait}",
    "spk": "10:00ED"
   },
   {
@@ -1080,7 +1080,7 @@
    "id": "EVENT1/TANSAKU@01D47",
    "kind": "line",
    "jp": "他の方たちより\n少しばかりていねいに\n仕事をしているだけですよ{wait}",
-   "en": "I simply work a bit more\ncarefully than others, that's\nall.{wait}",
+   "en": "I simply work a bit\nmore carefully than\nothers, that's all.{wait}",
    "spk": "43:01F9"
   },
   {
@@ -1304,14 +1304,14 @@
    "id": "EVENT1/TANSAKU@021F8",
    "kind": "line",
    "jp": "あら……\nしばらく会わないうちに\n私のことを忘れたの？{wait}",
-   "en": "Oh my... Have you forgotten me,\nafter we have been apart for so\nlong?{wait}",
+   "en": "Oh my... Have you forgotten\nme, after we have been\napart for so long?{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT1/TANSAKU@0221D",
    "kind": "line",
    "jp": "おや、これは「花火」様……\nいや、今は星華様ですな{wait}",
-   "en": "Why, if it ain't Hanabi-sama...\nNo, it's Seika-sama now, ain't\nit?{wait}",
+   "en": "Why, if it ain't\nHanabi-sama... No, it's\nSeika-sama now, ain't it?{wait}",
    "spk": "42:01F8"
   },
   {
@@ -1360,7 +1360,7 @@
    "id": "EVENT1/TANSAKU@02325",
    "kind": "line",
    "jp": "ふん……\n聞けば情報収集が\n仕事だそうだな？{wait}",
-   "en": "Hmph... I hear gathering\ninformation is your line of\nwork?{wait}",
+   "en": "Hmph... I hear\ngathering information\nis your line of work?{wait}",
    "spk": "06:004E"
   },
   {
@@ -1710,7 +1710,7 @@
    "id": "EVENT1/TANSAKU@02B23",
    "kind": "line",
    "jp": "それ、契約違反やで！\n罰金をふんだくらな!!{wait}",
-   "en": "That's breach of contract! We\ngotta squeeze 'em for a penalty\nfee!!{wait}",
+   "en": "That's breach of contract!\nWe gotta squeeze 'em\nfor a penalty fee!!{wait}",
    "spk": "36:01C5"
   },
   {
@@ -1808,7 +1808,7 @@
    "id": "EVENT1/TANSAKU@02CF8",
    "kind": "line",
    "jp": "なに？　オレが死んだら\nゲームオーバーに\nなってしまうじゃないか！{wait}",
-   "en": "What? But if I die, it's game\nover!{wait}",
+   "en": "What? But if I die,\nit's game over!{wait}",
    "spk": "13:010C"
   },
   {
@@ -2186,7 +2186,7 @@
    "id": "EVENT1/TANSAKU@03430",
    "kind": "line",
    "jp": "香蘭はんでっか？\nこのお人はお子様やで……\n無邪気なもんや{wait}",
-   "en": "Kouran-han, is it? That one's\njust a kid... Innocent as they\ncome.{wait}",
+   "en": "Kouran-han, is it? That\none's just a kid...\nInnocent as they come.{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2312,7 +2312,7 @@
    "id": "EVENT1/TANSAKU@03679",
    "kind": "line",
    "jp": "へ？\n只深って子供に見えるけど？{wait}",
-   "en": "Huh? Tadami looks like a kid to\nme.{wait}",
+   "en": "Huh? Tadami looks\nlike a kid to me.{wait}",
    "spk": "13:0110"
   },
   {
@@ -2361,7 +2361,7 @@
    "id": "EVENT1/TANSAKU@0375F",
    "kind": "line",
    "jp": "そんなことは\n心配してくれなくていいんだよ{wait}",
-   "en": "You don't need to worry about\nthat!{wait}",
+   "en": "You don't need to\nworry about that!{wait}",
    "spk": "13:0115"
   },
   {
@@ -2403,7 +2403,7 @@
    "id": "EVENT1/TANSAKU@03854",
    "kind": "line",
    "jp": "清瑞はんでっか？\nわかりまへんか？{wait}",
-   "en": "Kiyomizu-han, is it? Can't ya\ntell?{wait}",
+   "en": "Kiyomizu-han, is\nit? Can't ya tell?{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2508,7 +2508,7 @@
    "id": "EVENT1/TANSAKU@03A2E",
    "kind": "line",
    "jp": "ああっ！\n天目こそ、男の最終目標！\n聞かなくてどうする!?{wait}",
-   "en": "Yeah! Tenmoku is every man's\nultimate goal! How could I not\nask!?{wait}",
+   "en": "Yeah! Tenmoku is every\nman's ultimate goal!\nHow could I not ask!?{wait}",
    "spk": "13:0110"
   },
   {
@@ -2648,7 +2648,7 @@
    "id": "EVENT1/TANSAKU@03C9B",
    "kind": "line",
    "jp": "どこかわかりにくいところが\nありまっか？{wait}",
-   "en": "Anythin' hard to read about\nthat?{wait}",
+   "en": "Anythin' hard to\nread about that?{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2718,7 +2718,7 @@
    "id": "EVENT1/TANSAKU@03DD3",
    "kind": "line",
    "jp": "亜衣はんでっか？\nやめといた方がいいんと\nちゃいまっか？{wait}",
-   "en": "Ai-han, is it? Wouldn't ya be\nbetter off givin' up on that\none?{wait}",
+   "en": "Ai-han, is it? Wouldn't\nya be better off\ngivin' up on that one?{wait}",
    "spk": "42:01F8"
   },
   {
@@ -2900,7 +2900,7 @@
    "id": "EVENT1/TANSAKU@040C1",
    "kind": "line",
    "jp": "やめてくれっ！\nもう聞きたくないっ！{wait}",
-   "en": "Stop! I don't wanna hear any\nmore!{wait}",
+   "en": "Stop! I don't wanna\nhear any more!{wait}",
    "spk": "13:0118"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT1/TANSAKU@04256",
    "kind": "line",
    "jp": "それはあきらめるしか\nおまへんな……{wait}",
-   "en": "That, ya just gotta give up\non...{wait}",
+   "en": "That, ya just\ngotta give up on...{wait}",
    "spk": "42:01F8"
   },
   {
@@ -3159,7 +3159,7 @@
    "id": "EVENT1/TANSAKU@045AA",
    "kind": "line",
    "jp": "まあ、せいぜい\n気をつけて下さいや？{wait}",
-   "en": "Well, you just watch yourself,\neh?{wait}",
+   "en": "Well, you just\nwatch yourself, eh?{wait}",
    "spk": "42:01F8"
   },
   {

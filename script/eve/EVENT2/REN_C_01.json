@@ -233,7 +233,7 @@
    "id": "EVENT2/REN_C_01@00845",
    "kind": "line",
    "jp": "ええ、楽しみに待ってます{wait}",
-   "en": "Yes, I'll be looking forward to\nit.{wait}",
+   "en": "Yes, I'll be looking\nforward to it.{wait}",
    "spk": "02:001B"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT2/REN_C_01@009E5",
    "kind": "line",
    "jp": "ご予定がなければぜひ\n来て下さいね{wait}",
-   "en": "If you don't have plans, please\ncome!{wait}",
+   "en": "If you don't have\nplans, please come!{wait}",
    "spk": "02:001B"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT2/REN_C_01@00BB6",
    "kind": "line",
    "jp": "そうだな……\nまだ決めてないけど{wait}",
-   "en": "Let's see... I haven't decided\nyet.{wait}",
+   "en": "Let's see... I\nhaven't decided yet.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT2/REN_C_01@00C56",
    "kind": "line",
    "jp": "おお、伊万里\nこの寒いのに元気だのぉ{wait}",
-   "en": "Ohh, Imari. Full of vim and\nvigor in this cold, aren't ye,\neh?{wait}",
+   "en": "Ohh, Imari. Full of\nvim and vigor in this\ncold, aren't ye, eh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT2/REN_C_01@00CB0",
    "kind": "line",
    "jp": "わ、雪だ！\nどうりで寒いわけだ{wait}",
-   "en": "Whoa, snow! No wonder it's so\ncold.{wait}",
+   "en": "Whoa, snow! No\nwonder it's so cold.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT2/REN_C_01@00DCC",
    "kind": "line",
    "jp": "伊万里か\nそんなに慌ててどうしたんだ？{wait}",
-   "en": "Imari? What's got you in such a\nrush?{wait}",
+   "en": "Imari? What's got\nyou in such a rush?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -618,7 +618,7 @@
    "id": "EVENT2/REN_C_01@00F49",
    "kind": "line",
    "jp": "捕れたら鴨鍋だね……考えとくよ{wait}",
-   "en": "If we catch some, it's duck\nhotpot, huh... I'll think about\nit.{wait}",
+   "en": "If we catch some, it's\nduck hotpot, huh...\nI'll think about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT2/REN_C_01@0110E",
    "kind": "line",
    "jp": "……もし時間があったら\nぜひ来て下さいね\nお待ちしています{wait}",
-   "en": "...If you have the time, please\ndo come. I'll be waiting for\nyou.{wait}",
+   "en": "...If you have the time,\nplease do come. I'll\nbe waiting for you.{wait}",
    "spk": "02:001A"
   },
   {

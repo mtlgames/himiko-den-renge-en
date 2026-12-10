@@ -23,7 +23,7 @@
    "id": "EVENT1/FIE_C_02@00527",
    "kind": "line",
    "jp": "こちらこそ……\nよろしくたのむよ{wait}",
-   "en": "Same here... I'm counting on\nyou.{wait}",
+   "en": "Same here... I'm\ncounting on you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT1/FIE_C_02@007C2",
    "kind": "line",
    "jp": "そうかぁ\nフラフラしてるかぁ……{wait}",
-   "en": "Huh... So I gallivant around, do\nI...{wait}",
+   "en": "Huh... So I gallivant\naround, do I...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -366,7 +366,7 @@
    "id": "EVENT1/FIE_C_02@00C17",
    "kind": "line",
    "jp": "ちょっと、まずかったかな{wait}",
-   "en": "Uh-oh, maybe that was a bad\nmove.{wait}",
+   "en": "Uh-oh, maybe that\nwas a bad move.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -436,14 +436,14 @@
    "id": "EVENT1/FIE_C_02@00D7C",
    "kind": "line",
    "jp": "こんなに美しい桜の花も\nわずか数日で散ってしまいますね{wait}",
-   "en": "Even cherry blossoms as lovely\nas these scatter in just a few\ndays.{wait}",
+   "en": "Even cherry blossoms as\nlovely as these scatter\nin just a few days.{wait}",
    "spk": "08:0081"
   },
   {
    "id": "EVENT1/FIE_C_02@00DA6",
    "kind": "line",
    "jp": "まるで人の世のはかなさを\n象徴しているよう……{wait}",
-   "en": "As if they stood for how\nfleeting this world of ours\nis...{wait}",
+   "en": "As if they stood for\nhow fleeting this\nworld of ours is...{wait}",
    "spk": "08:0081"
   },
   {
@@ -611,7 +611,7 @@
    "id": "EVENT1/FIE_C_02@01154",
    "kind": "line",
    "jp": "遠足とか……\nわざわざ遠出しないと\nいけなかったもんな{wait}",
-   "en": "For field trips and stuff... we\nhad to go all the way out of\ntown.{wait}",
+   "en": "For field trips and\nstuff... we had to go\nall the way out of town.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -646,14 +646,14 @@
    "id": "EVENT1/FIE_C_02@01226",
    "kind": "line",
    "jp": "こういうところで……\n遊んでみたかったなぁって{wait}",
-   "en": "I just wished... that I could\nhave played in a place like\nthis.{wait}",
+   "en": "I just wished... that\nI could have played\nin a place like this.{wait}",
    "spk": "08:0084"
   },
   {
    "id": "EVENT1/FIE_C_02@01248",
    "kind": "line",
    "jp": "せっかく作る遊び場だからさ\nでっかくて楽しいところにしようぜ{wait}",
-   "en": "Since we're making a playground\nanyway, let's make it a big, fun\none!{wait}",
+   "en": "Since we're making a\nplayground anyway, let's\nmake it a big, fun one!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT1/FIE_C_02@01471",
    "kind": "line",
    "jp": "いや、お礼を言われるような\nことじゃないよ{wait}",
-   "en": "Nah, it's nothing to thank me\nfor.{wait}",
+   "en": "Nah, it's nothing\nto thank me for.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT1/FIE_C_02@017BD",
    "kind": "line",
    "jp": "えっ、よくご存じですね\nどうしてそれを？{wait}",
-   "en": "Oh, how did you know? Who told\nyou?{wait}",
+   "en": "Oh, how did you\nknow? Who told you?{wait}",
    "spk": "08:007B"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT1/FIE_C_02@01962",
    "kind": "line",
    "jp": "そりゃ、当然さ！\nはいこれ、プレゼント！\nこのあいだ見つけてきたんだ{wait}",
-   "en": "Well, of course! Here, a\npresent! I found it the other\nday.{wait}",
+   "en": "Well, of course! Here,\na present! I found\nit the other day.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1038,7 +1038,7 @@
    "id": "EVENT1/FIE_C_02@019E5",
    "kind": "line",
    "jp": "……とても気に入りました\n……ありがとうございました\n大切に使わせてもらいます……{wait}",
-   "en": "...I love it. ...Thank you so\nmuch. I'll make good use of\nit...{wait}",
+   "en": "...I love it. ...Thank\nyou so much. I'll\nmake good use of it...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -1255,7 +1255,7 @@
    "id": "EVENT1/FIE_C_02@02256",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1444,7 +1444,7 @@
    "id": "EVENT1/FIE_C_02@02643",
    "kind": "line",
    "jp": "あの……\n九峪さまは神の遣いでしたよね？{wait}",
-   "en": "Um... Kutani-sama, you're the\nMessenger of the Gods, aren't\nyou?{wait}",
+   "en": "Um... Kutani-sama,\nyou're the Messenger of\nthe Gods, aren't you?{wait}",
    "spk": "08:0077"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT1/FIE_C_02@02714",
    "kind": "line",
    "jp": "たしかに……そうかも知れません{wait}",
-   "en": "That's true... It may well be\nso.{wait}",
+   "en": "That's true... It\nmay well be so.{wait}",
    "spk": "08:0077"
   },
   {
@@ -1864,7 +1864,7 @@
    "id": "EVENT1/FIE_C_02@02DFD",
    "kind": "line",
    "jp": "うれしいな\n歌ってくれる？{wait}",
-   "en": "I'd love that. Will you sing for\nme?{wait}",
+   "en": "I'd love that. Will\nyou sing for me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1997,7 +1997,7 @@
    "id": "EVENT1/FIE_C_02@02FC5",
    "kind": "line",
    "jp": "どんな人でもいいところがあるのに\nなのに……\n悪いところが見えてしまう{wait}",
-   "en": "Everyone has some good in them.\nAnd yet... I end up seeing the\nbad.{wait}",
+   "en": "Everyone has some good\nin them. And yet... I\nend up seeing the bad.{wait}",
    "spk": "08:007C"
   },
   {
@@ -2039,7 +2039,7 @@
    "id": "EVENT1/FIE_C_02@030A3",
    "kind": "line",
    "jp": "……でもときどき、人を疑ったり\n嫌いになってしまうんです{wait}",
-   "en": "...But sometimes, I end up\ndoubting people, or disliking\nthem.{wait}",
+   "en": "...But sometimes, I\nend up doubting people,\nor disliking them.{wait}",
    "spk": "08:0081"
   },
   {
@@ -2214,7 +2214,7 @@
    "id": "EVENT1/FIE_C_02@0340D",
    "kind": "line",
    "jp": "やあ、志野……\nなんだか元気がないね{wait}",
-   "en": "Hey, Shino... You seem kinda\ndown.{wait}",
+   "en": "Hey, Shino... You\nseem kinda down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2263,7 +2263,7 @@
    "id": "EVENT1/FIE_C_02@034AC",
    "kind": "line",
    "jp": "……もう\nそんなに優しくしないで下さい{wait}",
-   "en": "...Please. Don't be so kind to\nme.{wait}",
+   "en": "...Please. Don't\nbe so kind to me.{wait}",
    "spk": "08:0081"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT1/FIE_C_02@0365A",
    "kind": "line",
    "jp": "じゃあ、見せてくれても\nいいじゃないか{wait}",
-   "en": "Then you can let me watch, can't\nyou?{wait}",
+   "en": "Then you can let me\nwatch, can't you?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2487,7 +2487,7 @@
    "id": "EVENT1/FIE_C_02@038D8",
    "kind": "line",
    "jp": "うーん　口説き文句を\n受け流されちゃったな{wait}",
-   "en": "Hmm... She brushed off my pickup\nline.{wait}",
+   "en": "Hmm... She brushed\noff my pickup line.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT1/FIE_C_02@039F9",
    "kind": "line",
    "jp": "なんだ\nオレのために作ってくれた\nんじゃないのか{wait}",
-   "en": "What? She didn't make them for\nme?{wait}",
+   "en": "What? She didn't\nmake them for me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2613,7 +2613,7 @@
    "id": "EVENT1/FIE_C_02@03AD9",
    "kind": "line",
    "jp": "……うらやましいなって{wait}",
-   "en": "...I was thinking how I envy\nthem.{wait}",
+   "en": "...I was thinking\nhow I envy them.{wait}",
    "spk": "08:0081"
   },
   {
@@ -2669,7 +2669,7 @@
    "id": "EVENT1/FIE_C_02@03B99",
    "kind": "line",
    "jp": "あの、そろそろわたしは失礼します{wait}",
-   "en": "Um, I should be taking my leave\nnow.{wait}",
+   "en": "Um, I should be\ntaking my leave now.{wait}",
    "spk": "08:007A"
   },
   {
@@ -2858,7 +2858,7 @@
    "id": "EVENT1/FIE_C_02@03EBF",
    "kind": "line",
    "jp": "九峪様、今さら志野と\nくっつくなんて無理だよ{wait}",
-   "en": "Kutani-sama, it's too late for\nyou and Shino to get together\nnow.{wait}",
+   "en": "Kutani-sama, it's too\nlate for you and Shino\nto get together now.{wait}",
    "spk": "37:01D8"
   },
   {
@@ -3789,7 +3789,7 @@
    "id": "EVENT1/FIE_C_02@05043",
    "kind": "line",
    "jp": "ああ、いっぱいあるよ\n正確な数はわからないけど……\nとにかくいっぱいだ{wait}",
-   "en": "Yeah, tons of them. I don't know\nthe exact number... but anyway,\ntons.{wait}",
+   "en": "Yeah, tons of them. I\ndon't know the exact\nnumber... but anyway, tons.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3845,7 +3845,7 @@
    "id": "EVENT1/FIE_C_02@05175",
    "kind": "line",
    "jp": "ええ\n愛宕さんが\nわたしに挑戦して来たんです{wait}",
-   "en": "Yes... Atago-san has challenged\nme.{wait}",
+   "en": "Yes... Atago-san\nhas challenged me.{wait}",
    "spk": "08:0080"
   },
   {
@@ -4055,14 +4055,14 @@
    "id": "EVENT1/FIE_C_02@055DF",
    "kind": "line",
    "jp": "凄いレベルのギャグですね{wait}",
-   "en": "What a... remarkable caliber of\njoke.{wait}",
+   "en": "What a... remarkable\ncaliber of joke.{wait}",
    "spk": "08:007F"
   },
   {
    "id": "EVENT1/FIE_C_02@055F7",
    "kind": "line",
    "jp": "あれ？\n笑ってくれると思ったのにな{wait}",
-   "en": "Huh? I thought you'd laugh at\nthat.{wait}",
+   "en": "Huh? I thought\nyou'd laugh at that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4188,7 +4188,7 @@
    "id": "EVENT1/FIE_C_02@05890",
    "kind": "line",
    "jp": "他の兵士への示しがつかないだろ\n早く戻るんだ！{wait}",
-   "en": "It sets a bad example for the\nother soldiers. Get back right\nnow!{wait}",
+   "en": "It sets a bad example\nfor the other soldiers.\nGet back right now!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4279,7 +4279,7 @@
    "id": "EVENT1/FIE_C_02@05A2A",
    "kind": "line",
    "jp": "はい\nすみません\n驚かせてしまいました？{wait}",
-   "en": "Yes. I'm sorry. Did I startle\nyou?{wait}",
+   "en": "Yes. I'm sorry.\nDid I startle you?{wait}",
    "spk": "08:0080"
   },
   {
@@ -4412,7 +4412,7 @@
    "id": "EVENT1/FIE_C_02@05CDF",
    "kind": "line",
    "jp": "そうか……\n邪魔だったみたいだね{wait}",
-   "en": "I see... Looks like I was in the\nway.{wait}",
+   "en": "I see... Looks like\nI was in the way.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5007,7 +5007,7 @@
    "id": "EVENT1/FIE_C_02@06808",
    "kind": "line",
    "jp": "はい……\nここからの景色って\nわたし、好きなんです{wait}",
-   "en": "Yes... I love the view from up\nhere.{wait}",
+   "en": "Yes... I love the\nview from up here.{wait}",
    "spk": "08:008A"
   },
   {
@@ -5252,7 +5252,7 @@
    "id": "EVENT1/FIE_C_02@06D17",
    "kind": "line",
    "jp": "いいえ……ごめんなさい……\nでも\nどんな別れが待っていようと{wait}",
-   "en": "No... I'm sorry... But no matter\nwhat kind of parting awaits\nus...{wait}",
+   "en": "No... I'm sorry... But\nno matter what kind of\nparting awaits us...{wait}",
    "spk": "08:0088"
   },
   {

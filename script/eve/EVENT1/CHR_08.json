@@ -142,7 +142,7 @@
    "id": "EVENT1/CHR_08@008BA",
    "kind": "line",
    "jp": "やはりあたくしは\nこの美貌をもって\n大勢の人の目を楽しませなくては！{wait}",
-   "en": "No, with beauty such as mine, I\nsimply must delight the eyes of\nmany!{wait}",
+   "en": "No, with beauty such\nas mine, I simply must\ndelight the eyes of many!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -541,7 +541,7 @@
    "id": "EVENT1/CHR_08@02402",
    "kind": "line",
    "jp": "まだ、なにかご用ですの？{wait}",
-   "en": "Is there something else you\nneed?{wait}",
+   "en": "Is there something\nelse you need?{wait}",
    "spk": "25:FFFF"
   },
   {

@@ -51,14 +51,14 @@
    "id": "EVENT2/CHR_11@0108A",
    "kind": "line",
    "jp": "ええ\n結構、取れましたよ\nほら！{wait}",
-   "en": "Yes, I've caught quite a lot.\nLook!{wait}",
+   "en": "Yes, I've caught\nquite a lot. Look!{wait}",
    "spk": "0A:FFFF"
   },
   {
    "id": "EVENT2/CHR_11@010D2",
    "kind": "line",
    "jp": "あんなにいっぱい？\nどうやって取ったのさ？{wait}",
-   "en": "That many? How'd you catch them\nall?{wait}",
+   "en": "That many? How'd\nyou catch them all?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -93,7 +93,7 @@
    "id": "EVENT2/CHR_11@011D1",
    "kind": "line",
    "jp": "そ、そんなことはない……と思うよ\n夷緒は一番、女の子らしいよ{wait}",
-   "en": "Th-that's not true... I think.\nYou're the girliest girl of all,\nIo.{wait}",
+   "en": "Th-that's not true...\nI think. You're the\ngirliest girl of all, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/CHR_11@02114",
    "kind": "line",
    "jp": "（ちょっとって\n　どれぐらいの勢いをつければ\n　そんなになるまで転がるんだよ）{wait}",
-   "en": "(A little? How hard do you have\nto roll it to make it get that\nbig?){wait}",
+   "en": "(A little? How hard do\nyou have to roll it to\nmake it get that big?){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -387,7 +387,7 @@
    "id": "EVENT2/CHR_11@02398",
    "kind": "line",
    "jp": "ああ、今のを見てて\nなんであんなに大きくなるか\nわかったような気がするよ{wait}",
-   "en": "Yeah... After watching that, I\nthink I get why they turn out so\nhuge.{wait}",
+   "en": "Yeah... After watching\nthat, I think I get why\nthey turn out so huge.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/CHR_11@0323E",
    "kind": "line",
    "jp": "どんなにうまい料理も\n毎日食べていれば\n飽きるのと同じだな{wait}",
-   "en": "Like how even the best food gets\nold if you eat it every day,\nhuh.{wait}",
+   "en": "Like how even the best\nfood gets old if you\neat it every day, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT2/CHR_11@038E3",
    "kind": "line",
    "jp": "やあ、夷緒\n隣に座ってもいいかい？{wait}",
-   "en": "Hey, Io. Mind if I sit next to\nyou?{wait}",
+   "en": "Hey, Io. Mind if\nI sit next to you?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1087,7 +1087,7 @@
    "id": "EVENT2/CHR_11@04897",
    "kind": "line",
    "jp": "まだ、なにか用ですか？{wait}",
-   "en": "Is there something else you\nwant?{wait}",
+   "en": "Is there something\nelse you want?{wait}",
    "spk": "0A:FFFF"
   },
   {

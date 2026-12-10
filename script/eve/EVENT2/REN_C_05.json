@@ -79,7 +79,7 @@
    "id": "EVENT2/REN_C_05@004D3",
    "kind": "line",
    "jp": "一年、早いのこと\nこれ強引、矢のごとしね{wait}",
-   "en": "One year go so fast. This is\n\"time flies like a sparrow,\"\nyes?{wait}",
+   "en": "One year go so fast.\nThis is \"time flies\nlike a sparrow,\" yes?{wait}",
    "spk": "10:00FF"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT2/REN_C_05@00590",
    "kind": "line",
    "jp": "それがいいね\nなら香蘭待ってるのこと{wait}",
-   "en": "That good. Then Kouran wait for\nyou.{wait}",
+   "en": "That good. Then\nKouran wait for you.{wait}",
    "spk": "10:00FF"
   },
   {
@@ -177,7 +177,7 @@
    "id": "EVENT2/REN_C_05@006AD",
    "kind": "line",
    "jp": "そうよ、それ\n「消費がいい」ね{wait}",
-   "en": "Yes, that! \"Calm digging,\" very\nnice.{wait}",
+   "en": "Yes, that! \"Calm\ndigging,\" very nice.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT2/REN_C_05@0072E",
    "kind": "line",
    "jp": "もうすぐ七夕\n星きれいね{wait}",
-   "en": "Soon is Tanabata. Stars pretty,\nyes.{wait}",
+   "en": "Soon is Tanabata.\nStars pretty, yes.{wait}",
    "spk": "10:00F9"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT2/REN_C_05@00920",
    "kind": "line",
    "jp": "どちでも同じ\nまんまるお月さまね{wait}",
-   "en": "Either one same. Big round moon,\nyes.{wait}",
+   "en": "Either one same.\nBig round moon, yes.{wait}",
    "spk": "10:00FF"
   },
   {
@@ -373,14 +373,14 @@
    "id": "EVENT2/REN_C_05@009E9",
    "kind": "line",
    "jp": "…ぜひ、来てほしいよ\n待てるね{wait}",
-   "en": "...I really want you come. I\nwait!{wait}",
+   "en": "...I really want\nyou come. I wait!{wait}",
    "spk": "10:00FF"
   },
   {
    "id": "EVENT2/REN_C_05@00A05",
    "kind": "line",
    "jp": "いいか、香蘭\n九洲の……って\nいないじゃねぇか{wait}",
-   "en": "Listen, Kouran, it's not the\nKyushu... Hey, she's not even\nhere!{wait}",
+   "en": "Listen, Kouran, it's\nnot the Kyushu... Hey,\nshe's not even here!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT2/REN_C_05@00BB9",
    "kind": "line",
    "jp": "お、雪かぁ\nどうりで寒いわけだ{wait}",
-   "en": "Oh, snow, huh. No wonder it's so\ncold.{wait}",
+   "en": "Oh, snow, huh. No\nwonder it's so cold.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/REN_C_05@00C49",
    "kind": "line",
    "jp": "あ、おい香蘭\nって、行っちゃったよ{wait}",
-   "en": "Ah, hey, Kouran... And she's\ngone.{wait}",
+   "en": "Ah, hey, Kouran...\nAnd she's gone.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT2/REN_C_05@00DFA",
    "kind": "line",
    "jp": "って、いいけどさ……\nケガすんなよ{wait}",
-   "en": "I mean, fine, but... Don't get\nhurt.{wait}",
+   "en": "I mean, fine, but...\nDon't get hurt.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT2/REN_C_05@01071",
    "kind": "line",
    "jp": "それじゃ、九峪様\nまた、今度！{wait}",
-   "en": "Then, Kutani-sama, see you next\ntime!{wait}",
+   "en": "Then, Kutani-sama,\nsee you next time!{wait}",
    "spk": "10:00F8"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT2/REN_C_05@012F5",
    "kind": "line",
    "jp": "オレがいた世界の遊び？{wait}",
-   "en": "Games from the world I came\nfrom?{wait}",
+   "en": "Games from the\nworld I came from?{wait}",
    "spk": "13:FFFF"
   },
   {

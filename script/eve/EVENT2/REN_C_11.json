@@ -191,7 +191,7 @@
    "id": "EVENT2/REN_C_11@0075F",
    "kind": "line",
    "jp": "はい、とても楽しいんですよ\nわたしは先に行ってますので\nよろしければお越しください{wait}",
-   "en": "Yes, it's really fun! I'll go on\nahead, so please come if you'd\nlike.{wait}",
+   "en": "Yes, it's really fun!\nI'll go on ahead, so\nplease come if you'd like.{wait}",
    "spk": "0A:009F"
   },
   {
@@ -275,7 +275,7 @@
    "id": "EVENT2/REN_C_11@00913",
    "kind": "line",
    "jp": "へー、そうか時期的にも\nそろそろ泳げる季節なんだな{wait}",
-   "en": "Huh, right, around this time of\nyear it's getting warm enough to\nswim.{wait}",
+   "en": "Huh, right, around this\ntime of year it's getting\nwarm enough to swim.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT2/REN_C_11@00D91",
    "kind": "line",
    "jp": "へー、毎日走ってるんだ\n感心、感心{wait}",
-   "en": "Huh, you run every day? Good for\nyou!{wait}",
+   "en": "Huh, you run every\nday? Good for you!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT2/REN_C_11@0110F",
    "kind": "line",
    "jp": "……もし時間があったら\nぜひ来て下さいね\nお待ちしています{wait}",
-   "en": "...If you have the time, please\ndo come. I'll be waiting for\nyou.{wait}",
+   "en": "...If you have the time,\nplease do come. I'll\nbe waiting for you.{wait}",
    "spk": "0A:0099"
   },
   {

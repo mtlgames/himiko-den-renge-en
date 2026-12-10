@@ -331,7 +331,7 @@
    "id": "EVENT1/CHR_07@00DEB",
    "kind": "line",
    "jp": "まぁ、始めの一歩って感じか{wait}",
-   "en": "Well, I guess that's a first\nstep.{wait}",
+   "en": "Well, I guess\nthat's a first step.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -401,7 +401,7 @@
    "id": "EVENT1/CHR_07@01099",
    "kind": "line",
    "jp": "な、ないけど\nほら、せっかく\n二人で来たんだし……{wait}",
-   "en": "N-no, but... I mean, we came all\nthe way here, just the two of\nus...{wait}",
+   "en": "N-no, but... I mean, we\ncame all the way here,\njust the two of us...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT1/CHR_07@01CD2",
    "kind": "line",
    "jp": "ところで\nオオカミ男は敵軍にもいるが\nおまえもそうなのか？{wait}",
-   "en": "By the way, the enemy army has\nwerewolves too. Are you one of\nthem?{wait}",
+   "en": "By the way, the enemy\narmy has werewolves too.\nAre you one of them?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT1/CHR_07@0308B",
    "kind": "line",
    "jp": "オレは、清瑞を信じてるからな\nこれからも、よろしく頼むぜ{wait}",
-   "en": "I trust you, Kiyomizu. Keep\nlooking out for me from here on,\nokay?{wait}",
+   "en": "I trust you, Kiyomizu.\nKeep looking out for\nme from here on, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1514,7 +1514,7 @@
    "id": "EVENT1/CHR_07@04A3E",
    "kind": "line",
    "jp": "では、九峪の番だ\nやってみろ{wait}",
-   "en": "Now, it's your turn, Kutani. Try\nit.{wait}",
+   "en": "Now, it's your turn,\nKutani. Try it.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1689,7 +1689,7 @@
    "id": "EVENT1/CHR_07@05233",
    "kind": "line",
    "jp": "じゃあ、こう言おう\n見回りをするから\n護衛に付き合え！{wait}",
-   "en": "Then let me put it this way. I'm\ngoing on patrol, so come guard\nme!{wait}",
+   "en": "Then let me put it\nthis way. I'm going on\npatrol, so come guard me!{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -86,7 +86,7 @@
    "id": "EVENT1/REN_C_15@00567",
    "kind": "line",
    "jp": "……ねえ、九峪サマ！\nボクと一緒に初詣に行こうよ\nいくさが早く終わりますようにって{wait}",
-   "en": "...Hey, Kutani-sama! Let's go on\nthe New Year's shrine visit\ntogether!{wait}We can pray for the war to end\nsoon!{wait}",
+   "en": "...Hey, Kutani-sama! Let's go on\nthe New Year's shrine visit\ntogether!{wait}We can pray for the\nwar to end soon!{wait}",
    "spk": "0C:00C6"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT1/REN_C_15@00930",
    "kind": "line",
    "jp": "あのね……\n七夕の夜は\nボクと一緒にいてほしいなって……{wait}",
-   "en": "Um, y'know... On Tanabata night,\nI'd really like you to be with\nme...{wait}",
+   "en": "Um, y'know... On Tanabata\nnight, I'd really like\nyou to be with me...{wait}",
    "spk": "0C:00CB"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT1/REN_C_15@00C26",
    "kind": "line",
    "jp": "そうだな……\nまだ決めてないけど{wait}",
-   "en": "Let's see... I haven't decided\nyet.{wait}",
+   "en": "Let's see... I\nhaven't decided yet.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/REN_C_15@0104E",
    "kind": "line",
    "jp": "……どうも不安だな{wait}",
-   "en": "...I've got a bad feeling about\nthis.{wait}",
+   "en": "...I've got a bad\nfeeling about this.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT1/REN_C_15@01253",
    "kind": "line",
    "jp": "ふーん\nで、オレにどうしろっての？{wait}",
-   "en": "Hmm. So, what do you want me to\ndo?{wait}",
+   "en": "Hmm. So, what do\nyou want me to do?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT1/REN_C_15@01447",
    "kind": "line",
    "jp": "それでもいいけど\nみんなが参加できるようなのが\nいいんだ{wait}",
-   "en": "That'd be okay too, but I want\nsomething everybody can join in\non.{wait}",
+   "en": "That'd be okay too,\nbut I want something\neverybody can join in on.{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT1/REN_C_15@014AC",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "You can't just spring that on\nme...{wait}",
+   "en": "You can't just\nspring that on me...{wait}",
    "spk": "13:FFFF"
   },
   {

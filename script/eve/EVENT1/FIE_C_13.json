@@ -107,7 +107,7 @@
    "id": "EVENT1/FIE_C_13@005AA",
    "kind": "line",
    "jp": "なんとなく頼りねえ大将だけど\n今年もケガなんかしないで\n無事に過ごせますようにってな！{wait}",
-   "en": "You're kind of an unreliable\nboss,{wait}but I prayed you'd get through\nthis year too without gettin'\nhurt!{wait}",
+   "en": "You're kind of an\nunreliable boss,{wait}but I prayed you'd get\nthrough this year too\nwithout gettin' hurt!{wait}",
    "spk": "07:0070"
   },
   {
@@ -198,7 +198,7 @@
    "id": "EVENT1/FIE_C_13@007D7",
    "kind": "line",
    "jp": "まあ、そうなるのかな……{wait}",
-   "en": "Well, I guess that's how it'll\ngo...{wait}",
+   "en": "Well, I guess that's\nhow it'll go...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT1/FIE_C_13@00E3F",
    "kind": "line",
    "jp": "こんの野郎～！\nもう頭にきたぞ！{wait}",
-   "en": "Why, youuu! That's it, now I'm\nmad!{wait}",
+   "en": "Why, youuu! That's\nit, now I'm mad!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT1/FIE_C_13@011E5",
    "kind": "line",
    "jp": "ほれ、九峪\n……それからおれも……{wait}",
-   "en": "Here, Kutani. ...And one for\nme...{wait}",
+   "en": "Here, Kutani.\n...And one for me...{wait}",
    "spk": "07:006A"
   },
   {
@@ -709,7 +709,7 @@
    "id": "EVENT1/FIE_C_13@01274",
    "kind": "line",
    "jp": "じゃあ、九峪……\nおれに……キスしてみろ！{wait}",
-   "en": "Then, Kutani... go on... kiss\nme!{wait}",
+   "en": "Then, Kutani...\ngo on... kiss me!{wait}",
    "spk": "07:006A"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT1/FIE_C_13@01CBB",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1045,14 +1045,14 @@
    "id": "EVENT1/FIE_C_13@01D3F",
    "kind": "line",
    "jp": "さて、織部を誘ってみようかな{wait}",
-   "en": "Now then, maybe I'll ask Oribe\nout.{wait}",
+   "en": "Now then, maybe\nI'll ask Oribe out.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/FIE_C_13@01D57",
    "kind": "line",
    "jp": "織部様は庭におられましたが{wait}",
-   "en": "Oribe-sama was in the garden,\nsir.{wait}",
+   "en": "Oribe-sama was in\nthe garden, sir.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -1248,14 +1248,14 @@
    "id": "EVENT1/FIE_C_13@02027",
    "kind": "line",
    "jp": "ああ、踏ん切りがついたのさ{wait}",
-   "en": "Yeah, I made up my mind, that's\nall.{wait}",
+   "en": "Yeah, I made up my\nmind, that's all.{wait}",
    "spk": "07:0075"
   },
   {
    "id": "EVENT1/FIE_C_13@0203F",
    "kind": "line",
    "jp": "どういうことさ、踏ん切りって？{wait}",
-   "en": "Made up your mind? What do you\nmean?{wait}",
+   "en": "Made up your mind?\nWhat do you mean?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT1/FIE_C_13@02626",
    "kind": "line",
    "jp": "どうした？\nなんか元気ないな{wait}",
-   "en": "What's wrong? You seem kind of\ndown.{wait}",
+   "en": "What's wrong? You\nseem kind of down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1577,7 +1577,7 @@
    "id": "EVENT1/FIE_C_13@026A1",
    "kind": "line",
    "jp": "そんなこと気にすることないって{wait}",
-   "en": "You don't need to worry about\nthat.{wait}",
+   "en": "You don't need to\nworry about that.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1773,7 +1773,7 @@
    "id": "EVENT1/FIE_C_13@02AD6",
    "kind": "line",
    "jp": "そうだね、オレの好きな作品は……{wait}",
-   "en": "Let's see, one of my favorites\nis...{wait}",
+   "en": "Let's see, one of\nmy favorites is...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1843,7 +1843,7 @@
    "id": "EVENT1/FIE_C_13@02C28",
    "kind": "line",
    "jp": "でも、人気あるんだぜ{wait}",
-   "en": "But it's really popular, you\nknow.{wait}",
+   "en": "But it's really\npopular, you know.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1976,7 +1976,7 @@
    "id": "EVENT1/FIE_C_13@02EBB",
    "kind": "line",
    "jp": "そいつは盗賊の中の盗賊だな\n昔のおれを思い出すぜ……{wait}",
-   "en": "Now that's a thief among\nthieves. Reminds me of the old\nme...{wait}",
+   "en": "Now that's a thief\namong thieves. Reminds\nme of the old me...{wait}",
    "spk": "07:0065"
   },
   {
@@ -2144,7 +2144,7 @@
    "id": "EVENT1/FIE_C_13@031FF",
    "kind": "line",
    "jp": "わかった\n身内の不始末は\n身内でケリをつける{wait}",
-   "en": "Got it. When your own people\nmess up, your own people settle\nit.{wait}",
+   "en": "Got it. When your own\npeople mess up, your\nown people settle it.{wait}",
    "spk": "07:0065"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT1/FIE_C_13@03A7F",
    "kind": "line",
    "jp": "……あまりいい話じゃないだろ？{wait}",
-   "en": "...Not a very happy story, is\nit?{wait}",
+   "en": "...Not a very\nhappy story, is it?{wait}",
    "spk": "07:0068"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT1/FIE_C_13@03AF4",
    "kind": "line",
    "jp": "足の向くまま、気の向くまま\nちょっと歩いてみようよ{wait}",
-   "en": "Wherever our feet and our fancy\ntake us. Let's just walk for a\nbit.{wait}",
+   "en": "Wherever our feet and\nour fancy take us. Let's\njust walk for a bit.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT1/FIE_C_13@04338",
    "kind": "line",
    "jp": "よお、九峪じゃねえか\nどうしたんだ？{wait}",
-   "en": "Yo, if it ain't Kutani. What's\nup?{wait}",
+   "en": "Yo, if it ain't\nKutani. What's up?{wait}",
    "spk": "07:0065"
   },
   {
@@ -3096,7 +3096,7 @@
    "id": "EVENT1/FIE_C_13@04575",
    "kind": "line",
    "jp": "ふぅ～\nやれやれ、どうしたもんかな……{wait}",
-   "en": "Phew... Man, what am I gonna\ndo...{wait}",
+   "en": "Phew... Man, what\nam I gonna do...{wait}",
    "spk": "13:0119"
   }
  ]

@@ -93,7 +93,7 @@
    "id": "EVENT2/CHR_15@00594",
    "kind": "line",
    "jp": "感心してないで\n助けてよーっ！{wait}",
-   "en": "Quit being impressed and get me\nout!{wait}",
+   "en": "Quit being impressed\nand get me out!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT2/CHR_15@00F08",
    "kind": "line",
    "jp": "どうしようか？\nそろそろ帰る？{wait}",
-   "en": "So what now? Want to head back\nsoon?{wait}",
+   "en": "So what now? Want\nto head back soon?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -345,14 +345,14 @@
    "id": "EVENT2/CHR_15@011F0",
    "kind": "line",
    "jp": "ほらほら、あんまりはしゃぐなよ\nそれにしてもずいぶん賑やかだな{wait}",
-   "en": "Hey now, don't get too excited.\nStill, it sure is lively around\nhere.{wait}",
+   "en": "Hey now, don't get too\nexcited. Still, it sure\nis lively around here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_15@01253",
    "kind": "line",
    "jp": "九峪サマーっ！\nこっちこっち！{wait}",
-   "en": "Kutani-samaaa! Over here, over\nhere!{wait}",
+   "en": "Kutani-samaaa! Over\nhere, over here!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT2/CHR_15@01B0E",
    "kind": "line",
    "jp": "愛宕は大事な仲間だよ\nいてくれてよかったと思ってる{wait}",
-   "en": "You're an important part of the\nteam, Atago. I'm glad you're\nhere.{wait}",
+   "en": "You're an important\npart of the team, Atago.\nI'm glad you're here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -730,7 +730,7 @@
    "id": "EVENT2/CHR_15@02861",
    "kind": "line",
    "jp": "そうかぁ？\nじゃあ、踊ってみせるよ{wait}",
-   "en": "You think? All right, I'll show\nyou.{wait}",
+   "en": "You think? All\nright, I'll show you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT2/CHR_15@02D77",
    "kind": "line",
    "jp": "ま、まあまあ\nそんなに落ち込まないで\n次は気をつけて……な？{wait}",
-   "en": "N-now, now, don't be so down.\nJust be careful next time...\nokay?{wait}",
+   "en": "N-now, now, don't be so\ndown. Just be careful\nnext time... okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1227,7 +1227,7 @@
    "id": "EVENT2/CHR_15@03FE5",
    "kind": "line",
    "jp": "よう、愛宕\nこんなところでやけ食いかい？{wait}",
-   "en": "Hey, Atago. Stress-eating out\nhere?{wait}",
+   "en": "Hey, Atago.\nStress-eating out here?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1374,7 +1374,7 @@
    "id": "EVENT2/CHR_15@043C3",
    "kind": "line",
    "jp": "どっちでもいいでしょ！\nもう、あっち行ってよ！{wait}",
-   "en": "What's the difference!? Just go\naway!{wait}",
+   "en": "What's the difference!?\nJust go away!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1416,7 +1416,7 @@
    "id": "EVENT2/CHR_15@0451B",
    "kind": "line",
    "jp": "うふふ\nじゃあ許してあげる{wait}",
-   "en": "Teehee. Okay, then I forgive\nyou.{wait}",
+   "en": "Teehee. Okay, then\nI forgive you.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1521,7 +1521,7 @@
    "id": "EVENT2/CHR_15@0480A",
    "kind": "line",
    "jp": "そっか！\nボク、南の海で育ったから\n日焼けしまくってるもんね{wait}",
-   "en": "Oh, right! I grew up by the\nsouthern sea, so I'm tanned all\nover!{wait}",
+   "en": "Oh, right! I grew up\nby the southern sea,\nso I'm tanned all over!{wait}",
    "spk": "0C:00CC"
   },
   {

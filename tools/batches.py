@@ -7,6 +7,8 @@
                                                                  script/ (--no-copies: only the named ids)
     python -X utf8 tools/batches.py fit "English" [--form dlg|choice|plate]   the boxes as the game will show them
     python -X utf8 tools/batches.py status             batches written / checked / merged, lines left
+    python -X utf8 tools/batches.py rewrap [--write]   re-wrap (balanced) the event boxes that end a paragraph on a
+                                                                 stub row under 6 cells; words never change
 
 Copied from the skill's assets/batches.py; the ADAPTER section fits this game. Batch TSV: id, speaker, form, limit,
 JP (newlines shown as ` / `). Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order.
@@ -123,34 +125,107 @@ def limit_label(entry):
     return f"{bin_limit(entry)}"
 
 
-# D15: the 軍団情報/隊長情報 name (7) and class (9) fields get a phase-7 relayout; until then names and classes
-# are held to the measured 12-cell name plates (tact_label, kaku_name). boxes_text.py still checks the real budgets.
-WIDENED = {"info_name": 12, "info_class": 12}
-
-
 def bin_limit(entry):
-    return min((WIDENED.get(g, BUDGET[g]) for g in drawn_groups(entry) if g in BUDGET), default=40)
+    return min((BUDGET[g] for g in drawn_groups(entry) if g in BUDGET), default=40)
 
 
 def cells(line):
     return len(TOKEN.sub(lambda m: "xx" if ICON.fullmatch(m[0]) else "", line))
 
 
-def wrap_box(box, width=BOX_CELLS):
-    """Word-wrap one box at `width` cells; `\\n` in the text is a forced break."""
+# %s is linted at the longest English value that can fill it: docs/bin_vars.tsv names the kind per string, the
+# kind's value is the longest English among these groups (castle names drop "Castle": map_castle, 10 cells).
+STRING_VAR = re.compile(r"%-?(\d*)s")
+NUMBER_VAR = re.compile(r"%-?0?(\d*)d")  # %d at its field width, at least 2 digits
+VAR_SOURCES = {"castle": ("map_castle",), "name": ("info_name",), "item": ("equip_item", "store_item", "info_name")}
+VAR_KINDS = {c[0]: c[1] for c in (ln.split("\t") for ln in (ROOT / "docs/bin_vars.tsv").read_text(
+    encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#"))}
+_VAR_CELLS = {}
+
+
+def var_cells(kind):
+    if not _VAR_CELLS:
+        longest = Counter()
+        for _, _, lines in docs(("bin",)):
+            for e in lines:
+                for g in drawn_groups(e) if e.get("en") else []:
+                    longest[g] = max(longest[g], *(cells(r) for r in e["en"].replace("{0A}", "\n").split("\n")))
+        _VAR_CELLS.update({k: max(longest[g] for g in gs) for k, gs in VAR_SOURCES.items()})
+    return _VAR_CELLS[kind]
+
+
+def with_vars(entry_id, en):
+    """The English as wide as it can draw: each %s filled with its longest value (`%-8s`: its field width).
+    KeyError when a bare %s has no docs/bin_vars.tsv row."""
+    en = NUMBER_VAR.sub(lambda m: "9" * max(int(m[1] or 0), 2), en)
+    return STRING_VAR.sub(lambda m: "W" * (int(m[1]) if m[1] else var_cells(VAR_KINDS[entry_id])), en)
+
+
+def greedy_rows(words, width):
     rows = []
-    for para in box.split("\n"):
-        row = ""
-        for word in para.split(" "):
-            if not row:
-                row = word
-            elif cells(row) + 1 + cells(word) <= width:
-                row += " " + word
-            else:
-                rows.append(row)
-                row = word
-        rows.append(row)
+    for word in words:
+        if rows and cells(rows[-1]) + 1 + cells(word) <= width:
+            rows[-1] += " " + word
+        else:
+            rows.append(word)
+    return rows or [""]
+
+
+def balanced_rows(words, width):
+    """As few rows as the greedy wrap, with the slack spread evenly (least sum of squared slack, the last row
+    included), so a paragraph never ends on a one-word widow."""
+    greedy = greedy_rows(words, width)
+    n, k = len(words), len(greedy)
+    if k < 2 or any(cells(w) > width for w in words):
+        return greedy
+    w = [cells(x) for x in words]
+    inf = float("inf")
+    best = [[inf] * (k + 1) for _ in range(n + 1)]  # best[i][r]: words[i:] in r rows
+    cut = [[0] * (k + 1) for _ in range(n + 1)]
+    best[n][0] = 0
+    for r in range(1, k + 1):
+        for i in range(n - 1, -1, -1):
+            length = -1
+            for j in range(i + 1, n + 1):
+                length += w[j - 1] + 1
+                if length > width:
+                    break
+                cost = (width - length) ** 2 + best[j][r - 1]
+                if cost < best[i][r]:
+                    best[i][r], cut[i][r] = cost, j
+    if best[0][k] == inf:
+        return greedy
+    rows, i = [], 0
+    for r in range(k, 0, -1):
+        j = cut[i][r]
+        rows.append(" ".join(words[i:j]))
+        i = j
     return rows
+
+
+def wrap_box(box, width=BOX_CELLS):
+    """Word-wrap one box at `width` cells, balanced (balanced_rows); `\\n` in the text is a forced break."""
+    return [row for para in box.split("\n") for row in balanced_rows(para.split(" "), width)]
+
+
+def paragraphs(rows, width=BOX_CELLS):
+    """A stored box's rows back into paragraphs: a break is a wrap when the next row's first word would not fit on
+    the row before it, else the translator forced it."""
+    paras = []
+    for row in rows:
+        if paras and cells(paras[-1][-1]) + 1 + cells(row.split(" ")[0]) > width:
+            paras[-1].append(row)
+        else:
+            paras.append([row])
+    return paras
+
+
+STUB_CELLS = 6
+
+
+def stub_rows(rows, width=BOX_CELLS):
+    """Rows that end a wrapped paragraph on under STUB_CELLS cells (§Checks: a one-word last line)."""
+    return [p[-1] for p in paragraphs(rows, width) if len(p) > 1 and cells(p[-1]) < STUB_CELLS]
 
 
 def to_stored(entry, out):
@@ -175,6 +250,8 @@ def width_problems(entry, en):
             if len(rows) > BOX_ROWS:
                 out.append(f"box {k + 1} has {len(rows)} rows (max {BOX_ROWS}): split it with {{wait}} or shorten")
             out += [f"row over {BOX_CELLS} cells: {r!r}" for r in rows if cells(r) > BOX_CELLS]
+            out += [f"paragraph ends on a stub row under {STUB_CELLS} cells: {r!r} (batches.py rewrap)"
+                    for r in stub_rows(rows)]
         return out
     if f == "choice":
         want = len(entry["jp"].split("\n"))
@@ -183,7 +260,13 @@ def width_problems(entry, en):
             out.append(f"{len(opts)} options, the JP has {want} (separate them with ' / ')")
         return out + [f"option over {CHOICE_CELLS} cells: {o!r}" for o in opts if cells(o) > CHOICE_CELLS]
     limit = PLATE_CELLS if f == "plate" else bin_limit(entry)
-    return [f"over the {limit}-cell limit: {r!r}" for r in en.replace("{0A}", "\n").split("\n") if cells(r) > limit]
+    if f == "menu" and drawn_groups(entry):
+        try:
+            en = with_vars(entry["id"], en)
+        except KeyError:
+            return [f"%s with no row in docs/bin_vars.tsv (say what fills it): {en!r}"]
+    return [f"over the {limit}-cell limit (%s at its longest value): {r!r}"
+            for r in en.replace("{0A}", "\n").split("\n") if cells(r) > limit]
 
 
 def encodable(char):
@@ -396,6 +479,33 @@ def merge(new, overwrite, copies=True):
     print(f"merged: {sum(len(t) for _, _, t in plan)} entries changed")
 
 
+def rewrap_english(en):
+    """Re-wrap only the boxes whose rows end a paragraph on a stub (stub_rows): each paragraph (forced breaks
+    kept, see paragraphs) gets balanced_rows. Words and their order never change."""
+    boxes = []
+    for box in en.split("{wait}"):
+        rows = box.split("\n") if box else []
+        if stub_rows(rows):
+            new = [r for p in paragraphs(rows) for r in balanced_rows(" ".join(p).split(" "), BOX_CELLS)]
+            if len(new) <= BOX_ROWS and " ".join(new).split() == " ".join(rows).split():
+                rows = new
+        boxes.append("\n".join(rows))
+    return "{wait}".join(boxes)
+
+
+def rewrap(write):
+    changed = 0
+    for path, doc, lines in docs(("eve",)):
+        hit = False
+        for e in lines:
+            if e.get("en") and form_of(e) == "dlg" and (new := rewrap_english(e["en"])) != e["en"]:
+                changed, hit = changed + 1, True
+                e["en"] = new
+        if hit and write:
+            path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(f"rewrap: {changed} entries {'re-wrapped' if write else 'would change (pass --write)'}")
+
+
 def status():
     entries = index()
     left = [e for e in entries.values() if needs_english(e)]
@@ -416,6 +526,8 @@ def main(argv):
         return split(size, ("bin",) if "--bin" in args else ("eve",))
     if cmd == "status":
         return status()
+    if cmd == "rewrap":
+        return rewrap("--write" in args)
     if cmd == "terms":
         for name in args:
             if re.fullmatch(r"b\d{3}", name):

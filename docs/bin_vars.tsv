@@ -1,0 +1,47 @@
+# id	kind	what fills the string's %s (review phase 7, finding 1). The width lint (tools/batches.py `drawn_cells`,
+# tools/boxes_text.py) counts %s at the longest English value of its kind; kinds and their source groups are
+# batches.VAR_SOURCES. A drawn string with a %s and no row here fails the lint. `%-8s` keeps its own width (8).
+EVENT@800915D8	castle	council advice, arg = bare castle names EVENT 0x80091C9C (status open bug 1)
+EVENT@80091614	castle	council advice
+EVENT@8009164C	castle	council advice
+EVENT@8009167C	castle	council advice
+EVENT@800916C0	castle	council advice
+EVENT@800916F0	castle	council advice
+EVENT@8009172C	castle	council advice
+EVENT@80091764	castle	council advice
+EVENT@8009179C	castle	council advice
+EVENT@800917E0	castle	council advice
+EVENT@80091828	castle	council advice
+EVENT@80091878	castle	council advice
+EVENT@800918A8	castle	council advice
+EVENT@800918E0	castle	council advice
+EVENT@80091914	castle	council advice
+EVENT@8009194C	castle	council advice
+EVENT@80091988	castle	council advice
+EVENT@800919C0	castle	council advice
+EVENT@80091D3C	name	general injured (%s様)
+EVENT@80091DA0	name	general healed (%s様)
+ZMAP@80091520	name	army to organize (map prompt)
+ZMAP@80091660	name	army to organize (map message)
+ZMAP@800916D4	item	%sを手に入れたぜ: item or general (docs/bin_callers.tsv)
+ZMAP@800916E8	item	%sを入手しました: item
+ZMAP@800917B0	name	general gained experience (measured: Kutani, docs/screenshots/phase7/map_message_wrap32.png)
+ZMAP@800917CC	name	general leveled up
+ZMAP@80091984	name	smith reply (%s様)
+ZMAP@80091A4C	name	fortune (%s殿)
+ZMAP@80091B0C	name	fortune (%s殿)
+ZMAP@80091BA0	name	fortune (%s殿)
+ZMAP@80091BD8	name	fortune (%s殿)
+ZMAP@80091C90	name	stat change (%s殿)
+ZMAP@80091CA0	name	stat change (%s殿)
+ZMAP@80091CB0	name	stat change (%s殿)
+ZMAP@80091D80	castle	ignored advice: %sを攻めよう (no 城, so the ZMAP name table 0x800C9268 with 城; English drops "Castle")
+ZMAP@80091DDC	castle	ignored advice
+ZMAP@80091E3C	castle	ignored advice
+ZMAP@80091E94	castle	ignored advice
+ZMAP@80091EE8	castle	ignored advice
+ZMAP@80091F3C	castle	ignored advice
+ZMAP@80092254	name	army to organize (map prompt)
+ZMAP@800922F0	name	army to organize (map message)
+ZMAP@80093854	castle	castle panel title (docs/screenshots/phase7/map_castle_panel_21.png)
+ZMAP@80093864	castle	castle panel title

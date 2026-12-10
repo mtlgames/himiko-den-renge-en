@@ -149,7 +149,7 @@
    "id": "EVENT2/FIE_C_05@00731",
    "kind": "line",
    "jp": "もう\nお願いかなたから、ないね{wait}",
-   "en": "Already... wish come true, so no\nmore.{wait}",
+   "en": "Already... wish come\ntrue, so no more.{wait}",
    "spk": "10:00FB"
   },
   {
@@ -177,7 +177,7 @@
    "id": "EVENT2/FIE_C_05@007BA",
    "kind": "line",
    "jp": "やぱり、耶麻台国復興あるか{wait}",
-   "en": "As expected, restore Yamatai,\nyes?{wait}",
+   "en": "As expected, restore\nYamatai, yes?{wait}",
    "spk": "10:00F9"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/FIE_C_05@00997",
    "kind": "line",
    "jp": "今日は帰るね\n失礼するのこと{wait}",
-   "en": "Kouran go home today. Excuse me,\nyes.{wait}",
+   "en": "Kouran go home today.\nExcuse me, yes.{wait}",
    "spk": "10:00FD"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/FIE_C_05@00EA1",
    "kind": "line",
    "jp": "わっ\n香蘭、すごい？\n香蘭が王様！{wait}",
-   "en": "Wah! Kouran great? Kouran is\nKing!{wait}",
+   "en": "Wah! Kouran great?\nKouran is King!{wait}",
    "spk": "10:00EC"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/FIE_C_05@00FC6",
    "kind": "line",
    "jp": "ホントか？　ありがと！\nおお、クンフーのくつね！\n九峪様、わかてるね！{wait}",
-   "en": "Really? Thank you! Ooh, kung fu\nshoes! Kutani-sama know Kouran\nwell!{wait}",
+   "en": "Really? Thank you! Ooh,\nkung fu shoes! Kutani-sama\nknow Kouran well!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -765,7 +765,7 @@
    "id": "EVENT2/FIE_C_05@017A3",
    "kind": "line",
    "jp": "うん\n香蘭、ここ結構、気に入ってる\n九峪様、よくわかった{wait}",
-   "en": "Mm. Kouran like this place quite\nmuch. Kutani-sama know Kouran\nwell.{wait}",
+   "en": "Mm. Kouran like this place\nquite much. Kutani-sama\nknow Kouran well.{wait}",
    "spk": "10:00FF"
   },
   {
@@ -814,7 +814,7 @@
    "id": "EVENT2/FIE_C_05@018E8",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/FIE_C_05@019D4",
    "kind": "line",
    "jp": "九峪様は神の遣いか？{wait}",
-   "en": "Kutani-sama is Messenger of the\nGods?{wait}",
+   "en": "Kutani-sama is\nMessenger of the Gods?{wait}",
    "spk": "10:00ED"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT2/FIE_C_05@01C67",
    "kind": "line",
    "jp": "大丈夫、ちゃんと、よく寝てる\n寝る子は巣立つもの{wait}",
-   "en": "Fine, I sleep good, proper.\nChild who sleep much, fly from\nnest!{wait}",
+   "en": "Fine, I sleep good,\nproper. Child who sleep\nmuch, fly from nest!{wait}",
    "spk": "10:00F2"
   },
   {
@@ -1591,7 +1591,7 @@
    "id": "EVENT2/FIE_C_05@025B7",
    "kind": "line",
    "jp": "九峪様、他の女の子たちには\nごぶさたでないね\n香蘭、地獄眼ね　なんでも知ってる{wait}",
-   "en": "But with other girls,\nKutani-sama never long time no\nsee.{wait}Kouran have eagle ears. Know\neverything.{wait}",
+   "en": "But with other girls,\nKutani-sama never\nlong time no see.{wait}Kouran have eagle ears. Know\neverything.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -1689,7 +1689,7 @@
    "id": "EVENT2/FIE_C_05@0274C",
    "kind": "line",
    "jp": "悪いのは香蘭\n香蘭、異国の人、うまく話せない\nだから、みな、煙にまくね……{wait}",
-   "en": "Kouran is one at fault. Kouran\nfrom other land, cannot talk\ngood.{wait}So everyone blow smoke at me...{wait}",
+   "en": "Kouran is one at fault.\nKouran from other\nland, cannot talk good.{wait}So everyone blow smoke at me...{wait}",
    "spk": "10:00EE"
   },
   {
@@ -1836,7 +1836,7 @@
    "id": "EVENT2/FIE_C_05@029AE",
    "kind": "line",
    "jp": "九峪様、今はいくさの最中ね\n得にも薬にもならない野草摘みは\n無駄でないか？{wait}",
-   "en": "Kutani-sama, now we are in\nmiddle of war.{wait}Picking plants that do no gain\nand no good... that is waste,\nno?{wait}",
+   "en": "Kutani-sama, now we are in\nmiddle of war.{wait}Picking plants that do\nno gain and no good...\nthat is waste, no?{wait}",
    "spk": "10:00EB"
   },
   {
@@ -2151,7 +2151,7 @@
    "id": "EVENT2/FIE_C_05@02F30",
    "kind": "line",
    "jp": "香蘭、暗いところ平気になりたい！\n九峪様、手伝てくれるか？{wait}",
-   "en": "Kouran want be okay in dark\nplaces! Kutani-sama, you help\nme?{wait}",
+   "en": "Kouran want be okay\nin dark places!\nKutani-sama, you help me?{wait}",
    "spk": "10:00FD"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "EVENT2/FIE_C_05@02FDC",
    "kind": "line",
    "jp": "……香蘭？\n……寝ちゃったのか{wait}",
-   "en": "...Kouran? ...She fell asleep,\nhuh.{wait}",
+   "en": "...Kouran? ...She\nfell asleep, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2781,7 +2781,7 @@
    "id": "EVENT2/FIE_C_05@03A0D",
    "kind": "line",
    "jp": "つまり、神の遣いの\n超常パワーによって\nオレが虹を作り出したのだ{wait}",
-   "en": "You see, that rainbow was my\ndoing.{wait}I made it with the supernatural\npower of the Messenger of the\nGods!{wait}",
+   "en": "You see, that rainbow was my\ndoing.{wait}I made it with the\nsupernatural power of the\nMessenger of the Gods!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2844,7 +2844,7 @@
    "id": "EVENT2/FIE_C_05@03B36",
    "kind": "line",
    "jp": "九峪様！\nいいところに来た{wait}",
-   "en": "Kutani-sama! You come at good\ntime!{wait}",
+   "en": "Kutani-sama! You\ncome at good time!{wait}",
    "spk": "10:00EB"
   },
   {
@@ -2900,7 +2900,7 @@
    "id": "EVENT2/FIE_C_05@03C56",
    "kind": "line",
    "jp": "とうに仕掛けた\nなんの役にも立たなかったね{wait}",
-   "en": "We set already. It no help at\nall.{wait}",
+   "en": "We set already.\nIt no help at all.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -3299,7 +3299,7 @@
    "id": "EVENT2/FIE_C_05@04472",
    "kind": "line",
    "jp": "整体か、やったことないけど……\n身体を揉みほぐすんだよね\nいいよ、やってみよう{wait}",
-   "en": "A massage, huh? I've never done\none, but...{wait}You just rub the knots out,\nright? Sure, I'll give it a\nshot.{wait}",
+   "en": "A massage, huh? I've never done\none, but...{wait}You just rub the knots\nout, right? Sure,\nI'll give it a shot.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3516,7 +3516,7 @@
    "id": "EVENT2/FIE_C_05@0490B",
    "kind": "line",
    "jp": "ほめてない？\nじゃ、食べないか？{wait}",
-   "en": "Not compliment? Then you not\neat?{wait}",
+   "en": "Not compliment?\nThen you not eat?{wait}",
    "spk": "10:00F4"
   },
   {
@@ -3901,7 +3901,7 @@
    "id": "EVENT2/FIE_C_05@050B8",
    "kind": "line",
    "jp": "九峪様の作る薬、心配ね\n香蘭、飲みたくないよ！{wait}",
-   "en": "Medicine Kutani-sama make, it\nworry me. Kouran not want drink\nit!{wait}",
+   "en": "Medicine Kutani-sama\nmake, it worry me.\nKouran not want drink it!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -4013,7 +4013,7 @@
    "id": "EVENT2/FIE_C_05@05327",
    "kind": "line",
    "jp": "こういうとき無闇に動き回るのが\n一番危険なんだ\n落ち着いて助けを待とう{wait}",
-   "en": "Wandering around blindly is the\nmost dangerous thing you can do\nin a spot like this.{wait}Let's stay calm and wait for\nhelp.{wait}",
+   "en": "Wandering around blindly is the\nmost dangerous thing you can do\nin a spot like this.{wait}Let's stay calm\nand wait for help.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4027,7 +4027,7 @@
    "id": "EVENT2/FIE_C_05@0537A",
    "kind": "line",
    "jp": "香蘭……\nわかってくれよ{wait}",
-   "en": "Kouran... Come on, work with me\nhere.{wait}",
+   "en": "Kouran... Come on,\nwork with me here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4160,7 +4160,7 @@
    "id": "EVENT2/FIE_C_05@05620",
    "kind": "line",
    "jp": "九峪様……\n一瞬でも尊敬した私\nバカだったね{wait}",
-   "en": "Kutani-sama... I respected you,\neven one moment... I was big\nfool.{wait}",
+   "en": "Kutani-sama... I\nrespected you, even one\nmoment... I was big fool.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -4230,7 +4230,7 @@
    "id": "EVENT2/FIE_C_05@05754",
    "kind": "line",
    "jp": "なぜ倭の国の言葉、うまい？{wait}",
-   "en": "Then why you speak Wa words so\ngood?{wait}",
+   "en": "Then why you speak\nWa words so good?{wait}",
    "spk": "10:00F5"
   },
   {
@@ -4370,7 +4370,7 @@
    "id": "EVENT2/FIE_C_05@05A56",
    "kind": "line",
    "jp": "香蘭、倭の国に来てから\n少し、太た気がする\nどうしたらいいか？{wait}",
-   "en": "Since Kouran come to Wa, I feel\nI get little fat. What should I\ndo?{wait}",
+   "en": "Since Kouran come to\nWa, I feel I get little\nfat. What should I do?{wait}",
    "spk": "10:00F5"
   },
   {
@@ -4419,7 +4419,7 @@
    "id": "EVENT2/FIE_C_05@05BC7",
    "kind": "line",
    "jp": "……それて、今の香蘭は\nふとてないとのこと？{wait}",
-   "en": "...That mean, Kouran now is not\nfat?{wait}",
+   "en": "...That mean, Kouran\nnow is not fat?{wait}",
    "spk": "10:00F5"
   },
   {
@@ -4468,7 +4468,7 @@
    "id": "EVENT2/FIE_C_05@05CB1",
    "kind": "line",
    "jp": "うん、ふとてる嵩虎に聞いた\n嵩虎がんばて、食べるの我慢してる\nでも香蘭は食べたいね{wait}",
-   "en": "Yes, I asked Takatora, who is\nfat.{wait}Takatora try hard, hold back\nfrom eating. But Kouran want\neat.{wait}",
+   "en": "Yes, I asked\nTakatora, who is fat.{wait}Takatora try hard,\nhold back from eating.\nBut Kouran want eat.{wait}",
    "spk": "10:00EE"
   },
   {
@@ -4531,7 +4531,7 @@
    "id": "EVENT2/FIE_C_05@05DCF",
    "kind": "line",
    "jp": "香蘭、まだ話の途中だぜ{wait}",
-   "en": "Kouran, I'm not done talking\nyet.{wait}",
+   "en": "Kouran, I'm not\ndone talking yet.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4559,14 +4559,14 @@
    "id": "EVENT2/FIE_C_05@05E9F",
    "kind": "line",
    "jp": "香蘭まだまだ子供\nわし、ときどき大陸のこと話す\n香蘭、疲れとれる{wait}",
-   "en": "Kouran still a child.{wait}Sometimes I tell her of\ncontinent. Then her tiredness go\naway.{wait}",
+   "en": "Kouran still a child.{wait}Sometimes I tell her\nof continent. Then\nher tiredness go away.{wait}",
    "spk": "19:0133"
   },
   {
    "id": "EVENT2/FIE_C_05@05ED2",
    "kind": "line",
    "jp": "ああ、ありがとう、砥部\n香蘭、砥部とゆっくり話してきな{wait}",
-   "en": "Ah, thanks, Tobe. Kouran, go\ntake your time and talk with\nTobe.{wait}",
+   "en": "Ah, thanks, Tobe.\nKouran, go take your\ntime and talk with Tobe.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4601,7 +4601,7 @@
    "id": "EVENT2/FIE_C_05@05FB0",
    "kind": "line",
    "jp": "オレはせっかくの香蘭との時間を\n大切にしたいんだ\nわかるかい{wait}",
-   "en": "I want to make the most of the\ntime I get with you, Kouran. Get\nit?{wait}",
+   "en": "I want to make the most\nof the time I get with\nyou, Kouran. Get it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4685,7 +4685,7 @@
    "id": "EVENT2/FIE_C_05@06169",
    "kind": "line",
    "jp": "母上の道場にいた男……\n耶麻台国軍の兵士になた{wait}",
-   "en": "Man who was at Mother's dojo...\nHe became soldier of Yamatai\narmy.{wait}",
+   "en": "Man who was at Mother's\ndojo... He became\nsoldier of Yamatai army.{wait}",
    "spk": "10:00EE"
   },
   {
@@ -4958,7 +4958,7 @@
    "id": "EVENT2/FIE_C_05@06708",
    "kind": "line",
    "jp": "九峪様、それはお待ち下さい\n香蘭様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
-   "en": "Kutani-sama, please wait.{wait}Kouran-sama is not feeling well\nand has shut herself away in her\nroom.{wait}",
+   "en": "Kutani-sama, please wait.{wait}Kouran-sama is not\nfeeling well and has shut\nherself away in her room.{wait}",
    "spk": "47:01F5"
   },
   {

@@ -515,7 +515,7 @@
   {
    "id": "ZMAP@80091BD8",
    "jp": "なんと、%s殿の行いは\n天意にそむいておるぞ{wait}",
-   "en": "My word, %s-dono's deeds\ngo against Heaven's will!{wait}",
+   "en": "My word, %s-dono's\ndeeds go against Heaven's will!{wait}",
    "max": 44,
    "refs": [
     "lui@800A5570+800A5578"
@@ -677,7 +677,7 @@
   {
    "id": "ZMAP@80091DDC",
    "jp": "%sを攻めようと提案したのに\n……九峪さまは聞いてくれない……\n……しかたない、わたしだけで……{wait}",
-   "en": "I said we should attack %s...\n...Kutani-sama won't listen...\n...Then I'll just go alone...{wait}",
+   "en": "I said to attack %s...\n...Kutani-sama won't listen...\n...Then I'll just go alone...{wait}",
    "max": 96,
    "refs": [
     "ptr@80091F94"

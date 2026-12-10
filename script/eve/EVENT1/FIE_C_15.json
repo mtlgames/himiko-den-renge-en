@@ -422,14 +422,14 @@
    "id": "EVENT1/FIE_C_15@00C26",
    "kind": "line",
    "jp": "あった！\nあったよ九峪サマ！\nお財布があった！{wait}",
-   "en": "Found it! I found it,\nKutani-sama! My wallet's right\nhere!{wait}",
+   "en": "Found it! I found\nit, Kutani-sama! My\nwallet's right here!{wait}",
    "spk": "0C:00CC"
   },
   {
    "id": "EVENT1/FIE_C_15@00C4A",
    "kind": "line",
    "jp": "愛宕？\nもしかして、その財布\nずーっと懐の中にあったの？{wait}",
-   "en": "Atago? Don't tell me that wallet\nwas inside your robe the whole\ntime?{wait}",
+   "en": "Atago? Don't tell me\nthat wallet was inside\nyour robe the whole time?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT1/FIE_C_15@00E91",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a\nslip.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT1/FIE_C_15@00F4E",
    "kind": "line",
    "jp": "じゃあ、九峪サマ……\nボクに……キスして……{wait}",
-   "en": "Then, Kutani-sama... kiss...\nme...{wait}",
+   "en": "Then, Kutani-sama...\nkiss... me...{wait}",
    "spk": "0C:00CB"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT1/FIE_C_15@01158",
    "kind": "line",
    "jp": "どういたしまして\n気に入ってくれてよかったよ{wait}",
-   "en": "You're welcome. Glad you like\nthem.{wait}",
+   "en": "You're welcome.\nGlad you like them.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT1/FIE_C_15@01979",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1276,7 +1276,7 @@
    "id": "EVENT1/FIE_C_15@01FB6",
    "kind": "line",
    "jp": "そうか、わかった\n行ってみるよ{wait}",
-   "en": "Okay, got it. I'll go take a\nlook.{wait}",
+   "en": "Okay, got it. I'll\ngo take a look.{wait}",
    "spk": "13:010A"
   },
   {
@@ -1297,7 +1297,7 @@
    "id": "EVENT1/FIE_C_15@0201D",
    "kind": "line",
    "jp": "この海は\n愛宕の故郷の海とも\nつながっているんだもんな{wait}",
-   "en": "This sea connects to the sea\nback in your homeland, Atago,\nhuh.{wait}",
+   "en": "This sea connects to\nthe sea back in your\nhomeland, Atago, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1444,7 +1444,7 @@
    "id": "EVENT1/FIE_C_15@0237B",
    "kind": "line",
    "jp": "そうか\n他に行きそうなとこは……{wait}",
-   "en": "I see. Anywhere else he might\ngo...{wait}",
+   "en": "I see. Anywhere\nelse he might go...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT1/FIE_C_15@023DE",
    "kind": "line",
    "jp": "湖に海蛇がいくわけないよ{wait}",
-   "en": "A sea snake wouldn't go to a\nlake!{wait}",
+   "en": "A sea snake wouldn't\ngo to a lake!{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -1633,7 +1633,7 @@
    "id": "EVENT1/FIE_C_15@026C8",
    "kind": "line",
    "jp": "そうか……\nそういえば志野も\n同じようなこと言ってたな{wait}",
-   "en": "I see... Come to think of it,\nShino said something like that\ntoo.{wait}",
+   "en": "I see... Come to think\nof it, Shino said\nsomething like that too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1899,7 +1899,7 @@
    "id": "EVENT1/FIE_C_15@02CB8",
    "kind": "line",
    "jp": "食べてもいないのに\nわかるの？{wait}",
-   "en": "You can tell without even eating\nit?{wait}",
+   "en": "You can tell without\neven eating it?{wait}",
    "spk": "0C:00CD"
   },
   {
@@ -2032,7 +2032,7 @@
    "id": "EVENT1/FIE_C_15@02F81",
    "kind": "line",
    "jp": "そーゆーレベルか\nこいつはっ！{wait}",
-   "en": "THAT'S the bar!? Geez, this\ngirl!{wait}",
+   "en": "THAT'S the bar!?\nGeez, this girl!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2158,7 +2158,7 @@
    "id": "EVENT1/FIE_C_15@031FC",
    "kind": "line",
    "jp": "……愛宕\nおまえ……やってくれたな{wait}",
-   "en": "...Atago. You... you really did\nit.{wait}",
+   "en": "...Atago. You...\nyou really did it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2186,7 +2186,7 @@
    "id": "EVENT1/FIE_C_15@03272",
    "kind": "line",
    "jp": "……はあ\nさて、と\nどうするかな……{wait}",
-   "en": "...Sigh. Well, now... What do I\ndo...{wait}",
+   "en": "...Sigh. Well, now...\nWhat do I do...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2207,7 +2207,7 @@
    "id": "EVENT1/FIE_C_15@03310",
    "kind": "line",
    "jp": "それがわかってるなら\nやるなよ！{wait}",
-   "en": "If you know that, then don't do\nit!{wait}",
+   "en": "If you know that,\nthen don't do it!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2298,7 +2298,7 @@
    "id": "EVENT1/FIE_C_15@034F4",
    "kind": "line",
    "jp": "あ、九峪サマ！\n気持ちいいよぉ！{wait}",
-   "en": "Oh, Kutani-sama! It feels sooo\nnice!{wait}",
+   "en": "Oh, Kutani-sama!\nIt feels sooo nice!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2326,7 +2326,7 @@
    "id": "EVENT1/FIE_C_15@035AB",
    "kind": "line",
    "jp": "あれ、なんだこれ……\n蛇皮の敷物なの？{wait}",
-   "en": "Huh, what's this... A snakeskin\nrug?{wait}",
+   "en": "Huh, what's this...\nA snakeskin rug?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT1/FIE_C_15@03602",
    "kind": "line",
    "jp": "うん、大丈夫\nミー君も踏まれたり\n乗られたりには慣れてるよ{wait}",
-   "en": "Yeah, he's fine! Mii-kun's used\nto getting stepped on and sat\non.{wait}",
+   "en": "Yeah, he's fine!\nMii-kun's used to getting\nstepped on and sat on.{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT1/FIE_C_15@03683",
    "kind": "line",
    "jp": "ふーん\n九峪サマったら\nつまんないの{wait}",
-   "en": "Hmph. Kutani-sama, you're no\nfun.{wait}",
+   "en": "Hmph. Kutani-sama,\nyou're no fun.{wait}",
    "spk": "0C:00C6"
   },
   {
@@ -2389,14 +2389,14 @@
    "id": "EVENT1/FIE_C_15@036DB",
    "kind": "line",
    "jp": "そこで一緒に寝てるミー君に\n水をかけてやるの！\n干からびちまうぜ{wait}",
-   "en": "To pour it on Mii-kun lying\nthere with you! He's gonna dry\nout!{wait}",
+   "en": "To pour it on Mii-kun\nlying there with you!\nHe's gonna dry out!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_15@03710",
    "kind": "line",
    "jp": "あ、そうか\nでも、ミー君はそういうの\n慣れてるから平気だよ{wait}",
-   "en": "Oh, right. But Mii-kun's used to\nthat kind of thing, so he's\nfine!{wait}",
+   "en": "Oh, right. But Mii-kun's\nused to that kind of\nthing, so he's fine!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2410,7 +2410,7 @@
    "id": "EVENT1/FIE_C_15@03756",
    "kind": "line",
    "jp": "でも気をつかってくれて\nありがとね！{wait}",
-   "en": "But thanks for looking out for\nhim!{wait}",
+   "en": "But thanks for\nlooking out for him!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2753,7 +2753,7 @@
    "id": "EVENT1/FIE_C_15@03E9E",
    "kind": "line",
    "jp": "やっぱり！\n九峪サマのえっち！{wait}",
-   "en": "I knew it! Kutani-sama, you\nperv!{wait}",
+   "en": "I knew it!\nKutani-sama, you perv!{wait}",
    "spk": "0C:00CD"
   },
   {
@@ -2879,7 +2879,7 @@
    "id": "EVENT1/FIE_C_15@04133",
    "kind": "line",
    "jp": "九峪様、それはお待ち下さい\n愛宕様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
-   "en": "Kutani-sama, please wait.{wait}Atago-sama says she feels unwell\nand has shut herself in her\nroom.{wait}",
+   "en": "Kutani-sama, please wait.{wait}Atago-sama says she\nfeels unwell and has\nshut herself in her room.{wait}",
    "spk": "47:01F5"
   },
   {

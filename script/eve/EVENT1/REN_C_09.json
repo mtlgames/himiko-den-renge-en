@@ -16,7 +16,7 @@
    "id": "EVENT1/REN_C_09@0036C",
    "kind": "line",
    "jp": "ヒマなときがあったら\nあたしのとこにも遊びに来てよ！\nじゃね～！{wait}",
-   "en": "If you get some free time, come\nhang out at my place too! See\nyaaa!{wait}",
+   "en": "If you get some free\ntime, come hang out at\nmy place too! See yaaa!{wait}",
    "spk": "01:0018"
   },
   {
@@ -72,7 +72,7 @@
    "id": "EVENT1/REN_C_09@004B7",
    "kind": "line",
    "jp": "うん\n本当に一年たつのは早いね{wait}",
-   "en": "Yeah. A year really flies by,\nhuh.{wait}",
+   "en": "Yeah. A year really\nflies by, huh.{wait}",
    "spk": "01:0005"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT1/REN_C_09@008E9",
    "kind": "line",
    "jp": "じゃ、お待ちしていますね！{wait}",
-   "en": "Well then, I'll be expecting\nyou~!{wait}",
+   "en": "Well then, I'll\nbe expecting you~!{wait}",
    "spk": "01:0005"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT1/REN_C_09@00951",
    "kind": "line",
    "jp": "ずいぶん唐突だな……\nまあ、オレにできることだったら\nやってやるよ{wait}",
-   "en": "That's pretty sudden... Well, if\nit's something I can do, I'll do\nit.{wait}",
+   "en": "That's pretty sudden...\nWell, if it's something\nI can do, I'll do it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT1/REN_C_09@00B8C",
    "kind": "line",
    "jp": "ご、合コン？\nなんで、合コンなんだよ{wait}",
-   "en": "A-a group date? Why a group\ndate?{wait}",
+   "en": "A-a group date?\nWhy a group date?{wait}",
    "spk": "13:FFFF"
   },
   {

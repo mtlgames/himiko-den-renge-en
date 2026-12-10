@@ -65,7 +65,7 @@
    "id": "EVENT1/FIE_C_11@004CF",
    "kind": "line",
    "jp": "そ、その……\n夷緒がこれからも健康で\n無事でありますようにって、ね{wait}",
-   "en": "W-well... That you'd stay\nhealthy and safe from now on,\nIo.{wait}",
+   "en": "W-well... That you'd\nstay healthy and\nsafe from now on, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -226,7 +226,7 @@
    "id": "EVENT1/FIE_C_11@00848",
    "kind": "line",
    "jp": "気にすることないさ、夷緒\nせっかく初詣に来たんだ\nもう少し楽しもうぜ、な？{wait}",
-   "en": "Don't worry about it, Io. We\ncame all this way for New Year's\nprayers.{wait}Let's enjoy it a little longer,\nokay?{wait}",
+   "en": "Don't worry about it, Io. We\ncame all this way for New Year's\nprayers.{wait}Let's enjoy it a\nlittle longer, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT1/FIE_C_11@00A50",
    "kind": "line",
    "jp": "いや\nなんとか時間が取れたからね{wait}",
-   "en": "Nah, I just managed to find some\ntime.{wait}",
+   "en": "Nah, I just managed\nto find some time.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -541,7 +541,7 @@
    "id": "EVENT1/FIE_C_11@00E94",
    "kind": "line",
    "jp": "えっ、よくご存じですね\nどうしてそれを？{wait}",
-   "en": "Oh, how did you know? Who told\nyou?{wait}",
+   "en": "Oh, how did you\nknow? Who told you?{wait}",
    "spk": "0A:009F"
   },
   {
@@ -695,7 +695,7 @@
    "id": "EVENT1/FIE_C_11@011F1",
    "kind": "line",
    "jp": "ええ\n今日は特になにもないので\nかまいませんが{wait}",
-   "en": "Sure. I don't have anything in\nparticular today, so I don't\nmind.{wait}",
+   "en": "Sure. I don't have\nanything in particular\ntoday, so I don't mind.{wait}",
    "spk": "0A:009E"
   },
   {
@@ -856,7 +856,7 @@
    "id": "EVENT1/FIE_C_11@0192A",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -919,7 +919,7 @@
    "id": "EVENT1/FIE_C_11@01A6B",
    "kind": "line",
    "jp": "ん、ん？\nここはどこ……\nわたしは……{wait}",
-   "en": "Mm, hm? Where am I...? Who am\nI...?{wait}",
+   "en": "Mm, hm? Where am\nI...? Who am I...?{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT1/FIE_C_11@01CCB",
    "kind": "line",
    "jp": "いやさ……なんて言うか……\nその……\nきっと疲れてたんだよ、夷緒は……{wait}",
-   "en": "Nah... how do I put it... Um...\nYou must've just been tired,\nIo...{wait}",
+   "en": "Nah... how do I put\nit... Um... You must've\njust been tired, Io...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1136,7 +1136,7 @@
    "id": "EVENT1/FIE_C_11@01EFC",
    "kind": "line",
    "jp": "ああ、わかるよ、オレも同じさ{wait}",
-   "en": "Yeah, I know. I feel the same\nway.{wait}",
+   "en": "Yeah, I know. I\nfeel the same way.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT1/FIE_C_11@01F5C",
    "kind": "line",
    "jp": "さあて、夷緒を誘いにいくか{wait}",
-   "en": "All right, time to go ask Io\nout.{wait}",
+   "en": "All right, time\nto go ask Io out.{wait}",
    "spk": "13:010A"
   },
   {
@@ -1234,7 +1234,7 @@
    "id": "EVENT1/FIE_C_11@0212D",
    "kind": "line",
    "jp": "そうですよね\n腹八分目って言いますからね{wait}",
-   "en": "You're right. They do say to\nstop when you're eighty percent\nfull.{wait}",
+   "en": "You're right. They do\nsay to stop when you're\neighty percent full.{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -1248,7 +1248,7 @@
    "id": "EVENT1/FIE_C_11@0216A",
    "kind": "line",
    "jp": "そうですけど……\nそれがなにか？{wait}",
-   "en": "Yes... Is something wrong with\nthat?{wait}",
+   "en": "Yes... Is something\nwrong with that?{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -1325,7 +1325,7 @@
    "id": "EVENT1/FIE_C_11@022B8",
    "kind": "line",
    "jp": "あれ、夷緒を\n誘おうと思ったのにな{wait}",
-   "en": "Huh. And here I was gonna ask Io\nout.{wait}",
+   "en": "Huh. And here I was\ngonna ask Io out.{wait}",
    "spk": "13:010B"
   },
   {
@@ -1402,7 +1402,7 @@
    "id": "EVENT1/FIE_C_11@02461",
    "kind": "line",
    "jp": "どうした？\nほんとに元気がないぞ{wait}",
-   "en": "What's wrong? You're really\ndown.{wait}",
+   "en": "What's wrong?\nYou're really down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1598,7 +1598,7 @@
    "id": "EVENT1/FIE_C_11@02849",
    "kind": "line",
    "jp": "そうか……\nでも夷緒と海外旅行に\n行きたかったな{wait}",
-   "en": "I guess not... But I wanted to\ngo on a trip overseas with you,\nIo.{wait}",
+   "en": "I guess not... But I\nwanted to go on a trip\noverseas with you, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1626,7 +1626,7 @@
    "id": "EVENT1/FIE_C_11@02901",
    "kind": "line",
    "jp": "恥ずかしがらなくても\nいいじゃないか{wait}",
-   "en": "Come on, there's no need to be\nshy.{wait}",
+   "en": "Come on, there's\nno need to be shy.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT1/FIE_C_11@02AE6",
    "kind": "line",
    "jp": "では、なにをして欲しいですか？{wait}",
-   "en": "So, what would you like me to\ndo?{wait}",
+   "en": "So, what would\nyou like me to do?{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -2025,7 +2025,7 @@
    "id": "EVENT1/FIE_C_11@03170",
    "kind": "line",
    "jp": "これからちょっと\nつき合わないかい？{wait}",
-   "en": "Want to hang out with me for a\nbit?{wait}",
+   "en": "Want to hang out\nwith me for a bit?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2088,7 +2088,7 @@
    "id": "EVENT1/FIE_C_11@032BE",
    "kind": "line",
    "jp": "いいや、夷緒だってきれいさ{wait}",
-   "en": "No way, you're beautiful too,\nIo.{wait}",
+   "en": "No way, you're\nbeautiful too, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2102,7 +2102,7 @@
    "id": "EVENT1/FIE_C_11@032F4",
    "kind": "line",
    "jp": "えっ\n別にそんな意味じゃないよ{wait}",
-   "en": "Huh? That's not what I meant at\nall.{wait}",
+   "en": "Huh? That's not\nwhat I meant at all.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2235,7 +2235,7 @@
    "id": "EVENT1/FIE_C_11@035DD",
    "kind": "line",
    "jp": "まあ、そうなるな{wait}",
-   "en": "Well, I guess that's what this\nis.{wait}",
+   "en": "Well, I guess\nthat's what this is.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2361,7 +2361,7 @@
    "id": "EVENT1/FIE_C_11@037E5",
    "kind": "line",
    "jp": "いつの間にか涼しくなっちゃったね{wait}",
-   "en": "It got cool before we knew it,\nhuh.{wait}",
+   "en": "It got cool before\nwe knew it, huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2410,7 +2410,7 @@
    "id": "EVENT1/FIE_C_11@038C1",
    "kind": "line",
    "jp": "そんな、わたし\nどうすればいいのか……{wait}",
-   "en": "But I... I don't know what to\ndo...{wait}",
+   "en": "But I... I don't\nknow what to do...{wait}",
    "spk": "0A:009B"
   },
   {
@@ -2459,7 +2459,7 @@
    "id": "EVENT1/FIE_C_11@039E7",
    "kind": "line",
    "jp": "いえ、まだ、どうしていいか\nわからないんです{wait}",
-   "en": "I... I still don't know what to\ndo.{wait}",
+   "en": "I... I still don't\nknow what to do.{wait}",
    "spk": "0A:00A3"
   },
   {
@@ -2480,7 +2480,7 @@
    "id": "EVENT1/FIE_C_11@03A54",
    "kind": "line",
    "jp": "時間なんて関係ないよ{wait}",
-   "en": "Time's got nothing to do with\nit.{wait}",
+   "en": "Time's got nothing\nto do with it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT1/FIE_C_11@03B24",
    "kind": "line",
    "jp": "え？　オレ？\n夷緒のこと、かわいいと思うよ{wait}",
-   "en": "Huh? Me? I think you're cute,\nIo.{wait}",
+   "en": "Huh? Me? I think\nyou're cute, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2599,7 +2599,7 @@
    "id": "EVENT1/FIE_C_11@03CBD",
    "kind": "line",
    "jp": "どうしたんだい？\nなんか、ぼーっとしてるよ？{wait}",
-   "en": "What's up? You seem kinda spaced\nout.{wait}",
+   "en": "What's up? You seem\nkinda spaced out.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2655,7 +2655,7 @@
    "id": "EVENT1/FIE_C_11@03E02",
    "kind": "line",
    "jp": "へえ、そうなんだ\n夷緒は強いってイメージしか\nオレにはないからな{wait}",
-   "en": "Huh, is that right? I can only\npicture you as the strong type,\nIo.{wait}",
+   "en": "Huh, is that right? I\ncan only picture you\nas the strong type, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2879,7 +2879,7 @@
    "id": "EVENT1/FIE_C_11@04218",
    "kind": "line",
    "jp": "あ、それが夷緒が作った料理だね{wait}",
-   "en": "Oh, so that's the food you made,\nIo.{wait}",
+   "en": "Oh, so that's the\nfood you made, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT1/FIE_C_11@0443F",
    "kind": "line",
    "jp": "星華様と\n亜衣姉さまと羽江の分も\n一緒に作ってるんです！{wait}",
-   "en": "I'm making portions for\nSeika-sama, Sister Ai and Ue\ntoo!{wait}",
+   "en": "I'm making portions\nfor Seika-sama,\nSister Ai and Ue too!{wait}",
    "spk": "0A:00A5"
   },
   {
@@ -3348,7 +3348,7 @@
    "id": "EVENT1/FIE_C_11@04A57",
    "kind": "line",
    "jp": "じゃあ、さっきわたしが\nなんて言ったか\n覚えてますか？{wait}",
-   "en": "Then do you remember what I just\nsaid?{wait}",
+   "en": "Then do you remember\nwhat I just said?{wait}",
    "spk": "0A:00A5"
   },
   {
@@ -3579,7 +3579,7 @@
    "id": "EVENT1/FIE_C_11@04E99",
    "kind": "line",
    "jp": "やい！　じごろの兄ちゃん\nその姉ちゃんも\n泣かすつもりなんでしょ{wait}",
-   "en": "Hey! Mister Playboy! You're\ngonna make that lady cry too,\nhuh?{wait}",
+   "en": "Hey! Mister Playboy!\nYou're gonna make that\nlady cry too, huh?{wait}",
    "spk": "4D:0208"
   },
   {
@@ -3593,7 +3593,7 @@
    "id": "EVENT1/FIE_C_11@04EDB",
    "kind": "line",
    "jp": "そ、そ、そんなこと\nあるわけないだろ！{wait}",
-   "en": "Th-th-there's no way that's\ntrue!{wait}",
+   "en": "Th-th-there's no\nway that's true!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3607,7 +3607,7 @@
    "id": "EVENT1/FIE_C_11@04F19",
    "kind": "line",
    "jp": "姉ちゃん\nそいつ本当のこと言われて\nビビってるんだぜ！{wait}",
-   "en": "Lady, he's scared 'cause\nsomebody told the truth about\nhim!{wait}",
+   "en": "Lady, he's scared\n'cause somebody told\nthe truth about him!{wait}",
    "spk": "4D:0208"
   },
   {
@@ -3880,7 +3880,7 @@
    "id": "EVENT1/FIE_C_11@053EB",
    "kind": "line",
    "jp": "そんなときはためこまないで\nどんどん話してくれよ\nグチだって悪口だってかまわないよ{wait}",
-   "en": "At times like that, don't bottle\nit up. Talk to me as much as you\nwant.{wait}Complaining, badmouthing,\nwhatever.{wait}",
+   "en": "At times like that, don't\nbottle it up. Talk to\nme as much as you want.{wait}Complaining, badmouthing,\nwhatever.{wait}",
    "spk": "13:FFFF"
   },
   {

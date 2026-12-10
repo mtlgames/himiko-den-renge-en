@@ -100,7 +100,7 @@
    "id": "EVENT1/N3@001A8",
    "kind": "line",
    "jp": "な、なにを言ってるんだ！\nほんとは\nいやでいやでたまらないんだぞ{wait}",
-   "en": "Wh-what are you talking about?!\nTruth is, I really, really hate\nthis!{wait}",
+   "en": "Wh-what are you talking\nabout?! Truth is, I\nreally, really hate this!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -324,14 +324,14 @@
    "id": "EVENT1/N3@005B4",
    "kind": "line",
    "jp": "でも、なんでそんな格好を？{wait}",
-   "en": "But why are you dressed like\nthat?{wait}",
+   "en": "But why are you\ndressed like that?{wait}",
    "spk": "13:011B"
   },
   {
    "id": "EVENT1/N3@005D0",
    "kind": "line",
    "jp": "あ～ら、男がこんな格好しちゃ\nいけないっていう\n決まりでもあるわけぇ？{wait}",
-   "en": "Oh myyy, is there some rule that\nsays a man can't dress like\nthis?{wait}",
+   "en": "Oh myyy, is there some\nrule that says a man\ncan't dress like this?{wait}",
    "spk": "39:01E0"
   },
   {
@@ -352,14 +352,14 @@
    "id": "EVENT1/N3@00641",
    "kind": "line",
    "jp": "いやいや……\n人の噂とは正確なものですな\n意外と、ですが……{wait}",
-   "en": "Well, well... Rumors can be\naccurate after all. Surprisingly\nso...{wait}",
+   "en": "Well, well... Rumors\ncan be accurate after\nall. Surprisingly so...{wait}",
    "spk": "16:012D"
   },
   {
    "id": "EVENT1/N3@0066C",
    "kind": "line",
    "jp": "嵩虎ぁっ！\nおまえ、知ってたろ？{wait}",
-   "en": "Takatoraaa! You knew, didn't\nyou?{wait}",
+   "en": "Takatoraaa! You\nknew, didn't you?{wait}",
    "spk": "13:0118"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT1/N3@009BA",
    "kind": "line",
    "jp": "あまり長く乗てたので\n船に酔てしまた\n母上も酔てるみたいのこと{wait}",
-   "en": "Ride boat so long, I get\nseasick. Mother look seasick\ntoo.{wait}",
+   "en": "Ride boat so long, I\nget seasick. Mother\nlook seasick too.{wait}",
    "spk": "10:00EB"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT1/N3@00E82",
    "kind": "line",
    "jp": "ええ、もう大丈夫です\nそれに戦力は必要でしょう{wait}",
-   "en": "Yes, I am quite well now.{wait}Besides, you need all the\nfighters you can get, do you\nnot?{wait}",
+   "en": "Yes, I am quite well now.{wait}Besides, you need\nall the fighters you\ncan get, do you not?{wait}",
    "spk": "11:0101"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/N3@00F04",
    "kind": "line",
    "jp": "ご心配なく\nなまった体にはちょうど\nいい運動ですよ{wait}",
-   "en": "Do not worry. It is just the\nright exercise for a body gone\nsoft.{wait}",
+   "en": "Do not worry. It is\njust the right exercise\nfor a body gone soft.{wait}",
    "spk": "11:0101"
   },
   {
@@ -940,7 +940,7 @@
    "id": "EVENT1/N3@01530",
    "kind": "line",
    "jp": "枇杷島は張りボテではござらん{wait}",
-   "en": "The Biwajima is no papier-mache\ntoy.{wait}",
+   "en": "The Biwajima is no\npapier-mache toy.{wait}",
    "spk": "31:019E"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT1/N3@01767",
    "kind": "line",
    "jp": "えーとえと、こういうの\n「ヘタの考え休むに似てる」\n言うか？{wait}",
-   "en": "Um, um... is this what they\nsay...{wait}\"Fool's thinking same as taking\nnap\"?{wait}",
+   "en": "Um, um... is this what they\nsay...{wait}\"Fool's thinking\nsame as taking nap\"?{wait}",
    "spk": "10:00F5"
   },
   {
@@ -1136,7 +1136,7 @@
    "id": "EVENT1/N3@0193F",
    "kind": "line",
    "jp": "竜神族？\n竜神族は仙族って聞いたが……\nその竜神族がいったいどうして？{wait}",
-   "en": "The Dragon God clan? I heard the\nDragon God clan were part of the\nImmortal clan...{wait}So why would one of them come\nhere?{wait}",
+   "en": "The Dragon God clan? I heard the\nDragon God clan were part of the\nImmortal clan...{wait}So why would one\nof them come here?{wait}",
    "spk": "13:010B"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT1/N3@01A40",
    "kind": "line",
    "jp": "それは嬉しいけど\n力になるって？{wait}",
-   "en": "That's great and all, but help\nhow?{wait}",
+   "en": "That's great and\nall, but help how?{wait}",
    "spk": "13:010A"
   },
   {
@@ -1297,7 +1297,7 @@
    "id": "EVENT1/N3@01D97",
    "kind": "line",
    "jp": "奴ら、絶対に倒す！\nわし、頑張る{wait}",
-   "en": "Them, I beat for sure! I try\nhard.{wait}",
+   "en": "Them, I beat for\nsure! I try hard.{wait}",
    "spk": "19:0133"
   },
   {

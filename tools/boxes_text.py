@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import insert  # noqa: E402
+import batches  # noqa: E402
 
 QA = ROOT / "work/qa"
 GROUPS = ROOT / "docs/bin_groups.tsv"
@@ -387,7 +388,13 @@ def text_rows():
         # tty (printed to the TTY only, like op F5), debug, nontext: never drawn (NOT_DRAWN)
         drawn = [g for g in groups.get(e["id"], ["bin:unseen"]) if g not in NOT_DRAWN]
         for k, g in enumerate(drawn):
-            rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, as_drawn(e["jp"]), as_drawn(e.get("en", ""))))
+            # English %s at its longest value (docs/bin_vars.tsv); batches.py's lint reports a missing row
+            en = e.get("en", "")
+            try:
+                en = batches.with_vars(e["id"], en)
+            except KeyError:
+                pass
+            rows.append((e["id"] + (f"#{k + 1}" if k else ""), g, as_drawn(e["jp"]), as_drawn(en)))
     return rows
 
 

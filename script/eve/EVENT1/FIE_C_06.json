@@ -65,7 +65,7 @@
    "id": "EVENT1/FIE_C_06@005C2",
    "kind": "line",
    "jp": "いやぁ、内緒ですわ\nそういう九峪はんは\nなにを祈らはったんですか？{wait}",
-   "en": "Ah, that's a secret. What about\nyou, Kutani-han? What'd ya pray\nfor?{wait}",
+   "en": "Ah, that's a secret. What\nabout you, Kutani-han?\nWhat'd ya pray for?{wait}",
    "spk": "36:01D1"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/FIE_C_06@01268",
    "kind": "line",
    "jp": "いらっしゃい、九峪はん\n見に来はったん？{wait}",
-   "en": "Welcome, Kutani-han. Ya came to\nlook?{wait}",
+   "en": "Welcome, Kutani-han.\nYa came to look?{wait}",
    "spk": "36:01D0"
   },
   {
@@ -765,7 +765,7 @@
    "id": "EVENT1/FIE_C_06@0138B",
    "kind": "line",
    "jp": "そら、中には箸にも棒にも\nかからんもんもあります{wait}",
-   "en": "Sure, some of it ain't worth a\nlick.{wait}",
+   "en": "Sure, some of it\nain't worth a lick.{wait}",
    "spk": "36:01D7"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT1/FIE_C_06@0168E",
    "kind": "line",
    "jp": "じゃあ、九峪はん……\nうちにキスしてんか？{wait}",
-   "en": "So, Kutani-han... kiss me, will\nya?{wait}",
+   "en": "So, Kutani-han...\nkiss me, will ya?{wait}",
    "spk": "36:01D5"
   },
   {
@@ -1045,7 +1045,7 @@
    "id": "EVENT1/FIE_C_06@01977",
    "kind": "line",
    "jp": "こんなええもん、もろたからには\nうちもなんかお返しせえへんとな{wait}",
-   "en": "Now that I got somethin' this\nnice, I gotta give ya somethin'\nback.{wait}",
+   "en": "Now that I got somethin'\nthis nice, I gotta\ngive ya somethin' back.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1248,7 +1248,7 @@
    "id": "EVENT1/FIE_C_06@0219B",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1262,7 +1262,7 @@
    "id": "EVENT1/FIE_C_06@02200",
    "kind": "line",
    "jp": "やあ、只深\n……どうしたんだ？\nまじまじと人の顔を見たりして{wait}",
-   "en": "Hey, Tadami. ...What's up? Why\nare you staring at my face like\nthat?{wait}",
+   "en": "Hey, Tadami. ...What's\nup? Why are you staring\nat my face like that?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT1/FIE_C_06@02798",
    "kind": "line",
    "jp": "「でんがな、まんがな」\nこっちへ来て、こんなひびきの\n言葉を聞くとは思わなかったな{wait}",
-   "en": "\"Y'know,\" \"ain'tcha\"...{wait}Never thought I'd hear talk that\nsounds like that after coming\nhere.{wait}",
+   "en": "\"Y'know,\" \"ain'tcha\"...{wait}Never thought I'd hear\ntalk that sounds like\nthat after coming here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1864,7 +1864,7 @@
    "id": "EVENT1/FIE_C_06@02F9F",
    "kind": "line",
    "jp": "それに……女王になれる人物ならば\nフツーの人とはどっか違う\nフシギな一面があるもんさ{wait}",
-   "en": "Besides... anyone who can become\nqueen{wait}is bound to have some strange\nside that sets her apart from\nordinary people.{wait}",
+   "en": "Besides... anyone\nwho can become queen{wait}is bound to have some strange\nside that sets her apart from\nordinary people.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1983,7 +1983,7 @@
    "id": "EVENT1/FIE_C_06@031F2",
    "kind": "line",
    "jp": "それ、どういう意味やの{wait}",
-   "en": "Now what's that supposed to\nmean?{wait}",
+   "en": "Now what's that\nsupposed to mean?{wait}",
    "spk": "36:01CF"
   },
   {
@@ -2025,7 +2025,7 @@
    "id": "EVENT1/FIE_C_06@032B2",
    "kind": "line",
    "jp": "ううん、そうやな……\n九峪はんは、うちを裏切るような\nお人やないよね？{wait}",
-   "en": "Mm, s'pose so... Kutani-han, you\nain't the type to betray me, are\nya?{wait}",
+   "en": "Mm, s'pose so... Kutani-han,\nyou ain't the type\nto betray me, are ya?{wait}",
    "spk": "36:01D0"
   },
   {
@@ -2081,7 +2081,7 @@
    "id": "EVENT1/FIE_C_06@03397",
    "kind": "line",
    "jp": "九峪はん\n気が散るから、少しの間\nそっとしといてくれまへんか？{wait}",
-   "en": "Kutani-han, you're distractin'\nme. Could ya leave me be for a\nbit?{wait}",
+   "en": "Kutani-han, you're\ndistractin' me. Could ya\nleave me be for a bit?{wait}",
    "spk": "36:01CF"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "EVENT1/FIE_C_06@038A1",
    "kind": "line",
    "jp": "只深\n一働きしてきたぜ{wait}",
-   "en": "Tadami, I just put in some real\nwork.{wait}",
+   "en": "Tadami, I just put\nin some real work.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2578,7 +2578,7 @@
    "id": "EVENT1/FIE_C_06@03CF4",
    "kind": "line",
    "jp": "あやまってもろても\n仕方ありまへん\nここは現金で話つけましょか{wait}",
-   "en": "Apologies won't do me no good.\nHow 'bout we settle this in\ncash?{wait}",
+   "en": "Apologies won't do me\nno good. How 'bout we\nsettle this in cash?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2774,7 +2774,7 @@
    "id": "EVENT1/FIE_C_06@0407F",
    "kind": "line",
    "jp": "……ああ、倉庫が焼けてしもた{wait}",
-   "en": "...Oh, the storehouse burned\ndown.{wait}",
+   "en": "...Oh, the storehouse\nburned down.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -2802,7 +2802,7 @@
    "id": "EVENT1/FIE_C_06@04106",
    "kind": "line",
    "jp": "不景気な顔にしたのは\nどこのお人や？{wait}",
-   "en": "And who d'ya think made business\nbad?{wait}",
+   "en": "And who d'ya think\nmade business bad?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT1/FIE_C_06@04137",
    "kind": "line",
    "jp": "こんなお人に尽くしてきたうちは\nなんて不幸な女やろか{wait}",
-   "en": "What a miserable woman I am,\nslavin' away for someone like\nyou.{wait}",
+   "en": "What a miserable woman\nI am, slavin' away\nfor someone like you.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2830,7 +2830,7 @@
    "id": "EVENT1/FIE_C_06@04171",
    "kind": "line",
    "jp": "こりゃ、あきれたお人やこと{wait}",
-   "en": "Well, if you ain't a piece of\nwork.{wait}",
+   "en": "Well, if you ain't\na piece of work.{wait}",
    "spk": "36:01D7"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT1/FIE_C_06@04287",
    "kind": "line",
    "jp": "今はそんなことやっとる場合ですか\nうちは耶麻台国の\n復興しか考えてまへん{wait}",
-   "en": "Is this really the time for\nthat?{wait}All I'm thinkin' about is\nrestorin' Yamatai.{wait}",
+   "en": "Is this really\nthe time for that?{wait}All I'm thinkin' about is\nrestorin' Yamatai.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -2921,7 +2921,7 @@
    "id": "EVENT1/FIE_C_06@0430A",
    "kind": "line",
    "jp": "わかった\nこれからはそうしよう\n協力を頼むよ{wait}",
-   "en": "Got it. That's how it'll be from\nnow on. I'm counting on your\nhelp.{wait}",
+   "en": "Got it. That's how it'll\nbe from now on. I'm\ncounting on your help.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2977,7 +2977,7 @@
    "id": "EVENT1/FIE_C_06@043DF",
    "kind": "line",
    "jp": "嵩虎はんは優しくて、金回りも\nよさそうやし……この人こそ\nうちが求めてた人やったんです{wait}",
-   "en": "Takatora-han is kind, and looks\nlike he's got money to spare...{wait}He's just the man I been lookin'\nfor.{wait}",
+   "en": "Takatora-han is kind, and looks\nlike he's got money to spare...{wait}He's just the man\nI been lookin' for.{wait}",
    "spk": "36:01C3"
   },
   {
@@ -3005,7 +3005,7 @@
    "id": "EVENT1/FIE_C_06@04446",
    "kind": "line",
    "jp": "……そうか\nじゃあ、お幸せに{wait}",
-   "en": "...I see. Well, be happy, you\ntwo.{wait}",
+   "en": "...I see. Well,\nbe happy, you two.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3096,7 +3096,7 @@
    "id": "EVENT1/FIE_C_06@04637",
    "kind": "line",
    "jp": "あっ、九峪はん\nちょっと見て下さい{wait}",
-   "en": "Ah, Kutani-han! Take a look at\nthis.{wait}",
+   "en": "Ah, Kutani-han!\nTake a look at this.{wait}",
    "spk": "36:01C6"
   },
   {
@@ -3124,7 +3124,7 @@
    "id": "EVENT1/FIE_C_06@046E7",
    "kind": "line",
    "jp": "ええ、なんでもこの宝石\n聞くところによると\n持ち主に災いをもたらすそうですわ{wait}",
-   "en": "Yeah, from what I hear, this gem\nbrings disaster on whoever owns\nit.{wait}",
+   "en": "Yeah, from what I hear,\nthis gem brings disaster\non whoever owns it.{wait}",
    "spk": "36:01CE"
   },
   {
@@ -3222,7 +3222,7 @@
    "id": "EVENT1/FIE_C_06@0492A",
    "kind": "line",
    "jp": "ああ、オレがいた世界にも\n「呪いの宝石」って\n話があってな{wait}",
-   "en": "Yeah. Back in my world, there\nare stories about \"cursed gems\"\ntoo.{wait}",
+   "en": "Yeah. Back in my world,\nthere are stories about\n\"cursed gems\" too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3257,7 +3257,7 @@
    "id": "EVENT1/FIE_C_06@049D9",
    "kind": "line",
    "jp": "そう思うなら\nその宝石をどうにかするんだな{wait}",
-   "en": "If that's how you feel, you'd\nbetter do something about that\ngem.{wait}",
+   "en": "If that's how you\nfeel, you'd better do\nsomething about that gem.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3369,7 +3369,7 @@
    "id": "EVENT1/FIE_C_06@04C27",
    "kind": "line",
    "jp": "……ばればれですわ{wait}",
-   "en": "...It's written all over your\nface.{wait}",
+   "en": "...It's written\nall over your face.{wait}",
    "spk": "36:01C7"
   },
   {
@@ -3404,7 +3404,7 @@
    "id": "EVENT1/FIE_C_06@04CE5",
    "kind": "line",
    "jp": "いっぺんにそんなに憶えられないし\nたいていは、忘れてしまうな{wait}",
-   "en": "You can't remember that much all\nat once. Mostly I just forget\nit.{wait}",
+   "en": "You can't remember\nthat much all at once.\nMostly I just forget it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3474,7 +3474,7 @@
    "id": "EVENT1/FIE_C_06@04E5A",
    "kind": "line",
    "jp": "……ばればれやね{wait}",
-   "en": "...Yup, it's written all over\nya.{wait}",
+   "en": "...Yup, it's\nwritten all over ya.{wait}",
    "spk": "36:01C7"
   },
   {
@@ -3824,7 +3824,7 @@
    "id": "EVENT1/FIE_C_06@05609",
    "kind": "line",
    "jp": "この国は狭すぎるんだ\nあの海の向こうでは、広い大陸に\n大勢の人々がすんでいるんだよ{wait}",
-   "en": "This country's too small.{wait}Across that sea there's a huge\ncontinent where tons of people\nlive.{wait}",
+   "en": "This country's too small.{wait}Across that sea there's\na huge continent where\ntons of people live.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3908,7 +3908,7 @@
    "id": "EVENT1/FIE_C_06@0578D",
    "kind": "line",
    "jp": "そないなところに遊び場をつくって\nどないしますの？{wait}",
-   "en": "And what'd ya do with an\namusement park in a place like\nthat?{wait}",
+   "en": "And what'd ya do with\nan amusement park in\na place like that?{wait}",
    "spk": "36:01CE"
   },
   {
@@ -3929,7 +3929,7 @@
    "id": "EVENT1/FIE_C_06@057F2",
    "kind": "line",
    "jp": "そしたらそこで売ってるもの全部を\n他より何割か高い値段で売るんだよ{wait}",
-   "en": "Then you sell everything there\nat a markup way above everywhere\nelse.{wait}",
+   "en": "Then you sell everything\nthere at a markup way\nabove everywhere else.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4132,7 +4132,7 @@
    "id": "EVENT1/FIE_C_06@05C23",
    "kind": "line",
    "jp": "やることは、山ほどあるぜ！{wait}",
-   "en": "There's a mountain of stuff to\ndo!{wait}",
+   "en": "There's a mountain\nof stuff to do!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4342,7 +4342,7 @@
    "id": "EVENT1/FIE_C_06@06092",
    "kind": "line",
    "jp": "でも、あいつは口が悪いさかい\n行商の間で耶麻台国の評判が\n下がってしまわへんやろうか？{wait}",
-   "en": "But he's got a nasty mouth on\nhim.{wait}Won't Yamatai's reputation go\ndown among the peddlers?{wait}",
+   "en": "But he's got a\nnasty mouth on him.{wait}Won't Yamatai's reputation go\ndown among the peddlers?{wait}",
    "spk": "36:01CE"
   },
   {
@@ -4566,7 +4566,7 @@
    "id": "EVENT1/FIE_C_06@06571",
    "kind": "line",
    "jp": "ちょっと待って！\nわかった\nうちがなんとかするわ{wait}",
-   "en": "Hold on! Fine, I'll take care of\nit.{wait}",
+   "en": "Hold on! Fine, I'll\ntake care of it.{wait}",
    "spk": "36:01C1"
   },
   {
@@ -5014,7 +5014,7 @@
    "id": "EVENT1/FIE_C_06@06EC8",
    "kind": "line",
    "jp": "あ、そうか……\nごめん、言い過ぎたよ{wait}",
-   "en": "Ah, I see... Sorry, I went too\nfar.{wait}",
+   "en": "Ah, I see... Sorry,\nI went too far.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5056,7 +5056,7 @@
    "id": "EVENT1/FIE_C_06@06F89",
    "kind": "line",
    "jp": "そういわずに食べに行こうぜ{wait}",
-   "en": "Don't be like that. Let's go\neat.{wait}",
+   "en": "Don't be like\nthat. Let's go eat.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5070,7 +5070,7 @@
    "id": "EVENT1/FIE_C_06@06FC2",
    "kind": "line",
    "jp": "いやー、うまいわ\nやっぱり、こういうときは\nうまいものに限るな{wait}",
-   "en": "Mmm, this is tasty! At times\nlike this, good food's the only\ncure.{wait}",
+   "en": "Mmm, this is tasty! At\ntimes like this, good\nfood's the only cure.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -5231,7 +5231,7 @@
    "id": "EVENT1/FIE_C_06@072E9",
    "kind": "line",
    "jp": "でも\n只深の作ったご飯もおいしいね\nいい奥さんになれるぜ{wait}",
-   "en": "But the food you make is good\ntoo, Tadami. You'd make a great\nwife.{wait}",
+   "en": "But the food you make\nis good too, Tadami.\nYou'd make a great wife.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5315,7 +5315,7 @@
    "id": "EVENT1/FIE_C_06@074C8",
    "kind": "line",
    "jp": "そんなこと言われても\nやっぱりこれじゃさみしいよ{wait}",
-   "en": "Even so, this is still pretty\nsad.{wait}",
+   "en": "Even so, this is\nstill pretty sad.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5336,14 +5336,14 @@
    "id": "EVENT1/FIE_C_06@0753E",
    "kind": "line",
    "jp": "それから\n請求書は回しときますさかいな{wait}",
-   "en": "Oh, and I'll be sendin' ya the\nbill.{wait}",
+   "en": "Oh, and I'll be\nsendin' ya the bill.{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@0755C",
    "kind": "line",
    "jp": "金まで取るのかよ……{wait}",
-   "en": "You're even charging me for\nit...{wait}",
+   "en": "You're even charging\nme for it...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5378,7 +5378,7 @@
    "id": "EVENT1/FIE_C_06@075EE",
    "kind": "line",
    "jp": "まあ、そうなるな{wait}",
-   "en": "Well, I guess that's what this\nis.{wait}",
+   "en": "Well, I guess\nthat's what this is.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5483,14 +5483,14 @@
    "id": "EVENT1/FIE_C_06@077DC",
    "kind": "line",
    "jp": "だって\nオレはどう言えばいいんだよ{wait}",
-   "en": "Come on, what am I supposed to\nsay?{wait}",
+   "en": "Come on, what am\nI supposed to say?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_06@077FB",
    "kind": "line",
    "jp": "こういうときは\n素直にありがとうって\n受け取って欲しいもんや{wait}",
-   "en": "At times like this, I'd like ya\nto just say \"thank you\" and take\nit.{wait}",
+   "en": "At times like this,\nI'd like ya to just say\n\"thank you\" and take it.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -5763,7 +5763,7 @@
    "id": "EVENT1/FIE_C_06@07D93",
    "kind": "line",
    "jp": "九峪様、それはお待ち下さい\n只深様は気分がすぐれないと\n部屋に引きこもっておられます{wait}",
-   "en": "Kutani-sama, please wait.{wait}Tadami-sama is feeling unwell\nand has shut herself in her\nroom.{wait}",
+   "en": "Kutani-sama, please wait.{wait}Tadami-sama is feeling\nunwell and has shut\nherself in her room.{wait}",
    "spk": "47:01F5"
   },
   {

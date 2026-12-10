@@ -130,7 +130,7 @@
    "id": "EVENT0/OMAKE_15@002D1",
    "kind": "line",
    "jp": "そうかぁ？\nじゃあ、踊ってみせるよ{wait}",
-   "en": "You think? All right, I'll show\nyou.{wait}",
+   "en": "You think? All\nright, I'll show you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -249,7 +249,7 @@
    "id": "EVENT0/OMAKE_15@007E8",
    "kind": "line",
    "jp": "ま、まあまあ\nそんなに落ち込まないで\n次は気をつけて……な？{wait}",
-   "en": "N-now, now, don't be so down.\nJust be careful next time...\nokay?{wait}",
+   "en": "N-now, now, don't be so\ndown. Just be careful\nnext time... okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -627,7 +627,7 @@
    "id": "EVENT0/OMAKE_15@01A54",
    "kind": "line",
    "jp": "よう、愛宕\nこんなところでやけ食いかい？{wait}",
-   "en": "Hey, Atago. Stress-eating out\nhere?{wait}",
+   "en": "Hey, Atago.\nStress-eating out here?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -774,7 +774,7 @@
    "id": "EVENT0/OMAKE_15@01E32",
    "kind": "line",
    "jp": "どっちでもいいでしょ！\nもう、あっち行ってよ！{wait}",
-   "en": "What's the difference!? Just go\naway!{wait}",
+   "en": "What's the difference!?\nJust go away!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -816,7 +816,7 @@
    "id": "EVENT0/OMAKE_15@01F8A",
    "kind": "line",
    "jp": "うふふ\nじゃあ許してあげる{wait}",
-   "en": "Teehee. Okay, then I forgive\nyou.{wait}",
+   "en": "Teehee. Okay, then\nI forgive you.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -837,14 +837,14 @@
    "id": "EVENT0/OMAKE_15@021C2",
    "kind": "line",
    "jp": "ほらほら、あんまりはしゃぐなよ\nそれにしてもずいぶん賑やかだな{wait}",
-   "en": "Hey now, don't get too excited.\nStill, it sure is lively around\nhere.{wait}",
+   "en": "Hey now, don't get too\nexcited. Still, it sure\nis lively around here.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_15@02225",
    "kind": "line",
    "jp": "九峪サマーっ！\nこっちこっち！{wait}",
-   "en": "Kutani-samaaa! Over here, over\nhere!{wait}",
+   "en": "Kutani-samaaa! Over\nhere, over here!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1096,7 +1096,7 @@
    "id": "EVENT0/OMAKE_15@02D09",
    "kind": "line",
    "jp": "どうしようか？\nそろそろ帰る？{wait}",
-   "en": "So what now? Want to head back\nsoon?{wait}",
+   "en": "So what now? Want\nto head back soon?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1194,7 +1194,7 @@
    "id": "EVENT0/OMAKE_15@03130",
    "kind": "line",
    "jp": "愛宕は大事な仲間だよ\nいてくれてよかったと思ってる{wait}",
-   "en": "You're an important part of the\nteam, Atago. I'm glad you're\nhere.{wait}",
+   "en": "You're an important\npart of the team, Atago.\nI'm glad you're here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1474,7 +1474,7 @@
    "id": "EVENT0/OMAKE_15@04479",
    "kind": "line",
    "jp": "感心してないで\n助けてよーっ！{wait}",
-   "en": "Quit being impressed and get me\nout!{wait}",
+   "en": "Quit being impressed\nand get me out!{wait}",
    "spk": "0C:FFFF"
   },
   {

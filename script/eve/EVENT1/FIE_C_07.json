@@ -107,14 +107,14 @@
    "id": "EVENT1/FIE_C_07@0054A",
    "kind": "line",
    "jp": "すぐにおまえの\nお役目なんて終わらせてやる\nオレにまかせなって……{wait}",
-   "en": "I'll wrap up this duty of yours\nin no time. Just leave it to\nme...{wait}",
+   "en": "I'll wrap up this duty\nof yours in no time.\nJust leave it to me...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_07@0057C",
    "kind": "line",
    "jp": "ふっ、たいした自信だな{wait}",
-   "en": "Hmph. Quite confident, aren't\nyou.{wait}",
+   "en": "Hmph. Quite\nconfident, aren't you.{wait}",
    "spk": "0D:00DB"
   },
   {
@@ -128,21 +128,21 @@
    "id": "EVENT1/FIE_C_07@005BE",
    "kind": "line",
    "jp": "まぁ、がんばってもらうぞ{wait}",
-   "en": "Well, I expect you to do your\nbest.{wait}",
+   "en": "Well, I expect you\nto do your best.{wait}",
    "spk": "0D:00DB"
   },
   {
    "id": "EVENT1/FIE_C_07@005D5",
    "kind": "line",
    "jp": "よろしくな、清瑞……\nそれより、清瑞のを教えてくれよ\nなにをお願いしたんだよ{wait}",
-   "en": "Count on me, Kiyomizu... Anyway,\ntell me yours. What'd you wish\nfor?{wait}",
+   "en": "Count on me, Kiyomizu...\nAnyway, tell me yours.\nWhat'd you wish for?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_07@0060E",
    "kind": "line",
    "jp": "くだらんことだ……\n忍びの私にとってはな\nさぁ、いくぞ{wait}",
-   "en": "Something foolish... For a ninja\nlike me, at least. Come, let us\ngo.{wait}",
+   "en": "Something foolish...\nFor a ninja like me, at\nleast. Come, let us go.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -163,7 +163,7 @@
    "id": "EVENT1/FIE_C_07@00680",
    "kind": "line",
    "jp": "まったく……\nきびきび動け！\nこれでは、今年も思いやられるぞ{wait}",
-   "en": "Honestly... Move it! At this\nrate, this year will be a trial\ntoo.{wait}",
+   "en": "Honestly... Move it!\nAt this rate, this year\nwill be a trial too.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/FIE_C_07@00D7C",
    "kind": "line",
    "jp": "しかしよく考えるとこの予定……\nおまえと二人きりの\n時間ばかりじゃないか？{wait}",
-   "en": "But wait, now that I think about\nit...{wait}This schedule's nothing but time\nalone with you, isn't it?{wait}",
+   "en": "But wait, now that\nI think about it...{wait}This schedule's nothing but time\nalone with you, isn't it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT1/FIE_C_07@01806",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -912,14 +912,14 @@
    "id": "EVENT1/FIE_C_07@01A1C",
    "kind": "line",
    "jp": "チィ！\nもう少しのところだったのに！\nあばよ{wait}",
-   "en": "Tch! I was so close, too! So\nlong!{wait}",
+   "en": "Tch! I was so\nclose, too! So long!{wait}",
    "spk": "0D:00D3"
   },
   {
    "id": "EVENT1/FIE_C_07@01A4E",
    "kind": "line",
    "jp": "あっ、こら待て！\nちぇっ、逃げられたか{wait}",
-   "en": "Hey, wait, you! Dang, she got\naway.{wait}",
+   "en": "Hey, wait, you!\nDang, she got away.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT1/FIE_C_07@01ADC",
    "kind": "line",
    "jp": "な、なにをする！\nこら、離せ！{wait}",
-   "en": "Wh-what are you doing!? Hey, let\ngo!{wait}",
+   "en": "Wh-what are you\ndoing!? Hey, let go!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1010,7 +1010,7 @@
    "id": "EVENT1/FIE_C_07@01BBB",
    "kind": "line",
    "jp": "そろそろ決戦だろ\nおまえにも苦労をかけたから\n反省会でもやろうと思ったのさ{wait}",
-   "en": "The final battle's coming up,\nright?{wait}I've put you through a lot, so I\nfigured we'd look back on it\nall.{wait}",
+   "en": "The final battle's coming up,\nright?{wait}I've put you through a\nlot, so I figured we'd\nlook back on it all.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1192,7 +1192,7 @@
    "id": "EVENT1/FIE_C_07@01EE0",
    "kind": "line",
    "jp": "こいつ、やっぱり殺す!!{wait}",
-   "en": "That's it, I'm killing you after\nall!!{wait}",
+   "en": "That's it, I'm killing\nyou after all!!{wait}",
    "spk": "0D:00DA"
   },
   {
@@ -2032,7 +2032,7 @@
    "id": "EVENT1/FIE_C_07@02E77",
    "kind": "line",
    "jp": "おや、清瑞が風呂場に向かってるぞ{wait}",
-   "en": "Oh? Kiyomizu's heading for the\nbath.{wait}",
+   "en": "Oh? Kiyomizu's\nheading for the bath.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2137,7 +2137,7 @@
    "id": "EVENT1/FIE_C_07@030D9",
    "kind": "line",
    "jp": "ああ\n清瑞はオレの大切な部下だ\n必要なときには休んでもらわないと{wait}",
-   "en": "Yeah. You're one of my people,\nKiyomizu, and you matter to me.{wait}You've gotta rest when you need\nit.{wait}",
+   "en": "Yeah. You're one of my people,\nKiyomizu, and you matter to me.{wait}You've gotta rest\nwhen you need it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "EVENT1/FIE_C_07@035B5",
    "kind": "line",
    "jp": "さて清瑞をからかってやるか……\nえーと、清瑞はどこかな？{wait}",
-   "en": "Now, time to go tease\nKiyomizu... Let's see, where is\nshe?{wait}",
+   "en": "Now, time to go tease\nKiyomizu... Let's\nsee, where is she?{wait}",
    "spk": "13:0117"
   },
   {
@@ -2557,7 +2557,7 @@
    "id": "EVENT1/FIE_C_07@03951",
    "kind": "line",
    "jp": "ああ、こっちもぼちぼちさ{wait}",
-   "en": "Yeah, it's doing well enough\ntoo.{wait}",
+   "en": "Yeah, it's doing\nwell enough too.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "EVENT1/FIE_C_07@03B7F",
    "kind": "line",
    "jp": "ちょっとムシが\nよすぎるのではないか？{wait}",
-   "en": "Is that not asking a little too\nmuch?{wait}",
+   "en": "Is that not asking\na little too much?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3047,7 +3047,7 @@
    "id": "EVENT1/FIE_C_07@04298",
    "kind": "line",
    "jp": "海か\nよかろう、つきあってやるか{wait}",
-   "en": "The sea? Very well. I will humor\nyou.{wait}",
+   "en": "The sea? Very well.\nI will humor you.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3138,7 +3138,7 @@
    "id": "EVENT1/FIE_C_07@04440",
    "kind": "line",
    "jp": "あっちゃぁ……\n完全にヘソ曲げちゃったな{wait}",
-   "en": "Oh, man... She's totally sulking\nnow.{wait}",
+   "en": "Oh, man... She's\ntotally sulking now.{wait}",
    "spk": "13:FFFF"
   },
   {

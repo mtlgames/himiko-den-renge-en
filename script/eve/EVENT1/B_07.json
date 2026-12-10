@@ -37,7 +37,7 @@
    "id": "EVENT1/B_07@000A1",
    "kind": "line",
    "jp": "危ないところだったな、おまえ\n気をつけて帰れよ\nもうワナにかかるんじゃないぞ{wait}",
-   "en": "That was a close one, little\nguy.{wait}Get home safe, okay? And don't\ngo getting caught in any more\ntraps.{wait}",
+   "en": "That was a close\none, little guy.{wait}Get home safe, okay? And don't\ngo getting caught in any more\ntraps.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -65,7 +65,7 @@
    "id": "EVENT1/B_07@00184",
    "kind": "line",
    "jp": "ふーん、そりゃ知らなかった\nでも、なんで？{wait}",
-   "en": "Huh, I didn't know that. But\nwhy?{wait}",
+   "en": "Huh, I didn't know\nthat. But why?{wait}",
    "spk": "13:010B"
   },
   {

@@ -198,7 +198,7 @@
    "id": "EVENT0/OMAKE_07@005E6",
    "kind": "line",
    "jp": "オレは、清瑞を信じてるからな\nこれからも、よろしく頼むぜ{wait}",
-   "en": "I trust you, Kiyomizu. Keep\nlooking out for me from here on,\nokay?{wait}",
+   "en": "I trust you, Kiyomizu.\nKeep looking out for\nme from here on, okay?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT0/OMAKE_07@01F9C",
    "kind": "line",
    "jp": "では、九峪の番だ\nやってみろ{wait}",
-   "en": "Now, it's your turn, Kutani. Try\nit.{wait}",
+   "en": "Now, it's your turn,\nKutani. Try it.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT0/OMAKE_07@02EB5",
    "kind": "line",
    "jp": "な、ないけど\nほら、せっかく\n二人で来たんだし……{wait}",
-   "en": "N-no, but... I mean, we came all\nthe way here, just the two of\nus...{wait}",
+   "en": "N-no, but... I mean, we\ncame all the way here,\njust the two of us...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT0/OMAKE_07@03434",
    "kind": "line",
    "jp": "ところで\nオオカミ男は敵軍にもいるが\nおまえもそうなのか？{wait}",
-   "en": "By the way, the enemy army has\nwolfmen too. Are you one of\nthem?{wait}",
+   "en": "By the way, the enemy\narmy has wolfmen too.\nAre you one of them?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1269,7 +1269,7 @@
    "id": "EVENT0/OMAKE_07@03A4F",
    "kind": "line",
    "jp": "まぁ、始めの一歩って感じか{wait}",
-   "en": "Well, I guess that's a first\nstep.{wait}",
+   "en": "Well, I guess\nthat's a first step.{wait}",
    "spk": "13:FFFF"
   },
   {

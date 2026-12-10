@@ -65,7 +65,7 @@
    "id": "EVENT2/REN_C_12@00485",
    "kind": "line",
    "jp": "やあ、羽江\n今日も元気だね{wait}",
-   "en": "Hey, Ue. Lively as ever today,\nhuh?{wait}",
+   "en": "Hey, Ue. Lively as\never today, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/REN_C_12@005ED",
    "kind": "line",
    "jp": "……うーん\nまあ、考えとくよ{wait}",
-   "en": "...Hmm. Well, I'll think about\nit.{wait}",
+   "en": "...Hmm. Well, I'll\nthink about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT2/REN_C_12@009D3",
    "kind": "line",
    "jp": "は～～い！\nじゃ、外で待ってるね{wait}",
-   "en": "Okaaaay! I'll wait outside,\nthen!{wait}",
+   "en": "Okaaaay! I'll wait\noutside, then!{wait}",
    "spk": "0B:00AF"
   },
   {

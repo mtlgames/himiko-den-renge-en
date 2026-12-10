@@ -23,7 +23,7 @@
    "id": "EVENT1/FIE_C_08@003B9",
    "kind": "line",
    "jp": "と、ところで\n天目はなにを祈ったの？{wait}",
-   "en": "S-so, Tenmoku, what did you pray\nfor?{wait}",
+   "en": "S-so, Tenmoku, what\ndid you pray for?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -177,7 +177,7 @@
    "id": "EVENT1/FIE_C_08@0067B",
    "kind": "line",
    "jp": "本当の喜び……？\nま、まさか……{wait}",
-   "en": "True delight...? D-don't tell\nme...{wait}",
+   "en": "True delight...?\nD-don't tell me...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/FIE_C_08@00C16",
    "kind": "line",
    "jp": "ええ！\nさっそく試してみますわ！{wait}",
-   "en": "Indeed! I shall try it on at\nonce!{wait}",
+   "en": "Indeed! I shall\ntry it on at once!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/FIE_C_08@00CD4",
    "kind": "line",
    "jp": "ええ\n今日は特になにもありませんし\nかまいませんわよ{wait}",
-   "en": "Very well. I have nothing in\nparticular today, so I don't\nmind.{wait}",
+   "en": "Very well. I have\nnothing in particular\ntoday, so I don't mind.{wait}",
    "spk": "25:0178"
   },
   {
@@ -646,14 +646,14 @@
    "id": "EVENT1/FIE_C_08@013D4",
    "kind": "line",
    "jp": "そうか\nそれじゃあ、しょうがないな{wait}",
-   "en": "I see. Well, can't be helped,\nthen.{wait}",
+   "en": "I see. Well, can't\nbe helped, then.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_08@013ED",
    "kind": "line",
    "jp": "またお時間があるときに\nお誘いくださいね{wait}",
-   "en": "Do invite me again when you have\ntime.{wait}",
+   "en": "Do invite me again\nwhen you have time.{wait}",
    "spk": "25:016A"
   },
   {
@@ -1164,7 +1164,7 @@
    "id": "EVENT1/FIE_C_08@01DB4",
    "kind": "line",
    "jp": "また、ごまかすつもりなのね{wait}",
-   "en": "Dodging the question again, I\nsee.{wait}",
+   "en": "Dodging the question\nagain, I see.{wait}",
    "spk": "25:0177"
   },
   {
@@ -1367,7 +1367,7 @@
    "id": "EVENT1/FIE_C_08@02169",
    "kind": "line",
    "jp": "あんたなんかが\nあたくしとつきあおうなんて\n１００万年早いのよぉ{wait}",
-   "en": "The likes of you going out with\nme? That's a million years too\nsoon!{wait}",
+   "en": "The likes of you going\nout with me? That's a\nmillion years too soon!{wait}",
    "spk": "25:016E"
   },
   {
@@ -1535,7 +1535,7 @@
    "id": "EVENT1/FIE_C_08@024D1",
    "kind": "line",
    "jp": "そ、そう言えば、あの天目と\nキスしちゃったんだよな{wait}",
-   "en": "C-come to think of it, I\nactually kissed Tenmoku, didn't\nI?{wait}",
+   "en": "C-come to think of\nit, I actually kissed\nTenmoku, didn't I?{wait}",
    "spk": "13:0115"
   },
   {
@@ -1570,7 +1570,7 @@
    "id": "EVENT1/FIE_C_08@02557",
    "kind": "line",
    "jp": "ああ、大丈夫だ\nい、いまから行くよ{wait}",
-   "en": "Yeah, I'm fine. I-I'll go right\nnow.{wait}",
+   "en": "Yeah, I'm fine.\nI-I'll go right now.{wait}",
    "spk": "13:0119"
   },
   {
@@ -1836,7 +1836,7 @@
    "id": "EVENT1/FIE_C_08@029BF",
    "kind": "line",
    "jp": "はい、天目様は\nお部屋にいらっしゃいます{wait}",
-   "en": "Yes, Tenmoku-sama is in her\nroom.{wait}",
+   "en": "Yes, Tenmoku-sama\nis in her room.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -1955,7 +1955,7 @@
    "id": "EVENT1/FIE_C_08@02C4B",
    "kind": "line",
    "jp": "もっともっとあたくしを\n目立たせて下さいましね！{wait}",
-   "en": "You must make me stand out even\nmore!{wait}",
+   "en": "You must make me\nstand out even more!{wait}",
    "spk": "25:016C"
   },
   {
@@ -2144,7 +2144,7 @@
    "id": "EVENT1/FIE_C_08@02F4F",
    "kind": "line",
    "jp": "いやさ\nよかったらデートしないかと思って{wait}",
-   "en": "No, I was just thinking, if\nyou're up for it, how about a\ndate?{wait}",
+   "en": "No, I was just thinking,\nif you're up for it,\nhow about a date?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2207,7 +2207,7 @@
    "id": "EVENT1/FIE_C_08@0306B",
    "kind": "line",
    "jp": "まだ、なにも言ってないだろ！{wait}",
-   "en": "I haven't even said anything\nyet!{wait}",
+   "en": "I haven't even\nsaid anything yet!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2270,7 +2270,7 @@
    "id": "EVENT1/FIE_C_08@0316C",
    "kind": "line",
    "jp": "髪が傷みそうですわ！{wait}",
-   "en": "This sea breeze will ruin my\nhair!{wait}",
+   "en": "This sea breeze\nwill ruin my hair!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -2312,7 +2312,7 @@
    "id": "EVENT1/FIE_C_08@03231",
    "kind": "line",
    "jp": "まあ、いいでしょう\nでもそんな誘い方ではあたくしを\n永遠におとせなくてよ！{wait}",
-   "en": "Oh, very well. But asking like\nthat, you shall never win me\nover!{wait}",
+   "en": "Oh, very well. But\nasking like that, you\nshall never win me over!{wait}",
    "spk": "25:016C"
   },
   {
@@ -2445,7 +2445,7 @@
    "id": "EVENT1/FIE_C_08@034EC",
    "kind": "line",
    "jp": "……素直じゃないわねぇ{wait}",
-   "en": "...You're not very honest, are\nyou?{wait}",
+   "en": "...You're not very\nhonest, are you?{wait}",
    "spk": "25:0170"
   },
   {
@@ -2718,7 +2718,7 @@
    "id": "EVENT1/FIE_C_08@03AE9",
    "kind": "line",
    "jp": "九峪様\n楽しみにしてくださいましね{wait}",
-   "en": "Kutani-sama, do look forward to\nit.{wait}",
+   "en": "Kutani-sama, do\nlook forward to it.{wait}",
    "spk": "25:0173"
   },
   {
@@ -2732,7 +2732,7 @@
    "id": "EVENT1/FIE_C_08@03B34",
    "kind": "line",
    "jp": "あら……\nそんな書物は必要ありませんわ{wait}",
-   "en": "Oh... I have no need for such a\nbook.{wait}",
+   "en": "Oh... I have no need\nfor such a book.{wait}",
    "spk": "25:0177"
   },
   {
@@ -2816,7 +2816,7 @@
    "id": "EVENT1/FIE_C_08@03C8E",
    "kind": "line",
    "jp": "今、手元にないのでは\n仕方ありませんわねぇ{wait}",
-   "en": "But since you don't have it on\nhand, it can't be helped, can\nit?{wait}",
+   "en": "But since you don't\nhave it on hand, it\ncan't be helped, can it?{wait}",
    "spk": "25:016C"
   },
   {
@@ -2837,21 +2837,21 @@
    "id": "EVENT1/FIE_C_08@03CF7",
    "kind": "line",
    "jp": "さて、今日は天目を誘おう！{wait}",
-   "en": "Okay, today I'll ask Tenmoku\nout!{wait}",
+   "en": "Okay, today I'll\nask Tenmoku out!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_08@03D0C",
    "kind": "line",
    "jp": "よう天目\nいま空いてるかな{wait}",
-   "en": "Hey, Tenmoku. You free right\nnow?{wait}",
+   "en": "Hey, Tenmoku. You\nfree right now?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_08@03D23",
    "kind": "line",
    "jp": "あら、九峪様……\nええ、空いてますわよ{wait}",
-   "en": "Why, Kutani-sama... Yes, I'm\nfree.{wait}",
+   "en": "Why, Kutani-sama...\nYes, I'm free.{wait}",
    "spk": "25:016A"
   },
   {
@@ -2998,7 +2998,7 @@
    "id": "EVENT1/FIE_C_08@03FBF",
    "kind": "line",
    "jp": "はい、町の方へ行かれたようですが{wait}",
-   "en": "Ah, she seems to have gone into\ntown.{wait}",
+   "en": "Ah, she seems to\nhave gone into town.{wait}",
    "spk": "47:01F5"
   },
   {
@@ -3103,7 +3103,7 @@
    "id": "EVENT1/FIE_C_08@041DC",
    "kind": "line",
    "jp": "とにかく今後は\nどんな小さなことでも\nすぐ報告なさい！{wait}",
-   "en": "In any case, from now on, report\neven the smallest matter at\nonce!{wait}",
+   "en": "In any case, from now\non, report even the\nsmallest matter at once!{wait}",
    "spk": "25:016E"
   },
   {

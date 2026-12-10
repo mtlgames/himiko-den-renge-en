@@ -86,7 +86,7 @@
    "id": "EVENT0/ZMAP1@005F4",
    "kind": "line",
    "jp": "……あげられない場合もあるけどね\nじゃあね、頑張って！{wait}",
-   "en": "...Though there might be times I\ncan't help. Well, see ya. Good\nluck!{wait}",
+   "en": "...Though there might\nbe times I can't help.\nWell, see ya. Good luck!{wait}",
    "spk": "35:01B4"
   },
   {
@@ -198,7 +198,7 @@
    "id": "EVENT0/ZMAP1@007E1",
    "kind": "line",
    "jp": "で、わたしが\nあなたが言う男だったら\nどうしようと言うのかな？{wait}",
-   "en": "And if I were the man you speak\nof... what is it you'd have of\nme?{wait}",
+   "en": "And if I were the man\nyou speak of... what\nis it you'd have of me?{wait}",
    "spk": "15:0128"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT0/ZMAP1@00C24",
    "kind": "line",
    "jp": "でないと\nオレが還れないからな{wait}",
-   "en": "'Cause otherwise, I can't go\nhome.{wait}",
+   "en": "'Cause otherwise,\nI can't go home.{wait}",
    "spk": "13:010A"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT0/ZMAP1@01081",
    "kind": "line",
    "jp": "こ、こら、清瑞！\nなんということを{wait}",
-   "en": "H-hey, Kiyomizu! What a thing to\nsay!{wait}",
+   "en": "H-hey, Kiyomizu!\nWhat a thing to say!{wait}",
    "spk": "15:0127"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT0/ZMAP1@010CE",
    "kind": "line",
    "jp": "お、おい\n神の遣いに向かって\n「こいつ」はないだろ！{wait}",
-   "en": "H-hey! You don't call the\nMessenger of the Gods \"this\nguy\"!{wait}",
+   "en": "H-hey! You don't\ncall the Messenger of\nthe Gods \"this guy\"!{wait}",
    "spk": "13:0113"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT0/ZMAP1@0117D",
    "kind": "line",
    "jp": "申し訳ありません、九峪様\nあとできつく言っておきますから\n大目に見てもらえませんか？{wait}",
-   "en": "My apologies, Kutani-sama. I'll\ngive her a stern talking-to\nlater...{wait}So might you overlook it this\nonce?{wait}",
+   "en": "My apologies, Kutani-sama. I'll\ngive her a stern talking-to\nlater...{wait}So might you overlook\nit this once?{wait}",
    "spk": "15:0126"
   },
   {
@@ -961,7 +961,7 @@
    "id": "EVENT0/ZMAP1@016F8",
    "kind": "line",
    "jp": "さすれば我は与えん\n血と肉と骨{wait}",
-   "en": "And I shall grant you in\nreturn... blood, flesh, and\nbone.{wait}",
+   "en": "And I shall grant you\nin return... blood,\nflesh, and bone.{wait}",
    "spk": "46:FFFF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT0/ZMAP1@01855",
    "kind": "line",
    "jp": "え？　今、なにか言った？{wait}",
-   "en": "Huh? Did you say something just\nnow?{wait}",
+   "en": "Huh? Did you say\nsomething just now?{wait}",
    "spk": "13:0116"
   },
   {
@@ -1101,7 +1101,7 @@
    "id": "EVENT0/ZMAP1@01A74",
    "kind": "line",
    "jp": "くっくくく、だとしたら？{wait}",
-   "en": "Heh heh heh... And what if it\nwas?{wait}",
+   "en": "Heh heh heh... And\nwhat if it was?{wait}",
    "spk": "46:01FF"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT0/ZMAP1@01AFF",
    "kind": "line",
    "jp": "いよいよ、あんたの訓練の成果を\n試すときが来たようだな{wait}",
-   "en": "It seems the time has finally\ncome to put your training to the\ntest.{wait}",
+   "en": "It seems the time has\nfinally come to put your\ntraining to the test.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1290,7 +1290,7 @@
    "id": "EVENT0/ZMAP1@01F01",
    "kind": "line",
    "jp": "宗像神社に引き取られた星華様も\n神社が狗根国に取りつぶされて以来\n消息を聞かない{wait}",
-   "en": "Seika-sama was taken in by\nMunakata Shrine...{wait}...but since Kukone crushed the\nshrine, there's been no word of\nher.{wait}",
+   "en": "Seika-sama was taken in by\nMunakata Shrine...{wait}...but since Kukone\ncrushed the shrine, there's\nbeen no word of her.{wait}",
    "spk": "15:FFFF"
   },
   {
@@ -1360,7 +1360,7 @@
    "id": "EVENT0/ZMAP1@0211D",
    "kind": "line",
    "jp": "伊雅様の仇を討つのはそのあとだ{wait}",
-   "en": "Avenging Iga-sama comes after\nthat.{wait}",
+   "en": "Avenging Iga-sama\ncomes after that.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1493,7 +1493,7 @@
    "id": "EVENT0/ZMAP1@023DF",
    "kind": "line",
    "jp": "連中に逆らっていいのか？\nまあ、あんたらがほんとうに\nただの山人だとしたらだが{wait}",
-   "en": "Is it wise to defy them? That\nis, if you really are just hill\nfolk.{wait}",
+   "en": "Is it wise to defy them?\nThat is, if you really\nare just hill folk.{wait}",
    "spk": "0D:00D2"
   },
   {
@@ -1535,7 +1535,7 @@
    "id": "EVENT0/ZMAP1@024C2",
    "kind": "line",
    "jp": "この人たちが狗根国の者に\n襲われていたので、助けたのです{wait}",
-   "en": "These people were being attacked\nby Kukone's men, so we helped\nthem.{wait}",
+   "en": "These people were being\nattacked by Kukone's\nmen, so we helped them.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1717,7 +1717,7 @@
    "id": "EVENT0/ZMAP1@02856",
    "kind": "line",
    "jp": "……売られたようだな{wait}",
-   "en": "...It seems we have been sold\nout.{wait}",
+   "en": "...It seems we\nhave been sold out.{wait}",
    "spk": "0D:00D4"
   },
   {
@@ -1815,7 +1815,7 @@
    "id": "EVENT0/ZMAP1@02A43",
    "kind": "line",
    "jp": "今まで黙っていたが、おまえも\n耶麻台国王家に連なる重罪人だ\nそいつらと共に捕まってもらうぞ{wait}",
-   "en": "I've kept quiet till now, but\nyou're a grave criminal too, kin\nto the royal house of Yamatai.{wait}You'll be captured along with\nthem.{wait}",
+   "en": "I've kept quiet till now, but\nyou're a grave criminal too, kin\nto the royal house of Yamatai.{wait}You'll be captured\nalong with them.{wait}",
    "spk": "3D:01EB"
   },
   {
@@ -1857,7 +1857,7 @@
    "id": "EVENT0/ZMAP1@02B5F",
    "kind": "line",
    "jp": "伊万里、あたしも\nいっしょに行くからね{wait}",
-   "en": "Imari, I'm coming with you,\nokay?{wait}",
+   "en": "Imari, I'm coming\nwith you, okay?{wait}",
    "spk": "01:000E"
   },
   {
@@ -1997,7 +1997,7 @@
    "id": "EVENT0/ZMAP1@02EAE",
    "kind": "line",
    "jp": "そのようなこと、初耳です{wait}",
-   "en": "This is the first I've heard of\nit.{wait}",
+   "en": "This is the first\nI've heard of it.{wait}",
    "spk": "02:002B"
   },
   {
@@ -2242,7 +2242,7 @@
    "id": "EVENT0/ZMAP1@0338F",
    "kind": "line",
    "jp": "今まで通り\n「伊万里」でいいから{wait}",
-   "en": "Just \"Imari,\" like always, is\nfine.{wait}",
+   "en": "Just \"Imari,\" like\nalways, is fine.{wait}",
    "spk": "02:002C"
   },
   {
@@ -2396,7 +2396,7 @@
    "id": "EVENT0/ZMAP1@0367C",
    "kind": "line",
    "jp": "……よ、よし\nいっちょやってやるぜ{wait}",
-   "en": "...R-right. Let's give 'em what\nfor!{wait}",
+   "en": "...R-right. Let's\ngive 'em what for!{wait}",
    "spk": "13:010B"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT0/ZMAP1@03932",
    "kind": "line",
    "jp": "……国府城って……\nどこ？{wait}",
-   "en": "...Kokubu Castle... Where's\nthat?{wait}",
+   "en": "...Kokubu Castle...\nWhere's that?{wait}",
    "spk": "13:0117"
   },
   {
@@ -2669,7 +2669,7 @@
    "id": "EVENT0/ZMAP1@03D87",
    "kind": "line",
    "jp": "蛇渇様！\nなぜこのようなところに？{wait}",
-   "en": "Jakatsu-sama! What brings you\nhere?{wait}",
+   "en": "Jakatsu-sama! What\nbrings you here?{wait}",
    "spk": "40:FFFF"
   },
   {
@@ -2704,7 +2704,7 @@
    "id": "EVENT0/ZMAP1@03E73",
    "kind": "line",
    "jp": "耶麻台国の残党ども、こしゃくにも\nこの城のそばに隠れ里をつくって\nおった……　知らんと申す気か？{wait}",
-   "en": "Yamatai's remnants had the gall\nto build a hidden village right\nby this castle...{wait}Do you mean to say you didn't\nknow?{wait}",
+   "en": "Yamatai's remnants had the gall\nto build a hidden village right\nby this castle...{wait}Do you mean to say\nyou didn't know?{wait}",
    "spk": "2B:018F"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT0/ZMAP1@0450E",
    "kind": "line",
    "jp": "……そうだ\nオレたちの仲間に加わらないか？{wait}",
-   "en": "...I know! Why not join up with\nus?{wait}",
+   "en": "...I know! Why not\njoin up with us?{wait}",
    "spk": "13:010A"
   },
   {
@@ -3040,7 +3040,7 @@
    "id": "EVENT0/ZMAP1@04640",
    "kind": "line",
    "jp": "ここには、もう帰りたくない\nあたしの居場所なんてないもん{wait}",
-   "en": "I don't wanna come back here\nanymore. There's no place for me\nhere.{wait}",
+   "en": "I don't wanna come back\nhere anymore. There's\nno place for me here.{wait}",
    "spk": "01:000A"
   },
   {
@@ -3306,7 +3306,7 @@
    "id": "EVENT0/ZMAP1@04B99",
    "kind": "line",
    "jp": "ごめん　もう一度のぞいてくれる？{wait}",
-   "en": "Sorry. Could you look one more\ntime?{wait}",
+   "en": "Sorry. Could you\nlook one more time?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3838,7 +3838,7 @@
    "id": "EVENT0/ZMAP1@05598",
    "kind": "line",
    "jp": "……わかった\nもう「九峪」でいいよ{wait}",
-   "en": "...Okay, okay. Just \"Kutani\" is\nfine.{wait}",
+   "en": "...Okay, okay. Just\n\"Kutani\" is fine.{wait}",
    "spk": "13:0111"
   },
   {
@@ -3950,7 +3950,7 @@
    "id": "EVENT0/ZMAP1@057E4",
    "kind": "line",
    "jp": "そうだな　そうでないと\nオレは還れないんだものな{wait}",
-   "en": "Right. Otherwise I can never go\nhome.{wait}",
+   "en": "Right. Otherwise I\ncan never go home.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3985,7 +3985,7 @@
    "id": "EVENT0/ZMAP1@058C0",
    "kind": "line",
    "jp": "今後、行動は軍団単位で行うんだ{wait}",
-   "en": "From now on, you'll act army by\narmy.{wait}",
+   "en": "From now on, you'll\nact army by army.{wait}",
    "spk": "35:FFFF"
   },
   {
@@ -4132,7 +4132,7 @@
    "id": "EVENT0/ZMAP1@05B61",
    "kind": "line",
    "jp": "なにが書いてあるか、わかった？{wait}",
-   "en": "Did you figure out what they\nsay?{wait}",
+   "en": "Did you figure\nout what they say?{wait}",
    "spk": "00:0000"
   },
   {
@@ -4293,7 +4293,7 @@
    "id": "EVENT0/ZMAP1@05EE2",
    "kind": "line",
    "jp": "この作り、このデザイン\n当時の技術の粋を集めて作られた\n究極の一品にちがいない{wait}",
-   "en": "The craftsmanship, the design...{wait}Surely the ultimate piece, made\nwith the finest skill of its\nday.{wait}",
+   "en": "The craftsmanship, the design...{wait}Surely the ultimate\npiece, made with the\nfinest skill of its day.{wait}",
    "spk": "3C:FFFF"
   },
   {
@@ -4370,7 +4370,7 @@
    "id": "EVENT0/ZMAP1@06038",
    "kind": "line",
    "jp": "そういう言われ方すると\n傷ついちゃうなあ、わたし{wait}",
-   "en": "When you put it like that, you\nkinda hurt my feelings, you\nknow.{wait}",
+   "en": "When you put it like\nthat, you kinda hurt\nmy feelings, you know.{wait}",
    "spk": "00:0004"
   },
   {
@@ -4440,7 +4440,7 @@
    "id": "EVENT0/ZMAP1@061A7",
    "kind": "line",
    "jp": "ひょっとしなくても、そうさ{wait}",
-   "en": "No \"maybe\" about it. That's the\none!{wait}",
+   "en": "No \"maybe\" about\nit. That's the one!{wait}",
    "spk": "35:01B9"
   },
   {
@@ -4454,7 +4454,7 @@
    "id": "EVENT0/ZMAP1@061D9",
    "kind": "line",
    "jp": "いまどき、小学生だって\nそんなホラ話、信じやしないぞ！{wait}",
-   "en": "These days even a grade-schooler\nwouldn't buy a tall tale like\nthat!{wait}",
+   "en": "These days even a\ngrade-schooler wouldn't\nbuy a tall tale like that!{wait}",
    "spk": "13:010F"
   },
   {
@@ -4475,7 +4475,7 @@
    "id": "EVENT0/ZMAP1@0627B",
    "kind": "line",
    "jp": "……わかった!!\nこれは全部夢だ!!\nうん！　きっと、そーに違いない！{wait}",
-   "en": "...I get it!! This is all a\ndream!! Yeah! That's gotta be\nit!{wait}",
+   "en": "...I get it!! This is\nall a dream!! Yeah!\nThat's gotta be it!{wait}",
    "spk": "13:010B"
   },
   {

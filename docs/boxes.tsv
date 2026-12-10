@@ -14,7 +14,7 @@ menu_title	none	28	docs/screenshots/phase5/memcard.png	memory card menu title (X
 menu_list	none	23	docs/screenshots/phase5/memcard.png	memory card menu options (X38/X37 メモリーカード差込口１/２): same auto-sized box; JP-width budget
 card_msg	none	34	docs/screenshots/phase5/memcard.png	memory card message box (X51 34 cells, X55): auto-sized and centred (34 cells drew 58..262 px of 320); JP-width budget
 map_prompt	none	48	docs/screenshots/phase5/map_prompt_msg.png	map prompt bar (Z274 練兵する軍団を選択してください, 30 cells): the bar grows to the line and centres; JP-width budget 48 (with pad icons), wider needs a --qa test
-map_message	self	30	docs/screenshots/phase5/map_prompt_msg.png	map message box (X294 name + Z29): inner 114..306 px = 32 cells, several rows; one JP line runs 58 cells (smith, ZMAP@80091984), so it wraps by itself: pre-wrap the English at 30 (verify the wrap point with --qa in phase 7)
+map_message	self	32	docs/screenshots/phase7/map_message_wrap32.png	map message box (X294 name + Z29): inner 114..306 px = 32 cells, several rows; one JP line runs 58 cells (smith, ZMAP@80091984), so it wraps by itself. Measured in phase 7 (--qa ZMAP@800917B0, warp menu_map_train): it hard-wraps mid-word after 32 cells; a row of exactly 32 then \n draws no blank row (phase7/map_message_32nl.png). Budget 32 with %s at its longest (docs/bin_vars.tsv)
 ring_cmd	none	6	docs/screenshots/phase5/ring_cmd.png	castle ring label plate (Z1/Z6 探索/練兵, centred): fixed plate, ~35 px inside = 6 cells touching the edges; longer needs a wider plate
 map_spell_desc	none	22	docs/screenshots/phase5/info_spell.png	方術情報 effect line (Z485 blank, indented one cell): 22 cells to the panel edge
 council_msg	self	32	docs/screenshots/phase5/council_msg.png	council report lines (E52, evmode4 f10000): drawn in the event window (same frame as `event`), so self 32 cells, 3 rows
@@ -24,7 +24,7 @@ kaku_callout	none	40	docs/screenshots/phase5/kaku_callout.png	KAKU special-move 
 map_menu	none	10	docs/screenshots/phase5/map_menu.png	map menu list (Z33 ターン終了/記録/道具一覧): the box fits its longest line and centres; JP-width budget, wider needs a --qa test (phase 7)
 choice_map	none	6	docs/screenshots/phase5/map_turn_choice.png	map はい/いいえ choice (Z35): auto-sized box beside the castle; JP-width budget
 map_castle	none	10	docs/screenshots/phase5/map_castle.png	castle name plate at the map cursor (Z188 邦見城): the plate fits the name; JP-width budget, wider needs a --qa test
-map_castle_panel	none	14	docs/screenshots/phase5/map_castle_panel.png	castle panel title (Z188 + Z489 `%s  未偵察`, 14 cells, f9800): plate fits the line (110..209 px); JP-width budget
+map_castle_panel	none	21	docs/screenshots/phase7/map_castle_panel_21.png	phase 7: --qa "Hisakajima  Unscouted" (21 cells, the longest castle) on warp zmap3 (disc 3): the plate grows to fit and stays on screen. Phase 5:castle panel title (Z188 + Z489 `%s  未偵察`, 14 cells, f9800): plate fits the line (110..209 px); JP-width budget
 map_pick_name	none	10	docs/screenshots/phase5/map_pick_name.png	general name plate under the portrait (Z140 清瑞, 4 cells in a ~38 px plate): only 4-cell names seen, so whether the plate grows is untested; JP-width 10, --qa test in phase 7
 gift_list	none	16	docs/screenshots/phase5/gift_list.png	gift list name column (E224 真紅のダルマ at 36 px): the count sits at 140 px = 17 cells, 16 keeps a space
 gift_empty	none	18	docs/screenshots/phase5/gift_list.png	empty gift list message (贈り物がありません): panel inner 15..305 px = 48 cells, message not seen (list never empty in the scene); JP-width 18

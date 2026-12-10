@@ -9,14 +9,14 @@
    "id": "EVENT2/CHR_12@00D3A",
    "kind": "line",
    "jp": "あ、九峪さま\nやっぱり来てくれたんだ{wait}",
-   "en": "Ah, Kutani-sama! You came after\nall!{wait}",
+   "en": "Ah, Kutani-sama!\nYou came after all!{wait}",
    "spk": "0B:FFFF"
   },
   {
    "id": "EVENT2/CHR_12@00D83",
    "kind": "line",
    "jp": "まあ、たまには\n羽江の相手をしてやっても\nいいかなぁって思ってね{wait}",
-   "en": "Well, I figured it'd be okay to\nplay with you once in a while,\nUe.{wait}",
+   "en": "Well, I figured it'd be\nokay to play with you\nonce in a while, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -191,7 +191,7 @@
    "id": "EVENT2/CHR_12@01569",
    "kind": "line",
    "jp": "あーん、あんなに高くちゃ\nなに書いたのか読めないよー\n九峪さま、なにをお願いしたの？{wait}",
-   "en": "Awww, it's way too high to read!\nKutani-sama, what did you wish\nfor?{wait}",
+   "en": "Awww, it's way too high\nto read! Kutani-sama,\nwhat did you wish for?{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT2/CHR_12@019F0",
    "kind": "line",
    "jp": "よ～し、いっくよ～\n九峪さま、ちゃんと教えてね{wait}",
-   "en": "Okaaay, here I gooo!\nKutani-sama, guide me right,\nokay?{wait}",
+   "en": "Okaaay, here I gooo!\nKutani-sama, guide\nme right, okay?{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/CHR_12@02DE6",
    "kind": "line",
    "jp": "まあ、百聞は一見にしかずって\n言うからな……\n早速乗ってみようぜ{wait}",
-   "en": "Well, seeing is believing, as\nthey say... Let's take it for a\nspin!{wait}",
+   "en": "Well, seeing is believing,\nas they say... Let's\ntake it for a spin!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -737,7 +737,7 @@
    "id": "EVENT2/CHR_12@03700",
    "kind": "line",
    "jp": "これぐらいなら、大丈夫だろ{wait}",
-   "en": "A little dirt like this won't\nhurt.{wait}",
+   "en": "A little dirt like\nthis won't hurt.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -807,7 +807,7 @@
    "id": "EVENT2/CHR_12@038FB",
    "kind": "line",
    "jp": "そ～かな～\nじゃ、これは？{wait}",
-   "en": "You thiiink? Then how about\nthis?{wait}",
+   "en": "You thiiink? Then\nhow about this?{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT2/CHR_12@03B74",
    "kind": "line",
    "jp": "うーん\nそれはちょっと\n羽江のイメージじゃないよな{wait}",
-   "en": "Hmm... That's not really you,\nUe.{wait}",
+   "en": "Hmm... That's not\nreally you, Ue.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -996,7 +996,7 @@
    "id": "EVENT2/CHR_12@04021",
    "kind": "line",
    "jp": "あっ、羽江……\nま、ともかく行ってみるか{wait}",
-   "en": "Ah, Ue... Well, guess I'll go\nsee.{wait}",
+   "en": "Ah, Ue... Well,\nguess I'll go see.{wait}",
    "spk": "13:FFFF"
   },
   {

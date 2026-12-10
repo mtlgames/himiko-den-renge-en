@@ -86,7 +86,7 @@
    "id": "EVENT2/C_00@004B3",
    "kind": "line",
    "jp": "さあ、そろそろ始めましょう\n我々にとって\n事態はかなり深刻なようです{wait}",
-   "en": "Now, let us begin. The situation\nappears to be quite grave for\nus.{wait}",
+   "en": "Now, let us begin. The\nsituation appears to\nbe quite grave for us.{wait}",
    "spk": "27:0186"
   },
   {
@@ -205,7 +205,7 @@
    "id": "EVENT2/C_00@007AB",
    "kind": "line",
    "jp": "ふふふ、そうじゃなくってよ{wait}",
-   "en": "Fufufu, that's not how it works,\ndear.{wait}",
+   "en": "Fufufu, that's not\nhow it works, dear.{wait}",
    "spk": "25:014A"
   },
   {
@@ -247,14 +247,14 @@
    "id": "EVENT2/C_00@00892",
    "kind": "line",
    "jp": "二人とも、今は出面の話より\nこちらの件を{wait}",
-   "en": "You two -- rather than Izumo,\nlet us discuss the matter at\nhand.{wait}",
+   "en": "You two -- rather than\nIzumo, let us discuss\nthe matter at hand.{wait}",
    "spk": "27:0186"
   },
   {
    "id": "EVENT2/C_00@008BA",
    "kind": "line",
    "jp": "そのようなこと\nおぬしに言われんでも\n承知しておる！{wait}",
-   "en": "I don't need YOU to tell me\nthat!{wait}",
+   "en": "I don't need YOU\nto tell me that!{wait}",
    "spk": "28:0189"
   },
   {
@@ -373,14 +373,14 @@
    "id": "EVENT2/C_00@00BB2",
    "kind": "line",
    "jp": "そう言われれば、そうよねえ{wait}",
-   "en": "Now that you mention it, that's\ntrue.{wait}",
+   "en": "Now that you mention\nit, that's true.{wait}",
    "spk": "25:0152"
   },
   {
    "id": "EVENT2/C_00@00BCD",
    "kind": "line",
    "jp": "一つにまとまるようななにかが\n奴らの背後にあるというわけか{wait}",
-   "en": "So something behind them is\nbinding them together, is that\nit?{wait}",
+   "en": "So something behind\nthem is binding them\ntogether, is that it?{wait}",
    "spk": "24:0145"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT2/C_00@00F20",
    "kind": "line",
    "jp": "ふん、相変わらず\nがさつでせっかちな男だ{wait}",
-   "en": "Hmph. Crude and impatient as\never.{wait}",
+   "en": "Hmph. Crude and\nimpatient as ever.{wait}",
    "spk": "24:0145"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT2/C_00@00F5A",
    "kind": "line",
    "jp": "……どうも、悪い予感がします{wait}",
-   "en": "...I have a bad feeling about\nthis.{wait}",
+   "en": "...I have a bad\nfeeling about this.{wait}",
    "spk": "27:0187"
   }
  ]
