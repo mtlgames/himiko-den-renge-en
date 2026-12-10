@@ -30,6 +30,42 @@ HAND = [
 for _h in (646, 647, 142, 143, 230, 231, 238, 240, 665, 666, 667, 649, 653, 660, 239):
     HAND.append((f"evcg_{_h}", 1, 0, "OMAKE_B", "", 12000, f"s0x4F=89{_h & 0xFF:02X}{_h >> 8:02X}", "", "",
                  f"OMAKE_B patched to show EVCGDATA entry {_h}"))
+# scroll_N: the 4-bit story scrolls, shown by op 9E (task type 21; 9E 08 = 87 in ZMAP1, 9E 07 = 167 Chosa's letter
+# in C_18, disc 3), panned rightward 1 px per 8 frames: the same OMAKE_B op patched to `9E k 08` (08 = nop).
+for _h, _k, _f in ((87, 8, 18000), (167, 7, 20000)):
+    HAND.append((f"scroll_{_h}", 1, 0, "OMAKE_B", "", _f, f"s0x4F=9E{_k:02X}08", "", "",
+                 f"OMAKE_B patched to run story scroll {_h} (op 9E {_k:02X})"))
+# strip_N: location strips and boss plates, which scripts load with op 9A x y N and draw column by column with op
+# 9B x y u v w h (six constant expressions, `10 lo hi 00` each; B_00, C_00, N3, ZMAP1). OMAKE_B's op at 0x4F is
+# overwritten with its card, 93, the load, one 9B per column (laid side by side from x 16) and a long wait (90 FFF).
+STRIPS = {222: [(0, 32, 72)], 223: [(0, 24, 72)], 224: [(0, 32, 104)], 226: [(0, 32, 72)], 227: [(0, 32, 112)],
+          251: [(0, 24, 144)], 253: [(0, 40, 112)],
+          41: [(0, 24, 120), (24, 16, 88), (40, 32, 72)], 101: [(0, 32, 144), (32, 32, 120)],
+          103: [(0, 24, 144), (24, 24, 88), (48, 24, 104), (72, 24, 96)],
+          129: [(0, 24, 128), (24, 24, 64), (48, 24, 96)],
+          159: [(0, 24, 136), (24, 32, 72), (56, 32, 88), (88, 40, 72)],
+          161: [(0, 24, 128), (24, 20, 64), (44, 20, 104), (64, 24, 64)],
+          163: [(0, 16, 80), (16, 16, 48), (32, 24, 72), (56, 24, 56)],
+          174: [(0, 16, 112), (16, 16, 112), (32, 24, 120), (56, 24, 96)],
+          176: [(0, 24, 120), (24, 24, 120), (48, 24, 128), (72, 32, 64)]}
+
+
+def _e(v):
+    return f"10{v & 0xFF:02X}{v >> 8:02X}00"
+
+
+# Each strip is cut from a background card and drawn with that card's CLUT (it has the same one): show it first.
+STRIP_BG = {222: 74, 223: 93, 224: 93, 226: 98, 227: 98, 251: 209, 253: 209, 41: 40, 101: 100, 103: 102,
+            129: 128, 159: 158, 161: 160, 163: 162, 174: 173, 176: 175}
+for _h, _cols in STRIPS.items():
+    # its background card (89 bg), then 93 as ZMAP1 does before its 9A (without 93 nothing shows)
+    _bg = STRIP_BG[_h]
+    _hex, _x = f"89{_bg & 0xFF:02X}{_bg >> 8:02X}93" f"9A00000000{_h & 0xFF:02X}{_h >> 8:02X}", 16
+    for _u, _w, _ht in reversed(_cols):          # on screen the first column stands rightmost, as in the scripts
+        _hex += "9B" + "".join(_e(v) for v in (_x, 16, _u, 0, _w, _ht))
+        _x += _w + 16
+    HAND.append((f"strip_{_h}", 1, 0, "OMAKE_B", "", 11000, f"s0x4F={_hex}90FF0F", "", "",
+                 f"OMAKE_B patched to draw EVCGDATA strip/plate {_h} column by column"))
 # EVENT.BIN sub-screens: its mode byte 0x80060119 picks the handler (docs/re/flow.md); blank card in slot 1.
 # Mode 4 stalls the emulator between f10500 and f10800 (same frame on every run), after its sub-screen and the
 # council text have shown (f9600-f9900): end it at f10200.

@@ -104,10 +104,25 @@ its card op at 0x4F patched to `89 N`, so EVCG entry N shows full screen. In gam
 `docs/screenshots/phase8/`): 0, 2, 4, 5, 143, 230, 231, 238, 240, 248-258, 646-648 (`disc_swap_N.png`), 665-667.
 142 is a sprite sheet of a minigame (a clawed beast, heart counters, YOU WON!! / 負け cells), **not** the duel
 loss: `game_over` (s44, `--frames 31000 --shot-every 30`) shows KAKU's 消耗率 / 敗北 (KSSTATE2.VLY, VLZ item) then
-滅. Only EVENT.BIN and ZMAP.BIN name EVCGDATA; EVENT's loader 0x800B36AC(a0 dest, a1 entry) is called from 7 places
-with indices from 12-byte tables (`lh a1, 4(rec)`), none a literal 142/87/167/180; a probe on chr_13_1 never hit
-it. Next: probe 0x800B36AC (`tools/lua/probe_regs.lua --var AT=0x800B36AC`, `--debugger`) over a minigame /
-story-card scene to read the table index. Session 44: omake event-art menus 649-663 (style n, grow 2), 239's
+滅. Only EVENT.BIN and ZMAP.BIN name EVCGDATA; EVENT's loader 0x800B36AC(a0 dest, a1 entry) is called from 7 places.
+
+**Story scrolls (session 45).** Two callers pass literals in hex: `addiu a1, zero, 0xA7` (167) at 0x800A566C and
+`0x57` (87) at 0x800A58B4, both in task handler 0x800A5270 (type 21 of the task table 0x800BA3E4; task slots are
+12 bytes at 0x800D6308: +0 type, +2 state, +4 x, +6 sub-state). Op `9E k` starts that task with state k: `9E 08`
+= scroll 87 (ZMAP1 0x4F9B), `9E 07` = scroll 167, Chosa's letter to Tadami (C_18 0x80E, disc 3); `9E 06` ends it.
+The scroll (0x800A792C) draws 21 strips of 16 px; image column c is at screen x = c + 304 - x, x running from
+width + 304 down to -16, 1 px per 8 frames, with voiced narration (0x800157B4, pairs at 0x800921D4): the image
+pans **rightward**, its right end entering first. English (cards style s): one word-wrapped paragraph box per
+Japanese paragraph, laid right to left. In game: `docs/screenshots/phase8/scroll_87.png`, `scroll_167.png`
+(scenes `scroll_87` / `scroll_167`: OMAKE_B's op at 0x4F patched to `9E k 08`).
+
+**Location strips and boss plates (session 45).** Op `9A x y N` loads EVCG entry N to VRAM (pixels only); op
+`9B x y u v w h` (six expressions) draws one column of it as a sprite. Each strip/plate shares its CLUT with one
+background card shown first (222/74, 223-224/93, 226-227/98, 251-253/209, 41/40, 101/100, 103/102, 129/128,
+159/158, 161/160, 163/162, 174/173, 176/175). Columns come from the scripts' 9B ops (B_00, C_00, N3, ZMAP1; 174
+and 176 measured from the filler): every column is lettered on its own, turned to read top to bottom (style u).
+In game: `docs/screenshots/phase8/strips.png` (scenes `strip_N`). Not done: 180 (翌日 狗根国軍から 天目の姿が
+消えた, tiles out of order) and 225 (320x239). Session 44: omake event-art menus 649-663 (style n, grow 2), 239's
 coloured 一二三 marks -> coloured 1 2 3 (style c: coloured ink told from the wood by hue); scenes evcg_649/653/660/239. Calling the
 ZMAP1 tutorial sections straight from a warp (`s0x0=07 lo hi`) stalls the emulator, hence the OMAKE_B route.
 

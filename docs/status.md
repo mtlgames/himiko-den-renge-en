@@ -2,7 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, TACT seals/banners; session 44).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, TACT seals/banners; session 45).
+- **Session 45 (phase 8):** story scrolls 87 and 167 found (op `9E 08` / `9E 07`, task 21, hex literals 0x57/0xA7;
+  pan rightward, right end first: `docs/re/graphics.md` §Story scrolls): `gfx.render_card_image` takes 4-bit cards,
+  new card style s (word-wrapped paragraph boxes, right to left); English in game `scroll_87.png`, `scroll_167.png`
+  (scenes `scroll_87`/`scroll_167`). Location strips 222-224/226/227/251/253 and boss plates 41/101/103/129/159/161/
+  163/174/176 (op 9A load + 9B per column; each uses its background card's CLUT): style u (o turned vertical), one
+  row per column; all 16 in game `docs/screenshots/phase8/strips.png` (scenes `strip_N`, drawn at test positions over
+  their own background card). 163's tiny column is a polish line. All 3 discs built, check green (64 tests).
+- **Resume here (phase 8, session 46+):** EVCG 180 (88x112, 翌日 / 狗根国軍から / 天目の姿が / 消えた, tiles stored
+  out of order: find its 9A/9B or loader caller and how the tiles are laid out) and 225 (320x239: look at it first);
+  find the TACT screen that shows a unit seal and shoot it; then STAFF.CHM credits (item 2), VLZ (item 4), then the
+  rest of the phase-8 list (screen tour + visual QA sheets via review_agent.py, inkbox, stress saves, textcover).
 - **Session 44 (phase 8):** omake event-art menus 649-663 English (15 x 12 title plates + Event Art / Portraits /
   Back; D22), in game `docs/screenshots/phase8/evcg_649.png`, `evcg_653.png`, `evcg_660.png`; style n erases with
   grow 2 (a ghost of 夏 stayed). 239: plate tops erased (kana tops above y 16 were left), coloured 一二三 -> coloured
@@ -12,7 +23,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   loss** (that is KAKU KSSTATE2 消耗率/敗北, VLZ): it is a minigame sheet; story cards 87/167/180 are not named by
   any literal either: both need a probe of EVENT's EVCG loader (`docs/re/graphics.md` §142). Disc 1 built, check
   green (65 tests); discs 2/3 not rebuilt this session (same archives: run `build.py` before a disc-2/3 warp).
-- **Resume here (phase 8, session 45+):** find the screen that shows a unit seal (TACT: Info panel, unit select or
+- **(done s45 but 180, seal shot, STAFF, VLZ) was: Resume here (phase 8, session 45+):** find the screen that shows a unit seal (TACT: Info panel, unit select or
   battle start; shot it); probe `0x800B36AC` for 142 / 87 / 167 / 180 (graphics.md §142), then lay out 87 (400x240)
   and 167 (640x240) once their scroll direction is known (4-bit: extend render_card_image to mode 0); vertical titles
   222-227/251/253, boss plates; then STAFF.CHM credits (item 2; `omake_0` plays the staff sequence with vertical

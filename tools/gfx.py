@@ -107,12 +107,31 @@ class Lettering:
         self.font, self.size = font, size
 
 
-def fit(lines, max_w, max_h, sizes, fonts=(SANS_BOLD, NARROW_BOLD), gap=-2, just="c"):
+def wrap_words(paras, font, size, max_w):
+    """Greedy word wrap of each paragraph to max_w pixels at this font and size; an empty paragraph stays a blank
+    line (paragraph spacing)."""
+    from PIL import ImageFont
+    f = ImageFont.truetype(str(font), size)
+    out = []
+    for p in paras:
+        line = ""
+        for word in p.split():
+            t = f"{line} {word}" if line else word
+            if line and f.getlength(t) + 6 > max_w:
+                out.append(line)
+                t = word
+            line = t
+        out.append(line)
+    return out
+
+
+def fit(lines, max_w, max_h, sizes, fonts=(SANS_BOLD, NARROW_BOLD), gap=-2, just="c", wrap=False):
     """First Lettering in order whose ink fits max_w x max_h; the regular font is tried before the narrow one at
-    each size. just: c = lines centred on each other, l = left-justified."""
+    each size. just: c = lines centred on each other, l = left-justified. wrap: `lines` are paragraphs, word-wrapped
+    to max_w at each size tried."""
     for size in sizes:
         for font in fonts:
-            t = Lettering(lines, font, size, gap, just)
+            t = Lettering(wrap_words(lines, font, size, max_w) if wrap else lines, font, size, gap, just)
             if t.im.width <= max_w and t.im.height <= max_h:
                 return t
     raise ValueError("does not fit: %r" % (lines,))
@@ -215,11 +234,15 @@ def names_blocks(chm):
 # plate: only near-black pixels are inpainted (the wood is dark too), the ink is the darkest colour there, no rim;
 # v = n set along the box's height and turned to read top to bottom, for the vertical plates of the omake menu;
 # c = coloured ink on wood (blue, green or deep red, told from the orange wood by hue): the ink is its commonest
-# colour, no rim, e.g. the coloured 一二三 marks of 239).
+# colour, no rim, e.g. the coloured 一二三 marks of 239; s = scroll: t with each '/' piece a paragraph, word-wrapped
+# to the box, for the 4-bit story scrolls 87/167, which EVENT pans rightward (the image's right end enters first,
+# so their paragraphs are laid out right to left, one box each; graphics.md §Story scrolls); u = o set along the
+# box's height and turned to read top to bottom, for the narrow vertical location strips 222-227/251/253).
 
 CARDS = GFX / "cards.tsv"
 WHITE, DARK = (248, 248, 248), (16, 8, 8)
-CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE), "o": (WHITE, DARK), "x": (None, DARK)}   # (ink, rim)
+CARD_STYLE = {"w": (WHITE, DARK), "k": (DARK, WHITE), "o": (WHITE, DARK), "u": (WHITE, DARK),
+              "x": (None, DARK)}   # (ink, rim)
 
 
 def cards_rows():
@@ -268,7 +291,7 @@ def text_mask(rgb, rect, style="w", grow=2):
             g[:, :-1] |= near[:, 1:]
             near = g
         core, grow = core | (near & (lum < 48)), 1
-    if style == "o":                        # white ink with a thick black outline on dark art
+    if style in ("o", "u"):                 # white ink with a thick black outline on dark art
         core, grow = core | (lum < 36), 1
     if style == "c":                        # coloured ink on wood, told from the orange wood by hue (sat overlaps)
         r, g, b = sub[..., 0], sub[..., 1], sub[..., 2]
@@ -341,20 +364,22 @@ def letter_card(img, piece, ink=None):
     `ink`, no rim)."""
     import numpy as np
     bx, by, bw, bh = piece["box"]
-    just = "l" if piece["align"] == "l" and piece["style"] == "t" else "c"
-    vert = piece["style"] == "v"              # set along the box's height, turned to read top to bottom
+    text_card = piece["style"] in ("t", "s")
+    just = "l" if piece["align"] == "l" and text_card else "c"
+    vert = piece["style"] in ("v", "u")       # set along the box's height, turned to read top to bottom
     fw, fh = (bh, bw) if vert else (bw, bh)
-    t = fit(piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], 9, -1),
-            gap=-2 if piece["style"] == "t" else 0, just=just)
+    low = 8 if piece["style"] == "u" else 9   # the boss plates' 24 px columns take two lines only at 9
+    t = fit(piece["en"].split("/"), fw - 2, fh - 2, range(piece["size"], low, -1),
+            gap=-2 if text_card else 0, just=just, wrap=piece["style"] == "s")
     cov = np.asarray(t.im, float) / 255
     if vert:
         cov = np.rot90(cov, -1)
     th, tw = cov.shape
     x0 = {"l": bx + 1, "c": bx + (bw - tw) // 2, "r": bx + bw - 1 - tw}[piece["align"]]
     y0 = by + (bh - th) // 2
-    if piece["style"] == "t":                 # the block centred; align chose the lines' justification
+    if text_card:                             # the block centred; align chose the lines' justification
         x0 = bx + (bw - tw) // 2
-    if piece["style"] in ("t", "d", "b", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
+    if piece["style"] in ("t", "s", "d", "b", "r", "i", "n", "v", "c"):  # no rim: `ink` straight on the ground
         reg = img[y0:y0 + th, x0:x0 + tw]
         a = cov[..., None]
         reg[:] = reg * (1 - a) + np.array(ink) * a
@@ -375,10 +400,12 @@ def letter_card(img, piece, ink=None):
 
 
 def render_card_image(blob, pieces):
-    """(w, h, mode, clut, 8-bit indices) of the card with every piece erased and lettered."""
+    """(w, h, mode, clut, indices one byte per pixel) of the card with every piece erased and lettered. 4-bit cards
+    (mode 0: the story scrolls 87/167) come back unpacked too: pack4 them before encoding."""
     import numpy as np
     w, h, mode, clut, raw = dve.decode_raw(blob)
-    assert mode, "cards are 8-bit"
+    if not mode:
+        raw = bytes(v for b in raw for v in (b & 15, b >> 4))
     idx = np.frombuffer(raw, np.uint8).reshape(h, w)
     pal = np.array([_rgb(c) for c in clut], np.uint8)
     rgb = pal[idx]
@@ -388,7 +415,7 @@ def render_card_image(blob, pieces):
     pastes = [p for p in pieces if p["style"] == "p"]
     pieces = [p for p in pieces if p["style"] != "p"]
     for p in pieces:
-        if p["style"] in ("t", "b"):
+        if p["style"] in ("t", "s", "b"):
             x, y, ww, hh = p["erase"]
             clear[y:y + hh, x:x + ww] = True
         else:
@@ -397,7 +424,7 @@ def render_card_image(blob, pieces):
     ink = None
     bgs = []                                  # (rect, background index) of each cleared rect
     for p in pieces:
-        if p["style"] not in ("t", "b"):
+        if p["style"] not in ("t", "s", "b"):
             continue
         x, y, ww, hh = p["erase"]
         vals, cnt = np.unique(idx[y:y + hh, x:x + ww], return_counts=True)
@@ -464,6 +491,9 @@ def cards_blocks(chm):
         o, s = ents[i]
         blob = chm[o:o + s]
         w, h, mode, clut, pix = render_card_image(blob, pieces)
+        if not mode:                          # 4-bit: DVE only (DVEB is an 8-bit form)
+            out[i] = dve.encode(w, h, mode, clut, pack4(pix.tobytes()), blob[12:16])
+            continue
         a = dve.encode(w, h, mode, clut, pix.tobytes(), blob[12:16])
         b = dveb(w, h, mode, clut, pix.tobytes(), blob[12:16])
         out[i] = min(a, b, key=len)

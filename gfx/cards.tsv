@@ -290,3 +290,51 @@ idx	jp	en	erase	box	align	size	style
 663	雪遊び	Snow Day	222,173,39,15	177,173,127,15	c	13	n
 663	やけ食い	Stress Eating	72,201,50,15	33,201,127,15	c	13	n
 663	潮干狩り	Clam Digging	216,201,49,15	177,201,127,15	c	13	n
+87	耶麻台国の残党が挙兵し 狗根国軍を打ち破り 国府城を落としたという事実は 九洲南部に電撃のごとく伝わった	News that the remnants of Yamatai had raised an army, defeated the Kukone forces and taken Kokubu Castle spread through southern Kyushu like lightning.	0,0,400,240	304,8,92,224	l	13	s
+87	同時に、反乱軍は火魅子の血を引く女性を戴いているだけでなく 神の遣いまで加わっているという噂も広まった	At the same time, rumours spread that the rebels were led by a woman of Himiko's blood, and had even been joined by the Messenger of the Gods.	0,0,400,240	206,8,92,224	l	13	s
+87	そのことが、今回の反乱はそれまでの散発的な抵抗とはなにかが違うのではないかという期待を人々に抱かせた	This gave people hope that this uprising might be something different from the scattered resistance that had come before.	0,0,400,240	108,8,92,224	l	13	s
+87	そして、九峪たちの挙兵から数日後… 九峪のもとには、積極的に反乱軍に身を投じようとする人間が現れるようになっていた	And so, a few days after Kutani and the others rose up... people began coming to Kutani, eager to throw in their lot with the rebels.	0,0,400,240	10,8,92,224	l	13	s
+167	お前がこの手紙を読んでいるころには、わたしはこの世にはいないだろう お前がわたしを恨んでいるのはよくわかる だが、お前には本当のことを伝えておきたい	By the time you read this letter, I will no longer be of this world./I know full well that you hate me./But I want you to know the truth.	0,0,640,240	536,8,100,224	l	12	s
+167	あの日、狗根国軍が耶麻台王家が隠れ住んでいるという里を襲ったとき わたしはその場にいなかったのだ わたしが到着したときには 制圧を任せた部下が手柄をはやって 里を全滅させてしまっていた わたしの目的はあくまでも耶麻台王家の人間を見つけだすことで 里の人々を皆殺しにするつもりはなかった	That day, when the Kukone army attacked the village where the royal house of Yamatai was said to be hiding, I was not there./By the time I arrived, the officer I had left in command, hungry for glory, had wiped the village out./My only aim was to find those of Yamatai's royal blood. I never meant to slaughter the villagers.	0,0,640,240	380,8,150,224	l	12	s
+167	わたしは呆然として 灰になった里を歩いた そのとき 息絶えた母親の腕の中で 消え入りそうな声で泣く 赤子のお前を見つけたのだ わたしは国の許可を受けずに お前をひそかに育てることにした わたしの子どもとして	Stunned, I walked through the village, now ashes./Then, in the arms of a mother who had breathed her last, I found you, a baby, crying so faintly your voice was fading away./Without the empire's leave, I chose to raise you in secret, as my own child.	0,0,640,240	234,8,140,224	l	12	s
+167	それから三年ほど経った頃だ 心ない部下の密告により わたしはお前を守りきれなくなった わたしは苦しみ悩んだ末に 信頼できる部下にお前を託し 送り出したのだ そのときの選択が正しかったのか わたしにはわからない	Some three years later, a heartless officer informed on me, and I could no longer keep you safe./After much anguish, I entrusted you to a man I could trust and sent you away./Whether I chose rightly then, I do not know.	0,0,640,240	98,8,130,224	l	12	s
+167	だが、只深 もう一度お前に会いたかった 会って、ただ詫びしたかった	But, Tadami.../I wanted to see you once more./To see you, and simply beg your forgiveness.	0,0,640,240	4,8,88,224	l	12	s
+222	国府城	Kokubu/Castle	0,0,32,72	1,1,30,70	c	14	u
+223	同地下	Underground	0,0,24,72	1,1,22,70	c	14	u
+224	暗黒神殿	Dark Temple	0,0,32,104	1,1,30,102	c	16	u
+226	狗根国	Kukone	0,0,32,72	1,1,30,70	c	16	u
+227	征西都督府	Western/Command	0,0,32,112	1,1,30,110	c	14	u
+251	旧耶麻台国王都	Old Yamatai Capital	0,0,24,144	1,1,22,142	c	14	u
+253	耶牟原城	Yanbaru Castle	0,0,40,112	1,1,38,110	c	18	u
+41	狗根国	Kukone	0,0,24,120	1,1,22,118	c	16	u
+41	左道士監	Overseer	24,0,16,88	25,1,14,86	c	16	u
+41	蛇渇	Jakatsu	40,0,32,72	41,1,30,70	c	16	u
+101	征西都督府長官	Governor of the/Western Command	0,0,32,144	1,1,30,142	c	16	u
+101	紫香楽	Shigaraki	32,0,32,120	33,1,30,118	c	16	u
+103	九洲占領軍	Kyushu Occupation Army	0,0,24,144	1,1,22,142	c	16	u
+103	四天王	Big Four	24,0,24,88	25,1,22,86	c	16	u
+103	日輪将軍	Sun General	48,0,24,104	49,1,22,102	c	16	u
+103	天目	Tenmoku	72,0,24,96	73,1,22,94	c	16	u
+129	機動要塞枇杷島	Mobile Fortress Biwajima	0,0,24,128	1,1,22,126	c	16	u
+129	艦長	Captain	24,0,24,64	25,1,22,62	c	16	u
+129	平八郎	Heihachiro	48,0,24,96	49,1,22,94	c	16	u
+159	九洲占領軍	Kyushu Occupation Army	0,0,24,136	1,1,22,134	c	16	u
+159	四天王	Big Four	24,0,32,72	25,1,30,70	c	16	u
+159	飛燕将軍	Flying Swallow/General	56,0,32,88	57,1,30,86	c	16	u
+159	鋼雷	Korai	88,0,40,72	89,1,38,70	c	16	u
+161	九洲占領軍	Kyushu Occupation Army	0,0,24,128	1,1,22,126	c	16	u
+161	四天王	Big Four	24,0,20,64	25,1,18,62	c	16	u
+161	氷貴将軍	Frost General	44,0,20,104	45,1,18,102	c	16	u
+161	帖佐	Chosa	64,0,24,64	65,1,22,62	c	16	u
+163	九洲占領軍	Occupation Army	0,0,16,80	1,1,14,78	c	16	u
+163	四天王	Big Four	16,0,16,48	17,1,14,46	c	16	u
+163	月影将軍	Moonshadow/General	32,0,24,72	33,1,22,70	c	16	u
+163	雲母	Kirara	56,0,24,56	57,1,22,54	c	16	u
+174	狗根国	Kukone	0,0,16,112	1,1,14,110	c	16	u
+174	上将軍	High General	16,0,16,112	17,1,14,110	c	16	u
+174	常勝将軍	Undefeated General	32,0,24,120	33,1,22,118	c	16	u
+174	東山	Higashiyama	56,0,24,96	57,1,22,94	c	16	u
+176	狗根国	Kukone	0,0,24,120	1,1,22,118	c	16	u
+176	上将軍	High General	24,0,24,120	25,1,22,118	c	16	u
+176	黄泉将軍	Underworld General	48,0,24,128	49,1,22,126	c	16	u
+176	回青	Kaisei	72,0,32,64	73,1,30,62	c	16	u
