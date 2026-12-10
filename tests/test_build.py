@@ -69,18 +69,22 @@ def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
         build.stage(9, src, {"EV/B.EVE": b"y"})
 
 
-# Where tools/asm/*.asm may write, per file: (RAM start, length). RAM = file offset + base. A wrong .open header size
-# once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
-ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
-ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093640, 4)],
-              # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
-              "ZMAP.BIN": [(0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4), (0x800B09C8, 4),
-                           (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4),
-                           # 隊長情報 level x and panel calls; 兵士情報 class/HP x and row panel calls
-                           (0x800B0014, 4), (0x800B0514, 4), (0x800B055C, 4), (0x800AEED4, 4), (0x800AEF34, 4),
-                           (0x800AF3A0, 4), (0x800AF3EC, 4), (0x800AF44C, 4),
-                           (insert.GROW_LIMIT["ZMAP"], 0x100)]}   # cap_panel/sol_panel past ZMAP's end
+ASM_BASE, ASM_RANGES = build.ASM_BASE, build.ASM_RANGES   # where tools/asm/*.asm may write (build.py)
+assert ASM_RANGES["ZMAP.BIN"][-1][0] == insert.GROW_LIMIT["ZMAP"], "ZMAP stub range moved: update build.ASM_RANGES"
 ZMAP_CODE_END = insert.GROW_LIMIT["ZMAP"] + 0x100  # the stubs' .area end: armips pads the file to it
+
+
+@pytest.mark.skipif(not (build.ARMIPS.is_file() and (ROOT / "work/build/disc1/tree/EVENT.BIN").is_file()),
+                    reason="no armips or disc 1 not unpacked")
+def test_verify_bins_catches_a_stray_write():
+    tree = ROOT / "work/build/disc1/tree"
+    out = build.asm(1, tree)
+    build.verify_bins(1, tree, out)               # the asm alone writes only allowed bytes
+    ev = bytearray(out["EVENT.BIN"])
+    ev[0x8009EC00 - 0x800911B0] ^= 0xFF           # code next to the talisman patch, no string or ref there
+    out["EVENT.BIN"] = bytes(ev)
+    with pytest.raises(SystemExit, match="romdiff"):
+        build.verify_bins(1, tree, out)
 
 
 def changed_runs(a, b):
@@ -124,3 +128,11 @@ def test_asm_writes_only_its_ranges():
     assert at(0x8009363C) == 0x0C000000 | (0x8002EEC4 >> 2) & 0x3FFFFFF, "first malloc call moved"
     assert at(0x80093640) == 0x3C040002, f"script buffer not 0x20000: {at(0x80093640):08X} (want lui a0,2)"
     assert at(0x80093644) == 0x3C040001, "the second buffer must keep 0x10000"
+    # talisman count: the asm pokes an ASCII digit at byte TALISMAN_DIGIT of the copied line; the English must
+    # have its '0' there and fit the 42-byte copy
+    import json
+    line = next(e for e in json.loads((ROOT / "script/bin/EVENT.json").read_text(encoding="utf-8"))["lines"]
+                if e["id"] == "EVENT@80091D10")
+    en = insert.codec.sjis_encode(line["en"])
+    assert len(en) + 1 <= 42 and en[38:39] == b"0", en
+    assert at(0x8009EC20) == 0xA0820026, f"talisman digit store: {at(0x8009EC20):08X} (want sb v0,38(a0))"

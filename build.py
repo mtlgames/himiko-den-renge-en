@@ -83,6 +83,45 @@ def asm(disc, tree, edited=None):
     return {rel: (work / rel).read_bytes() for rel in files.values()}
 
 
+# Where tools/asm/*.asm may write, per file: (RAM start, length). RAM = file offset + base. A wrong .open header size
+# once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
+ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
+ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
+                      (0x800272FC, 0x10), (0x80027314, 4)],          # save-list "Run 2" order
+              "EVENT.BIN": [(0x80093640, 4), (0x8009EC1C, 8)],       # script buffer; talisman digit
+              # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
+              "ZMAP.BIN": [(0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4),
+                           (0x800B09C8, 4), (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4),
+                           # 隊長情報 level x and panel calls; 兵士情報 class/HP x and row panel calls
+                           (0x800B0014, 4), (0x800B0514, 4), (0x800B055C, 4), (0x800AEED4, 4), (0x800AEF34, 4),
+                           (0x800AF3A0, 4), (0x800AF3EC, 4), (0x800AF44C, 4),
+                           (0x800D5800, 0x100)]}   # cap_panel/sol_panel past ZMAP's end (insert.GROW_LIMIT ZMAP)
+
+
+def verify_bins(disc, tree, out):
+    """romdiff every patched EXE/overlay against the original: a changed byte outside the strings' rooms, their
+    reference words, the overlay growth room and ASM_RANGES fails the build. Event files (.EVE) are rebuilt whole
+    and checked by their roundtrip tests instead."""
+    import insert
+    import lzd
+    import romdiff
+    spans = insert.bin_allowed(disc, lambda d: tree if d == disc else unpack(d) / "tree")
+    for key, ranges in ASM_RANGES.items():
+        rel = EXE_NAME[disc] if key == "EXE" else key
+        spans.setdefault(rel, []).extend((a - ASM_BASE[key], a - ASM_BASE[key] + n) for a, n in ranges)
+    errs = []
+    for rel, new in sorted(out.items()):
+        if rel not in spans:
+            continue
+        orig = (tree / rel).read_bytes()
+        if rel.endswith(".LZD"):
+            orig, new = lzd.decompress(orig)[0], lzd.decompress(new)[0]
+        bad, _ = romdiff.check(orig, new, [range(lo, hi) for lo, hi in spans[rel]], [])
+        errs += [f"disc{disc} {rel}: {b}" for b in bad]
+    if errs:
+        sys.exit("romdiff: writes outside the allowed ranges:\n  " + "\n  ".join(errs[:40]))
+
+
 def patches(disc):
     """Edited files for disc N: {path inside the disc, '/'-separated: bytes}."""
     if MODE == "identity":
@@ -93,6 +132,7 @@ def patches(disc):
     out = insert.eve_patches(disc, tree_of, MODE, OVERRIDES)
     out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES))
     out.update(asm(disc, tree, out))
+    verify_bins(disc, tree, out)
     return out
 
 

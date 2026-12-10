@@ -2,14 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: in progress (session 37: box gate green, info_class 12 everywhere).
+- **Phase:** 8. QA in the emulator: starting (phase 7 done in session 38).
+- **Session 38 (phase 7 done):** build lint/romdiff green: `build.verify_bins` romdiffs every patched EXE/overlay
+  on every build against `insert.bin_allowed` + `build.ASM_RANGES` (`docs/re/engine.md` §Build romdiff gate;
+  `tests/test_build.py` proves it catches a stray byte). Item 3: talisman count is an ASCII digit at byte 38
+  (asm, English "Kutani-sama, new / talismans this week: 0."); 周目 card label now strcats "Run " then the digits
+  (asm `run_order`; **not yet seen in game**: needs a lap-2 save, phase 8); TCCMN Biwajima maps "Biwajima Out 1".."6"
+  / "Biwajima Inner" (tact_map budget 14 with a --qa shot); `、` = ", " is byte-identical in length (no risk). Kept,
+  with reasons in engine.md §Code-built strings: save slot "C%02d" (21-byte save-header field) and TACT
+  "Tri, Square" (12-cell tact_label budget, ASCII-only font). All 3 discs build, check green, box gate 0, story
+  gate 120/120, disc 1 smoke ok, warps tact_tut_menu/menu_save/menu_map_info on the build ok.
+- **Resume here (phase 8):** `references/emulator-qa.md`; screen tour + visual QA sheets via the review agent
+  (`review_agent.py`, claude), graphics-text rows English in cold-boot shots, inkbox on choice/centred menus,
+  stress saves, `textcover.py`. Include a lap-2 save card line ("Run 2") and the weekly talisman report.
 - **Session 37:** 隊長情報 and 兵士情報 class fields are 12 cells (`tools/asm/text.asm` `cap_panel`/`sol_panel` at
   ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` ZMAP now 0x800D5800; `docs/re/engine.md` §Wider panels):
   `Lv`+level move 16 px right, `体` 9 px right and the soldier class starts at x+4. Shots (12 W via `--qa`):
   `docs/screenshots/phase7/info_captain_wide.png`, `info_soldier_wide.png`. `docs/boxes.tsv` info_class = 12,
   `boxes_text.py check` 0 problems. All 3 discs build, check green (test_build allows the new asm ranges and ZMAP's
   growth to the stubs' end), disc 1 smoke ok, `menu_map_info --build` warp ok.
-- **Resume here (phase 7, session 38):** item 3 below (talisman digit, 周目 "Run 2", "Castles %02d", Biwajima labels,
+- **(done s38) was: Resume here (phase 7, session 38):** item 3 below (talisman digit, 周目 "Run 2", "Castles %02d", Biwajima labels,
   TACT △・□, ZMAP `、`), then the build lint/romdiff green (`references/pipeline.md` §Checks). Then phase 7 is done.
 - **Session 36:** D18: the 軍団情報 row panel is 54 px wider (`tools/asm/text.asm` now also patches ZMAP.BIN; stub
   `army_panel` in the old reader's spare EXE bytes; `docs/re/engine.md` §Wider panels). Name 12 cells, troop class
@@ -501,6 +513,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `--debugger` stops at f10200 right after an advice box (session 27); it runs to the end without the debugger.
      Must be fixed (or shown to be the original's behaviour) before phase 8 QA of the N0 council reports.
 - **Waiting on the user:** nothing blocking.
+  - Non-blocking (defaults taken, session 38): save slot keeps "C%02d" for the castle count (the save header holds
+    21 bytes; "Castles" needs 26 and a save-format change); TACT camera panel keeps "Tri, Square" for △・□;
+    Biwajima battle maps are "Biwajima Out 1".."6" / "Biwajima Inner" (16-cell "Outer Biwajima 1" hits PUSH START).
   - Non-blocking (default taken, D5): keep as art the 火魅子伝 title logo, publisher logos, costume emblems (天) and
     diegetic scenery signs; translate every other image with text.
   - armips v0.11.0 is installed in `tools/armips/` (Windows `tar -xf` unpacks its BCJ2 7z; no 7-Zip needed).

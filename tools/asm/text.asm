@@ -80,7 +80,25 @@ army_panel:
     .endarea
     .org 0x8002E3A8 + 0x60
     .area 0xBC - 0x60, 0
+; Save-list card line (EXE 0x8002721C..): the original strcats the lap digits (two full-width chars built at
+; sp+0x90) and then 周目, giving "2Run" in English. run_order strcats the label first ("Run "), then the digits.
+; The label's lui/addiu pair (0x80027310/0x80027318) stays where it was, so the string can still be relocated.
+run_order:
+    jal     0x8002FE24            ; strcat(s1, label): a0 = s1 (0x8002730C), a1 from the caller's delay slot
+    nop
+    move    a0, s1
+    jal     0x8002FE24            ; strcat(s1, digits)
+    addiu   a1, sp, 0x90
+    j       0x80027330            ; back after the original second strcat
+    lui     s0, 0x8006            ; that strcat's delay slot
     .endarea
+    .org 0x800272FC               ; was: addiu a1,sp,0x90 / sb / jal strcat / sh v0,0x92(sp)
+    sh      v0, 0x92(sp)          ; finish the digit string, append it later in run_order
+    sb      zero, 0x94(sp)
+    nop
+    nop
+    .org 0x80027314               ; was: j 0x80027328 (lui/addiu of the label around it are kept)
+    j       run_order
 .close
 
 ; ZMAP.BIN 軍団情報 row drawer (0x800B07D8..): the panels move left by PANEL_SHIFT (base x 0x142 - 22 * slide), the
@@ -215,4 +233,12 @@ sol_panel:                        ; a0 = x, a1 = y, [sp+10]/[sp+14] = w/h (also 
 .open EVENTBIN, 0x800911B0
     .org 0x80093640
     lui     a0, 2
+
+; Weekly talisman count (EVENT@80091D10): the line is copied (42 bytes) to 0x800D5760 and the count poked in as the
+; low byte of a full-width digit at +0x0E (`addiu v0, s5, 0x4F`). The English has an ASCII digit at byte 38
+; ("...this week: 0."), so the poke writes '0' + count there.
+TALISMAN_DIGIT equ 38
+    .org 0x8009EC1C
+    addiu   v0, s5, 0x30
+    sb      v0, TALISMAN_DIGIT(a0)
 .close

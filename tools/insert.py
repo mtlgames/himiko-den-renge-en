@@ -537,6 +537,42 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None):
     return out
 
 
+def bin_allowed(disc, tree_of):
+    """{disc path: [(lo, hi) file-offset spans]} where bin_patches may change bytes (decompressed for LZD files):
+    each string's room, every reference word (ptr word, lui and its low half, `exe:` words in the EXE), the room
+    past an overlay's end up to GROW_LIMIT, the KAKU heap word, and for TCCMN the header and the text sections
+    (rebuilt whole). The build checks its output against these with romdiff (build.verify_bins)."""
+    spans, docs = {}, dict(bin_docs())
+    exe_doc = docs["EXE"]
+    exe_rel = EXE_NAME[disc]
+    exe_at = lambda a: a - int(exe_doc["base"], 16) + int(exe_doc["file_offset"], 16)  # noqa: E731
+    spans[exe_rel] = [(exe_at(KAKU_HEAP_WORD), exe_at(KAKU_HEAP_WORD) + 4)]
+    for name in BIN_ORDER:
+        doc = docs[name]
+        rel = exe_rel if name == "EXE" else BIN_FILES[name]
+        out = spans.setdefault(rel, [])
+        if name == "TCCMN":
+            dec = lzd.decompress((tree_of(disc) / rel).read_bytes())[0]
+            out += [(0, 0x0C + 8 * 5), (struct.unpack_from("<I", dec, 0x0C + 8 * TCCMN_TEXT[0])[0], 1 << 30)]
+            continue
+        base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
+        at = lambda a: a - base + foff  # noqa: E731
+        for e in doc["lines"]:
+            if e.get("status") == "unused":
+                continue
+            off = at(int(e["id"].split("@")[1], 16))
+            out.append((off, off + e["max"]))
+            for r in e.get("refs", []):
+                kind, loc = r.split("@")
+                words = [int(x, 16) for x in loc.split("+")]
+                into = spans[exe_rel] if kind.startswith("exe:") else out
+                conv = exe_at if kind.startswith("exe:") else at
+                into += [(conv(w), conv(w) + 4) for w in words]
+        if name in GROW_LIMIT:
+            out.append((at(OVL_END[name]), at(GROW_LIMIT[name])))
+    return spans
+
+
 # TCCMN (decompressed): u32 1 (tables), u32 0x0C (table offset), u32 5 (entries), then at 0x0C one (offset, size)
 # pair per section. TACT
 # (CMNDATA init, 0x800A36BC) unpacks it into a scratch buffer, turns the offsets into pointers (0x80093860) and copies

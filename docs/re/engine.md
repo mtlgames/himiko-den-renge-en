@@ -92,6 +92,32 @@
   right (covers the old label) and the label (with the level bar for `Lv`) further right. 隊長情報: `Lv` and level
   +16 px, class 12 cells; 兵士情報: class from x+4, `体` +9 px, HP +3 px (3 digits end at x+0x6C), class 12 cells.
 
+## Code-built strings (phase 7, session 38; `tools/asm/text.asm`)
+
+- **Talisman count** (EVENT@80091D10): EVENT 0x8009EB4C copies a fixed **42 bytes** of the line to 0x800D5760 and
+  pokes the count at +0x0E as the low byte of a full-width digit (`addiu v0, s5, 0x4F`). Patched to an ASCII digit
+  (`+ 0x30`) at byte 38 (`TALISMAN_DIGIT`); the English keeps its `0` there and fits 41 bytes + NUL
+  (tests/test_build.py asserts both). Before, the 44-byte English was relocated and the copy cut its tail.
+- **周目 lap label** (EXE@800600F4, save card line builder EXE 0x8002721C..): strcat(digits) then strcat(label)
+  gave "2Run". 0x800272FC..0x80027308 now only finish the digit string; `j run_order` at 0x80027314 (stub in the
+  second reader's spare bytes, 0x8002E408) strcats the label, then the digits, and returns to 0x80027330. The
+  label's lui/addiu pair (0x80027310/18) is untouched, so the relocator still rewrites it. Not seen in game yet
+  (needs a lap-2 save).
+- **Save slot line** `%-8s %1d/%02d/%1d C%02d` (EXE@80010ED0): sprintf'd at 0x800275CC, then copied **21 bytes**
+  (0x8002FE64, a2 = 0x15) into the save header at 0x80085445; the list draws it into the 23 spaces of
+  `%1d<23 spaces>Lv%02d %02d:%02d` (EXE 0x80010E58). "Castles %02d" needs 26: it stays "C%02d" (status.md).
+- **、 separator** (ZMAP@80091C5C) is ", ": the same 2 bytes, so no buffer can overflow.
+- **Battle-name plate** (TCCMN map records): sized to the name; 14 cells end just before the PUSH START plate,
+  16 overlap it (`docs/screenshots/phase7/tact_map_14.png`). PUSH START's x is not an immediate in TACT's code
+  nor a (x, y) halfword pair in its data.
+
+## Build romdiff gate
+
+`build.verify_bins` runs after every build's patches: each EXE/overlay (TCCMN decompressed) may differ from the
+disc's only inside `insert.bin_allowed` (string rooms, ref words incl. `exe:` ones, growth room to `GROW_LIMIT`,
+the KAKU heap word, TCCMN's header and text sections) and `build.ASM_RANGES`; anything else exits with the
+offsets. Event files are rebuilt whole and covered by the roundtrip tests instead.
+
 ## Disc layout: grown files
 
 `build.stage` moves a file that outgrows its sectors to the end of the data track (before the closing 150-sector
