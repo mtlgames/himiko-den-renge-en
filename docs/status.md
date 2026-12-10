@@ -2,7 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: starting (phase 7 done in session 38; its review fixed in session 39).
+- **Phase:** 8. QA in the emulator: in progress (graphics pipeline + name-plate pilot done in session 40).
+- **Session 40 (phase 8, graphics pilot):** `tools/dve.py`: DVE encoder (format in `docs/re/graphics.md` §DVE; all
+  2,583 disc-1 DVE blocks re-encode to identical pixels/CLUT at about the original size; the game's decoder also
+  takes raw 8-bit `DVEB`). `tools/gfx.py`: one TSV per group under `gfx/`, renderer per group, `chm_build`, build hook
+  (`build.patches` -> `gfx.patches`) and `gfx.verify` in `verify_bins` (untouched entries byte-identical, replaced ones
+  same size/mode/CLUT, archive not larger). Fonts: PT Sans (Narrow) Bold, OFL, in `fonts/` (`docs/fonts.md`).
+  Pilot: **names** (NAMEDATA.CHM, 78 plates, `gfx/names.tsv`, D20): in game only the top 16 rows show inside the
+  red bar; shot `docs/screenshots/phase8/plate_himiko.png` (warp `a_00_0 --build`, f9900). Disc 1 builds, check green
+  (62 tests). Discs 2/3 not rebuilt this session (same archive; run `build.py` before any disc-2/3 warp).
+- **Resume here (phase 8, session 41+):** graphics groups next, in-thread with `tools/gfx.py` (Orca: no subagents),
+  each = TSV + renderer + `gfx.py preview` + a zoomed warp shot into `docs/screenshots/phase8/`:
+  1. `EVCGDATA.CHM` cards (location/date/boss/ending cards, omake menu, battle HUD art; DVE + DVEB, some cards
+     store tiles out of order: `graphics_text.tsv` rows); scenes `a_00_0` (date + 発掘現場 cards), `e_00_r*`.
+  2. `STAFF.CHM` credits (414 images; D3 English, D2 romanised; disc 3 adds 0x84884 編曲): needs a credits
+     transcription -> English TSV first (graphics_text.tsv has the reviewer transcriptions); credits scene.
+  3. `TACTDATA/*.LZD` TIMs (122: unit seals, 勝利/敗北): `lzd.compress`; add `.LZD` TIM support to gfx.verify.
+  4. VLZ images (OPENING 18 incl. prologue cards + game over, KAKU 16, PUPPET 13, ZMAP 4, EVENT.BIN 1): write the
+     VLZ encoder first (decoder EXE 0x8001B330, same approach as dve.py: test by unicorn round trip).
+  5. EXE TIMs: 読み込み中 loading card (vertical + horizontal).
+  Then the rest of the phase-8 list below (screen tour sheets + `qa_gate.py`, inkbox, stress saves, textcover,
+  polish lines, open bug 1 evmode1 freeze).
 - **Session 39 (phase-7 review, `.harness/reviews/himiko-den-renge-en-phase7.md`: all 6 Importants fixed):**
   1. `%s` linted at its longest value: `docs/bin_vars.tsv` (castle 10 / name 12 / item 13, `batches.with_vars`,
      used by `batches.py check` and `boxes_text.py`); a drawn `%s` with no row fails. 2. map_message measured
@@ -27,7 +47,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   with reasons in engine.md §Code-built strings: save slot "C%02d" (21-byte save-header field) and TACT
   "Tri, Square" (12-cell tact_label budget, ASCII-only font). All 3 discs build, check green, box gate 0, story
   gate 120/120, disc 1 smoke ok, warps tact_tut_menu/menu_save/menu_map_info on the build ok.
-- **Resume here (phase 8):** `references/emulator-qa.md`; screen tour + visual QA sheets via the review agent
+- **Phase-8 list (from session 39):** `references/emulator-qa.md`; screen tour + visual QA sheets via the review agent
   (`review_agent.py`, claude), graphics-text rows English in cold-boot shots, inkbox on choice/centred menus,
   stress saves, `textcover.py`. Include a lap-2 save card line ("Run 2") and the weekly talisman report. Settle
   the `docs/polish.md` "Phase-7 review minors" lines with shots (memcard dialogs, save list, TACT popups).
