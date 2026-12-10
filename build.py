@@ -69,7 +69,7 @@ def asm(disc, tree, edited=None):
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)
-    files = {"EXE": EXE_NAME[disc], "EVENTBIN": "EVENT.BIN"}
+    files = {"EXE": EXE_NAME[disc], "EVENTBIN": "EVENT.BIN", "ZMAPBIN": "ZMAP.BIN"}
     args = [str(ARMIPS), str(ROOT / "tools/asm/text.asm")]
     for var, rel in files.items():
         if rel in edited:

@@ -4,7 +4,7 @@ event	self	32	docs/screenshots/phase5/torture_ruler.png	EVENT window 2: 40x3 byt
 store_item	none	12	docs/screenshots/phase5/marker_map_store.png	道具一覧 item column: name x to the `x` count = 13 cells, 12 keeps a space
 store_kind	none	5	docs/screenshots/phase5/marker_map_store.png	道具一覧 kind column (Z481 戦術): to the scroll arrows = 6 cells, 5 keeps a space
 store_desc	none	28	docs/screenshots/phase5/marker_map_store.png	道具一覧 description line under the list: 28 cells to the inner frame; one line
-info_name	none	7	docs/screenshots/phase5/info_army.png	軍団情報 general name (X294 九峪) to the class field; 隊長情報 has 14 (info_captain.png); the smaller wins
+info_name	none	12	docs/screenshots/phase7/info_army_wide.png	軍団情報 general name: 12 cells to the class column since the wide panel (D18, tools/asm/text.asm; was 7, phase5/info_army.png); 隊長情報 has 14 (info_captain.png)
 info_class	none	9	docs/screenshots/phase5/info_army.png	軍団情報 class (X316 雑兵) to the count = 9; 隊長情報 class to `Lv` = 9 (info_captain.png); 兵士情報 10 (info_soldier.png)
 info_equip	none	13	docs/screenshots/phase5/info_captain.png	隊長情報 武具/防具 (Z340 ニンジャ刀): to the end of the field bar = 13 cells (the Lv bracket at 14)
 info_grade	none	2	docs/screenshots/phase5/info_captain.png	隊長情報 俊敏/士気 grade letter F..S (marker cut to `Z3`: 2 bytes); 兵士情報 too (info_soldier.png)

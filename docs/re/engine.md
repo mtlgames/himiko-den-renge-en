@@ -68,6 +68,25 @@
   string with in-file refs moves); every TACT string places.
 - TCCMN (LZSS, no pointers into it) is rebuilt instead: `insert.tccmn_rebuild` (`docs/re/text.md` TCCMN).
 
+## Wider panels (D18, phase 7 session 36; seen in game: `docs/screenshots/phase7/info_army_wide.png`)
+
+- **軍団情報 row panel** (ZMAP 0x800B07D8.., one panel per general, 0x26 px apart): texts first (name x+0x28 from
+  army table 0x80053778 + id*0x38 +0; troop slot classes +0x0C/+0x0D -> table 0x80053F58 + id*16 word 0; counts
+  are ZMAP strings 0x8009383C/40/50, `－－－－` 0x80093844, `-` 0x80093800), then the panels: 0x800AE82C(x, y, id)
+  = left part (portrait frame, name bar), then sprite 0x8009B25C(x+0x4E, y, u 0xB2, v 0, [sp+10] w 0x4C, [sp+14] h
+  0x26, [sp+18] 0x140, [sp+24] clut 0x1E9, [sp+34] OT) = right part. Base x = 0x142 - 22*slide (0x800D19EE) +
+  per-row offset (0x800D1920, -12 on the selected row). Selection arrow: fixed x 0x7C (ZMAP 0x800AEAB8, cursor mode
+  1 at 0x800D19E9).
+- `tools/asm/text.asm`: the right part's jal (0x800B0C28) jumps to `army_panel` (EXE 0x8002D430, the spare end of
+  the old event reader), which draws columns 0..0x40 at x+0x4E and columns 8..0x4C at x+0x8C (seam inside the bars),
+  so the panel is 0x36 px wider; base x and the arrow move 0x2E left; class column x+0x76, count x+0xC4. Name 12
+  cells, class 12. MIPS I load delay: an `addu` right after `lh` reads the old register (first try drew piece 2 at
+  a garbage x).
+- 隊長情報 (ZMAP 0x800AFF78..: name s4+0x2C row 1, class s4+0x2C row 2, level `%2d` (ZMAP 0x80093824) at s4+0x76)
+  and 兵士情報: the `Lv` and `体` labels are baked into the panel textures (ETC.DAT VLZ 0x10140 at ~(188,57), and
+  0x15C10), so their class fields (9 and 10 cells) widen only by covering the old label with a bar piece and drawing
+  the label from the texture further right (sprite calls, as above), or in the phase-8 panel redraw. Not done yet.
+
 ## Disc layout: grown files
 
 `build.stage` moves a file that outgrows its sectors to the end of the data track (before the closing 150-sector

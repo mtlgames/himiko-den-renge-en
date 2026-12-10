@@ -2,7 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: in progress (session 35: every binary inserts; `build.py` builds all 3 discs).
+- **Phase:** 7. Insert, fit, check: in progress (session 36: 軍団情報 wide panel; info_class relayout left).
+- **Session 36:** D18: the 軍団情報 row panel is 54 px wider (`tools/asm/text.asm` now also patches ZMAP.BIN; stub
+  `army_panel` in the old reader's spare EXE bytes; `docs/re/engine.md` §Wider panels). Name 12 cells, troop class
+  12; arrow moved; shot `docs/screenshots/phase7/info_army_wide.png` (warp `menu_map_info --build`, **disc 2**: the
+  scene's disc column). Box gate: `info_name` passes (budget 12); only `info_class` left (隊長情報 class to the
+  baked `Lv` = 9 cells, 兵士情報 to `体` = 10). New probes: `tools/lua/probe_word.lua` (RAM word), `probe_regs.lua`
+  (registers + stack args at an exec breakpoint, `--var AT=.. DISTINCT=1`, needs `--debugger`). All 3 discs build,
+  check green, disc 1 smoke ok.
+- **Resume here (phase 7, session 37):** `info_class`: real general classes reach 12 (Demon Rabbit, Rabbit Queen,
+  Snakecharmer, Ex-Big Four 11, Mainlander/Sky People/Dragonfolk 10). 隊長情報: find the panel's sprite call (the
+  panel texture is ETC.DAT VLZ 0x10140, `tools/vlz.py work/disc2/tree/ZMAP/ETC.DAT --off 10140 --png F`; `Lv` at
+  about (188,57)); cover the old `Lv` with a bar piece, draw `Lv` from the texture ~3 cells right, move the `%2d`
+  level (ZMAP 0x800B0014 `addiu a0, s4, 0x76`) after it. 兵士情報 (`docs/screenshots/phase5/info_soldier.png`): the
+  `体` label (texture VLZ 0x15C10 row panel) 2 cells right, or HP digits. Then set `info_class` to 12 with shots.
 - **Session 35:** TCCMN rebuilt (`insert.tccmn_rebuild`: header-addressed sections, TACT copies them to the heap, so
   the file may grow; `docs/re/text.md`). Disc 1 smoke ok; warps on the build ran through for EVENT (e_00_0), TACT
   (tact_tut_menu: "Practice" map plate), KAKU (battle_e_kaku), ZMAP (menu_map_items) and the new scene
@@ -14,16 +27,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `INSERT_BINS=EVENT,ZMAP,TACT,KAKU,EXE python -X utf8 build.py --disc 1` builds and passes the smoke boot.
 - **Resume here (phase 7):**
   1. (done s35) TCCMN; 2. (done s35) overlay warps on the build, disc 2/3 builds.
-  **Box gate** (`tools/boxes_text.py check`): event rows now count `{wait}` as a box break (it counted it as 6
-  letters: 7350 false overflows); left: `info_name` (25 over 7) and `info_class` (20 over 9) = the D15 relayout.
-  **軍団情報 row drawer** (ZMAP 0x800B07D8.., draw call 0x8009CDA0(x, y, str, a3, [sp+0x10])): row 1 general name
-  at (x+0x28, y+3) from army table 0x80053778 + id*0x38 (+0 name ptr), troop slot 1 class (+0x0C id -> table
-  0x80053F58 + id*16, word 0) at (x+0x54, y+5), its count at (x+0x8E, y+5) (0x8009383C/40), row 2 (y + 0x13) slot
-  2 (+0x0D) class at x+0x54 or `－－－－` (0x80093844) and count at x+0x8E. Row 2 left of x+0x54 is empty; the row
-  panel is a textured sprite (dark field bars), so widening means graphics. Seen on the build:
-  `work/qa/warp/s35_info_build` p29 ("Kiyomizu" runs into "Thief"), p34 (隊長情報: name fits, class 9 to `Lv`).
-  Candidate: name alone on row 1 (17 cells to the count), slot classes on row 2 / a third row, or move `Lv` right on
-  隊長情報 (~3 cells free). Pick one, patch (tools/asm), `--qa` shot, then set boxes.tsv budgets.
+  **Box gate** (`tools/boxes_text.py check`): event rows count `{wait}` as a box break; left: `info_class` (see
+  Session 36 above).
   3. The items below (Session 31 details: talisman count digit, 周目 "Run 2"
   reorder, save slot "Castles %02d", Biwajima map labels, TACT △・□ widen, ZMAP `、` separator check; Session 30:
   軍団情報/隊長情報 name (7) and class (9) field relayout), then the build lint/romdiff green

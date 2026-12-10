@@ -70,8 +70,11 @@ def test_stage_refuses_unknown_file(tmp_path, monkeypatch):
 
 # Where tools/asm/*.asm may write, per file: (RAM start, length). RAM = file offset + base. A wrong .open header size
 # once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
-ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0}
-ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093640, 4)]}
+ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
+ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC)], "EVENT.BIN": [(0x80093640, 4)],
+              # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
+              "ZMAP.BIN": [(0x800AEAB8, 4), (0x800B07FC, 4), (0x800B08A4, 4), (0x800B08FC, 4), (0x800B0964, 4), (0x800B09C8, 4),
+                           (0x800B0A10, 4), (0x800B0A34, 4), (0x800B0A70, 4), (0x800B0C28, 4)]}
 
 
 def changed_runs(a, b):
