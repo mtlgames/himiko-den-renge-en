@@ -4,29 +4,26 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_12@037F3 / @03808 / @03850.** JP: 後のこと考えてない？ / お、オレはそんなつもりじゃ…… / オレは別に後のことなんか考えてないぞ.
-  - **Problem:** The player has just picked "Strong Io, of course" (choice @…2433 in p1). Ue is warning Kutani that calling a girl "strong" could backfire if Io hears it. The English "You're not thinking about what happens after?" is vague, so the setup doesn't land. Kutani's "that's not what I meant" then answers a question nobody asked. The payoff is Ue telling Io and Io turning on him, and it only works if the player hears the warning first.
-  - **Suggested EN:**
-    - @037F3: "Did you think about what'll happen if she hears that?"
-    - @03808: "Th-that's not how I meant it..."
-    - @03850: "I'm not worried about what'll happen or anything!"
-- **EVENT1/FIE_C_12@03874.** JP: あら、九峪さま……わたしがどうかしました？
-  - **Problem:** Io has overheard her name and steps in. "Is something the matter with me?" sounds like she's asking whether she's ill or did something wrong, which blunts her entrance into the scene.
-  - **Suggested EN:** "Oh, Kutani-sama... Were you talking about me?"
+None.
 
 #### Minor
-- **EVENT1/FIE_C_12@03B2F (choices 2 and 3).** JP: 実験で部屋にこもるからだよ / オレが友達じゃだめかい？
-  - **Problem:** Choice 2 has no subject, so it reads like a fragment. Choice 3 is stiff for Kutani.
-  - **Suggested EN:** "It's 'cause you hole up in your room experimenting" / "Can't I be your friend?"
-- **EVENT1/FIE_C_12@03EB9 (choice 3).** JP: へんなモノができたら困るからダメ
-  - **Problem:** The English softens Kutani's outright ban. Ue's reply "Whaaat! How comeee!!" and his "No means no!" expect a flat "no".
-  - **Suggested EN:** "You can't. What if it comes out weird?"
-- **EVENT1/FIE_C_12@03DD7.** JP: そんな関係じゃないよ 九峪さまとはね
-  - **Problem:** "That kind of close" is awkward.
-  - **Suggested EN:** "...but you and me aren't that kind of friends, Kutani-sama."
-- **EVENT1/FIE_C_12@0483A.** JP: ううん、いいのよ……それよりも大丈夫なの？
-  - **Problem:** Seika is gentle and motherly toward Ue here, and "More to the point" is too stiff for that.
-  - **Suggested EN:** "No, never mind that... Are you all right?"
+- `EVENT1/FIE_C_12@037F3` - 後のこと考えてない？ ("aren't you thinking about what comes after?") - The English adds a "she" that the Japanese doesn't have. The last person named is Ai-san (@03736), so the reader takes "she" to mean Ai. Then Ue says "I won't tell Sis Io", which jumps to a different sister. - "Aren't you worried about what'll happen later?"
+- `EVENT1/FIE_C_12@03B2F` (choice, option 2) - 実験で部屋にこもるからだよ ("that's because you shut yourself in your room for experiments") - The English drops "that's because", so the option reads as a statement and not as Kutani's explanation of why she has few friends. - "'Cause you lock yourself up experimenting"
+- `EVENT1/FIE_C_12@03BA8` - まずは身近な仲間を大切にしようぜ ("look after the friends close to you first") - The ぜ is casual, but "First, take good care of the friends close to you" sounds stiff and preachy for Kutani. - "Start by looking after the friends you've already got.{wait}Though hey, the more friends the better."
+- `EVENT1/FIE_C_12@042DA` - おむら……いす？ (Ue garbles the unfamiliar word as "omura... isu", where isu means "chair") - "Omu... rice?" says the word correctly in two halves, so her confusion over a word she has never heard doesn't come through. - "Omu... rye... ice?"
+- `EVENT1/FIE_C_12@04278` (choice, option 2) - フランス料理だろ、この場合は ("it's gotta be French food in this case") - The だろ makes this a confident claim. "French food, given the occasion" sounds flat by comparison. - "Gotta be French food for this"
+
+Notes from the whole-chapter read:
+- **Continuity:** each branch holds together on its own.
+  - In the puppet scene, Kutani's trap works: Ue's "Why not?" gives her away. In the "no" branch, the "No means no!" / "all the more reason" logic holds.
+  - "My bad for asking!" (@04491) comes back as "My bad for asking for rice balls..." (@04552). That callback works.
+  - The scene with the servant (portrait 47) and Seika links up: Seika's "Thank Kutani-sama for that, not me" leads to Ue's quiet "I see... Kutani-sama did...", and the scene ends tenderly as it should.
+- **Voices:** all stay in character.
+  - Ue is bubbly all chapter, with stretched words ("Bye-byeee!", "How comeee!!", "All doooone!").
+  - Io's polite menace in private works ("Now then, perhaps you'll explain what you meant.").
+  - Seika is regal with Kutani and softer with Ue, which matches the わよ she uses there.
+  - Kutani's teasing and panic ("Ah, w-well, that's... um...") come across well.
+- **Comedy:** all three cooking outcomes keep their punchlines: the katsudon twist, "the obligatory whole-roasted snail", and "*crumble crumble crumble*".
 
 ### Assessment
-`issue`: the "Strong Io" branch loses its setup. Ue's warning about what will happen if Io hears is vague (@037F3/@03808), and Io's entrance line (@03874) is misread, so the comic payoff when Ue tells Io is weakened.
+`ok` - Nothing Critical or Important: continuity, voices and the comedy and emotional beats all hold, and the only findings are small phrasing tweaks for the polish pass.

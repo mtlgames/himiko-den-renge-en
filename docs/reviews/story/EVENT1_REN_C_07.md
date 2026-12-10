@@ -1,29 +1,28 @@
 ### Issues
 
 #### Critical
-None. Every scene is a separate weekly invitation and each one holds together. Speakers are right, no setup is dropped, and nothing gives a later reveal away.
+None.
 
 #### Important
-Kiyomizu's voice keeps slipping into casual English with contractions. Her style-reference row says she is cold and clipped, with no contractions unless flustered. In this chapter the same scene often switches between the two. For example, at 004A9 she says "I am thoroughly sick of putting up with your foolishness", and the very next line, 004D8, is "I'll help you kill time again this week... I'll be waiting...". The lines that drift furthest:
+None. The chapter is a set of standalone invitation scenes. Each one keeps its punchline:
+- Kiyomizu insists "it's only a patrol" or "only as your guard", and Kutani sees through it (007E6–00893, 00A2C–00AC9, 00B3F–00B6A).
+- The 一肌脱ぐ joke works: "strip away my reserve" sets up Kutani's "Strip away... You mean..." and her "Don't make a joke I can predict" (01104–0113E).
+- Running gags land: she appears out of nowhere (00EE5, 013BC, 01352), and the underwear-thief denial is still funny (00FB6–00FE1).
 
-- `EVENT1/REN_C_07@008B2` and `@011D1` - ちょっといいか - "Got a minute?" is breezy office slang, not a curt ninja. Suggested EN: `Kutani. A moment.`
-- `EVENT1/REN_C_07@006C8` - 察しがいいな - "You catch on quick" sounds like a friendly teen. Suggested EN: `You are perceptive.` or `Sharp of you.`
-- `EVENT1/REN_C_07@0098F` - もうすぐ、夏祭りだな - "the summer festival's coming up soon" is chatty. Suggested EN: `Kutani. The summer festival is nearly upon us.`
-- `EVENT1/REN_C_07@00D96` - こいつの刃こぼれがひどくてな - "this one's blade is badly chipped" is casual. Suggested EN: `The truth is... this blade is badly chipped. I wish to obtain / a new one, but...`
-- `EVENT1/REN_C_07@004D8` - 暇つぶしにつきあってやる / 待ってるからな - Two contractions straight after the formal 004A9 line. Suggested EN: `I will indulge your idleness again / this week... I will be waiting... / Do not forget.`
-- `EVENT1/REN_C_07@00607` - 行った方がいいと思うぞ - "I think you'd better go" sounds a little like a threat. Suggested EN: `I think you should go.`
-- `EVENT1/REN_C_07@008D9` - 遊泳の訓練をしておかねばと思ってな - "I've been thinking" sounds neutral. Suggested EN: `It is time you had swimming / training as well, Kutani.`
-- `EVENT1/REN_C_07@00F07` - 手伝ってもらいたいんだが - "I'd like you to help me" sounds neutral. Suggested EN: `I want you to help me practice / my new technique...`
-- `EVENT1/REN_C_07@01439` and `@01486` - "I'll whip you back into shape" and "you'll be sorry". Suggested EN: `Very well. I will whip you back / into shape.` and `If your body will not move, you / will regret it when it counts.`
+Continuity holds within each scene. The New Year visit follows "this year's almost over". No later plot is revealed.
 
-Kiyomizu's flustered lines can keep their contractions, because the style row allows that when she is flustered: 0081B "Don't get the wrong idea!", 00893, 00FE1.
-
-#### Minor (deferred to polish)
-- `EVENT1/REN_C_07@006F8, 00975, 00AB5, 00D32, 00EBB, 00F4A, 01050, 01189, 01380, 014D2` - 待って(い)る(から)な/ぞ - This is her closing refrain in every scene, and it should read the same each time. Choose one form. `I will be waiting.` fits her style row; the casual "I'll be waiting" could be kept on purpose, since this is a romance-route thaw, but then it should be used everywhere.
-- `EVENT1/REN_C_07@009F8` - 私はそうは思わんが……まぁ、たまには、な - "I wouldn't say so" doesn't say what she disagrees with: whether he deserves a break, when he is already idle. Suggested EN: `I see no need for a break, but... / well, once in a while, then. In any / case, you will need a guard...`
-- `EVENT1/REN_C_07@00A2C` - 「私も夏祭りに連れてって」 - The "too" suggests other people are going. Suggested EN: `Wait, so that means "Take me to / the summer festival with you," right?`
-- `EVENT1/REN_C_07@01104` / `@0112B` - 一肌脱いでやろう - The Japanese pun is 一肌脱ぐ ("bare some skin" = go out of one's way). "Take you in hand" carries the innuendo, but only weakly, so 0113E's "predictable joke" lands softly. Optional stronger version: `So I shall give my all for you, / Kutani, for your own sake.` / `Your all... You mean...`
-- `EVENT1/REN_C_07@00C08` - "If you are, let me know. You'll need a guard." The 00C71/00CC2 lines in the same scene are formal, so this one could be too: `If you go, tell me. You will need / a guard.`
+#### Minor (deferred to the polish pass)
+The style reference says Kiyomizu doesn't use contractions unless she's flustered. The lines below drift in calm or stern moments. 0081B ("Don't get the wrong idea!") and 00872 are flustered, so they stay as they are.
+- EVENT1/REN_C_07@00927 - なにをのんきなことを！…手加減はなしだぞ - she's insisting, not flustered - "Do not be so carefree! This is / strictly training. I will not / go easy on you!!"
+- EVENT1/REN_C_07@00B98 - 秋祭りの時期らしいな - contraction, and "it" twice - "Kutani. It seems the autumn / festival is nearly upon us."
+- EVENT1/REN_C_07@00CC2 - そう思わないか？ - "Do you not agree?" sounds stiff here, so drop the question tag - "Times like this call for snow / training. Surely you agree?"
+- EVENT1/REN_C_07@00F4A - そういうことだ - "That's right." → "That is right. Then I will be / waiting."
+- EVENT1/REN_C_07@0100B - つき合ってくれるな？ - "You'll... won't you?" → "...You will come / along, will you not?"
+- EVENT1/REN_C_07@010BC - 総大将はつとまらんぞ - "won't" → "you will not last as / commander of the Yamatai army."
+- EVENT1/REN_C_07@0113E - ボケはやめろ / それも時間の無駄だ - "Don't make a joke... That's a waste" → "Stop. Do not make a joke I can / predict before you even open / your mouth.{wait}That is a waste of time too."
+- EVENT1/REN_C_07@01333 - 痛い目を見るぞ？ - a threat that should be clipped, not contracted - "Push your jokes too far and / you will get hurt."
+- EVENT1/REN_C_07@009F8 - 私はそうは思わんが…… / まぁ、たまには、な - Her line answers Kutani's "once in a while" (009DD), but "It is hardly rare" hides that link - "I would hardly call it 'once / in a while'... but fine, once / in a while. Anyway, you will / need a guard..."
+- EVENT1/REN_C_07@00384 - 最近、精進を怠っていないか？ - "You haven't been slacking...?" reads as a statement with a question mark and has a contraction - "...Kutani. Have you been / neglecting your training / lately?"
 
 ### Assessment
-`issue` - Continuity, emotion and the comedy beats all work (the patrol/guard denials, "Waiting... so you DO want to go", the underwear thief, the predictable joke). But Kiyomizu's voice keeps sliding from clipped, no-contraction ninja speech into casual neutral English, sometimes within a single scene, against her style-reference row.
+`ok` - Continuity, both voices and every comic beat hold across the chapter; what's left is Kiyomizu's contractions and one weakened echo, all deferred to the polish pass.

@@ -7,20 +7,11 @@ None.
 None.
 
 #### Minor
-- `EVENT0/OMAKE_04@01007` - JP gist: "So you said it was a quality a commander needs, and I wondered what it'd be, and..." - Kutani is deflating Fujina's big build-up now that he sees it's a horse race. "I wondered what you meant..." misses that punchline. - Suggested EN: `Geez... "A quality every / commander needs," you said. / And it turns out to be this?{wait}`
-- `EVENT0/OMAKE_04@01C27` - JP gist: 増えてるじゃんかぁ ("hey, it went up!"), the payoff of the sleep-talking laps gag (five laps, then ten). "Hey, now it's more!?" is vague about what went up. - Suggested EN: `Hey, that's MORE laps!{wait}`
-- `EVENT0/OMAKE_04@028B0` - JP gist: 九峪も話せるようになった ("you've become someone who gets it / plays along"). Fujina is praising how he took her "on your tab" joke. "You've really come around" reads as if he changed his mind about drinking. - Suggested EN: `Hahaha! You're finally getting / the hang of it, Kutani!{wait}`
-- `EVENT0/OMAKE_04@03BE0` - JP gist: "There's still plenty left, my clam miso soup made for you..." - "y'know" is one of the markers in Tadami's style-reference row, so it blurs Fujina's blunt voice a little. - Suggested EN: `There's plenty more, mind you. My / clam miso soup, made with love / just for you, Kutani...{wait}`
-- `EVENT0/OMAKE_04@039BA` - JP gist: 酒がすすむ ("the sake would go down easy"). "Just picturing it gets me drinking" is a little awkward. - Suggested EN: `Turban shells to go with sake... / Just picturing it makes me / thirsty.{wait}`
-
-The rest of the chapter holds up:
-- **Contradiction gag:** "winning's just a matter of luck" is worded the same in Kutani's line in one branch and Fujina's in the other, so "That's not what you said a minute ago" and "Aren't you contradicting yourself?" both land.
-- **Sake-snack (肴) thread:** "happy faces go with sake" leads to "you go with my sake too" and then "your smile goes best of all", and the line is kept intact.
-- **Falling asleep:** Fujina falls asleep in two scenes (the laps and the festival), and "Typical" lands.
-- **Lonely beach:** "All the more reason..." comes across shy in the English, as in the Japanese.
-- **Kanya's closing tag:** "Though who she's doing it for, I couldn't say..." pays off Kutani asking for Fujina's cooking.
-
-Fujina stays swaggering, sake-loving and blunt, with comic vanity ("No, thanks to my own exploits") and soft moments. Kutani stays casual and deadpan. Neither voice drifts, and no later plot point is given away.
+- `EVENT0/OMAKE_04@010E8` - スカイマリー hides イマリ inside it (ス-カ-イマリ-ー). The other five horses name their candidate outright (Dancing Shino, Star Seika, Fujina Cocktail, China Kouran, Tadami Trader). - "Sky Mari" drops the "I", so English players lose the link to Imari. The horse list then looks like it has five candidates and an odd one out. - Suggest `Sky Imari`. Check that it fits the field.
+- `EVENT0/OMAKE_04@0155F` - 言ってることが違ってないか？ repeats Kutani's earlier jab at `@01332` (言ってることが、さっきと違うぞ). It is the punchline of the race's running gag: Fujina flips on "is it luck or not" twice. - The first jab says "That's not what you said a minute ago." This one switches to "contradicting yourself," which hides that the line repeats. - Suggest `Fujina... Isn't that different / from what you said before?`
+- `EVENT0/OMAKE_04@01947` - ふぅ……そうか…… is a resigned sigh. Fujina is about to abandon Kutani to the cockroach. - "Phew" reads as relief, which works against the deadpan bail-out that follows. - Suggest `Sigh... I see... Seems my power / alone can't turn this situation / around...`
+- `EVENT0/OMAKE_04@01FFF` - おまえも肴だと言ったろう calls back to `@01F0A` (the faces of happy people go well with sake). - "you go with my sake too" is a little hard to parse as a callback. Repeating "go with sake" from the setup would make the 肴 thread clearer. - Suggest `I said it, didn't I? You go / with sake too. If you're glum, / Kutani, my sake turns sour.`
+- `EVENT0/OMAKE_04@02A10` - ああ、今宵の酒もまた格別 - Her other ああ lines (`@025A7` and others) use a relaxed "Yeah". This one uses a stiffer "Yes", which drifts slightly from her swagger. - Suggest `Yeah, and tonight's sake is / something special too.`
 
 ### Assessment
-`ok` - No Critical or Important issues. The callbacks, running gags and both voices hold across every mini-story.
+`ok` - Fujina is consistently blunt and swaggering, and her love of sake runs through every scene. The comic beats land: the luck flip-flop, her abandoning Kutani to the cockroach, the laps that go up while she sleeps, the "Don't ask for the impossible" clams, and Kanya's aside about her secret cooking practice. The soft moments also keep their setups and payoffs: the festival "goes with sake" thread, the empty beach ("All the more reason..."), and the stars and the war. Kutani stays relaxed and modern throughout. Nothing breaks continuity or gives a reveal away.

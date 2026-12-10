@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,17 +6,12 @@ None.
 None.
 
 #### Minor
-- `EVENT1/B_00@005D5` - あたくし、蛇渇殿がどうしたなんて これっぽっちも言ってなくってよ - This is the punchline. At 004F8 Tenmoku asked "who was it" without naming Jakatsu, and he gave himself away. "I never said a single word about you" works, but it is softer than the trap the Japanese springs. - `I never once said it was you, Jakatsu-dono.{wait}`
-- `EVENT1/B_00@00642` - なんですってえ？ この腐れじじい！ - "What did you say?" is flat for her stretched, indignant なんですってえ. Jakatsu's very next line (00663) also says "Wh-wh-what did you say!?", so the insult exchange repeats itself and loses some snap. - `Excuuuse me!? You rotten old / geezer!{wait}`
-- `EVENT1/B_00@00832` - 蛇渇殿が魔人を喚ぶのなら 我らの出番など、万が一にも ありませんでしょう - The style guide says Tenmoku uses full forms when she poses. This line is a theatrical jab, and "we'll never be needed at all" drops both the full form and some of the 万が一にも sarcasm. - `If Jakatsu-dono is summoning / demons, surely we shan't be / needed, not in a thousand years.{wait}`
-- `EVENT1/B_00@002CC` / `@004BC` - ありますまい / 汚すことはないと申しておるのじゃよ - Jakatsu's Japanese is consistently archaic (ませぬ, まする, じゃよ). The contractions "there's" and "needn't" pull him slightly toward modern speech. - `Heh heh heh... Surely there is no / need for such worry.{wait}` and `...that we need not / dirty our own hands, I say.{wait}`
-- `EVENT1/B_00@008DE` - 我と結べ、魂の契約を - "bind your souls to me in pact!" reads awkwardly at the climax of the incantation. - `...seal with me a pact of / souls!{wait}`
-- `EVENT1/B_00@009F5` - 魔人が、魔人どもがすべてを食らい尽してくれよう - A comma is missing after the repeated phrase. "into the dirt" and "into the coffin" style echoes aside, the line needs it to read as a correction mid-sentence. - `The demons, my demons, / shall devour all!{wait}`
+- `EVENT1/B_00@0052B` — The JP means "and then letting those mere remnants get away, how hopeless, hmm~". The English "How hopeless can one be?" loses Tenmoku's drawn-out, sing-song ねぇ～ taunt. That tease is what builds to her 005AA/005D5 "I never said it was you" punchline. Suggested EN: `And then let those mere remnants / escape, too. How very hopeless, / wouldn't you saaay?{wait}`
+- `EVENT1/B_00@00832` — 万が一にも means "not even a one-in-ten-thousand chance". "Not in a thousand years" swaps chance for time and reads a little oddly after "surely we shall not be needed". Suggested EN: `If Jakatsu-dono is summoning / demons, surely there is not the / slightest chance we'll be needed.{wait}` (or keep "shall not be" for her full-form posing register).
+- `EVENT1/B_00@00920` — In the chant, さすれば means "if you do so" (if they seal the pact). "And then" makes the offering sound like the next step in a list rather than a reward for the pact, so the chant loses its bargain. Suggested EN: `Do so, and / sweet blood / sweet flesh{wait}`
 
 ### Assessment
-`ok`: the chapter has no Critical or Important issues.
-
-- **Continuity:** It holds across the scene. Tenmoku's "who got wounded" jab is confirmed by Shigaraki's "Jakatsu is wounded" at 00750. Her "we'll never be needed" is called back by Jakatsu's closing "that meddling woman has no part to play."
-- **Comedy:** The Tenmoku–Jakatsu bickering keeps its comic rhythm, and both "Oh-hohohoho!" beats land.
-- **Voices:** Shigaraki's weary-boss voice stays consistent throughout.
-- **Spoilers:** Nothing gives away Tenmoku's later defection.
+`ok`: No Critical or Important issues. The chapter reads cleanly.
+- **Continuity:** The soldier's report about Kokubu leads to Jakatsu's offer, then to Tenmoku's jab about his wound. Shigaraki's 00750 picks the wound up again and also mentions Tenmoku's Gate of Heaven duty. The summons follows, and the chapter closes on Jakatsu's "meddling woman" line, which calls back to Tenmoku.
+- **Jokes:** The insult-trading builds properly ("gaudy, narcissistic woman" / "rotten old geezer" / "attention-starved exhibitionist" / "half-dead relic"). The "I never said it was you" trap works because Jakatsu's "They did not escape me!" gives him away.
+- **Voices:** All three stay consistent. Tenmoku has "Oh my", "Oh-hohohoho!", "pray tell" and the stretched "Excuuuse me", which fits her style-reference row. Jakatsu keeps an archaic, formal register with "Heh heh heh". Shigaraki sounds like a weary lord.

@@ -4,25 +4,16 @@
 None.
 
 #### Important
-- **EVENT0/OMAKE_01@01E64 / @01E7B** (repeated at **@04BDA / @04BF1**)
-  - **JP gist:** Kutani assigns the directions. Imari takes あっち, Agano takes そっち, and he takes こっち.
-  - **Problem:** The pig-chase gag is a callback. Each girl later shouts Kutani's way to him, and he throws her own assigned word back at her. The English swaps the two words between the setup and the callback:
-    - In the setup, Imari gets "that way" and Agano gets "over there".
-    - In the callback, Agano shouts "That way, that way!" and Kutani answers "YOU go that way, Agano!" (@01F92/@01FB1, @04D08/@04D27). Imari shouts "Over there, over there!" and he answers "YOU go over there, Imari!" (@020E2/@02101, @04E58/@04E77).
-    - So "YOU go that way" points at Imari's assignment, not Agano's. The joke is that each girl gets her own order thrown back at her, and it no longer adds up.
-  - **Suggested EN:** Fix it in the setup lines, so the four callback lines stay as they are:
-    - @01E64 / @04BDA: "Okay, Imari, you go over there!"
-    - @01E7B / @04BF1: "Agano, you go that way!"
+None.
 
 #### Minor
-- **@01E87 / @04BFD** - オレはこっち - "I'm over here!" reads as Kutani saying where he is, not taking a direction like the girls - "And I'll go this way!"
-- **@02238 / @04FAE** - よおし、投げるぞ！ - "here goes" drops the throw. The next lines ("Got it!", "Stop me!") only make sense if he threw something, caught the pig and got dragged off - "Okaaay, here I throw!" / "Okaaay, catch this!"
-- **@04772** - って！ ばかっ!! - ばかっ here is a startled yelp. "You idiot!!" aimed at Imari is harsher than the comic moment, and @048E6 already uses "You maniac!" - "Wait! Are you crazy?!"
-- **@037F1** - こりゃラインダンスじゃねーか！ - じゃねーか is a punchy straight-man retort. The "..." in "Wait, this is... a chorus line!" slows it down - "Wait, that's a chorus line!"
-- **@02965** - チョ～ベリ～グッド - The joke is that Agano is using slang from Kutani's own era. "super-duper groovy" sounds dated rather than his-era teen talk, though @02987 still lands. "Like, totally awesome!!" matches @02AFD "Sooo cuuute!!" better.
-- **@0343D** - い、伊万里 / あ、上乃 - The creepy werewolf act stutters on both names, but "Uh, Agano..." breaks the pattern - "I-Imari... A-Agano..."
-- **@03424** - 知りません - Agano's polite form gives a flat line in her breezy voice - "Nope, never heard of it."
-- **@00497** - はい！ - "Yes, sir!" sounds military for Imari's plain earnestness - "Right!"
+- `EVENT0/OMAKE_01@01403` - 森の奥で わたしと二人だけになって (deep in the woods, just the two of us) - "alone with just me" reads awkwardly and blunts Imari's teasing build-up. - "We could go deeper in, but... / deep in the woods, just the two / of us, alone...{wait}"
+- `EVENT0/OMAKE_01@014B0` - 急に抱きついてくるとか…… 襲うとか…… (like suddenly hugging me... or attacking me...) - "Suddenly hug me..." is a fragment that doesn't follow on from Kutani's "what would I even do?" - "Like suddenly hugging me... / or pouncing on me...{wait}"
+- `EVENT0/OMAKE_01@01513` - 伊万里の方から抱きついてくるなんて (you're the one hugging me) - the irony, after she accused him of planning to hug her, should hit harder. - "Wh-what's gotten into you!? / YOU'RE the one hugging ME, / Imari!?{wait}"
+- `EVENT0/OMAKE_01@02F9D` - その誰もいない島で伊万里と暮らす大好きな人って誰かなぁ (who's the person you love who lives with you on that island) - English talking to Imari in the third person sounds stilted; switching to "you" keeps the teasing natural. - "So who's this person you love / most, living with you on that / island...? Just kidding.{wait}"
+- `EVENT0/OMAKE_01@02880` - 羽江が打ち上げ花火を発明したんだ (Ue invented skyrockets) - the added "You know, fireworks." explains the surprise in advance, which makes Imari's puzzled echo and "you'll see" weaker. - "Oh yeah, Ue invented skyrockets. / You'll love 'em.{wait}" (or drop the second sentence)
+- `EVENT0/OMAKE_01@048E6` - マネするヤツがいたらシャレになんねーぞ (if somebody copies this, it's no joke) - this is a "don't try this at home" meta gag, and the English punchline is soft. - "You lunatic! / If anybody tries this at home, / it's no joke!!{wait}"
+- `EVENT0/OMAKE_01@037F1` - こりゃラインダンスじゃねーか (this is a line dance [Rockettes-style kicks]) - "chorus line" is a little vague and doesn't carry the rough じゃねーか. - "Wait, what the--? / That's a kick line!{wait}"
 
 ### Assessment
-`issue`: the pig-chase directions are swapped between the setup and the callback (both copies of the scene), so Kutani's "YOU go that way" retort points at the wrong girl.
+`ok` - Every bonus vignette works in order: the duck, firewood, werewolf, ski and tsunami punchlines all land; the callbacks hold ("It's a secret" / "That's a secret", Agano's moon rabbit leading into the Demon Rabbit dance); and Kutani, Imari and Agano each keep a consistent voice that suits the light tone of the Japanese.

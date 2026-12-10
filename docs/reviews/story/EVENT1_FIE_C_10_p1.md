@@ -1,20 +1,17 @@
 ### Issues
-
 #### Critical
 None.
 
 #### Important
-- **EVENT1/FIE_C_10@00DB9** - そうですね, Ai agreeing to Kutani's "let's really kick back and relax" - "It does." does not answer a suggestion. It reads like a line fitted to another scene during dedup repair. The same JP at 02B89 correctly follows "Loosening up your body helps"; this copy needs its own reply. - Suggested EN: `Yes, let us.{wait}`
-- **EVENT1/FIE_C_10@01E84** - ……はい, Kutani meekly accepting Ai's scolding ("If you intend to ask me out, please learn more about me") - "...Yes, sir." has Kutani calling Ai "sir", so the beat of him being cowed by her is lost. - Suggested EN: `...Yes, ma'am.{wait}`
-- **EVENT1/FIE_C_10@0225C**, **EVENT1/FIE_C_10@022FF** - そうでしょうか？, Ai's flat reply to "Rainbows are pretty, huh" and "Rainbows are so mysterious" - "Is it?" does not agree with the plural "Rainbows". Ai's deadpan put-down of the rainbow is the start of the joke, and it reads as a typo. - Suggested EN: `Are they?{wait}` (both lines)
+None.
 
 #### Minor
-- **EVENT1/FIE_C_10@00439** / **@00485** - 山手線ゲーム, then 山手線も……あるわきゃないか - The game is called "party word games" first and "category games" in the next line, so the callback loses its link. - Suggested EN for 00439: `For people my age, there's / karaoke, category games... the / King Game...{wait}`
-- **EVENT1/FIE_C_10@00D89** - ええ…… (lukewarm), answering "We finally made it." - "All right..." does not answer an arrival line. - Suggested EN: `Yes...{wait}`
-- **EVENT1/FIE_C_10@00E9E** - ……はい, a sulking Ai at a place she dislikes - "...Yes, sir." sounds military or sarcastic, and Ai never uses "sir" anywhere else in this chapter. - Suggested EN: `...Very well.{wait}` or `...Yes.{wait}`
-- **EVENT1/FIE_C_10@019ED** - 部屋に飾るとかすれば - Ai's line just before says "such a thing... it", and Kutani switches to "them". - Suggested EN: `Can't you just put it up in / your room or something?{wait}`
-- **EVENT1/FIE_C_10@02EC5** - ええ、いいですよ - "I'd like that" is the only contraction Ai uses in the whole chapter; everywhere else she keeps full forms. - Suggested EN: `Yes, I would like that.{wait}`
-- **EVENT1/FIE_C_10@03087** - やっぱり？ - "Really?" loses the "I thought so" sense. - Suggested EN: `Figured.{wait}` or `I knew it.{wait}`
+- `EVENT1/FIE_C_10@00485` - JP: no karaoke, and the Yamanote Line (山手線) couldn't exist here. Problem: the original joke is that the game needs Tokyo train stations. "Category games... no way they'd have that" reads as a non sequitur, because a category game needs nothing. Suggested EN: `I see... There's no karaoke... / and my category game is all / train stations... yeah, no way.`
+- `EVENT1/FIE_C_10@01FF1` - JP: 亜衣さんの考え方って (the way you think). Problem: Kutani is speaking to Ai, but "the way Ai-san thinks" makes it sound like he is talking about her to someone else. Suggested EN: `It's just, the way you think, / Ai-san, seems to go against what / most people like a lot...`
+- `EVENT1/FIE_C_10@0254C` - JP: ところでさっきの話なんだけど. Problem: Ai heard him say it aloud (that is why she answered), so "what I was just thinking" doesn't match. Suggested EN: `W-well, yeah... Anyway, about / what I was just saying.`
+- `EVENT1/FIE_C_10@0282D` / `@02850` - JP: Io's "よくわかってるじゃありませんか" with Ue finishing "……わたしたちのことをね！". Problem: put together, the English reads "you understand perfectly... all about us", which is clumsy. Io's line also needs to keep echoing Ai's line at @02723. Suggested EN: Io `My, you understand perfectly...` and Ue `...what we're like, huh!`
+- `EVENT1/FIE_C_10@031EB` - JP: まあね (well, yeah). Problem: "...Kinda." waters down a compliment that Ai thanks him warmly for in the next line. Suggested EN: `...Well, yeah.`
+- `EVENT1/FIE_C_10@01842` - JP: a three-choice gift menu. Problem: the three options are worded in different shapes ("I was thinking of a toad..." / "Maybe a bouquet?" / "Maybe something to eat?"). Suggested EN: `How about a toad? / How about a bouquet? / How about something to eat?` (check it fits the menu cell width)
 
 ### Assessment
-`issue` - three replies don't follow the line before them ("It does." at 00DB9, and "Is it?" answering "Rainbows" twice), and Kutani calls Ai "sir" at 01E84. Apart from those, Ai's voice stays consistent and the chapter's running gag about her odd taste works. The callbacks also hold: "Speak of the devil", "light" exercise, and the lottery setup paying off as her confession.
+`ok` - The chapter holds together all the way through. Ai keeps her formal voice and her backwards taste the whole time, the lottery leads up to her confession with the fainting gag and the "you've turned normal" punchline intact, and the "speak of the devil" callback and the snakeskin outfit that backfires on Kutani both land. Io, Ue and the soldiers sound right, and nothing gives a reveal away early.

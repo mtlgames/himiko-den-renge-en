@@ -6,21 +6,29 @@ None.
 #### Important
 None.
 
-Kouran's voice holds throughout the chapter. She drops articles and verb endings ("When you free, I want you come"), uses "I" as the subject and switches to third-person "Kouran" where the Japanese does. Kutani stays a relaxed modern teen in every scene. Each wordplay beat keeps its setup and its correction:
-- 光陰/強引: "sparrow", corrected to "arrow".
-- 潮干狩り/消費がいい: "Calm digging", answered by "You're hopeless".
-- 未定/見てえ: "I'll have to see" becomes "You want see?"
-- 寒風/乾布摩擦: "cold-wind" against "dry-towel", and "different word".
-- 五時起き/お仕置き: "punchment". Kutani's line that the slip "sounds even worse" matches the Japanese まちがえるほうが大変.
-- お稽古/特訓, ジツリキ/実力: both work.
-
-The fluent coquettish line at 00867 (おひまなら来てよね) is kept fluent, so Kutani's "Who on earth teaches her stuff like that..." still lands.
-
 #### Minor
-- EVENT1/REN_C_05@00905 - 仲秋の名月 corrected from Kouran's 九洲の名月 - The JP joke is the sound-alike (chuushuu/kyuushuu). "harvest moon" doesn't sound like "Kyushu", so the correction reads as random. 00A05 ("it's not the Kyushu...") calls back to it. - "It's the mid-autumn moon, Kouran. Not the Kyushu one."
-- EVENT1/REN_C_05@00E3C, @0108F - お～い - "He-ey" reads like a stutter. The glossary says a stretched ～ becomes stretched letters. - "Heyyy... No half-killing either..." / "Heyyy, come on, Kouran..."
-- EVENT1/REN_C_05@00E5B - 泣かすくらいで勘弁ね - The word order is clumsy even for Kouran. - "Not okay? Then I go easy, just make them cry."
-- EVENT1/REN_C_05@00867 - おひまなら来てよね (a well-known Showa song title) - This is fine as it stands. For polish, a more sing-song, coquettish line would make the "who taught her that" punchline sharper. - "If you're free, do come by~"
+- **EVENT1/REN_C_05@00867** - JP: おひまなら来てよね, a coy line lifted from an old pop song, said in suddenly fluent Japanese. The joke is the sudden switch, and Kutani's next line ("Who on earth teaches her stuff like that...") reacts to it. The current English is fluent, but it doesn't sound obviously borrowed or coquettish, so the switch is easy to miss.
+  Suggested EN: `If you're free, come on by, honey~{wait}`
+- **EVENT1/REN_C_05@00CD0** - JP: 字が違う ("it's written with different characters"). Here "cold-wind rubdown" and "dry-towel rubdown" differ by two words, so "a different word" doesn't quite fit.
+  Suggested EN: `I'm telling you, that's not the word!{wait}`
+- **EVENT1/REN_C_05@00C25** - JP: もう、そんなことではダメね. "Geez" is one of Kyo's listed markers, so it blurs the two voices a little.
+  Suggested EN: `Mou! That no good at all. / Kouran wait for you.{wait}` (or drop the interjection: `No, no, that no good at all.`)
+- **EVENT1/REN_C_05@00EC9** - JP: 九峪様、香蘭応援する. She is telling him to cheer for her, but the English reads like a plain statement.
+  Suggested EN: `That fine. Kutani-sama, you cheer / for Kouran.{wait}`
+
+Checked and fine:
+- **Mishearing puns:** All of Kouran's mishearings work as English jokes that Kutani can correct:
+  - "time flies like a sparrow / an arrow"
+  - "Calm digging"
+  - "full blast" (her 全開 for 満開, "in full bloom")
+  - the Kyushu/mid-autumn moon (the @00A05 callback is kept)
+  - "I'll have to see" → "You want see?" (the 未定/見てえ mix-up)
+  - "punchment" (her 五時起き for お仕置き, "punishment", with Kutani's "sounds even worse" kept)
+  - "lessons/training from hell"
+  - "strongness"
+- **Kouran's voice:** Her broken English stays the same across every scene. She never uses "Me" as the subject. Her third-person "Kouran" matches where the Japanese uses 香蘭.
+- **Kutani's voice:** He stays casual and deadpan throughout.
+- **No early reveal:** @00976 says "Even if she becomes queen", so it doesn't name her as the queen.
 
 ### Assessment
-`ok` - No continuity, voice or punchline breaks. Kouran and Kutani stay in voice, and every malapropism gag keeps its setup and payoff.
+`ok` - every running mishearing joke lands in English and both voices hold all chapter; only small polish items remain.

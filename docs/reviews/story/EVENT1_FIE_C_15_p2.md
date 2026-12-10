@@ -6,13 +6,12 @@ None.
 #### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- `EVENT1/FIE_C_15@0439B` - JP: since Atago-san is down, he asked me to cheer her up - Shino is speaking to Atago, but the line calls her "Atago-san" and then "you" in the same sentence, so it reads awkwardly. - `He said you were feeling down, Atago-san, / and asked me to cheer you up...{wait}`
-- `EVENT1/FIE_C_15@03B88` - JP: うん…… I'm clumsy, so I'm not confident - Kutani has just asked "You sure you'll be okay?" A flat "Yeah..." sounds like a yes, then the line says the opposite. The JP うん here is a hesitant "Mm...". - `Mmm... I'm a klutz, so I'm not / sure I can...{wait}`
-- `EVENT1/FIE_C_15@040F1` - JP: is it okay to invite her...? - The middle sentence is a question but ends in "..." with no "?". "Ask her out" also leans more toward dating than 誘う needs. - `Atago seems really down... Is it / okay to invite her out...?{wait}Well, I'll at least go and see.{wait}`
-- `EVENT1/FIE_C_15@03CA2` - JP: 南国育ち (raised in a warm southern land) - "the south seas" adds an island setting the JP doesn't say. - `But I grew up down south where / it's warm! For me, this is plenty cold!{wait}`
-- `EVENT1/FIE_C_15@040BE` - JP: はい、町の方へいかれました - Kutani asked "where'd Atago go?", so an answer starting with "Yes" sounds off in English. - `She went toward town, sir.{wait}`
-- `EVENT1/FIE_C_15@03F56` - JP: そうかな…… (I wonder...) - "You think so..." is a statement without a question mark, so her hesitation is flat. - `Do you think so...? Okay. Then / let's make a campfire!{wait}`
+#### Minor
+- `EVENT1/FIE_C_15@03F13` - JP: people will think she caused another accidental fire (ボヤ) again. Problem: they are about to light a fire on purpose, so "started another fire" reads as if lighting the campfire is the problem. The joke is that people will mistake the smoke for one of her accidents. Suggested EN: `But... everyone'll think I set / something on fire again!{wait}`
+- `EVENT1/FIE_C_15@03CC4` (choice 2) - JP: 乾布摩擦, a rubdown with a dry towel on bare skin. Problem: Atago later calls his motives impure (03DEB), only agrees if he can't see her (03E44) and calls him a perv (03E9E). All of that depends on the player knowing the rubdown is done stripped, and "dry-towel rubdown" doesn't say so, so the punchline lands softer. Suggested EN: `Let's do a bare-skin towel rubdown` (if it fits the choice width).
+- `EVENT1/FIE_C_15@038C3` (choice 3) - JP: carry it so it doesn't break. Problem: "Carry it without breaking it" is stiff for Kutani next to the other two casual options. Suggested EN: `Try not to break it, okay?`
+- `EVENT1/FIE_C_15@03F56` - JP: そうかな…… (unsure, then she gives in). Problem: "Do you think so...?" answers "I'm here, aren't I?" a little oddly. Suggested EN: `Well... if you say so. Okay. Then / let's make a campfire!{wait}`
+- `EVENT1/FIE_C_15@03AC9` / `@03B0B` - JP: these lines keep using 目的 ("the point") from 03A58. Problem: the English moves from "the point is" to "matters more", so the gag of Atago repeating his own words back wrong is a little looser. Suggested EN: `Huh? But the point is delivering / it, not not losing it, right?{wait}` and `Huh? Huh? So the point is NOT / delivering it, not losing it?{wait}`
 
 ### Assessment
-`ok`: The three errand branches keep their comedy loops, including the repeated "Slow and sure, got it! So, where am I going?" and the lose/deliver muddle. Atago stays bright and bouncy, Shino stays gentle and mature, and the scenes with the stinky jacket, the rubdown, the campfire and Shino cheering Atago up all hit their beats. Only small phrasing nits remain.
+`ok` - All of the errand, cold-day and cheer-up scenes read straight through: the "slow and sure" loop gag and both punchlines land. Atago stays bubbly with "Kutani-sama" throughout and Shino gentle, and only small wording polish is left.

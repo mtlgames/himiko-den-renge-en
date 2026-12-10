@@ -1,5 +1,14 @@
-### Issues
+# Story review: EVENT1_B_02 (Seika joins at Kanoya Castle)
 
+This file holds several alternate versions of the meeting, depending on who finds "Hanabi":
+- **Kutani:** 00065–0011A, which continues into the full scene at 005A4–00DE8.
+- **Imari:** 0015D–0023C, plus a second version with Agano at 00273–003EA.
+- **Shino:** 00429–00565.
+- **After meeting the sisters at Kushima:** short versions for Imari (00E15–00F4F) and Shino (00F82–010C6).
+
+Each version reads coherently on its own. Imari, Agano and Shino react to the same self-introduction in their own voices, and the fallback lines in the Kushima versions match the full scene ("Hanabi-samaaa!", "You can call me Seika now").
+
+### Issues
 #### Critical
 None.
 
@@ -7,18 +16,20 @@ None.
 None.
 
 #### Minor
-- **EVENT1/B_02@00ED5 and @0104C**: JP あなたを連れてくると言ってこの城に向かった means "they headed for this castle, saying they'd fetch you." The EN "saying they'd bring you here..." doesn't make sense, because Hanabi is already at this castle. Suggested EN: `They set off for this castle, / saying they'd come and fetch you...`
-- **EVENT1/B_02@00F0A and @01081**: JP 亜衣たちがこちらに means Ai and the others headed this way. They haven't arrived, so "are here...?" makes the meetup sound odd. Suggested EN: `Oh my, so Ai and the others came / this way...?{wait}Then I shall meet up with the / three of them and head for your / army's main force.{wait}`
-- **EVENT1/B_02@000F4**: JP 女と見ればすぐそれだ is Kiyomizu being sarcastic. The EN uses a contraction, which her voice row only allows when she's flustered, and "it's always that" is flat. Suggested EN: `Honestly... The moment he sees a / woman, he is at it again.`
-- **EVENT1/B_02@008A4**: JP ええっ!? is plain surprise. Seika is a princess, even while posing as Hanabi, and "Whaaat!?" sounds too slangy for her. Suggested EN: `What!?`
-- **EVENT1/B_02@00BBC**: JP そう……伊雅様が…… is her quiet grief. "Iga-sama did..." trails off awkwardly after Kiyomizu's line. Suggested EN: `I see... Iga-sama worried / about me...`
-- **EVENT1/B_02@00D15**: JP 星華って呼んでいいわよ is warm and relaxed, because she's talking to her own retainers. "You may call me" sounds stiffer than the line. Suggested EN: `You can call me Seika now. I am / joining the Yamatai army. You / will help too, won't you?`
-- **EVENT1/B_02@01015**: JP is a question (～方ですね？). "Then you must be... spoke of?" mixes a statement with a question mark. Suggested EN: `Then are you the one the three / sisters at Kushima Castle / spoke of?`
-- **EVENT1/B_02@00358**: Agano's line "Eh, we'll deal with that if it happens!" is accurate but plain for her breezy voice. Optional EN: `Eh, we'll cross that bridge when / we get to it! Let's go back and / let Kutani-sama decide.`
+- **005CB** – 聞きましたが – Seika is still in her formal persona here, but "I've heard" uses a contraction. The same speech uses "I have heard" at 006F1. – "How do you do. My name is / Hanabi. I have heard you are / fighting to defeat Kukone..."
+- **00A45** – まあ、伊雅様の!? – "Iga-sama's!?" makes the reader supply "ninja" from the line before, and it stumbles on first read. – "Oh my, Iga-sama's ninja!? Then / where is Iga-sama now?"
+- **00ABD** – 幼い頃伊雅様にはよく遊んでもらったわ – This is a grief beat, and "often played with me" sounds a little clinical. – "...I see... When I was little, / Iga-sama used to play with me / so often."
+- **00C17** – 少しはお役に立てるでしょう – 少しは is modest, but "I shall be of some use" sounds like a flat claim. – "I can use sorcery and gather / word from allies everywhere. I / should be of some small use."
+- **00318** – 本隊に連れていって – "If I bring her" leaves out where. Shino's version of the line (004D1) says "bring her back". – "Does she really want to help? If / I bring her back and it's a lie, / that'd be terrible..."
+- **00FA3** – ええ……あなたは誰ですか？ – Here ええ confirms "yes, we are", but "Yes...?" reads as puzzled. – "Yes... And who might you be?"
 
-**Note for the controller (not a translation issue):** some speaker labels in this chapter are wrong, so check the speaker map before anyone acts on them.
-- @00093, @0015D, @00273, @00429, @00E15 and @00F82 are labelled "Kyo", but they are clearly Hanabi/Seika speaking. The EN is correctly written as her lines.
-- @00DE8 is labelled "Ue", but it is the system's "has joined" message.
+#### Notes for the controller (not issues in the English)
+- **Wrong speaker labels:**
+  - Lines tagged "Kyo" at 00093, 0015D, 00273, 00429, 00E15 and 00F82 are all spoken by Hanabi/Seika. Kyo's real portrait in this file is portrait 35 (おいら, 天魔鏡の精). The English is in Seika's register, so the text is fine, but the speaker map needs fixing.
+  - 00DE8 is a system "has joined!" message tagged Ue.
+  - Portrait 05 is Seika speaking as "Hanabi", before her name is revealed.
+  - Portrait 4E is probably Ue: the stretched "Hanabi-samaaa!".
+- **UNSURE (possible synopsis error):** at 00A6A–00BBC Iga is reported dead: Kukone's men attacked them "the other day", and Kiyomizu says 心配なさってました, in the past tense. The synopsis lists Iga as a living ally. Either he comes back later or the synopsis needs updating; later chapters would show which.
 
 ### Assessment
-`ok`: the chapter reads straight through in every branch. The callbacks hold (the abandoned castle mention, the three sisters at Kushima), the Iga grief beat lands, and Kutani, Kyo, Seika and Ue stay in voice. Only Minor wording issues remain.
+`ok` – all the alternate versions are consistent with each other, the voices hold (Seika, Kyo, Kiyomizu, Kutani's smooth-talk gag and its put-down), and only small register polish is left.

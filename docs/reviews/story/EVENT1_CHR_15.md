@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,12 +7,19 @@ None.
 None.
 
 #### Minor
-- `EVENT1/CHR_15@00578` - これほどまでにドジだとはな (Kutani, said almost in awe) - Atago's next line is "Quit being impressed" (感心してないで). "I never knew anyone could be this big a klutz" sounds disapproving, not impressed, so her answer has nothing to push against. - "Wow... I never knew anyone could be / *this* big a klutz. Impressive."
-- `EVENT1/CHR_15@01493` - 打ち上げ花火？ (Atago repeats Kutani's word as a question) - Kutani has just said "fireworks", but she answers "Skyrockets?". That isn't an echo, so it reads like she misheard. - "Fireworks?"
-- `EVENT1/CHR_15@00D40` - 故郷の海に戻ったみたい - "back at / the sea back home" says "back" twice. - "Yeah! It's just like the sea / back home! Mii-kun's happy / too!!"
-- `EVENT1/CHR_15@0211E` - あははは / 海ヘビも冬眠するのかな？ / で、愛宕は… - Two sentences in a row start with "So". - "Ahaha. Do sea snakes hibernate / too? Anyway, what were you up / to, Atago?"
-- `EVENT1/CHR_15@03195` - さっすが九峪サマ！ (= "just what I'd expect from Kutani-sama") - "that's my Kutani-sama!" sounds like she is claiming him as hers. That steps on the slow romance build, where her feelings stay unspoken (00905, 0178D, 03F90). - "Really? Wow, you're the best, / Kutani-sama!"
-- `EVENT1/CHR_15@028CA` - く、九峪……サマ？ - The spacing in "Kutani... -sama?" is odd. - "K-Kutani...-sama?"
+- **EVENT1/CHR_15@027F2** - 踊り、教えて、教えて！ - "the dance" reads as though a particular dance was set up earlier, but nothing in the chapter does that. Atago is a dancer herself, so she wants to see Kutani's style. - `Hey, hey! Teach me a dance, / teach me!` (or `Show me your dance, show me!`)
+- **EVENT1/CHR_15@02E67** - 次はもっといいのを焼くから - "fire" is the right pottery word, but the only clue that this is pottery is "these shards" (@02C59), so a player may not follow it. - `It's okay. I'll make an even / better one next time...`
+- **EVENT1/CHR_15@032B1** - だあってぇ…… - Atago's stretched whine goes flat as "But...". Her voice calls for stretched words. - `Buuut... I asked for a "cool / band"...`
+- **EVENT1/CHR_15@00F5E** - 愛宕がこんなに喜んでるからね - "after all" in the middle of the sentence makes Kutani sound a little stiff. - `All right. Since you're having / so much fun, Atago.`
+- **EVENT1/CHR_15@02DDC** - 何個目の作品なの？ - Close enough, but the Japanese asks which number this piece was, which sets up the "Number thirty-six" answer more cleanly. - `Ha, hahaha... So, uh, what number / was that one?`
+
+Checked and fine:
+- **Running gags hold.** The clam-digging mix-up ("clam dipping"/"clam digging") lands. "I messed up agaaain" at @02D59 comes back at @03B33. The "for once she didn't trip" joke (@01361) works. The klutz thread stays steady across every scene.
+- **Atago's voice holds.** She stays bright, bouncy and casual all chapter ("gonna", "'cause", "Kutani-samaaa", "Yaaay"). Her soft beats (@00905, @01AAA, @0178D) shift register without going neutral.
+- **Kutani's voice holds.** He keeps a relaxed, teasing modern-teen voice throughout.
+- **Callbacks are kept.** Mii-kun is a sea snake (@00D40 and @0211E). The "the other day" apology (@044DE) follows the angry stress-eating scene. Ue's fireworks lead to the sparklers.
+- **The comedy endings land.** The plates and unpaid bill (@04260 to @042C5), the snowman roll-home and the old-guys backing band all keep their punchlines.
+- **Speaker labels.** @017C9 "Nope, nothing." is Atago's reply, but it is shown without a portrait. The Japanese does the same, so there is nothing to fix in the text.
 
 ### Assessment
-`ok` - The voices hold all chapter: Atago stays bubbly with "Kutani-samaaa", and Kutani stays a casual teasing teen. Her catchphrase "I messed up agaaain" stays the same at 02D59 and 03B33. Two setups pay off later: "cool when you dance" (0379F) returns at 03B0D, and "I'll show you sometime" (048CB) is answered by the contest. The comic beats work: clam-digging, the snowball roll, the plates and the bill, and "you're fat" vs "you'll get fat". Her unheard confessions keep their soft tone. Only the Minor wording slips above remain.
+`ok`: no continuity, voice or emotional problems across the chapter; only five small polish items.

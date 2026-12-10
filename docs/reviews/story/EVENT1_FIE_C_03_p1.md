@@ -1,37 +1,32 @@
 ### Issues
-
 #### Critical
-None. This file is a set of separate one-off Seika scenes (New Year, cherry blossoms, harvest festival, rain, sacred rite, King Game, birthdays, dates, talks). Each scene holds together. No later reveal is given away, and 0x3842 only says "queen candidates".
+None.
 
 #### Important
-- **0x00E49 / 0x00E69**
-  - JP: Seika says 今の私たちみたいに ("like us right now"). Io pretends to hear it as Seika and Kutani.
-  - Problem: "like the two of us now" already means Seika and Kutani. So Io isn't twisting anything, and Seika's "That is not what I meant!" (0x00E9E) makes no sense. The joke depends on the vague "us".
-  - Suggested EN:
-    - 0x00E49: "Yes... just like we are now..."
-    - 0x00E69: "Ooh, isn't that a rather / suggestive thing to say? 'Like / we are now'..."
-- **0x00B16**
-  - JP: 帰る、か…… Kutani thinks about going back to his own world, which Seika has just raised ("And yet you will go back", 0x00981).
-  - Problem: it comes right after Seika's "I shall take my leave for today", so "Going home, huh..." reads as if Seika is going home. The scene's closing thought and its link back to 0x00981 are lost.
-  - Suggested EN: "Going back, huh..."
-- **0x02A3F**
-  - JP: うふふ, Seika's quiet ladylike laugh.
-  - Problem: "Ehehe." is Ue's giggle (style reference). Earlier in this same file Seika laughs "Fufufu" (0x007EE), so her voice slips here.
-  - Suggested EN: "Fufu."
-- **0x01620**
-  - JP: はい！ Seika eagerly agrees with Kutani.
-  - Problem: "Yes, sir!" is a soldier's reply. It doesn't fit a princess who speaks formally. Coming right after her "I am counting on you!", it should sound warm.
-  - Suggested EN: "Yes!" or "I will!"
+None.
 
 #### Minor
-- **0x01121** (Io, はい！): "Yes, sir!" is said to Seika, a woman. Suggested: "Right!" (Ai already says "Yes!" on the line before).
-- **0x01C2F** (Seika agreeing to a date): "Sure. I don't have anything... I don't mind." makes her sound neutral and modern. Suggested: "Very well. I have nothing / in particular today, so I do / not mind."
-- **0x02144** (Seika, the bored date): "Let's go back now" uses a contraction she avoids elsewhere ("let us go home", 0x0205E). Suggested: "...Let us go back now, / Kutani-sama..."
-- **0x022FE / 0x02320**: "I'm sorry." Suggested: "I am sorry." This keeps her register in polite refusals.
-- **0x03213** (Ai, formal strategist): "I'll come back later." Suggested: "I shall return later."
-- **0x01173** (Seika, はい！ when asked to dance): "Okay!" is a little casual for her. Suggested: "Oh! ...Yes!"
-- **0x00B4E** (Seika, そうですよね after the "other girls" choice): "I knew it." hits harder than "Of course." Suggested: "I knew it. Kutani-sama, you / are always... always, always, / always!"
-- **0x02A87** (Kutani, な、話し合いって...): な here means "See?", not a stutter. Suggested: "See? Talking things over is / important, right?"
+- `EVENT1/FIE_C_03@00744` - ほんとうかなぁ？ (Seika teasing his "now I'll really show what I've got") - "Is that sooo?" reads stiffly; a teasing doubt carries the beat better and Seika stays prim - suggested EN: `Are you suuure?{wait}`
+- `EVENT1/FIE_C_03@00CF8` - 冬虫夏草 (Ai names her favourite seasonal sight instead of cherry blossoms) - the literal "winter worm, summer grass" in quotes reads oddly in English. Using the real English name keeps the joke tight, and Ue's "What's that?" plus Ai's mushroom explanation still work - suggested EN: `Is that so? I prefer cordyceps / myself.{wait}`
+- `EVENT1/FIE_C_03@0177F` - それから私も…… (Seika draws a lot herself as Kutani explains) - "And then I..." loses that she is drawing one right then, which sets up her "Oh my! I am the King!" two lines later - suggested EN: `Yes, Kutani-sama. And I draw / one too...{wait}`
+- `EVENT1/FIE_C_03@01255` - まさに、めぐみの雨ってわけだ - "A real blessing of rain" is a little awkward - suggested EN: `I see... A real blessing from / the heavens, then. That's great.{wait}`
+
+Notes from the read-through (no action needed):
+- **Continuity holds across the branches.** In the New Year scene, Seika says she'll tell her wish after hearing his (005E8), Kutani asks for it later (00788), and then complains "I told you mine properly!" (00813). After the "other girls" choice, the jealous outburst (00B4E-00BE0) follows naturally. The cooling-off run with Seika avoiding him (03611, 0364A, 037E4) also flows in order.
+- **Voices match the style reference.**
+  - Seika stays regal with no contractions except in the playful lines where the Japanese is playful too (00846 ～ちゃいますよぉ).
+  - Ue's stretched vowels are consistent.
+  - Ai is formal ("I shall return later").
+  - Io is polite and teasing off duty, which fits her private-scene row; her "Oh my, big sister... something to say?" lands the joke at 01020.
+  - Kutani stays casual throughout.
+- **The emotional beats land.** These are Seika's quiet "And I, too..." (00A8C), the "always, always, always!" outburst, and the cooling-off scenes ("Man... she really can't stand me.").
+- **Glossary terms are respected:**
+  - 山手線ゲーム is "word games".
+  - 王様ゲーム is "King Game".
+  - 女王候補 is "queen candidates".
+  - 神の遣い is "Messenger of the Gods".
+  - 宗像三姉妹 is "Munakata sisters".
+- **No reveals are given away early.** No candidate is called "the Himiko" before the ending.
 
 ### Assessment
-`issue`: the "us" joke in the cherry-blossom scene doesn't work as written, the "Going back" thought at 0x00B16 reads as being about Seika leaving, and Seika's voice slips twice (Ue's "Ehehe", a soldier's "Yes, sir!").
+`ok` - no Critical or Important issues: continuity, voices and emotional beats hold across all the branches, and only four small wording tweaks are left for the polish pass.

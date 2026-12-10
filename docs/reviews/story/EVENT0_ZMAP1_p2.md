@@ -1,5 +1,21 @@
-### Issues
+# Story review: EVENT0_ZMAP1_p2
 
+The chapter reads cleanly in story order. Running gags all land:
+- Kutani asks "Where's that?" about the base he's supposedly about to liberate.
+- Kiyomizu's "Kutani-sama" routine pays off with "...Kutani."
+- Kyo's "pwetty" line, and the pinch that proves it isn't a dream.
+
+The setups also hold:
+- Soma's "It can't be!?" gets Jakatsu's "Oh, but it can."
+- Kyo's "Why'd YOU show up...?" keeps the hint that Kyo expected Himiko.
+- The fable on the wooden tablets foreshadows the story.
+- Nothing gives Hanabi away: she stays "a person called Hanabi-sama."
+
+All the voices match their style-reference rows:
+- Kyo is bratty, Kiyomizu clipped, Agano breezy and Suzu terse.
+- Tobe's broken speech, Koto's flirting and Soma's old-man bluster all carry over.
+
+### Issues
 #### Critical
 None.
 
@@ -7,38 +23,30 @@ None.
 None.
 
 #### Minor
-- **Kiyomizu's lines use contractions.** Her style-reference row says no contractions unless she is flustered, and here she is cold and on duty. The lines still sound curt, but these should be fixed in the polish sweep:
-  - 03800 - 国府城に戻ることはできないだろ - "They can't go back" -> "They cannot go back, not with Kukone soldiers in it."
-  - 03A8C - 胸を張るな - "That's nothing to brag about." -> "...That is nothing to brag about."
-  - 0415C - 住む者もなく - "No one's lived here since" -> "No one has lived here since"
-  - 041AF - 中に誰かいる - "Someone's inside." -> "Someone is inside."
-  - 055B8 - そう呼ばせてもらおう - "Then that is what I'll call you." mixes a full form with a contraction. -> "Then that is what I shall call you. ...Kutani." Using "shall" also makes the line drier, which helps the payoff of the name gag.
-- **Speaker labels in the chapter file are wrong (the English needs no change).** These labels come from the chapter tool, not the translation:
-  - 041E6, 04236, 042DE and 0435C are labelled "Kyo". The speaker is actually the resistance man (portrait 49 from 04370 on): he uses 俺, Kiyomizu grabs him, and Kutani's next line calls him "he". The English already treats him as that man.
-  - 04F6D is labelled "Shino" but is the system's "joined" message.
-  - 03C2F is labelled "Suzu?". Its formal court greeting may belong to Shino.
-  - If these labels come from the speaker map, fix the map so translators of later chapters don't get the wrong voice.
-- **03AD8** - 国府城解放まででかまわない / 協力してくれ - "Just until Kokubu Castle is liberated is fine." reads awkwardly. -> "All right, it's settled! Even if it's just until Kokubu Castle is free, lend us a hand!"
-- **0617E / 061A7** - ひょっとして / ひょっとしなくても - Kyo's echo "No 'wait' about it" lands only weakly on Kutani's "Wait, you don't mean...". Making both lines use "maybe" would make the echo exact: 0617E "Huh? Maybe you mean... that thing? The bronze mirror they dug up!" / 061A7 "No 'maybe' about it. That's the one!"
-
-### What holds up well
-- **Running gags:**
-  - The "Kutani" / "Kutani-sama" gag works in all three parts (05031 to 05598), with Kiyomizu's sarcastic over-praise and Kutani giving in.
-  - Kutani bluffing that he knows Kokubu Castle (038D3, 03932, 03989) lands.
-  - "Oh, but it can" (03ED3) answers "It can't be!?" (03EBC).
-  - "Pwetty" (06208 / 06244) and Kyo's "dope" (04B30) work.
-- **Callbacks:**
-  - "Tall tale" (05CA4, 061D9, 06208) is kept across the flashback.
-  - "Messenger of the Gods" in the wooden tablets (05C3A) matches Kutani's title (05567).
-  - Kyo's "Why'd YOU show up?" (060CE) sets up that the mirror expected Himiko.
-  - Kutani's "Otherwise I can never go home" (057E4) states his motive.
-- **Voices:**
-  - Jakatsu and Soma are consistent: archaic menace, and a blustering lord who changes to bootlicking in front of Jakatsu.
-  - Tobe's broken English stays consistent.
-  - Koto's innuendo lands.
-  - Shino is graceful and Suzu terse.
-  - Kyo is bratty and uses Kutani's name throughout.
-- **No reveals:** Hanabi-sama is "a person", and Kyo's queen talk names no candidate.
+- **EVENT0/ZMAP1@03A69**
+  - JP: オレが戦ってるんだぜ！ (Kutani boasts that he's fighting himself).
+  - Problem: "Even I'm fighting!" sounds self-deprecating. The JP is a boast, and Kiyomizu's 胸を張るな ("don't puff out your chest") is aimed at that boast.
+  - Suggested EN: `Don't worry. Hey, I'm out there fighting, aren't I!`
+- **EVENT0/ZMAP1@03F00**
+  - JP: Soma asks, alarmed, whether they wounded Jakatsu.
+  - Problem: "Don't tell me they did that?" ends flat. It needs the alarmed tone.
+  - Suggested EN: `Jakatsu-sama... That wound? Don't tell me they did that to you!?`
+- **EVENT0/ZMAP1@04932**
+  - JP: the troupe head (座長) raised her, and the lord killed him.
+  - Problem: "the traveling troupe who raised me" makes the troupe the one who raised her.
+  - Suggested EN: `About a year ago, the lord here / killed the head of our traveling / troupe, the man who raised me.`
+- **EVENT0/ZMAP1@0505B**
+  - JP: 用があるから呼んだんだ (curt: "I called because I have business, obviously").
+  - Problem: the EN is a little flat and wordy for Kiyomizu.
+  - Suggested EN: `Why else would I call you?`
+- **EVENT0/ZMAP1@048B6**
+  - JP: Shino thanks them for the rescue.
+  - Problem: "saving us from that peril" is stiff, even for Shino.
+  - Suggested EN: `Thank you so much for saving us. / That was a close call.`
+- **Speaker labels only; the English needs no change:**
+  - 041E6, 04236, 042DE and 0435C are tagged `Kyo`, but they are the resistance man (portrait 49). He says 俺, and Kutani calls him "he."
+  - 03C2F is tagged `Suzu?`, but its formal court greeting fits Shino better, since Suzu is terse. The EN is neutral either way.
+  - Worth fixing in the speaker mapping so later reviewers aren't misled.
 
 ### Assessment
-`ok`: no continuity breaks or lost emotional beats. The only findings are Minor: Kiyomizu's contractions, a few awkward lines, and speaker labels that are wrong in the chapter file.
+`ok`: there are no Critical or Important issues. Continuity, voices and comic beats hold across the chapter; the items above are polish only.

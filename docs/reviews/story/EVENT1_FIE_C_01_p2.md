@@ -7,14 +7,20 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_01@036A6` - ええ…… (agreeing that she's tired) - "All right..." doesn't answer "You look kinda tired." It reads as if she's agreeing to a suggestion. - `Yeah...{wait}`
-- `EVENT1/FIE_C_01@041D2` - 誰からって…… (Kutani repeats Imari's 誰からですか) - he quotes "From whom", but her English line was "Who would you want one from?", so the echo doesn't match. - `Imari... "Who from"... You / think there's anyone else?{wait}`
-- `EVENT1/FIE_C_01@04468` - なに？ - "What was it?" is the wrong tense for a reply to "...Kutani-sama." - `What is it?{wait}`
-- `EVENT1/FIE_C_01@058D7` / `@058E4` - それでは / それでは……って？ / (Agano) それでは！ - the JP repeats それでは three times as a gag. Kutani's English echoes "Off", which Imari's line just before his doesn't contain ("Well then, I'll take my leave."). Fix Imari's line so the echo lands: `@058D7` `We'll be off, then.{wait}` (keep `@058E4` "Off"...? Wait, what? and Agano's "We're off! Bye-byeee!").
-- `EVENT1/FIE_C_01@0520E` / `@0528D` - 忍びだからな (said twice as a gag) - Kiyomizu's style row says no contractions. "I am a ninja." is drier and makes the repeated deadpan land harder. The same applies to `@05253` "I've already caught" → `I have already caught the enemy / spy who spread the rumor.{wait}`
-- `EVENT1/FIE_C_01@038DC` - どうせわたしは嫌な奴ですよ - "jerk" is slangy for plain, earnest Imari, and `@05B90` already uses "horrible girl" for 嫌な女. - `Yes, well, I'm just a horrible / person anyway!{wait}`
-- `EVENT1/FIE_C_01@06300` (choice 2) - 上乃とはこういうわけだ！ - "This is how it is with Agano!" could also mean "that's just how Agano is." The claim that Kutani and Agano are together is what sets off Imari's cold "I see" and her sarcastic well-wishing after it. - `Agano and I are an item!`
-- Note, no change needed: `@04272`/`@042A5` - Kutani asks if the soldier belongs to "the other queen candidates", and Imari names Tenmoku, who isn't a candidate. The mismatch is in the Japanese too, so the English is faithful.
+- `EVENT1/FIE_C_01@03CBE`, `@05068` - あら, 描けるんですか / まあ！それって - Imari says "Oh my" twice. The style reference gives "Oh my" to Tenmoku, and on Imari it sounds older and more refined than her plain, earnest voice. - "Oh, you can draw?" / "Oh! You mean..."
+- `EVENT1/FIE_C_01@05038` - 伊万里がいつも食べてるものなら そうだろうと思ったんだ - The compliment is the payoff of this branch (she's pretty, so loquats must be good for your looks). "It had to be..." trails off too vaguely, and Imari's "Oh my! You mean..." lands on nothing. - "But if it's something you eat all the time, Imari, I figured it had to work..."
+- `EVENT1/FIE_C_01@04079` - …そういう考えが読みとれますけど？ - The tag "Can't I?" is awkward. The JP けど？ is her challenging him to deny it. - "But I can see malice in your drawing, Kutani-sama. You were trying to make it funny, weren't you?"
+- `EVENT1/FIE_C_01@061AF` - 冗談だってば！ - "I said I was kidding!" claims he already said so, but this is the first time he does. ってば means he is insisting, not repeating himself. This also sets up "I keep telling you it was a joke!" at `@0623F`. - "Imari! I'm KIDDING!"
+- `EVENT1/FIE_C_01@05ED0` - ウソ！九峪様はもうおわかりになってるはずです！ - "That's not true!" reads as if she is disputing a fact. Her real point is that he is pretending not to understand. - "Liar! Kutani-sama, you must already know!"
+- `EVENT1/FIE_C_01@05396` - 九峪様のお考え一つで わたしたちは動きます - "We move on a single thought of yours" is stiff for Imari's plain sincerity. - "One word from you, Kutani-sama, and we all move. Please think carefully before you speak."
+- `EVENT1/FIE_C_01@03F37`, `@0400B` - 九峪様、ひっど～い！ - Agano's stretched ～ is dropped, though the house map stretches it elsewhere (e.g. "squiiirm", "Byeee"). - "Kutani-sama, you meeean!"
 
 ### Assessment
-`ok` - Imari, Agano, Kutani and Kiyomizu keep their voices through every branch, and the running gags land (Agano's rumor, the "doodle" callback, "I'm a ninja" / "Impressive", the poisoned loquats, the drive with no license); what's left is four small echo or line-reply fixes and three wording fixes.
+`ok` - All the callbacks hold across the chapter:
+- "doodle"
+- "That's what I just asked you!"
+- Agano spreading rumors, from the turn-down rumor scene through "I'm gonna tell everyone!"
+- Kiyomizu's "I am a ninja." / "...Impressive." repeated gag
+- "first queen candidate I ever met" matching "known you longer than anyone"
+
+Each branch reply fits the choice that triggers it, the voices stay steady (Kiyomizu clipped with no contractions, Agano breezy, Kutani's mock-polite "Agano-san"), and the comedy punchlines land.

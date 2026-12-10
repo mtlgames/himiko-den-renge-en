@@ -4,13 +4,13 @@
 None.
 
 #### Important
-- `EVENT1/FIE_C_02@068BC` - JP: "Well, even when you talk about family-like things, honestly they don't really mean much to me." Shino is answering Kutani's lines about the warm "family time" at dusk. She is saying that family life is something she has never known. The current EN, "being called the domestic type doesn't quite ring true for me", reads as if Kutani had called her domestic, and he never did. That breaks the next lines. Kutani's apology at `@068EF` ("S-sorry. Now that I think about it, Shino, you...") is him remembering she has no home or family, and Shino's turn at `@06929`-`@06983` ("I'm starting to understand... I have a home now too") resolves it. With the current EN, the apology has no cause and her arc in this scene loses its starting point. Suggested EN: `Let me see... To be honest, / "family time" isn't something / I've ever really known.{wait}`
+None.
 
 #### Minor
-- `@06A42` - なに？ - "What was it?" is past tense and odd here, because Shino hasn't asked anything yet. Suggested EN: `What?{wait}` or `Yeah?{wait}`
-- `@06AFE` - そうですね, replying to "It's hard to believe we're at war with Kukone" - "It does." doesn't fit that sentence. Suggested EN: `It is.{wait}` or `Yes, it is.{wait}`
-- `@06745` - ひどいです！ - "That's awful!" can read as a comment on the situation. In the JP she is accusing him of mixing her up with another girl, which is the punchline of the bit. Suggested EN: `How could you!{wait}`
-- `@070C8` - ……ありがとうございます - "...Thank you very much." is a bit stiff for this soft, shy closing beat. Suggested EN: `Yes... ...Thank you.{wait}`
+- `EVENT1/FIE_C_02@066B7` - そ、そうなの？そうだっけ？ (Kutani is unsure after Shino asks whether he has her mixed up with someone) - "Was it?" has nothing clear to refer to. It follows "Aren't you mixing me up with someone else?", so the reply should be about whether he is. - `R-really? Am I?{wait}`
+- `EVENT1/FIE_C_02@0670B` - 海に誘っていただいて楽しみにしていたのに…… (she was looking forward to being invited to the sea) - The word order is clumsy, and the line sets up the "How could you!" punchline that follows. Tightening it makes the sulk land better. - `And here I was, looking forward to / you inviting me to the sea...{wait}`
+- `EVENT1/FIE_C_02@06DB5` - とりあえず、行くだけ行ってみるか (well, I'll at least go and try) - "I'll go and see, anyway" sounds stiff for Kutani. - `Shino's been down lately. Is it / okay to ask her out...? Well, / guess I'll just go try.{wait}`
+- `EVENT1/FIE_C_02@070C8` - ええ……／……ありがとうございます (yes... thank you) - "Yes... ...Thank you." has two ellipses in a row on one line, which looks like a typo in English. - `Yes... Thank you.{wait}`
 
 ### Assessment
-`issue` - At `@068BC` Shino says she doesn't know what family life feels like, but the EN has her rejecting being called "domestic", which breaks Kutani's apology that follows and the home/family arc the scene builds on.
+`ok` - Shino's voice is gentle and consistent across all four scenes. The comic beats work: the sea mix-up ending on "How could you!", and "boyfriend than family" followed by "aren't you embarrassed". The sunset/war scene keeps its mood and the "even if only in a dream" foreshadowing. Suzu stays terse, and the menu choice, the guard's answer and Suzu's visit follow on from each other.

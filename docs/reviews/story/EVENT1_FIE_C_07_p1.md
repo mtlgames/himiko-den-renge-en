@@ -4,42 +4,23 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_07@0036A**
-  - JP gist: 今年もよろしくな ("I'm counting on you again this year").
-  - Problem: Kiyomizu's next line (@0039C) answers "Yes. Leave it to me." That reply needs Kutani to have asked something of her. "Here's to another good year" is a toast, so her answer has nothing to respond to.
-  - Suggested EN: `Happy New Year! That was a / beautiful first sunrise. I'm / counting on you again this year.{wait}`
-- **EVENT1/FIE_C_07@01B20 → @01B32**
-  - JP gist: 覚えていろ ("you'll remember this!") is the setup. Kutani's punchline is ずっと忘れないぜ この思い出は ("Yeah, I'll never forget this memory").
-  - Problem: "You'll pay for this!" drops the word "remember", so Kutani's soft twist on it no longer connects. This is the scene's closing beat.
-  - Suggested EN: `Why you...! I won't let you / forget this!{wait}`. @01B32 then works as written ("...Yeah. I'll never forget this memory.").
-- **EVENT1/FIE_C_07@03570**
-  - JP gist: 私も……九峪だけは忘れないぞ ("but you alone I will not forget").
-  - Problem: she has just said she would forget everything and could not live alongside Kutani and the others. The point of the line is the exception: only him. "I will not forget you either, Kutani" turns it into a polite "me too" and repeats his name, so the emotional payoff is lost.
-  - Suggested EN: `Kutani... You, at least... I will / not forget... An idiot like you / is rare, after all...{wait}`
-- **EVENT1/FIE_C_07@007D9**
-  - JP gist: 伊雅様はいない…… 誰が私に命を下す？ (after the restoration, Iga-sama will not be there to command her).
-  - Problem: "Iga-sama is gone..." reads as Iga being dead. I searched `script/` for any line where Iga dies (伊雅様 near 亡/死/討たれ/逝) and found none. As written, the line hints at an Iga death that never happens, or gives one away early. UNSURE: if Iga does die later, the line still reveals it too soon.
-  - Suggested EN: `Iga-sama will not be there... / Who will give me my orders?{wait}`
+- **EVENT1/FIE_C_07@02659** - JP: 私の腹は減っていない ("my stomach isn't empty"). This is her literal-minded reply to Kutani's proverb 腹が減ってはいくさができぬ ("you can't fight on an empty stomach"). Problem: the English "I am not hungry." leaves Kutani's next line, 0266F "Oh... It isn't, huh.", with no "it" to refer to. The exchange reads like a mistake, and her deadpan comeback to the proverb is lost. Suggested EN: `My stomach is not empty.{wait}` This keeps 0266F as it is.
 
-#### Minor
-- **Kiyomizu uses contractions in calm lines.** Her style row says no contractions unless she is flustered.
-  - @0228C: `...I am busy, so stop fooling / around.`
-  - @023E9: `I am busy, so stop teasing me.`
-  - @02659: `I am not hungry.`
-  - @02686: `...Do not get in the way of my / training.`
-  - @025CD: `If you are going to get in the / way, go over there!`
-  - @02804: `What do you want? I am busy.`
-  - The contractions in her flustered or agitated lines (@01969, @01987, @02B3E, @02BAE, @01C5D) can stay.
-- **@00A67** そうだな → "Yeah." is too casual for her; she says "Yes" everywhere else. Suggested EN: `Indeed.`
-- **@0060E** "shinobi" vs "ninja": she says "ninja" for 忍び at @033FD and @034DB. Suggested EN: `Something foolish... For a / ninja like me, at least. Come, / let's go.`
-- **@00680** 今年も思いやられる means "this year will be a trial too"; "looks hopeless" is harsher. Suggested EN: `Honestly... Move it! At this / rate, this year will be a trial / too.`
-- **@01A4E** "it got away" calls the fake Kiyomizu "it". Suggested EN: `Hey, wait, you! Dang, she got / away.`
-- **@00EB8** "thanks... You have my thanks" thanks him twice. Suggested EN: `Hmph, thanks... ...This is quite / a fine piece, isn't it? I am / grateful, Kutani.`
-
-These carry over well and need no change:
-- The callbacks hold across scenes: frogs (@01AB0, @021A3), 血も涙もない (@02A6D echoes @01D6E), the gag scene (@031E3).
-- The localized puns (@02846, @02866, @02898) land.
-- The confession scene (@01D05–@01EF6) keeps its tears-then-comedy turn.
+#### Minor (for the polish pass)
+- **00FBB** - JP: 感謝するぞ、九峪 ("thank you, Kutani"). Problem: she uses a contraction while calm. It also clashes with the matching gift line 00EB8, "I am grateful, Kutani." Suggested EN: `Oh, this is... Hmph, quite / practical. I am grateful, Kutani.{wait}`
+- **009DF / 01FC4 / 00C6A** - Problem: contractions in Kiyomizu's calm, on-duty lines go against her no-contraction voice. Suggested EN: `Kutani. I am coming with you.` / `...I am / planning to scout the enemy.` / `I will continue!`
+- **015D0** - JP: も、もしかすると……あんまり気に入ってないな……？ ("m-maybe... [you] don't really like it...?"). Problem: Kutani says this out loud with Kiyomizu standing beside him, and she answers it in 0160C ("Do as you please..."). "She" makes it sound like he's talking about her as if she weren't there. Suggested EN: `M-maybe... you don't like it / much...? W-well, anyway, I'm / gonna have fun today.{wait}`
+- **0092E** - JP: そいつが刺客なら ("if that person were an assassin"). UNSURE: this seems to be her reaction to the third prayer choice, "To get close to other girls". If so, そいつ means the girl, and "If that had been an assassin" is vague. Possible EN: `What!? ...You fool! If she had / been an assassin, this is what / you'd look like right now!{wait}`
+- **02BAE / 03757** - Problem: "?!" goes against the punctuation map, which uses "!?". Suggested EN: `you!?` / `doing!?`
 
 ### Assessment
-`issue`: four Important problems. Two setups are broken (the New Year よろしく and the 覚えていろ / 忘れないぜ payoff), the だけ in Kiyomizu's farewell to Kutani is lost, and "Iga-sama is gone" may imply a death.
+`issue` - one broken exchange: at 02659 the English "I am not hungry" leaves Kutani's "It isn't, huh" pointing at nothing and loses her reply to his proverb.
+
+Otherwise the chapter holds up. Kiyomizu sounds like the same person throughout: curt and mostly without contractions, and she only cracks in the confession (01D1B to 01E26) and the frog scene. The callbacks work:
+- Her frog phobia comes back in 01AB0 and 021A3.
+- 01B20 "I won't let you forget this!" sets up 01B32 "I'll never forget this memory."
+- "No heart, no tears" appears in both 01D6E and 02A6D.
+- When Kutani plays emotionless (02ACE, 02B5D, 02B95), he copies her own lines.
+- 031E3 echoes the earlier gag scene.
+
+The localized puns (02846, 02866, 02898) stay lame on purpose, so her "Frankly, that was exhausting..." still lands. Nothing gives away a later reveal.

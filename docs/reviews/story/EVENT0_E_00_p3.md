@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,25 +6,11 @@ None.
 None.
 
 #### Minor
-- `EVENT0/E_00@06057` - Oribe: 還っちまうんだな, a rough "so you're really going off and leaving" - The English "So you're going back..." sounds neutral. Her rough voice comes through elsewhere ("goin'", "you jerk", "Dammiiit!") but not in this farewell line. - `...So you're really goin' back... / to the land of the gods...{wait}`
-- `EVENT0/E_00@06D84` - Kutani: オレがいっしょじゃ、ダメかい？ "is it no good with me being with you?" - "Is it no good if I stay with you?" is stiff for Kutani's relaxed teen voice. Ue's "Uh-uh..." still answers the suggested line. - `Ue, I've always wanted a little / sister like you. Would it be so / bad if I stayed with you?{wait}`
-- `EVENT0/E_00@06694` - Shino: そんな……そんなこと…… she is flustered and modest - "You mustn't say such things" reads as a mild scolding, when the moment calls for bashful pleasure. - `Oh... Such things... / you mustn't...{wait}` or `Oh my... Saying such / things...{wait}`
-
-Notes on what holds up (no change needed):
-- **Setups and callbacks:**
-  - Kyo's "without this bell, I can't go back?" sets up the choice to throw away the bell.
-  - Fujina's and Kiyomizu's lines are almost the same in the Japanese, and both are kept parallel. The idiot lines ("do you hate idiots?" / "I don't hate 'em", and "will you still follow an idiot like me?" / "Haven't I... followed you") each land.
-  - Seika asks "Are you certain...?" and Kutani echoes it with "I'm certain."
-  - Tenmoku writes すりる in hiragana because she doesn't know the foreign word. The English puts "thrill" in quotes, which carries that, and her last line pays it off.
-- **Otoha's 様 delay:** Twice in the Japanese she pauses before 様 (九峪……様), and in her last line she finally says it smoothly (……九峪様). The English keeps this: "Kutani...-sama" twice, then "...Kutani-sama."
-- **Voices hold all chapter:**
-  - Kouran says "Kouran" for herself where the Japanese has 香蘭, and "I" where it has 私 (07 5C7).
-  - Seika never uses contractions ("I shall").
-  - Tadami's Kansai voice stays, and the kids joke still works.
-  - Ue's stretched "y'knooow!" is in place.
-  - Kiyomizu uses contractions here. Her rule allows that when she is flustered, so it fits.
-- **Final "Yamatai, I will..." lines:** each queen keeps her register.
-- **Spoilers:** none. The glossary's "Himiko's bell" is used correctly.
+- `EVENT0/E_00@06972` - 鈴を捨てたら……還れないぞ (the bell is already thrown) - "If you throw away the bell" makes it sound like he hasn't thrown it yet. Fujina's line at @0675B gets away with the same JP because hers reads as a general rule. Kiyomizu reacts to something that has already happened. - "You threw away the bell... you can't go back now... What... an idiot you are..."
+- `EVENT0/E_00@06E16` - オレにはもう、なにもない！ あるのは…… - "I've got nothing left!" sounds like despair. Kutani means nothing else ties him to his old world now, and that sets up "All I've got is... you". - "Yeah, I've made up my mind. There's nothing else for me now! All I've got is..."
+- `EVENT0/E_00@06ECE` - 音羽さんがオレの中から消えていきそう - "fade away from inside me" is a literal, awkward rendering, and it softens his confession. - "...I was scared that someday you'd fade from my heart, Otoha-san."
+- `EVENT0/E_00@06920` - うち、嬉しい…… - With うち dropped, Tadami sounds neutral right before her comic "how many kids" punchline. A little Kansai colour would keep her voice. - "Aw, I'm so happy..." (or "Me, I'm so happy...")
+- `EVENT0/E_00@06010` - ……九峪さま！ (no stretched vowel) - "Kutani-samaaa!" anticipates the ぁ that only comes in her later line @06414. It's harmless for Ue, but the later stretch hits harder if this one stays plain. - "...Kutani-sama!"
 
 ### Assessment
-`ok`: the branches stay consistent and each heroine's voice and payoff come through; only three Minor wording fixes, left for the polish pass.
+`ok` - The farewell roll-call and all fourteen "throw away the bell" scenes stay consistent. Otoha's hesitant "Kutani...-sama" resolves into a plain "Kutani-sama" at @06F2E. The Fujina and Kiyomizu scenes keep their matching "idiot" exchange. Kyo, Kouran, Tadami, Ue and Tenmoku sound like themselves. The "thrill" gag keeps its punchline. Only wording polish remains.

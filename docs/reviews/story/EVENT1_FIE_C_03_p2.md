@@ -1,21 +1,29 @@
 ### Issues
-
 #### Critical
 None.
 
 #### Important
-- **EVENT1/FIE_C_03@0423A** - ……はい (Seika's quiet reply after she confesses her love and Kutani says "...Thanks, Seika.") - "...Yes, sir." turns the softest moment of her romance route into a soldier answering an order. It flattens the payoff of the whole "Wrapped in your love" / "I love you" build-up. - suggested EN: `...Yes.{wait}` (or `...Mm.{wait}`)
-- **EVENT1/FIE_C_03@057A1** (choice 2) - それは叱るべきだったよ ("scolding him was the right call") - Seika has just said she *did* scold the soldier (05780 "I let it end with a scolding"). "You should've scolded him" reads as if she didn't, so her reply at 05908 ("So you think so too, after all.") no longer follows. The branch's opening line contradicts the setup. - suggested EN: `You were right to scold him` (the other options are similar length, so it should fit the menu row). 05908 then reads fine as is, or as `So I was right, after all.{wait}`
+None.
 
-#### Minor
-- **EVENT1/FIE_C_03@03EDB** - なに？ (Kutani reacting to "I shall be perfectly clear!") - "What was it?" doesn't follow her line, because she hasn't said anything yet to ask about. - `What?{wait}`
-- **EVENT1/FIE_C_03@047BC** - ……はい (Io obeying Seika's "Io, that is enough.") - "...Yes, sir." is said to Seika. Elsewhere in this chapter the soldiers answer her with "ma'am" (03B23, 050A3), so this jars. - `...Yes, ma'am.{wait}` or `...Yes.{wait}`
-- **EVENT1/FIE_C_03@042AD** - おや、三人も一緒か - "Oh, you three are with her too" is spoken to Seika while she stands right there, so "her" reads oddly. - `Hey, Seika. Oh, you three too? / Going somewhere?{wait}`
-- **Seika's contractions** - Her register wobbles in neutral, non-flustered lines. "I'm worried" (053C0), "She's at a delicate age" (0561F), "you clearly can't be bothered" (05674), "There's a child crying" (05DE3) and "it's about love" (0653F) sit next to full forms all through the chapter. The breaks in emotional lines are fine as deliberate slips: 03EE5 "That's the absolute worst!", where the JP drops politeness too, and 04115 after her change of heart. Smooth the neutral ones in polish: "I am worried", "She is at a delicate age", "you clearly cannot be bothered", "There is a child crying", "it is about love".
-- **EVENT1/FIE_C_03@042DA** (Ai?) - "We're on our way..." is a little casual for Ai's formal-strategist row. The speaker id is also uncertain, so confirm who says it. - `We are on our way to do the / laundry with Seika-sama.{wait}`
-- **EVENT1/FIE_C_03@05F4A** - けっこうチェック厳しいね - "You're pretty strict about it" is vaguer than the JP, which teases her as a tough critic of his TV-host comparison. - `Oh, uh, right, there's that. / You're a pretty tough critic, / huh?{wait}`
+The chapter holds together. It is a string of separate field-talk scenes, and each one runs cleanly from line to line. The callbacks and punchlines survive:
+- Seika's tears in the discipline scene are referred back to later ("Are you over what happened the other day?" / "I lost my composure back then").
+- Io's "I'll pay for it later" choice text is quoted back to Kutani, and Ai explains it as "physique".
+- Ai's "Takatora-sama!" punchline lands, and so does the "Stay away from my Seika!" → "I'm counting on you, my Seika..." → "...Huh?" bookend.
+- The fourth-wall gag about kids' TV show hosts lands.
+- The "nice guy" sting works.
+- Seika's "inflexible" (059F3 run) matches Kutani's earlier "Seika's not very flexible".
 
-Continuity holds everywhere else: the "Io's muscles" gag carries from the argument scene into Ai's "musclebound woman" line, and the Takatora punchline, "my Seika" slip, "nice guy" jab, anachronistic TV-host joke, tickle scene and Ue love-advice branches all land. Kutani stays a casual teen throughout, Ue's stretched vowels and "Big sis" are consistent, and Io's softer, polite private side (she made the tea snacks) matches her style-reference row.
+Each sister keeps a consistent way of addressing the others: Io says "Sister Ai", Ue says "Big sis Ai" and "Big sis Io". Seika's grief and anger beats ("How cruel!" echoed in "*Sob*... How cruel...") are as strong as in the Japanese. No later reveal is given away.
+
+#### Minor (deferred to the polish pass)
+- `EVENT1/FIE_C_03@04115` - 九峪様のおかげです - Seika uses a contraction in the middle of a confession where every other line uses full forms ("I am sorry", "I was not honest"). - "It is all thanks to you, / Kutani-sama."
+- `EVENT1/FIE_C_03@05BEE` - わたしは……まだ、わかりません - "don't" is a contraction in a serious, formal exchange about postwar policy, which drifts from Seika's row in the style reference. - "I... do not know yet. But if we / can come to understand each / other, I would like that."
+- `EVENT1/FIE_C_03@047CD` - 私が言っているとおりでしょう - Ai is the formal strategist, and "It's" softens her smug "told you so". - "It is just as I said. The best / man in the Yamatai army right / now is..."
+- `EVENT1/FIE_C_03@05892` and `@059B4` - 本当ですか？ (skeptical needling) - "Is that so?" can read as polite acceptance. Seika is teasing him here, and that teasing is what sets up Kutani's "Has your personality gotten worse?" - "Truly?" (or "Are you quite sure?")
+- `EVENT1/FIE_C_03@05928` - そんなうらやましい…… - "and he gets to... Lucky..." is choppy, and the slip that gives Kutani away (he envies the slacker) doesn't come through clearly. - "All the other soldiers are / working hard, and he gets to / goof off? Lucky him..."
+- `EVENT1/FIE_C_03@060A5` - 家庭的なんだなって - In English, "homey" describes a cozy place, not a person. - "...I got to thinking / you're the domestic type."
+- `EVENT1/FIE_C_03@045E1` - だから、ふたりともわたしの話を… - Ue's line is flat; her childish drawl is missing. - "I keep telling you two, listen / to meee..."
+- `EVENT1/FIE_C_03@03940` - いいです！／もう好きにして下さい／失礼します！ - The box break splits "Good / day!" across two lines, which weakens Seika's exit. - "Fine! Do as you please! / Good day!"
 
 ### Assessment
-`issue` - Two Important problems: the confession scene ends on a militaristic "Yes, sir.", and the "You should've scolded him" choice contradicts Seika's own setup line.
+`ok` - Continuity, callbacks and comic payoffs all hold across the chapter. What's left is a few stray contractions in Seika and Ai's lines and small wording fixes.

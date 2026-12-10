@@ -7,9 +7,27 @@ None.
 None.
 
 #### Minor
-- `EVENT1/CHR_09@0085A` - さてと……九峪様、そろそろ行こ？ (Agano suggests they get moving) - "let's get going?" reads awkwardly as a question. - `Okay then... Kutani-sama, shall we / get going?{wait}`
-- `EVENT1/CHR_09@02459` - 合コン？これのどこが合コンなんだよ (Kutani asks how this is a 合コン) - Kutani already says "double date" here, but in the JP he never names it outright. His reveal at `@0254F` ("I thought it was a double date...") then repeats what the player already heard, which weakens the punchline. - `A double? How is this a double? / {wait}` (or `A double? Where's the double here?`), so that "double date" lands only at `@0254F`.
-- `EVENT1/CHR_09@0200C` - そりゃ～海やがな！ (Tadami: "that's the beach!") - Tadami's first straight-man retort adds "ya dope", which isn't in the JP. Her later retorts (`@021F3` "Are ya stupid!?", `@022B3`) build up the exasperation, and an insult this early takes some of that away. Optional fix: `That's the beach, c'mon!{wait}`
+- `EVENT1/CHR_09@02425` / `@02459`
+  - **JP gist:** Agano says it's a 合コン (group date). Kutani asks how this is a group date.
+  - **Problem:** The joke is a misdirection: the player should assume a group date before the "double skit" reveal. "A double" on its own doesn't make anyone think of dating, so the player is confused rather than misled. The punchline at 0254F still lands, but the setup is weak.
+  - **Suggested EN for 02459:** "A double? Since when is this a date?"
+  - Keep 0247A, 024C8 and 0254F as they are.
+- `EVENT1/CHR_09@00CFE`
+  - **JP gist:** "Like I said... wouldn't you be alone with a すてきな人?" Kutani turns her own words back on her.
+  - **Problem:** Kutani never said it before, so "Like I said" doesn't fit. "A cute guy" also doesn't clearly point back to "the one I love" at 00BCE, which blurs the joke's logic.
+  - **Suggested EN:** "I mean... you'd have the one you love right there with you, wouldn't you?"
+- `EVENT1/CHR_09@0062A`
+  - **JP gist:** "Waah, I got wet anyway."
+  - **Problem:** "They" refers back to "clothes" from two lines earlier, with Kutani's line in between, so it reads oddly.
+  - **Suggested EN:** "Waaah, I got all wet anywaaay..."
+- `EVENT1/CHR_09@030EA`
+  - **JP gist:** Agano stresses ス・タ・イ・ル syllable by syllable: "Face and fi-gu-re, I only date good-looking guys."
+  - **Problem:** "Face and fi-gure, both--" is clumsy. The emphasis should read as Agano showing off.
+  - **Suggested EN:** "Face AND fig-ure--I only go out with guys who are good-looking."
+- `EVENT1/CHR_09@02ED9`
+  - **JP gist:** 素直 (going along with her, compliant).
+  - **Problem:** "Honest" misses the sense. Kutani has just given in, not told the truth.
+  - **Suggested EN:** "You're awfully agreeable today."
 
 ### Assessment
-`ok`. The chapter reads straight through. The setups pay off: the locals' warning leads to the tsunami, the "cute guy" line on the desert island gets its comeback, Agano's mountain/beach mix-up builds to its last retort, and the 合コン wordplay gets its reveal. Agano stays breezy and teasing in every scene, Tadami's Kansai voice and comic timing hold up, and Kutani's deadpan is consistent.
+`ok` - The voices hold all chapter: Kutani stays a casual teen, Agano breezy and teasing, Tadami's Kansai hustle intact. Callbacks and running gags work: "you're heavier" leads to "you said something mean", the "We're here all weeek!" sign-off is used twice, and "the beach!" pays off. The only weak spots are the minor ones above.

@@ -4,18 +4,19 @@
 None.
 
 #### Important
-- `EVENT1/FIE_C_08@03EE8` - JP: お姉ちゃん、そのお兄ちゃん、本当のこと言われて、びびってましゅ ("Lady, he got told the truth and now he's scared.") - The kid is the one who told the truth. The EN says "'cauth **you** told him the truth!", which credits Tenmoku. She only asked "Is what I just heard true?" and never told him anything, so the line doesn't follow from the scene. - Suggested: `Lady, that mithter'th thcared / 'cauth I told the truth!{wait}`
-- `EVENT1/FIE_C_08@039ED` - JP: そ、そうだな…… (Kutani stalling while he thinks of an answer) - Tenmoku has just asked "what sort of book would you choose?" "Y-yeah, I guess..." agrees with something nobody said, so the line doesn't connect to the choice menu that follows. - Suggested: `L-let's see...{wait}`
+None.
 
 #### Minor
-- `EVENT1/FIE_C_08@03BFA` - はい？ - "Pardon?" is too stiff for Kutani. The style reference says he is never stiff. - `Huh?{wait}` or `Yeah?{wait}`
-- `EVENT1/FIE_C_08@03735` - あたくしに限ってはね！ - "at least" reads as Tenmoku backing down. The JP is a boast that she is the exception. - `In MY case, certainly!{wait}`
-- `EVENT1/FIE_C_08@042E8` - 誰が当たり散らしてるんですって！ - This line echoes the player's choice "Quit taking it out on him." Repeating the choice's wording makes her indignation land harder. - `Taking it out on him? Who, me!? I / am reprimanding him!{wait}`
-- `EVENT1/FIE_C_08@039F8` - 派手な服の作り方、かなぁ / 美容と健康について、かなぁ / 押し花図鑑、かなぁ - The three options aren't parallel, and "On beauty and health, maybe?" reads awkwardly. Keep the words "beauty and health", because 03B62 quotes them back. - `How to make flashy clothes? / A book on beauty and health? / A guide to pressed flowers?`
-- `EVENT1/FIE_C_08@03D76` - ……ってわけさ - Kutani is finishing a story he told during the walk, and Tenmoku laughs at it. "So that's how it is" sounds like he has just realised something. - `...And that's how it went!{wait}`
-- `EVENT1/FIE_C_08@03FBF` - はい、町の方へ行かれたようですが - Answering a "where" question with "Yes" sounds wrong in English. - `Er, she seems to have gone into / town.{wait}`
-- `EVENT1/FIE_C_08@03C36` - そうだったの？ - "Is that what it is?" is slightly off. Kutani is surprised to find out she has such a hobby. - `Wait, you do?{wait}`
-- `EVENT1/FIE_C_08@03C44` - そのような書物があれば…捧げてしまう - "if only I had such a book" should make it clear the book would be a gift from Kutani, so that 03C8E ("since you don't have it on hand") follows from it. - `Ahh, were you to give me such a / book, I would give myself to you, / Kutani-sama, body and soul...{wait}`
+- `EVENT1/FIE_C_08@036A3` - JP: "So a beauty stops being a beauty when she's angry? As if such a beauty exists!" - Problem: "Does such a beauty even exist!?" can read as "Is there a woman that beautiful?", which blunts her point that a true beauty stays beautiful when angry. Her next line (@036F0) depends on that point. - Suggested EN: `What did you say!?{wait}So a beauty stops being / beautiful when she's angry? As if / a TRUE beauty ever would!?{wait}`
+- `EVENT1/FIE_C_08@03F16` - JP: やすく見られた, "I've been taken very cheaply." - Problem: she is stung at being treated as one more of the "playboy's" women. "You certainly think little of me" is milder than the jealous, offended JP, and this is the line where the scene turns into a beating. - Suggested EN: `My, you must take me for a / cheap woman! Kutani-sama, prepare / yourself!{wait}`
+- `EVENT1/FIE_C_08@03BC0` - JP: がっくし, a comic slump after his gift idea is shot down. - Problem: "...Crushed." is a little flat for the punchline. - Suggested EN: `...Shot down.{wait}` or `...Total flop.{wait}`
+- `EVENT1/FIE_C_08@0359E` - JP: he goes in "with the resolve of someone stepping into a starving tiger's cage." - Problem: the EN drops the "resolve" framing. The later rain scene (@038D4) keeps it ("like a sailor setting out into a storm"), so the two mock-heroic openers don't match. - Suggested EN: `Okay! Time to ask Tenmoku out. / Like walking into a starving / tiger's cage!{wait}`
 
 ### Assessment
-`issue` - Two lines break the scene's logic: at 03EE8 the kid's tattling credits Tenmoku with telling the truth, and at 039ED Kutani's "Y-yeah, I guess..." doesn't answer her question. Tenmoku's voice, the "dazzling" callback and the running "playboy" gag all hold up across the chapter.
+`ok` - Story order and callbacks all hold. These include:
+- the "you're not my fault / my feelings are the problem" exchange;
+- Tenmoku's "secret hobby" tease;
+- the lisping kid's "playboy" gag, which leads into the "pretty mad" follow-up and the "bad mood last time" opener;
+- the soldier scene, where the "Quit taking it out on him" choice gets the reply "Taking it out on him? Who, me!?".
+
+Tenmoku stays a theatrical grande dame all chapter ("Oh my", "I shall", "Ohohoho"). Kutani stays a casual teen who flip-flops for comedy ("Yeah, yeah, that's right!" then "Okay, you can go now!"). The kid's lisp is kept, and the lisping kid appears only in this file.

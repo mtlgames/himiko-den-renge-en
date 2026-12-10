@@ -4,16 +4,41 @@
 None.
 
 #### Important
-None.
+- **EVENT1/FIE_C_06@06D09** (choice 2), with its callbacks @06E62 and @06E99
+  - **JP gist:** 只深は一人でも十分ににぎやかだよ means "you're plenty lively even on your own." Kutani means it as comfort. Tadami takes にぎやか as "noisy" and hears "you make a racket all by yourself."
+  - **Problem:** The joke depends on the line being ambiguous. "You're loud as a crowd!" can only mean she's noisy, so Tadami reads him correctly instead of misreading him. Kutani's "Huh, really? That's not what I meant..." then sounds like a lie, and the backfired compliment becomes a plain insult. The beat is lost.
+  - **Suggested EN:**
+    - Choice: "Tadami, you're lively enough alone!"
+    - @06E99: "'Lively enough alone'? That means / you're sayin' I'm raisin' a / ruckus!"
+    - @06E37 and @06E62 can stay as they are.
 
 #### Minor
-- **EVENT1/FIE_C_06@072DA** - そうやな: deflated agreement after "I said next time." - "...Yeah, right." can read as sarcastic disbelief in English, which is not the beat here. - Suggested EN: `...Yeah, I guess.{wait}`
-- **EVENT1/FIE_C_06@07466** - もしもし？: Kutani objecting to being put on pickles every day. - "Anyone home?" makes it sound like he thinks Tadami isn't thinking, when he is really protesting the punishment. - Suggested EN: `Uh, hello? Excuse me?{wait}`
-- **EVENT1/FIE_C_06@07FFC** - 只深様に元気がないので / 私に励ますようにと: Takatora tells Tadami why he came. - He is speaking to Tadami, but the English talks about "Tadami-sama" and "her" in the third person. "He" for Kutani is also vague, though Kutani is standing right there. - Suggested EN: `Kutani-sama said you were feeling / down, Tadami-sama, and asked me / to cheer you up...{wait}`
-- **EVENT1/FIE_C_06@0775E** - え？そうかな: Tadami's surprise after "You don't have to do this." - "You think so?" doesn't follow from his line. - Suggested EN: `Huh? Really? I figured / you'd be happy about it...{wait}`
-- **EVENT1/FIE_C_06@06C30** - お供してくれる人がいない: nobody to keep her company. - "Waitin' on me" sounds like servants, but the list Kutani gives next is a friend, a sister-figure, a brother-figure and a mother. - Suggested EN: `...I got nobody taggin' / along with me,{wait}so I got a lotta free time.{wait}`
-- **EVENT1/FIE_C_06@07AD8** - 青春の海へ！: "to the sea of our youth!" - The comma in "Let's go, to the sea" breaks the rhythm of the line. - Suggested EN: `All right, it's settled! Let's / go to the sea of our youth!{wait}`
-- **EVENT1/FIE_C_06@06D09** (choice 2) - 一人でも十分ににぎやか: "you're plenty lively on your own." - The callback works, and 06E99 quotes it back correctly. But "one-girl crowd" sounds like pure praise, so Tadami taking offense lands a little soft. Optional fix: `Tadami, you're loud enough for / a crowd!`, with 06E99 changed to match: `"Loud enough for a crowd"? That / means...`
+- **@07CCC**
+  - **JP gist:** いい機会やから / いじめといたろ (an aside: "might as well use the chance to tease him").
+  - **Problem:** "it's a good chance, so I'll give him a little grief" is stiff for Tadami's gleeful aside.
+  - **Suggested EN:** "Well, might as well make the most / of it and rib him a little... / This is fun. Heheheh."
+- **@0783F**
+  - **JP gist:** どういたしまして / ……でもちょっと言うのが遅いわ.
+  - **Problem:** "You're welcome... ...Bit late" stacks two ellipses, which reads like a typo.
+  - **Suggested EN:** "You're welcome. ...Bit late / sayin' it, though."
+- **@07F17**
+  - **JP gist:** なんの用です？ (curt, but still です).
+  - **Problem:** "Whaddya want?" is ruder to her own retainer Takatora than the sulky-polite JP.
+  - **Suggested EN:** "What is it?"
+- **@0704E / @07F88 / @08074**
+  - **JP gist:** おおきに.
+  - **Problem:** It's rendered "Thanks a bunch" once and "Much obliged" twice. That's fine, but these are her signature Kansai thanks, so one consistent form would help.
+  - **Suggested EN:** "Much obliged" throughout, or keep the variation on purpose.
+
+### Notes (not issues)
+- These setups and callbacks hold up:
+  - "Ugh, I feel so down" leads to "just a minute ago you kept saying how down you felt."
+  - "these pickles sure are tasty" leads to "poor man's soul" and "just pickles for you every day."
+  - "Luxury is the enemy!" lands as a joke.
+  - "Don't you 'that's not what I meant' me!" is a good fit.
+  - "such a housewife" sets up the wife/husband exchange.
+- Tadami's Kansai voice stays consistent across all five scenes. Kutani stays casual. Takatora stays a formal retainer ("I shall", "very well").
+- Nothing gives a later reveal away early.
 
 ### Assessment
-`ok` - All five Tadami scenes hold together. Her Kansai hustler voice stays steady, and Kutani sounds like a relaxed teen throughout. Every branch callback and money gag lands: "that's not what I meant", the "one-girl crowd" quote, "Money again!?", pickles, the bill, and money not being able to buy feelings. The tender beats at 07091 and 078C5 keep their warmth; only small wording polish is left.
+`issue`: the "loud as a crowd" choice spells out the meaning that Tadami is supposed to misread, which breaks the misunderstanding joke and makes Kutani's denial ring false.

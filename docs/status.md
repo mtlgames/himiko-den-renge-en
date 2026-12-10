@@ -2,23 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (story pass: every Important fixed (b199-b206), story Minors polished
-  (b207-b292, merged, polish.md all ticked); second story review of the 116 changed chapters running).
-- **Resume here (session 33):**
-  1. Done: story Minors polish b207-b292 (one batch per chapter, `_pN` parts together, disc-2 copies included),
-     1242 lines merged, every polish.md line ticked.
-  2. Disc drift is 0 after the merge (check again after each fix batch) (EVENT1/EVENT2 same-file lines with the same JP and neighbours must keep the same
-     English; b204 had missed 37 disc-2 copies at shifted offsets, fixed in b205, and `polish.py fix`/`prep` now
-     add them).
-  3. `pairs.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`;
-     every changed chapter loses its verdict: re-review them by name, `review_dispatch.py --story CHAPTER ..
-     --jobs 2` (named chapters run even with a verdict file; the report and verdict file are overwritten, and
-     the old reports stay in git), names from `qa_gate.py check` (NO VERDICT rows).
-     Fix new Importants, write `fixed` verdicts, until `qa_gate.py check` exits 0. Then set Phase 7.
-- **Session 33:** last 19 chapters reviewed (6 `issue`; 5 were already fixed in the current script, the
-  reviewers read chapter files older than b199-b203). b204: the 34 open reports' Importants (many were fixed
-  already by b199-b203); b205: their disc-2 copies; b206: Kiyomizu's report lines (EVENT2/N3). Kiyomizu keeps
-  no contractions in calm lines (N0 proposals, REN_C_07, N3 reports); flustered lines keep them.
+- **Phase:** 7. Insert, fit, check: not started (phase 6 done in session 33: story gate
+  `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` exits 0, 120/120 chapters ok/fixed).
+- **Resume here (phase 7):** the phase-7 items below (Session 31 details: talisman count digit, 周目 "Run 2"
+  reorder, save slot "Castles %02d", Biwajima map labels, TACT △・□ widen, ZMAP `、` separator check; Session 30:
+  軍団情報/隊長情報 name (7) and class (9) field relayout), then the build lint/romdiff green
+  (`references/pipeline.md` §Checks). Every script edit after phase 6 costs its chapter its story verdict:
+  after text changes run `pairs.py chapters`, `qa_gate.py init ...`, re-review the NO VERDICT chapters by name
+  (`review_dispatch.py --story CHAPTER .. --jobs 3`; named chapters run even with a verdict file).
+- **Before release (phase 9):** `docs/polish.md` §Story pass, second review has 115 unticked report lines
+  (Minors of the reviews done after the b207-b292 polish). `polish.py prep` (the first round's map rows moved
+  to `work/tl/polish/map-story1.tsv`, so prep takes these), `dispatch`, `merge --overwrite --no-copies`, tick,
+  then re-review the changed chapters as above. Keep disc drift at 0: EVENT1/EVENT2 same-file lines with the
+  same JP and neighbours keep the same English (`polish.py fix`/`prep` add shifted disc copies).
+- **Session 33:** last 19 chapters reviewed. b204: the 34 open reports' Importants (many already fixed by
+  b199-b203); b205: their 37 disc-2 copies at shifted offsets (`polish.py fix` now adds those); b206: Kiyomizu's
+  report lines (EVENT2/N3). Story Minors polish b207-b292 (86 translator batches, 1242 lines; `polish.py prep`
+  now reads story reports). Second review of the 116 changed chapters: 10 issue, fixed in b293 (Kyo, Himiko
+  reveal, Agano/CHR_09 twin, Oribe, Ai/Io, Tadami "one-girl party" choice, Kiyomizu stomach, coffee gag, harvest
+  moon); TANSAKU_p1 ok (its "gap" is alternative companion reactions). Kiyomizu keeps no contractions in calm
+  lines; flustered lines keep them.
 - **Session 32:** fix batches b199, b200, b203 by hand (`polish.py fix`, new): Kouran "Me" subject (E_00),
   pig-chase directions, おかげで tide, Tenmoku grumble, Kiyomizu full forms (ZMAP1, CHR_07 patrol), D16 stutter
   leftovers (H-Ue, Haeee, S-Takatora game-wide). **Dedup finding:** short identical lines were translated once

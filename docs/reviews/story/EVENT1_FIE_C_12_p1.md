@@ -1,26 +1,45 @@
 ### Issues
-
 #### Critical
 None.
 
 #### Important
-- **EVENT1/FIE_C_12@0087B** - JP: Kutani calls after Ue, おーい、羽江～！ - The English ends with "Heyyy, Haeee!", a leftover of the old "Hae" spelling (glossary Avoid: Hae; ruling D16). The same Kutani line uses "Ue" a moment earlier, so her name changes inside one box. Commit b203 says it swept "Haeee" game-wide, so this chapter file may predate that fix; check the current script. - Suggested EN: `Ah, h-hey, Ue... What on earth / did she tell you? Heyyy, Ueee!`
-- **EVENT1/FIE_C_12@006F0** - JP: Kutani stammers う、羽江ちゃーん - "H-Ue-chaaan" is another leftover of the Hae spelling: the stutter repeats an H that the name no longer has. It may also already be fixed by b203. - Suggested EN: `U-Ue-chaaan, I-I came to teach / you how the body wooorks... / Where are youuu?`
-- **EVENT1/FIE_C_12@02A5D and @02B0B** - JP: どうして？ ("why?", "how come?"), asked after Kutani picks "Drink tons of milk" or "Get some experience in love" - "Why not?" sounds like Ue is agreeing ("sure, why not?") or reacting to a ban. Kutani's next line explains his reasoning (cow's milk, love makes a body grow up), so the exchange no longer follows. - Suggested EN: `How come?` (or `Why?`)
+None.
 
 #### Minor
-- **@0272F** - JP: 一人ボケツッコミ ("I'd be doing both halves of the comedy act myself") - "Setting up AND knocking down my own joke" is hard to follow, and the gag is that she would be both the inventor and the test pilot. - Suggested EN: `Then I'd be the inventor AND the / test pilot! A one-girl comedy act!`
-- **@02C31** - JP: ぜいたくな悩み (Kutani teasing her for being choosy when she wants a bigger chest) - "That's a nice problem to have" doesn't quite answer "a potion body is icky". - Suggested EN: `Now you're just being picky.`
-- **@02D8E** - JP: 仕方ないな - "It can't be helped." is stiffer than Kutani's style-reference row allows. - Suggested EN: `Well, these things happen.`
-- **@007F4** - JP: ふふふ それじゃあ、羽江さん (Koto taking her leave) - "Well then, Ue-san..." trails off, so it doesn't clearly show she is leaving. - Suggested EN: `Fufufu. I'll be off, then, Ue-san.`
+- **EVENT1/FIE_C_12@02D8E** - JP: 仕方ないな (an exasperated "geez"), said just before a three-way choice.
+  - Problem: "Oh well. Can't be helped." sounds like he has already forgiven her. After it, the strict choices jar. In branch 2 he next says "No way! I ought to ban every one of your experiments!", and @02F4E repeats "can't be helped" in the same path.
+  - Suggested EN: "Geez, what a mess..."
+- **EVENT1/FIE_C_12@02ECE** - JP: だめだ！ is his answer to Ue's "I'm really, really sorry!"
+  - Problem: "No way!" can read as surprise or disbelief, not as refusing the apology.
+  - Suggested EN: "Sorry won't cut it! I ought to ban every one / of your experiments!"
+- **EVENT1/FIE_C_12@02F8B** - JP: わかりました. Ue, who is always casual, switches to polite speech because she is being scolded.
+  - Problem: "Okaaay..." stretches the word in her usual bubbly way, so it sounds sulky rather than sorry, and the drop into polite speech is lost.
+  - Suggested EN: "Yes... I understand..."
+- **EVENT1/FIE_C_12@0146C / @0165A / @0168C** - JP: 羽を伸ばそう / うん、伸ばそう. The idiom ("stretch your wings") plays on the 羽 in Ue's name, and Ue echoes it.
+  - Problem: "kick back and relax" loses the wing image.
+  - Suggested EN: "Alright, today let's really spread / our wings." and "Yeah, let's spread 'em!" Use the same change at @0165A.
+- **EVENT1/FIE_C_12@01B65** - JP: ？ / なんにもないけど？
+  - Problem: A lone "?" at the start of the line is a Japanese convention and looks like a typo in English.
+  - Suggested EN: "Huh? There's nothing here, though."
+- **EVENT1/FIE_C_12@02C4C** - JP: 薬が切れたらプシューって…
+  - Problem: "when the potion wore off" mixes tenses.
+  - Suggested EN: "'Cause when the potion wears off, / my boobs'll go *pssshh* and shrink!"
 
-These lines need no change:
-- Ue's voice stays consistent across every scene in this part.
-- The King Game interruption holds together (00C79, then 00C9D, then 00CB5).
-- The "bust" / "bust" pun works.
-- In the sleeping scene, Ue calls "Sis Ai" and "Sis Io" in turn.
-- The invisible "invention" confession keeps its emotional weight.
-- The sisters' "we heard that" comeback lands.
+Checks that came back clean:
+- **Callbacks:** these all hold.
+  - New Year: "next year too, huh..." picks up Ue's prayer, and "grinning at the end" leads to "picturing Yamatai."
+  - Body lesson: Koto's line comes back.
+  - King Game: "games we were talking about earlier."
+  - Ue's "So basically, that's what you wanted to say": the guinea-pig line sets it up.
+  - The "lean on" phrasing (甘える / 頼りにならない) is used consistently across the sisters scene.
+- **Voices:**
+  - Ue's stretched vowels, "Sis Ai" / "Sis Io" and "Kutani-sama" are steady all chapter.
+  - Koto keeps サマ ("Kutani-samaaa").
+  - Ai/Io sound formal when apologizing and teasing in the "we heard that" scene, which fits.
+  - Kutani stays casual and panics convincingly.
+- **Jokes and emotional beats:**
+  - Jokes that work: the "bust" pun, "They're not balloons!", "Knew that was coming...", "her normal side? Or her weird side?"
+  - The invented-feelings confession and the scene where Ue misses her mother keep their weight.
 
 ### Assessment
-`issue` - Two leftover "Hae" spellings (0087B, 006F0) and the "Why not?" reply in the milk and love branches (02A5D, 02B0B) need fixing; the rest of the chapter reads coherently.
+`ok`: there are no continuity, voice or reveal problems; only small wording polish is left.

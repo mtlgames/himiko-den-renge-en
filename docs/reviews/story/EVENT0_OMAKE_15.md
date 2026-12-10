@@ -1,31 +1,30 @@
 ### Issues
 
-#### Critical
+#### Critical (continuity break, reveal given away, wrong speaker)
 None.
 
-#### Important
+#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 None.
 
-#### Minor
-- `EVENT0/OMAKE_15@02434` / `@02465` - Kutani says Ue invented 打ち上げ花火 (fireworks that shoot up), and Atago repeats the word 打ち上げ花火？ because she has never heard it - the English uses two different words, so the echo is lost. Kutani says "fireworks" and Atago answers "Skyrockets?", which sounds like she is bringing up something new. Use the same word in both lines: 02434 "Ue did say she'd invented skyrockets, so..." with 02465 "Skyrockets?" kept as is. Or keep "fireworks" in 02434 and change 02465 to "Fireworks?".
-- `EVENT0/OMAKE_15@02C17` - 何回くらい頭の上に落とされた？ ("how many times did they drop one on your head?") - "How many times did one land on your head?" leaves "one" unclear: it could mean a crab or a coconut. It also drops the idea that the crabs did it to her, which is the joke. Suggested EN: "You sure know your stuff... So? / How many times did they drop one / on your head?"
-- `EVENT0/OMAKE_15@0445D` → `@04479` - これほどまでにドジだとはな is said in wonder, and Atago's reply 感心してないで ("quit being impressed") depends on that tone. The English line sounds like a flat complaint, so the reply loses its point. Suggested EN: "Wow... I never knew anyone could be / this big a klutz."
-- `EVENT0/OMAKE_15@00CDE` - しょうがないだろ！ - "Can't be helped!" sounds stiff and translated, not like Kutani's casual teen voice. Suggested EN: "Well, what'd you expect!?"
-- `EVENT0/OMAKE_15@02B41` - 故郷の海に戻ったみたい - "being back at / the sea back home" repeats "back". Suggested EN: "Yeah! It's like I'm home at the / sea again! Mii-kun's happy too!!"
-- `EVENT0/OMAKE_15@03A6E` - two sentences in a row start with "So" ("So sea snakes hibernate... So what were you up to"). Suggested EN: "Ahaha. So sea snakes hibernate / too, huh? What were you up to, / Atago?"
+The chapter holds together well. Running gags keep their payoffs:
+- The klutz gag: "I messed up agaaain" in 007CA and 015A6; "If you run like that..." in 00713, paid off in 02333 ("for once she didn't").
+- "Cool": the "cool band" (00D23), "you look really cool when you dance" (01212), then "pull it off looking cool" (01580).
+- 01F4D ("what I did to you the other day") points back to the water-play sulk at 019FF.
+- The "Did you say something?" / "Nope, nothing." beat in 02787/0279B, and again in 03411.
+- The 36th broken piece setup (006CA shards, then 00882, then 008D8 "fire").
+- The stuck-with-the-bill gag (01C95-01D34), "clam dipping" / "clam digging", and "Quit being impressed".
 
-These carry through the whole chapter and work:
-- Atago's clumsiness running gag:
-  - "I messed up agaaain" at 007CA and 015A6.
-  - Kutani's "If you run like that..." at 00713, paid off by "for once she didn't..." at 02333.
-- The "cool" thread: "you look really cool when you dance" (01212) leads to "pull it off looking cool..." (01580).
-- Kutani's "Did you say something?" after each of Atago's half-confessions (02787, 03411).
-- Pairs of lines that set up and finish a joke:
-  - The fat / "you'll get fat" pair.
-  - The clam dipping / clam digging mishearing.
-- The two stunned beats: the unpaid bill and the "broke an awful lot of plates" reveal, and the dance-lesson "I-it was funny... didn't really help".
+Atago stays bright, bouncy and ボク-voiced throughout. Kutani stays a relaxed teen.
 
-Atago's voice holds throughout: bouncy, "Kutani-samaaa", stretched vowels, shy trailing lines in the tender scenes. Kutani stays relaxed and teasing. Line 0279B ("Nope, nothing.") has no speaker portrait, but its English plainly reads as Atago on his back, so it does no harm. Nothing reveals later story.
+#### Minor (deferred to the polish pass)
+- `EVENT0/OMAKE_15@0084D` - 何個目の作品なの (which number piece is this) - "how many is that now?" doesn't say pottery, so right after her fall it can read as "how many times have you fallen?" The 36th-piece joke works better if the object is named. - `Ha, hahaha... So, uh, which piece / was that one?{wait}` or `...how many pieces is that now?`
+- `EVENT0/OMAKE_15@003B3` - おもしろかった, a polite dodge about his strange dance - "funny" can read as her openly mocking him. The usual euphemism keeps her kindness and gets a bigger laugh. - `How was it...? Um... I-it was... / interesting...{wait}`
+- `EVENT0/OMAKE_15@00262` - 踊り、教えて - "the dance" points at a specific dance that hasn't been set up. - `Hey, hey! Teach me how to dance, / teach me!{wait}`
+- `EVENT0/OMAKE_15@016C8` - ボクも負けるもんか - "either" reads oddly when she is the one striking back. - `I'm not gonna lose!{wait}` or `Two can play at that game!{wait}`
+- `EVENT0/OMAKE_15@01A54` - こんなところでやけ食い - "out here" doesn't fit the eatery setting, where the waiter and plates appear later. - `Hey, Atago. Stress-eating, huh?{wait}`
+- `EVENT0/OMAKE_15@01DBC` / `01EB7` - ボク太ってなんかいないもん - the もん pout is flat in "I'm not fat or anything!", and the line is repeated as the scene's punchline. - `I am NOT fat! / Kutani-sama, you dummy!{wait}` / `I am NOT fat!{wait}`
+- `EVENT0/OMAKE_15@02434` / `02465` - 打ち上げ花火 - "skyrockets" is uncommon in everyday English. "Fireworks" still contrasts with the sparklers in 027A8. - `Ue did say she'd invented / fireworks, so...{wait}` / `Fireworks?{wait}`
+- `EVENT0/OMAKE_15@03183` - お月サマ, her katakana サマ on the moon - optional nit: the playful honorific is lost. - `Ahh, Mr. Moon is so pretty!{wait}`
 
 ### Assessment
-`ok` - there are no Critical or Important issues: all the running gags, callbacks and both voices hold across the chapter, and only small wording fixes remain for the polish pass.
+`ok`: no Critical or Important issues. Continuity, Atago's and Kutani's voices, and every running gag and callback across the mini-stories carry through intact.

@@ -1,23 +1,35 @@
-### Issues
+# Story review: EVENT0_OMAKE_02 (Shino bonus stories)
 
-#### Critical (continuity break, reveal given away, wrong speaker)
+I read the whole chapter in order: the dance class, the troupe leader's memorial, the festival and fireworks, the beach, the moon-viewing with the Demon Rabbits, the starry night, skating, and clam digging.
+
+## Issues
+
+### Critical
 None.
 
-#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
+### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- `EVENT0/OMAKE_02@027BF` - JP: "Mou, Kutani-sama, it's a promise, okay!", said right after he dodges her request with "Oh, a shooting star." - Problem: "You promised" says he already gave his word, but he never did. The joke is that he dodges and she pouts and insists on a promise. - Suggested EN: `Oh, Kutani-sama... Promise me, now!{wait}`
-- `EVENT0/OMAKE_02@011F0` / `@0122F` - JP: Kutani says Ue invented 打ち上げ花火 ("skyrocket fireworks"); Shino asks what 打ち上げ花火 are. - Problem: Kutani's line already explains the word ("You know, fireworks"), so Shino's question repeats something he just told her. - Suggested EN: @011F0 `Oh yeah, Ue invented skyrocket / fireworks.{wait}`. Keep @0122F as it is.
-- `EVENT0/OMAKE_02@00F75` - JP: 祭りの間はずっと踊ってた, meaning that during festivals she was always dancing. - Problem: "dancing the whole festival long" sounds like one particular festival, not her habit back in the troupe. - Suggested EN: `Shino, you always spent festivals / dancing, huh... So today, / have some fun.{wait}`
-- `EVENT0/OMAKE_02@017AB` - JP: なんだって!? (Kutani, alarmed and eager at the same time). - Problem: "What did you say!?" sounds stiff for Kutani, who is casual everywhere else in the chapter. - Suggested EN: `Say what!?{wait}`
-- `EVENT0/OMAKE_02@02636` - JP: うう…… (Shino starts crying at "Welcome home"). - Problem: "Uuu..." is a transliteration, and English readers may not read it as crying at the scene's emotional peak. - Suggested EN: `*sniff*...{wait}`
-- `EVENT0/OMAKE_02@00772` - JP: げえええっ!, a reaction of disgust or dismay when "everyone" arrives for the dance class. - Problem: "Gyaaah!" reads as fright, and the line before it sets up dismay. This depends on what the screen shows, so check it in a shot. - Suggested EN: `!? Bleeegh!{wait}` (or keep "Gyaaah!" if the picture is a scare).
+The chapter holds together. Shino stays in her style-reference voice all the way through: gentle and polite, a little teasing in the skating and clam scenes ("Hmm, why do you suppose?", "Are you really the Messenger of the Gods?"). Kutani stays a relaxed teen ("Say what!?", "Gimme a break... *sigh*", "Keep the invites coming!").
 
-What holds up across the chapter:
-- **Running gags:** both "did you say something?" moments (@006E8, @01D13) match each other. The clam-digging Messenger of the Gods setup (@0371F, @03765) pays off after the fake confession (@03994 → @039C6) and comes back at the end (@03BB7 → @03BE6). The Evangelion line "fan service, fan service" (@02124) and the swimsuit aside (@0182A) both still land.
-- **Voices:** Kutani stays relaxed and modern all chapter ("Gimme a break", "freakin'", "gonna"). Shino stays gentle, polite and a little teasing ("Do take your time", "What a little glutton you are"). Suzu stays terse ("Hmph.", "Here, Shino. Swimsuit.").
-- **Emotional beats:** the troupe-leader story (@009CA–@00C63) keeps its weight, and so does the starry-night runaway story that ends on "Welcome home" (@023E6–@0273D).
+The jokes all still land:
+- **Swimsuit:** "(Why'd she have to go and find it!?)"
+- **Fake confession:** "I... I, um..." deflates into "even a Messenger of the Gods digs for clams".
+- **Rabbit chorus line:** "A little fan service, fan service!"
+- **"Did you say something?":** used in both the dance-class and moon scenes.
 
-### Assessment
-`ok` - No Critical or Important issues: the scenes follow on from each other, the voices are steady, and every gag pays off. The six Minor items can wait for the polish pass.
+The emotional peak, Shino's runaway night, keeps its build. It runs through the stars in the stream to the troupe leader's "Welcome home" and the *Sniff*. The callbacks work too: "for the sake of others, huh...", the sky without stars leading into her memory, and the clam-digging line returning for the punchline. Nothing from the main plot is given away.
+
+### Minor
+- **EVENT0/OMAKE_02@00B46** - 忘れさせてあげる (help them forget the hard times) - "help them forget..." has no object, so it reads as cut off. - "Because times are hard for everyone, we must help them forget their troubles...{wait}That is what he wanted to teach me, isn't it?"
+- **EVENT0/OMAKE_02@01470** - 落ちちゃいました (a senko hanabi's glowing bead drops) - In English, a generic "sparkler" has nothing to fall off, so "It fell off..." is unclear. - "The little glowing ball dropped..." (or make 01426 "They're called senko hanabi, a kind of little sparkler.")
+- **EVENT0/OMAKE_02@01072** - 志野は踊らないのか (people asked "Isn't Shino dancing?") - "asked me if you weren't dancing today" is clumsy. - "Oh yeah, earlier some townspeople asked me, 'Isn't Shino dancing today?'"
+- **EVENT0/OMAKE_02@03005** - 犬ゾリの応用発展系の遊び (a spin-off of dog-sledding) - "a game I developed" says Shino invented it, which the JP doesn't say. - "Listen, this is a game that grew out of the dog-sledding Tobe-san taught me."
+- **EVENT0/OMAKE_02@01293** - なんだか、わくわくしますね - Opening with "Somehow" is stiff for Shino. - "How exciting. I can hardly wait."
+- **EVENT0/OMAKE_02@00F22** - にぎやかですねぇ - "How lively it is." sounds flat and formal next to Kutani's "Right?" - "It's so lively, isn't it?"
+- **EVENT0/OMAKE_02@0208D** - へ、へえぇ - The stutter "rea-ally" reads oddly. - "O-oh, re-eally? I guess rabbits and the moon do go hand in hand."
+- **EVENT0/OMAKE_02@03B30** - つきあってもらってる - "I have you come clam digging" sounds bossy. - "That's why I ask you to come clam digging with me like this, but..."
+- **EVENT0/OMAKE_02@009CA / 00A1B / 025ED** - 座長 (troupe leader) - UNSURE: the English makes the leader "he", but these lines don't give a gender. Check it against Shino's CHR/REN_C files so the leader's gender matches across the game.
+
+## Assessment
+`ok`: no Critical or Important issues. Shino's and Kutani's voices hold, the jokes and callbacks land, and the runaway-night story keeps its full weight. The Minors above are wording polish.

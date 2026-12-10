@@ -6,32 +6,22 @@ None.
 #### Important
 None.
 
-#### Minor
-- `EVENT1/FIE_C_01@009B8` - その子と初詣に来なさいよ (go to the shrine with that girl) - The choice in `@0057B` reads "other girls" (plural), but Imari's comeback says "HER". The Japanese 他の女の子 has no number, so it matches その子; the English pair doesn't. Suggested EN: `Wha!? ...Why, you!! Kutani-sama, / you two-timer! Then go to the / shrine with one of THEM!{wait}` (or change the choice in `@0057B` to "To get friendly with another girl").
-- `EVENT1/FIE_C_01@01D82` - はい！ (pleased "Yes!" at the start of a date she likes) - "Yes, sir!" sounds military. In every other scene of the chapter Imari says "Yes." or "Okay!", so this one line breaks her warm, earnest voice. Suggested EN: `Yes!{wait}`
-- `EVENT1/FIE_C_01@02655` - 軍に戻ります (I'll go back to my duties) - "returning to the army" sounds as if she had left the army. Suggested EN: `W-well then, Kutani-sama, I'll / be getting back to my duties!{wait}`
-- `EVENT1/FIE_C_01@023DE` - 伊万里ってつめたいよな (said to her face; she answers "Kutani-sama...") - The third-person line reads as an aside, which weakens her reply. Suggested EN: `You're so cold, Imari...{wait}`
-- `EVENT1/FIE_C_01@00735` - 帰るのがもったいなくなってきた - "now I'm starting to not want to leave" reads awkwardly. Suggested EN: `...I really do want to go home, / but leaving's starting to feel / like a waste.{wait}`
+The chapter's lines connect cleanly from one to the next. The callbacks land:
+- Imari's murmured "Next year, and the year after..." (00652) comes back in Kutani's thoughts at 00709.
+- Agano picks up "the two of us" (00BB5 to 00BD9).
+- The King Game sentence is split across three lines and still reads as one (01286, 012AA, 012C3).
+- Agano's "I'll wait foreeever!" mishearing (026B8) works.
+- The "A jerk..." / "*Crushed!*" / "...is what I used to think." beat (027B4 to 027CF) lands.
 
-Checks that came out fine:
-- **New Year branches:** the replies at `@0077C` and `@009B8` match their choices; `@0077C` is the "restore Yamatai" branch, not a follow-on from `@00735`.
-- **Callbacks kept:**
-  - "Next year, and the year after" (`@00652` -> `@00709`).
-  - The army-unity thread (`@02431` -> `@02833` / `@02E35`).
-  - The wound (`@0305E` -> `@03511`).
-  - The repeated "(I can't ask Imari out anymore)" (`@033E9` / `@034E6`).
-- **King Game:** the explanation broken off by "I'm the King!" (`@01286` -> `@012C3`) carries over well.
-- **Jokes land:**
-  - Agano answers "wait for me" as if it were meant for her (`@026B8`).
-  - "A jerk... / ...is what I used to think."
-  - "My, will wonders never cease?" for 明日は雨かしら.
-  - The "So"... / "So nothing" wordplay.
-  - The dinner invitation she takes for a planning meeting.
-- **Voices:**
-  - Imari stays polite and earnest, slips into casual speech when it fits (cherry blossoms, the "friends" scene), and is curt in the cold branches.
-  - Kutani stays relaxed and modern throughout.
-  - Agano is breezy, with stretched vowels.
-- **Spoilers:** none. "Queen candidates" is used neutrally.
+Imari stays polite and earnest throughout. She slips into casual speech where the JP does: the jealous outburst (009B8), the "friends" scene (02D27, 02DB9) and the teasing "Who knows?" (027F9). Kutani stays a relaxed teen and gets heated only in the ambush scene (030B4, 0355D), which matches the JP. The injury scene builds properly from the ambush to the faltering "Ku... ta... ni... sa..." to Kinose's reassurance. The cold-route lines read clearly hostile, and the breakup lines read final.
+
+#### Minor
+- **00735** – JP: 帰るのがもったいなくなってきた (going home is starting to feel like a waste). "Leaving's starting to feel like a waste" sounds flat for this wistful moment. Suggest: "...I really do want to go home, / but I'm starting to think it'd be / a shame to leave."
+- **012FD** – JP: じゃあ、九峪様……／……キスしてくださいます？ (well then, Kutani-sama... will you kiss me?). The doubled "... ...will" looks like a typo on screen. Suggest: "Then, Kutani-sama... will you / kiss me?"
+- **01E8E** – JP: またお時間があるときに声をかけて下さいね (please ask me again when you have time). お時間 is the polite form for Kutani's time, but the EN has "when I have time", which flips who is free. Suggest: "Please ask me again some / other time."
+- **0238D** – JP: それはどうも (curt "thanks"). "How kind of you." can read as sincere, which softens her coldness on this route. Suggest: "...Thanks, I suppose."
+- **02462** – JP: 違います　軍のことです (no, it's about the army). "No. The army." is clipped in a way that doesn't sound like her normal polite voice. Suggest: "No. It's about the army. I get / the feeling the soldiers aren't / getting along very well..."
+- **02F14** – JP: ううん／それじゃ、今晩ね！ (uh, never mind, tonight then!). Here ううん is Kutani brushing off his own "Yesss!", so "Ahem." doesn't quite fit. Suggest: "Uh, never mind. Tonight, then!"
 
 ### Assessment
-`ok` - the chapter flows in story order with voices, callbacks and comedy and emotional beats intact; only minor wording fixes for the polish pass.
+`ok` – Callbacks, jokes, emotional beats and both characters' voices all hold across the chapter; only small wording polish remains.

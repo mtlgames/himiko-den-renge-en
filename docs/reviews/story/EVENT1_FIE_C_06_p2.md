@@ -1,59 +1,22 @@
 ### Issues
-
 #### Critical
 None.
 
 #### Important
-- **EVENT1/FIE_C_06@045AE**
-  - **JP gist:** ……うち、もうなにがあっても九峪はんのそばをはなれへん！……おおきにな. Tadami quietly thanks him after vowing never to leave his side.
-  - **Problem:** This is the emotional peak of the fire storyline, which runs 03ED1 → 04099 → 04466–045DE. "Thanks a bunch" is breezy and often reads as sarcastic in English, so it undercuts her confession right after "What I want is... just you." The soft おおきにな calls for a sincere thank-you.
-  - **Suggested EN:** `...No matter what happens, I / ain't ever leavin' your side, / Kutani-han!{wait}...Thank you. Really.{wait}`
+None.
 
 #### Minor
-- **03AA6**
-  - **JP gist:** まあ！ Tadami is pleased at being called a treasure.
-  - **Problem:** "My!" is prim, closer to Shino or Tenmoku than to Tadami's breezy Kansai voice.
-  - **Suggested EN:** `Ooh!{wait}` or `Well, I'll be!{wait}`
-- **0432A**
-  - **JP gist:** おおきに. Tadami is coolly closing off the romance in the "comrade" ending.
-  - **Problem:** "Thanks a bunch" can read as a sarcastic jab here, but her tone is distant and polite, not snide.
-  - **Suggested EN:** `Much obliged.{wait}`
-- **06945**
-  - **JP gist:** ……はい. Kutani meekly accepts Tadami's lecture about praising clothes.
-  - **Problem:** The b201/b202 dedup gave this line "Yes, sir", but he is talking to Tadami. It reads as a slip instead of a joke.
-  - **Suggested EN:** `...Yes, ma'am.{wait}`
-- **0515E**
-  - **JP gist:** 只深は違ったのかい？ Kutani assumed she was all about money.
-  - **Problem:** A statement ending in "?" reads awkwardly.
-  - **Suggested EN:** `Well, maybe so. Huh, I figured / you were all about money, Tadami.{wait}`
-- **04B9A**
-  - **JP gist:** ははは、ばれた？ Kutani admits the joke.
-  - **Problem:** "you caught me?" is clunky as a question.
-  - **Suggested EN:** `Hahaha, busted?{wait}`
-- **061F2**
-  - **JP gist:** なんだ？ A soldier timidly asks Kutani for a moment.
-  - **Problem:** "What the...?" sounds startled and rude toward a polite request.
-  - **Suggested EN:** `What is it?{wait}`
-- **061D7**
-  - **JP gist:** す、すみません. The soldier stammers.
-  - **Problem:** The stutter repeats the first letter, not a syllable.
-  - **Suggested EN:** `E-excuse me. Do you have a / moment?{wait}`
-- **0655D**
-  - **JP gist:** そ、そんな…… The soldier is crushed after being refused.
-  - **Problem:** "come on" sounds casual and slightly pushy for a desperate plea.
-  - **Suggested EN:** `B-but that's...{wait}`
-- **062F3**
-  - **JP gist:** せめて一度みんなと相談せんと. Tadami says they should at least consult everyone.
-  - **Problem:** "talk it over with everybody once" is stiff.
-  - **Suggested EN:** `Hold on, Kutani-han... We gotta / at least run it by everybody / first!{wait}`
-- **0507D**
-  - **JP gist:** う、うーん……難しい問題だなぁ
-  - **Problem:** The back-to-back ellipses in "umm... ...That's" are clunky.
-  - **Suggested EN:** `Uh, umm... That's a tough one. / Well, see you next time, / Tadami!{wait}`
-- **05743 / 05887**
-  - **JP gist:** Kutani's land-development pitch.
-  - **Problem:** He switches from "you clear-cut" to "We leveled" in the same pitch.
-  - **Suggested EN (05887):** `You leveled the mountains, right? / Then you use that dirt to fill in / the sea.{wait}`
+- `EVENT1/FIE_C_06@03B5B` - あっ、やっぱり？ ("ah, I figured"): Tadami admits she was fishing for a reward and that she expected the refusal. "Aw, no dice, huh?" loses the "figured as much" sense. It also repeats almost word for word at @03D35 ("Tch, no dice, huh."), so the second scene's punchline sounds recycled. Suggested EN: `Heh, figured as much?{wait}`
+- `EVENT1/FIE_C_06@03FE4` - アカン、九峪はんの声がしてきた / もううちも終わりやな: in the smoke, Tadami thinks she is imagining his voice because she is dying. "Oh no, I'm hearin' Kutani-han's voice" can be read as "oh no, he's here to scold me", which weakens the next line ("The real you?"). Suggested EN: `Now I'm hearin' Kutani-han's voice... / This is it for me, ain't it...{wait}`
+- `EVENT1/FIE_C_06@068CE` - あ、ああ / ……ごめん: "Ah, r-right... ...Sorry." has two ellipses in a row, which reads like a typo on screen. Suggested EN: `Ah, r-right... Sorry.{wait}`
+- `EVENT1/FIE_C_06@06BBB` - まあ、がんばってな: this comes after her lecture on buying girls clothes. It is a teasing send-off, and "Well, give it your best." is flat for her. Suggested EN: `Well, good luck with that.{wait}`
 
 ### Assessment
-`issue`: Tadami's heartfelt おおきにな at the climax of the fire storyline (045AE) is flattened into a breezy "Thanks a bunch." Apart from that, the running gags (the four そうそう! leading to "Wait, huh?", the river-noodle routine ending on ええかげんにしなさい, ばればれ) and the fire callbacks carry over intact.
+`ok`: There are no continuity breaks, wrong speakers or early reveals. Tadami's Kansai hustler voice stays steady through every scene. These callbacks work:
+- the "you're not getting anything" echo between @03B3E and @04569
+- the fire coming back in @04483
+- "written all over your face" at @04C27 and @04E5A
+- the "dope" line at @055C5 and @058EB
+- the "Exactly!" gag building to "...Wait, huh?"
+
+Her two angry outbursts and her "fallin' for ya all over again" (@05C67) hit as hard as in the Japanese.

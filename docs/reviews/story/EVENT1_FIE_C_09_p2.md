@@ -7,13 +7,9 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_09@0369F` (choice 2) - お菓子って……おかしい？ (a pun on "sweets" and "funny") - The pun "Not sweet!" is thin. Two lines later Kutani asks "Funny, right?" and Agano complains about a "lame pun", so the line has to read clearly as a groaner. - `Choking on candy? Not so dandy!` (or keep it, it does still work as a pun.)
-- `EVENT1/FIE_C_09@03678` / `0369F` / `03880` - お菓子 throughout - The same item is called "snack" in one line and "sweets" in another inside one short scene. - Use "sweets" in all three: `...you've got a / sweet stuck in your throat!` and `I'll eat the sweets for you!`.
-- `EVENT1/FIE_C_09@040AF` - あたしも罪な女かしら - The JP plays 罪な女 off Kutani's 犯罪 ("criminal") in the choice just before. "Sinful" loses that link. - `Guess I'm just criminally cute, huh...?`
-- `EVENT1/FIE_C_09@04286` - おなかこわしちゃう - Kutani's reply "Then it'll come out, right?" lands better when her complaint is an upset stomach than a plain "stomachache". - `Whaaat? If I do that, I'll upset / my stomach!`
-- `EVENT1/FIE_C_09@0420D` - そんな…… - "Oh, you..." sounds like fond exasperation. In the JP she is dismayed at being told to force food down. - `But...`
-- `EVENT1/FIE_C_09@0372F` - ふう、助かったぁ - "that saved me" leaves out who saved her. Kutani has just rubbed her back. - `Phew, you saved me.`
-- `EVENT1/FIE_C_09@04FE2` - あたしは注意してるの！ - "I'm warning him!" is flat for Agano telling off a soldier. - `I'm just setting him straight!`
+- `EVENT1/FIE_C_09@0369F` (choice 2) - お菓子って……おかしい？ is a pun on *okashi* (sweets) and *okashii* (funny). - "How unsweet!" doesn't mean anything, so it barely reads as a pun. Two later lines depend on the player hearing a groan-worthy pun here: Kutani's "Was it really that funny?" (037BF) and Agano's "heckle a lame pun" (0381C). A real dad-joke pun would land them better. - `Choking on sweets? Sticky situation!`
+- `EVENT1/FIE_C_09@04DC5` (choice 2) - そうだ！おまえもマジメにやれ！ is Kutani siding with Agano and telling the soldier off. - In "Right! You shape up, too!" the "too" hides who "you" is. Choice 1 also says "you ... too" to Agano, so the player could think choice 2 is aimed at her as well. Agano's answer in this branch ("Report even the tiniest thing to me") only makes sense if the line was aimed at the soldier. - `Right! You, soldier, shape up!`
+- `EVENT1/FIE_C_09@0475E` - こらぁ, Kutani's mock scolding after "just a little is okay, right?" - A plain "Hey!" is a bit flat for the comic button that ends the scene. - `Hey, now!`
 
 ### Assessment
-`ok` - The voices hold all chapter: Agano is breezy, teasing and turns on a dime, and Kutani is casual, with mock-gallant moments in the dumpling speech. The callbacks land: "behind you" before Imari appears, Agano's own late-night partying turned into a lecture at Kutani, and the dumpling offer that makes up for the cheapskate scene. The only leftovers are small pun and wording polish.
+`ok` - Continuity holds through every branch. Agano stays breezy and teasing all chapter. Her "Agano's..." third person is kept, and her "Of coooourse!" comes back as a callback. Kutani's mock-pompous lines ("I shall lie beside you", "Could I bear such a thing? No, I could not.") are deliberate and match the Japanese. Imari's two walk-in punchlines land. The comic beats come through: "criminal" / "criminally cute", the ヤセ我慢 grin-and-bear-it pun, and *Shock* *Shock*. Only the three minor fixes above remain.

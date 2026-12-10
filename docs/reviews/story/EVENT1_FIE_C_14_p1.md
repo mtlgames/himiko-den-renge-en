@@ -4,21 +4,25 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_14@00D11** - そうですか？ ("Is that so?", her reply to "You're the one with a poet's soul") - The EN line "Does it?" doesn't answer anything Kutani said. It looks like a short line shared across scenes that was translated for a different context. - Suggested: `Am I?{wait}` or `Do you think so?{wait}`
-- **EVENT1/FIE_C_14@02DDD** - そうなのか ("Is that so?", Kutani's reply to "you'd see there are plenty of things I'd like you to do") - "It isn't?" is a non-sequitur. She just said there *are* plenty of things, so the line reads as a contradiction and the beat is lost. - Suggested: `There are?{wait}` or `Is that so?{wait}`
-- **EVENT1/FIE_C_14@02EC2** - ええ…… ("Yes...", agreeing she has something on her mind) - "All right..." doesn't answer "Could it be... something's bothering you?". The next line, "So even you have worries", needs a yes here. - Suggested: `Yes...{wait}`
-- **EVENT1/FIE_C_14@02E69** - なにしてるの？ ("What are you doing?") - "What're you guys doing?" suggests other people are there, but Otoha is alone watching the river. - Suggested: `What're you doing?{wait}`
+None.
 
 #### Minor
-- **00C78** - そう？ - "Yeah?" is a weak answer to the compliment. - Suggested: `You think so?{wait}`
-- **005CE** - そうでしたっけ？ - She is the one who promised, so "Did I?" fits her dodge better than "Did we?". - Suggested: `Did I?{wait}`
-- **0189A** - どこに行くのかしら？ - The "I wonder" tail sounds stiff. - Suggested: `...So, where are we going?{wait}`
-- **01C5E / 01E6D** - そうね (agreeing to "let's kick back") - "Yes, true." reads oddly after a suggestion. - Suggested: `Yes, let's.{wait}`
-- **01F79** - お時間がある is honorific, so it means Kutani's free time, not hers. - Suggested: `Please ask me again when you have time.{wait}`
-- **00ABC** - よ～くわかりました - The stretched よ～く is her ominous build-up before the stick appears, and "perfectly" flattens it. - Suggested: `I see... I understand per-fect-ly.{wait}`
-- **01149** - オレもあやかりたい - "I wish I could be that lucky" loses the idea of being hurt and nursed, which is the setup for her "No" and "I won't let you get hurt." - Suggested: `...I wouldn't mind being in its place.{wait}`
-- **036B8** - もう……知らない！ - "I don't care anymore!" is a bit off for a playful huff. - Suggested: `Hmph... I'm not talking to you!{wait}`
-- **031E9** - 違いますよ - "Wrong." is too curt for Otoha's gentle register. - Suggested: `That's not it.{wait}`
+- **EVENT1/FIE_C_14@009CC** - JP: she might have relied on his power or prayed to it, but she would never have come to 想う (yearn for) him. Problem: "come to love you" says the full confession here. The Japanese stays veiled, and her next line (00A15) only apologizes for "troubling" him. It also takes some of the weight from the plain 好きよ confession in the injury event (02515), which should be the first time she says it outright. Suggested EN: `Then I might have relied on your / power, or prayed to it...{wait}But I would never have come to / feel this way about you...{wait}`
+- **EVENT1/FIE_C_14@0049C** - JP: まずは九峪様が先でしょう, a playful "you first". Problem: "Surely you should go first" sounds stiff for her teasing here. Suggested EN: `Oh no, you go first, / Kutani-sama.{wait}`
+- **EVENT1/FIE_C_14@00D4F** - JP: そうですね……, her soft agreement to Kutani's "let's enjoy the blossoms". Problem: "Indeed..." is formal and flat for this warm moment. Suggested EN: `Yes, let's...{wait}`
+- **EVENT1/FIE_C_14@02A28** - JP: ごめんなさい, Kutani apologizing like a scolded child, followed by はーい at 02A65. Problem: "I'm sorry." is neutral, so the kid-being-told-off joke only lands on the next line. Suggested EN: `Sorry, ma'am...{wait}`
+- **EVENT1/FIE_C_14@027E5** - JP: 先になにを贈ろうと思っているか聞いてくれる？ Problem: "will you hear what I'm thinking of giving you?" is stiff for Kutani. Suggested EN: `Can I tell you what I'm / thinking of giving you first?{wait}`
+- **EVENT1/FIE_C_14@01853** - JP: 今日は特になにもないから. Problem: "I've nothing in particular to do" is a British turn of phrase, and the house spelling is American. Suggested EN: `Sure. I don't have anything / to do today, so I don't mind.{wait}`
+
+Things that work and should stay as they are:
+- The New Year scene ties together. Otoha repeats Kutani's wish in 00792, and "Going home, huh..." at 00A84 reads both as her leaving and as his own return home. The jealous stick joke in 00AD7 keeps Kutani's comic polite tone.
+- The callbacks hold:
+  - "big sister" at 02071 sets up the sibling-wish event.
+  - "That was Io, wasn't it..." lands after the muscle joke.
+  - The "Gone and received" wordplay survives (0373E/03757).
+  - In the injury scene, 02372's "everyone would be lost" is echoed in 0239E.
+- The Takatora exchange keeps its comic build up to "I'm not talking to you!"
+- Otoha's voice stays the same throughout: a polite, older-sister warmth that can turn sharp when she scolds ("That is enough!", "whoever wants to die, come and get it"). The injury confession keeps its full emotional weight.
 
 ### Assessment
-`issue` - four short reply lines (00D11, 02DDD, 02EC2, 02E69) don't follow from the line before them, which breaks the exchange in four scenes. They look like casualties of the shared-line dedup repair.
+`ok` - Continuity, callbacks and voices hold across all branches. The six findings above are only polish.

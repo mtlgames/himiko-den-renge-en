@@ -6,18 +6,24 @@ None.
 #### Important
 None.
 
-The running gags all survive:
-- **The "girly" gag.** Io's complaint at 004BA ("isn't the least bit girly!") comes back at 0497D ("It's not girly at all, is it?"). Kutani's reply at 049B4 ("You're the girliest girl of all") keeps the same word, so the payoff works.
-- **"Never make Io mad."** Kutani's aside at 00AE7 ("Note to self: never make Io mad.") is answered by 0178A ("That's what you get for making Io mad").
-- **Io's strength.** The "kicked it gently" crow, the mountain-run "warm-up", the dinosaur KO followed by "thank you for saving me" and "(I didn't do anything)", the "C-can't... breathe..." hug, the giant snowman and "You'll split the Earth in half!!" all land as strongly as the Japanese.
-- **The unpaid bill.** In the stress-eating branch, the waiter's question and Kutani's "Huh?" deliver the punchline.
-
-Kutani stays a relaxed, sarcastic teen all chapter. "I really am that good" keeps the それほどでもある twist, and "abducted by aliens... I mean kidnapped!" keeps the アブダクト joke. Io is consistently in her soft, polite off-duty voice from the style reference: "Tee-hee", "Oh nooo", "I'm sorryyy".
-
 #### Minor
-- **EVENT0/OMAKE_11@02CD9** - そうですね, agreeing with "結構、いいもんだな" - "It does." doesn't fit the line before it, "it's actually pretty nice." - suggested EN: `It is.{wait}` (or `Yes, it is.{wait}`)
-- **EVENT0/OMAKE_11@007BD, @03677** - はい！ - "Yes, sir!" sounds like a soldier answering orders. Io is girly and eager in every scene of this chapter, including kick-the-stone and making a snowman for Kutani, so it doesn't fit. - suggested EN: `Okay!{wait}` (007BD) and `Right!{wait}` (03677)
-- **EVENT0/OMAKE_11@00506** - 女の中の女って…… - The quote marks make Kutani sound like he's repeating a title from an announcer or banner. Nothing in the extracted text supplies one. If no graphic shows the phrase, he's teasing Io directly, and that's what sets off "Nooo, I hate this!" Check the scene: if nothing on screen says it, suggested EN: `A real woman among women, huh...{wait}`
+- **EVENT0/OMAKE_11@002D4** - あっ、夷緒！がんばれ！夷緒！ - "Ah, Io! Go for it! Io!" ends on a stray "Io!" and reads like a stutter rather than a cheer. - `Hey, it's Io! Go, Io! You can do it!{wait}`
+- **EVENT0/OMAKE_11@0045F** - ちっともうれしくないですぅ - The stretch on "alll" looks like a typo. The whine already shows in "Oh nooo". - `Oh nooo... I'm not happy about / this at aaall...{wait}`
+- **EVENT0/OMAKE_11@022A5.2** - とりあえずおごる - "Treat her, for now" is awkward as a menu choice. Here とりあえず means "just do this", not "for now". - `Just treat her`
+- **EVENT0/OMAKE_11@0244E** - お連れの方ですか - Io has already left, so "that customer" points at no one, and the "she didn't pay" punchline lands less cleanly. - `Excuse me, are you with that / young lady?{wait}`
+- **EVENT0/OMAKE_11@02699** - 今日はやけに素直なんですね - 素直 here means he is giving in and conceding, not telling the truth. "Honest" also makes Io's next tease ("So you do understand") follow less well. - `My, you're awfully agreeable / today.{wait}`
+- **EVENT0/OMAKE_11@026B6** - そうだな、夷緒にはかなわないからな - "Yeah, well..." also opens @02677 and @026FC. Three in a row sounds flat. Only @02677 and @026FC repeat in the Japanese (ああ、まあね); this line is そうだな. - `Yeah. I can never win against / you, Io.{wait}`
+- **EVENT0/OMAKE_11@02896** - なんか新鮮だな、夷緒の水着姿って - "Kind of new" undersells 新鮮, which means fresh or refreshing to see. - `Man, this is kinda refreshing. / Seeing you in a swimsuit, Io.{wait}`
+- **EVENT0/OMAKE_11@00E2D / @00F44 / @026E2 / @03870** - ふふふ / ふふっ / うふふ - All four are "Tee-hee", which gets repetitive over the chapter. Varying one or two would help, e.g. @03870 `Hehe. These snowmen... they / look just like a married couple.{wait}` and @00E2D `Hee hee, how funny. You're / exaggerating, Kutani-sama.{wait}`. Optional.
+
+What already works:
+- The running gags keep their punchlines:
+  - Io's monstrous strength set against her wish to be girly: sumo, then the fishing callback "It's not girly at all, is it?" answered by "girliest girl of all", then "split the Earth in half".
+  - "Note to self: never make Io mad" pays off in "That's what you get for making Io mad."
+  - "Abducted by aliens... no wait, kidnapped" lands.
+  - The squawking "birdsong" leads into the dinosaur and "I didn't do anything, though."
+  - The unpaid bill ends on "Huh?"
+- Io matches her private-scene row throughout (soft, polite, girly whines and stretched vowels). Kutani stays a relaxed modern teen. Nothing is given away early.
 
 ### Assessment
-`ok`: no continuity, voice or emotion problems; every gag and callback in Io's bonus vignettes lands, and the three Minors are wording fixes.
+`ok`: no Critical or Important issues. Continuity, callbacks, Io's soft off-duty voice and every comic punchline hold across the vignettes; only small wording fixes are left for the polish pass.

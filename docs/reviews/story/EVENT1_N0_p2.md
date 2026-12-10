@@ -7,23 +7,39 @@ None.
 None.
 
 #### Minor (deferred to the polish pass)
-- **EVENT1/N0@03502** (with 0346E, 034C2): Kiyomizu repeats Kyo's 思ったより早く to stress that she expected little. The English uses "expected" in her first line and in Kutani's complaint, then switches to "thought" in Kyo's line and her repeat. Her repeat no longer quotes her own earlier line, so the punchline before Kutani's "she's sooo not cute" is weaker.
-  - Suggested Kyo line (034C2): "...we might restore Yamatai / sooner than we expected!"
-  - Suggested Kiyomizu line (03502): "Sooner than expected. Yes."
-- **EVENT1/N0@038EC**: 守り神の遣い is rendered as "Messenger of the Gods, sent by Yamatai's guardian deity". That puts plural gods and a single deity in one line, and it differs from the other two versions in this chapter (04065, 04751: "Messenger of the Gods who / protect Yamatai").
-  - Suggested EN: "As you know, he's the Messenger / of the Gods who protect Yamatai."
-- **EVENT1/N0@032F7**: かかっておいでなさい is a cheeky, talking-down "come at me". "Then let us have our match" sounds stiff next to Tokano's breezy voice elsewhere ("It's fine, it's fine!", "Bye-byeee!").
-  - Suggested EN: "Then let's settle this. Come at / me!"
-- **EVENT1/N0@0329D**: Tokano says "But...", Kutani says "But?", and her reply starts with "But" again. That is three in a row.
-  - Suggested EN: "No reward for you, though..."
-- **EVENT1/N0@050BF**: This line and Tadami's "Yes, Pops!!" (05101) parody the father-and-son sports-manga speech from 巨人の星 (Star of the Giants). "Aim for that star, the queen's crown!" mixes two images and blurs the star that the parody depends on.
-  - Suggested EN: "Reach for that star... the star of / the queen!"
-- **EVENT1/N0@04E1C**: "has what it takes to be the 'Himiko.'" With "the", the line can sound like a prediction about who will be crowned (the synopsis says not to give that away).
-  - Suggested EN: "This girl / has the makings of a Himiko."
-- **EVENT1/N0@05D72**: Suzu (identity is a guess) gets a full, wordy sentence. Her style row calls for terse lines.
-  - Suggested EN: "Shino... that's crazy talk."
-- **EVENT1/N0@05E02**: "an old fella" was added because the line uses わし, but the speaker is only guessed as Takatora. If the speaker is not an old man (Iga, for example), the added words are wrong. UNSURE: check who speaks this line in the emulator.
-- **Speaker labels, not translation**: EVENT1/N0@04C2C–04D80 are labelled "Kyo", but they are clearly Tadami's sales pitch: Kansai speech, and Kutani reacts with "(She sure can talk...)". Kyo is "portrait 35" everywhere else in the chapter. The English is right, but the speaker-name table seems to map Tadami's speaker id to Kyo, which could mislead later translators and reviewers. Separately, the system lines "X, candidate for queen, has joined!" carry the previous speaker's label (Ue at 0441F, Fujina, Tadami, Kouran). That label is probably carried over by the engine and is harmless.
+- **EVENT1/N0@046D3**
+  - JP gist: "The dragonfolk!? Then could that woman be Fujina!?"
+  - Problem: Fujina gave her name three lines earlier ("The name's Fujina. The next queen."), so the English makes Kyo sound as if he wasn't listening. His point is that she is *the* Fujina, the lost royal the dragonfolk took in.
+  - Suggested EN: `The dragonfolk!? Then that woman... / she's THAT Fujina!?{wait}`
+- **EVENT1/N0@04B82**
+  - JP gist: "Well... fine. She's royalty, so we'll welcome her as one of us."
+  - Problem: the English switches from "She's" to "you" in the same box, which reads like a slip.
+  - Suggested EN: `Well... fine. You're royalty, / after all. We'll welcome you as / one of us.{wait}`
+- **EVENT1/N0@0321B**
+  - JP gist: "Weighing your strength against your opponent's and backing down when you can... you seem able to do that much..."
+  - Problem: "You can weigh..." followed by "You seem capable of that much" says the same thing twice, so Tokano's backhanded compliment loses its shape.
+  - Suggested EN: `Weighing your strength against / an opponent's and backing down / when you should...{wait}You seem capable of that much, / at least...{wait}`
+- **EVENT1/N0@03BF8**
+  - JP gist: 少しはお役に立てるでしょう, a modest "I should be of some small use."
+  - Problem: "I shall be of some use" sounds like a pledge. Hanabi is still being modest here, before her identity comes out.
+  - Suggested EN: `I can use sorcery and gather / word from allies everywhere. I / should be of some small help.{wait}`
+- **EVENT1/N0@05FED**
+  - JP gist: はい？ (Kutani, caught off guard).
+  - Problem: "Pardon?" is too stiff for Kutani; his style-reference row says he is never stiff.
+  - Suggested EN: `Come again?{wait}`
+
+**Not a translation issue, for the controller to check:** EVENT1/N0@04C2C–04DCD are labelled speaker `Kyo`, but they are Tadami's Kansai sales pitch before she gives her name. The English already fits Tadami's voice ("Chief", "ain't", "y'know"). If the engine shows a name box for that speaker id, check it in a warp to her scene.
+
+Everything else holds up across the chapter:
+- **Continuity:** the Hanabi/Seika introduction runs in two versions (Imari/Shino bring her, or the three sisters do), and each stays consistent. Seika's "As you know" matches the line where she has already heard Kutani is the Messenger, and only one version of her introduction has it. Kutani's request at the end of the Tokano scene still says "the two of them", which sets up her "Not two. Three."
+- **Voices:**
+  - Fujina stays swaggering, with the "graciously" joke carried through.
+  - Tadami keeps her hustler voice, and the "Yes, Pops!!" parody still lands.
+  - Kouran's broken English follows her style row.
+  - Ue's stretched vowels are kept.
+  - Kiyomizu stays clipped. Her "Sooner than we expected," jab and Kutani's "she's sooo not cute!" both land.
+- **Emotion:** Iga's death and Tadami's parents (killed by Chosa) are told with enough weight. The comedy beats land: Agano's "WHAT DID YOU SAAAY!?" and Fujina offering a drink.
+- **Reveals:** no line calls any candidate "the Himiko".
 
 ### Assessment
-`ok`: the story flows across all the branches (the Tokano test, the two Hanabi/sisters orders, both Kinose openings), every voice holds (Seika regal and cool to rivals, Fujina swaggering, Tadami in Kansai speech, Kouran's broken English with "I" as subject, Kiyomizu curt), and the comic beats land, so only small polish items remain.
+`ok`: no Critical or Important issues. Continuity holds across the alternate versions of the scenes, voices stay consistent, and the emotional and comic beats come through.

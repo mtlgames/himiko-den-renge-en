@@ -4,25 +4,19 @@
 None.
 
 #### Important
-- **EVENT1/CHR_07@0280F** - なに？ ("Huh? What?", Kutani doesn't follow her "Try it.") - "What was it?" doesn't answer "Try it." It reads as if he missed something she said earlier. Her next line, "...try it. That is what I am saying," only makes sense if he has just reacted in surprise. - Suggested EN: `What?{wait}` or `Huh?{wait}`
-- **EVENT1/CHR_07@05174 to 052CC** (the patrol scene) - curt ninja lines (私はおまえの護衛をしている / 子供のお守りじゃないんだ / 仕方ないやつだな / 見回りが終わったんだろ) - In the rest of the chapter Kiyomizu speaks in full forms ("I am holding back", "I am here as your guard", "I will demonstrate first"). This whole scene switches to casual contractions ("I'm your bodyguard", "I'm close by", "I don't have time", "I'm not a babysitter", "You're hopeless", "The patrol's over", "We're going back"), and she isn't flustered here. She sounds like a different, more casual person. Suggested EN:
-  - 05174 `...I am your bodyguard. Of course / I am close by.`
-  - 051D3 `I have no time for your / amusements.`
-  - 0521A `I am not a babysitter.`
-  - 05262 `You are hopeless. Patrol / properly, then.`
-  - 052CC `The patrol is over, is it not? / We are going back to the castle.`
+None.
 
 #### Minor
-- **00712** - なにが!? ("What is!?") - "Why!?" doesn't quite answer "This is no time to be dawdling!" - `What!? Wait, that's a tsunamiii!`
-- **005CD** - 気にするってば！ - "I'm totally worried about it!" is a stiff echo. - `Like I can just not worry about it!` or `Of course I'm worried about it!`
-- **00BD4** - よくわからんな…… - The contraction is off-voice in a quiet, composed moment. - `I do not really understand...`
-- **01C37 / 01C74 / 01CD2** - オオカミ男 (werewolf, also slang for a guy who preys on women) - The term changes between lines: Kutani says "a wolf", Kiyomizu answers "A wolf?", then she says "wolfmen". The joke reads better if all three use one word, and "werewolf" also sets up his wild-animal follow-up at 01D04. - `...I turn into a werewolf!` / `A werewolf? What of it?` / `...the enemy army has / werewolves too. Are you one of / them?`
-- **02B31** - なんだかんだいって ("for all she says") - "griping" is wrong: she was barking orders, not complaining. - `For all her talk, isn't / Kiyomizu having fun? Well, if / so, that's fine by me...`
-- **02EEE / 02F1D** - She speaks composed and dry here, not flustered, but uses "I'd only have been" and "won't do". - `On my own, I would only have / been given some shabby blade...` / `And that will not do for guarding / a certain someone.`
-- **0311C** - "That's exactly the problem!" - `That is exactly the problem!`
-- **03FF8 / 0413A** - Contractions from a focused, on-duty Kiyomizu. - `We will trap him from both sides. / I will circle around. Kutani, / shout and drive him toward me.` / `Oh no you don't. You are not / getting away.` (the idiom "Oh no you don't" can stay)
-- **04A0F** - "That's all." - `That is all.`
-- **0508D** - おお…… (groaning at "Five more laps") - "Ohhh..." reads as impressed. - `Ughhh...`
+- EVENT1/CHR_07@005BC - 気にするな - Kiyomizu uses a contraction while calm, which breaks her style-reference row. The reply at @005CD still works with the full form. - "Do not worry about it...{wait}"
+- EVENT1/CHR_07@0085D - どこに危険が潜んでいるともわからん - The contraction "There's" sits right next to her formal "Truly, one can never...". - "There is no telling where danger / may lurk... Truly, one can never / let one's guard down.{wait}"
+- EVENT1/CHR_07@01021 - まだまだだ！ - She is drilling Kutani here, not flustered, so the contraction drifts from her voice. - "Come on, come on, Kutaniii! / You are not done yet!{wait}"
+- EVENT1/CHR_07@01337 - ほう、にぎやかだな - Contraction while calm. - "Hm. It is lively.{wait}"
+- EVENT1/CHR_07@01B84 - 油断するなよ - Contraction in a calm guard line. Her own @0085D uses the "guard down" idea in full form. - "Do not let your guard down.{wait}"
+- EVENT1/CHR_07@035DD - 威力はわからんからな - Contraction while calm. - "There is no knowing a technique's / power until you actually use it.{wait}"
+- EVENT1/CHR_07@04A3E - では、九峪の番だ - Contraction while calm and in instructor mode. - "Now, it is your turn, Kutani. Try / it.{wait}"
+- EVENT1/CHR_07@039DD - 稲妻落とし……破れたりぃ！ - Kutani is parodying the samurai "X, yabure-tari!" line. "Has been defeated" is a flat fit for a technique, and "broken" lands the parody better. - "...is broken!{wait}"
+- EVENT1/CHR_07@04FF0 - 気合を入れろ!! - The glossary says 気合 is "guts" in dialogue and "Spirit" only for the battle gauge. - "We start by strengthening your / legs and back! Put some guts / into it!!{wait}"
+- EVENT1/CHR_07@01E1E - あ～ら、九峪様…ずいぶんつれないわね - The speaker is tagged "Tone?". The haughty あ～ら / わね fits the queen, Tokano, better. The line reads fine for either, but the speaker should be confirmed against the portrait IDs (1B = Tonami?, 3B = Tone?) so the rabbits' voices stay consistent with other files. - no EN change; confirm the speaker.
 
 ### Assessment
-`issue` - The Important problems are one line that doesn't follow the line before it (0280F, "What was it?") and a whole scene where Kiyomizu's no-contraction voice drops (05174 to 052CC, the patrol scene). Everything else in the chapter holds: continuity, the night-sky emotional beat and its "special training" callback, and the comedy gags.
+`ok` - The chapter holds together across all its scenes. Kiyomizu's arc carries through: the night-sky confession ("feeling nothing", "So the sky... was this wide"), Kutani's later "cool and emotionless" jab, and the "I trust you" / "You trust me, don't you?" callback at @0308B and @031F2. Running jokes all keep their punchlines ("having fun?" -> "A little...", the "One 'yeah' is enough!" joke, the flower-print panties, "Lightning Drop"). The only drift is a handful of Kiyomizu contractions in calm lines.

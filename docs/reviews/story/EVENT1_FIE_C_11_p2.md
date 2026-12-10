@@ -1,18 +1,18 @@
 ### Issues
 
-#### Critical (continuity break, reveal given away, wrong speaker)
-- `EVENT1/FIE_C_11@04793` - 違います (she denies it) - This shared line was copied from the childhood scene (03DF4) and doesn't fit here. It answers the choice "Io, you have a boyfriend?", so "No, I wasn't." makes no sense. Kutani's next line, "Huh? You don't?", needs a "don't" for it to answer. - **No, I don't!**
-- `EVENT1/FIE_C_11@041D3` - そうですか？ - This is another shared line that was fitted to the wrong scene. It answers "I've found a surprising new side of you, Io", so "Does it?" is ungrammatical and doesn't follow. - **Have you?** (or "Really?")
+#### Critical
+None.
 
-#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
-- `EVENT1/FIE_C_11@04CAD` - ……はい (a soft, dazed yes) - Kutani has just finished his over-the-top "you are my sun!!" speech, ending with "You will forgive a man like me, won't you?". "...Yes, sir." makes her sound like a soldier taking orders. The joke is that she swoons and his corny lines work, and his "(Phew, I managed to smooth that over.)" is the punchline. Her off-duty voice is gentle, not military. - **...Yes.** (or "...I will.")
+#### Important
+None.
 
-#### Minor (deferred to the polish pass)
-- `EVENT1/FIE_C_11@0492F` / `04981` - うふふ (a passing woman) - "Ehehe." is a childish giggle, but this is the woman Kutani thinks of as "(What a babe...)". It also doesn't match 04D92, where Io's うふふ is "Ufufu!". - **Ufufu.**
-- `EVENT1/FIE_C_11@0442A` - へ？違うの？ - This answers the choice "You're eating all that alone?", so "It's not?" is the wrong subject. - **Huh? You're not?**
-- `EVENT1/FIE_C_11@04372` - 本当ですか？ - She is pleased that he calls the food delicious, but "Is that so?" sounds flat and skeptical. It is also the same wording as 04A22, where skepticism does fit. - **Really?**
-- `EVENT1/FIE_C_11@04201` / `0439F` / `0440E` / `04AF1` - もう - All four of Io's もう lines open with "Honestly". Vary some of them: 0439F "Hey, you mustn't!", 0440E "Oh, really! Why would you say something like that?"
-- `EVENT1/FIE_C_11@04803` - やっぱりそうなの？ - Coming after Io denies it and the stranger insists, "So it's true?" is unclear about what is true. - **So is he your boyfriend or not?**
+#### Minor
+- `EVENT1/FIE_C_11@04803` - JP: やっぱりそうなの？ ("so it's true after all?"). In this branch Io has just said twice that she doesn't know the man. Kutani's question "So you do have a boyfriend?" seems to ignore her. やっぱり looks back to her first "違います" and his own "Huh? You don't?" (`@047A1`). The next line, the man's "Wr-wrong... girl...?", also fits better if Kutani is coming round to "it's a mix-up". Suggested EN: `So it really is a mix-up?` or `So he's really not your boyfriend?`
+- `EVENT1/FIE_C_11@03DCD` - JP: 子供の頃から強かったんじゃないの？ ("weren't you strong since you were a kid?"). "You weren't strong even as a kid?" reads oddly. "Even" suggests being strong as a kid would be the surprising part, but the surprise is the other way round. Suggested EN: `Huh? You weren't always strong, / even as a kid?` or `Huh? Weren't you always this / strong?`
+- `EVENT1/FIE_C_11@049B4` (third choice) - JP: ボクの瞳にはキミしか映らないよ. Here Kutani switches to ボク/キミ, and that sets up his mock-poetic speech in `@04BE6` to `@04C7E`. "My eyes see no one but you" is close, but it reads flat for a menu option that sets up that joke. Suggested EN: `My eyes behold no one but you` (it fits the "perilous" and "my sun" lines that follow).
 
 ### Assessment
-`issue` - Two copied shared lines (04793 "No, I wasn't.", 041D3 "Does it?") don't answer the line before them, and the "Yes, sir." at 04CAD flattens the payoff of the romantic gag.
+`ok`. The scenes hold together across their branches:
+- **Callbacks land.** Kutani's "So how'd you end up like this?" is picked up later by "...you ended up like this." He says he must smooth things over in two scenes in a row, which follows on from the "playboy" scene.
+- **Voices are steady.** Io stays soft and polite off duty, and "I simply cannot let that slide!" carries her ですわね. Kutani stays a casual teen until his deliberate theatrical routine.
+- **Gags and moods land.** The "playboy" running gag uses the glossary term. The comic beats (the stolen bite, the beating, the weather line) are as strong as the Japanese, and Io's low mood at the end keeps its weight.

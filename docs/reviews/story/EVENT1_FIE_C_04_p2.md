@@ -4,40 +4,24 @@
 None.
 
 #### Important
-- **EVENT1/FIE_C_04@04296**
-  - JP gist: なにを？ ("decided what?"), Kutani's reply to Fujina's あたし、決めた！ ("I've made up my mind!").
-  - Problem: "See what?" doesn't follow from "I've made up my mind!" It reads like it was written for a different line. This is the start of Fujina's confession, the high point of the illness arc, and the non sequitur breaks it right where she builds up to it.
-  - Suggested EN: `About what?{wait}` (or `Made up your mind about what?{wait}`)
-- **EVENT1/FIE_C_04@03A18**
-  - JP gist: ふふ、不器用な女だな、あたしは！ She says this alone, just after deciding to risk her life on the prayer rite for Kutani without telling him.
-  - Problem: 不器用 here means she is bad at showing her feelings and can only act on them in secret. "Clumsy" sounds like she trips over things. That loses the self-mocking line that sets up the whole arc: Kutani's "Stubborn as ever" at 03B6A and her later thanks both pay it off.
-  - Suggested EN: `Heh. What an awkward woman I am!{wait}` (or `Heh. I never was any good at saying it straight!{wait}`)
+None.
 
-#### Minor
-- **EVENT1/FIE_C_04@03A5F**
-  - JP gist: ……さま……九峪様！ The first words he hears as he wakes.
-  - Problem: "...-sama..." starts with a loose hyphen and looks like a typo.
-  - Suggested EN: `...tani-sama... Kutani-sama!{wait}`
-- **EVENT1/FIE_C_04@046B1**
-  - JP gist: 九峪も閑谷のように使ってやろうか
-  - Problem: "use you like Kanya too" is a little unclear: it could mean using Kutani the way Kanya does. The joke is that she would put Kutani to work too.
-  - Suggested EN: `How about I put you to work like Kanya, too, Kutani?{wait}`
-- **EVENT1/FIE_C_04@049D3**
-  - JP gist: って、食べて まだ、酒飲むわけかい
-  - Problem: this reads more naturally as a reaction to what is happening now ("you're eating and still drinking?") than as a forecast about later.
-  - Suggested EN: `Wait, you're still drinking while / you eat?{wait}`
+This part holds 15 short Fujina scenes, and each one stays consistent. In the ill-star scene, Kutani calls Fujina's name at her bedside. She thanks him for that later, at 041FD and 0422D, so the setup and payoff both survive. The wordplay jokes still work in English:
+- The spelled-out "b-u-s-y" and "j-e-a-l-o-u-s-y" lines.
+- The "something's burning over there" jealousy pun.
+- The 酒のサカナ pun on fish and drinking snacks, carried as "snack with my sake".
+- "I'm actually MAKING him struggle".
+- The "Kanya can't handle it alone" line in the flirting scene.
 
-### Checked and fine
-- **Illness arc.** It holds together from the ill star in the west (038FE) through Kanya's report, the bedside scene and Fujina's later thanks (041FD calls back to Kutani calling her name, 0424E to Kanya's account). "So happy I could die" (0422D) is a good echo of the near-death.
-- **Running wordplay.** The spelled-out gags work: "b-u-s-y" and "j-e-a-l-o-u-s-y" with the burning/jealousy pun, plus "lap cat" and "Spare me the mush". Both "that one" gags land:
-  - "never mind that one" (choice text) → "'That one'?" (0602B) → Fujina turning "Just leave that one be" on Kutani (060FB) → "I can see how that'd be annoying" (06112).
-  - The "Wondering?" callback (0476F), the "same goes for me" callback (04808) and the "I hate making an effort" punchline (04CBB) also land.
-- **Voices.**
-  - Fujina stays blunt and swaggering, and only gets flustered in the kitten and river scenes.
-  - Kanya stays eager and whiny, uses ボク and says "Kutani-sama".
-  - Kutani stays casual.
-  - The minor suitor (portrait 47) is suitably formal.
-- **Reveals and branches.** Nothing gives a reveal away. "Whether I become queen or not" keeps her a candidate. Each choice response follows its own option.
+In the same scene, Fujina throws Kutani's own "leave that one be" back at him at 060FB, and that echo holds. Kanya is polite to Kutani and casual to Fujina, which matches the JP. Fujina stays blunt and swaggering, and her tsundere moments (the kitten, the sober vow) keep their bite. Nothing names a queen early: 042CF keeps "Whether I become queen or not".
+
+#### Minor (deferred to the polish pass)
+- `EVENT1/FIE_C_04@0424E` - JP: こっちこそ, "I'm the one who should thank you", then Kanya told him she risked her life. Problem: "Same here" answers her thank-you as if he were also happy. It doesn't say that he owes her thanks. Suggested EN: `I should be thanking you, Fujina. / Kanya told me you risked your life / to protect me. I was stunned.{wait}`
+- `EVENT1/FIE_C_04@03E31` - JP: それはまた見上げた心がけだ, "what an admirable attitude". Problem: Kutani's line is stiff, and the style guide says he is never stiff. Suggested EN: `Wow, that's actually pretty / admirable.{wait}`
+- `EVENT1/FIE_C_04@04479` - JP: これはまた、ずいぶん唐突だな, "well, that's sudden". Problem: "My," sounds prim, which fits Seika or Tenmoku better than mannish Fujina. Suggested EN: `Well, that's awfully sudden. And / what answer are you hoping I'll / give, Kutani?{wait}`
+- `EVENT1/FIE_C_04@04BBC` - JP: 仙界にいたら強くなってた, "I got strong (at drinking) in the Immortal Realm". Problem: "I got stronger" reads as general strength and loses the drinking point. Suggested EN: `Yeah, somehow my tolerance went / up while I was in the Immortal / Realm.{wait}`
+- `EVENT1/FIE_C_04@04E0F` / `@04E28` - JP: 藤那らしいね, "that's so Fujina", and she then repeats 藤那らしいか. Problem: her echo, "Just like Fujina," doesn't quote Kutani's exact words, so the callback is a little loose. Suggested EN: 04E0F `Hahaha, that's so Fujina.{wait}` and 04E28 `"So Fujina," huh... I don't need / you deciding what I'm like, / Kutani.{wait}`
+- `EVENT1/FIE_C_04@065C8` - JP: まあ九峪、しっかり頼んだぞ, a tsundere turn right after "you don't need to do that". Problem: with "Well," in front, the turn reads as a contradiction rather than as her quietly admitting she does want his help. Suggested EN: `Still, Kutani... I'm counting on / you.{wait}`
 
 ### Assessment
-`issue`: one reply at the confession beat doesn't follow the line before it ("See what?" after "I've made up my mind!"), and "clumsy" flattens Fujina's self-mocking line that sets up the illness arc.
+`ok` - Continuity, voices and the comedy and emotional beats all hold across the chapter. The only problems are small Minors.

@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,27 +6,16 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_02@061A6` - そうでしょうか？ - She is answering the choice "You're really something, Shino," so "Is it?" doesn't follow from it. Kutani's "Yeah. I really like that about you" comes next, so her line has to be about herself. - "Am I?"
-- `EVENT1/FIE_C_02@04287` - そんなことはないさ - This answers Shino's "I don't think I'm all that charming," and "Sure there is" doesn't match that sentence. - "Sure you are. Everyone's waiting to see Shino dance again."
-- `EVENT1/FIE_C_02@04B33` (also `@04484`) - なに？ - "What was it?" is in the past tense, but Shino has only just said "Kutani-sama?" (or "perfect timing"). - "What is it?"
-- `EVENT1/FIE_C_02@04DB7` - 志野は優しいねって言ったんだけど？ - The "What?" at the end is clumsy. The JP is Kutani puzzled that his plain compliment made her jump. - "I just said you're so kind, Shino...?"
-- `EVENT1/FIE_C_02@06462` (with choice `@06322`) - いい男 - In English, "nice guy" is faint praise, which undercuts the romantic turn Kutani makes on his "volunteer" line. The choice and the follow-up need to change together so the callback still works. - choice: "To meet a good man"; line: "I wanna be a good man for you, Shino." (or "the right guy")
-- `EVENT1/FIE_C_02@0560F` - 「橋が転がってもおかしい」年頃 - The JP twists the idiom 箸が転んでもおかしい年頃 ("at the age where even rolling chopsticks are funny"), swapping in 橋 "bridge" to echo the pier gag. "Laugh at anything, even a pier" hints at this but lands weakly. - "I mean, Shino, aren't you at that age where a girl giggles at anything, even pier puns?"
-- `EVENT1/FIE_C_02@0617A` - しません！ - "No, I am not!" sounds stiff for Shino's soft, polite voice. - "I am not convinced!" or "Not at all!"
-- Shino overall: ありがとうございます is translated as "Thank you very much" about a dozen times in the chapter (`@04B9C`, `@04C26`, `@04E0F`, `@052C8`, `@05380`, `@054AC`, `@05817`, `@05B86`, `@05EE9`, `@061D8`...). This makes her read more formal and less warm than her style-reference row. In the tender beats, vary it: "Thank you," "Thank you so much," "How kind of you."
-
-Checked and fine:
-- **Running gags:**
-  - The 840-person dance queue and "take a number."
-  - "Won't YOU, Shino" (the は nitpick).
-  - "Operation Shino: failed."
-  - The beast-tamer "used to handling Shino."
-  - "Giving up again?" calling back to her injury.
-- **Callbacks:**
-  - The injury arc pays off in `@04372` onward.
-  - "Again today" leads into "have you been here before?"
-- **Suzu:** her protective teasing matches the JP.
-- **Continuity:** the rejection branches stay consistent ("one of your unit commanders"), and nothing gives the queen away early.
+- `EVENT1/FIE_C_02@04372` - Shino looks back on what Kutani told her: never give up, and he wants to see her dance. - The English uses quotation marks, so it reads as a word-for-word quote. In the leg-injury scene a few events earlier (03D08 to 03DF1), Kutani never actually says "never give up". The Japanese uses って, which reports speech rather than quoting it, so reported speech fixes the mismatch. - "That I should never give up, no matter what... / and that you wanted to see me / dance..."
+- `EVENT1/FIE_C_02@04287` - みんな志野の踊りを見たいって待っている - Kutani is talking to Shino but refers to her in the third person ("see Shino dance"), which sounds odd in English. - "That's not true. Everyone's / waiting to see you dance again, / Shino."
+- `EVENT1/FIE_C_02@053B7` - こんなところでどうかしたの？ - The English drops "is something wrong?". The next lines rely on it: 05484 "you looked down" and 05518 "I don't know what's bugging you". As written, Kutani never notices she is down. - "Hey, Shino. Something wrong? / What are you doing out here?"
+- `EVENT1/FIE_C_02@0617A` - 納得した？ / しません！ - "Convinced?" answered by "I do not!" doesn't fit grammatically, so the comic snap falls flat. - "Not in the least!"
+- `EVENT1/FIE_C_02@06086` - お年寄りのお世話かい？ - "the old folks" is plural, but the rest of the scene treats it as one old man ("he's far too old", "Is he a relative", "your grandpa"). - "Looking after an old-timer? / That's gotta be rough."
+- `EVENT1/FIE_C_02@04E43` (with the choice at 0459E... no: 04CD2, option 3) - 家で子犬は飼えません！ / ここは九峪さまの家じゃありませんよ - The gag is Kutani playing a stern parent. The menu option reads flat, so Shino's "This isn't your house!" has little to push against. - Option 3: "No puppies in this house, young lady!"
+- `EVENT1/FIE_C_02@0560F` - 「橋が転がってもおかしい」年頃 - This bends the saying "at an age when even rolling chopsticks are funny" into a bridge pun. "even a pier" is only loosely tied to the "peerless" pun in the menu. - "I mean, Shino, you're at that / age where everything's funny, / even pier puns, right?"
+- `EVENT1/FIE_C_02@04699` (after menu option 2 at 0459E) - オレもみんなと一緒に踊るぞ！ → 九峪さまも一緒に踊りましょうよ - The option and Shino's reply both end in "too", which reads as an echo. - Option 2: "Then I'll dance with everybody!"; 04699: "Yes, come dance with us all, / Kutani-sama."
+- `EVENT1/FIE_C_02@04936` - オレはいつだってホントのことしか言わないぜ - Without the ぜ swagger the line is flat for Kutani's voice. - "Hey, I never say anything / but the truth."
+- `EVENT1/FIE_C_02@065AD` - もしよければ一緒に海へ行かないか - "If you'd like, want to..." is redundant. - "If you're free, wanna go to / the sea with me?"
 
 ### Assessment
-`ok` - There are no continuity breaks or flattened beats, and every gag and callback lands. What's left are a few line-to-line wording mismatches and Shino's repeated formal thanks, which can go to the polish pass.
+`ok` - The scenes follow on from each other, and the callbacks hold up (the leg injury and its recovery, "Giving up again?", the love-letter "Won't YOU" twist, the 840-person queue, Atago's two reactions). Shino stays gentle and polite throughout, flaring up only where the Japanese does, and Kutani stays a teasing teen. What's left is Minor polish.

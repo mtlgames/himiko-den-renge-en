@@ -1,32 +1,18 @@
 ### Issues
+
 #### Critical
-(none)
+None.
 
 #### Important
-- `EVENT1/CHR_12@0309D` - う、羽江さん？あの煙は？ (Kutani stammers her name) - "Uh, H-Ue-san?" is left over from the D16 rename (Hae → Ue). The stutter now starts with a letter her name doesn't have, so it reads like a typo just as the carpet starts smoking. The JP う is the first sound of ウエ itself. - `U-Ue-san? What's that smoke?{wait}` (or `Uh, Ue-san? What's that smoke?{wait}`)
-  - The same rename leftovers appear outside this chapter. A grep of `script/` finds them in these lines; I'm listing them for the controller and didn't judge them here:
-    - `EVENT0/OMAKE_12` (same line)
-    - `EVENT2/CHR_12@0309D`
-    - `EVENT1/EVENT2 FIE_C_12` "H-Ue-chaaan" and "Heyyy, Haeee!" (the old name still appears in full there)
-    - `EVENT1/EVENT2 REN_C_11` "H-Ue went to a group date...!?"
-
-    Suggested sweep: `H-Ue` → `U-Ue`, `Haeee` → `Ueee`.
+None.
 
 #### Minor
-- `@01238` - ふー 助かった…… - "I'm saved..." is stiff for Kutani after the runaway Ginjiro. - `Phew... That was close...{wait}`
-- `@00F25` - そういうときは (when it gets boring) - "When that happens" is vague. It's answering "that's boring". - `When I get bored, I switch / Ginjiro to manual and dig up / clams myself!{wait}`
-- `@01967` - 用意……周到だな - "Well... aren't you prepared..." is a flat deadpan. - `Wow... you really came / prepared...{wait}`
-- `@0330F` / `@03772` - それよりも - "More importantly" is stiff in Kutani's mouth both times. - `Don't "ehehe" me! Just get / off me already...{wait}` / `Told you it's fine, didn't I? / Anyway... these turned out / pretty good!{wait}`
-- `@03EDE` - 羽江にはちょっと早いシチュエーションだな - Kutani says this to her face (she pouts in reply), so talking about her as "Ue" reads like an aside. Saying it to her also ties back to the "a little grown-up" tease at @03C29. - `This kind of situation's a / little too grown-up for you, Ue.{wait}`
-- `@03BEB` - 設定的にどうかな - The fourth-wall joke works, but "character profile" is a bit clinical. - `...but does it really fit your / character design...?{wait}`
-- `@03D9F` - つめたーい - The stretched vowel was dropped, which flattens Ue's voice here. - `Eek, it's coooold!{wait}`
-- `@00E2A` vs `@029B5` - 対潮干狩り用… / 対九峪さま用… - Ue gives both inventions the same pompous naming pattern ("special anti-X model"). The second keeps it ("anti-Kutani-sama"), the first doesn't, so the echo is weaker. This is optional. - `It's fine! I left it to Ginjiro, / my Special Clam-Digging / Excavator!{wait}`
-
-Everything else holds up:
-- Ue's voice is consistent all chapter: stretched vowels, "Ehehe", "Hmph!", and third-person "Ue" exactly where the JP uses 羽江.
-- Kutani stays casual and teasing.
-- The punchlines land: the watermelons, the infomercial "manual AND my handprint", "Don't 'whyyy' me!", "Don't 'ehehe' me!", and the "same as always" outfit.
-- The sweets scene keeps its emotional beat.
+- `EVENT1/CHR_12@00E2A` - 対潮干狩り用特別掘削機銀次郎 - Ue names her inventions with the pattern 対X用 ("for use against X"). The snow machine at @029B5 uses the same pattern (対九峪さま用), and the English there says "anti-Kutani-sama". Here the English drops the "anti-", so that joke has no setup. - suggested EN: `It's fine! I left it to Ginjiro, / my Special Anti-Clam Excavator!{wait}`
+- `EVENT1/CHR_12@03ABC` - どこで買うのか決めてるのか - The shopping scene opens with "it", but nothing has said what "it" is, so the line reads as a dangling reference. - suggested EN: `So... have you decided which / shop you're buying from?{wait}`
+- `EVENT1/CHR_12@03815` - そっちの方を今度は食べてよ - "Now eat those ones too!" is stiff. Ue is bubbly here and is pulling Kutani along by the arm. - suggested EN: `Try those ones next, okay!?{wait}`
+- `EVENT1/CHR_12@03E7A` - えっ!! - Ue has just slipped and Kutani has caught her. "Huh!!" is flat at the moment of the near-fall that sets up the romantic beat. - suggested EN: `Wha-!!{wait}`
+- `EVENT1/CHR_12@03F09` - ぶぅ～ - Ue's pout. The two earlier ぶー lines are "Hmph!" (@00DBC, @026A9), and this one is a flat "Hmph." It loses the stretched vowel that marks her voice and lands as sulky rather than cute. - suggested EN: `Hmmmph!{wait}`
+- `EVENT1/CHR_12@0140C` - あの大きな笹がそうかな - "big bamboo's the one" is vague. 笹 here is the branch people hang their wish slips on. - suggested EN: `Oh, I bet that big bamboo / branch is the one. Looks like lots / of people wrote wishes...{wait}`
 
 ### Assessment
-`issue` - the "H-Ue-san" stutter at @0309D is a leftover of the Hae → Ue rename, and it also appears in four other files.
+`ok` - No Critical or Important issues. Ue's voice stays consistent through every mini-scene: stretched vowels, "Ehehe", third-person "Ue" wherever the Japanese has it. Kutani's teasing and panic read as natural modern teen speech. The comic beats all keep their punchlines: the remote-control clam digger, the "Don't 'whyyy' me" / "Don't 'ehehe' me" pair, the "Order now and you get a manual" pitch, and "So I brought lots of them... watermelons...". The ending ("...But she's cute, so I guess it's fine.") lands as intended.

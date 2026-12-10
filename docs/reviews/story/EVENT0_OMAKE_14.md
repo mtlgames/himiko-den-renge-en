@@ -1,26 +1,27 @@
-# Story review: EVENT0_OMAKE_14 (Otoha's bonus scenes)
+### Issues
 
-## Issues
-
-### Critical
+#### Critical
 None.
 
-### Important
-These three lines share one cause. All four `そうですね` lines in this chapter have the same English, "It does.", which was written to answer 006EB ("The sea breeze feels great, huh?"). `docs/skill-gotchas.md` says batches are deduplicated by identical JP, so that answer was copied to every `そうですね` line. In the three places below it no longer answers what Kutani just said. Either give these lines their own English despite the dedup, or use one wording that fits all four (for example "Yes, indeed.").
+#### Important
+None.
 
-- **EVENT0/OMAKE_14@007D7** – そうですね, agreeing that the shell is lovely – "It does." doesn't answer "That's kind of lovely...". – `Yes, it is.`
-- **EVENT0/OMAKE_14@02F4D** – そうですね, agreeing that Kutani has no choice but to join the snowball fight – "It does." doesn't answer "Guess I've got no choice...", so her teasing beat is lost. – `I'm afraid so.`
-- **EVENT0/OMAKE_14@03721** – そうですね, agreeing to grab every clam – "It does." doesn't answer "Let's grab every clam on this beach!". It's also the setup for her clam obsession in the tsunami gag. – `Yes, let's!`
+#### Minor
+- **EVENT0/OMAKE_14@015BB** - JP: Ue invented 打ち上げ花火 (skyrockets) - Problem: the added "You know, fireworks." explains the thing before the reveal. Kutani's "you'll know when you see it" (0160E) loses its point. It is also a word Otoha could not know in the 3rd century, and she asks "Skyrockets?" anyway. Then at 01680 she says "fireworks", a word nobody has explained to her. - Suggested EN: `Oh yeah, Ue invented skyrockets.{wait}` and at **@01680**: `How beautiful. So these are / skyrockets?{wait}`
+- **EVENT0/OMAKE_14@0116E** - JP: うふふ, then もう、九峪様ったら - Problem: her laugh is dropped. Elsewhere in the chapter うふふ/ふふふ is always kept as "Hehe", so the fond tease reads a little flat here. - Suggested EN: `Hehe. Oh, Kutani-sama, / honestly...{wait}`
+- **EVENT0/OMAKE_14@01ADD** - JP: オレだけに話してくれたってこと？特別に？ - Problem: "Specially?" sounds unnatural. Kutani is fishing to hear that he is special to her, and Otoha's later "who can say?" plus her aside about Takatora depend on that. - Suggested EN: `So you mean... you told only me? / 'Cause I'm special?{wait}`
+- **EVENT0/OMAKE_14@02DC0** - JP: なんだ！まさか子供たちと… - Problem: this なんだ is surprise at finding her, not alarm. "What!?" sounds too sharp for Kutani spotting Otoha playing with the kids. - Suggested EN: `Huh! Never thought she'd be / having a snowball fight with the / kids...{wait}`
+- **EVENT0/OMAKE_14@0311A** - JP: 手加減なんかしなくてよかったんじゃん - Problem: the meaning is right, but the joke lands better if Kutani sounds sulky about having gone easy on them. - Suggested EN: `Guess I shouldn't have gone easy / on them, huh.{wait}`
+- **EVENT0/OMAKE_14@002AB** - JP: 今さっき寝付いたところなんです - Problem: "the little one" repeats Kutani's line just before it (0027D). - Suggested EN: `The baby only just fell / asleep.{wait}`
 
-### Minor
-- **EVENT0/OMAKE_14@01955** – え？なにが？, asking what hasn't changed – After "It hasn't changed.", the reply "What is?" is ungrammatical. – `Huh? What hasn't?`
-- **EVENT0/OMAKE_14@018F4** – そうかぁ？, Kutani doubting her remark – "Is it?" doesn't answer "Frolicking like a child...". – `Was I?` or `You think?`
-- **EVENT0/OMAKE_14@038A5** – あそこにはあさりまで！, "and even asari over there!" – 0381D already said "a big clam", so "There are even clams" is illogical. The JP escalates from hamaguri to asari, and the English lost that, which weakens the gag where she keeps collecting. – `Oh! And a whole bed of little ones over there!`. 038CC can stay as it is ("Clam miso soup tonight, then!").
-- **ふふふ / うふふ (Otoha's laugh)** – Her laugh varies with no difference in the JP: "Hehe" at 0049F, 0146A, 01BB4 and 01F89; "Heh heh" at 014EF and 02E11; "Oh, my..." at 0318A. "Heh heh" reads smug for her gentle voice. – Use "Hehe" throughout, or "Fufu" if she should have a distinct laugh.
-- **EVENT0/OMAKE_14@007F6** – さざなみの音, the sound of small waves heard in the shell – "The sound of the ripples" is odd for a seashell. – `...the sound of the waves lapping...`
-- **EVENT0/OMAKE_14@01F61** – お団子 on a 名月 (harvest moon) night, i.e. moon-viewing dumplings – Plain "dumplings" loses the custom (optional fix). – `...munch on some moon-viewing dumplings.`
+Everything else holds together across the chapter:
+- **Otoha's voice** stays gentle, polite and motherly all chapter: "Hehe", "Oh my", "Come now".
+- **The mother theme** keeps its callbacks. "Like a mom" leads to "you big baby!", and later "If you're quiet and good, I'll buy you some" and "you sound just like a child" both pick it up again.
+- **Kinose's checkup gag:** nobody is there, Kutani feels a chill, and he comes back haggard saying "Don't ask." It lands.
+- **The Takatora tease** works, ending on her muttered aside and his "Tell meee!"
+- **The tsunami scene** keeps its rhythm. Kutani's "Clam miso soup tonight, then!" followed by "No, wait, this is no time for that!" lands, and Otoha's calm "let's start gathering again" sets up his closing aside.
+- **Kutani** stays a casual modern teen throughout, including the deadpan "once you get to my age".
+- **No reveals** are given away.
 
-## Assessment
-`issue`: three copies of the deduplicated `そうですね` ("It does.") don't answer the line before them, breaking the flow of three scenes.
-
-Otoha's voice is consistent all chapter: gentle, polite and motherly. Kutani stays a relaxed teen. The comic beats (Kinose's check-up, the snowball rematch, the Takatora aside, the tsunami) and the quieter ones (the crying, the sea that never changes) all keep their force.
+### Assessment
+`ok` - no Critical or Important issues: voices, callbacks and comic beats all hold, and only Minor wording polish remains (mainly the skyrockets/fireworks term at 015BB and 01680).

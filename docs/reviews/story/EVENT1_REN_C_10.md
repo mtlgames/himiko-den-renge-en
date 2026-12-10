@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,19 +7,12 @@ None.
 None.
 
 #### Minor
-- `EVENT1/REN_C_10@00459` - JP: ……では失礼します - Ai otherwise speaks without contractions in this chapter ("I shall return to my post", "I shall be waiting", "Now, if you will excuse me"). The one "I'll" here breaks that formal register. - `...Kutani-sama. Please come / visit me again this week. / ...Now, if you will excuse me.{wait}`
-- `EVENT1/REN_C_10@01022` - JP: ということで (she answers for him before he has said anything) - "Therefore:" reads like a logical step, which blurs the gag. The joke is that she skips his answer entirely, and Kutani's "I haven't said anything yet!" depends on that. - `Just as I thought. A lack of exercise / is bad for the body.{wait}`
-- `EVENT1/REN_C_10@00CE6` - JP: あの子たちったら / かわやの掃除をこの姉に押しつけて - "pushed cleaning the privy onto" reads stiffly for an exasperated big sister. - `Those girls stuck their own big / sister with cleaning the privy / and ran off somewhere!{wait}`
-- `EVENT1/REN_C_10@00597` - JP: そうか、初詣か…… - This repeats "A New Year's shrine visit, huh" from 0055A two lines earlier in the same scene. The JP repeats it too, but in English the echo sounds flat. - `A shrine visit, huh... Yeah, / I'll think about it.{wait}`
-- `EVENT1/REN_C_10@0090D` - JP: 私も初めてですけれど - "either" suggests Kutani has just said he has never seen this much snow, but he only said "Oh, you're right." - `Yes. I have never seen this much / snow before myself...{wait}`
-
-The running gag about Ai's odd tastes keeps its punchlines in every scene:
-- Kutani worries about her "beautiful" shells, then calls it "a totally normal conversation... I sense a storm brewing."
-- The stagnant sea, the muddy tidal flats, the bonsai, "Found something weird again?", "awfully normal, coming from you", and "What on earth are you divining!?" all work.
-
-Two smaller beats also land. Kyo's "I'm not an evil spirit!" after the haunted mirror is set up works, and the privy scene ends on Kutani's "Whaaat" and Ai simply walking off.
-
-Each scene is a separate invitation, so no continuity is carried between them, and nothing gives a later reveal away. Kutani stays casual throughout.
+- **EVENT1/REN_C_10@00B64**: The JP says there is a mirror that an evil spirit has possessed and that harms people. The English splits this into three short pieces ("a haunted mirror... An evil spirit / in it brings people harm..."), which reads choppy. It also weakens the setup for Kyo's joke two lines later: Kyo is the spirit living in the Tenmakyo mirror, so "a mirror possessed by an evil spirit" needs to come across clearly.
+  - Suggested: `Kutani-sama, I hear there is a / mirror possessed by an evil / spirit that brings people harm...{wait}`
+- **EVENT1/REN_C_10@00BED** (portrait 35, read as Kyo): The JP ends with ～からね, a pouting "you got that?". Adding a tag keeps Kyo's bratty voice and leads into "you just gave me a funny look".
+  - Suggested: `Just so you know, I'm not an / evil spirit, okay!?{wait}`
+- **EVENT1/REN_C_10@011B3**: The JP is Kutani repeating Ai's own words (気軽に楽しめる遊び……ねえ). "Easy, fun games" drifts away from her "casual game", so the echo is lost.
+  - Suggested: `A casual game you can all / enjoy... huh.{wait}`
 
 ### Assessment
-`ok` - Ai's formal voice and her odd-taste running gag hold across every invitation scene, and only small wording polish remains.
+`ok`: Ai stays formal the whole chapter, and "Kutani-sama" / "Ai-san" are used consistently. Kutani is casual and deadpan throughout. The running gag about Ai's odd tastes works across the scenes: Kutani is wary of "beautiful" shells, then finds the Tanabata talk suspiciously normal, then gets the stagnant sea, the muddy tidal flats, the bonsai and "What on earth are you divining!?". Each of those punchlines lands, and nothing gives away a later plot point.

@@ -4,27 +4,37 @@
 None.
 
 #### Important
-- **EVENT1/N1@00AEA** - Ue: ありがとね (casual "thanks") - The translation "Thanks, yes." uses Kouran's broken-English tic. Kouran's line at 00597 is word for word the same, so this looks like a shared-line copy that was never fitted to Ue. Ue is a bubbly kid and should not sound like Kouran. - Suggested EN: `Thank youuu!{wait}` (or `Thanks!{wait}`)
+None.
 
-#### Minor (deferred to the polish pass)
-- **Kiyomizu's contractions.** Her style row says no contractions unless she is flustered. Her tone stays curt all chapter, but these lines slip:
-  - 006FA: "I am grateful... I will take care of it."
-  - 035D1: "who could not swim"
-  - 037CE: "It is probably pointless, but..."
-  - 03820: "I will whip the soldiers back into shape myself."
-  - 038E9: "That is a relief."
-- **EVENT1/N1@03866** - Kiyomizu: 戦略や戦術を教える場ができて (now there's a place to teach strategy and tactics) - The sentence runs on without a joining word. - Suggested EN: "Kutani. Now that there is a place to teach strategy and tactics,{wait}the soldiers' skills are improving by leaps and bounds."
-- **EVENT1/N1@00798** - Tenmoku: 一生大切にしてあげますわ (I'll treasure it forever, as a favour to you) - This is a posing line, so her style calls for full forms. - Suggested EN: "...I shall treasure it forever, as a / favor to you!"
-- **EVENT1/N1@0061B** - Tadami: これは一生大切にするで (I'll treasure this forever) - The Kansai flavour is thin. - Suggested EN: "Much obliged! I'm gonna treasure / this forever, y'know..."
-- **EVENT1/N1@0551D** - Oribe: 子どもたちも安心してらぁ (the kids are at ease now) - "y'know" is Tadami's verbal marker and blurs the two voices. Oribe's rough らぁ fits a plainer ending. - Suggested EN: "...The kids can rest easy / now."
-- **EVENT1/N1@02E8C** - Kouran (fishing contest, someone else won): 優勝したのはこの人の組ね (the winner is this person's team) - The Japanese reuses the sports-day line, so "team" makes no sense for a fishing contest. The fix is optional, since it does follow the Japanese. - Suggested EN: "Winner is this person!"
-
-These all read well and should be kept:
-- The running gags land: Fujina's sake, Tenmoku's vanity, Ai's odd taste, Agano's dating complaints.
-- The kite callback holds: Kiyomizu's "landslide" win at 03A0F matches Ue's line at 05252, where there were only two entries.
-- "swap meet" is used the same way in Tadami's line at 02F71 and Agano's at 045EF.
-- Kiyomizu's "fu-- I mean" beat at 03B0C works.
-- Nothing gives a later reveal away.
+#### Minor
+- **EVENT1/N1@010B2, @01233, @01316 (Imari)**
+  - JP gist: わたしに決まってるじゃないですか ("Who else but me?", said with a polite tease).
+  - Problem: "It was me, obviously!" reads smug, which doesn't fit Imari's earnest, warm voice. It also repeats "of course" from the line before ("Why, of course..."). Fujina says the same "Me, obviously!" at @02240 and @02696, so the two voices sound alike here.
+  - Suggested EN: @010B2 / @01233 "Me! Who else would it be?"; @01316 "Me! Who else? Look, a gold medal!"
+- **EVENT1/N1@0082A (Tenmoku)**
+  - JP gist: ……一応、もらっておきますわ ("I'll accept it, I suppose").
+  - Problem: the contraction undercuts her haughty grande-dame tone. Her row asks for full forms when she poses.
+  - Suggested EN: "...I suppose I shall accept it."
+- **EVENT1/N1@0053A (Kouran)**
+  - JP gist: とてもとても大切にするある ("I'll treasure it very, very much").
+  - Problem: "I keep very, very precious!" has no object, so it sounds garbled rather than cutely broken.
+  - Suggested EN: "Xie xie, Kutani-sama! I keep it / very, very precious!"
+- **EVENT1/N1@047FD (Ai?)**
+  - JP gist: やる前から優勝は夷緒に決まっていた ("Io was sure to win before it even began").
+  - Problem: "Io had the victory decided" can read as if Io rigged the result.
+  - Suggested EN: "Though everyone knew Io would win / before it even began..."
+- **EVENT1/N1@03193 (Tadami)**
+  - JP gist: うちが優勝したんや ("I won!").
+  - Problem: "I won it!" is flat. It is her one boast in the chapter and carries none of her Kansai swagger.
+  - Suggested EN: "Yours truly took the prize!"
+- **EVENT1/N1@03D3D (Tenmoku)**
+  - JP gist: お客様は連日超満員ですわ ("our guests pack it out every day").
+  - Problem: "It's been packed full" is casual for her. It also loses お客様, the guests she likes to show off.
+  - Suggested EN: "...garden is finished. Our guests / pack it full every single day!"
 
 ### Assessment
-`issue` - Ue's gift line at 00AEA uses Kouran's broken-English "Thanks, yes.", which makes her sound like another character.
+`ok`: no Critical or Important issues. The chapter is a set of gift reactions and proposal reports. The gift tiers rise and fall in the same order for each character, every voice matches its style-reference row, and the callbacks hold:
+- Kiyomizu's kite (@03A0F) is the kite Ue mentions at @05252.
+- Tenmoku's "sinful woman" (@03BCB) comes back at @03E02.
+- Agano refers to herself by name (@0430A, @0455D), as in the Japanese.
+- At @02E8C the English fixes the Japanese's leftover "team" (組) in the fishing-contest winner line.

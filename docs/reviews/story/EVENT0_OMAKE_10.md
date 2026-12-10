@@ -6,25 +6,19 @@ None.
 #### Important
 None.
 
-#### Minor
-- `EVENT0/OMAKE_10@003FE` - じゃあ、次の戦闘あたりで……ふぅ (he takes "Great Misfortune" to mean he will die next battle, then faints) - "So, maybe in the next battle..." doesn't make clear that he expects to die. Without that, the faint lands softer. - `I-I see, Great Misfortune... So I'll / probably bite it in the next / battle... *faint*{wait}`
-- `EVENT0/OMAKE_10@011AB` - 亜衣さんがどんなに変わった盆栽を作ったのか - Kutani talks about Ai in the third person while speaking to her face, right after he said "these bonsai of yours" (0114A). It reads stiff in English. - `Nah, I'm curious just how weird / your bonsai are, Ai-san.{wait}`
-- `EVENT0/OMAKE_10@016D6` - なんだこのルアーは！ / まあ……亜衣さんのものじゃな - "this lure" (singular) is followed by "they're Ai-san's", so the number doesn't match. - `Ugh, what IS this lure!?{wait}Well... it's Ai-san's, after all. / But you'll never catch a / single fish with...{wait}`
-- `EVENT0/OMAKE_10@02284` - それにしても…… - "B-but still..." adds a "but" with nothing to contrast. - `S-still... This is a really old / shrine, huh...{wait}`
-- `EVENT0/OMAKE_10@027E9` - なにを言ってるんですか！ - "What are you saying!" isn't idiomatic as an exclamation. - `What are you talking about? We / still have many more places to / visit.{wait}`
-- `EVENT0/OMAKE_10@02967` - そんな方と一緒にいると - "someone like that" while she is talking to him sounds like she means a third person. - `If I am seen with someone like / you, people will doubt my sense / of beauty as well.{wait}`
-- `EVENT0/OMAKE_10@02B94` - 亜衣さんは楽しそうだな - Ai answers this line (02BB5 "Yes..."), so it is said to her. The third-person "she's" reads as an aside. - `You sure look like you're having / fun, Ai-san.{wait}`
-- `EVENT0/OMAKE_10@041B0` - 亜衣さんのセンスがわかってきた - This is the payoff of the running gag "I just don't get Ai-san's taste" (00F26, 012FB). "sense of taste" breaks the echo and could be read as the sense of taste in food. - `(I think I'm starting to get / Ai-san's taste...){wait}`
-- `EVENT0/OMAKE_10@03733` - 精かん / 巨漢 (seikan/kyokan sound pun) - The pun can't come across; "fierce / huge" still makes the joke work. No change needed. This is only noted.
+The chapter works as a player reads it. Kutani's running aside "(I just don't get Ai-san's taste...)" carries through: it starts at 00F26, comes back with "I knew it" at 012FB, and pays off at 041B0 with "(I think I'm starting to get Ai-san's taste...)". The training-scene clay figurine reappears among the New Year wishes as "dashing clay figurines" (0245C). Kutani says his wish was "kinda like yours" and Ai takes it as his sense of beauty improving (0257E/025AB). That joke survives. Every speaker assignment is plausible. Kutani stays a casual, panicky teen throughout. Ai keeps her formal, contraction-free register while her taste is played for comedy.
 
-Across the chapter:
-- **Continuity holds.** The running gags are set up and paid off:
-  - Ai's strange taste ("I just don't get Ai-san's taste" three times, then the reversal at the end).
-  - Her "sense of beauty" (美的センス/美的感覚), translated the same way every time.
-  - The clay figurine (土偶) from the training scene, called back in her New Year prayer ("dashing clay figurines").
-  - "Decoy hooks" (ぎじばり) explained as lures.
-- **Both voices hold.** Kutani stays casual all chapter ("Nah", "kinda", "gonna", panics). Ai keeps formal speech without contractions, with eccentric enthusiasm on top. Her one excited contraction (02EEF) fits the moment.
-- **The comedy beats land.** These include the fainting at "Great Misfortune", the bear toilet, the typhoon prayer, "won-der-ful", and her saying her prayer out loud.
+#### Minor
+- **EVENT0/OMAKE_10@004FB** - でも、おもしろいから黙ってましょ: Ai's sly, casual aside to herself. "I shall keep quiet" reads stiffer than the JP ましょ. Suggested EN: "But this is too amusing. I'll keep it to myself."
+- **EVENT0/OMAKE_10@02513** - そ、そうなんだ……: "I-is that so..." sounds stiff for Kutani, and it echoes Ai's formal "Is that so?" from a few lines earlier. Suggested EN: "O-oh, really..."
+- **EVENT0/OMAKE_10@03E17** - そ、そうかな……: the same stiffness in Kutani's voice. Suggested EN: "Y-you think so...? You won't find a / shell much prettier than this, / y'know."
+- **EVENT0/OMAKE_10@02C96** - す・て・き: at the shrine Ai said すてき as "lovely" (022B3, 02306). Spelling it out with the same word would keep the callback. Suggested EN: "My, Kutani-sama, going for a / swim in such murky water... How / lo-ve-ly."
+- **EVENT0/OMAKE_10@03733** - 精かんというよりは巨漢: the 精悍/巨漢 (seikan/kyokan) sound pun is lost. It could be kept by also changing 036EA and 0376E:
+  - 036EA: "Is it not a wonderfully / mighty snow sculpture?"
+  - 03733: "Huh? W-well... It's less mighty / and more... meaty, I'd say."
+  - 0376E: "Is that so? And it looks so / sturdy, too."
+- **EVENT0/OMAKE_10@03FE0** - あさりで近づいてる: "the clam" is the first time the English says the second shell was a clam. The deduction that follows (her taste is way off, so pick something ugly) needs the clam to be a plain one. Suggested EN: "Hmm... So a plain old clam got / me closer, huh..."
+- **EVENT0/OMAKE_10@02EEF** - もう、最高!!: "it's" is a contraction, which slips Ai's no-contraction register. Excitement could excuse it, but this is more in voice. Suggested EN: "Kutani-sama, thunder! Thunder! / Oh, how simply marvelous!!"
 
 ### Assessment
-`ok` - There are no Critical or Important issues: the running gags, callbacks and both voices hold across all the mini-stories, and only small wording fixes remain for the polish pass.
+`ok` - the running gags, callbacks and voices hold across the whole chapter, with no Critical or Important issues and only Minor polish items.

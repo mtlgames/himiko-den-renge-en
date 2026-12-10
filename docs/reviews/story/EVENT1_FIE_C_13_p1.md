@@ -7,24 +7,20 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_13@004A6` - や、やっぱり内緒だ (she stammers, then backs out of saying it) - "Y-yeah" sounds like she is agreeing with something, but nobody said anything to agree with. The stammer belongs on the backing-out. - `O-on second thought, it's a / secret! Anyway, what'd you / pray for, Kutani?{wait}`
-- `EVENT1/FIE_C_13@01179` / `@011BB` - くじ (paper slips you draw) - "You make lots" can read as "you make a lot". Use "slips" or "lots" the same way in both lines so the King Game steps are clear. - `@01179`: `Okay, listen. You make slips, / write "King" on one and numbers / on the rest.{wait}`; `@011BB`: `Then everyone there draws one.{wait}`
-- `EVENT1/FIE_C_13@02191` - 今日は素直だな (she has gone meek and agreeable, after her usual swagger) - "honest" points back at her confession. What Kutani is reacting to is that she just said "Yeah, sure" without any fight. This is the payoff of the catch-me story, so the change in her deserves its own word. - `You're awfully meek today, / Oribe.{wait}` (or `You're being awfully sweet today, / Oribe.{wait}`)
-- `EVENT1/FIE_C_13@02C42` - どうせおれはその手の話、興味ねえよ、悪かったな (she runs herself down as "not girly", in a sulky way) - "Well, excuse me" sounds offended, not self-mocking. Kutani's next line, "Th-that's not what I meant...", answers a jab at herself, and that jab is missing. - `Hmph, a gal like me ain't into / that kinda story anyway. Sorry I / ain't girly enough.{wait}`
-- `EVENT1/FIE_C_13@026B4` (choice 2) - 職業選択の自由だぜ、アハハン (quotes a well-known 1990s Japanese TV jingle) - "Choose any job you like" doesn't sound like a slogan, so Oribe's puzzled "Ahahan?" at `@02802` lands weaker. Making it sound more like a jingle helps. Line width needs checking. - `Freedom to choose your job, ahahan~`
-- `EVENT1/FIE_C_13@00C35` - 心からは収穫を祝えないな - "from the heart" is a bit stiff for Kutani. - `Yeah. But until we've got real / peace, nobody can really enjoy / the harvest.{wait}`
-
-Strengths across the chapter:
-- **Callbacks hold:**
-  - unreliable boss → "Sorry for being unreliable"
-  - "business booming" → "for thieves"
-  - "do-over" (`@01F24` → `@0207A`)
-  - "think better of you" (`@00B92` and `@038DE`)
-  - "Going home, huh" picks up her "nowhere left to go home to"
-- **Running gag:** her mispronouncing modern words (Drah-ma, Moo-vies, Naw-vels, gaaame) is consistent.
-- **Parody titles land:** Seven Thieves, Gone with the Bell, The Evil Dogu, Robin the Phantom Thief, I Am a Rabbit Lover, 'The Riddle of 713'.
-- **Oribe's voice:** gruff, with dropped g's and "ain't", the same all chapter. It softens believably in the confession and New Year scenes.
-- **Punchlines intact:** "Just not mine!" and the kiss-greeting country line both work.
+- **EVENT1/FIE_C_13@003F3** - そうだな replies to Kutani's "beautiful first sunrise". The EN "Right." reads as a flat acknowledgement, not agreement about the sunrise.
+  Suggested: `Sure was. I'm countin' on you again / this year, boss!{wait}`
+- **EVENT1/FIE_C_13@008EC** - おれ、もう帰るな is Oribe saying she's leaving. Kutani's next line, @00918 帰る、か…… ("Going home, huh..."), echoes her 帰る and also the earlier "go back to your world" (@007A6) and "nowhere left to go home to" (@008A0). Because her line says "headin' back", the EN loses the link between her words and his echo.
+  Suggested: `I'm headin' home. Got up early / for once, so now I'm all sleepy.{wait}`
+- **EVENT1/FIE_C_13@020A4** - どんなにあがいたってダメなんだよ means she can't fight her own feelings; it's fate. "No matter how hard you struggle, it's no good" can read as her giving up on Kutani, just before she confesses (@020E2).
+  Suggested: `...Well, call it fate. No matter / how hard I fight it, it's no use. / I see that clear as day now.{wait}`
+- **EVENT1/FIE_C_13@021A8** - Here Oribe says うん instead of her usual ああ, a soft and girlish slip that pays off "You're awfully agreeable today". "...Yeah..." is how she always talks, so the shift is lost.
+  Suggested: `...Mm-hm...{wait}`
+- **EVENT1/FIE_C_13@02158** - キミを女の子として扱いたい. "treat you like a girl" can also be read as a put-down ("like a girl").
+  Suggested: `I'm sorry, Oribe. Today, I want / to treat you as a girl.{wait}`
+- **EVENT1/FIE_C_13@03816** (choice 2) - いっそ、その人の娘になれば？ In @037D5 the old person mistakes Oribe for their *granddaughter* (孫娘). "their daughter" breaks that link.
+  Suggested: `Talk as long as they want / Just be their granddaughter? / Say you're really an ex-thief?` (check the choice-line width)
+- **EVENT1/FIE_C_13@026B4** (choice 2) - 職業選択の自由、アハハン is sung like a TV-ad jingle; Oribe's puzzled "Ahahan?" (@02802) answers it. Lowercase "ahahan" with no jingle feel reads like a typo.
+  Suggested: `Freedom to choose your job~ ahahaan` (keep "Ahahan?" in @02802 or match its spelling)
 
 ### Assessment
-`ok` - Continuity, voices and emotional beats all hold across the chapter; only minor wording fixes remain.
+`ok` - the chapter's three New Year branches, the chase, the confession and its callbacks ("do-over", "unreliable boss", "I think better of you now") all hold together. Oribe's rough thief voice and the mispronunciation gag ("Moo-vies", "Drah-ma", "Naw-vels") stay consistent, and the comedy and emotional beats land. The only problems are small polish items.
