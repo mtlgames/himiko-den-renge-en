@@ -2,7 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; session 51).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; session 52).
+- **Session 52 (phase 8):** (1) **Council menu art English (D25)** in `gfx/vlz.tsv`: PUPPET HMK_NAI (menu plates
+  Equip/Gifts/Heart Mirror/Info/Save/End, money plate 枚 dropped, date plate 年/月 -> "／", 週 dropped), HMK_EQP
+  (Remove, Equip tab, ATK/DEF/AGI cells, Attack/Defense/Agility), HMK_PREZ (Gifts), and EVENT.BIN's money plate
+  0x28468 rewritten **in place** inside the overlay (`gfx.VLZ_EMBED`, romdiff span `gfx.vlz_spans`, checked in
+  `build.verify_bins` and `tests/test_gfx.py`). Not yet seen in game (the tour below will show the council).
+  (2) **Tour tooling:** `warp.py --root DIR` (output under work/qa/DIR); `tools/vqa.py sheets|init|todo|run|check`
+  (sheets = full-size frames after the warp, repeats dropped, each paired build | original from `tour_jp`; manifest
+  `work/qa/manifest.tsv` with `--build build/build.sha1`, which build.py now writes for all tracks; `run` sends a
+  chunk to the review agent with `docs/visual-qa-brief.md` and writes `work/qa/verdicts/<chunk>.tsv`). Stress card
+  `work/saves/stress_max.mcd` (recipe in vqa.py's docstring: money 9999, every store item and gift 99).
+  (3) A 6-job tour was killed by Claude Code for low host memory (the build tour had finished 280/280); re-running
+  at `--jobs 3`: tour_jp, tour (build 55ad493d..), stress runs into `tour/stress` and `tour_jp/stress`.
+- **Resume here (phase 8, session 53+):** (1) when the tours are done: `vqa.py sheets`, `vqa.py sheets --root
+  tour/stress`, `vqa.py init`, `vqa.py todo`, `vqa.py run work/qa/chunks/chunk_*.txt --jobs 3`, fix each issue,
+  re-run its scene, add `verdicts/recheck_N.tsv`, until `vqa.py check` exits 0. (2) inkbox on choice boxes (op 87
+  CHR_04 horse race, op C0 plates CHR_10, map はい/いいえ menu_map_turn) and the centred council/map menus.
+  (3) Text coverage (not started): 37.8k of 41.4k strings are event lines; plan: `probe_strings.lua` already logs
+  TEXT for bin strings under `--debugger`; event lines need the reader hook (`probe_text.lua`, 0x8002D3D0) to log
+  `TEXT <id>`; scenes run to their script ends with mash; waive what no scene can reach with reasons. (4) Still
+  open from s51: ETC.DAT army plates / 0x15C10 panel in game, duel command menu shots, TACT seal screen, OPENING0
+  disclaimer reachability.
 - **Session 51 (phase 8):** (1) **Game-over cards all in game:** scenes `game_over_2`..`_5` (mkscenes: the
   `game_over` route + held poke `!0x80086048=N`; OPENING 0x80094448 picks GAMEOVER.DAT entry halfword
   0x80086048 - 1), shots `docs/screenshots/phase8/gameover_2..5.png` (f29000). (2) **ZMAP/ETC.DAT map UI (D24)** in
@@ -13,7 +34,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `map_info_captain.png`, `map_info_sorcery.png`, `map_info_army.png`, `map_hud_date.png`. Not yet seen in game:
   the army-name plates (九峪軍団.., a roster screen) and the 0x15C10 STA/ATK panel. (3) **Open bug 1 narrowed**
   (below). Check green (70 tests), smoke ok.
-- **Resume here (phase 8, session 52+):** (1) find the screens that show ETC.DAT's army plates and the 0x15C10
+- **(s52: item 3 PUPPET/EVENT.BIN done; rest carried above) was: Resume here (phase 8, session 52+):** (1) find the screens that show ETC.DAT's army plates and the 0x15C10
   panel (体攻防俊 + 民 meter; 民 kept as an icon row), shoot them. (2) Duel command menu shots (s50 item 1: ATTACK..
   RETREAT, status cells, COMBO OK, Low Spirit!, FORE/REAR). (3) PUPPET HMK_EQP/NAI/PREZ, EVENT.BIN 枚 (in place;
   drop it or match D24). (4) TACT seal screen, then the phase-8 list (screen tour + visual QA via review_agent.py,
