@@ -746,9 +746,14 @@ def _exe_in_place(doc, overrides):
     return out
 
 
+ASM_REFS = {"lui@80027320+80027324"}  # tools/asm/text.asm repoints these (card title pad): leave them alone
+
+
 def _reloc(name, data, base, foff, exe_words, ref, old, new, sid, log=None):
     """Point one reference (`ptr@A`, `lui@H+L`, `exe:` prefix = a word in the EXE) at `new` instead of `old`;
     `log` (WriteLog) records each word written into this file."""
+    if name == "EXE" and ref in ASM_REFS:
+        return
     kind, loc = ref.split("@")
     in_exe = kind.startswith("exe:") or name == "EXE"
     kind = kind.split(":")[-1]

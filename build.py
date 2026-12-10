@@ -87,7 +87,8 @@ def asm(disc, tree, edited=None):
 # once put both text readers 0x800 bytes late: the build booted, overwrote other code and kept the old readers.
 ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
 ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
-                      (0x800272FC, 0x10), (0x80027314, 4)],          # save-list "Run 2" order
+                      (0x80027234, 4), (0x80027320, 8),              # card title (docs/re/save.md)
+                      (0x80026AE0, 4)],                              # save list: 21-byte slot line
               "EVENT.BIN": [(0x80093640, 4), (0x8009EC1C, 8)],       # script buffer; talisman digit
               # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
               # map command ring label: x shift, scroll step/gap, other string, clip width, plate pieces

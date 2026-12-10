@@ -80,25 +80,22 @@ army_panel:
     .endarea
     .org 0x8002E3A8 + 0x60
     .area 0xBC - 0x60, 0
-; Save-list card line (EXE 0x8002721C..): the original strcats the lap digits (two full-width chars built at
-; sp+0x90) and then 周目, giving "2Run" in English. run_order strcats the label first ("Run "), then the digits.
-; The label's lui/addiu pair (0x80027310/0x80027318) stays where it was, so the string can still be relocated.
-run_order:
-    jal     0x8002FE24            ; strcat(s1, label): a0 = s1 (0x8002730C), a1 from the caller's delay slot
-    nop
-    move    a0, s1
-    jal     0x8002FE24            ; strcat(s1, digits)
-    addiu   a1, sp, 0x90
-    j       0x80027330            ; back after the original second strcat
-    lui     s0, 0x8006            ; that strcat's delay slot
     .endarea
-    .org 0x800272FC               ; was: addiu a1,sp,0x90 / sb / jal strcat / sh v0,0x92(sp)
-    sh      v0, 0x92(sp)          ; finish the digit string, append it later in run_order
-    sb      zero, 0x94(sp)
-    nop
-    nop
-    .org 0x80027314               ; was: j 0x80027328 (lui/addiu of the label around it are kept)
-    j       run_order
+; Memory card directory title (EXE 0x800271DC..0x8002738C builds it at sp+0x20 for the BIOS card manager, which
+; reads Shift-JIS only): its strings stay Japanese (docs/re/save.md). With no lap count it pads with EXE 0x8001082C,
+; which is also a castle-name table entry the game shows ("---" in English); point that one pad at the two
+; full-width spaces at 0x800600EC instead (the title gets 2 cells shorter, as the BIOS shows it). The mode word
+; (s6: 会議, クリア or the castle name, all English now and shared with the in-game slot line) is left out of the
+; title the same way: s0 = 0x800600EC here.
+    .org 0x80027234               ; was: move a1,s6 (strcat's delay slot)
+    move    a1, s0
+; Save/load list line: the slot record (`%-10s %1d/%02d/%1d C%02d`, EXE@80010ED0, 21 bytes saved) is laid over
+; `%1d<23 spaces>Lv..` (EXE 0x80010E54) one byte at a time, at most 20; 21 still leaves a space before "Lv".
+    .org 0x80026AE0               ; was: slti v0,a0,0x14
+    slti    v0, a0, 0x15
+    .org 0x80027320               ; was: lui a1,0x8001 / addiu a1,a1,0x82C
+    lui     a1, 0x8006
+    addiu   a1, a1, 0xEC
 .close
 
 ; ZMAP.BIN 軍団情報 row drawer (0x800B07D8..): the panels move left by PANEL_SHIFT (base x 0x142 - 22 * slide), the

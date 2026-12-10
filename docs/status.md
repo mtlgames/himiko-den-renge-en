@@ -3,6 +3,13 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 55: gate 14 not ok).
+- **Session 56 (phase 8):** (1) **Save title fixed (D27):** the 会議/城 in menu_save came from an original-game
+  card. An English-build save showed the real bugs: the BIOS card title (EXE 0x800271DC, SJIS only) came out
+  garbled ASCII, and castle-name mode words ("Hisakajima Castle") overran the 20-cell slot line. Title strings back
+  to Japanese, mode word left out of it, old `run_order` patch removed (that code is the card title, not the list),
+  slot line `%-10s .. C%02d` with the list copy widened to 21, the save-only castle table drops "Castle". English QA
+  cards `work/saves/{base_n0,edit_ok,stress_max}_en.mcd`; menu_save re-toured (tour, tour/stress) with them, not
+  yet re-reviewed.
 - **Session 55 (phase 8):** (1) Re-toured the s54 fixes (c_14_2, c_15_2, evmode3, fie_c_02/04/05_2): all ok.
   (2) **"Kutan" fixed:** ZMAP name records carry a plate size byte (docs/re/engine.md §Name plates), still the kanji
   count; `insert.zmap_plates` (called in `build.patches`, spans in `build.ASM_RANGES`, test in test_insert) sets it

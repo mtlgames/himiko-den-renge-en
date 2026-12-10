@@ -100,11 +100,10 @@
   pokes the count at +0x0E as the low byte of a full-width digit (`addiu v0, s5, 0x4F`). Patched to an ASCII digit
   (`+ 0x30`) at byte 38 (`TALISMAN_DIGIT`); the English keeps its `0` there and fits 41 bytes + NUL
   (tests/test_build.py asserts both). Before, the 44-byte English was relocated and the copy cut its tail.
-- **周目 lap label** (EXE@800600F4, save card line builder EXE 0x8002721C..): strcat(digits) then strcat(label)
-  gave "2Run". 0x800272FC..0x80027308 now only finish the digit string; `j run_order` at 0x80027314 (stub in the
-  second reader's spare bytes, 0x8002E408) strcats the label, then the digits, and returns to 0x80027330. The
-  label's lui/addiu pair (0x80027310/18) is untouched, so the relocator still rewrites it. Not seen in game yet
-  (needs a lap-2 save).
+- **周目 lap label** (EXE@800600F4): EXE 0x800271DC..0x8002738C builds the **memory card directory title** (BIOS
+  card manager, Shift-JIS only), not anything the game draws. Session 56: its strings stay Japanese (title, ０..９,
+  周目, 　城, ：) and the old `run_order` reorder patch is gone; the no-lap pad (EXE@8001082C, also a castle-name
+  entry shown as "---") is repointed to 0x800600EC by `text.asm` (docs/re/save.md).
 - **Save slot line** `%-8s %1d/%02d/%1d C%02d` (EXE@80010ED0): sprintf'd at 0x800275CC, then copied **21 bytes**
   (0x8002FE64, a2 = 0x15) into the save header at 0x80085445; the list draws it into the 23 spaces of
   `%1d<23 spaces>Lv%02d %02d:%02d` (EXE 0x80010E58). "Castles %02d" needs 26: it stays "C%02d" (status.md).

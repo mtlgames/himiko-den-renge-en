@@ -336,7 +336,9 @@ def problems(entry, en, terms):
         out.append("must end with {wait} exactly when the JP does")
     if "{wait}" in jp and "{wait}" not in en:
         out.append("the JP has {wait} boxes, the English none")
-    if Counter(re.findall(VARIABLE, jp)) != Counter(re.findall(VARIABLE, en)):
+    def convs(s):  # a %s field may change width (the save slot line pads names to 10: %-10s)
+        return [re.sub(r"%-?\d*s", "%s", c) for c in re.findall(VARIABLE, s)]
+    if convs(jp) != convs(en):
         out.append("printf conversions (%s %d) differ")
     jp_plain = TOKEN.sub("", jp).replace("\n", "")
     en_terms = " ".join(TOKEN.sub(" ", en).split()).lower()

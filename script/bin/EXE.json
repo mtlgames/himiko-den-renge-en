@@ -60,7 +60,7 @@
   {
    "id": "EXE@800106C4",
    "jp": "九洲南端",
-   "en": "Southern Kyushu",
+   "en": "Kyushu Tip",
    "max": 12,
    "refs": [
     "ptr@80052F00"
@@ -69,7 +69,7 @@
   {
    "id": "EXE@800106D0",
    "jp": "耶牟原城",
-   "en": "Yanbaru Castle",
+   "en": "Yanbaru",
    "max": 12,
    "refs": [
     "ptr@80052EFC"
@@ -78,7 +78,7 @@
   {
    "id": "EXE@800106DC",
    "jp": "陀斉城　",
-   "en": "Dazai Castle",
+   "en": "Dazai",
    "max": 12,
    "refs": [
     "ptr@80052EF8"
@@ -87,7 +87,7 @@
   {
    "id": "EXE@800106E8",
    "jp": "世振城　",
-   "en": "Sefuri Castle",
+   "en": "Sefuri",
    "max": 12,
    "refs": [
     "ptr@80052EF4"
@@ -96,7 +96,7 @@
   {
    "id": "EXE@800106F4",
    "jp": "筑護城　",
-   "en": "Chikugo Castle",
+   "en": "Chikugo",
    "max": 12,
    "refs": [
     "ptr@80052EF0"
@@ -105,7 +105,7 @@
   {
    "id": "EXE@80010700",
    "jp": "比坂島城",
-   "en": "Hisakajima Castle",
+   "en": "Hisakajima",
    "max": 12,
    "refs": [
     "ptr@80052EEC"
@@ -114,7 +114,7 @@
   {
    "id": "EXE@8001070C",
    "jp": "佐瀬帆城",
-   "en": "Sasebo Castle",
+   "en": "Sasebo",
    "max": 12,
    "refs": [
     "ptr@80052EE8"
@@ -123,7 +123,7 @@
   {
    "id": "EXE@80010718",
    "jp": "野茂崎城",
-   "en": "Nomozaki Castle",
+   "en": "Nomozaki",
    "max": 12,
    "refs": [
     "ptr@80052EE4"
@@ -132,7 +132,7 @@
   {
    "id": "EXE@80010724",
    "jp": "縞原城　",
-   "en": "Shimabara Castle",
+   "en": "Shimabara",
    "max": 12,
    "refs": [
     "ptr@80052EE0"
@@ -141,7 +141,7 @@
   {
    "id": "EXE@80010730",
    "jp": "植生城　",
-   "en": "Ueki Castle",
+   "en": "Ueki",
    "max": 12,
    "refs": [
     "ptr@80052EDC"
@@ -150,7 +150,7 @@
   {
    "id": "EXE@8001073C",
    "jp": "飛田城　",
-   "en": "Hita Castle",
+   "en": "Hita",
    "max": 12,
    "refs": [
     "ptr@80052ED8"
@@ -159,7 +159,7 @@
   {
    "id": "EXE@80010748",
    "jp": "阿楚城　",
-   "en": "Aso Castle",
+   "en": "Aso",
    "max": 12,
    "refs": [
     "ptr@80052ED4"
@@ -168,7 +168,7 @@
   {
    "id": "EXE@80010754",
    "jp": "国咲城　",
-   "en": "Kunisaki Castle",
+   "en": "Kunisaki",
    "max": 12,
    "refs": [
     "ptr@80052ED0"
@@ -177,7 +177,7 @@
   {
    "id": "EXE@80010760",
    "jp": "油布城　",
-   "en": "Yufu Castle",
+   "en": "Yufu",
    "max": 12,
    "refs": [
     "ptr@80052ECC"
@@ -186,7 +186,7 @@
   {
    "id": "EXE@8001076C",
    "jp": "沙駕関城",
-   "en": "Sagaseki Castle",
+   "en": "Sagaseki",
    "max": 12,
    "refs": [
     "ptr@80052EC8"
@@ -195,7 +195,7 @@
   {
    "id": "EXE@80010778",
    "jp": "重丘城　",
-   "en": "Shigeoka Castle",
+   "en": "Shigeoka",
    "max": 12,
    "refs": [
     "ptr@80052EC4"
@@ -204,7 +204,7 @@
   {
    "id": "EXE@80010784",
    "jp": "貴千穂城",
-   "en": "Takachiho Castle",
+   "en": "Takachiho",
    "max": 12,
    "refs": [
     "ptr@80052EC0"
@@ -213,7 +213,7 @@
   {
    "id": "EXE@80010790",
    "jp": "邦見城　",
-   "en": "Kunimi Castle",
+   "en": "Kunimi",
    "max": 12,
    "refs": [
     "ptr@80052EBC"
@@ -222,7 +222,7 @@
   {
    "id": "EXE@8001079C",
    "jp": "火奈久城",
-   "en": "Hinagu Castle",
+   "en": "Hinagu",
    "max": 12,
    "refs": [
     "ptr@80052EB8"
@@ -231,7 +231,7 @@
   {
    "id": "EXE@800107A8",
    "jp": "雨草城　",
-   "en": "Amakusa Castle",
+   "en": "Amakusa",
    "max": 12,
    "refs": [
     "ptr@80052EB4"
@@ -240,7 +240,7 @@
   {
    "id": "EXE@800107B4",
    "jp": "和潮城　",
-   "en": "Washio Castle",
+   "en": "Washio",
    "max": 12,
    "refs": [
     "ptr@80052EB0"
@@ -249,7 +249,7 @@
   {
    "id": "EXE@800107C0",
    "jp": "鷹鍋城　",
-   "en": "Takanabe Castle",
+   "en": "Takanabe",
    "max": 12,
    "refs": [
     "ptr@80052EAC"
@@ -258,7 +258,7 @@
   {
    "id": "EXE@800107CC",
    "jp": "壱来城　",
-   "en": "Ichiki Castle",
+   "en": "Ichiki",
    "max": 12,
    "refs": [
     "ptr@80052EA8"
@@ -267,7 +267,7 @@
   {
    "id": "EXE@800107D8",
    "jp": "米羅城　",
-   "en": "Mera Castle",
+   "en": "Mera",
    "max": 12,
    "refs": [
     "ptr@80052EA4"
@@ -276,7 +276,7 @@
   {
    "id": "EXE@800107E4",
    "jp": "四尾城　",
-   "en": "Shibi Castle",
+   "en": "Shibi",
    "max": 12,
    "refs": [
     "ptr@80052EA0"
@@ -285,7 +285,7 @@
   {
    "id": "EXE@800107F0",
    "jp": "海老乃城",
-   "en": "Ebino Castle",
+   "en": "Ebino",
    "max": 12,
    "refs": [
     "ptr@80052E9C"
@@ -294,7 +294,7 @@
   {
    "id": "EXE@800107FC",
    "jp": "輪二塚城",
-   "en": "Wanizuka Castle",
+   "en": "Wanizuka",
    "max": 12,
    "refs": [
     "ptr@80052E98"
@@ -303,7 +303,7 @@
   {
    "id": "EXE@80010808",
    "jp": "久指間城",
-   "en": "Kushima Castle",
+   "en": "Kushima",
    "max": 12,
    "refs": [
     "ptr@80052E94"
@@ -312,7 +312,7 @@
   {
    "id": "EXE@80010814",
    "jp": "鹿谷城　",
-   "en": "Kanoya Castle",
+   "en": "Kanoya",
    "max": 12,
    "refs": [
     "ptr@80052E90"
@@ -321,7 +321,7 @@
   {
    "id": "EXE@80010820",
    "jp": "国府城　",
-   "en": "Kokubu Castle",
+   "en": "Kokubu",
    "max": 12,
    "refs": [
     "ptr@80052E8C"
@@ -853,7 +853,7 @@
   {
    "id": "EXE@80010E8C",
    "jp": "０１２３４５６７８９",
-   "en": "0123456789",
+   "en": "",
    "max": 24,
    "refs": [
     "lui@80026E24+80026E40",
@@ -882,7 +882,7 @@
   {
    "id": "EXE@80010EBC",
    "jp": "火魅子伝－恋解－",
-   "en": "Himiko-den: Renge",
+   "en": "",
    "max": 20,
    "refs": [
     "lui@800271DC+800271E4"
@@ -891,7 +891,7 @@
   {
    "id": "EXE@80010ED0",
    "jp": "%-8s %1d/%02d/%1d 城%02d",
-   "en": "%-8s %1d/%02d/%1d C%02d",
+   "en": "%-10s %1d/%02d/%1d C%02d",
    "max": 28,
    "refs": [
     "lui@800275CC+800275D0"
@@ -2203,7 +2203,7 @@
   {
    "id": "EXE@800600F4",
    "jp": "周目",
-   "en": "Run ",
+   "en": "",
    "max": 8,
    "refs": [
     "lui@80027310+80027318"
@@ -2212,7 +2212,7 @@
   {
    "id": "EXE@800600FC",
    "jp": "　城",
-   "en": "Castles",
+   "en": "",
    "max": 8,
    "refs": [
     "lui@80027334+8002733C"
@@ -2230,7 +2230,7 @@
   {
    "id": "EXE@80060108",
    "jp": "：",
-   "en": ":",
+   "en": "",
    "max": 4,
    "refs": [
     "lui@8002736C+80027374"

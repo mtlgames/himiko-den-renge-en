@@ -2,7 +2,14 @@
 
 - **verified** One save = one 8 KiB block, directory name `BISLPS-01890` + 2-digit slot (`00`..). Block +0x04: the
   PS1 title (SJIS, e.g. `火魅子伝－恋解－１　　会議　　城０１　００：００`), +0x80..0x1FF icon frames.
+  The title is built by EXE 0x800271DC..0x8002738C for the BIOS card manager only (Shift-JIS); the English build
+  keeps its strings Japanese and leaves out the mode word: `火魅子伝－恋解－１　　　　　　　　　城０１　００：００　`
+  (D27, `tools/asm/text.asm`).
 - **verified** Block +0x200: record header (byte 3 = 1, then SJIS `会議`, `1/04/1` in-game date, `城01` castle).
+  English build: `Council    1/04/1 C01` (21 bytes, EXE@80010ED0; mode word = 会議 / クリア / a castle name from the
+  EXE 0x80052E88 table on the map). The save/load list overlays at most 20 of them on its line (EXE 0x80026AE0,
+  patched to 21). Cards made by the original game still show `会議` in the English build: QA cards for the
+  English tour are `work/saves/*_en.mcd` (base `evmode7 --build`, same image bytes).
 - **verified** Two copies of the game image, block +0x280 and +0xB80, each 0x898 bytes, each followed by one byte:
   the sum of its 0x898 bytes mod 256 (diffed two game-written saves: v0.5 = 0x1234 moved both images and both sums
   by +70). The game loads a card whose first sum is broken (falls back to the second copy, not checked further).
