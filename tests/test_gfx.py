@@ -1,0 +1,48 @@
+"""Graphics redraws: every group renders, its archive rebuilds and passes gfx.verify (the build's check)."""
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import gfx  # noqa: E402
+
+TREE = ROOT / "work/disc1/tree"
+
+
+def test_chm_build_keeps_untouched_entries():
+    import struct
+    blocks = [b"abcd", b"efghij", b"k"]
+    data = bytearray(8 * len(blocks))
+    for i, b in enumerate(blocks):
+        struct.pack_into("<2I", data, 8 * i, len(data), len(b))
+        data += b
+    new = gfx.chm_build(bytes(data), {1: b"XY"})
+    ents = gfx.chm_entries(new)
+    got = [new[o:o + s] for o, s in ents]
+    assert got[0] == b"abcd" and got[1].rstrip(b"\0") == b"XY" and got[2].rstrip(b"\0") == b"k"
+
+
+@pytest.mark.skipif(not (TREE / "NAMEDATA.CHM").exists(), reason="disc 1 not extracted")
+def test_groups_rebuild_and_verify():
+    out = gfx.patches(1, TREE)
+    assert "NAMEDATA.CHM" in out
+    for rel, new in out.items():
+        assert gfx.verify(rel, (TREE / rel).read_bytes(), new) == []
+
+
+@pytest.mark.skipif(not (TREE / "NAMEDATA.CHM").exists(), reason="disc 1 not extracted")
+def test_verify_catches_a_broken_block():
+    orig = (TREE / "NAMEDATA.CHM").read_bytes()
+    o, s = gfx.chm_entries(orig)[0]
+    bad = bytearray(orig[o:o + s])
+    bad[4] ^= 2                                    # width 96 -> 98
+    new = gfx.chm_build(orig, {0: bytes(bad)})
+    assert gfx.verify("NAMEDATA.CHM", orig, new)
+
+
+def test_every_name_fits_the_bar():
+    for idx, _jp, en in gfx.names_rows():
+        t = gfx.plate_lettering(en)
+        assert t.im.width <= gfx.PLATE_W - 2 * gfx.BAND_X, en

@@ -103,7 +103,7 @@ def verify_bins(disc, tree, out, logs=None):
     insert.WriteLog), every string and reference word it wrote is checked (original bytes as expected, no overlap,
     not overwritten later) and the bytes it gave up must be zeros; any other changed byte outside ASM_RANGES fails.
     TCCMN (rebuilt whole) is held to insert.bin_allowed's spans. Event files (.EVE) are rebuilt whole and checked
-    by eve_structure; any other patched file with no spans or log fails."""
+    by eve_structure, image archives (.CHM) by gfx.verify; any other patched file with no spans or log fails."""
     import insert
     import lzd
     import romdiff
@@ -117,6 +117,10 @@ def verify_bins(disc, tree, out, logs=None):
     for rel, new in sorted(out.items()):
         if rel.endswith(".EVE"):
             errs += [f"disc{disc} {rel}: {b}" for b in eve_structure(tree / rel, new)]
+            continue
+        if rel.endswith(".CHM"):  # image archives rebuilt by tools/gfx.py
+            import gfx
+            errs += [f"disc{disc} {b}" for b in gfx.verify(rel, (tree / rel).read_bytes(), new)]
             continue
         if rel not in spans and rel not in logs:
             errs.append(f"disc{disc} {rel}: patched, but no allowed spans or write log (add it to verify_bins)")
@@ -168,6 +172,8 @@ def patches(disc):
     out, logs = insert.eve_patches(disc, tree_of, MODE, OVERRIDES), {}
     out.update(insert.bin_patches(disc, tree_of, MODE, OVERRIDES, logs=logs))
     out.update(asm(disc, tree, out))
+    import gfx
+    out.update(gfx.patches(disc, tree))
     verify_bins(disc, tree, out, logs)
     return out
 

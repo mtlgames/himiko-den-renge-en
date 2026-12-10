@@ -54,8 +54,33 @@ title logo 火魅子伝 (no official English logo), the publisher logos, costume
 signs (BG shop banners, barrels, mahjong tiles); dev-only images (disclaimer card, ZMAP note) are checked for
 reachability before spending work on them.
 
+## DVE format and encoder (phase 8, `tools/dve.py`)
+
+Decoder EXE 0x8002D784. Header: `DVE ` (byte 3 = ' ' means compressed; any other byte is a raw copy, and only the
+8-bit raw path is sane: the 4-bit one copies every other byte), u16 w, h, mode (0 = 4-bit, else 8-bit), ncol, 4
+bytes kept; CLUT ncol u16 big-endian. Then per row: mask ops, then that row's literals. A row is w/2 units (4-bit:
+one byte = 2 pixels, stored nibble-swapped; 8-bit: a little-endian halfword). A w/2-byte mask in the scratchpad
+(zero at the start, kept between rows) gives per unit: 0 = next literal, which also goes into the next slot of a
+255-entry cache (slots 1..255, wrapping to 1, kept for the whole image); m = repeat cache slot m. Mask op byte
+`(kind << 6) | (n-1)`: kind 0 skip n, kind 1 XOR n units with one byte, kind 2 XOR with b, b+1.., kind 3 XOR with n
+bytes (op table 0x8002DA60). `dve.encode` reuses slots greedily; it re-encodes all 2,583 disc-1 DVE blocks to the
+same pixels and CLUT at about the original size (`dve.py test`; `tests/test_dve.py` runs NAMEDATA and the root DVEs).
+
+## Redraws (phase 8, `tools/gfx.py`)
+
+One TSV per group under `gfx/`, a renderer per group in `tools/gfx.py`; the build calls `gfx.patches` (every disc
+carries the same archives) and `verify_bins` checks each rebuilt `.CHM` with `gfx.verify` (entry count, untouched
+entries byte for byte, replaced entries decode with the same size/mode/CLUT, file not larger than the original:
+the loader buffer is not yet checked). `gfx.py preview` writes original | English pairs and `compare.png` to
+`work/gfx/out/<group>/`.
+
+| Group | TSV | Status | Notes |
+|---|---|---|---|
+| names (NAMEDATA.CHM, 78 plates) | `gfx/names.tsv` | done (pilot, session 40) | The dialogue box shows only the top 16 rows (kanji row) inside its red bar (`a_00_0` f9900; shot `docs/screenshots/phase8/plate_himiko.png`). English: PT Sans Narrow Bold 14, the kanji row's grey ramp (0/2/5) + shadow 14, ink within x 5..90; the kana band gets the same name in gold (1/3/6). Entry 76 is the bar (kept). |
+
 ## Still to do (later phases)
 
 - Tour-based check at the marker build (phase 5/8): every screen whose Japanese did not change is either in this
   list or font text. Runtime-drawn labels in the overlays (menus built from the font) are text work.
-- Which VRAM slot / palette each element uses, and the VLZ/DVE encoders.
+- Which VRAM slot / palette each element uses, and the VLZ encoder (KAKU/PUPPET/ZMAP/OPENING images). DVEB
+  (uncompressed 8-bit) needs no encoder; TACTDATA TIMs go through `lzd.compress`.
