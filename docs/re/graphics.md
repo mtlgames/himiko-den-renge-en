@@ -37,7 +37,7 @@ Discs 2-3 share every image file with disc 1 except `STAFF.CHM`: disc 3 adds one
 | Group | Rows | Content | Notes |
 |---|---|---|---|
 | `STAFF.CHM` | 414 | staff roll: one image per credit line/heading, 完 | D3: English credits. Names romanised (D2) |
-| `TACTDATA/*.LZD` | 122 | tactics: unit name seals (伊雅, 組頭, 狗根国軍...), 勝利/敗北 banners | TIMs, LZD re-pack is ready |
+| `TACTDATA/*.LZD` | 122 | tactics: unit name seals (伊雅, 組頭, 狗根国軍...), 勝利/敗北 banners | done (s44): group `seals` (`gfx/seals.tsv`, `gfx.render_seal` / `render_tact_banner`, checked by `gfx.verify_tim_lzd`); DEFEAT in game (`docs/screenshots/phase8/tact_defeat.png`), seals preview only (`seals_preview.png`: their screen not found yet) |
 | `NAMEDATA.CHM` | 78 | dialogue name plates: kanji name + katakana reading (日魅子/ヒミコ), 79 entries (entry 76 = the frame) | 96x32 4-bit |
 | `EVCGDATA.CHM` | 78 | location cards (発掘現場, 国府城, 暗黒神殿...), date card (1999年 5月 九州), boss intro plates (天目 / 月輪将軍 / 四天王 / 九洲占領軍), ending story cards (第十三代火魅子...), omake menu (おんがく / イベント絵 / ムービー), battle HUD art (情報 道具 移動 方術 退却, 戦場ノ図, 準備中/準備完了), date-spot title, YOU WON!!/負け | some cards store tiles out of order; DVEB entries |
 | `OPENING/*.DAT` | 18 | vertical prologue story cards over 滅/失 kanji (OPENING0/1), title logo 火魅子伝 + 恋解 subtitle, title menu (already English: Push START button, new game...), dev disclaimer card (本ソフトは開発中の為...), publisher logos 博報堂/アミューズ/RED | GAMEOVER.DAT has the game-over art |
@@ -102,7 +102,13 @@ Movies / Extras plates) and 239 (its plate sprites; the kanji-numeral cells 一.
 In-game proof for any card: scene `evcg_N` (`tools/debug/mkscenes.py`) warps to OMAKE_B (the disc-swap prompt) with
 its card op at 0x4F patched to `89 N`, so EVCG entry N shows full screen. In game so far (zoomed shots
 `docs/screenshots/phase8/`): 0, 2, 4, 5, 143, 230, 231, 238, 240, 248-258, 646-648 (`disc_swap_N.png`), 665-667.
-142 is a sprite sheet (KAKU composes YOU WON / 負け from it): needs the duel-loss frame of `game_over`. Calling the
+142 is a sprite sheet of a minigame (a clawed beast, heart counters, YOU WON!! / 負け cells), **not** the duel
+loss: `game_over` (s44, `--frames 31000 --shot-every 30`) shows KAKU's 消耗率 / 敗北 (KSSTATE2.VLY, VLZ item) then
+滅. Only EVENT.BIN and ZMAP.BIN name EVCGDATA; EVENT's loader 0x800B36AC(a0 dest, a1 entry) is called from 7 places
+with indices from 12-byte tables (`lh a1, 4(rec)`), none a literal 142/87/167/180; a probe on chr_13_1 never hit
+it. Next: probe 0x800B36AC (`tools/lua/probe_regs.lua --var AT=0x800B36AC`, `--debugger`) over a minigame /
+story-card scene to read the table index. Session 44: omake event-art menus 649-663 (style n, grow 2), 239's
+coloured 一二三 marks -> coloured 1 2 3 (style c: coloured ink told from the wood by hue); scenes evcg_649/653/660/239. Calling the
 ZMAP1 tutorial sections straight from a warp (`s0x0=07 lo hi`) stalls the emulator, hence the OMAKE_B route.
 
 ## Still to do (later phases)

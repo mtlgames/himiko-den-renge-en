@@ -124,6 +124,9 @@ def verify_bins(disc, tree, out, logs=None):
             import gfx
             errs += [f"disc{disc} {b}" for b in gfx.verify(rel, (tree / rel).read_bytes(), new)]
             continue
+        if rel.endswith(".LZD") and rel.split("/")[-1] in gfx.seals_rows():  # re-lettered seal TIMs (gfx "seals")
+            errs += [f"disc{disc} {b}" for b in gfx.verify_tim_lzd(rel, (tree / rel).read_bytes(), new)]
+            continue
         if rel not in spans and rel not in logs:
             errs.append(f"disc{disc} {rel}: patched, but no allowed spans or write log (add it to verify_bins)")
             continue

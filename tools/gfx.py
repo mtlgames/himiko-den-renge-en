@@ -587,6 +587,158 @@ def loading_spans(exe):
     return spans
 
 
+# ---- group: seals (TACTDATA/NM*.LZD: 64x64 4-bit TIMs, a tilted hanko frame with the unit's name in it) ----
+#
+# gfx/seals.tsv: file, jp, en. Each CLUT is a ramp from black (0, transparent) to the ink (15), so coverage maps
+# straight to an index. The frame is the minimum-area rectangle round the ink; everything more than SEAL_RIM px
+# inside it is cleared and the English is set along the long axis (reading top to bottom, glyph tops to the right),
+# turned with the seal's tilt. The same TSV carries the 128x64 result banners (VICTORY / DEFEAT / ESCAPE.LZD,
+# render_tact_banner).
+
+SEALS = GFX / "seals.tsv"
+SEAL_RIM = 4          # frame line plus its antialias, measured in from the rectangle's edge
+SEAL_PAD = 2          # clear room between the frame and the lettering
+
+
+def seals_rows():
+    rows = [l.rstrip("\n").split("\t") for l in SEALS.open(encoding="utf-8")][1:]
+    for r in rows:
+        assert len(r) == 3, r
+    return {r[0]: r[2] for r in rows if r[2]}
+
+
+def seal_frame(pts):
+    """(centre x, y, long-axis unit vector pointing down, long length, short length) of the minimum-area rectangle
+    round pts (an N x 2 array of x, y), tried every 0.25 degree."""
+    import numpy as np
+    best = None
+    for k in range(-180, 181):
+        a = np.radians(k / 4)
+        u, v = np.array([np.cos(a), np.sin(a)]), np.array([-np.sin(a), np.cos(a)])
+        pu, pv = pts @ u, pts @ v
+        area = (pu.max() - pu.min()) * (pv.max() - pv.min())
+        if best is None or area < best[0]:
+            best = (area, u, v, pu.min(), pu.max(), pv.min(), pv.max())
+    _, u, v, u0, u1, v0, v1 = best
+    c = u * (u0 + u1) / 2 + v * (v0 + v1) / 2
+    lu, lv = u1 - u0, v1 - v0
+    axis, along, across = (u, lu, lv) if lu > lv else (v, lv, lu)
+    if axis[1] < 0:
+        axis = -axis
+    return c[0], c[1], axis, along, across
+
+
+def render_seal(tim, en):
+    """New TIM bytes: the seal with its name cleared and `en` lettered along it."""
+    import math
+    import numpy as np
+    from PIL import Image
+    bpp, w, h, clut, p, n = tim_parts(tim, 0)
+    assert (bpp, w, h) == (4, 64, 64), (bpp, w, h)
+    pix = np.array([v for b in tim[p:p + n] for v in (b & 15, b >> 4)], np.uint8).reshape(h, w)
+    ys, xs = np.nonzero(pix)
+    cx, cy, axis, along, across = seal_frame(np.stack([xs + 0.5, ys + 0.5], 1).astype(float))
+    side = np.array([-axis[1], axis[0]])
+    gy, gx = np.mgrid[0:h, 0:w]
+    du = (gx + 0.5 - cx) * axis[0] + (gy + 0.5 - cy) * axis[1]
+    dv = (gx + 0.5 - cx) * side[0] + (gy + 0.5 - cy) * side[1]
+    inside = (abs(du) < along / 2 - SEAL_RIM) & (abs(dv) < across / 2 - SEAL_RIM)
+    pix[inside] = 0
+    room_l = int(along - 2 * (SEAL_RIM + SEAL_PAD))
+    room_s = int(across - 2 * (SEAL_RIM + SEAL_PAD))
+    t = fit([en], room_l, room_s, range(16, 7, -1), (SANS_BOLD, NARROW_BOLD), gap=0)
+    if t.size < 12 and " " in en:             # "Kukone Army" came out 8 px on one line: two lines across the seal
+        t2 = fit(en.split(" ", 1), room_l, room_s, range(16, 7, -1), (SANS_BOLD, NARROW_BOLD), gap=-2)
+        t = t2 if t2.size > t.size else t
+    angle = math.degrees(math.atan2(-axis[1], axis[0]))        # PIL turns counter-clockwise on screen
+    im = t.im.rotate(angle, resample=Image.BICUBIC, expand=True)
+    cov = np.asarray(im, float) / 255
+    th, tw = cov.shape
+    x0, y0 = int(round(cx - tw / 2)), int(round(cy - th / 2))
+    for y in range(th):
+        for x in range(tw):
+            c = cov[y, x]
+            if c > 0.06 and 0 <= y0 + y < h and 0 <= x0 + x < w and inside[y0 + y, x0 + x]:
+                pix[y0 + y, x0 + x] = max(pix[y0 + y, x0 + x], min(15, int(round(c * 15))))
+    flat = pix.reshape(-1)
+    out = bytearray(tim)
+    out[p:p + n] = bytes(int(flat[i]) | int(flat[i + 1]) << 4 for i in range(0, len(flat), 2))
+    return bytes(out)
+
+
+def render_tact_banner(tim, en):
+    """New TIM bytes for a 128x64 TACT result banner (勝利 / 敗北: red brush text with a dark drop shadow on the grey
+    panel, index 9, inside a red double frame): the panel is cleared and `en` lettered in the same red and shadow."""
+    import numpy as np
+    bpp, w, h, clut, p, n = tim_parts(tim, 0)
+    assert (bpp, w, h) == (4, 128, 64), (bpp, w, h)
+    pix = np.array([v for b in tim[p:p + n] for v in (b & 15, b >> 4)], np.uint8).reshape(h, w)
+    # the panel: between the inner frame lines (rows/columns mostly not panel grey) nearest the middle; the grey
+    # also makes the frame's drop shadow outside, so its bounding box is too big
+    panel = pix == BANNER_PANEL
+    line_r = panel.mean(axis=1) < 0.1                 # 0.3 took a heavy stroke row of 北 for a frame line
+    y0 = max(y for y in range(h // 2) if line_r[y]) + 1
+    y1 = min(y for y in range(h // 2, h) if line_r[y]) - 1
+    line_c = panel[y0:y1 + 1].mean(axis=0) < 0.1      # a frame line is solid down the panel; strokes are not
+    x0 = max(x for x in range(20) if line_c[x]) + 1  # frame lines are near the edges (北's stem is solid too)
+    x1 = min(x for x in range(w - 20, w) if line_c[x]) - 1
+    pix[y0:y1 + 1, x0:x1 + 1] = BANNER_PANEL
+    for y in (y0 - 1, y1 + 1):                        # 敗北's strokes and shadow cross the inner lines: redraw them
+        vals, cnt = np.unique(pix[y, x0:x1 + 1], return_counts=True)
+        pix[y, x0:x1 + 1] = vals[cnt.argmax()]
+    t = fit([en], x1 - x0 - 8, y1 - y0 - 5, range(28, 9, -1), (SANS_BOLD,), gap=0)
+    cov = np.asarray(t.im, float) / 255
+    th, tw = cov.shape
+    tx, ty = x0 + (x1 - x0 + 1 - tw) // 2, y0 + (y1 - y0 + 1 - th) // 2
+    for dx, dy, levels in ((1, 1, ((0.3, BANNER_SHADOW),)), (0, 0, BANNER_INK)):
+        for y in range(th):
+            for x in range(tw):
+                for lim, idx in levels:
+                    if cov[y, x] >= lim:
+                        pix[ty + y + dy, tx + x + dx] = idx
+                        break
+    flat = pix.reshape(-1)
+    out = bytearray(tim)
+    out[p:p + n] = bytes(int(flat[i]) | int(flat[i + 1]) << 4 for i in range(0, len(flat), 2))
+    return bytes(out)
+
+
+BANNER_PANEL, BANNER_SHADOW = 9, 11              # (24,24,24) panel; (8,0,0) shadow
+BANNER_INK = ((0.6, 1), (0.35, 4), (0.15, 7))    # red (192,0,32), then two darker reds toward the panel
+
+
+def seals_patch(tree):
+    """{disc path: new .LZD bytes} for every seal in gfx/seals.tsv."""
+    import lzd
+    out = {}
+    for f, en in seals_rows().items():
+        rel = f"TACTDATA/{f}"
+        if not (tree / rel).exists():
+            continue
+        tim = lzd.decompress((tree / rel).read_bytes())[0]
+        render = render_tact_banner if tim_parts(tim, 0)[1] == 128 else render_seal
+        out[rel] = lzd.compress(render(tim, en))
+    return out
+
+
+def verify_tim_lzd(rel, orig, new):
+    """Problems with a re-lettered .LZD TIM: it must decompress whole to the original's length with the same TIM
+    header and CLUT (only pixel bytes may change)."""
+    import lzd
+    try:
+        a, (b, used) = lzd.decompress(orig)[0], lzd.decompress(new)
+    except Exception as e:  # noqa: BLE001 - any decoder fault is a broken file
+        return [f"{rel}: does not decompress ({e})"]
+    if used != len(new):
+        return [f"{rel}: {len(new) - used} trailing bytes after the compressed data"]
+    if len(a) != len(b):
+        return [f"{rel}: decompresses to {len(b)} bytes, original {len(a)}"]
+    *_, p, _n = tim_parts(a, 0)
+    if a[:p] != b[:p]:
+        return [f"{rel}: TIM header or CLUT changed"]
+    return []
+
+
 # ---- build hooks ----
 
 def exe_name(tree):
@@ -612,6 +764,8 @@ def patches(disc, tree, prior=None):
     for off, b in loading_patch((tree / rel).read_bytes()).items():
         exe[off:off + len(b)] = b
     out[rel] = bytes(exe)
+    if SEALS.exists():
+        out.update(seals_patch(tree))
     return out
 
 
@@ -653,6 +807,9 @@ def preview(groups):
     from PIL import Image
     tree = ROOT / "work/disc1/tree"
     for name in groups:
+        if name == "seals":
+            seals_preview(tree)
+            continue
         rel, make, _ = GROUPS[name]
         orig = (tree / rel).read_bytes()
         new = chm_build(orig, make(orig))
@@ -683,12 +840,40 @@ def preview(groups):
         print(f"{name}: {len(pairs)} images -> {d}  ({len(orig)} -> {len(new)} bytes)")
 
 
+def seals_preview(tree):
+    """work/gfx/out/seals/compare.png: original | English for every seal, 3x, eight pairs a row."""
+    import lzd
+    import numpy as np
+    from PIL import Image
+    d = OUT / "seals"
+    d.mkdir(parents=True, exist_ok=True)
+    pairs = []
+    for rel, new in seals_patch(tree).items():
+        row = []
+        for blob in (lzd.decompress((tree / rel).read_bytes())[0], lzd.decompress(new)[0]):
+            _bpp, w, h, clut, p, n = tim_parts(blob, 0)
+            pal = np.array([_rgb(c) for c in clut], np.uint8)
+            idx = np.array([v for b in blob[p:p + n] for v in (b & 15, b >> 4)]).reshape(h, w)
+            row.append(Image.fromarray(pal[idx]))
+        pairs.append(row)
+    cols = 8
+    sheet = Image.new("RGB", (cols * 132, -(-len(pairs) // cols) * 66), (60, 0, 60))
+    for k, (a, b) in enumerate(pairs):
+        x, y = (k % cols) * 132, (k // cols) * 66
+        sheet.paste(a, (x, y))
+        sheet.paste(b, (x + 64, y))
+    sheet.resize((sheet.width * 3, sheet.height * 3), Image.NEAREST).save(d / "compare.png")
+    print(f"seals: {len(pairs)} images -> {d}")
+
+
 def check():
     tree = ROOT / "work/disc1/tree"
     errs = []
     for rel, new in patches(1, tree).items():
         if rel.endswith(".CHM"):     # the EXE's loading pixels are span-checked by build.verify_bins
             errs += verify(rel, (tree / rel).read_bytes(), new)
+        if rel.endswith(".LZD"):
+            errs += verify_tim_lzd(rel, (tree / rel).read_bytes(), new)
     for e in errs:
         print(e)
     print("gfx check: %d problems" % len(errs))
@@ -701,7 +886,7 @@ def main():
     ap.add_argument("groups", nargs="*")
     a = ap.parse_args()
     if a.cmd == "preview":
-        preview(a.groups or list(GROUPS))
+        preview(a.groups or list(GROUPS) + ["seals"])
         return 0
     return check()
 

@@ -2,7 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, opening/ending/army/HUD/disc-swap/omake-menu cards; session 43).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, TACT seals/banners; session 44).
+- **Session 44 (phase 8):** omake event-art menus 649-663 English (15 x 12 title plates + Event Art / Portraits /
+  Back; D22), in game `docs/screenshots/phase8/evcg_649.png`, `evcg_653.png`, `evcg_660.png`; style n erases with
+  grow 2 (a ghost of 夏 stayed). 239: plate tops erased (kana tops above y 16 were left), coloured 一二三 -> coloured
+  1 2 3 (new style c), in game `evcg_239.png`. TACTDATA done (item 3): group `seals` (`gfx/seals.tsv`, 119 seals +
+  VICTORY/DEFEAT/ESCAPE banners, `gfx.verify_tim_lzd` in `build.verify_bins` and `gfx.py check`, 2 tests); DEFEAT in
+  game (`tact_defeat.png`, tact_tut_defeat f23700); seals preview only (`seals_preview.png`). **142 is not the duel
+  loss** (that is KAKU KSSTATE2 消耗率/敗北, VLZ): it is a minigame sheet; story cards 87/167/180 are not named by
+  any literal either: both need a probe of EVENT's EVCG loader (`docs/re/graphics.md` §142). Disc 1 built, check
+  green (65 tests); discs 2/3 not rebuilt this session (same archives: run `build.py` before a disc-2/3 warp).
+- **Resume here (phase 8, session 45+):** find the screen that shows a unit seal (TACT: Info panel, unit select or
+  battle start; shot it); probe `0x800B36AC` for 142 / 87 / 167 / 180 (graphics.md §142), then lay out 87 (400x240)
+  and 167 (640x240) once their scroll direction is known (4-bit: extend render_card_image to mode 0); vertical titles
+  222-227/251/253, boss plates; then STAFF.CHM credits (item 2; `omake_0` plays the staff sequence with vertical
+  Japanese titles), VLZ (item 4: KSSTATE2 消耗率/敗北 shows in `game_over` f27360+), then the rest of the phase-8 list.
 - **Session 43 (phase 8, cards in game):** scene `evcg_N` (OMAKE_B with its card op patched, `docs/re/graphics.md`)
   shows any EVCG entry full screen: in game and zoomed into `docs/screenshots/phase8/`: 143 (`evcg_143.png`), 230,
   231, 240, 665-667 (`evcg_N.png`), 646-648 (`disc_swap_N.png`), 238. New card styles n / v (black ink on wood,

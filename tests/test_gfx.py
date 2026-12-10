@@ -32,10 +32,22 @@ def test_groups_rebuild_and_verify():
         orig = (TREE / rel).read_bytes()
         if rel.endswith(".CHM"):
             assert gfx.verify(rel, orig, new) == []
-        else:                                   # the EXE: only the loading images' pixels change
+        elif rel.endswith(".LZD"):              # TACTDATA seals and result banners: pixels only
+            assert gfx.verify_tim_lzd(rel, orig, new) == []
+            assert new != orig
+        else:                                 # the EXE: only the loading images' pixels change
             spans = gfx.loading_spans(orig)
             diff = [i for i in range(len(orig)) if orig[i] != new[i]]
             assert diff and all(any(a <= i < b for a, b in spans) for i in diff)
+
+
+@pytest.mark.skipif(not (TREE / "TACTDATA/NMP000.LZD").exists(), reason="disc 1 not extracted")
+def test_verify_tim_lzd_catches_a_changed_clut():
+    import lzd
+    orig = (TREE / "TACTDATA/NMP000.LZD").read_bytes()
+    tim = bytearray(lzd.decompress(orig)[0])
+    tim[20] ^= 0xFF                             # a CLUT word
+    assert gfx.verify_tim_lzd("TACTDATA/NMP000.LZD", orig, lzd.compress(bytes(tim)))
 
 
 @pytest.mark.skipif(not (TREE / "NAMEDATA.CHM").exists(), reason="disc 1 not extracted")
