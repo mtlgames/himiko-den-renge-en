@@ -1,0 +1,8 @@
+# file	hex offset	why this Japanese-looking run stays (tools/jpleft.py; same offsets on all 3 discs)
+ZMAP	016E68	MIPS code bytes (…8c e2 82 ac 8c e2 83 8c…, lw/sb opcodes), not text
+EXE	01DF10	single-byte text code -> Shift-JIS table (EXE 0x8002D644 region, docs/re/text.md / tools/eve.py KANA): data the renderer maps through
+EXE	01EEE8	second copy of that kana table, data
+EXE	048853	binary data (mixed Greek/Cyrillic/box glyph codes around it: a table, no pointer from the script), not text
+EXE	048867	same table as 048853
+EXE	048C23	same table shape as 048853, data
+EXE	048C37	same table as 048C23
