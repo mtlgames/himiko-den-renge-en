@@ -10,8 +10,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   numeral cells as digits). `warp.lua` now applies `s0x` script patches to ZMAP-run scripts too (`spokes`), but
   calling ZMAP1's tutorial sections from a warp stalls the emulator. All 3 discs built (disc 1 again after 238/239),
   check green (63 tests). **Not done:** 142 (YOU WON / 負け is a KAKU sprite sheet): the `game_over` run on the
-  disc-2 build (f26000-26500) passes the duel loss between shots: look at `work/qa/warp/game_over_dense/` (shots
-  every 30 frames to f26700) or rerun it so. 239's coloured 一二三 marks (blue/green/red, x 160-180, y 64-112)
+  disc-2 build passes the duel loss between shots: the duel still runs at f26640 and the 滅 screen is up by f27300,
+  so rerun `warp.py game_over --build --frames 27400 --shot-every 30 --as game_over_dense` and look at f26700-27300. 239's coloured 一二三 marks (blue/green/red, x 160-180, y 64-112)
   still Japanese. The game-over screen (滅 / 耶麻台国復興の夢はついえた, f27000+) is OPENING VLZ (item 4 below).
 - **Resume here (phase 8, session 44+):** 142 shot (above); omake event-picture menus 649-663 (15 x 320x248, three
   header plates イベント絵 / 顔絵 / 前のメニュー = Event Art / Portraits / Back, then 2 x 6 title plates, style n;
