@@ -135,6 +135,9 @@ def verify_bins(disc, tree, out, logs=None):
             import gfx
             errs += [f"disc{disc} {b}" for b in gfx.verify(rel, (tree / rel).read_bytes(), new)]
             continue
+        if rel == gfx.STAFF_BG:  # staff-roll heading glows widened (gfx.glow_patch)
+            errs += [f"disc{disc} {b}" for b in gfx.verify_glow(rel, (tree / rel).read_bytes(), new)]
+            continue
         if rel in gfx.vlz_files():  # VLZ images re-lettered by gfx group "vlz"
             errs += [f"disc{disc} {b}" for b in gfx.verify_vlz(rel, (tree / rel).read_bytes(), new)]
             continue

@@ -1188,6 +1188,61 @@ def versus_spans():
     return [(VERSUS_OFF, VERSUS_OFF + VERSUS_W * VERSUS_H // 2)]
 
 
+# ---- group: staff-roll glow (STAFF_BG.DVE) ----
+# STAFF.BIN's line table (0x80091FEC, 413 x (type, delay)) gives each credit line a type: 0 name, 1 section
+# (Production Staff..), 2 role heading, 3 company. A non-zero type draws a second, additive 192x16 sprite over
+# the plate from STAFF_BG.DVE (192x48 8-bit, loaded to VRAM 512,0; strip v = (type-1)*16): orange, green, yellow
+# glows. The green (x 42-149) and yellow (56-135) strips fit the Japanese headings; the English ones reach
+# x 13-178, so those two strips are stretched about the plate centre to GLOW_SPAN (docs/re/graphics.md §Credits).
+STAFF_BG = "STAFF_BG.DVE"
+GLOW_STRIPS = (1, 2)       # green (headings), yellow (companies); strip 0 (orange) already spans 15-176
+GLOW_SPAN = (6, 185)       # new ink extent of the stretched strips (English heading ink: 13-178)
+
+
+def glow_stretch(raw, w, strip, span=GLOW_SPAN):
+    """Rows of 8-bit `strip` (16 rows) resampled (nearest) so its ink spans `span`, centred where it was."""
+    out = bytearray(raw)
+    rows = range(strip * 16, strip * 16 + 16)
+    xs = [x for y in rows for x in range(w) if raw[y * w + x]]
+    lo, hi = min(xs), max(xs)
+    c = (lo + hi) / 2
+    k = (hi - lo) / (span[1] - span[0])
+    for y in rows:
+        for x in range(w):
+            sx = round(c + (x - (span[0] + span[1]) / 2) * k)
+            out[y * w + x] = raw[y * w + sx] if 0 <= sx < w else 0
+    return bytes(out)
+
+
+def glow_patch(tree):
+    """{STAFF_BG.DVE: new bytes} with the heading and company glows widened."""
+    blob = (tree / STAFF_BG).read_bytes()
+    w, h, mode, clut, raw = dve.decode_raw(blob)
+    assert (w, h, mode) == (192, 48, 4), f"{STAFF_BG}: unexpected image {w}x{h} mode {mode}"
+    for s in GLOW_STRIPS:
+        raw = glow_stretch(raw, w, s)
+    return {STAFF_BG: dve.encode(w, h, mode, clut, raw, blob[12:16])}
+
+
+def verify_glow(rel, orig, new):
+    """STAFF_BG.DVE: decodes to the same size/mode/CLUT, strip 0 unchanged, the stretched strips span GLOW_SPAN."""
+    w, h, m, clut, a = dve.decode_raw(orig)
+    try:
+        w2, h2, m2, clut2, b = dve.decode_raw(new)
+    except Exception as e:  # noqa: BLE001 - any decoder fault is a broken block
+        return [f"{rel}: does not decode ({e})"]
+    if (w, h, m, clut) != (w2, h2, m2, clut2):
+        return [f"{rel}: size/mode/CLUT changed"]
+    errs = []
+    if a[:16 * w] != b[:16 * w]:
+        errs.append(f"{rel}: strip 0 changed")
+    for s in GLOW_STRIPS:
+        xs = [x for y in range(s * 16, s * 16 + 16) for x in range(w) if b[y * w + x]]
+        if not xs or min(xs) > GLOW_SPAN[0] + 1 or max(xs) < GLOW_SPAN[1] - 1:
+            errs.append(f"{rel}: strip {s} does not span {GLOW_SPAN}")
+    return errs
+
+
 # ---- build hooks ----
 
 def exe_name(tree):
@@ -1219,6 +1274,8 @@ def patches(disc, tree, prior=None):
         out.update(seals_patch(tree))
     if (tree / TCCMN).exists():
         out.update(versus_patch(tree, prior))
+    if (tree / STAFF_BG).exists():
+        out.update(glow_patch(tree))
     if VLZ_TSV.exists():
         new = vlz_patch(tree, prior)
         assert not set(new) & set(out), "vlz: a file another group already patches"

@@ -39,6 +39,8 @@ def test_groups_rebuild_and_verify():
             assert len(a) == len(b) and diff
             assert all(any(lo <= i < hi for lo, hi in gfx.versus_spans()) for i in diff)
             assert -(-len(new) // 2048) <= -(-len(orig) // 2048)
+        elif rel == gfx.STAFF_BG:               # staff-roll glows widened
+            assert gfx.verify_glow(rel, orig, new) == []
         elif rel.endswith(".LZD"):              # TACTDATA seals and result banners: pixels only
             assert gfx.verify_tim_lzd(rel, orig, new) == []
             assert new != orig

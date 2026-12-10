@@ -152,6 +152,15 @@ English: roles in English, names given-name first (D1) in Hepburn (D2), cast as 
 role names; readings of real names are best guesses where no romanisation is published (list in `docs/polish.md`).
 Dump plates with `tools/staff_dump.py SLOT..`. Scene `staff1` plays the roll.
 
+**Glows (session 58):** STAFF.BIN's line table at 0x80091FEC (file 0xE3C) holds 413 x (type, delay) for slots
+30-442: type 0 name, 1 section (製作スタッフ, 制作スタッフ, 総合プロデューサー), 2 role heading, 3 company. A non-zero
+type draws a second additive 192x16 sprite over the plate (STAFF 0x80091B5C..), CLUT row 482, from
+`STAFF_BG.DVE` (192x48 8-bit, loaded to VRAM 512,0 at overlay init; v = (type-1)*16): orange, green, yellow glows.
+The green (x 42-149) and yellow (56-135) strips were sized for the Japanese; `gfx.glow_patch` stretches them about
+the plate centre to x 6-185 (English heading ink reaches 13-178), checked by `gfx.verify_glow`. No free VRAM beside
+the strips (u 192-255 only; rows 48+ hold other images), so one width per type. Shot
+`docs/screenshots/phase8/staff_glow.png`.
+
 ## VLZ format and encoder (session 47, `tools/vlzenc.py`)
 
 Read from the decoder EXE 0x8001B330 (state block 0x8001BCC0, CLUT out 0x8001BAC0, history-list base pointer

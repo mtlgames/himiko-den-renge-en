@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 57: gate 5 not ok: staff band x3, opening FMV credits x2).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, fixes in progress; session 58: staff glow fixed, gate 2 not ok: opening FMV credits x2).
+- **Session 58 (phase 8):** (1) **Staff-roll glow fixed:** the per-line glow is a type byte in STAFF.BIN's line
+  table (0 name, 1 section, 2 heading, 3 company) picking a strip of `STAFF_BG.DVE`; `gfx.glow_patch` widens the
+  green and yellow strips to x 6-185 (docs/re/graphics.md §Credits, Glows). e_00_h03/h04 re-toured, 14/14 ok.
+  Shot `docs/screenshots/phase8/staff_glow.png`. Check green (72 tests).
 - **Session 57 (phase 8):** (1) **Duel intro 対 -> "VS"** (gfx group `versus`): a raw 48x48 4-bit image in
   TCCMN.LZD (docs/re/graphics.md §Duel intro 対), redrawn by `gfx.versus_patch` over the text build's TCCMN,
   span allowed in `build.verify_bins`, tested in test_gfx. Shot `docs/screenshots/phase8/duel_versus.png`. New probe
