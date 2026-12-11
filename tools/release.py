@@ -154,8 +154,8 @@ Translation status
 Dialogue and story (all event scripts, choices)   translated
 Menus, items, battle and map system text           translated
 Graphics with text (name plates, cards, banners,
-  maps, battle HUD, credits, location cards)       translated (the 火魅子伝 title logo, publisher logos and
-                                                   the 天 emblem stay as art)
+  maps, battle HUD, credits, location cards)       translated (the 火魅子伝 title logo, publisher logos,
+                                                   the 天 emblem and the 侍 timer badge stay as art)
 Opening disclaimer card (never shown in play)      left in Japanese
 Voice acting, songs, FMV audio                     Japanese audio (unchanged)
 

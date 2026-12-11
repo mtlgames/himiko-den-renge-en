@@ -2,7 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phase 8 done in session 69: `vqa.py check` 859 sheets 0 not ok, `cover.py report` 38,325 / 38,327 with 2 waived, `bincover.py report` 0 failing, inkbox done s60, stress sheets in the vqa gate, every graphics row English in game or (duel art, ETC.DAT panels) in game for its sheet plus a render of the built data; OPENING0 disclaimer unreachable, kept Japanese).
+- **Phase:** 9. Release: done (session 70). `tools/release.py` exits 0 ("RELEASE OK"):
+  `release/Himiko-den_Renge_EN_v1.0.zip` (SHA-1 4a3b5731, 9,353,325 bytes) = 3 xdelta patches (disc 1 track 1,
+  disc 2, disc 3; tracks 2-3 unchanged) + README.txt, each patch re-applied to the clean original and compared.
+  Build: disc 1 track 1 sha1 b5c70893. Not published: `gh release create` is the owner's call.
+- **Session 70 (phase 9 done):** Sessions after 69 (commits 8164cff, 89272d6) did the polish pass b295-b380 (every
+  docs/polish.md line ticked or waived, D29), the story re-review (story gate 120/120) and wrote `tools/release.py`.
+  This session: (1) **Full build re-tour** (the polish changed ~1,800 lines, so the visual manifest was stale):
+  `warp.py --build --root tour` in 8 foreground batches of ~550k frames (~7 min each, 3 jobs, ~1,300 frames/s,
+  286/286 ok) + the 12 stress-card menu scenes; `vqa.py sheets/init/todo/run`: 453 changed or new sheets in 38
+  chunks of 12 (~72 s each with claude), 5 flagged, all resolved in `work/qa/verdicts/recheck_s70.tsv`:
+  b_11_1/b_12_1 talisman count follows mash timing in the original too (rom/ mash 40 -> 2 left, mash 37 -> 1);
+  ren_c_15_2 box caught between lines (dense run fine); c_17_2 **侍 timer badge** = PUPPET/HMK_TE01.VLY, kept as
+  art (**D30**, README updated); e_00_h00 save box: the English credits end later than the original's, so the tour
+  stops before it; a dense run shows "Save your game.", "Checking...", "Saving..." / "Do not remove the memory
+  card.", file select and overwrite prompt in English (`docs/screenshots/phase8/memcard_saving.png`; first in-game
+  shot of the memcard_msg group). (2) **Hotfix:** EXE@800109D0 "Checking" -> "Checking..." (matches "Saving...";
+  12-byte slot), checked in game, gate waived for that build (`MANIFEST.waive`). (3) Release gates: smoke ok,
+  jp_left 0 unintended (debug 108, known 21, tty 195), vqa 863/863, story 120/120, cover 38,325/38,327 (2 waived),
+  bincover 0 failing (170 shown, 1,700 waived), boxes 0 problems, polish.md 0 unticked, README ok.
+  **Next (owner):** playtest the v1.0 patches, then publish if wanted (`references/pipeline.md` §Publish). Any later
+  text change needs a new tour or a waive with an in-game check, and `release.py --force`.
 - **Session 69 (phase 8 -> 9):** s51 leftovers closed. (c) **Duel command menu in game:** ATTACK / SPECIAL / ITEM /
   RANGE / FORMATION / RETREAT and the S/M/L popup (`docs/screenshots/phase8/kaku_cmd_menu.png`, run
   `work/qa/warp/kaku_btn2` f11610; route: `kaku` scene, `--var PRESS_AT=0`, 30x "54 -;6 circle", then "84 -;6 cross"

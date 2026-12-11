@@ -15,7 +15,7 @@ or memory card helps most.
 |---|---|
 | Dialogue / story (every event script, choices) | Translated |
 | Menus, items, battle and map system text | Translated |
-| Graphics with text (name plates, cards, banners, map and battle HUD, location cards) | Translated; the 火魅子伝 title logo, publisher logos and the 天 emblem stay as art |
+| Graphics with text (name plates, cards, banners, map and battle HUD, location cards) | Translated; the 火魅子伝 title logo, publisher logos, the 天 emblem and the 侍 timer badge stay as art |
 | Credits roll | Translated (staff readings are best guesses where no published romanisation was found) |
 | Voice acting, songs | Japanese audio |
 | Opening disclaimer card | Left in Japanese (never shown in play) |
