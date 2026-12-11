@@ -1,17 +1,21 @@
 ### Issues
-#### Critical (continuity break, reveal given away, wrong speaker)
+#### Critical
 None.
 
-#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
+#### Important
 None.
 
-The Himiko pun across the reveal holds up well. Kutani says "My Himiko's bell?" (04126). Kyo replies "...the queen's bell" (0413E). Kutani then asks whether the Himiko is the crowned candidate, Kyo says "the real Himiko", and the payoff is "Your Himiko, Kutani! Your childhood friend is the real Himiko!" (042BB). Kutani's guess turning out right by accident survives in English. "My Himiko" / "your Himiko" tells the friend apart from the title the same way each time (04126, 04681, 042BB, 045C4). Each girl's confession builds the same way: "I'm sorry!", then she runs, then she admits being glad. That parallel structure is kept in every branch, and each one still sounds like its speaker: Ue's "bad girl, that's whyyy!", Oribe's "Dammit!", Atago's "klutz" exchange, Otoha's and Ai's formal "is it not?" / "I cannot bear it!". Kouran's broken English and Tadami's Kansai speech hold through the candidate branches. Seika stays regal ("Should my power be needed...", "Yamatai, I shall..."). The farewells land: Ai's "my dearest one", Io's "No! Kutani-sama...", Agano's "Bye-bye".
+#### Minor
+- `EVENT0/E_00@0413E` - Kyo: "not like that, I mean the Himiko's bell" - Adding "the queen's" ties the bell to the crowned queen. Two lines later Kyo says it belongs to the real, lost Himiko, not the queen, so the added word blurs the setup for that reveal. The "my Himiko" / "the Himiko" contrast already does the work. - "Not like that. I mean the Himiko's bell, the real one."
+- `EVENT0/E_00@04546` - Kutani: "using me... huh" - "By using me, huh" sounds a little stiff for Kutani's sarcastic reply to Kyo's confession. - "...Using me to do it, huh."
+- `EVENT0/E_00@039C7` - Otoha: 本当なの？ - Otoha drops from her polite speech (お聞きしたのですが) into casual なの / ものね at this point, which shows how much she is hurting. The English copies Ai's formal wording word for word, so the shift is lost. - "...Kutani-sama, is it really true? / You can't go back to the world / of the gods anymore?"
+- `EVENT0/E_00@05548` - Kouran: わかたね - "I understand, yes!" reads a little flat next to her lines earlier in the scene. - "I got it, yes!"
 
-#### Minor (deferred to the polish pass)
-- EVENT0/E_00@03E47 - 嵩虎じゃないか (surprise: "It's Takatora!") - the question mark makes Kutani sound unsure who he is looking at, but every other arrival in this chapter is recognized with "!" - `Takatora! What are you doing / here!?{wait}`
-- EVENT0/E_00@0413E - そうじゃない 火魅子の鈴に、さ - a colon in spoken dialogue reads stiffly, and "Himiko's bell" with no article still sounds like the friend. "The Himiko's" lines up with Kutani's next line, "isn't the Himiko Imari?" - `Not that Himiko. I mean the / Himiko's bell, the queen's.{wait}`
-- EVENT0/E_00@05CB0 - よかったの……こと…… - "Is... good... thing..." comes across as flatter than the other candidates' "glad... for you". Kouran can keep her broken grammar and still carry the warmth - `...Is... good... for you...{wait}`
-- EVENT0/E_00@03053 / 03A42 - ごめんなさい！ (Ai, Otoha) - both speakers use full forms everywhere else in this scene ("I cannot bear it!", "is it not?"). The contraction in "I'm sorry!" is a small drift from that - `I am sorry!{wait}` (optional; the outburst arguably justifies the contraction)
+Checks that passed:
+- **Takatora:** "He's gone..." at `EVENT0/E_00@03F4E` is right. The script elsewhere calls Takatora a man (FIE_C_10: "no man other than Takatora-sama").
+- **Lines repeated across the heroine branches:** these stay consistent, and each character's voice comes through: Seika's formal "will it not", Fujina's bluntness, Kouran's broken English, Tadami's Kansai "ya"/"an'", Ue's "super-duper", Oribe's "Dammit!", Atago's "klutz" teasing.
+- **The reveal that Kutani's friend Himiko is the real Himiko:** it is foreshadowed ("the power of the real Himiko flowed into it") and then stated in order. Nothing gives it away early.
+- **The farewells:** they keep their emotional weight, especially Ai's "my dearest one" and Io's "No! Kutani-sama...".
 
 ### Assessment
-`ok` - Continuity, the Himiko reveal and every character's voice hold across all the branches, and only minor wording polish is left.
+`ok` - Continuity, the reveal and the farewell scenes all hold up across the branches, and there are only four small wording fixes.

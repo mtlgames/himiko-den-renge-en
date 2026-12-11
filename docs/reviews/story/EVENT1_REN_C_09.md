@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,9 +7,9 @@ None.
 None.
 
 #### Minor
-- `EVENT1/REN_C_09@0036C` - JP: "じゃね～！" (see ya) - Problem: the box break falls inside "See / yaaa!", so the goodbye is split across two lines and reads badly. - Suggested EN: `If you get some free time, come / hang out at my place too! / Seeyaaa!{wait}`
-- `EVENT1/REN_C_09@00830` - JP: "ヤダー" (oh, stop it), a teasing protest - Problem: "Ew" sounds disgusted, but she is only playfully protesting that Kutani talks like an old man. - Suggested EN: `Oh, come on, you sound like an old / man! Forget that, look outside / already!{wait}`
-- `EVENT1/REN_C_09@0080D` - JP: "この寒いのに元気だな" (you're full of energy in this cold) - Problem: "You're lively" is a bit stiff for Kutani. The line also sets up her "old man" comeback, so it should sound a little fussy and old. - Suggested EN: `Oh, Agano. You sure are full of / energy in this cold.{wait}`
+- `EVENT1/REN_C_09@00D16` - おもしろい遊びと言われてもな…… ("even if you ask me for fun games...") - "Put on the spot like that" comes back two lines later in 00D6B ("Putting me on the spot like that..."). The Japanese echoes 言われても, but in English the repeat reads like a copy error, and 00D6B is the better place for the phrase. - `Fun games, huh... That's a tough one...`
+- `EVENT1/REN_C_09@00BC6` - したいって、おまえなあ…… - The nested quote `"'Cause you wanna"?` puts an apostrophe right after the opening quote mark, which looks cluttered in a small text box. Shortening the echo keeps the exasperation. - `"You wanna"? Come on, you...`
+- `EVENT1/REN_C_09@008E9` - じゃ、お待ちしていますね！ - The `~` stands for a ♪, but the Japanese has none. The sudden polite form is Agano's playful act and already comes across in "I'll be expecting you." - `Well then, I'll be expecting you!`
 
 ### Assessment
-`ok`: Agano sounds the same all chapter: breezy, stretched vowels, calls herself "Agano", turns jokingly polite. Kutani stays relaxed and deadpan. All the gags survive: the spelled-out "g-r-o-u-p d-a-t-e", "Agano's gonna turn delinquent", the lifelong curse and Kutani's speechless "...". Each invitation scene follows on cleanly, and nothing gives away a later reveal.
+`ok` - The scenes are short, separate invitations, and each one holds together. Agano stays the same bubbly tease all chapter: stretched vowels, "'kay", "Or something" for みたいな, and the third-person "Agano's gonna turn delinquent" kept. Kutani's tired, deadpan reactions land, and the jokes work: the fake deafness in 006C1, the rabbit-curse gag, and the spelled-out "group date".

@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,19 +6,18 @@ None.
 None.
 
 #### Minor
-- **EVENT1/CHR_15@027F2** - 踊り、教えて、教えて！ - "the dance" reads as though a particular dance was set up earlier, but nothing in the chapter does that. Atago is a dancer herself, so she wants to see Kutani's style. - `Hey, hey! Teach me a dance, / teach me!` (or `Show me your dance, show me!`)
-- **EVENT1/CHR_15@02E67** - 次はもっといいのを焼くから - "fire" is the right pottery word, but the only clue that this is pottery is "these shards" (@02C59), so a player may not follow it. - `It's okay. I'll make an even / better one next time...`
-- **EVENT1/CHR_15@032B1** - だあってぇ…… - Atago's stretched whine goes flat as "But...". Her voice calls for stretched words. - `Buuut... I asked for a "cool / band"...`
-- **EVENT1/CHR_15@00F5E** - 愛宕がこんなに喜んでるからね - "after all" in the middle of the sentence makes Kutani sound a little stiff. - `All right. Since you're having / so much fun, Atago.`
-- **EVENT1/CHR_15@02DDC** - 何個目の作品なの？ - Close enough, but the Japanese asks which number this piece was, which sets up the "Number thirty-six" answer more cleanly. - `Ha, hahaha... So, uh, what number / was that one?`
+- `EVENT1/CHR_15@00578` - JP: これほどまでにドジだとはな ("I didn't think she was *this* clumsy"). Atago's reply at @00594 is "Quit being impressed", so this line needs to sound impressed, and the current one only half does. The literal asterisks in `*this*` will also show on screen. The chapter's other emphasis uses capitals ("I am NOT fat!"). Suggested EN: `Wow... I knew you were a klutz, but / this is downright impressive.{wait}`
+- `EVENT1/CHR_15@02DDC` / `@02E67` - JP: 何個目の作品 ("which number is that piece?") and 次はもっといいのを焼く ("I'll fire a better one next time"). Nothing in the English says this scene is about pottery. "Which piece" can be read as asking about the shards from @02C59, and "make" drops the kiln. Suggested EN: @02DDC `Ha, hahaha... So, uh, how many / have you made so far?{wait}`; @02E67 `It's okay. I'll fire an / even better one next time...` (rest unchanged).
+- `EVENT1/CHR_15@04260` - JP: 先ほどのお客様 ("the customer from just now"). Two lines earlier (@04226) the waiter calls her "the young lady who just left", so "the customer from earlier" (here and at @042C5) sounds like a different person. Suggested EN: `Um, the young lady / hasn't paid yet.{wait}`; @042C5 `She also broke an awful / lot of plates...{wait}`
+- `EVENT1/CHR_15@027BD` - JP: 愛宕の頼みとあっちゃな. Kutani names Atago in the third person while talking to her, which is natural in Japanese but stiff in English. Suggested EN: `Sure. When you ask, how could I / say no?{wait}`
+- `EVENT1/CHR_15@0487C` - JP: うぅ～ ひどいよ九峪サマ / ……ほんとのことだけどさ. The "... ...Even" double ellipsis reads badly. Suggested EN: `Uuuu... That's mean, / Kutani-sama... Even if it's / true...{wait}`
+- `EVENT1/CHR_15@01B61` - JP: きれいなお月サマ. "Mr. Moon" is a little babyish for Atago's tomboy voice, though it keeps her katakana サマ. It's acceptable as is; an alternative is `Ahh, the moon's so pretty!{wait}`
 
-Checked and fine:
-- **Running gags hold.** The clam-digging mix-up ("clam dipping"/"clam digging") lands. "I messed up agaaain" at @02D59 comes back at @03B33. The "for once she didn't trip" joke (@01361) works. The klutz thread stays steady across every scene.
-- **Atago's voice holds.** She stays bright, bouncy and casual all chapter ("gonna", "'cause", "Kutani-samaaa", "Yaaay"). Her soft beats (@00905, @01AAA, @0178D) shift register without going neutral.
-- **Kutani's voice holds.** He keeps a relaxed, teasing modern-teen voice throughout.
-- **Callbacks are kept.** Mii-kun is a sea snake (@00D40 and @0211E). The "the other day" apology (@044DE) follows the angry stress-eating scene. Ue's fireworks lead to the sparklers.
-- **The comedy endings land.** The plates and unpaid bill (@04260 to @042C5), the snowman roll-home and the old-guys backing band all keep their punchlines.
-- **Speaker labels.** @017C9 "Nope, nothing." is Atago's reply, but it is shown without a portrait. The Japanese does the same, so there is nothing to fix in the text.
+What works across the chapter:
+- **Running gag:** the "Huh? Did you say something?" bit is kept both times (@00930, @017B5).
+- **Callbacks:** the "cool" callback lands (@0379F to @03B0D), and so do the "you'll get fat" vs "you're fat" joke and its repeated "I am NOT fat!" punchline.
+- **New gags:** "clam dipping" vs "clam digging" works as an English version of しおしがり. "Colorful characters" even sharpens the tan non-sequitur at @0480A.
+- **Voices:** Atago stays bright and bouncy throughout, with "Kutani-samaaa", stretched vowels and her "you dummy!" outbursts. Kutani stays a relaxed, teasing teen.
 
 ### Assessment
-`ok`: no continuity, voice or emotional problems across the chapter; only five small polish items.
+`ok` - nothing Critical or Important. Continuity, voices and the comedy and romance beats hold up across all the scenes; the issues above are small clarity and wording fixes for the polish pass.

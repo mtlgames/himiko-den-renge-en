@@ -7,22 +7,27 @@ None.
 None.
 
 #### Minor
-- `EVENT1/CHR_13@0116F` / `@0119D`
-  - **JP gist:** 打ち上げ花火を発明した / 打ち上げ花火？
-  - **Problem:** "Skyrockets" is an odd word for a modern teen to use. Oribe then repeats it as a question, so the strange word gets more attention than it should. The glossary note gives "fireworks" for 花火. The later contrast with "Sparklers" still works if this becomes "fireworks".
-  - **Suggested EN:** "Yeah, Ue says she invented / fireworks... the kind that shoot / up into the sky." / "Fireworks?"
-- `EVENT1/CHR_13@02C60`
-  - **JP gist:** まあね (Kutani accepts the praise smugly)
-  - **Problem:** "Well, y'know." reads as vague and makes him sound unsure. The beat is Kutani taking the compliment with mock pride.
-  - **Suggested EN:** "Well, naturally."
-- `EVENT1/CHR_13@02ED6`
-  - **JP gist:** 見直したぜ
-  - **Problem:** "I misjudged ya!" can be read as an admission of an earlier slight. The JP is a warm "you've gone up in my eyes."
-  - **Suggested EN:** "Guess you're pretty reliable / when it counts, Kutani. Gotta / hand it to ya!"
-- `EVENT1/CHR_13@042B8`
-  - **JP gist:** 男気をみせるチャンス (calls back to the 男らしく / ビシッと決める talk just before)
-  - **Problem:** "show what a man you are" is a little awkward. The callback to "man up" / "step up" could be sharper.
-  - **Suggested EN:** "Suddenly, a bear attacks! Here's / your chance to show what kind of / man you are!"
+- `EVENT1/CHR_13@00D30` - JP: "I have to end the war quickly so (you) can go wherever you like, sea or mountains." - This is Kutani's direct answer to Oribe saying she has spent years hiding in the hills and hasn't seen the sea. "People can go" turns a personal reply into a general remark and loses the warmth. Also, 山 is "the hills" in `@00CC8` but "mountains" here, so the echo of her words doesn't come through. - Suggested EN: "I've gotta end this war soon, so you can go / wherever you like, the sea or the / hills.{wait}" Or change `@00CC8` to "on the run in the mountains" and keep "mountains" here.
+- `EVENT1/CHR_13@042B8` / `@042E3` / `@0430E` - The bear minigame instructions are narrator/tutorial text, but they carry Oribe's speaker tag. The Japanese file has the same tag, so this is the game's own data and the English needs no change. It's worth checking in the warp shot whether her portrait appears next to "Suddenly, a bear attacks!" The English does tie "show what kind of man you are" back to Kutani's promise in `@041DC` to teach her "what a man's all about", which is good.
+
+### What works across the chapter
+- **Oribe's voice** stays the same all chapter: "ain't", dropped g's, "ya", "C'mon", rough insults ("Dummy", "Pathetic... Whinin' already?"). She softens in the right places: the night sky (`@00947`), the grave (`@02765`–`@028A6`, ending on "For what it's worth, I trust ya") and the hairpin letter (`@034A6` "Shut up." / `@034C4` "Geez, that old man...").
+- **Kutani's voice** is relaxed and modern throughout. His put-on gallant voice in the moon scene (`@01699` "It's like my soul's been cleansed...") sets up the failed romantic move that the sneeze deflates (`@0186C`–`@018C9`).
+- **Callbacks kept:**
+  - "can't sleep easy" (`@02C05`) pays off in "Now we can sleep easy" (`@02EB0`).
+  - "Insensitive clod" (`@039EE`) is echoed in "You're seriously insensitive!" (`@03BAA`).
+  - "I was in the wrong last time" (`@03ECD`) answers her sulking in `@039EE`.
+  - "Sorry 'bout this. Draggin' you along" (`@02BEB`) repeats `@026CE`.
+  - The full-moon "night off" logic carries through `@0172B`–`@017EA`.
+- **Jokes land:**
+  - Clam digging is "a way shadier racket than thievin'".
+  - The anachronistic slang "Totally rad! Pedal to the metal!" is echoed back in Kutani's "...Totally rad? ...Pedal to the metal?"
+  - "I'm NOT enjoying it!"
+  - "Talk about a classic gag!"
+  - Piranhas in a cave: "What makes you think that?" / "Nothing."
+  - The nap: "Wait, she fell asleep!?"
+  - In the eat-and-run branch, Kutani is left with the bill.
+- **Continuity and reveals:** Genzo Ishikawajima is introduced as "the old man" before his full name, and "To my darling daughter, Oribe" lands as the emotional beat. No later reveals are given away, and no candidate is called Himiko.
 
 ### Assessment
-`ok`: no continuity breaks or voice drift. Oribe sounds like the same rough, cheerful thief all chapter ("ain't", "ya", dropped g's) and softens properly in the night-sky and grave scenes. The comedy works throughout: the clam-digging "racket", the anachronistic "Totally rad / Pedal to the metal" bit, the sled scene's "Glad you're enjoyin' it / I'm NOT enjoying it!", and the unpaid-bill punchline. The callbacks hold too: "can't sleep easy" pays off as "sleep easy starting tonight", "insensitive" comes back in the eating branch, and "old man" stays consistent across the grave and the hairpin scenes.
+`ok` - Voices, callbacks and comic beats hold across the chapter; only two Minor notes, one of which is game data with no English change.

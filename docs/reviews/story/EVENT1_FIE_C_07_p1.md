@@ -7,39 +7,27 @@ None.
 None.
 
 #### Minor
-- **EVENT1/FIE_C_07@02632** (also @02659)
-  - **JP gist:** Kutani quotes the proverb 腹が減ってはいくさができぬ ("you can't fight on an empty stomach"). Kiyomizu answers literally: "My stomach is not empty."
-  - **Problem:** The English swaps in "an army marches on its stomach", which never mentions an empty stomach. Her literal comeback then lands only loosely.
-  - **Suggested EN:** "Yeah, but you know what they say... / you can't fight on an empty stomach..."
-- **Kiyomizu's contractions:** EVENT1/FIE_C_07@009DF, @00C6A, @00FBB, @0162F, @01540, @01756, @01825, @01BEF, @01FC4
-  - **JP gist:** Her plain, curt ～だ / ～ぞ register. She is calm in all of these lines.
-  - **Problem:** Her style-reference row says no contractions unless she is flustered. Elsewhere in this chapter she keeps full forms ("I am busy", "So that is the extent of your concern"). These calm lines slip into contractions, so her voice is uneven across scenes.
-  - **Suggested EN:**
-    - @009DF: "Kutani. I will come with you."
-    - @00C6A: "...I will continue!"
-    - @00FBB: "...I am grateful, Kutani."
-    - @0162F: "... I am going back now, / Kutani..."
-    - @01540, @01756, @01825, @01BEF: "I will keep you company"
-    - @01FC4: "...I am planning to scout the enemy."
-  - **Leave as is:** the flustered lines @008AC, @01A82 and @01EE0 are fine.
-- **EVENT1/FIE_C_07@01E26**
-  - **JP gist:** ……バカまでうつってしまうとはな ("even your baka rubbed off on me").
-  - **Problem:** This sets up Kutani's comeback at @01E3F ("Yeah, I'm an idiot! ... be an idiot with me"). Later lines also use "idiot" (@02A5F "Idiot...", @03570 "An idiot like you"). "Stupidity" weakens the link to the next line.
-  - **Suggested EN:** "...And your idiocy even rubbed off / on me."
-- **EVENT1/FIE_C_07@01EBA**
-  - **JP gist:** よっ、照れるね / 頬なんか染めちゃって (teasing her for blushing).
-  - **Problem:** "Look" is repeated in two back-to-back sentences, so the line reads clumsily at its comic peak.
-  - **Suggested EN:** "Whoo, look who's bashful! Cheeks / all pink, too! Aha, ahahaha..."
-- **EVENT1/FIE_C_07@02BAE and @03757**
-  - **JP gist:** These lines end in ！ (@02BAE: どうしたんだ！; @03757: なんのつもりだ！).
-  - **Problem:** The English uses "?!", but the house punctuation map uses "!?".
-  - **Suggested EN:**
-    - @02BAE: "Hey, what's really wrong with / you!? Y-you're not acting like / the usual Kutani!"
-    - @03757: "What do you think you are / doing!?"
+- **Kiyomizu's contractions.** Her style-reference row says she does not use contractions unless she is flustered. These calm lines still use them; switch them to full forms:
+  - EVENT1/FIE_C_07@00ADF - しかたあるまい - "I suppose it can't be helped" - "Tch... I suppose it cannot be / helped..." (02DBC already uses "It cannot be helped.")
+  - EVENT1/FIE_C_07@010D1 - しかたがない、つきあってやろう - "It can't be helped. I'll go with you." - "It cannot be helped. I will go / with you. Honestly, you are such a / handful..."
+  - EVENT1/FIE_C_07@01888 - 今度な…つきあってやってもいいぞ - "Maybe I'll keep you company" - "Well, next time... Perhaps I will / keep you company... If I feel / like it... that is." (this also matches 01825 "I will keep you company")
+  - EVENT1/FIE_C_07@01C5D - これで九峪にからかわれなくなるんだな - "you won't be teasing me" - "Yes. And then you will not be / teasing me anymore, Kutani."
+  - EVENT1/FIE_C_07@02614 - 手伝いにきたんだろ？ - "Didn't you come here to help?" - "Hey, you... Did you not come / here to help?"
+  - EVENT1/FIE_C_07@02968 - なんだ、気味が悪いな - "That's creepy." - "What? That is creepy." (02B09 is different: she is rattled there, so it can stay as it is.)
+  - EVENT1/FIE_C_07@008AC - どうかしているようだ - "I don't seem to be myself" - this one is fine as it stands because she is shaken. If you want her clipped register even here: "I do not / seem to be myself."
+- EVENT1/FIE_C_07@02CF0 - そんなことはないぞ - She is answering Kutani's monologue ("Kiyomizu seems kinda tired lately"), and a bare "I am not." reads a little loose when she pops up out of nowhere - "I am not tired."
+- EVENT1/FIE_C_07@025A6 - 信用あると思ってたのか？ - "You thought anyone did?" works, but the JP jab is aimed at him more directly - "You thought you had any?"
+
+**Checked and working:**
+- **The New Year wish:** Kutani's "I'll wrap up this duty of yours" (0054A) sets up her private wish "That my duty would go on..." (00637), and the payoff lands.
+- **Later callbacks:** these all carry through:
+  - frog weakness: 01AB0, then the frogs in the food stores at 021A3
+  - "no heart, no tears": 02A6D and 01D6E use matching wording
+  - "stupid joke": 031E3 calls back to the gag scene
+  - Kutani's emotionless act copies her own "Hmph. Is that so." (02B5D)
+- **Puns:** the "I won't let you forget this" / "I'll never forget this memory" pun (01B20/01B32) survives, and the swapped-in English gag puns land on her "..." silences.
+- **The confession scene** (01D4B to 01EF6) has its full weight, then falls back into the comic "I'm killing you after all!!"
+- **Kutani** sounds the same throughout: casual and teasing, with real warmth when the scene turns serious.
 
 ### Assessment
-`ok`: The chapter's continuity, callbacks and emotional beats survive in English:
-- **Callbacks:** her fear of frogs comes back in the scouting talk; "no heart and no tears" links the match-girl scene to her confession; "remember this" leads to "I'll never forget this memory"; Kutani mimics her "Hmph. Is that so."
-- **Emotional beats:** the confession and the "I'm killing you after all" punchline land.
-
-Only Minor issues remain: one weakened joke, uneven contractions in Kiyomizu's voice, and some punctuation.
+`ok` - the chapter reads as one consistent arc with its callbacks and emotional beats intact; the only issues are Minor contraction slips in Kiyomizu's lines.

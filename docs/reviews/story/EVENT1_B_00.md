@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,12 +7,12 @@ None.
 None.
 
 #### Minor
-- `EVENT1/B_00@0052B` — The JP means "and then letting those mere remnants get away, how hopeless, hmm~". The English "How hopeless can one be?" loses Tenmoku's drawn-out, sing-song ねぇ～ taunt. That tease is what builds to her 005AA/005D5 "I never said it was you" punchline. Suggested EN: `And then let those mere remnants / escape, too. How very hopeless, / wouldn't you saaay?{wait}`
-- `EVENT1/B_00@00832` — 万が一にも means "not even a one-in-ten-thousand chance". "Not in a thousand years" swaps chance for time and reads a little oddly after "surely we shall not be needed". Suggested EN: `If Jakatsu-dono is summoning / demons, surely there is not the / slightest chance we'll be needed.{wait}` (or keep "shall not be" for her full-form posing register).
-- `EVENT1/B_00@00920` — In the chant, さすれば means "if you do so" (if they seal the pact). "And then" makes the offering sound like the next step in a list rather than a reward for the pact, so the chant loses its bargain. Suggested EN: `Do so, and / sweet blood / sweet flesh{wait}`
+- `EVENT1/B_00@00832` - 我らの出番など、万が一にもありませんでしょう: Tenmoku's backhanded jab that they won't be needed - The tacked-on "Not the slightest chance." reads stiffly. It also loses the "our turn on stage" wording (出番) that Jakatsu's closing line (`009F5`, でしゃばり女の出る幕なぞない) throws back at her. The callback still works through meaning, but matching words would make it land. - "If Jakatsu-dono is summoning / demons, surely there shall be no / part for us to play. None at all.{wait}"
+- `EVENT1/B_00@009F5` - でしゃばり女の出る幕なぞない - This is the other half of the 出番/出る幕 echo. If 00832 is changed, keep "no part to play" here so the two lines match. No change needed if 00832 uses the wording above.
+- `EVENT1/B_00@004BC` - ～と申しておるのじゃよ: "that is what I am saying" - The closing ", I say." can read as a British exclamation ("I say!") rather than "that is my point." - "It is precisely because they are / mere remnants that we need not / dirty our own hands. That is my point.{wait}"
+- `EVENT1/B_00@00454` - 我らの名折れじゃないかしら？ - Tenmoku's first line is her grand entrance. The style row asks for full forms when she poses and has ～かしら carry an "I wonder" flavor. "Wouldn't that" is a little casual for this moment. - "Relying on demons against mere / Yamatai remnants? Would that not / stain our good name, I wonder?{wait}"
+- `EVENT1/B_00@0052B` - 世話ないわよねぇ～: "how pathetic / what a joke" - "How very hopeless" is softer and vaguer than her sneer. - "And then letting those mere / remnants escape, too. How very / pathetic, wouldn't you saaay?{wait}"
+- `EVENT1/B_00@00920` / `00940` - うまし血 / うまし肉 / うまし骨 / 汝らに捧げよう - The chant is spread over two boxes with no punctuation, so the list reads as fragments. Commas would help it scan as one sentence. - "Do so, and / sweet blood, / sweet flesh,{wait}" / "sweet bone / I shall offer unto you!{wait}"
 
 ### Assessment
-`ok`: No Critical or Important issues. The chapter reads cleanly.
-- **Continuity:** The soldier's report about Kokubu leads to Jakatsu's offer, then to Tenmoku's jab about his wound. Shigaraki's 00750 picks the wound up again and also mentions Tenmoku's Gate of Heaven duty. The summons follows, and the chapter closes on Jakatsu's "meddling woman" line, which calls back to Tenmoku.
-- **Jokes:** The insult-trading builds properly ("gaudy, narcissistic woman" / "rotten old geezer" / "attention-starved exhibitionist" / "half-dead relic"). The "I never said it was you" trap works because Jakatsu's "They did not escape me!" gives him away.
-- **Voices:** All three stay consistent. Tenmoku has "Oh my", "Oh-hohohoho!", "pray tell" and the stretched "Excuuuse me", which fits her style-reference row. Jakatsu keeps an archaic, formal register with "Heh heh heh". Shigaraki sounds like a weary lord.
+`ok`: the chapter follows on line to line, and the setups are kept: Jakatsu's wound (004F8 -> 00750), his "summon demons once more" callback (0038D) and the "I never said it was you" gag (004F8 -> 005D5). Tenmoku's theatrical vanity and Jakatsu's archaic sorcerer voice stay steady through the insult exchange. The Minors are only wording polish.

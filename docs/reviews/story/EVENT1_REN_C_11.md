@@ -6,21 +6,10 @@ None.
 #### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- `EVENT1/REN_C_11@012FB` - JP: "う、羽江が出る合コン……!?", Kutani's shock that little Ue took part in a group date. - Problem: the group date has already happened (Io just said she went as Ue's chaperone), so "Ue's going to" is the wrong tense and weakens the closing punchline. - Suggested EN: `A group date... with U-Ue in it...!?{wait}`
-- `EVENT1/REN_C_11@00556` / `@00585` - JP: "わたしも一緒に……" trails off, then she manages "一緒に連れて行ってもらえませんか？". - Problem: the EN finishes the wish in the first line ("I'd like to come along..."), so the second line repeats it and her shy restart is lost. - Suggested EN for @00556: `If... just supposing... you go / on a shrine visit, then I... / I'd like to...{wait}`
-- `EVENT1/REN_C_11@00882` and `@00F1C` - JP: "はい". - Problem: "Okay!" is a little casual for Io's soft, courteous off-duty voice. Elsewhere in the chapter she says "Yes!" for the same word. - Suggested EN: `Yes! I'll be looking forward / to it!{wait}` / `Yes! Thank you so much!{wait}`
-- `EVENT1/REN_C_11@00732` - JP: "ようは貝料理が作りたいから潮干狩りに行きたいと". - Problem: "you want clams to cook, so you want to go" reads clunky. Kutani's deadpan summary should be crisp. - Suggested EN: `So basically, you want to dig up / clams so you can cook them.{wait}`
-- `EVENT1/REN_C_11@00FC8` - JP: "オレのあいてる時間でよければ". - Problem: "if it's when I've got free time" is stiff for Kutani. - Suggested EN: `Well... if you don't mind waiting / till I'm free, let's go to the / forest together.{wait}`
-- `EVENT1/REN_C_11@010B4` - Problem: "today... ...Would" stacks two ellipses and reads clunky. - Suggested EN: `I'm planning to visit it today, / but... would you come with me, / Kutani-sama?{wait}`
-- `EVENT1/REN_C_11@00E61` - JP: "用というほどのことではないんですが". - Problem: "nothing so important" is slightly unnatural. - Suggested EN: `It's nothing important, really, / but...{wait}`
-- `EVENT1/REN_C_11@00705` - This line is tagged "no portrait", but the polite 思いまして makes it Io's line. The EN ("I thought we might go clam digging together") already reads as Io after Kutani's question, so nothing needs changing. Noting it in case the speaker data matters for QA.
-
-Checked and fine:
-- **Io's voice:** she stays soft and polite throughout, as the style reference says she is in private scenes: "Kutani-sama", "Seika-sama", "Agano-san", shy pauses, an embarrassed "Eek!".
-- **Kutani's voice:** he stays relaxed and teasing all chapter: "Why so formal?", the aside about Io handling Kukone soldiers, the "Tch..." about never being invited to group dates.
-- **Continuity:** the seasonal invitations (New Year's shrine visit, clam digging, Tanabata, the beach, snow) are separate scenes, so there is nothing to carry between them. Each one's setup and payoff is intact.
-- **Comedy beats:** the forest-attack aside, the hopscotch "Eek!", Kutani's complaint about the group date and the Ue reveal all land, apart from the tense issue above.
+#### Minor
+- `EVENT1/REN_C_11@00705` - で、よろしければ一緒に潮干狩りにでも……と思いまして…… (Io's polite invitation) - The chapter file labels this line "no portrait", but it is plainly Io speaking: it answers Kutani's "What's that got to do with shellfish?", and 00732 repeats it back to her. The English already reads as Io, so no text change is needed. If a speaker-dependent check (voice lint, name plate) ever keys off this label, treat it as Io. - keep: "So, if you'd like... / I thought we might go / clam digging together..."
+- `EVENT1/REN_C_11@009DB` - ほんとだ！結構、積もったんだな　ゆうべって…… (Kutani realises it snowed overnight) - "Last night, huh..." trails off a little vaguely. The beat is Kutani realising it snowed last night, which sets up "No wonder it's so cold" in 00A00. - "Whoa, you're right! It really / piled up. Did it snow last night...?"
+- `EVENT1/REN_C_11@012FB` - う、羽江が出る合コン……!? (punchline: little Ue at a group date) - The joke works. A tighter version would land the shock faster after Io's "chaperone" setup in 012D7. - "Ue... at a group date...!?" (or keep the current line; this is optional)
 
 ### Assessment
-`ok` - Io's and Kutani's voices hold steady and every comedy beat lands; only minor wording and tense polish remains.
+`ok` - Io stays gentle and courteous all chapter, as her off-duty style-reference row asks: shy pauses, "I'll be waiting", and the soft "Oh, stop it!" for やだぁ. Kutani stays relaxed and teasing (the thought in 00FA0 and the group-date gripe in 0119A both land). The seasonal invitations each hang together on their own, and the Ue chaperone setup pays off in the closing gag.

@@ -7,34 +7,20 @@ None.
 None.
 
 #### Minor
-- **EVENT1/N1@010B2, @01233, @01316 (Imari)**
-  - JP gist: わたしに決まってるじゃないですか ("Who else but me?", said with a polite tease).
-  - Problem: "It was me, obviously!" reads smug, which doesn't fit Imari's earnest, warm voice. It also repeats "of course" from the line before ("Why, of course..."). Fujina says the same "Me, obviously!" at @02240 and @02696, so the two voices sound alike here.
-  - Suggested EN: @010B2 / @01233 "Me! Who else would it be?"; @01316 "Me! Who else? Look, a gold medal!"
-- **EVENT1/N1@0082A (Tenmoku)**
-  - JP gist: ……一応、もらっておきますわ ("I'll accept it, I suppose").
-  - Problem: the contraction undercuts her haughty grande-dame tone. Her row asks for full forms when she poses.
-  - Suggested EN: "...I suppose I shall accept it."
-- **EVENT1/N1@0053A (Kouran)**
-  - JP gist: とてもとても大切にするある ("I'll treasure it very, very much").
-  - Problem: "I keep very, very precious!" has no object, so it sounds garbled rather than cutely broken.
-  - Suggested EN: "Xie xie, Kutani-sama! I keep it / very, very precious!"
-- **EVENT1/N1@047FD (Ai?)**
-  - JP gist: やる前から優勝は夷緒に決まっていた ("Io was sure to win before it even began").
-  - Problem: "Io had the victory decided" can read as if Io rigged the result.
-  - Suggested EN: "Though everyone knew Io would win / before it even began..."
-- **EVENT1/N1@03193 (Tadami)**
-  - JP gist: うちが優勝したんや ("I won!").
-  - Problem: "I won it!" is flat. It is her one boast in the chapter and carries none of her Kansai swagger.
-  - Suggested EN: "Yours truly took the prize!"
-- **EVENT1/N1@03D3D (Tenmoku)**
-  - JP gist: お客様は連日超満員ですわ ("our guests pack it out every day").
-  - Problem: "It's been packed full" is casual for her. It also loses お客様, the guests she likes to show off.
-  - Suggested EN: "...garden is finished. Our guests / pack it full every single day!"
+- `EVENT1/N1@009D4` - Io: きゃー, a squeal of delight on getting a gift she loves - In English "Eeek" usually reads as a scream of fright. That works against her happiest gift reaction. - `Eee! Thank you so much! I'll / treasure it forever!{wait}`
+- `EVENT1/N1@00AEA` - Ue: ありがとね, her third-tier, lukewarm thanks - "Thank youuu!" sounds more excited than her second-tier "Yaaay, thank you!", so the drop in enthusiasm is lost. - `Thanks!{wait}`
+- `EVENT1/N1@001D0` / `@001F8` (also Shino `@002BC`/`@002E6`, Seika `@003AB`/`@003D3`, Ai? `@00951`/`@00979`, Otoha? `@00C0A`/`@00C32`) - どうもありがとうございます (tier 2) and ありがとうございます (tier 3) - Both tiers are translated the same, "Thank you very much.", so the player can't tell from the line how much the gift was liked. - Keep tier 2 as "Thank you very much." and make tier 3 "Thank you."
+- `EVENT1/N1@004B6` (Fujina) / `@00725` (Kiyomizu) - わるいな…… - Both use "Much obliged...", which is Tadami's word for おおきに in this same chapter. That blurs three different voices. - Fujina: `Thanks, I owe you...{wait}`; Kiyomizu: `My thanks...{wait}`
+- `EVENT1/N1@0053A` - Kouran: とてもとても大切にするある - "I keep it very, very precious" is unclear, not just cute broken English. - `Xie xie, Kutani-sama! I / treasure it very, very much!{wait}`
+- `EVENT1/N1@01593` / `@01864` - Shino: いろんな方が参加して下さって…盛況でした - The comma splice reads as an error, not as her graceful voice. - `Kutani-sama, so many people took / part that the dance class was a / great success.{wait}` (the same fix for the music class)
+- `EVENT1/N1@03E7B` - Tenmoku boasting about the Tenmoku Gallery - "is a smash. There's a long line" uses casual wording and a contraction while she is posing. Her style row asks for full forms here. - `Kutani-sama! The Tenmoku Gallery / is a triumph. There is a long / line every single day!{wait}`
+- `EVENT1/N1@02AA2` - Kouran: 目が丸くなてた (everyone was wide-eyed) - "Everyone eyes go round!" is borderline hard to follow. - `Everyone eyes go big and round!{wait}`
+
+Checked and fine:
+- Every "who won?" exchange leads correctly into both of its branch replies. Imari's "Why, of course... / The winner was... this person." lets the joke fall flat on purpose, as the Japanese does.
+- Kiyomizu's kite (`@03A0F`) matches Ue's "Kiyomizu-san's kite" (`@05252`).
+- The running gags stay intact: Ai?'s odd taste (painting, fashion show, botanical garden, parasite museum, tea-stain readings), Tenmoku's vanity (the sinful-woman line and the beauty-is-a-sin callback), Agano's dating complaints, Fujina's sake, Tadami's profits, and Kiyomizu's "fu-- I mean, a rather effective drill".
+- Kouran keeps "I" as her subject and uses "Kouran" only where the Japanese does. Dropping "team" in her fishing-contest answer (`@02E8C`) is a sensible fix of a copy-paste in the Japanese.
 
 ### Assessment
-`ok`: no Critical or Important issues. The chapter is a set of gift reactions and proposal reports. The gift tiers rise and fall in the same order for each character, every voice matches its style-reference row, and the callbacks hold:
-- Kiyomizu's kite (@03A0F) is the kite Ue mentions at @05252.
-- Tenmoku's "sinful woman" (@03BCB) comes back at @03E02.
-- Agano refers to herself by name (@0430A, @0455D), as in the Japanese.
-- At @02E8C the English fixes the Japanese's leftover "team" (組) in the fishing-contest winner line.
+`ok` - I found no continuity breaks, wrong speakers or flattened beats. Every voice stays in character across the gift and report branches, and the remaining issues are minor wording fixes for the polish pass.

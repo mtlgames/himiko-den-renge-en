@@ -7,16 +7,18 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_05@06513` - JP: "why can you talk so smoothly for just that part~". Kutani's line is correct, but the stretched "parrrt" makes the punchline land on the least important word. The JP ～ only adds a whiny drawl. Suggested EN: `Why can you say THAT line / perfectly smooth!?{wait}`, or keep the current line with plain "part".
-- `EVENT1/FIE_C_05@067C7` - JP: "no, more importantly, cheer up quickly". Kogyoku's "Hurry and cheer up" sounds flat next to her firm, motherly "What good will moping do?" two lines earlier. Suggested EN: `No, never mind that. Now, let / me see you smile again.{wait}`
-- `EVENT1/FIE_C_05@06902` - JP: ありがと, a clipped "thanks". Kouran's broken speech goes neutral in her last line, though the soft ending still works. Optional: `Kutani-sama... thank you.` → `Kutani-sama... thanks you.` Only take this if it fits her established pattern; otherwise leave it.
-
-### Notes on the chapter as a whole
-- The running gag works. In @064DF Kouran suddenly speaks fluent, polite Japanese (ですわ, この香蘭というものがありながら) for the stock jealous-lover line. The EN gives her fluent, theatrical English there, then returns to broken English in @06538 ("This line / is classic bit, I must say it!"). That contrast is what Kutani reacts to in @06513, and it comes through. "Craaap!" followed by "Yesss!" keeps the beat of Kutani falling for the bit and Kouran gloating.
-- In the second scene (@065A5 onward), Kouran's broken English stays consistent ("Sorry I make you worry", "I okay now", "Kouran full of energy again!"), including her third-person "Kouran". The subject stays "I" as the style reference requires.
-- Kogyoku has no style-reference row, but she sounds the same throughout: formal and firm, but warm ("Very well. Let us see what we can do", "I shall return to my room").
-- Kutani is politely formal with Kogyoku ("Yes, that's right. So I was hoping...") and casual with Kouran ("...Hey.", "Cheer up, Kouran."). That fits the Japanese and the situation. The awkward "...Hey." and the flustered "I-I'll go too" keep the shy beat.
-- Continuity holds. The servant (portrait 47) reports that Kouran has shut herself in her room, the choice leads to Kogyoku, and Kogyoku explains to Kouran why Kutani is there in @06869. Nothing gives away a later reveal.
+- `EVENT1/FIE_C_05@06513`
+  - JP gist: なぜ、そこだけすらすらと話せるんだぁ～ ("Why can you rattle off *only that bit* fluently!?").
+  - Problem: this is the punchline to Kouran's suddenly perfect polite line. "say THAT line perfectly smooth" is ungrammatical, so it reads as if Kutani has picked up broken English. The joke works only if Kutani's English is clean, and the "only that bit" sense is weakened.
+  - Suggested EN: `How come THAT's the one line / you can say perfectly!?{wait}`
+- `EVENT1/FIE_C_05@065A5`
+  - JP gist: とりあえず、行くだけ行ってみるか ("well, I'll just go and try anyway").
+  - Problem: "I'll at least go and see" is a little stiff for Kutani's relaxed teen voice.
+  - Suggested EN: `Kouran's been down lately... Is / it okay to ask her out? Eh, / guess I'll try anyway.{wait}`
+- `EVENT1/FIE_C_05@0676D`
+  - JP gist: 香蘭、私です ("Kouran, it is I").
+  - Problem: Kogyoku is formal everywhere else in the chapter ("Very well", "I shall return to my room"). The contraction "it's me" and "you've" make this one line a bit more casual than the rest of her lines. It's a small dip, and a mother can soften in private, so the change is optional.
+  - Suggested EN: `Kouran, it is I. I hear you have / been out of sorts lately. What / good will moping do?{wait}`
 
 ### Assessment
-`ok` - Kouran's fluent/broken-speech gag, her voice, Kogyoku's warmth and the cheer-up beat all hold across the chapter; only three Minor polish items.
+`ok`: the voices hold up. Kouran's broken English is consistent, her one fluent "set-piece" line contrasts cleanly with it, Kogyoku stays a dignified mother, and Kutani is awkward in the right places ("...Hey."). The second scene (Kogyoku cheers Kouran up) follows on line by line, and its emotional close lands. The only issue worth fixing is the grammar in the gag's punchline at @06513.

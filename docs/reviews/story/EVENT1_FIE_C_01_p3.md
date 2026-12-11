@@ -6,25 +6,26 @@ None.
 #### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- `EVENT1/FIE_C_01@06C45` - 伊万里、そんな弱気でどうするんだよ ("Imari, what good does being so faint-hearted do?") - 弱気 means losing heart, not being gloomy. Imari has just said she may fall in battle, so Kutani should be pushing back against that resignation. "Gloomy" makes his reply sound like a remark on her mood. - `Imari, don't lose heart like that. / That's no way to talk.{wait}`
-- `EVENT1/FIE_C_01@0665D` / `@069D6` - うふふ…… / ふふふ (Imari's soft laugh) - "Hehe" sounds a little impish for Imari, who is earnest and shy in these two tender moments. Something softer fits her better. - `@0665D`: `*giggle*...{wait}` or `Heh...{wait}`; `@069D6`: `*giggle*{wait}`
-- `EVENT1/FIE_C_01@06545` - オレと伊万里の仲じゃないか ("aren't we close, you and me?") - The English ends on a question ("…are close, aren't we?"). The Japanese is Kutani confidently claiming they're close, and that sets up Imari's comeback "Close how, exactly!?". A flat statement would make the joke land harder. - `Aw, come on! It's you and me, / Imari! We're close!{wait}`
+#### Minor
+- `EVENT1/FIE_C_01@06C68` - いいえ……ごめんなさい…… replies to Kutani's "don't lose heart". "No... I'm sorry..." can read as Imari disagreeing with him, when she means "no, you're right". Suggested EN: `You're right... I'm sorry... But... no / matter what kind of parting / awaits...{wait}`
+- `EVENT1/FIE_C_01@065FD` - ええ、大丈夫ですけど is a light "yes, but why?". "Yes, I am free." is stiffer than Imari's warm, simple voice in a casual moment. Suggested EN: `Yes, I'm free. Why do you ask?{wait}`
+- `EVENT1/FIE_C_01@06E3F` (choice menu) - the three options use mixed punctuation. Option 1 is a statement with no full stop, and options 2 and 3 end in "?". The JP has no punctuation on 1 and 2. This is optional; if the menu convention allows, match the form of the three options. Suggested EN: `Let's go join everyone / Wanna go see some flowers? / Mind if I lie down next to you?` (unchanged apart from "see"), or leave it as is if the menus elsewhere follow the same pattern.
 
-### Continuity, voice and emotion notes
-None of these needs a fix.
-- **Public-embarrassment scene (`0651F`-`065A5`):** both jokes land. "Don't be so shy!" is answered by "I'm angry!", and "close" is answered by "Close how, exactly!?".
-- **Playboy scene (`0666F`-`06833`):**
-  - The kid's running gag keeps the glossary's "playboy" (`066E9`, `06766`).
-  - Imari's anger builds properly, from "Excuse me, Kutani-samaaa?" through "Well, are you!?" and "Then why are you so flustered!?" to "How awful!… a womanizer".
-  - Kutani's panic ("N-n-no way!", "Waaaah!!") matches his style-reference row.
-- **Sunset scene (`06881`-`06CE4`):**
-  - Imari's "doesn't sound much like you" (`0699F`) follows from Kutani's unusually poetic line before it, so the setup is kept.
-  - Her fear, the cold-night image and her wish to meet everyone again "even if it's only in a dream" keep the Japanese's weight. Nothing gives away an ending.
-- **Cheer-up scene (`06D0E`-`07168`):**
-  - "I put Imari in a bad mood last time" refers back to the earlier events.
-  - The three menu branches (join everyone / look at flowers / lie down beside her) each get a fitting reply: "not in the mood", "See? Pretty, right?" and "Do as you like… / Then don't mind if I do". Imari's listless, polite voice holds throughout.
-- **Voices across the chapter:** Kutani stays a relaxed modern teen. Imari stays sincere and polite with shy pauses, and turns sharper only when angry, as the Japanese does with かしら. The unnamed retainer (portrait 47) is suitably formal.
+### Continuity, voice and emotion notes (no action needed)
+- **Playboy scene:** the running "playboy" (じごろ) gag lands at 066E9 and is picked up again with "Mister Playboy" at 06766. Imari's mock outrage builds well: "Excuse me, Kutani-samaaa?", then "Well, are you!?", then "How awful!".
+- **"Close how, exactly!?" (0656C):** this works as a punchline to Kutani's "We're close!".
+- **Sunset scene:** Kutani's poetic line about the crows (06940) sets up Imari's "doesn't sound much like you" (0699F), and the setup survives.
+- **Imari's fears:** her talk of fear, running away, cold nights and the mornings after (06ACB to 06B36) builds as it should. "Even if it's only in a dream" (06C95) keeps its foreshadowing weight without giving anything away.
+- **"Smooth things over" scene:** "I put Imari in a bad mood last time" (06D0E) correctly calls back to the earlier angry scene.
+- **The three choice branches:** each one follows on from its option:
+  - "Are you sulking?" ends with her saying she just wants to be alone.
+  - In the flowers branch, "See? Pretty, right?" ends with "...Could you leave me alone?" and Kutani's aside "(She's really not bouncing back...)".
+  - "Mind if I lie down next to you?" leads to "Do as you like...", then "Then don't mind if I do." That branch is the one that lifts her mood, ending with "(Looks like she's pulled herself together.)".
+- **Voices:**
+  - Kutani stays casual and teenage throughout ("Aw, come on!", "Waaah!", "Okay, quit mumbling to yourself... Let's go!").
+  - Imari stays sincere and simple, with shy pauses.
+  - The kid (portrait 4D) is cheeky and colloquial.
+  - The retainer (portrait 47) is suitably formal.
 
 ### Assessment
-`ok` - The chapter reads in order, both voices hold, and the comic and sentimental beats keep their force; only small wording polish remains.
+`ok` - Continuity, the branch logic, the playboy gag and the quiet sunset scene all hold up across the chapter, and only the three Minor polish items above remain.

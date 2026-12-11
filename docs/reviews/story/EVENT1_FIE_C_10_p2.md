@@ -7,30 +7,21 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_10@03E76` - ……はい (a meek "yes" after Ai asks if he's really taking it to heart) - The joke is that Kutani gets caught out and answers like a scolded schoolboy. "...I am." reads like a calm, sincere reply, so the comic deflation is lost. - `...Yes, ma'am.{wait}`
-- `EVENT1/FIE_C_10@04055` - 今日は亜衣さんを誘ってみよう (Kutani talking to himself) - "let's try" sounds like he is addressing other people, and the line is stiffer than his other monologue openers (03C65 "Guess I'll go ask Ai-san out."). - `Think I'll try asking Ai-san / out today.{wait}`
-- `EVENT1/FIE_C_10@0491D` - それって、オレの話？ (he jokes that the topic must be him) - "You mean, me?" is awkward, and his cocky joke comes out flat. - `What makes a man attractive? / Talking about me, huh?{wait}`
-- `EVENT1/FIE_C_10@04FF6` - ああ、そうだね (stalling as he thinks where to take her) - "Oh, right." reads as if he had forgotten the date, not as if he is picking a spot. - `Let's see... How about we head / down by the river today?{wait}`
-- `EVENT1/FIE_C_10@058E1` - そうなんですよ / なんだか疲れちゃって (Ai drops her formality: なんですよ, ちゃって) - This is the one moment in the chapter where Ai lets her guard down. "That is right. I have just been feeling rather tired." keeps her stiff on-duty register and flattens the softening. Keep it free of contractions, but make it looser and more tired. - `It is... I have just been so / tired, somehow.{wait}`
-- `EVENT1/FIE_C_10@03FE5` - さ、さすがは九峪様 (she is impressed despite herself) - "What wisdom" is fine. "As expected of" lands closer to さすが and to her formal admiration. - `A-as expected of Kutani-sama. I, / Ai of the Munakata, am deeply / impressed.{wait}` (optional)
+- `EVENT1/FIE_C_10@04F95` - 私がどうかしましたか？ (Ai has just overheard Kutani say her name in his "go ask Ai-san out" line, 04F6D) - "Did you want something with me" drops the overheard-name beat, so her arriving on cue loses its point. - "Did someone mention me, Kutani-sama?"
+- `EVENT1/FIE_C_10@04E17` - だから！ 人がどう思っているのかを… - "Like I said!" points back to something he never said; the line before was only "So even if I give my opinion...". Here だから is an emphatic "look". - "Look! I don't think / anybody else gets to decide what / a person thinks."
+- `EVENT1/FIE_C_10@03E76` - ……はい (Kutani, cornered by "Are you truly taking this to heart?") - "...I am." sounds assured. The JP is a meek, scolded "yes", which is the comic beat. - "...Yes, ma'am."
+- `EVENT1/FIE_C_10@0428F` - 特に深い意味は…… - "No deep meaning or anything..." is a stiff calque for Kutani's panicked backpedal. - "N-nothing really... I didn't / mean anything by it..."
+- `EVENT1/FIE_C_10@03CF7` - 私の趣味の易棒 - the "hobby" (趣味) setup is dropped here. Kutani's aside at 03E2C ("When it comes to her fortune-telling hobby") echoes it, and 03DCA's "You're into" only half carries it. - "Yes! Just now, the divination / stick from my fortune-telling / hobby suddenly snapped..."
 
-### Notes on the chapter as a whole (no action needed)
-- **Callbacks hold:**
-  - Io's "you never pick a side" (03BE7) comes back with the same wording at 04EA4.
-  - "Age does not matter in love" (04616 / 047E6) is worded the same in both branches.
-  - "Last time I put her in a bad mood" (05174) leads straight into "I got on Ai-san's bad side last time" (05576).
-  - Ai's odd tastes stay consistent across scenes: weird food, graveyards, bugs, Takatora.
-- **Jokes survive:**
-  - The すばらしい/すさまじい pun is kept as "wonderful" / "woeful" (04BBA).
-  - "I'm! Telling! You!" (0480E) works.
-  - The "Just kidding" line followed by Ai's earnest awe (03FB5 → 03FE5) lands.
-  - The Kutani-gets-told-off escalation in the scolding scene (053D5 → 0545A) builds well.
-- **Voices:**
-  - Ai is formal throughout, without contractions, and she switches correctly to a curt "Fine." and "Silence!" with her sisters.
-  - Io is soft-polite with Kutani and casual with her sister.
-  - Ue's stretched vowels are kept.
-  - Kutani stays relaxed and modern.
-- "Puppet master behind the Himiko" (0412B) uses Himiko as the general title for a hypothetical future queen. It names no candidate, so it gives nothing away.
+What already works across the chapter:
+- Ai's formal, no-contraction voice holds in every scene, including her odd tastes (sea slugs, graveyards, moths) and her Takatora fandom.
+- The callbacks are kept:
+  - "age does not matter in love" (04616 / 047E6)
+  - "never pick a side" (03BE7 / 04EA4)
+  - "Taking it out on him" (0549D echoes the choice text)
+  - "And what am I, really?" (0438C picks up "but really...!" from the choice)
+- The wonderful/woeful pun (04BBA) survives.
+- The comic beats land: "Just kidding" followed by "deeply impressed", and Io's muscles leading to "girls like Io".
 
 ### Assessment
-`ok` - Continuity, callbacks and voices hold across all branches; the only problems are Minor wording polish.
+`ok`: there are no continuity breaks, and voices and gags hold through all branches. The five notes above are Minor polish only.

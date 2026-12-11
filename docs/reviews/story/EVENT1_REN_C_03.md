@@ -5,21 +5,21 @@ None.
 #### Important
 None.
 
-These are separate seasonal scenes with no plot thread between them, and each one holds together. The comic beats keep their punchlines:
-- The cleaning offer goes from "Shall I help you?" to "on second thought" to "Figured..." and then her lecture.
-- The 20% more serious face.
-- Her "From the sidelines... you say?" echoes his line.
-- Her "'Well, I dunno'...? Kutani-sama!" echoes his line.
-- She turns down the kotatsu with a flat "No, thank you...", and he whines back "Seikaaa...".
-- Asari soup becomes the clam-digging invitation.
-
-Seika stays regal and never uses a contraction. Kutani stays a relaxed, modern teen all chapter. Glossary terms are correct (Messenger of the Gods, commander, Kukone, Yamatai), and nothing gives the story away early.
-
 #### Minor
-- EVENT1/REN_C_03@007FD - そうですよねぇ, a warm, gushing "I know, right": Seika happily chatting about soup. - "Quite so..." is stiffer than this cozy moment and the stretched ねぇ. - "Yes, exactly... Shijimi clams make a slightly better broth, but to eat, it simply must be asari..."
-- EVENT1/REN_C_03@00955 - わかったよ / 都合をつけていくよ - "I'll make time and go" reads a little literal for Kutani. - "Got it. I'll make time for it."
-- EVENT1/REN_C_03@00BC6 - 本当？やったね / じゃぁ、都合つけていくよ - same stiffness as @00955. - "Really? All right! Then I'll make time for it."
-- EVENT1/REN_C_03@00833 - アサリの味噌汁 - after two lines naming asari against shijimi, switching to the general "Clam miso soup" blurs the point a little. - "Asari miso soup just feels so homey, y'know?"
+- `EVENT1/REN_C_03@005A9` - JP: やっぱり…… (Kutani repeats Seika's やっぱり from `@00580`) - problem: in the Japanese, Kutani's deflated "やっぱり" echoes Seika's "いいえ、やっぱり". The English has her say "on second thought" and him say "Figured...", so the echo is lost. The joke still works. - suggested EN: `Second thoughts, huh...{wait}`, or keep "Figured..." and accept the small loss.
+- `EVENT1/REN_C_03@00FAA` - JP: かげながら応援してる - problem: "from the sidelines" works, and the echo in `@00FD4` is kept. But かげながら means "quietly, from out of sight", and that sharpens Seika's comeback about the Messenger of the Gods. Optional. - suggested EN: `I see. Well, good luck. I'll be / rooting for you from behind / the scenes.{wait}`, with `@00FD4` changed to `From behind the scenes... you say?{wait}`.
 
 ### Assessment
-`ok`: no continuity, voice or emotional breaks. Seika and Kutani keep their voices throughout, and every comic beat lands.
+`ok`: the chapter reads cleanly in story order.
+- **Seika's voice:** it holds throughout. She never uses contractions, she keeps her prim formality ("is it not?", "I shall be waiting"), and her occasional scolding stays in character (the cleaning line, the field hospital).
+- **Kutani's voice:** he stays a relaxed modern teen all chapter.
+- **Callbacks and running jokes:** every one lands. These are:
+  - the year-end cleaning reversal
+  - the kotatsu stretch ("baaad" / "tooo" / "Seikaaa")
+  - "IT IS that serious!"
+  - the "Well, I dunno" echo
+  - "twenty percent more serious"
+  - the "convenient" pickup
+- **Seasonal scenes:** each one is self-contained and continuous within itself.
+- **Glossary terms:** "Messenger of the Gods", Kukone, Yamatai, commander and Kyushu are all used correctly.
+- **Spoilers:** none.

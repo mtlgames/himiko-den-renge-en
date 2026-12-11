@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,11 +6,11 @@ None.
 None.
 
 #### Minor
-- `EVENT1/B_07@000EE` - おっちゃんたち ("old guys / uncles", plural) - "mister" is singular, but "whatcha guys" in the same line is plural, so the line mixes the two. "Mister" also takes the sting out of おっちゃん. Kutani's comeback in @0010A is that he is being called old. The kid's word should therefore sound older than "mister" so that "big bro" lands as the correction. - `Hey, hey, old-timers, whatcha doin'?{wait}` (and keep @0010A in step, below)
-- `EVENT1/B_07@0010A` - おっちゃんじゃなくて、お兄さん！ - This must match whatever the kid says in @000EE. If @000EE changes, change this to match. - `Not "old-timers"--"big bro"!{wait}A baby wyvern was caught in a / trap, so we let it go.{wait}` (or, if "mister" stays: `Not "mister"--"big brother"!` with @000EE reading `Hey, hey, mister, whatcha doin'?`)
+- EVENT1/B_07@000EE / @0010A - おっちゃんたち → "not おっちゃん, お兄さん!" - The joke still works. A kid would more naturally say "mister" or "old man" than "old-timers", and the comeback would land a little cleaner with it. This is optional. Suggested EN: "Hey, hey, misters, / whatcha doin'?" / "Not "mister"--"big bro"!{wait}A baby wyvern was caught / in a trap, so we let it go.{wait}". Keeping the current pair is also fine.
 
 ### Assessment
-`ok` - No Critical or Important issues:
-- **Story:** The chapter moves cleanly from the trapped baby wyvern to the kid's rumor of a reward to the reveal that the commander is a "foodie" who eats baby wyverns. Kutani's closing question sets up the coming battle.
-- **Kutani's voice:** He stays a relaxed modern teen throughout. His "Eatin'!?" echoes the kid's own word, which keeps his outrage strong.
-- **The kid:** The kid's slangy voice holds steady from start to finish. The only weak spot is the "mister"/"big bro" joke covered above, and it still works.
+`ok` - The chapter reads clearly from start to finish.
+
+- **Kutani's voice:** He stays in character throughout: kind to the wyvern, a little indignant at being called "old-timers", and appalled at the end ("Eatin'!?" picks up the kid's word, just as 食いもんだってえ？ does).
+- **Plot setup:** The trap leads to the reward, the reward leads to the commander being a foodie, and that leads to Kutani's closing line. This sets up the Kukone commander cleanly, and the shift from a comic tone to disgust keeps the same force as the Japanese.
+- **Portrait 47:** This speaker only has two neutral lines, so there is no character voice to drift.

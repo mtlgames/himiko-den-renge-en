@@ -7,11 +7,26 @@ None.
 None.
 
 #### Minor
-- EVENT2/N3@0587D, @062B4, @066EA, @06736, @06695 - お菓子作り教室 / コンテスト - Io's tea-party lines (@05FD9, @06033) call the same お菓子 "sweets", but these lines call it "candy". To a player, "candy-making" means boiled sugar, while the JP means sweets in general. The term changes from one report to the next. - Use "sweets" everywhere: "The sweets-making class was a huge hit with the moms and kids!" / "the sweets-making contest was the best!" / "And the sweets were super yummy!"
-- EVENT2/N3@07864 (Tenmoku) - ふっ！当然ね!! - "Heh! Naturally!!" is almost the same as Fujina's "Hah! Naturally!" (@07782), and both come from the same winner-reaction pool. Tenmoku's grande-dame vanity flattens into Fujina's swagger. - "Hmph! But of course!!"
-- EVENT2/N3@077DB (Tadami) - うちはやったでぇ！ - "I pulled it off, y'know!" is acceptable, but the Kansai うち/でぇ flavour is thin next to her other lines. - "Heh, I done it, y'know!" or "I went an' did it!"
-- EVENT2/N3@07742 (Seika) - こんなものね - "Well, that was simple enough." works, but it is a little wordy for her clipped regal dismissal. - "This much is only to be expected."
-- EVENT2/N3@05A27 (Ai?) - 私の大好物を珍味として気に入って下さいましたわ - The gag is that people treated her favourite food as an odd delicacy. "took to my favorite food as an exotic delicacy" says it, but the joke lands softly. - "Everyone enjoyed my favorite food as a rare delicacy!"
+- `EVENT2/N3@05B12` - "for some reason, children are scared and cry, I hear" - "the children are / said to cry in fear" is stiff, and the passive weakens the deadpan joke. Suggested: `Kutani-sama! A great many people / have been visiting the botanical / garden...{wait}Though for some reason, / I hear the children / cry in fear.{wait}`
+- `EVENT2/N3@05A27` - "everyone took to my favorite food as a rare delicacy" - "enjoyed my favorite food as a rare delicacy" reads awkwardly, and the joke (her favourite food is something odd) lands softly. Suggested: `Everyone took a liking to my / favorite food as an exotic / delicacy!{wait}`
+- `EVENT2/N3@05DA8` - やはり ("just as I expected") - "once again" makes it a repeat report and drops her smug "I knew it". Suggested: `Kutani-sama! Just as I thought, / the fortune-telling class was a / great success!!{wait}`
+- `EVENT2/N3@07742` - Seika, こんなものね - "This much is only to be expected." works but is wordy for a curt, regal shrug. Suggested: `Well, this is only to be / expected.{wait}` or `Naturally.{wait}`
+- `EVENT2/N3@077BE` - Kouran, 香蘭、やたっ！ - "Kouran did it!" keeps the third person but loses the broken flavour of やたっ. Optional: `Kouran do it!{wait}`. Only take this if it fits the house's Kouran lines elsewhere; the style row also allows "I did it!".
+- A note for the controller, not a translation fault: Io's lines in this chapter (all 九峪さま, わたし, ～ですよ, "not ladylike") are her soft, polite private register, not the gruff on-duty voice the style row leads with. The English follows the Japanese and stays consistent all chapter. The style-reference row could say that her town-event reports use the soft register too, so future reviewers don't flag it.
+
+Continuity checks that passed:
+- 05B63 (Io's strength-contest win was "a foregone conclusion") sets up her winner lines 0790C and 0794B ("isn't ladylike"), and the callback holds.
+- Agano's third-person self-reference (058C3) is kept.
+- Ue's Ginjiro callback (0656A) is intact.
+- Each "who won?" exchange from Kutani gets an answer that fits.
+
+Voices match their style rows:
+- Oribe: ぜ → "y'know", "'cause".
+- Atago: bright, "Kutani-samaaa" where サマ～ appears.
+- Ue: stretched vowels; plain "Kutani-sama" exactly where the Japanese drops the ぁ.
+- Tenmoku: theatrical vanity.
+- Tadami: Kansai.
+- Shino: demure "Um...".
 
 ### Assessment
-`ok` - The town-event reports keep each voice consistent: Ai's formal courtesy and odd taste, Io's soft "not ladylike" gag about her strength, Ue's stretched vowels, Oribe's rough "Kutani", Atago's clumsy bounce. The running gags carry across speakers (the botanical garden that makes children cry, Ai's rejected art, the nap spot taken in the park). The "who won?" exchanges also connect correctly. Only polish items remain.
+`ok` - Continuity, voices and comic beats hold throughout. There are no Critical or Important issues, only phrasing nits for the polish pass.

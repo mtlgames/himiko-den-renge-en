@@ -6,40 +6,32 @@ None.
 #### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- **EVENT1/N0@046D3**
-  - JP gist: "The dragonfolk!? Then could that woman be Fujina!?"
-  - Problem: Fujina gave her name three lines earlier ("The name's Fujina. The next queen."), so the English makes Kyo sound as if he wasn't listening. His point is that she is *the* Fujina, the lost royal the dragonfolk took in.
-  - Suggested EN: `The dragonfolk!? Then that woman... / she's THAT Fujina!?{wait}`
-- **EVENT1/N0@04B82**
-  - JP gist: "Well... fine. She's royalty, so we'll welcome her as one of us."
-  - Problem: the English switches from "She's" to "you" in the same box, which reads like a slip.
-  - Suggested EN: `Well... fine. You're royalty, / after all. We'll welcome you as / one of us.{wait}`
-- **EVENT1/N0@0321B**
-  - JP gist: "Weighing your strength against your opponent's and backing down when you can... you seem able to do that much..."
-  - Problem: "You can weigh..." followed by "You seem capable of that much" says the same thing twice, so Tokano's backhanded compliment loses its shape.
-  - Suggested EN: `Weighing your strength against / an opponent's and backing down / when you should...{wait}You seem capable of that much, / at least...{wait}`
-- **EVENT1/N0@03BF8**
-  - JP gist: 少しはお役に立てるでしょう, a modest "I should be of some small use."
-  - Problem: "I shall be of some use" sounds like a pledge. Hanabi is still being modest here, before her identity comes out.
-  - Suggested EN: `I can use sorcery and gather / word from allies everywhere. I / should be of some small help.{wait}`
-- **EVENT1/N0@05FED**
-  - JP gist: はい？ (Kutani, caught off guard).
-  - Problem: "Pardon?" is too stiff for Kutani; his style-reference row says he is never stiff.
-  - Suggested EN: `Come again?{wait}`
+#### Minor
+- **EVENT1/N0@03486 / @03502** - Kiyomizu runs a gag on 思ったより ("than expected") - Kutani's complaint quotes the whole phrase, and Kiyomizu's comeback puts no stress on "than we expected", so the jab is soft. Kutani's "She's sooo not cute!" lands harder if both lines hit the same words.
+  - @03486: "Aren't you leaning kinda hard on the 'than I expected' part?"
+  - @03502: "Yes. 'Than we expected.'"
+- **EVENT1/N0@050BF / @05101** - Kutani does a Kyojin no Hoshi parody (aim for the star, as a father would) and Tadami answers in role: うん！父ちゃん!! - In English, nothing in Kutani's line casts him as a father, so "Yes, Pops!!" comes from nowhere. Her follow-up, "no idea what any of that was about", saves the beat, but it can be set up better. Suggested EN: "...March on with me, kid!{wait}Reach for that star... the star of the queen!"
+- **EVENT1/N0@072FF** - Imari hands over her favourite feather charm (差し上げます) - "I present this to you" is stiff and ceremonial for Imari, who is sincere and uses simple words. Suggested EN: "This is for you, Kutani-sama. Please take good care of it."
+- **EVENT1/N0@058F7** - Kouran: やるたらやる！ - "You do it, you do!" is hard to read as "when I say do it, you do it". Suggested EN: "I say do, you do! I give order, please!"
+- **EVENT1/N0@03BB7** - Kyo cuts in eagerly: あ、あのさあのさ - "S-so, um, um" reads as nervous, but this is Kyo's bratty "hey, listen" interruption. Suggested EN: "Hey, hey, listen! So, like we were saying, you'll help us out too, right?"
+- **EVENT1/N0@0460E** - 次期女王の候補 - "candidate for next queen" is missing an article and reads awkwardly. Suggested EN: "You're not the only candidate for queen. We've got a few of them right here."
+- **EVENT1/N0@05EDB** - オレの、勝ちだぁ！ said after the fight - "I wiiin!" sounds like a claim made mid-fight, not a victory cry. Suggested EN: "I wooon!"
+- **EVENT1/N0@05F98** - the "two of them" setup for Tokano's "Not two. Three." - The setup is kept but the wording is clunky. Suggested EN: "So the Yamatai army gets to keep the two of them, Tone and Tonami, right?"
+- **EVENT1/N0@0508D** - でも、そういう話やったら - Two "but"s in one line. Suggested EN: "Well, if that's how it is... hard work ain't my thing, but I'll give it my all!"
+- **Tooling note, not an English problem:**
+  - Lines @04C2C-@04D80 and @04DCD are labelled speaker "Kyo", but they are Tadami before she gives her name. The English rightly reads as Tadami: Kansai speech, "Chief", and Kutani's "She sure can talk".
+  - @05E02 (わし, flirting with Agano) is labelled "Takatora?", but the speaker is unlikely to be the formal officer.
+  - @0441F (the join message) is labelled "Ue".
+  - The portrait-to-speaker mapping should be checked so later reviewers aren't misled.
 
-**Not a translation issue, for the controller to check:** EVENT1/N0@04C2C–04DCD are labelled speaker `Kyo`, but they are Tadami's Kansai sales pitch before she gives her name. The English already fits Tadami's voice ("Chief", "ain't", "y'know"). If the engine shows a name box for that speaker id, check it in a warp to her scene.
-
-Everything else holds up across the chapter:
-- **Continuity:** the Hanabi/Seika introduction runs in two versions (Imari/Shino bring her, or the three sisters do), and each stays consistent. Seika's "As you know" matches the line where she has already heard Kutani is the Messenger, and only one version of her introduction has it. Kutani's request at the end of the Tokano scene still says "the two of them", which sets up her "Not two. Three."
-- **Voices:**
-  - Fujina stays swaggering, with the "graciously" joke carried through.
-  - Tadami keeps her hustler voice, and the "Yes, Pops!!" parody still lands.
-  - Kouran's broken English follows her style row.
-  - Ue's stretched vowels are kept.
-  - Kiyomizu stays clipped. Her "Sooner than we expected," jab and Kutani's "she's sooo not cute!" both land.
-- **Emotion:** Iga's death and Tadami's parents (killed by Chosa) are told with enough weight. The comedy beats land: Agano's "WHAT DID YOU SAAAY!?" and Fujina offering a drink.
-- **Reveals:** no line calls any candidate "the Himiko".
+Checked and fine:
+- **Seika:** her Hanabi alias holds until Kiyomizu names her. Kyo's "As you know" appears only in the route where she has already heard of the Messenger.
+- **Callbacks:**
+  - Tokano's "all show and no substance" matches in both branches.
+  - "Not two. Three." pays off.
+  - Fujina's "Be grateful" returns as the punchline of her join line.
+  - Tadami's "day after tomorrow turns into tomorrow" sales pitch works.
+- **Voices:** Fujina, Kouran, Tadami, Ue, Agano and Kinose stay consistent all chapter.
 
 ### Assessment
-`ok`: no Critical or Important issues. Continuity holds across the alternate versions of the scenes, voices stay consistent, and the emotional and comic beats come through.
+`ok` - Continuity, voices and comic beats hold across the whole chapter; only small wording polish remains.

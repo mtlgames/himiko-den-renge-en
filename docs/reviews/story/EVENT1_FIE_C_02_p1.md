@@ -1,5 +1,4 @@
 ### Issues
-
 #### Critical
 None.
 
@@ -7,17 +6,20 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_02@00B77` - 帰る、か (Kutani thinking about going back to his own world) - The line before it is Shino's "so I'll take my leave for today", so "Going home, huh..." reads as Kutani remarking that *she* is going home. The JP is about his own return, which the scene has been building up since `0093C`. - "Me... going home, huh..."
-- `EVENT1/FIE_C_02@02759` - 親しみさえ感じてしまいますね (feeling close to him, with てしまう carrying a sheepish "I can't help it") - The EN "I even feel a sort of closeness to you" has no apologetic tone. Kutani's next line, `0278B` "There's no need to sound so sorry about it", then has nothing to answer except her apology two exchanges earlier. - "I see... Thinking of it that way, I can't help feeling close to you, Kutani-sama... if that isn't too forward."
-- `EVENT1/FIE_C_02@017BD` - どうしてそれを？ ("how do you know that?") - "Who told you?" adds a question the JP doesn't ask, and the two questions repeat each other. - "Oh! How did you know about that?"
-
-Checked and fine:
-- The New Year three-way choice (`00697`) leads into the right branch openings: the warm prayer reply, "First of all, we must restore Yamatai", and the cold "So that's the kind of man you are".
-- The "Gallivanting" back-and-forth keeps its comic repetition.
-- The King Game timing works: Shino cuts in with "I'm the King!" and Kutani's "...gets to give orders" completes his own sentence across the interruption.
-- Kutani's casual voice holds throughout ("C'mon", "gonna", "Aw, man").
-- Shino stays gentle and polite. The scenes where she is sad, wants to quit as a candidate, or tells him his kindness is false keep their weight.
-- Nothing gives a later reveal away. `033C5` "Whether you become queen or not" stays neutral.
+- `EVENT1/FIE_C_02@01F2C` and `@0212B`: 思い切り羽を伸ばそう means "let's really relax and unwind". In English, "spread our wings" means venturing out or becoming independent, so the line borrows the Japanese idiom with the wrong meaning. The same phrase appears in both the good-date and great-date branches. Suggested EN: "Alright, today let's really kick back and have fun." / "Really? That's great. / Alright, today let's really / let loose."
+- `EVENT1/FIE_C_02@00662`: 人にものを尋ねるときはまず自分から means "when you ask someone something, you go first". "Answer it yourself first" sounds as if Kutani should answer his own question, which blunts Shino's gentle teasing. Suggested EN: "Yes. When you ask someone / something, it's only polite / to go first yourself."
+- `EVENT1/FIE_C_02@013C3`: ああ……かえって……ひどくなってしまったわ is "oh dear, it only got worse". "He's only made it worse" has polite Shino calling Kutani "he" while he is right there, which comes across as cold. Suggested EN: "Oh dear... It's only... gotten / worse...{wait}"
+- `EVENT1/FIE_C_02@0355B`: それは……そんなの わかりません is Shino's helpless "I don't know!" at the peak of the "false kindness" scene. "I couldn't say" is cool and evasive, which weakens the beat. Suggested EN: "That's... I don't know...{wait}"
+- `EVENT1/FIE_C_02@01287`: オレたちの分もさ……遊んでもらわなくっちゃな means the kids should play for the childhood Kutani and Shino missed. "Play enough for us too" is a little unclear. Suggested EN: "They'll have to play for the / both of us, too...{wait}"
 
 ### Assessment
-`ok`: there are no Critical or Important issues. The chapter reads smoothly scene by scene, and the two continuity slips above are small enough for the polish pass.
+`ok`: there are no Critical or Important issues.
+
+All the branches follow on cleanly:
+- **New Year:** after each of the three choices, Shino's reaction matches the answer picked.
+- **The "gallivanting" gag:** it lands all three times.
+- **The "didn't catch that" beat:** "Huh? What was that?" works.
+- **The callback at `@02759`:** the added "forgive me" sets up Kutani's "no need to sound so sorry" in the next line.
+- **The King Game:** the interleaved lines play well.
+
+Shino stays gentle, polite and quietly hurt across the cool-off scenes, and Kutani stays a casual teen. Suzu is terse in her two lines. Nothing names a candidate as the future queen: the line at `@033C5` stays neutral.

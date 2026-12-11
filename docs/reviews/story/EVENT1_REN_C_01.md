@@ -6,26 +6,24 @@ None.
 #### Important
 None.
 
-This chapter is a set of separate seasonal invitations, not one running story. Each mini-scene holds together, Imari sounds the same throughout and Kutani sounds the same throughout, and all the comic beats still land:
-- the "Meteorological Agency" exaggeration and Imari's "meteoro-what...?"
-- the carload-of-families gag, answered by Imari's silent "..." before she carries on
-- the old-man voice gag and the Kotatsu-kun line, with "There you go again!"
-- "Hooorses?"
-- Agano answering "That's riiight!" for the shy Imari
-
 #### Minor
-- **EVENT1/REN_C_01@0047D** – JP: お暇なときは / わたしのところに / お立ち寄り下さい ("when you're free, drop by my place").
-  - Problem: "stop by my place" sounds like a modern dating line and breaks the pattern of the sister lines 003CA and 00419 ("stop by and see me").
-  - Suggested EN: `When you have some free time, / please stop by and see me.{wait}`
-- **EVENT1/REN_C_01@00C56** – JP: この寒いのに元気だのぉ (Kutani putting on an old-man voice).
-  - Problem: "aren't ye" sounds more like a pirate than an old man. Imari's next line ("talking like some old man") needs the voice to read clearly as elderly.
-  - Suggested EN: `Ohh, Imari. Full of pep in this / cold, aren't you, young'un?{wait}`
-- **EVENT1/REN_C_01@0121C** – JP: そう言われても急には…… ("even if you put it that way, all of a sudden...").
-  - Problem: "Even if you ask me that out of nowhere..." is literal and awkward for Kutani's relaxed voice.
-  - Suggested EN: `I can't think of any off the / top of my head...{wait}`
-- **EVENT1/REN_C_01@005D5** – JP: がんばらなくっちゃな.
-  - Problem: "Guess I'd better get to work" is a little flat after Imari's hope for a peaceful spring. The JP is about effort toward that goal.
-  - Suggested EN: `Guess I'd better give it my all, / then.{wait}`
+- `EVENT1/REN_C_01@00F6E` - firewood is low, so she's going to gather some; ご一緒にいかがですか - "Want to come along?" is too casual for Imari's plain polite speech. Elsewhere in the chapter the same JP phrase becomes "Would you like to join me?" (@00B1E) and "Would you like to come with me?" (@009A4). - `Kutani-sama, we're low on / firewood, so I'm off to gather / some. Would you like to come along?{wait}`
+- `EVENT1/REN_C_01@005EC` - 戦勝祈願の意味でも / 初詣に行きませんか - "As a prayer for victory, too..." reads as a fragment hanging off the line before it. - `Oh, I know, Kutani-sama!{wait}We could pray for victory, too... / Would you make the New Year's / shrine visit with me?{wait}`
+- `EVENT1/REN_C_01@011CF` - Kutani repeats her words 気軽に楽しめる遊び back to her. Imari's line just before (@01188) says "easy, fun games", but his echo rewords it as "A casual game you can all enjoy", so the echo is lost. - `Easy, fun games... / huh.{wait}`
+- `EVENT1/REN_C_01@00A94` - Agano suddenly answers そうで～す！ in Imari's summer-festival invitation. The JP doesn't introduce her either, so this is faithful. The EN works: the stretched vowels show it's Agano and fit her breezy voice. No change needed. Logged in case visual QA finds that the portrait belongs to someone else.
+
+Notes on what works:
+- The chapter is a set of separate seasonal invitations, and each one holds together on its own.
+- Imari sounds the same throughout: sincere, polite, a little shy ("...Kutani-sama", "I'll be waiting for you").
+- Kutani stays a relaxed modern teen.
+- The comic beats land:
+  - the Meteorological Agency joke and Imari's "The meteoro-what...?"
+  - the carload-of-families joke and Imari's silent "..."
+  - Kutani's old-man act ("young'un") and her "Why are you talking like some old man?"
+  - "Kotatsu-kun" and "There you go again!"
+  - the hawk-catching mix-up
+- The quieter beat at the orphanage (@01068) keeps its weight.
+- Nothing reveals later plot early, and no one is called the Himiko.
 
 ### Assessment
-`ok`: no Critical or Important issues. Each invitation scene is coherent, Imari and Kutani each keep a consistent voice, and every comic beat survives.
+`ok` - Voices, continuity and the comic beats all hold up across the chapter; only small wording polish remains.

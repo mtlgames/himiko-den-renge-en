@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,17 +7,17 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_06@03B5B` - あっ、やっぱり？ ("ah, I figured"): Tadami admits she was fishing for a reward and that she expected the refusal. "Aw, no dice, huh?" loses the "figured as much" sense. It also repeats almost word for word at @03D35 ("Tch, no dice, huh."), so the second scene's punchline sounds recycled. Suggested EN: `Heh, figured as much?{wait}`
-- `EVENT1/FIE_C_06@03FE4` - アカン、九峪はんの声がしてきた / もううちも終わりやな: in the smoke, Tadami thinks she is imagining his voice because she is dying. "Oh no, I'm hearin' Kutani-han's voice" can be read as "oh no, he's here to scold me", which weakens the next line ("The real you?"). Suggested EN: `Now I'm hearin' Kutani-han's voice... / This is it for me, ain't it...{wait}`
-- `EVENT1/FIE_C_06@068CE` - あ、ああ / ……ごめん: "Ah, r-right... ...Sorry." has two ellipses in a row, which reads like a typo on screen. Suggested EN: `Ah, r-right... Sorry.{wait}`
-- `EVENT1/FIE_C_06@06BBB` - まあ、がんばってな: this comes after her lecture on buying girls clothes. It is a teasing send-off, and "Well, give it your best." is flat for her. Suggested EN: `Well, good luck with that.{wait}`
+- `EVENT1/FIE_C_06@04106` - 不景気な顔にしたのは どこのお人や ("who put that gloomy, bad-business face on me?"). The pun is on 不景気な顔 from @040E7. "Who made business bad?" sounds like Tadami is blaming Kutani for the army's money, but she means he soured her mood: her next complaint (@04182) is about him asking girls out. Suggested EN: `And who d'ya think / put that face on me?`
+- `EVENT1/FIE_C_06@05AC7` - 考えませんて！ ("I don't think that!"). "I do not!" is stiff and formal for Tadami's Kansai voice in the middle of a comedy exchange. Suggested EN: `Nobody does! Kutani-han, ain't ya / just starvin' or somethin'?`
+- `EVENT1/FIE_C_06@03C53` - そんな！ ("that's not it!"). Kutani is protesting that he didn't mean she looks childish, but "No way!" can read as a flat denial of something else. Suggested EN: `That's not it! It's 'cause I like that / innocent face of yours, / Tadami...`
 
 ### Assessment
-`ok`: There are no continuity breaks, wrong speakers or early reveals. Tadami's Kansai hustler voice stays steady through every scene. These callbacks work:
-- the "you're not getting anything" echo between @03B3E and @04569
-- the fire coming back in @04483
-- "written all over your face" at @04C27 and @04E5A
-- the "dope" line at @055C5 and @058EB
-- the "Exactly!" gag building to "...Wait, huh?"
+`ok` - Tadami keeps her Kansai hustler voice all chapter ("ain't", "ya", "-han", money talk, おおきに as "Much obliged" or "thanks a bunch"). Kutani stays casual. Callbacks hold:
+- The fire scene is recalled later as "that fire the other day".
+- "Butter me up" pairs with "Flatter me".
+- "It's written all over your face" pairs with "...Yup, it's written all over ya".
+- "Exactly!" builds through the tyrant scene to "...Wait, huh?"
+- "You're a dope" pairs with "I was a dope for playin' along".
+- The river joke turns on herself ("Hey! Nobody thinks about that...") and ends on "Knock it off already!", which lands the manzai-style ending.
 
-Her two angry outbursts and her "fallin' for ya all over again" (@05C67) hit as hard as in the Japanese.
+The queen-related lines (the robes, "if I became queen", "unless I married the queen") stay hypothetical and give nothing away.

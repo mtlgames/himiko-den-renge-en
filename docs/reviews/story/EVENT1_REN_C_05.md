@@ -7,28 +7,25 @@ None.
 None.
 
 #### Minor
-- **EVENT1/REN_C_05@00867** - JP: おひまなら来てよね, a coy line lifted from an old pop song, said in suddenly fluent Japanese. The joke is the sudden switch, and Kutani's next line ("Who on earth teaches her stuff like that...") reacts to it. The current English is fluent, but it doesn't sound obviously borrowed or coquettish, so the switch is easy to miss.
-  Suggested EN: `If you're free, come on by, honey~{wait}`
-- **EVENT1/REN_C_05@00CD0** - JP: 字が違う ("it's written with different characters"). Here "cold-wind rubdown" and "dry-towel rubdown" differ by two words, so "a different word" doesn't quite fit.
-  Suggested EN: `I'm telling you, that's not the word!{wait}`
-- **EVENT1/REN_C_05@00C25** - JP: もう、そんなことではダメね. "Geez" is one of Kyo's listed markers, so it blurs the two voices a little.
-  Suggested EN: `Mou! That no good at all. / Kouran wait for you.{wait}` (or drop the interjection: `No, no, that no good at all.`)
-- **EVENT1/REN_C_05@00EC9** - JP: 九峪様、香蘭応援する. She is telling him to cheer for her, but the English reads like a plain statement.
-  Suggested EN: `That fine. Kutani-sama, you cheer / for Kouran.{wait}`
+- **EVENT1/REN_C_05@00F56 / @00F7A** - JP: Kouran says 地獄のお稽古 ("lessons from hell"; お稽古 means genteel lessons like tea or flower arranging) and Kutani corrects her to 地獄の特訓 ("hellish training"). - Problem: "Time for lessons from hell" is ordinary English, so Kutani's correction reads as pedantic instead of fixing a visible mistake. Every other malapropism in the chapter (sparrow, Calm digging, full blast, cold-wind rubdown, punchment, strongness) is an obvious slip. - Suggested EN: Kouran `Then, Kouran go now. Time for / hell homework.` and Kutani `You mean training from hell.`
+- **EVENT1/REN_C_05@008E5 / @00905** - JP: Kouran says 九洲の名月 (Kyushu moon) when she means 仲秋の名月 (mid-autumn moon). The joke is that the two words sound almost alike. - Problem: the sound-alike is lost in English, and Kutani's "Not the Kyushu moon" has to explain the joke. It still works, and the callback at @00A05 ("it's not the Kyushu...") stays coherent, so this is optional polish. - Suggested EN: keep as is, or tighten @00905 to `That's the mid-autumn moon, / Kouran. "Kyushu moon"...?`
 
-Checked and fine:
-- **Mishearing puns:** All of Kouran's mishearings work as English jokes that Kutani can correct:
-  - "time flies like a sparrow / an arrow"
-  - "Calm digging"
-  - "full blast" (her 全開 for 満開, "in full bloom")
-  - the Kyushu/mid-autumn moon (the @00A05 callback is kept)
-  - "I'll have to see" → "You want see?" (the 未定/見てえ mix-up)
-  - "punchment" (her 五時起き for お仕置き, "punishment", with Kutani's "sounds even worse" kept)
-  - "lessons/training from hell"
-  - "strongness"
-- **Kouran's voice:** Her broken English stays the same across every scene. She never uses "Me" as the subject. Her third-person "Kouran" matches where the Japanese uses 香蘭.
-- **Kutani's voice:** He stays casual and deadpan throughout.
-- **No early reveal:** @00976 says "Even if she becomes queen", so it doesn't name her as the queen.
+### Continuity, voice and emotion notes (no action needed)
+- **Kouran's voice holds for the whole chapter:**
+  - Articles, verb endings and particles are dropped all the way through.
+  - Where the JP uses third person, so does the EN ("Kouran wait for you").
+  - "Me" is never used as the subject.
+  - "Aiyaa!" appears once.
+  - The sign-off (待ってる / 待てるね → "Kouran wait for you" / "I wait!") repeats the same way every time, so the running gag works.
+- **@00867 "If you're free, come on by, honey~":** this line is grammatically perfect on purpose. It quotes a song lyric (おひまなら来てよネ), and Kutani's reply at @0087A ("Who on earth teaches her stuff like that...") sets it up correctly.
+- **The puns that need to land do land:**
+  - @004D3 "time flies like a sparrow" → "like an arrow"
+  - @006AD "Calm digging"
+  - @00A93 → @00AB0: Kutani's "I'll have to see" becomes Kouran's "You want see?" (the 未定 / 見てえ mishearing is kept well)
+  - @00C6B "cold-wind rubdown" → "dry-towel rubdown"
+  - @00EFC "punchment", which Kutani tops with "sounds even worse"
+- **Kutani's voice is consistent:** relaxed teen, contractions, deadpan corrections. His comic monologue at @0094E–@00A05 builds up and then deflates on "she's not even here!" just like the JP.
+- **No early reveal:** @00976 says "Even if she becomes queen of Yamatai...", which stays hypothetical and gives nothing away.
 
 ### Assessment
-`ok` - every running mishearing joke lands in English and both voices hold all chapter; only small polish items remain.
+`ok` - Kouran's broken-English voice and running sign-off stay consistent across every scene, the malapropism jokes land, and only two optional polish points remain.

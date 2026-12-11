@@ -7,20 +7,21 @@ None.
 None.
 
 #### Minor
-- `EVENT0/OMAKE_05@00840` - 覚えてるのこと～ 来週はかならずやっつけるのこと: a villain's stock line as they run off ("You'll pay for this, next week for sure!") - "You remember this!" isn't a phrase English readers know, so Kutani's next line (0089C, "Where does she pick up stuff like that...?") has no stock phrase to point at. - "This not over! / Next week, for sure / I beat you!"
-- `EVENT0/OMAKE_05@024E2` - 返り討ちね！ ("I'll turn the tables on you"), her reply to Kutani's "Bring it on!" - "I beat you back!" is a stiff answer to "Bring it on!" and the boast loses its edge. - "You come, you lose!"
-- `EVENT0/OMAKE_05@00969` - ……自信あったある: she had been confident - "...Kouran was confident." Her English drops verb tense everywhere else in the file, so the correct past tense here stands out. - "...Kouran very sure of self."
+- `EVENT0/OMAKE_05@005BF` - JP: "Wait, I don't want friendship, I..." with a trailing オレは…… - The line pays off 003A1, where Kutani hoped for a private rubdown with Kouran. The JP trails off on his disappointed hope. "Not me..." reads as a flat refusal of friendship, so the hope is lost (00681 "naked bonding" still lands the scene). - `H-hold it! I'm not here for / friendship! I was hoping...{wait}`
+- `EVENT0/OMAKE_05@02A3B` - JP: ははは、こいつぅ, the playful lovers' "you!" at the beach after Kouran's splash-hit. - "Why, you little..." is the stock angry, about-to-strangle line, so a flirty splash-fight turns into irritation. - `Hahaha, you little rascal~{wait}`
+- `EVENT0/OMAKE_05@0129C` - JP: お酒はまだ早い, "we're too young to drink." - "A little early" can be read as time of day until 013AE says "underage." - `Aren't we both a little young / to be drinking, Kouran?{wait}`
+- `EVENT0/OMAKE_05@00969` - JP: 自信あったある, "I was confident." - "Kouran very sure of self" is stilted even for her register. The past sense, the confidence the loss just broke, is weaker. - `...Kouran so sure Kouran win.{wait}`
+- `EVENT0/OMAKE_05@014F9` - JP: わけわかんないよ, "you've lost me." - Her logic is actually clear here: peach blossoms lead to the Peach Garden Oath. Kutani is giving up on the bit, not calling her incoherent, and "You're making no sense" is slightly off. - `You've totally lost me, / Kouran.{wait}`
+- `EVENT0/OMAKE_05@032C6` - JP: ラインダンス. - "a chorus line!" is right but soft. The comic picture is a row of high kicks. - `Wait, this is... / a kick line!{wait}`
 
-Checked and holding up:
-- **Running proverb gag:** Kouran keeps getting proverbs wrong and Kutani keeps correcting her. "Yielding"/"wielding" (00BD3), the three sake proverbs she gets right (012C4-01340), and the moth and leek sayings (02300, 0233A) all land. "Slaughter come walking to the lamb" (0233A) correctly reverses "Lamb to slaughter" from 01ED5.
-- **Peach Garden callback:** "here, they're peach blossoms" (01360) sets up the Peach Garden oath (014E0).
-- **Other puns:** "pet"/"poet" (02DD1/02DF6) works.
-- **Ambiguous "pretty" (0379D):** Kutani could mean Kouran or the stars, and he dodges by letting her take it as the stars (037B3). That ambiguity is kept.
-- **Father-moon scene:** the grief and crying beats (02EBA-03016) are as strong as the Japanese. "He's watching over you" refers back to her father correctly.
-- **Kouran's voice:** her broken English stays the same across every mini-story. "Me" is never the subject, and she switches between "Kouran" and "I" the way the Japanese switches between 香蘭 and a dropped subject.
-- **Kutani's voice:** a relaxed teen throughout. His put-on poetic tone in the moon scene (02D24) follows the Japanese and sets up the poet joke.
-- **Demon Rabbit cameo:** the voices are told apart (regal 3B, bouncy 1B, polite Tone). The "fan service" line keeps the サービス、サービス gag.
-- **Tsunami scene:** the receding tide, the locals' warning and the swelling sea build up properly to the payoff.
+Checked and kept:
+- The garbled-proverb gags carry their punchlines:
+  - "moth to a FLAME"
+  - "Slaughter come walking to the lamb" / "That's backwards!" calls back to 01ED5 "Lamb to slaughter"
+  - pet/poet
+  - yielding/wielding
+- The "THAT one right" callback in the hanami scene has its setups (00840, 00BD3).
+- Kouran's voice holds all chapter: broken grammar, "Kouran" in third person, "I" never "Me", "Aiyaa". The moon/Father scene keeps its emotional weight. The romantic beats (030A0, 0379D) keep their ambiguity. The tsunami setup (low tide, locals' warning) pays off. The Demon Rabbit trio sound distinct, and the "fan service" line lands. Glossary terms are correct (Wa, Kogyoku, Demon Rabbit clan).
 
 ### Assessment
-`ok` - Continuity, Kouran's and Kutani's voices, the running gags and the emotional beats all hold across the chapter; only three small wording tweaks are left for the polish pass.
+`ok` - No Critical or Important issues. Continuity, Kouran's voice, the running proverb gags and the emotional beats all hold; the six notes above are polish.

@@ -7,9 +7,23 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_09@0369F` (choice 2) - お菓子って……おかしい？ is a pun on *okashi* (sweets) and *okashii* (funny). - "How unsweet!" doesn't mean anything, so it barely reads as a pun. Two later lines depend on the player hearing a groan-worthy pun here: Kutani's "Was it really that funny?" (037BF) and Agano's "heckle a lame pun" (0381C). A real dad-joke pun would land them better. - `Choking on sweets? Sticky situation!`
-- `EVENT1/FIE_C_09@04DC5` (choice 2) - そうだ！おまえもマジメにやれ！ is Kutani siding with Agano and telling the soldier off. - In "Right! You shape up, too!" the "too" hides who "you" is. Choice 1 also says "you ... too" to Agano, so the player could think choice 2 is aimed at her as well. Agano's answer in this branch ("Report even the tiniest thing to me") only makes sense if the line was aimed at the soldier. - `Right! You, soldier, shape up!`
-- `EVENT1/FIE_C_09@0475E` - こらぁ, Kutani's mock scolding after "just a little is okay, right?" - A plain "Hey!" is a bit flat for the comic button that ends the scene. - `Hey, now!`
+- **EVENT1/FIE_C_09@0372F / @03774** - ふう、助かったぁ … ふうー / ありがとね - "Phew" appears twice within three lines of the same branch ("Phew, you saved me." then "Glad you're okay." then "Phew... Thanks"). The Japanese repeats it too, but in English the second one reads like an echo. Suggested @03774: `Whew... Thanks, Kutani-sama.{wait}`
+- **EVENT1/FIE_C_09@03EC6** - だめよ！伊万里はスレンダーなんだから - "No way! Imari's way too slender" says "way" twice. Suggested: `No way! Imari's too slender / for it!{wait}`
+- **EVENT1/FIE_C_09@04DC5** (choice 1) - 上乃も機嫌をなおせよ - The "too" in "you cool it too" doesn't refer to anything the player has just seen, because Kutani hasn't told anyone else to calm down. The same phrase comes back at @0505A as "So cheer up already", and "lighten up" fits both moments. Suggested: `Come on, Agano, lighten up`
+- **EVENT1/FIE_C_09@04FE2** - 誰が当たり散らしてるの!? - "Who's taking anything out on anyone!?" is awkward, and it loses the direct throw-back of the player's chosen line "Stop taking it out on him". Suggested: `Who's taking it out on him!? / I'm just setting him straight!{wait}`
+
+The following were checked and hold up:
+- **Running jokes and callbacks:**
+  - The okashi pun becomes "Sticky situation!" and pays off in "Was it really that funny?" and "heckle a lame pun".
+  - "take care of me" comes back in Kutani's excuse to Imari, and "go visit her" in Imari's scolding.
+  - 犯罪 ("criminal") carries into 罪な女, rendered "criminally cute".
+  - ヤセ我慢 becomes "grin and bear it and stay slim".
+  - がんばりがたりん ("You're not pushing hard enough") keeps its double meaning and lands on "it's all about guts".
+  - The dumpling shop returns as the peace offering in the last scene.
+- **Agano's voice:** breezy and teasing all chapter, with stretched vowels and "Whaddaya". She switches to third person for "Agano's... constipated!", as the Japanese does, and her mock-polite brush-off at the river reads as a tease.
+- **Kutani's mock-formal lines** come through as parody: "I shall lie beside you" and "Could I bear such a thing? No, I could not."
+- **Imari** stays sincere and hurt, ending on a huffy "Goodbye!".
+- **Scene 9 branches:** each of the three responses matches the choice that leads to it.
 
 ### Assessment
-`ok` - Continuity holds through every branch. Agano stays breezy and teasing all chapter. Her "Agano's..." third person is kept, and her "Of coooourse!" comes back as a callback. Kutani's mock-pompous lines ("I shall lie beside you", "Could I bear such a thing? No, I could not.") are deliberate and match the Japanese. Imari's two walk-in punchlines land. The comic beats come through: "criminal" / "criminally cute", the ヤセ我慢 grin-and-bear-it pun, and *Shock* *Shock*. Only the three minor fixes above remain.
+`ok`: no continuity, voice or emotion problems; every gag, callback and pun carries over, and only four small wording polishes remain.

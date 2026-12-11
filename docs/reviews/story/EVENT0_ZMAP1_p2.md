@@ -1,52 +1,35 @@
-# Story review: EVENT0_ZMAP1_p2
-
-The chapter reads cleanly in story order. Running gags all land:
-- Kutani asks "Where's that?" about the base he's supposedly about to liberate.
-- Kiyomizu's "Kutani-sama" routine pays off with "...Kutani."
-- Kyo's "pwetty" line, and the pinch that proves it isn't a dream.
-
-The setups also hold:
-- Soma's "It can't be!?" gets Jakatsu's "Oh, but it can."
-- Kyo's "Why'd YOU show up...?" keeps the hint that Kyo expected Himiko.
-- The fable on the wooden tablets foreshadows the story.
-- Nothing gives Hanabi away: she stays "a person called Hanabi-sama."
-
-All the voices match their style-reference rows:
-- Kyo is bratty, Kiyomizu clipped, Agano breezy and Suzu terse.
-- Tobe's broken speech, Koto's flirting and Soma's old-man bluster all carry over.
-
 ### Issues
+
 #### Critical
 None.
 
 #### Important
 None.
 
-#### Minor
-- **EVENT0/ZMAP1@03A69**
-  - JP: オレが戦ってるんだぜ！ (Kutani boasts that he's fighting himself).
-  - Problem: "Even I'm fighting!" sounds self-deprecating. The JP is a boast, and Kiyomizu's 胸を張るな ("don't puff out your chest") is aimed at that boast.
-  - Suggested EN: `Don't worry. Hey, I'm out there fighting, aren't I!`
-- **EVENT0/ZMAP1@03F00**
-  - JP: Soma asks, alarmed, whether they wounded Jakatsu.
-  - Problem: "Don't tell me they did that?" ends flat. It needs the alarmed tone.
-  - Suggested EN: `Jakatsu-sama... That wound? Don't tell me they did that to you!?`
-- **EVENT0/ZMAP1@04932**
-  - JP: the troupe head (座長) raised her, and the lord killed him.
-  - Problem: "the traveling troupe who raised me" makes the troupe the one who raised her.
-  - Suggested EN: `About a year ago, the lord here / killed the head of our traveling / troupe, the man who raised me.`
-- **EVENT0/ZMAP1@0505B**
-  - JP: 用があるから呼んだんだ (curt: "I called because I have business, obviously").
-  - Problem: the EN is a little flat and wordy for Kiyomizu.
-  - Suggested EN: `Why else would I call you?`
-- **EVENT0/ZMAP1@048B6**
-  - JP: Shino thanks them for the rescue.
-  - Problem: "saving us from that peril" is stiff, even for Shino.
-  - Suggested EN: `Thank you so much for saving us. / That was a close call.`
-- **Speaker labels only; the English needs no change:**
-  - 041E6, 04236, 042DE and 0435C are tagged `Kyo`, but they are the resistance man (portrait 49). He says 俺, and Kutani calls him "he."
-  - 03C2F is tagged `Suzu?`, but its formal court greeting fits Shino better, since Suzu is terse. The EN is neutral either way.
-  - Worth fixing in the speaker mapping so later reviewers aren't misled.
+#### Minor (deferred to the polish pass)
+- **EVENT0/ZMAP1@04BE0** - 鏡に映った！ ("she appears in the mirror!") - Two lines earlier Kutani says "It's not showing anything," so "It showed up!" reads as if the mirror is the thing appearing. The point is that the girl appears in it. - "She's in the mirror! So this girl / really is..."
+- **EVENT0/ZMAP1@04A85** - その娘を鏡に映してみて ("try reflecting that girl in the mirror") - "Try showing that girl in the mirror" sounds as if Kutani should show her the mirror, but the test is whether her reflection appears. - "W-wait. Try holding the mirror / up to that girl."
+- **EVENT0/ZMAP1@056FE / @05797** - そんなもんかな / そうか？ - Kutani says "You think so?" twice, four lines apart, in the same exchange with Kyo, so the second one sounds like an echo. - @056FE "Is that how it works?" (keep @05797 "You think so?")
+- **EVENT0/ZMAP1@04F41** - 二人でお世話になります ("the two of us will be in your care") - "In your hands" is stiff for Shino's soft, polite voice. - "Then the two of us will be in / your care."
+- **EVENT0/ZMAP1@03DA9** - Jakatsu, archaic and formal (わし, おぬし) - "you'd regret" is the only casual contraction in this line, which is otherwise formal ("Did I not warn you"). - "Did I not warn you time and / again that you would regret mooning / carelessly over women?"
+- **Speaker labels (metadata only, the English is fine)** - The labels in the chapter file are wrong in two places:
+  - **@041E6, @04236, @042DE, @0435C** are labelled Kyo, but the speaker is the resistance man (he says 俺, and later speaks as portrait 49). Kyo is portrait 35. The portrait-to-name map may be wrong, which matters for later QA. UNSURE: whether this is a mapping error or a shared portrait.
+  - **@04F6D** is the "has joined!" narration but is labelled Shino.
+
+Checked and fine:
+- **Running gags land.** These all play cleanly across the chapter:
+  - Kutani bluffing about a plan he didn't know he had (@038D3 to @03989).
+  - Kiyomizu's "Kutani / Kutani-sama" gag (@0506F to @055B8). Its sarcastic over-the-top payoff and the closing "...Kutani." both work.
+  - Koto's innuendo.
+  - The broken "pwetty" (from プリチィー).
+- **Voices hold.** Kiyomizu keeps her no-contraction curtness throughout. Kyo stays bratty ("duh", "you dope"). Shino stays soft and formal. Suzu is terse. Tobe's broken speech is consistent.
+- **Setups are kept.** All of these are in place:
+  - The tablet text foreshadows a "Messenger of the Gods" from another world.
+  - Kyo's "Why'd YOU show up...?" hints that someone else was expected.
+  - "Otherwise I can never go home" sets up why a queen is needed.
+  - "Hanabi-sama" stays an alias.
+- **No reveals early.** No candidate is called queen ahead of the ending.
+- **Transition works.** The flashback after "Just... somewhere." reads naturally.
 
 ### Assessment
-`ok`: there are no Critical or Important issues. Continuity, voices and comic beats hold across the chapter; the items above are polish only.
+`ok` - Continuity, voices, gags and setups hold across the chapter; only small wording polish remains.

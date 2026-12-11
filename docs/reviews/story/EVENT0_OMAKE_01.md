@@ -7,13 +7,19 @@ None.
 None.
 
 #### Minor
-- `EVENT0/OMAKE_01@01403` - 森の奥で わたしと二人だけになって (deep in the woods, just the two of us) - "alone with just me" reads awkwardly and blunts Imari's teasing build-up. - "We could go deeper in, but... / deep in the woods, just the two / of us, alone...{wait}"
-- `EVENT0/OMAKE_01@014B0` - 急に抱きついてくるとか…… 襲うとか…… (like suddenly hugging me... or attacking me...) - "Suddenly hug me..." is a fragment that doesn't follow on from Kutani's "what would I even do?" - "Like suddenly hugging me... / or pouncing on me...{wait}"
-- `EVENT0/OMAKE_01@01513` - 伊万里の方から抱きついてくるなんて (you're the one hugging me) - the irony, after she accused him of planning to hug her, should hit harder. - "Wh-what's gotten into you!? / YOU'RE the one hugging ME, / Imari!?{wait}"
-- `EVENT0/OMAKE_01@02F9D` - その誰もいない島で伊万里と暮らす大好きな人って誰かなぁ (who's the person you love who lives with you on that island) - English talking to Imari in the third person sounds stilted; switching to "you" keeps the teasing natural. - "So who's this person you love / most, living with you on that / island...? Just kidding.{wait}"
-- `EVENT0/OMAKE_01@02880` - 羽江が打ち上げ花火を発明したんだ (Ue invented skyrockets) - the added "You know, fireworks." explains the surprise in advance, which makes Imari's puzzled echo and "you'll see" weaker. - "Oh yeah, Ue invented skyrockets. / You'll love 'em.{wait}" (or drop the second sentence)
-- `EVENT0/OMAKE_01@048E6` - マネするヤツがいたらシャレになんねーぞ (if somebody copies this, it's no joke) - this is a "don't try this at home" meta gag, and the English punchline is soft. - "You lunatic! / If anybody tries this at home, / it's no joke!!{wait}"
-- `EVENT0/OMAKE_01@037F1` - こりゃラインダンスじゃねーか (this is a line dance [Rockettes-style kicks]) - "chorus line" is a little vague and doesn't carry the rough じゃねーか. - "Wait, what the--? / That's a kick line!{wait}"
+- `EVENT0/OMAKE_01@00B78`: Imari's callback 「気が荒くなってるって！」 repeats her own wording from @00A37 (気が荒くなって). Problem: @00A37 says "bad-tempered" but the callback switches to "in a bad mood", so the "I told you so" loses its exact echo. Suggested EN: `I told you! I said it was / bad-tempered!{wait}`
+- `EVENT0/OMAKE_01@03FCB`: すきぃ？ is Imari repeating a loanword she doesn't know, the same gag as ろまんちすと? at @02EF6 ("A ro-man-tic?"). Problem: "Skee?" looks like a typo rather than a stretched, unfamiliar word, and it doesn't match the earlier treatment. Suggested EN: `Skiii? / What's that...?{wait}`
+- `EVENT0/OMAKE_01@02238` and `@04FAE` (both pig-chase copies): よおし、投げるぞ！ means "Here I go, I'm throwing!" Problem: "Okaaay, here's the throw!" sounds like sports commentary, and it is unclear what is being thrown. Suggested EN: `Okaaay, here goes!` (no {wait}, same as the JP).
+- `EVENT0/OMAKE_01@03812`: ま、サービス、サービス！ Problem: the box breaks the line as "fan / service!", splitting the catchphrase. Suggested EN: `Fan service, fan service!{wait}` (fits on one line).
+- `EVENT0/OMAKE_01@048E6`: バカ！マネするヤツがいたらシャレになんねーぞ!! is a fourth-wall warning about people copying the stunt. Problem: "it's no joke!!" lands weakly, and the punchline (no one would be laughing) fades. Suggested EN: `You lunatic! / If anyone copies this, it / won't be funny!!{wait}`
+
+Checked and fine:
+- **Running gags pay off:** the misunderstanding in the woods ("You've got it all wrong" leads to "YOU'RE the one hugging ME" and then "get the wrong idea"), and the duck joke (矢ガモ, then the deadpan "...So you don't want any duck stew?").
+- **Moon-viewing scene:** the rabbit-on-the-moon setup leads into the Demon Rabbit visit, and the werewolf bit ends with Imari's "Gotcha!" reveal.
+- **Agano's kogal slang:** "Like, totally awesome!!" and "Sooo cuuute!!" match Kutani's "Where do you even pick up words like that?"
+- **Duplicate scene:** the second pig-chase (@04BB6 onward) matches the first word for word.
+- **Voices:** Kutani stays casual and teasing all the way through. Imari is earnest, and her bonus-mode playfulness (surfing, "Nooo way!") is already in the Japanese.
+- **Glossary terms:** Mii-kun, the Demon Rabbit clan and Ue are all correct.
 
 ### Assessment
-`ok` - Every bonus vignette works in order: the duck, firewood, werewolf, ski and tsunami punchlines all land; the callbacks hold ("It's a secret" / "That's a secret", Agano's moon rabbit leading into the Demon Rabbit dance); and Kutani, Imari and Agano each keep a consistent voice that suits the light tone of the Japanese.
+`ok`: there are no continuity, voice or emotional-beat failures across the chapter, and the jokes all land. Only small polish items remain.

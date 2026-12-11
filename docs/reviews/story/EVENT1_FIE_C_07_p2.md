@@ -7,12 +7,10 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_07@03838` - いや、集中できた…… / たまに瞑想するとすっきりするな - She is just coming out of meditation and is pleased with it, but the opening "No," does not follow from Kutani's "Whoa, you scared me!" - "Ah, that was a good focus... Meditating now and then clears / the mind."
-- `EVENT1/FIE_C_07@03F85` - もう、おまえには頼まん…… - She means she has given up counting on him. "Done asking you" doesn't fit, because she never asked him for anything; he was the one who asked her what to do - "I give up on you..." / "I will not count on you anymore..."
-- `EVENT1/FIE_C_07@03F5E` - なるためには…… - The gag is that Kiyomizu repeats his words while she waits for him to finish the sentence, and then he hands the question to her. "To set one..." weakens the echo - "To set an example...?"
-- `EVENT1/FIE_C_07@03B7F` - ちょっとムシがよすぎるのではないか？ - ムシがいい means wishful or too convenient, not demanding. "Asking a little too much" is close but blurs her point - "Is that not a little too convenient?"
-- `EVENT1/FIE_C_07@03D29` - そんなこと言っても…… - "Even if you say that..." reads as literal translation and is stiff for Kutani - "But still..." / "Easy for you to say..."
-- `EVENT1/FIE_C_07@04546` - やりきれんこの気持ちは…… - "Cannot bear" is a little heavy for a mood that comes from being sulky and hurt after the beach mix-up - "What is this...? This feeling I just / cannot shake..."
+- **EVENT1/FIE_C_07@037D9** - ばれているぞ ("you've been found out / I know you're there"). Kutani apologizes right after, and the other branch of the same scene says "(Good thing I didn't prank her...)". So this is Kiyomizu catching him sneaking up on her mid-prank, not reading his motives. "I see right through you" points at his motives instead. Suggested EN: `I know you are there...{wait}`
+- **EVENT1/FIE_C_07@03838** - いや、集中できた (いや = "no, not at all") - "Ah," drops the denial. Her line reads as "no, you didn't disturb me". Suggested EN: `No, I was able to focus... / Meditating now and / then clears the mind.{wait}`
+- **EVENT1/FIE_C_07@03B7F** - ムシがよすぎる (wanting it both ways, wishful) - Kiyomizu is pushing back on putting the soldiers' lives ahead of winning. "Too convenient" doesn't say what's wrong with that. Suggested EN: `Is that not a little / too much to hope for?{wait}`
+- **EVENT1/FIE_C_07@04298** - 海か - Kutani's invitation in the line before says "the beach", but she answers "The sea?", so her echo doesn't match his word. Suggested EN: `The beach? Very well. / I will humor you.{wait}`
 
 ### Assessment
-`ok` - The chapter reads smoothly in story order. The callbacks hold: Kutani echoes her "Well enough", "words alone will move people" answers his choice, the beach mix-up leads into "I put Kiyomizu in a bad mood last time", and the comic "O mighty Commander" lands. Kiyomizu stays curt and uses no contractions except when flustered ("D-don't"), and Kutani stays casual throughout.
+`ok`: every scene in the chapter works as written. Kiyomizu keeps her clipped, no-contraction voice and only slips into a contraction when flustered (03AFC). Kutani stays casual and cheeky. The jokes all land ("May I answer honestly?", the swapped-roles bodyguard duty, mixing her up with another girl at the beach), and the next scene picks up on her sulking from the beach trip. The four notes above are wording polish only.

@@ -1,4 +1,17 @@
+## Story review: EVENT1_CHR_08 (Tenmoku character events)
+
+I read the whole chapter in order. It is a set of separate outings: a night sky, the seaside, a festival with fireworks, a full-moon night, a visit where she isn't there, snow, the angry meal with three branches, and the overheard-date scene. Each scene follows on from the line before. Tenmoku keeps the same voice throughout: posh full forms ("I shall", "do not worry"), "Oh my", "Ohohoho!" and grand vanity. Kutani stays a relaxed, sarcastic teen with his asides in parentheses.
+
+The jokes that run across lines still work in English:
+- **Island scene:** the "did you say something?" exchange plays out in order. She asks him first (00930), then he asks her (009CC), then he calls after her (00A5A).
+- **First meal branch:** she storms off and leaves Kutani with the bill (02288 → 02358).
+- **Make-up branch:** his apology is set up by "the other day" (02525).
+- **Last scene:** she takes "no accounting for taste" as a compliment, and Kutani's "I don't remember complimenting her" still lands.
+
+No reveal is given away, there are no wrong speakers, and nothing contradicts the synopsis.
+
 ### Issues
+
 #### Critical
 None.
 
@@ -6,15 +19,12 @@ None.
 None.
 
 #### Minor
-- `EVENT1/CHR_08@01DCB` - "Can you take my burning gaze that melts even the snow, Kutani-sama?" - Because "which melts even the snow" comes right after "Kutani-sama", it can read as Kutani melting the snow. This weakens her posing line. - `My burning gaze melts even the snow... / Can you withstand it, / Kutani-sama?{wait}`
-- `EVENT1/CHR_08@022FF` - "Are you the person she came with?" - "That customer" is a little vague right after Tenmoku storms off. Naming her makes the bill-dodging punchline clearer on the next two lines. - `Excuse me, are you with the lady / who just left?{wait}`
-- `EVENT1/CHR_08@0273E` - "Do you think so? Well, I'm not all that. Don't give up, come again" - Her style row asks for full forms when she poses, but "won't you?" is a contraction. It is minor because the tag question is natural grande-dame speech. - `...But do not give up hope--do / come again, will you not?{wait}`
-- `EVENT1/CHR_08@0269B` (UNSURE, for the controller) - "And what is so reckless?" - Tenmoku answers a remark about something being "reckless" (無謀), but no line in this chapter says it. Kutani's "Gah! T-Tenmoku!?" shows she overheard him, so the line probably sits in an unextracted gap (025D5 to 0269B) or another file. Worth checking that whatever comes before it actually says "reckless" in English, or the setup is lost.
+- **EVENT1/CHR_08@0269B** - Her opening line is about something "reckless" (無謀) she overheard Kutani say. That line isn't in the chapter, so nothing in this file sets her line up. If his line is voiced, in another file or missing from the dump, this is fine. If it is a text line the extractor missed, it needs translating. **UNSURE:** worth checking the coverage for this offset. No EN change.
+- **EVENT1/CHR_08@007EF / @00821** - JP: 孤島 (isolated island) contradicts 大勢の人が見守る (watched by crowds), and Kutani points that out. **Problem:** "lonely island" already suggests nobody is there, so the contradiction is weaker and his reply sounds redundant. **Suggested EN:**
+  - 007EF: "How perfect it would be to live / on a remote island, watched over / by crowds of people..."
+  - 00821: "Watched over by crowds...? A / remote island makes me think of / a deserted one, though."
+- **EVENT1/CHR_08@00A5A** - JP: 天目さーん！なにかおっしゃいましたぁ？ Kutani copies her own posh question from 00930 (なにかおっしゃいまして？) to tease her. **Problem:** the English only half echoes it, and "my lady" is a new word that doesn't sound like a copy of her. **Suggested EN:** "Heyyy, Tenmoku-saaan! Did you / say somethiiing, pray tell?" Or keep her wording exactly: "Kutani-sama, did you say something?" → "Tenmoku-saaan, did you say / somethiiing?"
+- **EVENT1/CHR_08@00CA2** - JP: そうじゃないってば. **Problem:** "I keep telling you" refers back to an earlier denial, but in this scene this is the first time he says it. **Suggested EN:** "That's not why they're here..." or "Come on, that's not it..."
 
 ### Assessment
-`ok` - Tenmoku keeps her haughty, theatrical voice all the way through ("Ohohoho", full forms, comic vanity). Kutani stays a deadpan, relaxed teen. The running gags all land:
-- She takes everything as praise of her beauty.
-- The deserted-island line pays off when Kutani echoes her "Did you say something?"
-- She sticks him with the bill.
-- His "apology" calls back to "the other day".
-- "I don't remember complimenting her" lands as the closing punchline.
+`ok`: no Critical or Important issues. Voices are consistent, every joke and callback lands, and the four items above are Minor polish or a coverage check.

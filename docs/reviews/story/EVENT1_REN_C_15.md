@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,12 +7,17 @@ None.
 None.
 
 #### Minor
-- `EVENT1/REN_C_15@010BA` - JP: "I'm not always, always tripping over!" (いっつもいっつも転んでばっかり) - Problem: "every single time" has nothing to refer back to, so the line reads oddly. It also loses the pouty repetition of いっつもいっつも. - Suggested EN: `That's not true! I don't go / tripping over all the time, / y'know!{wait}`
-- `EVENT1/REN_C_15@007AE` - JP: "You're mixing up ひ and し. What are you, an Edo-kko!" - Problem: "dropping your H's" covers 'untin' but not the dropped g. A careful reader may notice. The joke still works and needs no change, unless the polish pass wants Atago to say "clam-'unting'" for a cleaner Cockney drop at @0069C, @006B5 and @0077E (her own lines and Kutani's echo).
+- `EVENT1/REN_C_15@010BA` - "ボクだって、そういっつもいっつも転んでばっかりいないもん" (I don't trip ALL the time) - "go tripping over" without an object reads awkwardly. The doubled いっつもいっつも also loses its pouty emphasis. - "That's not true! I don't go tripping / every single time, y'know!"
+- `EVENT1/REN_C_15@0131E` - "は？" (Kutani, caught off guard by "limbo dance") - "Eh?" sounds stiff for Kutani's relaxed teen voice. The style reference lists "Huh?" / "Uh..." for him. - "Huh?"
+- `EVENT1/REN_C_15@00841` - "し、しおひがりに行こう" (she says the word slowly and carefully) - "cl-clam-h-hunting" works. Putting the stammer on the H would land the callback harder, since H is the sound she just got corrected on. - "So, y'know... let's go / clam-h-h-hunting."
+
+### Notes on the whole chapter
+- **Running gag (しおしがり/しおひがり, Edokko):** The rendering is strong and holds together across five lines. "clam-'untin'" → "H-U-N-T-I-N-G!" → "dropping your H's... a Cockney?" → "A what-ney?" keeps the setup, the correction and the punchline, and her careful retry pays it off.
+- **Kutani's aside on バックバンド (なぜ英語なんだ!?):** "Where'd she even learn a word like that!?" keeps the joke that she knows a word she shouldn't.
+- **Clumsiness callback:** The setup ("I've got a bad feeling about this" after the pottery invitation, then "Did you trip again?") follows through properly.
+- **Atago's voice:** She stays consistent all chapter: bright and bouncy, with "Yup!", "y'know", "gonna" and "wanna", stretched "Kutani-samaaa", and Shino-san. The sincere moments (the Tanabata request, "I'll be waiting!") come through warm without going flat.
+- **Kutani's voice:** He stays casual and deadpan throughout.
+- **Spoilers:** No reveals are given away, and no candidate is called the Himiko.
 
 ### Assessment
-`ok` - The chapter is a run of short seasonal invitations. Atago stays bright, bouncy and clumsy throughout (ボク, 九峪サマ as "Kutani-sama(aa)", "y'know", "gonna"), and Kutani stays a relaxed, deadpan modern teen. The two set-piece jokes both work in English:
-- The しおしがり/Edo-kko mix-up becomes dropped H's and a Cockney jab, with "A what-ney?" as the punchline.
-- The バックバンド "why is that English!?" aside keeps its anachronism gag.
-
-Callbacks hold: her tripping habit, her dancing, and Shino as a fellow dancer.
+`ok` - The voices stay consistent, the shellfish-hunting gag works fully in English, and only three small Minor wording nits remain.

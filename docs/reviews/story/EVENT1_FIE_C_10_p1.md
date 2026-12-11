@@ -1,17 +1,33 @@
 ### Issues
+
 #### Critical
 None.
 
 #### Important
-None.
+- **EVENT1/FIE_C_10@009A4** – JP: ええ / 今日は特になにもないので / かまいませんが (polite: "Yes, I have nothing on today, so I don't mind"). The current line is "Sure. I don't have anything in particular today, so I don't mind." It is the only Ai line in the chapter that drops her formal register: a casual "Sure." and two contractions. Everywhere else, even in her flustered and complaining scenes, she keeps full forms. The Japanese is plain polite, not casual. Suggested EN: `Yes. I have nothing in / particular today, so I / do not mind.{wait}`
 
 #### Minor
-- `EVENT1/FIE_C_10@00485` - JP: no karaoke, and the Yamanote Line (山手線) couldn't exist here. Problem: the original joke is that the game needs Tokyo train stations. "Category games... no way they'd have that" reads as a non sequitur, because a category game needs nothing. Suggested EN: `I see... There's no karaoke... / and my category game is all / train stations... yeah, no way.`
-- `EVENT1/FIE_C_10@01FF1` - JP: 亜衣さんの考え方って (the way you think). Problem: Kutani is speaking to Ai, but "the way Ai-san thinks" makes it sound like he is talking about her to someone else. Suggested EN: `It's just, the way you think, / Ai-san, seems to go against what / most people like a lot...`
-- `EVENT1/FIE_C_10@0254C` - JP: ところでさっきの話なんだけど. Problem: Ai heard him say it aloud (that is why she answered), so "what I was just thinking" doesn't match. Suggested EN: `W-well, yeah... Anyway, about / what I was just saying.`
-- `EVENT1/FIE_C_10@0282D` / `@02850` - JP: Io's "よくわかってるじゃありませんか" with Ue finishing "……わたしたちのことをね！". Problem: put together, the English reads "you understand perfectly... all about us", which is clumsy. Io's line also needs to keep echoing Ai's line at @02723. Suggested EN: Io `My, you understand perfectly...` and Ue `...what we're like, huh!`
-- `EVENT1/FIE_C_10@031EB` - JP: まあね (well, yeah). Problem: "...Kinda." waters down a compliment that Ai thanks him warmly for in the next line. Suggested EN: `...Well, yeah.`
-- `EVENT1/FIE_C_10@01842` - JP: a three-choice gift menu. Problem: the three options are worded in different shapes ("I was thinking of a toad..." / "Maybe a bouquet?" / "Maybe something to eat?"). Suggested EN: `How about a toad? / How about a bouquet? / How about something to eat?` (check it fits the menu cell width)
+- **EVENT1/FIE_C_10@00D96** and **EVENT1/FIE_C_10@00F8A** – JP: 思い切り羽を伸ばそう ("let's really relax"). "Spread our wings" means trying something new or leaving the nest, not relaxing, so the idiom misfires in both date branches. Suggested EN: `Alright, today let's / really kick back.`
+- **EVENT1/FIE_C_10@0280A** – JP: そりゃそうだな！ "Ain't that the truth!" is Tadami's Kansai marker in this project's style, so it sounds off for Kutani. Suggested EN: `Ahahaha! You can say that / again! Hahahaha...`
+- **EVENT1/FIE_C_10@01FF1** – JP: 普通の人の反対を行くものが多そう ("a lot of your thinking seems to run opposite to most people"). In English, "a lot" attaches to "what most people like", which muddles the point. Suggested EN: `It's just, a lot of the way / you think, Ai-san, seems to / run opposite to most people.`
+- **EVENT1/FIE_C_10@03909** – JP: その辺で許してやれよ. "Let 'em off at that." is stiff. Suggested EN: `They're this obedient. Let 'em / off the hook.`
+
+### What holds up
+These need no action:
+- **King Game scene:** Kutani's explanation lines (00573 → 005B4) and Ai's interjections (00597, 005EB) fit together, so the punchline (she draws King and asks for a kiss) lands.
+- **Lottery and confession arc:** the setups pay off:
+  - the garden monologue (0118F, "cool and composed") comes back in the confession at 01620 ("proud as I was of my composure");
+  - the "red one a dud" / "faint just because I won" beat carries into the next scene's "So I did win something, right?";
+  - her taste for short-legged, pot-bellied men (01572) sets up "you've turned normal" (015F8).
+- **Callbacks:**
+  - Ue's "Speak of the devil, like they saaay!" (0288A) echoes Ai's line at 0252D.
+  - Io's "My, you understand perfectly..." (0282D) echoes Ai's line at 02723.
+  - Kutani's "way past 'light'" (02DC8) calls back the "light exercise" choice.
+- **Running gag:** Ai's odd taste (clay figurine, scrub brush, toad, sea slug, melting slug, snakeskin, "genius is a lonely thing") keeps its comic flatness all chapter.
+- **Voices:**
+  - Ue stays stretched and bubbly.
+  - Io stays courteous in the private sister scenes, as her style-reference row allows.
+  - Kutani stays casual, with a deadpan "...".
 
 ### Assessment
-`ok` - The chapter holds together all the way through. Ai keeps her formal voice and her backwards taste the whole time, the lottery leads up to her confession with the fainting gag and the "you've turned normal" punchline intact, and the "speak of the devil" callback and the snakeskin outfit that backfires on Kutani both land. Io, Ue and the soldiers sound right, and nothing gives a reveal away early.
+`issue`: one Ai line (009A4) drops into casual contractions in a chapter where her formal voice is otherwise consistent. It is a one-line fix; everything else is minor polish.

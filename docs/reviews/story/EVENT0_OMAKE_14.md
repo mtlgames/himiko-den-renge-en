@@ -7,21 +7,30 @@ None.
 None.
 
 #### Minor
-- **EVENT0/OMAKE_14@015BB** - JP: Ue invented 打ち上げ花火 (skyrockets) - Problem: the added "You know, fireworks." explains the thing before the reveal. Kutani's "you'll know when you see it" (0160E) loses its point. It is also a word Otoha could not know in the 3rd century, and she asks "Skyrockets?" anyway. Then at 01680 she says "fireworks", a word nobody has explained to her. - Suggested EN: `Oh yeah, Ue invented skyrockets.{wait}` and at **@01680**: `How beautiful. So these are / skyrockets?{wait}`
-- **EVENT0/OMAKE_14@0116E** - JP: うふふ, then もう、九峪様ったら - Problem: her laugh is dropped. Elsewhere in the chapter うふふ/ふふふ is always kept as "Hehe", so the fond tease reads a little flat here. - Suggested EN: `Hehe. Oh, Kutani-sama, / honestly...{wait}`
-- **EVENT0/OMAKE_14@01ADD** - JP: オレだけに話してくれたってこと？特別に？ - Problem: "Specially?" sounds unnatural. Kutani is fishing to hear that he is special to her, and Otoha's later "who can say?" plus her aside about Takatora depend on that. - Suggested EN: `So you mean... you told only me? / 'Cause I'm special?{wait}`
-- **EVENT0/OMAKE_14@02DC0** - JP: なんだ！まさか子供たちと… - Problem: this なんだ is surprise at finding her, not alarm. "What!?" sounds too sharp for Kutani spotting Otoha playing with the kids. - Suggested EN: `Huh! Never thought she'd be / having a snowball fight with the / kids...{wait}`
-- **EVENT0/OMAKE_14@0311A** - JP: 手加減なんかしなくてよかったんじゃん - Problem: the meaning is right, but the joke lands better if Kutani sounds sulky about having gone easy on them. - Suggested EN: `Guess I shouldn't have gone easy / on them, huh.{wait}`
-- **EVENT0/OMAKE_14@002AB** - JP: 今さっき寝付いたところなんです - Problem: "the little one" repeats Kutani's line just before it (0027D). - Suggested EN: `The baby only just fell / asleep.{wait}`
+- **`EVENT0/OMAKE_14@00DF7`**
+  - JP gist: でも、なにかやつれてません？ ("But you look a bit worn out, don't you?")
+  - Problem: "But don't you look somewhat haggard?" is stiff. The negative question plus "somewhat" sounds formal rather than gently concerned, and Otoha is warm everywhere else. It also weakens the punchline of the Kinose checkup gag.
+  - Suggested EN: `But you look a little haggard...{wait}`
+- **`EVENT0/OMAKE_14@03B6E`**
+  - JP gist: 当然です / さあ、もどりましょう ("Of course. Now, let's go back.")
+  - Problem: "Come on," is breezier than Otoha's soft, polite register. Elsewhere in the chapter さあ comes out as "Now," or "Please," and those fit her better. Her calm, matter-of-fact tone is the joke here, right after the tsunami.
+  - Suggested EN: `Of course. Now, / let's head back.{wait}`
+- **`EVENT0/OMAKE_14@016C4`**
+  - JP gist: 新しい風物のひとつになりそうですね ("Looks like they'll become one of the new seasonal sights.")
+  - Problem: "It seems they could become a new seasonal tradition" is a bit wordy and abstract after the light festival exchange.
+  - Suggested EN: `They might become a new / summer tradition.{wait}`
+- **`EVENT0/OMAKE_14@00B29`** (keep as is, noted for reference)
+  - JP gist: 健康診断はなかなかですよ ("the health checkups are quite something")
+  - Note: "really something" is deliberately ambiguous. Kutani hears it as praise, then finds nobody there, gets chills and comes back haggard. That ambiguity sets up the gag, so leave it unchanged.
 
-Everything else holds together across the chapter:
-- **Otoha's voice** stays gentle, polite and motherly all chapter: "Hehe", "Oh my", "Come now".
-- **The mother theme** keeps its callbacks. "Like a mom" leads to "you big baby!", and later "If you're quiet and good, I'll buy you some" and "you sound just like a child" both pick it up again.
-- **Kinose's checkup gag:** nobody is there, Kutani feels a chill, and he comes back haggard saying "Don't ask." It lands.
-- **The Takatora tease** works, ending on her muttered aside and his "Tell meee!"
-- **The tsunami scene** keeps its rhythm. Kutani's "Clam miso soup tonight, then!" followed by "No, wait, this is no time for that!" lands, and Otoha's calm "let's start gathering again" sets up his closing aside.
-- **Kutani** stays a casual modern teen throughout, including the deadpan "once you get to my age".
-- **No reveals** are given away.
+Continuity and voice across the ten mini-scenes hold up:
+- **Running motif:** the "mom" idea starts in the baby scene (00478, 004EA "you big baby!"). It comes back in the festival candy bit (014CF, 014EF "If you're quiet and good, I'll buy you some"), and the snowball and sea scenes keep the "you're like a child" note (018D2, 0318A).
+- **Comedy beats land:**
+  - The Kinose dread gag.
+  - The tsunami scene: Kutani corrects himself ("Wait, what am I saying!?"), then gets distracted himself ("Clam miso soup tonight") before catching himself again.
+  - The quiet aside about Takatora at 01BB4, followed by "Tell meee!"
+- **Voices:** Otoha stays gentle, polite and a little teasing throughout. Kutani stays a casual modern teen.
+- **Glossary and reveals:** terms are correct (Kinose, Ue, Takatora, Yamatai), and nothing gives away a later reveal.
 
 ### Assessment
-`ok` - no Critical or Important issues: voices, callbacks and comic beats all hold, and only Minor wording polish remains (mainly the skyrockets/fireworks term at 015BB and 01680).
+`ok`: no Critical or Important issues. The scenes stay consistent in voice and tone, the motherly callbacks and gags survive, and only three small wording polishes are suggested.

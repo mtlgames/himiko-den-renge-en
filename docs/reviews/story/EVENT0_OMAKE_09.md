@@ -1,19 +1,39 @@
 ### Issues
 
-#### Critical (continuity break, reveal given away, wrong speaker)
+#### Critical
 None.
 
-#### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
+#### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- EVENT0/OMAKE_09@00E8B (and its follow-ups @00E36, @00ED9, @00F01). JP: a 合コン is a 合同コント (joint comedy skit), not a 合同コンパ (group date). Problem: the "double" pun works, but "double skit" isn't idiomatic English. "Double act" is the real English term for a comedy duo, so the turn from double date to double act would land harder. If this changes, Kutani's aside @00F01 needs a new point, because a manzai routine *is* a double act. Suggested EN:
-  - @00E8B "Huh? Sure it's a double. A 'double act'!"
-  - @00ED9 "A d-double act? That's the / 'double' you were talking about, / Agano?"
-  - @00F01 "(Besides, an act? That was just / her saying dumb stuff and / Tadami yelling at her.)". Or keep the current aside and only change @00E8B/@00ED9, accepting a looser fit.
-- EVENT0/OMAKE_09@00913. JP: ひどい目に会いましてねぇ～ (the manzai opener's sing-song ending). Problem: "of iiit" is an odd word to stretch and reads like a typo. Suggested EN: "Well, y'see, the other day I had / a real awful time, I tell yaaa."
-- EVENT0/OMAKE_09@00C04. JP: あほか！ (tsukkomi). Problem: "Are ya stupid!?" sounds harsher than the stock Kansai straight-man jab. Suggested EN: "Ya dummy! Anybody coulda / figured that out! Ya gotta be / more careful, y'know."
-- EVENT0/OMAKE_09@00AD8. JP: なんや、バイオレンスな展開やね. Problem: Tadami's Kansai flavor goes slightly neutral here. Suggested EN: "Whoa, now ain't that a violent / turn of events."
+#### Minor
+- **EVENT0/OMAKE_09@00F01**
+  - **JP gist:** "Besides, that wasn't a sketch (コント), it was manzai."
+  - **Problem:** Kutani is being pedantic. Agano called it a 合同コント, a joint sketch, and he corrects her that it was really manzai, a stand-up double act. The English chose "double act" for the pun, and that phrase already means manzai. So "an act? That was just her saying dumb stuff and Tadami yelling at her" ends up describing exactly a double act, and the correction falls flat. The line still reads as a dismissive aside, so the scene isn't broken.
+  - **Suggested EN:** `(Besides, that wasn't an act, / that was a stand-up routine. / Not the same thing.)` Or keep his dismissal but stop it describing a double act: `(Besides, calling that an "act" / is pretty generous...)`
+- **EVENT0/OMAKE_09@01D04**
+  - **JP gist:** "So wouldn't you be alone with a wonderful person (すてきな人)?"
+  - **Problem:** Kutani's comeback repeats Agano's own words from @01CAB, where she complains there'd be no すてきな人 on the island. The English uses "cute guys" in @01CAB and then "the guy you love" here, so the punchline loses its echo of her words.
+  - **Suggested EN:** `I mean, come on... You'd have / a cute guy right there with you! / Isn't that the whole point?`
+- **EVENT0/OMAKE_09@00E36**
+  - **JP gist:** "It's a gōkon! Go-u-ko-n!"
+  - **Problem:** "a double" is an odd noun on its own, though Kutani's "double date" in the next line explains it. This is acceptable as pun setup. If there's room, Agano could say the full phrase.
+  - **Suggested EN:** `Huh? Can't you tell? It's / a double! D-O-U-B-L-E!` (keep), or `...It's a double-whatsit! D-O-U-B-L-E!`
+
+Notes: the running gags all land:
+- Tadami's "That's the beach, ya dope!" (@00A1D) pays off in "I'm tellin' ya, that's the BEACH!" (@00CC4).
+- The sign-off "Thank ya, thank ya! We're here all weeek!" is the same at both @00D18 and @00FA5.
+- Agano's Kansai-style "なんでやね～ん" comeback at Kutani (@00F90) keeps its beat.
+
+The three branches of the eating choice read coherently. The first ends with Kutani stuck paying her bill (@01667–@016FE), the second with "Mind your own business!", and the third with the good-mood ending. Every mini-scene keeps a clear setup and punchline:
+- the capsized boat
+- the splash and slip
+- the island fantasy undercut by "cute guys and food"
+- the Tanabata romance undercut by yakisoba
+- the Aomori snowboard excuse
+- the tsunami ending on "Learn your lesson a little, would ya..."
+
+Voices hold throughout. Agano stays breezy, with stretched vowels and a polite ですよ register toward Kutani, and her manzai storytelling stays in character. Tadami keeps her Kansai voice ("ya", "ain't", Kutani-han). Kutani stays a deadpan, sarcastic modern teen. Nothing reveals later story.
 
 ### Assessment
-`ok`: all the sketches hang together and their callbacks land: the boat insult and the "something mean" line, the beach/mountain mix-up and its closing tsukkomi, the unpaid-bill punchline, and the wet clothes from @02E72 coming back at @02F3F. Agano's voice stays breezy and Tadami's Kansai voice holds throughout, so only small polish items remain.
+`ok`: no continuity breaks or voice drift, and every gag and emotional beat of the Agano bonus vignettes survives. Only three small wording tweaks are left for the polish pass.

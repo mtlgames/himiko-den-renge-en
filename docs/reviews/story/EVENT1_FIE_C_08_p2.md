@@ -7,16 +7,17 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_08@036A3` - JP: "So a beauty stops being a beauty when she's angry? As if such a beauty exists!" - Problem: "Does such a beauty even exist!?" can read as "Is there a woman that beautiful?", which blunts her point that a true beauty stays beautiful when angry. Her next line (@036F0) depends on that point. - Suggested EN: `What did you say!?{wait}So a beauty stops being / beautiful when she's angry? As if / a TRUE beauty ever would!?{wait}`
-- `EVENT1/FIE_C_08@03F16` - JP: やすく見られた, "I've been taken very cheaply." - Problem: she is stung at being treated as one more of the "playboy's" women. "You certainly think little of me" is milder than the jealous, offended JP, and this is the line where the scene turns into a beating. - Suggested EN: `My, you must take me for a / cheap woman! Kutani-sama, prepare / yourself!{wait}`
-- `EVENT1/FIE_C_08@03BC0` - JP: がっくし, a comic slump after his gift idea is shot down. - Problem: "...Crushed." is a little flat for the punchline. - Suggested EN: `...Shot down.{wait}` or `...Total flop.{wait}`
-- `EVENT1/FIE_C_08@0359E` - JP: he goes in "with the resolve of someone stepping into a starving tiger's cage." - Problem: the EN drops the "resolve" framing. The later rain scene (@038D4) keeps it ("like a sailor setting out into a storm"), so the two mock-heroic openers don't match. - Suggested EN: `Okay! Time to ask Tenmoku out. / Like walking into a starving / tiger's cage!{wait}`
+- **EVENT1/FIE_C_08@040E6 (choice 1)** - JP: 天目も機嫌をなおせよ ("you lighten up too, Tenmoku"). Problem: "Tenmoku, you cheer up too" makes it sound like she is sad. Her reply at @0414C ("That makes it sound as though I'm bullying the soldier!") only follows if Kutani has told her she is being too harsh. "Cheer up" works at @0435F, where he is soothing her with new clothes, but it does not set up this reply. Suggested EN: `Tenmoku, you lighten up too`
+- **EVENT1/FIE_C_08@04206** - JP: そうだ、そうだ！ (Kutani joining in on her side). Problem: in English, "Yeah, yeah" often sounds dismissive, which works against him siding with her too eagerly. That eagerness is what sets up her "You've been quite noisy for a while now!" at @04242. Suggested EN: `Yeah, you tell him! That's right!`
+- **EVENT1/FIE_C_08@03F16** - JP: ずいぶんとやすく見られたものね ("you've taken me very lightly"). Problem: "take me for a cheap woman" adds a sexual meaning that the Japanese doesn't have. Her pride is hurt at being treated as one girl in a line, and she isn't being called promiscuous. Suggested EN: `My, you certainly hold me cheap! Kutani-sama, / prepare yourself!` (or `My, you must think very little of me!`)
+- **EVENT1/FIE_C_08@041DC** - JP: とにかく今後は… (choice 2 branch, straight after Kutani's "Shape up, you!"). Problem: "In any case" reads oddly here, since Kutani has just agreed with her and nothing needs setting aside. Suggested EN: `From now on, report even the / smallest matter at once!`
+
+Checked and fine:
+- **Callbacks:** "dazzling" carries over from the choice at @03645 to @03850. "Beauty and health" from the book choice comes back in @03B62. "Taking it out on him" comes back in @042E8. The bad mood from the previous date is recalled at @03FFA.
+- **Tenmoku's voice:** "Oh my", "I shall become ever so much flashier", the "Ohohoho" laughs and "Kiyomizu-san" stay consistent all chapter, and she sounds like her style-reference row.
+- **The child's lisp:** th for s is kept the same throughout. The running gag じごろ is "playboy", as the glossary rules.
+- **Comedy:** the pressed-flowers tease, Kutani's "...Shot down." and the "Mithter Playboy" scene all land as strongly as the Japanese.
+- **Continuity and reveals:** nothing is given away early.
 
 ### Assessment
-`ok` - Story order and callbacks all hold. These include:
-- the "you're not my fault / my feelings are the problem" exchange;
-- Tenmoku's "secret hobby" tease;
-- the lisping kid's "playboy" gag, which leads into the "pretty mad" follow-up and the "bad mood last time" opener;
-- the soldier scene, where the "Quit taking it out on him" choice gets the reply "Taking it out on him? Who, me!?".
-
-Tenmoku stays a theatrical grande dame all chapter ("Oh my", "I shall", "Ohohoho"). Kutani stays a casual teen who flip-flops for comedy ("Yeah, yeah, that's right!" then "Okay, you can go now!"). The kid's lisp is kept, and the lisping kid appears only in this file.
+`ok`: there are no Critical or Important issues. Continuity, Tenmoku's voice and the comic beats hold for the whole chapter, and only four Minor wording fixes are left for the polish pass.

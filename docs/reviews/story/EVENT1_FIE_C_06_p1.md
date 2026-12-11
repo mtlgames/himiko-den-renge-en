@@ -6,25 +6,26 @@ None.
 #### Important
 None.
 
-Tadami's Kansai voice holds through every scene: "ya", "ain't", dropped g's, "y'know" and "Kutani-han". It breaks only where the Japanese breaks it on purpose. At 00824 she puts on a ladylike "Kutani-sama", and the English shows the switch clearly enough for Kutani's "doesn't suit you" to land.
+#### Minor
+- **EVENT1/FIE_C_06@01E75 and @02070** - 今日は思い切り羽を伸ばそう ("let's really relax and let loose today") - In English, "spread our wings" means venturing out or growing independent, not unwinding on a day out. - `Alright, today let's / really kick back and have fun.` (02070: `Really? That's great. / Alright, today let's really / kick back and have fun.`)
+- **EVENT1/FIE_C_06@02798** - 「でんがな、まんがな」: Kutani recognising the stock sound of her Osaka speech - "Y'know," "y'know" is a thin stand-in for her dialect. "Talk that sounds like / that" is also clunky. The next line (029D4) and 02972/02992 (the "it rubbed off on me" joke) depend on this setup, so it should name her speech more clearly. - `"You betcha," "y'know"...{wait}Never thought I'd hear / talk like that after / coming here.`
+- **EVENT1/FIE_C_06@033F9** - もう、しゃあないお人やわ - Tadami goes neutral here: "Honestly, you're hopeless." She has no dialect in this line, though she keeps it everywhere else in the scene. - `Honestly, ain't you a hopeless / one. Fine, fine. I'll take a / lil' breather too.`
+- **EVENT1/FIE_C_06@01109** - 堪忍や 九峪はん / 魔が差したんや - "Forgive me... The devil got into me" is a bit stiff for her caught-red-handed comic plea. - `Sorry, Kutani-han! The devil / made me do it!`
 
-The emotional peak of the restoration branch builds well, from 00B7E "I'm gonna be lonely..." to 00B8F "I'll miss ya somethin' awful". Several callbacks inside scenes are kept:
-- "secret" at 005C2 and 00738, which comes back as 030CA "That's a secret!"
-- "scared" at 0313F, picked up again at 03277 "It's almost a little scary"
-- the lost-wallet joke from New Year, echoed by the wallet birthday gift at 018D6
-
-The 転勤族/天金属 pun is rebuilt as "rolling stone" / "precious stone", and it works. The punchlines all land: the portraits gag (01228), the cash-instead-of-a-hot-spring line (02C22), "they do" (02EBE) and the Kansai rubbing off on Kutani (02972/02992).
-
-#### Minor (deferred to the polish pass)
-- `EVENT1/FIE_C_06@00EC6` - そのためにも = "for that (real peace) too" - "For their sake too" changes what she is working toward: it points at the crowd instead of the peace Kutani just mentioned. - `Right... That's why we gotta keep workin' hard, too.{wait}`
-- `EVENT1/FIE_C_06@01228` - 只深のがないぞぉ - The punchline works, but a shorter question hits harder after the drawn-out "Tadamiii...". - `Where's the one of you, / Tadamiii...?{wait}`
-- `EVENT1/FIE_C_06@02798` - 「でんがな、まんがな」 is Kutani imitating her speech - Quoting the "y'know" she has just said is good. "ain'tcha" is not in her previous line, so the imitation reads looser. - `"Y'know," "y'know"...{wait}` or `"No trouble at all, y'know!"...{wait}`
-- `EVENT1/FIE_C_06@0294E` - 色気がない = lacks feminine charm - "not sexy at all" is a bit stronger than the Japanese, and Kutani's answer about her being cute fits "charm" better. - `Ain't the way I talk just... not / ladylike at all?{wait}`
-- `EVENT1/FIE_C_06@02A20` - マンザイ - "comedy act" loses the Kansai double-act flavor, which is the point here because Tadami is the Kansai speaker. - `...feels like we're doin' a / comedy double act. It's fun.` (keep Kutani's g's: `doing`)
-- `EVENT1/FIE_C_06@037EE` - しょうがないじゃんか, a casual whine - "It can't be helped!" sounds stiff for Kutani. - `Gimme a break!{wait}`
-- `EVENT1/FIE_C_06@023C4` - と～ぜん, a stretched vowel - The glossary rule for ～ is stretched letters, not split syllables. - `...that's only / naturaaal, y'know!{wait}`
-- `EVENT1/FIE_C_06@0391E` - "find anything valuable?" - Elsewhere she drops the g every time. - `...find / anythin' valuable?{wait}`
-- `EVENT1/FIE_C_06@00A15` - ほんま、大忙しや - "We'll be busy, busy, for real." reads awkwardly. - `We'll be busy as all get-out, for / real.{wait}`
+### Notes on what holds up across the chapter
+- **Tadami's voice:** her Kansai-hustler voice is consistent across every scene: "ya", "ain't", "y'know", "-han", money talk. "Making a killing? / Gettin' by, gettin' by" (0243B, 02E04) is the same exchange both times.
+- **New Year scene:**
+  - Kutani's stiff greeting gets "Doesn't suit ya" (00546), and her fake-demure act gets "That kind of thing doesn't suit you" (0084A). The joke works both ways.
+  - The switch to "Kutani-sama" at 00824 keeps her put-on ladylike voice readable.
+  - The wallet line, "It's worth more'n my life" (006BA), lands.
+- **Restoration branch (00926-00BD1):** her loneliness builds well, through "Don't go actin' all cool!" to "I'll miss ya somethin' awful."
+- **Other comedy beats that land:**
+  - The punchline of the portrait-selling scene ("Where's the one of you, Tadamiii...?" / "Huh?").
+  - The King Game, where she cheats and orders a kiss.
+  - The 転勤族/天金属 mishearing, carried over as the "rolling stone / precious stone" pun.
+  - "It rubbed off on me" / "it ain't catchin'!".
+  - The "Serious about sweet-talkin' other girls" comeback (037B8).
+- **Continuity and reveals:** no continuity breaks. Nothing gives away a later reveal: 02F9F talks about "anyone who can become queen" in general, not about her becoming queen.
 
 ### Assessment
-`ok` - no Critical or Important issues: Tadami's voice, Kutani's teasing and the emotional and comic beats all hold through every scene, and only small polish points remain.
+`ok`: there are no Critical or Important issues. Tadami's voice, the callbacks and the emotional beats all hold across the chapter, and the four items above are Minor polish.

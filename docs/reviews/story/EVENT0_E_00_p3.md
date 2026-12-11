@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,11 +7,14 @@ None.
 None.
 
 #### Minor
-- `EVENT0/E_00@06972` - 鈴を捨てたら……還れないぞ (the bell is already thrown) - "If you throw away the bell" makes it sound like he hasn't thrown it yet. Fujina's line at @0675B gets away with the same JP because hers reads as a general rule. Kiyomizu reacts to something that has already happened. - "You threw away the bell... you can't go back now... What... an idiot you are..."
-- `EVENT0/E_00@06E16` - オレにはもう、なにもない！ あるのは…… - "I've got nothing left!" sounds like despair. Kutani means nothing else ties him to his old world now, and that sets up "All I've got is... you". - "Yeah, I've made up my mind. There's nothing else for me now! All I've got is..."
-- `EVENT0/E_00@06ECE` - 音羽さんがオレの中から消えていきそう - "fade away from inside me" is a literal, awkward rendering, and it softens his confession. - "...I was scared that someday you'd fade from my heart, Otoha-san."
-- `EVENT0/E_00@06920` - うち、嬉しい…… - With うち dropped, Tadami sounds neutral right before her comic "how many kids" punchline. A little Kansai colour would keep her voice. - "Aw, I'm so happy..." (or "Me, I'm so happy...")
-- `EVENT0/E_00@06010` - ……九峪さま！ (no stretched vowel) - "Kutani-samaaa!" anticipates the ぁ that only comes in her later line @06414. It's harmless for Ue, but the later stretch hits harder if this one stays plain. - "...Kutani-sama!"
+- `EVENT0/E_00@06624` - JP: "If you've thrown the bell away, you can't go back, can you!?" The choice has already been made and Kutani threw the bell before this line. - Problem: "If you throw away the bell" reads as a warning about something he might still do, so it lags behind what just happened. - Suggested EN: `The bell... Now that you've thrown / away the bell, you can never go / back, can you!?{wait}`
+- `EVENT0/E_00@06F0D` - JP: もう、ほんと、しょうがないんだから, fond exasperation said as she gives in. - Problem: "You're truly hopeless" is stiff and sounds a little like a real put-down, so the warmth before "But... I'm happy" is weaker. - Suggested EN: `Honestly... What am I / going to do with you?{wait}`
+- `EVENT0/E_00@06694` - JP: そんな……そんなこと……, Shino flustered at "stay with you forever." - Problem: "Saying such things..." is a dangling fragment. Shino's row asks for gentle and mature, and this line works better as a soft deflection. - Suggested EN: `Oh my... You shouldn't say / such things...{wait}`
 
 ### Assessment
-`ok` - The farewell roll-call and all fourteen "throw away the bell" scenes stay consistent. Otoha's hesitant "Kutani...-sama" resolves into a plain "Kutani-sama" at @06F2E. The Fujina and Kiyomizu scenes keep their matching "idiot" exchange. Kyo, Kouran, Tadami, Ue and Tenmoku sound like themselves. The "thrill" gag keeps its punchline. Only wording polish remains.
+`ok` - Every voice holds through the farewell roll-call and the "throw away the bell" endings:
+- Kouran's broken speech, Tadami's Kansai, Seika's and Ai's formality, Oribe's roughness and Otoha's "Kutani...-sama" hesitation all stay consistent.
+- The paired setups land: Fujina's "idiots" line with "Idiot men... I don't hate 'em", Kiyomizu's echo of it, and Tenmoku's "thrill".
+- Kyo's urgency carries through to the choice.
+
+Nothing in the chapter gives away who becomes queen.

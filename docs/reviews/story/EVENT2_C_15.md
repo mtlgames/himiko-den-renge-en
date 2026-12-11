@@ -1,16 +1,29 @@
 ### Issues
+
 #### Critical
 None.
 
 #### Important
 None.
 
-#### Minor (deferred to the polish pass)
-- EVENT2/C_15@004A4 - JP: "so we waited for the right moment, hoping to be of help" - The line before (0046E) already says "biding our time", so "bided our time" here repeats it in back-to-back boxes. The JP uses two different phrases (雌伏のとき, then 時期を待つ). - Suggested EN: `So we waited for the right moment, / hoping we could be of some help / to you...{wait}`
-- EVENT2/C_15@0006B - JP: "you people are...?" (あなた方, plural) - "And you are...?" loses the plural, though the replies answer for a group ("Us?", "We're fighting..."). The line also opens the chapter, so the "And" has nothing before it to follow. - Suggested EN: `And who might you all be...?{wait}`
-- EVENT2/C_15@00134 - JP: "the details, in time..." - "can wait for later" says the same thing twice, and it is a little flat for Shino's soft register. - Suggested EN: `The details can wait for / another time...{wait}`
-- EVENT2/C_15@00412 - JP: "if anything, we're the ones who were helped" - The line before (003DF) has just said "you saved us a lot of trouble", so "you helped us out" adds little. Keeping the こっちの方こそ contrast makes it land. - Suggested EN: `If anything, we're the ones who / should be thanking you.{wait}`
-- EVENT2/C_15@00610-00647 - This branch (Enshu meeting the party: "So you are the ones... sorry to have caused you trouble...") comes at the end of the file, after the "glad to have you" exchange. Read straight through, it looks like a step back, but it is an alternate branch in the file's order and the translation needs no change. This note is for the QA team only, so they test it as a separate path.
+#### Minor
+- `EVENT2/C_15@003DF` - いやあ、気にしなくていいよ (an easy-going "nah, don't mention it") - "Hey," reads like he's trying to get someone's attention, not brushing off thanks. - "Nah, don't worry about it. / Besides, you saved us a lot / of trouble taking that castle."
+- `EVENT2/C_15@0014A` - Shino's 会ってほしいのですが…… - Her two lines just before this have no contractions ("We are also fighting…"), then "we'd" turns up here, so her soft formal register slips a little. - "First, we would like you to meet / our commander, Kutani-sama..."
+- `EVENT2/C_15@00610` - では、あなた方が…… (an unfinished "then you are...") - "the army I've heard about" isn't in the Japanese. It still fits, because it picks up 0046E ("we heard of this army"), so the scene stays coherent. A version closer to the trailing-off original: - "Then you must be... the army / I heard about..."
+
+### Continuity, voice and emotion notes
+- **Branch openings:** six openings, one per candidate who leads the rescue. Each one keeps her voice:
+  - Imari: plain and earnest.
+  - Shino: soft and polite.
+  - Seika: regal ("Let us leave the details… I would have you meet").
+  - Fujina: swaggering, with her love of drink ("I'd love to pour you a drink").
+  - Kouran: broken English, and she calls herself "Kouran" where the Japanese has her do it.
+  - Tadami: Kansai hustler ("ya", "y'know", "Yamatai army folk").
+- **Each branch leads into the shared meeting:** every opening ends by asking him to meet the commander, and Enshu's reply at 00366 fits all six.
+- **Enshu:** polite and earnest all the way through. He introduces himself at 0042D, and his backstory flows in order: lying low with his father → heard of the army → waited for a chance → heard the castle was poorly defended → attacked on impulse.
+- **Kutani:** sounds relaxed and in character. The setup in 00556 ("Be more careful from now on") pays off cleanly through Enshu's question in 00571 and Kutani's offer to join forces in 00586.
+- **Alternate ending (00610–00647):** Enshu apologizes and says he should have contacted them first. This doesn't contradict the main thread.
+- **Reveals:** nothing gives away a later reveal, and no candidate is called "the Himiko."
 
 ### Assessment
-`ok` - There are no Critical or Important issues. Each candidate's lines at the meeting match their voice: Seika is regal, Fujina swaggers, Kouran's English is broken and she calls herself "Kouran", Tadami speaks Kansai, and Imari and Shino are plain or soft. Enshu stays politely formal throughout. The "from now on" setup and its callback (00556 → 00571 → 00586) are kept. The remaining issues are small repetitions in wording.
+`ok`: no Critical or Important issues. The voices, the shared meeting the six branches lead into, and Enshu's recruitment all hold together, and only three small wording points are left for the polish pass.

@@ -7,10 +7,10 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_13@0399C` - "If I die, that person ends up losing their granddaughter after all" - "all over again" means the old person already knows the real granddaughter is dead. They don't: at @03A42 Oribe lists learning of the death as the first blow. 結局 means "after all", so they lose the girl they believe is their granddaughter. - `...If I die, then in the end, / they'd lose their granddaughter / after all...{wait}`
-- `EVENT1/FIE_C_13@03AF4` - "wherever our feet and mood lead, let's walk a little" - "our fancy" sounds bookish for Kutani's casual teen voice, and the box ends with "bit." alone on the last line. - `Wherever our feet take us. / Let's just walk for a bit.{wait}`
-- `EVENT1/FIE_C_13@03A7F` - "not a nice story, is it?" - "it?" sits alone on the second line. A tighter line fits in one. - `...Not a happy story, is it?{wait}`
-- `EVENT1/FIE_C_13@04338` - "Yo, isn't it Kutani? What's up?" - "up?" sits alone on the second line. - `Yo, if it ain't Kutani. / What's up?{wait}`
+- **EVENT1/FIE_C_13@03BEF (choice 2)**: The JP is おっぱい出るかい？, a crude, leering joke. "Oribe, can you breastfeed?" sounds clinical and loses the rudeness that earns the punch at @03E03-@03E4A ("That's what you get for sayin' somethin' rude"). Suggested EN: `Oribe, got any milk in there?`
+- **EVENT1/FIE_C_13@040D7**: つ……つっぱり？ is Oribe tripping over a word she doesn't know. Kutani then defines it at @040E8. "De... delinquent?" reads more like she has taken offence than like she is asking what the word means, which weakens the reason for his explanation. Suggested EN: `A de... delin-what?`
+- **EVENT1/FIE_C_13@0399C**: あの人 is one specific person, the grandparent who took Oribe for their granddaughter. The singular "they" in "they'd lose their granddaughter" can read as plural, especially next to @03A1B and @03A42 ("telling them", "they'd learn"). If part 1 shows a grandmother or grandfather, use "she" or "he" in all three lines so the grandparent stays one clear person. Suggested EN: `...If I die, then in the / end, she'd lose her / granddaughter after all...` (only if part 1 shows a grandmother).
+- **EVENT1/FIE_C_13@03CF6**: The line break leaves the single word "story." alone on the second line. Suggested EN: `Just so you know, / that's only a story.{wait}`
 
 ### Assessment
-`ok` - Oribe sounds like the same rough, dropped-g tomboy all chapter and Kutani stays casual. Three beats land as strongly as in the Japanese: the "breastfeed" line gets her punch (@03E29 / @03E4A), the "as many mothers as kids" jab, and the switch from "you know me" to "you don't get me" across the delinquent and leader choices. The repeated Takatora lines follow each branch correctly, and nothing gives a later reveal away.
+`ok`: The branches read coherently. Kutani tells Princess Kaguya to an Oribe who takes "the world of the gods" literally, and the setups pay off: the slap, the "as many mothers as kids" playboy jab, the delinquent-girl insight, the class-leader misread and the fake slip at the river. Oribe's rough tomboy voice stays consistent all chapter, and Kutani stays relaxed and teasing. The only issues are Minor.

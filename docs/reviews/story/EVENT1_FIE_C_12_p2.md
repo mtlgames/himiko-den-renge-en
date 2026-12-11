@@ -7,23 +7,20 @@ None.
 None.
 
 #### Minor
-- `EVENT1/FIE_C_12@037F3` - 後のこと考えてない？ ("aren't you thinking about what comes after?") - The English adds a "she" that the Japanese doesn't have. The last person named is Ai-san (@03736), so the reader takes "she" to mean Ai. Then Ue says "I won't tell Sis Io", which jumps to a different sister. - "Aren't you worried about what'll happen later?"
-- `EVENT1/FIE_C_12@03B2F` (choice, option 2) - 実験で部屋にこもるからだよ ("that's because you shut yourself in your room for experiments") - The English drops "that's because", so the option reads as a statement and not as Kutani's explanation of why she has few friends. - "'Cause you lock yourself up experimenting"
-- `EVENT1/FIE_C_12@03BA8` - まずは身近な仲間を大切にしようぜ ("look after the friends close to you first") - The ぜ is casual, but "First, take good care of the friends close to you" sounds stiff and preachy for Kutani. - "Start by looking after the friends you've already got.{wait}Though hey, the more friends the better."
-- `EVENT1/FIE_C_12@042DA` - おむら……いす？ (Ue garbles the unfamiliar word as "omura... isu", where isu means "chair") - "Omu... rice?" says the word correctly in two halves, so her confusion over a word she has never heard doesn't come through. - "Omu... rye... ice?"
-- `EVENT1/FIE_C_12@04278` (choice, option 2) - フランス料理だろ、この場合は ("it's gotta be French food in this case") - The だろ makes this a confident claim. "French food, given the occasion" sounds flat by comparison. - "Gotta be French food for this"
+- `EVENT1/FIE_C_12@03D46` - JP: "Because you're a boy, Kutani-sama; there are things you can only talk about with girls" - The line answers "Can't I be your friend?", so starting with "'Cause" doesn't follow from the question. The Japanese もん carries a "but". - Suggested EN: `But you're a boy, / Kutani-sama!{wait}There's stuff you can only talk / about with other girls.{wait}`
+- `EVENT1/FIE_C_12@03EB9` - JP: choice 3, "No, because it'd be trouble if something weird came out" - On its own in the menu, "No." could read as a refusal of Ue rather than Kutani forbidding the project. The reply that follows ("No means no!") depends on this choice reading as a veto. - Suggested EN, choice 3: `Don't. What if it comes out weird?`
+- `EVENT1/FIE_C_12@03B2F` - JP: choice 2, "It's because you shut yourself in your room for experiments" - Choice 1 ends with "?" and choices 2 and 3 have no consistent punctuation. Choice 2 is also a fragment. - Suggested EN, choice 2: `It's 'cause you hole up experimenting`
+- `EVENT1/FIE_C_12@03736` - JP: "Hmm, speaking of Ai-san, it's true, which is which..." - "it's true, it's hard" repeats "it's" twice and reads awkwardly. - Suggested EN: `Hmm... Take Ai-san. Yeah, / it's hard to say / which is which...{wait}`
 
-Notes from the whole-chapter read:
-- **Continuity:** each branch holds together on its own.
-  - In the puppet scene, Kutani's trap works: Ue's "Why not?" gives her away. In the "no" branch, the "No means no!" / "all the more reason" logic holds.
-  - "My bad for asking!" (@04491) comes back as "My bad for asking for rice balls..." (@04552). That callback works.
-  - The scene with the servant (portrait 47) and Seika links up: Seika's "Thank Kutani-sama for that, not me" leads to Ue's quiet "I see... Kutani-sama did...", and the scene ends tenderly as it should.
-- **Voices:** all stay in character.
-  - Ue is bubbly all chapter, with stretched words ("Bye-byeee!", "How comeee!!", "All doooone!").
-  - Io's polite menace in private works ("Now then, perhaps you'll explain what you meant.").
-  - Seika is regal with Kutani and softer with Ue, which matches the わよ she uses there.
-  - Kutani's teasing and panic ("Ah, w-well, that's... um...") come across well.
-- **Comedy:** all three cooking outcomes keep their punchlines: the katsudon twist, "the obligatory whole-roasted snail", and "*crumble crumble crumble*".
+The rest of the chapter holds up:
+- **Running jokes:** Ue promises not to tell Io and tells her at once, and Io's polite "perhaps you'll explain" lands as a threat. The "My bad for asking!" line comes back in the rice-ball ending ("My bad for asking for rice balls..."), and the "*crumble*" gag ends the scene.
+- **Voices:**
+  - Ue stays bubbly throughout ("Kutani-samaaa", "Whaaat! How comeee!!", "you meanie") and turns sincere in the quiet endings without going flat.
+  - Seika is regal with Kutani ("I am told", "As you wish") and softer with her retainer, which matches the casual わよ in the Japanese.
+  - Io's soft polite register fits this private scene.
+  - Kutani stays a relaxed teenager throughout.
+- **Story flow:** The friends, puppet, cooking and low-spirits branches each follow on from their choices.
+- **Reveals:** nothing in the chapter gives a later plot point away early.
 
 ### Assessment
-`ok` - Nothing Critical or Important: continuity, voices and the comedy and emotional beats all hold, and the only findings are small phrasing tweaks for the polish pass.
+`ok` - No Critical or Important issues: voices, jokes and the flow through each branch all hold up, and the four items above are small wording fixes.

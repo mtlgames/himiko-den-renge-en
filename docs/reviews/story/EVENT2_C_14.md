@@ -1,4 +1,5 @@
 ### Issues
+
 #### Critical
 None.
 
@@ -6,13 +7,9 @@ None.
 None.
 
 #### Minor
-- `EVENT2/C_14@004A4` - JP: so I waited for the right moment, hoping to be of use - the line before (`@0046E`) says "My father and I... we", but this line switches to "I", and "waited for my chance" repeats "biding our time" from that line. - suggested EN: `So we watched for a chance / to be of some help to you...{wait}`
-- `EVENT2/C_14@0024E` - JP: "I'd like to say 'let's have a drink', but..." - "I'd say let's have a drink" is a little stiff for Fujina's swagger. - suggested EN: `I'd love to pour you a drink, / but... first, go meet our / commander.{wait}`
-- `EVENT2/C_14@00610` - JP: "Then you are (the ones)..." - this is Enshu realising who rescued them. "Then you must be the ones..." trails off with nothing for "the ones" to refer to. - suggested EN: `Then you're the army I've / heard about...{wait}`
+- `EVENT2/C_14@002F5` / `@00327` - Tadami greets Enshu (あんさん, 無事やったか, うちら…モンや) - Only "ya" carries her Kansai voice. Next to the other candidates' greetings she sounds almost neutral, while her style-reference row asks for "y'know" and "ain't". - `Glad ya made it out / in one piece... Us? We're / with the Yamatai army, y'know.{wait}` / `Details can wait, y'know. First, / we want ya to meet our commander.{wait}`
+- `EVENT2/C_14@00610` - では、あなた方が…… ("So you are...") - "the army I've heard about" is not in the Japanese. It fits Enshu's later line that he "heard of this army" (@0046E). But this line belongs to an alternate branch, and the added clause could repeat what he says in the main branch if the two can play together. A closer line is safer. - `So you're the ones.../ ...{wait}` or `Then you must be.../ ...{wait}`
+- `EVENT2/C_14@0024E` - 先にあたしらの総大将に会ってくれ - "go meet our commander" sounds as if Fujina is sending him off alone, but the party is taking him there (Enshu asks to be led in @00366). - `I'd love to pour you / a drink, but... first, / come meet our commander.{wait}`
 
 ### Assessment
-`ok` - The joining scene reads smoothly in story order, and it lands its key beats:
-- **Variant replies:** each candidate's reply keeps her voice (Seika regal, Kouran broken, Tadami's "ya", Fujina blunt).
-- **"From now on" callback:** Kutani's "be careful from now on" turns into the recruitment offer, and the callback works.
-- **Thanks echo:** "you saved me" / "you saved us the trouble" carries over from the Japanese.
-- **No early reveal:** Enshu's name is first used where he introduces himself.
+`ok` - All six party greetings say the same thing in each heroine's voice. Enshu stays courteous throughout. The "from now on" callback (@00556 -> @00571 -> @00586) keeps its turn into the invitation to join, and nothing reveals later events early.

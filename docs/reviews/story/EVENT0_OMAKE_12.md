@@ -7,21 +7,20 @@ None.
 None.
 
 #### Minor
-- `EVENT0/OMAKE_12@00DA5` - それよりも……なかなかうまくできてるじゃないか - Kutani says "More importantly" here and also in 00941 ("More importantly, get off me"). Within one chapter the repeat sounds stiff and a little formal for him. - `Told you it's fine, didn't I? / Anyway... these turned out / pretty good!`
-- `EVENT0/OMAKE_12@00E48` - そっちの方を今度は食べてよ！ - The JP is an eager request (～てよ). "Now eat those ones too!" reads as an order, which is bossier than Ue's bubbly tone. - `Try those ones next, okay!`
-- `EVENT0/OMAKE_12@013F1` - やったなぁ！　九峪さま - The JP is the playful "now you've done it!" comeback of a water fight. "Hey, you got me" drops the threat of payback that sets up her chasing him. - `Ooh, you're gonna get it, / Kutani-sama!`
-- `EVENT0/OMAKE_12@0153E` - ぶぅ～ - In Ue's other pouts (03ACA, 0298E) "Hmph!" has an exclamation mark and fits her stretched vowels better. Here the flat "Hmph." with a full stop undersells the sulk. - `Hmmph!`
-- `EVENT0/OMAKE_12@02C7F` - お、おい / それはいったい…… - "What on earth" is a little stiff and old-fashioned for Kutani when he panics. - `H-hey... What the heck is / that...?`
-- `EVENT0/OMAKE_12@03C33` - そういうときは / 銀次郎を手動操作にして - "When that happens" doesn't follow from Kutani's "that's boring". The JP means "for times like that", i.e. when it gets boring. - `If I get bored, I switch / Ginjiro to manual and steer it / to the clams myself!`
-- `EVENT0/OMAKE_12@03D08` - まるでラジコンだな - Ginjiro is a digging machine, not a car. "Remote-control car" names the wrong thing, and the line also takes two rows. - `It's like a remote-control toy...`
-- `EVENT0/OMAKE_12@017B2` - あのね、わたしね - "Y'know, I wanna... I wanna" doubles the verb, so the hesitation lands on the wrong words. The JP stutter is on "あのね、わたしね" (the build-up), not on the verb. - `Um, y'know... I wanna do / watermelon splitting!`
+- `EVENT0/OMAKE_12@0153E` - ぶぅ～ (Ue pouting) - Ue pouts three times in this chapter. This line is spelled "Hmmph!" but the other two (`@0298E` ぶー, `@03ACA` ぶー) are "Hmph!". Use one spelling throughout. - `Hmph!`
+- `EVENT0/OMAKE_12@00941` - てへへ、じゃない！それよりも早くどいてくれ - "More importantly," is stiff for Kutani, especially while he's pinned under Ue. - `Don't "ehehe" me! / Forget that, just / get off me already...`
+- `EVENT0/OMAKE_12@0180B` - そんなこといわれても、用意してないしな - "even if you say that" is a word-for-word rendering and sounds flat for Kutani. - `Hmm, you say that, but I / didn't bring anything for it...`
+- `EVENT0/OMAKE_12@0121F` - 設定的にどうかな……なんて (a joke about her character design) - "in your character profile" is clunky. "In character" keeps the joke and reads more naturally. - `Hmm... It's not like it doesn't / suit you, but is it really / in character for you...?`
+- `EVENT0/OMAKE_12@02951` - 来たんだから文句言うなって - "I came, so don't complain" is literal. Kutani's casual voice would push back harder. - `Sorry, sorry. I showed up, didn't / I? Don't complain. So, what are / we doing again?`
+- `EVENT0/OMAKE_12@014AF` - えっ!! - Ue is surprised just as Kutani catches her, and "Oh!!" is weaker than the Japanese. - `Huh!?`
 
-Checks that passed:
-- The callbacks hold: "Don't 'whyyy' me!" and "Don't 'ehehe' me!" mirror each other, and "I did it again" at 03F63 echoes the carpet crash.
-- The "grown-up" wording in the clothes scene comes back at 01513.
-- The anti-Kutani-sama and clam-digging gadget names parallel each other, and the infomercial joke at 02CEA lands.
-- The watermelon punchline lands.
-- Ue keeps her stretched vowels and third-person "Ue" all chapter, and Kutani stays casual.
+Things that work across the chapter:
+- The joke where Kutani throws Ue's word back at her lands both times: "Don't 'whyyy' me!" (`@00709`) and "Don't 'ehehe' me!" (`@00941`).
+- The "too grown-up" teasing is set up at `@0125D`, Ue objects at `@012A4`, and Kutani pays it off at `@01513`.
+- Ue's closing line "I did it again" (`@03F63`) calls back to the carpet crash, and Kutani's "think twice before riding Ue's prototypes" at `@00A2E` supports it.
+- Ue stays bubbly in every scene. She uses stretched vowels and "Ehehe", and refers to herself as "Ue" exactly where the Japanese has 羽江 (`@00735`, `@01B12`, `@02D71`).
+- Kutani stays relaxed and teasing all the way through.
+- The TV-shopping parody at `@02CEA` and the boast that the machine is aimed at Kutani at `@02C9A` both keep their punchlines.
 
 ### Assessment
-`ok`: no continuity or voice breaks. Ue and Kutani hold their voices, the comic beats land, and only small wording polish is left.
+`ok` - Continuity, voices and the running gags all hold across the chapter's mini-stories; only small wording and consistency fixes remain for the polish pass.
