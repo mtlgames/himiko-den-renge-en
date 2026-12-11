@@ -157,8 +157,10 @@ def walk_plan(seen):
 # once when the file has no turn-5 talk (tools/debug/evevars.py), the map goes idle and the walker's jumps never run;
 # turn 4 starts a talk in every FIE_C file. (Turn 6 of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead.)
 WALK_POKE = {f"EVENT{d}/FIE_C_{n}": "v3.1=4" for d in (1, 2) for n in ("07", "09", "11", "12")}
-# FIE_C_10 at turn 4 hands over after 20 lines (like FIE_C_07 at 6). N3's first op returns to the map unless v0.94 == 1.
-WALK_POKE |= {f"EVENT{d}/FIE_C_10": "v3.1=6" for d in (1, 2)}
+# FIE_C_10 at turn 4 hands over to CHR_10 after ~20 walked lines, and at turn 6 before any line (session 63). Run it
+# again and again at turn 4: SEEN makes each run start past the lines the last one showed. N3's first op returns to
+# the map unless v0.94 == 1.
+WALK_POKE |= {f"EVENT{d}/FIE_C_10": "v3.1=4" for d in (1, 2)}
 WALK_POKE |= {f"EVENT{d}/N3": "v0.94=1" for d in (1, 2)}
 
 
@@ -171,6 +173,8 @@ def cmd_walk(a):
     todo, frames, claimed = [], 0, set()
     for f, sc, un in plan:
         name = "walk_" + f.replace("/", "_")
+        if a.only and f not in a.only:
+            continue
         if sc is None:
             print(f"  no scene/targets: {f} ({len(un)} unseen)")
             continue
@@ -251,6 +255,8 @@ def main():
     p.add_argument("--per-line", type=int, default=90)
     p.add_argument("--dry", action="store_true")
     p.add_argument("--redo", action="store_true", help="also files that already have a walk_ dir")
+    p.add_argument("--only", nargs="+", metavar="FILE", help="only these EVE files, e.g. EVENT1/N3 (one run at a "
+                   "time when host memory is low)")
     p.set_defaults(fn=cmd_walk)
     p = sub.add_parser("report")
     p.add_argument("--list", action="store_true")

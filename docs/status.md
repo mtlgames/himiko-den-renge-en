@@ -2,7 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (33,945 / 37,827 after removing stale walks; host memory too low to re-run), s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,441 / 37,827: EVENT1 N0 and FIE_C_10 walks left), s51 leftovers).
+- **Session 64 (phase 8):** host memory 0.3 GB free at start (java from other work). New `cover.py walk --only FILE..`
+  (one file per run). Foreground walks are fast (~450 frames/s): EVENT2/TANSAKU 29 s, EVENT1/N3 89 s (**N3 walks
+  now**, v0.94=1: 189/189 jumps to the end). EVENT1/N1 walked to its end (402 lines, WALKEND f48653) but the run went
+  past the 10-min foreground limit, was moved to the background and Claude Code killed it for low memory before the
+  final shot; its log counts, dir kept. Coverage **35,441 / 37,827**. FIE_C_10 diagnosis: at v3.1=6 the file loads
+  (zmap, kind 2) and hands over to CHR_10 ~300 frames later with no line, so `cover.WALK_POKE` is back to v3.1=4,
+  which walks ~20 lines before handing over. **Resume here** (foreground only, one file a call, timeout 600 s):
+  `cover.py walk --jobs 1 --per-line 150 --only EVENT1/N0` (~110k frames, ~4-6 min at normal memory); then
+  `rm -r work/qa/cover/walk_EVENT1_FIE_C_10` and repeat `cover.py walk --jobs 1 --per-line 20 --redo --only
+  EVENT1/FIE_C_10` while each run adds lines (SEEN skips what earlier runs showed, so every run starts past the
+  last handover); stop when a run adds none, and waive the rest. Then (c)/(d) of Session 61.
 - **Session 63 (phase 8):** host memory still ~0.9 GB free at start (other repos' pytest/gradle/Android qemu).
   Deleted the stale walk_ dirs (FIE_C_10, N3, N0, N1 in EVENT1 and EVENT2). Re-ran EVENT1/FIE_C_10 with
   v3.1=6 (foreground, 1m46): **still 0 jumps** (27 text). The log shows FIE_C_10 loads as a zmap script
