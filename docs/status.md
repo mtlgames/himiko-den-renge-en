@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,818 / 37,827 walked), s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (33,945 / 37,827 after removing stale walks; host memory too low to re-run), s51 leftovers).
+- **Session 63 (phase 8):** host memory still ~0.9 GB free at start (other repos' pytest/gradle/Android qemu).
+  Deleted the stale walk_ dirs (FIE_C_10, N3, N0, N1 in EVENT1 and EVENT2). Re-ran EVENT1/FIE_C_10 with
+  v3.1=6 (foreground, 1m46): **still 0 jumps** (27 text). The log shows FIE_C_10 loads as a zmap script
+  (`kind 2`, interpreter 2) and the walker never jumps in it; v3.1 is not the cause. Next idea: make probe_walk
+  drive interpreter 2's script pointer, or waive FIE_C_10's map talk. Then started N0+N1 (`--per-line 150
+  --budget 190000`): Claude Code killed it for low memory midway through N0 (675/1084, no final), and that dir
+  was deleted. Coverage now **33,945 / 37,827** (the deleted N0/N1/N3 dirs took their lines out; re-running them restores
+  ~2k). **Resume here:** the same plan as Session 62, run one file at a time in the foreground with
+  `--budget` just above that file's frames (N0 112550, N1 72800, N3 41000, EVENT2 TANSAKU 13150; `cover.py walk
+  --dry` shows them), and only with more than ~3 GB free.
 - **Session 62 (phase 8):** host memory still low at start (0.8 GB free; java/gradle and an Android qemu from other
   work held it, not ours). Ran the 10 small leftover walks (EVENT2 C_15, N1, REN_C_08..15, TANSAKU) with `--jobs 1`
   in the background: 9 finished, Claude Code killed the run during TANSAKU (0.1 GB free); walk_EVENT2_TANSAKU
