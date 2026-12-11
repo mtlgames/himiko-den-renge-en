@@ -156,7 +156,10 @@ def walk_plan(seen):
 # Per-file POKE for the walker where the scene's own start shows nothing: FIE_C_nn talks at the scenes' turn 5 end at
 # once when the file has no turn-5 talk (tools/debug/evevars.py), the map goes idle and the walker's jumps never run;
 # turn 4 starts a talk in every FIE_C file. (Turn 6 of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead.)
-WALK_POKE = {f"EVENT{d}/FIE_C_{n}": "v3.1=4" for d in (1, 2) for n in ("07", "09", "10", "11", "12")}
+WALK_POKE = {f"EVENT{d}/FIE_C_{n}": "v3.1=4" for d in (1, 2) for n in ("07", "09", "11", "12")}
+# FIE_C_10 at turn 4 hands over after 20 lines (like FIE_C_07 at 6). N3's first op returns to the map unless v0.94 == 1.
+WALK_POKE |= {f"EVENT{d}/FIE_C_10": "v3.1=6" for d in (1, 2)}
+WALK_POKE |= {f"EVENT{d}/N3": "v0.94=1" for d in (1, 2)}
 
 
 def cmd_walk(a):

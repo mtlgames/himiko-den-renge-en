@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,623 / 37,827 walked), s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,818 / 37,827 walked), s51 leftovers).
+- **Session 62 (phase 8):** host memory still low at start (0.8 GB free; java/gradle and an Android qemu from other
+  work held it, not ours). Ran the 10 small leftover walks (EVENT2 C_15, N1, REN_C_08..15, TANSAKU) with `--jobs 1`
+  in the background: 9 finished, Claude Code killed the run during TANSAKU (0.1 GB free); walk_EVENT2_TANSAKU
+  deleted (re-run it), EVENT2_N1 kept (26/26, only the final shot missing). Coverage **35,818 / 37,827**.
+  `cover.WALK_POKE` now starts FIE_C_10 at v3.1=6 and N3 at v0.94=1 (untested). **Resume here:** in the
+  **foreground** only, when memory allows: delete walk_EVENT1_FIE_C_10, walk_EVENT2_FIE_C_10, walk_EVENT1_N3,
+  walk_EVENT2_N3, walk_EVENT1_N0, walk_EVENT2_N0, walk_EVENT1_N1; run `cover.py walk --per-line 85 --jobs 1
+  --budget 60000` for TANSAKU + FIE_C_10 + N3 first (check `walks`: N3 must show text > 0; if not, read N3's
+  first ops in evevars.py for the other vars v0.60/v0.61/v0.50), then N0/N1 with `--per-line 150`. Then (c)/(d)
+  of Session 61 below.
 - **Session 61 (phase 8):** **Line walker over every EVE file:** `probe_walk.lua` now takes SEEN (skips shown keys),
   matches heads the warp patched, starts walking a file that never shows a first line; `cover.py seen|walk|walks`
   (docs/re/flow.md §Text coverage, Line walker). 7 batches: **35,623 / 37,827** lines shown (was 4,777). Stopped
