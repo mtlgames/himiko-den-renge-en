@@ -235,7 +235,7 @@
    "id": "EVENT0/OMAKE_12@00941",
    "kind": "line",
    "jp": "てへへ、じゃない！\nそれよりも\n早くどいてくれ……{wait}",
-   "en": "Don't \"ehehe\" me! More\nimportantly, get off me\nalready...{wait}",
+   "en": "Don't \"ehehe\" me!\nMore importantly,\nget off me already...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -340,7 +340,7 @@
    "id": "EVENT0/OMAKE_12@00DA5",
    "kind": "line",
    "jp": "大丈夫だって言ったろ？\nそれよりも……\nなかなかうまくできてるじゃないか{wait}",
-   "en": "Told you it's fine, didn't I?\nMore importantly... these turned\nout pretty good!{wait}",
+   "en": "Told you it's fine,\ndidn't I? Anyway... these\nturned out pretty good!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -361,7 +361,7 @@
    "id": "EVENT0/OMAKE_12@00E48",
    "kind": "line",
    "jp": "そっちの方を今度は食べてよ！{wait}",
-   "en": "Now eat those ones too!{wait}",
+   "en": "Try those ones next, okay?{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -487,7 +487,7 @@
    "id": "EVENT0/OMAKE_12@013F1",
    "kind": "line",
    "jp": "やったなぁ！　九峪さま{wait}",
-   "en": "Hey, you got me, Kutani-sama!{wait}",
+   "en": "Ooh, you're gonna\nget it, Kutani-sama!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -536,7 +536,7 @@
    "id": "EVENT0/OMAKE_12@0153E",
    "kind": "line",
    "jp": "ぶぅ～{wait}",
-   "en": "Hmph.{wait}",
+   "en": "Hmmph!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -585,7 +585,7 @@
    "id": "EVENT0/OMAKE_12@017B2",
    "kind": "line",
    "jp": "あのね、わたしね\nスイカ割りがしたいの！{wait}",
-   "en": "Y'know, I wanna... I wanna do\nwatermelon splitting!{wait}",
+   "en": "Um, y'know... I wanna\ndo watermelon splitting!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -753,14 +753,14 @@
    "id": "EVENT0/OMAKE_12@01D39",
    "kind": "line",
    "jp": "おっ、あの大きな笹がそうかな\n結構、みんな書いてるんだな……{wait}",
-   "en": "Oh, I bet that big bamboo's the\none. Looks like lots of people\nwrote wishes...{wait}",
+   "en": "Oh, I bet that big bamboo\nbranch is the one. Looks like\nlots of people wrote wishes...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_12@01D6F",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -844,7 +844,7 @@
    "id": "EVENT0/OMAKE_12@0298E",
    "kind": "line",
    "jp": "ぶー\n雪合戦って言ったじゃない\nもう……え～い！{wait}",
-   "en": "Hmph! I said a snowball fight!\nGeez... Take that!{wait}",
+   "en": "Hmph! I said a snowball\nfight! Geez... Take that!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -865,7 +865,7 @@
    "id": "EVENT0/OMAKE_12@02C7F",
    "kind": "line",
    "jp": "お、おい\nそれはいったい……{wait}",
-   "en": "H-hey... What on earth is\nthat...?{wait}",
+   "en": "H-hey... What the\nheck is that...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -886,7 +886,7 @@
    "id": "EVENT0/OMAKE_12@02CEA",
    "kind": "line",
    "jp": "今なら、説明書と\nわたしの手形付きだよ\nさぁ、いっくよぉ！　それえっ！{wait}",
-   "en": "Order now and you get a manual\nAND my handprint! Okay, here I\ngooo! Take thaaat!{wait}",
+   "en": "Order now and you get a\nmanual AND my handprint! Okay,\nhere I gooo! Take thaaat!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -928,7 +928,7 @@
    "id": "EVENT0/OMAKE_12@03ACA",
    "kind": "line",
    "jp": "ぶー\nそれってどういう意味ぃ？\n別に遊んでくれなくたっていいよ{wait}",
-   "en": "Hmph! What's that supposed to\nmeeean? You don't have to play\nwith me, y'know!{wait}",
+   "en": "Hmph! What's that supposed\nto meeean? You don't have\nto play with me, y'know!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -970,7 +970,7 @@
    "id": "EVENT0/OMAKE_12@03C33",
    "kind": "line",
    "jp": "そういうときは\n銀次郎を手動操作にして\n貝をとるもん{wait}",
-   "en": "When that happens, I switch\nGinjiro to manual and steer it\nto the clams myself!{wait}",
+   "en": "If I get bored, I switch\nGinjiro to manual and steer\nit to the clams myself!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -984,7 +984,7 @@
    "id": "EVENT0/OMAKE_12@03D08",
    "kind": "line",
    "jp": "まるでラジコンだな……{wait}",
-   "en": "It's like a remote-control\ncar...{wait}",
+   "en": "It's like a\nremote-control toy...{wait}",
    "spk": "13:FFFF"
   },
   {

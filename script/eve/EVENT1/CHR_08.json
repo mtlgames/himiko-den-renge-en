@@ -65,7 +65,7 @@
    "id": "EVENT1/CHR_08@004DC",
    "kind": "line",
    "jp": "あら、あたくしって罪ね\nまさにそのとおりですわ！{wait}",
-   "en": "My, what a sinful woman I am.\nThat is exactly right!{wait}",
+   "en": "My, I truly am too lovely for my\nown good. That is exactly right!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT1/CHR_08@00F3C",
    "kind": "line",
    "jp": "さすがの天目もこれには\nびっくりしたのかな？{wait}",
-   "en": "Even Tenmoku's surprised by this\none, huh?{wait}",
+   "en": "Even you're surprised by\nthis one, huh, Tenmoku?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT1/CHR_08@01DCB",
    "kind": "line",
    "jp": "雪さえも溶かす\nあたくしの熱いまなざしを\n九峪様は受け止められるかしら？{wait}",
-   "en": "Can you withstand my burning\ngaze, Kutani-sama, which melts\neven the snow?{wait}",
+   "en": "My burning gaze melts\neven the snow... Can you\nwithstand it, Kutani-sama?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT1/CHR_08@020FD",
    "kind": "line",
    "jp": "あーら、九峪様\nなにかご用ですの？{wait}",
-   "en": "Oh my, Kutani-sama. Is there\nsomething you need?{wait}",
+   "en": "Oh my, Kutani-sama. Is\nthere something you need?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -450,14 +450,14 @@
    "id": "EVENT1/CHR_08@0217B.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
    "id": "EVENT1/CHR_08@021FC",
    "kind": "line",
    "jp": "ようし\nじゃオレも負けてられないな\n食べるぞ！{wait}",
-   "en": "Alright, then I can't lose\neither. Time to eat!{wait}",
+   "en": "Alright, then I can't let\nyou beat me. Time to eat!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT1/CHR_08@022FF",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -541,7 +541,7 @@
    "id": "EVENT1/CHR_08@02402",
    "kind": "line",
    "jp": "まだ、なにかご用ですの？{wait}",
-   "en": "Is there something\nelse you need?{wait}",
+   "en": "Is there still\nsomething you need?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -604,14 +604,14 @@
    "id": "EVENT1/CHR_08@025D5",
    "kind": "line",
    "jp": "ああ、まあね\n（やれやれ\n　なんとか機嫌がなおったぞ……）{wait}",
-   "en": "Yeah, well...\n(Phew... Looks like I managed to\ncheer her up...){wait}",
+   "en": "Yeah, well... (Phew...\nLooks like I managed\nto cheer her up...){wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_08@0269B",
    "kind": "line",
    "jp": "あーら\nなにが無謀なんですの？{wait}",
-   "en": "Well, well! And what is so\nreckless, pray tell?{wait}",
+   "en": "Well, well! And what is\nso reckless, pray tell?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/CHR_08@0273E",
    "kind": "line",
    "jp": "そうかしら\nまあ、それほどでもないわよ\nでも諦めずに、またいらっしゃいね{wait}",
-   "en": "Do you think so? Oh, you flatter\nme. But do not give up hope--do\ncome again, won't you?{wait}",
+   "en": "Do you think so? Oh, you flatter\nme. But do not give up hope--do\ncome again, will you not?{wait}",
    "spk": "25:FFFF"
   },
   {

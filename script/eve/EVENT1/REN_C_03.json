@@ -240,14 +240,14 @@
    "id": "EVENT1/REN_C_03@007FD",
    "kind": "line",
    "jp": "そうですよねぇ\nおだしはちょっとシジミに負ける\nでも、具としてはアサリですよねぇ{wait}",
-   "en": "Quite so... Shijimi clams make a\nslightly better broth, but to\neat, it must be asari...{wait}",
+   "en": "Yes, exactly... Shijimi clams\nmake a slightly better broth,\nbut to eat, it must be asari...{wait}",
    "spk": "03:003A"
   },
   {
    "id": "EVENT1/REN_C_03@00833",
    "kind": "line",
    "jp": "なんかアサリの味噌汁って\n家庭的だよねぇ{wait}",
-   "en": "Clam miso soup just feels so\nhomey, y'know?{wait}",
+   "en": "Asari miso soup just\nfeels so homey, y'know?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT1/REN_C_03@00955",
    "kind": "line",
    "jp": "わかったよ\n都合をつけていくよ{wait}",
-   "en": "Got it. I'll make time and go.{wait}",
+   "en": "Got it. I'll make time for it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/REN_C_03@00BC6",
    "kind": "line",
    "jp": "本当？\nやったね\nじゃぁ、都合つけていくよ{wait}",
-   "en": "Really? All right! Then I'll\nmake time and go.{wait}",
+   "en": "Really? All right! Then\nI'll make time for it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -912,7 +912,7 @@
    "id": "EVENT1/REN_C_03@014A2",
    "kind": "line",
    "jp": "気軽に楽しめる遊び……ねえ{wait}",
-   "en": "Easy, fun games... huh.{wait}",
+   "en": "A casual game you\ncan all enjoy... huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT1/REN_C_03@014EE",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -274,7 +274,7 @@
    "id": "EVENT0/OMAKE_04@010E8",
    "kind": "choice",
    "jp": "スカイマリー\nダンシングシノ\nスターセイカ\nフジナカクテル\nチャイナコウラン\nタダミアキンド",
-   "en": "Sky Mari\nDancing Shino\nStar Seika\nFujina Cocktail\nChina Kouran\nTadami Trader",
+   "en": "Sky Imari\nDancing Shino\nStar Seika\nFujina Cocktail\nChina Kouran\nTadami Trader",
    "wide": "0-5,7-10,12-13,15-20,22,24-28,30-37,39-44"
   },
   {
@@ -316,7 +316,7 @@
    "id": "EVENT0/OMAKE_04@01332",
    "kind": "line",
    "jp": "って、どっちなんだよ藤那\n言ってることが、さっきと違うぞ{wait}",
-   "en": "Wait, which is it, Fujina?\nThat's not what you said a\nminute ago.{wait}",
+   "en": "Wait, which is it,\nFujina? That's not what\nyou said a minute ago.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -400,7 +400,7 @@
    "id": "EVENT0/OMAKE_04@0155F",
    "kind": "line",
    "jp": "藤那……\n言ってることが違ってないか？{wait}",
-   "en": "Fujina... Aren't you\ncontradicting yourself?{wait}",
+   "en": "Fujina... Isn't that different\nfrom what you said before?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -491,7 +491,7 @@
    "id": "EVENT0/OMAKE_04@01947",
    "kind": "line",
    "jp": "ふぅ……そうか……\nどうやら、あたしの力では\n現状を打開できないようだな……{wait}",
-   "en": "Phew... I see... Seems my power\nalone can't turn this situation\naround...{wait}",
+   "en": "Sigh... I see... Seems\nmy power alone can't turn\nthis situation around...{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -687,7 +687,7 @@
    "id": "EVENT0/OMAKE_04@01FFF",
    "kind": "line",
    "jp": "おまえも肴だと言ったろう\n九峪が沈んでいれば\nこっちも酒がまずくなる{wait}",
-   "en": "I told you, you go with my sake\ntoo. If you're glum, Kutani, my\nsake turns sour.{wait}",
+   "en": "Didn't I tell you? You go\nwith sake too. If you're glum,\nKutani, my sake turns sour.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -848,7 +848,7 @@
    "id": "EVENT0/OMAKE_04@025A7",
    "kind": "line",
    "jp": "ああ、月見酒は最高にうまいぞ{wait}",
-   "en": "Yeah, sake under the moon is the\nfinest there is.{wait}",
+   "en": "Yeah, sake under the moon\nis the finest there is.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -995,7 +995,7 @@
    "id": "EVENT0/OMAKE_04@02A10",
    "kind": "line",
    "jp": "ああ、今宵の酒もまた格別{wait}",
-   "en": "Yes, and tonight's sake is\nexceptional too.{wait}",
+   "en": "Yeah, and tonight's sake\nis something special too.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -1296,7 +1296,7 @@
    "id": "EVENT0/OMAKE_04@03A74",
    "kind": "line",
    "jp": "わかった\n自分の分くらい自分で捕る！{wait}",
-   "en": "Fine! I'll catch my own share\nmyself!{wait}",
+   "en": "Fine! I'll catch\nmy own share, then!{wait}",
    "spk": "13:FFFF"
   },
   {

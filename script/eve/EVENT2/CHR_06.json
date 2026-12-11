@@ -44,7 +44,7 @@
    "id": "EVENT2/CHR_06@00328",
    "kind": "line",
    "jp": "今日は、商売ガタキもおらんし\nとり放題ちゅうことや{wait}",
-   "en": "There ain't no competition\ntoday,\nso it's all-you-can-grab.{wait}",
+   "en": "No competition here today,\nso it's all-you-can-grab.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/CHR_06@004D7",
    "kind": "line",
    "jp": "ごめんな、只深\nオレが悪かった{wait}",
-   "en": "I'm sorry, Tadami.\nMy bad.{wait}",
+   "en": "I'm sorry, Tadami.\nI was wrong.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -401,7 +401,7 @@
    "id": "EVENT2/CHR_06@00D03",
    "kind": "line",
    "jp": "まだ、ちょっとな……\nなんか、家族なんて\nこそばゆくて……{wait}",
-   "en": "It's just... still... Family and\nall, it feels kinda ticklish,\ny'know...{wait}",
+   "en": "It's just... still...\nFamily and all, it makes\nme kinda squirmy, y'know...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -548,7 +548,7 @@
    "id": "EVENT2/CHR_06@01347",
    "kind": "line",
    "jp": "結局、買わされちゃったな{wait}",
-   "en": "So she got me to\nbuy it after all.{wait}",
+   "en": "Guess you got me to\nbuy it after all.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/CHR_06@01419",
    "kind": "line",
    "jp": "そういえば、羽江が\n打ち上げ花火を発明したんだ{wait}",
-   "en": "Oh yeah, Ue invented skyrockets.\nYou know, fireworks.{wait}",
+   "en": "Oh yeah, Ue invented\nsomething called skyrockets.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT2/CHR_06@016EA",
    "kind": "line",
    "jp": "かわええなぁ……{wait}",
-   "en": "Ain't that cute...{wait}",
+   "en": "Ain't that pretty...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT2/CHR_06@01DC8",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
+   "en": "So, since it's such a special\nnight, we'd like to show\nyou a Demon Rabbit dance.{wait}",
    "spk": "1A:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT2/CHR_06@0274A",
    "kind": "line",
    "jp": "九峪はん　熱でもあるんか？\nらしくないで{wait}",
-   "en": "Kutani-han, you got a fever or\nsomethin'?\nThat ain't like you.{wait}",
+   "en": "Kutani-han, you got a fever?\nThat ain't like you.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1087,7 +1087,7 @@
    "id": "EVENT2/CHR_06@02B70",
    "kind": "line",
    "jp": "なんや\nめっちゃ難しい人生歩んでるやろ\nうちって{wait}",
-   "en": "Whaddaya know... I've had one\nheck of a tricky life, ain't I?{wait}",
+   "en": "Whaddaya know... My\nlife's been one heck of\na hard road, ain't it?{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1276,7 +1276,7 @@
    "id": "EVENT2/CHR_06@0301A",
    "kind": "line",
    "jp": "おおまけにまけて\n五倍くらいやな{wait}",
-   "en": "All right, I'll\nknock it way down.\nCall it fivefold.{wait}",
+   "en": "Fine, I'll cut ya a big break.\nCall it fivefold.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1395,7 +1395,7 @@
    "id": "EVENT2/CHR_06@035B0",
    "kind": "line",
    "jp": "なんか、安直なオチやなぁ\nなぁ、九峪はん{wait}",
-   "en": "Kind of a cheap\npunchline, ain't it?\nRight, Kutani-han?{wait}",
+   "en": "Kinda cheap punchline, huh?\nRight, Kutani-han?{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -1458,7 +1458,7 @@
    "id": "EVENT2/CHR_06@037EA",
    "kind": "line",
    "jp": "まぁ、わいはあんまし\n狗根国とは戦いとうないんやけど{wait}",
-   "en": "Well, truth is, I ain't all that\nkeen on fightin' Kukone, y'know.{wait}",
+   "en": "Well, truth is, I ain't all that\nkeen on fightin' Kukone, see.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1563,7 +1563,7 @@
    "id": "EVENT2/CHR_06@03CB9.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
@@ -1605,7 +1605,7 @@
    "id": "EVENT2/CHR_06@03E8D",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1619,7 +1619,7 @@
    "id": "EVENT2/CHR_06@03EC7",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
+   "en": "Um, the customer from\nearlier hasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1689,7 +1689,7 @@
    "id": "EVENT2/CHR_06@0409A",
    "kind": "line",
    "jp": "ああ、まあね\nなんか、悪いなぁ～って{wait}",
-   "en": "Yeah, well...\nI kinda feel bad, y'know.{wait}",
+   "en": "Yeah, well... I kinda\nfeel bad, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {

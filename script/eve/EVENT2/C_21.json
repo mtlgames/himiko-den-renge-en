@@ -9,14 +9,14 @@
    "id": "EVENT2/C_21@00069",
    "kind": "line",
    "jp": "私としたことが……\n敵の力をあなどっていたようだ……\nそろそろ本気でかからねばなるまい{wait}",
-   "en": "How careless of me... It seems I\nunderestimated the enemy's\nmight... I must get serious now.{wait}",
+   "en": "How careless of me... It seems I\nunderestimated their strength...\nI must get serious now.{wait}",
    "spk": "24:0145"
   },
   {
    "id": "EVENT2/C_21@000A2",
    "kind": "line",
    "jp": "私の真の力……\n今こそ、見せてやろう！{wait}",
-   "en": "My true power... Now I shall\nshow it to you!{wait}",
+   "en": "My true power... Now I\nshall show it to you!{wait}",
    "spk": "24:0145"
   },
   {
@@ -30,7 +30,7 @@
    "id": "EVENT2/C_21@000E1",
    "kind": "line",
    "jp": "魔界の泉で得た我が力……\nとくと思いしるがいい!!{wait}",
-   "en": "The power I gained from the\nspring of the Demon World... Now\nfeel its full might!!{wait}",
+   "en": "The power I gained from the\nspring of the Demon World...\nLearn what it can do!!{wait}",
    "spk": "24:FFFF"
   },
   {

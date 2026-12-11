@@ -156,7 +156,7 @@
    "id": "EVENT0/OMAKE_07@004FB",
    "kind": "line",
    "jp": "言ってくれるじゃないか\nそんなに何度も……{wait}",
-   "en": "You sure don't mince words. Has\nit really been that many\ntimes...?{wait}",
+   "en": "You sure don't mince words.\nHave you really had to\nsave me that often...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT0/OMAKE_07@00B39",
    "kind": "line",
    "jp": "やはり実際に使ってみないと\n威力はわからんからな{wait}",
-   "en": "There's no knowing a technique's\npower until you actually use it.{wait}",
+   "en": "There is no knowing a\ntechnique's power until\nyou actually use it.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -380,7 +380,7 @@
    "id": "EVENT0/OMAKE_07@00F39",
    "kind": "line",
    "jp": "破れたりぃ！{wait}",
-   "en": "...has been defeated!{wait}",
+   "en": "...is foiled!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT0/OMAKE_07@01F9C",
    "kind": "line",
    "jp": "では、九峪の番だ\nやってみろ{wait}",
-   "en": "Now, it's your turn,\nKutani. Try it.{wait}",
+   "en": "Now it is your turn,\nKutani. Try it.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT0/OMAKE_07@0254F",
    "kind": "line",
    "jp": "まずは足腰の鍛錬からだ！\n気合を入れろ!!{wait}",
-   "en": "We start by strengthening your\nlegs and back! Put some spirit\ninto it!!{wait}",
+   "en": "We start by strengthening\nyour legs and back!\nPut some guts into it!!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT0/OMAKE_07@027C5",
    "kind": "line",
    "jp": "ほう、にぎやかだな{wait}",
-   "en": "Hm, it's lively.{wait}",
+   "en": "Hm, how lively.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT0/OMAKE_07@02AA2",
    "kind": "line",
    "jp": "まだ始まらんのか{wait}",
-   "en": "Hasn't it started yet?{wait}",
+   "en": "Has it not started yet?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT0/OMAKE_07@02E3D",
    "kind": "line",
    "jp": "ほらほら九峪ーっ\nまだまだだ！{wait}",
-   "en": "Come on, come on, Kutaniii!\nYou're not done yet!{wait}",
+   "en": "Come on, come on, Kutaniii!\nYou are not done yet!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT0/OMAKE_07@03231",
    "kind": "line",
    "jp": "やはり月見か、九峪……{wait}",
-   "en": "So it's moon-viewing after all,\nKutani...{wait}",
+   "en": "So it is moon-viewing\nafter all, Kutani...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1101,7 +1101,7 @@
    "id": "EVENT0/OMAKE_07@03580",
    "kind": "line",
    "jp": "あ～ら、九峪様\nあたしたちにだまって月見とは\nずいぶんつれないわね{wait}",
-   "en": "My, my, Kutani-sama.\nMoon-viewing without telling us?\nHow very cold of you.{wait}",
+   "en": "My, my, Kutani-sama.\nMoon-viewing without telling\nus? How very cold of you.{wait}",
    "spk": "1A:FFFF"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT0/OMAKE_07@03838",
    "kind": "line",
    "jp": "よくわからんな……{wait}",
-   "en": "I don't really understand...{wait}",
+   "en": "I do not quite understand...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1500,7 +1500,7 @@
    "id": "EVENT0/OMAKE_07@04693",
    "kind": "line",
    "jp": "当然だ、行くぞっ！{wait}",
-   "en": "Of course. Let's go!{wait}",
+   "en": "Of course. Here we go!{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1612,7 +1612,7 @@
    "id": "EVENT0/OMAKE_07@04D5F",
    "kind": "line",
    "jp": "なにが!?\nって、こいつは津波かぁ～！{wait}",
-   "en": "Why!? Wait, that's a tsunamiii!{wait}",
+   "en": "What!? Wait, that's a tsunamiii!{wait}",
    "spk": "13:FFFF"
   },
   {

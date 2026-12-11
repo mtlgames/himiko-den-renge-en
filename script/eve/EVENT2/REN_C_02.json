@@ -79,7 +79,7 @@
    "id": "EVENT2/REN_C_02@0051C",
    "kind": "line",
    "jp": "みんな、年を越す準備で\n大忙し……ですけど\n九峪さまは？{wait}",
-   "en": "Everyone's terribly busy getting\nready for the new year... but\nwhat about you, Kutani-sama?{wait}",
+   "en": "Everyone's busy readying their\nhomes for the new year... but\nwhat about you, Kutani-sama?{wait}",
    "spk": "08:0080"
   },
   {
@@ -121,7 +121,7 @@
    "id": "EVENT2/REN_C_02@005F8",
    "kind": "line",
    "jp": "あんまり九峪さまがだらしないから\n危うく用件を忘れてしまうところ\nだったじゃないですか……{wait}",
-   "en": "You're so sloppy, Kutani-sama,\nthat I very nearly forgot what I\ncame for...{wait}",
+   "en": "You're such a slob,\nKutani-sama, that I very nearly\nforgot what I came for...{wait}",
    "spk": "08:0078"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT2/REN_C_02@006EB",
    "kind": "line",
    "jp": "お待ちしておりますから……\nまずは、この部屋をかたづけてから\nいらしてくださいね{wait}",
-   "en": "I'll be waiting... But first,\nplease tidy up this room before\nyou come, all right?{wait}",
+   "en": "I'll be waiting... But first,\nplease tidy up this room\nbefore you come, all right?{wait}",
    "spk": "08:007A"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT2/REN_C_02@0080E",
    "kind": "line",
    "jp": "新鮮な海の幸ってやつだな{wait}",
-   "en": "Fresh seafood, you mean.{wait}",
+   "en": "Fresh seafood, huh? Nice.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -289,7 +289,7 @@
    "id": "EVENT2/REN_C_02@00936",
    "kind": "line",
    "jp": "はい　もちろんです{wait}",
-   "en": "Yes. Of course not.{wait}",
+   "en": "Naturally, I wouldn't.{wait}",
    "spk": "08:007D"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT2/REN_C_02@00BDD",
    "kind": "line",
    "jp": "ちくしょぉ～\nあの一言が使えればぁ……{wait}",
-   "en": "Dammiiit! If only they had\ncoffee here...{wait}\"Like coffee without cream\"\nwould've been perfect...{wait}",
+   "en": "Dammiiit! If only they\nhad coffee here...{wait}\"Like coffee without cream\"\nwould've been perfect...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT2/REN_C_02@00C33",
    "kind": "line",
    "jp": "蜜の入ってないアンミツ……\nって、やってる場合じゃないな\nオ、オレといっしょに？{wait}",
-   "en": "Anmitsu without the syrup...\nWait, this is no time for that.\nW-with me?{wait}",
+   "en": "Anmitsu without the\nsyrup... Wait, this is no\ntime for that. W-with me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT2/REN_C_02@00D96",
    "kind": "line",
    "jp": "ふふ{wait}",
-   "en": "Hee hee.{wait}",
+   "en": "Fufu.{wait}",
    "spk": "08:007A"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT2/REN_C_02@00F3F",
    "kind": "line",
    "jp": "つれないぞぉ志野ぉ\nもう少し、つきあってくれよぉ\nって、おお、雪だ！{wait}",
-   "en": "Don't be so cold, Shinooo. Keep\nme company a little longer...\nWhoa, it's snowing!{wait}",
+   "en": "Don't be so cold, Shinooo.\nKeep me company a little\nlonger... Whoa, it's snowing!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT2/REN_C_02@01373",
    "kind": "line",
    "jp": "今日はそこを訪ねるつもり\nなんですけど……\n……九峪さまもご一緒しませんか？{wait}",
-   "en": "I'm planning to visit them\ntoday, but... ...would you come\nwith me, Kutani-sama?{wait}",
+   "en": "I'm planning to visit them\ntoday, but... would you\ncome with me, Kutani-sama?{wait}",
    "spk": "08:0077"
   },
   {

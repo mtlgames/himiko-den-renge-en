@@ -282,7 +282,7 @@
    "id": "EVENT1/REN_C_05@00867",
    "kind": "line",
    "jp": "おひまなら来てよね{wait}",
-   "en": "If you're free, do come by~{wait}",
+   "en": "If you're free,\ncome on by, honey~{wait}",
    "spk": "10:00FF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT1/REN_C_05@00976",
    "kind": "line",
    "jp": "もし耶麻台国の女王になっても\n会話が成立しなければ\n民衆はついてこないぞ……{wait}",
-   "en": "Even if she becomes queen of\nYamatai...{wait}If she can't hold a\nconversation, the people won't\nfollow her...{wait}",
+   "en": "Even if she becomes\nqueen of Yamatai...{wait}If she can't hold a\nconversation, the people\nwon't follow her...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT1/REN_C_05@00C25",
    "kind": "line",
    "jp": "もう、そんなことではダメね\n香蘭、待てるのこと{wait}",
-   "en": "Geez, that no good at all.\nKouran wait for you.{wait}",
+   "en": "No, no, that no good at\nall. Kouran wait for you.{wait}",
    "spk": "10:0100"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT1/REN_C_05@00CD0",
    "kind": "line",
    "jp": "だから、字が違うんだって！{wait}",
-   "en": "I'm telling you, it's a\ndifferent word!{wait}",
+   "en": "I'm telling you,\nthat's not the word!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,7 +653,7 @@
    "id": "EVENT1/REN_C_05@00EC9",
    "kind": "line",
    "jp": "それでいい\n九峪様、香蘭応援する{wait}",
-   "en": "That fine. Kutani-sama cheer for\nKouran.{wait}",
+   "en": "That fine. Kutani-sama,\nyou cheer for Kouran.{wait}",
    "spk": "10:00F8"
   },
   {

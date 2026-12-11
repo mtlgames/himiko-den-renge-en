@@ -205,7 +205,7 @@
    "id": "EVENT1/B_05@00355",
    "kind": "line",
    "jp": "そういう問題なのか……{wait}",
-   "en": "Is that really the point here...{wait}",
+   "en": "Is that really\nthe issue here...?{wait}",
    "spk": "13:010C"
   },
   {
@@ -289,14 +289,14 @@
    "id": "EVENT1/B_05@0048C",
    "kind": "line",
    "jp": "ま、あまりむずかしく考えるなよ{wait}",
-   "en": "Eh, don't make a big deal of it.{wait}",
+   "en": "Eh, don't overthink it.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT1/B_05@004A9",
    "kind": "line",
    "jp": "これからミー君ともども\nよろしく～！{wait}",
-   "en": "From now on, me and Mii-kun are\ncounting on youuu!{wait}",
+   "en": "Me and Mii-kun are in your care\nfrom now on! Nice to meet youuu!{wait}",
    "spk": "0C:00C2"
   },
   {

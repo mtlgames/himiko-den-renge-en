@@ -436,7 +436,7 @@
    "id": "EVENT2/CHR_14@010ED",
    "kind": "line",
    "jp": "それって\nオレだけに話してくれたってこと？\n特別に？{wait}",
-   "en": "So you mean... you told only me?\nSpecially?{wait}",
+   "en": "So you mean... you told\nonly me? 'Cause I'm special?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/CHR_14@01652",
    "kind": "line",
    "jp": "そういえば、羽江が\n打ち上げ花火を発明したんだ{wait}",
-   "en": "Oh yeah, Ue invented skyrockets.\nYou know, fireworks.{wait}",
+   "en": "Oh yeah, Ue invented\nsomething called skyrockets.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -618,7 +618,7 @@
    "id": "EVENT2/CHR_14@01717",
    "kind": "line",
    "jp": "きれいですね\nこれが打ち上げ花火ですか{wait}",
-   "en": "How beautiful. So these are\nskyrockets?{wait}",
+   "en": "How beautiful. So\nthese are skyrockets?{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -744,14 +744,14 @@
    "id": "EVENT2/CHR_14@026C0",
    "kind": "line",
    "jp": "なんだ！\nまさか子供たちと\n雪合戦をやってるとはね……{wait}",
-   "en": "What!? Never thought she'd be\nhaving a snowball fight with the\nkids...{wait}",
+   "en": "Huh! Never figured you'd\nbe having a snowball\nfight with the kids...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_14@02711",
    "kind": "line",
    "jp": "ふふふ\n苦戦してるんですよ\n九峪様も手伝ってください{wait}",
-   "en": "Hehe. We're having a hard time\nof it. Please help us,\nKutani-sama.{wait}",
+   "en": "Hehe. We're having a\nhard time of it. Please\nhelp us, Kutani-sama.{wait}",
    "spk": "0E:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT2/CHR_14@02CCB",
    "kind": "line",
    "jp": "今さっき\n寝付いたところなんです{wait}",
-   "en": "The little one only just fell\nasleep.{wait}",
+   "en": "The baby only just fell asleep.{wait}",
    "spk": "0E:FFFF"
   },
   {

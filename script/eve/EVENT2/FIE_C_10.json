@@ -44,7 +44,7 @@
    "id": "EVENT2/FIE_C_10@00485",
    "kind": "line",
    "jp": "そうか……\nカラオケはないし……\n山手線も……あるわきゃないか{wait}",
-   "en": "I see... There's no karaoke...\nand category games... yeah, no\nway they'd have that.{wait}",
+   "en": "I see... There's no karaoke...\nand my category game is all\ntrain stations... yeah, no way.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -65,7 +65,7 @@
    "id": "EVENT2/FIE_C_10@004EB",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -79,14 +79,14 @@
    "id": "EVENT2/FIE_C_10@0052D",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_10@00557",
    "kind": "line",
    "jp": "はい、九峪様\nそれから私も……{wait}",
-   "en": "Yes, Kutani-sama. And then I...{wait}",
+   "en": "Yes, Kutani-sama.\nAnd I draw one too...{wait}",
    "spk": "09:0091"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT2/FIE_C_10@005EB",
    "kind": "line",
    "jp": "じゃあ、九峪様……\n……キスしてくださいます？{wait}",
-   "en": "Then, Kutani-sama... ...will you\nkiss me?{wait}",
+   "en": "Then, Kutani-sama...\nwill you kiss me?{wait}",
    "spk": "09:0096"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT2/FIE_C_10@00D96",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -387,7 +387,7 @@
    "id": "EVENT2/FIE_C_10@00F8A",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -828,7 +828,7 @@
    "id": "EVENT2/FIE_C_10@018D8",
    "kind": "choice",
    "jp": "ガマガエルを贈ろうと思うんだけど\n花束がいいかな\n食べ物がいいかな？",
-   "en": "I was thinking of a toad...\nMaybe a bouquet?\nMaybe something to eat?",
+   "en": "How about a toad?\nHow about a bouquet?\nHow about something to eat?",
    "wide": "1,3-5,7-9,11-15,19-23,28-33"
   },
   {
@@ -1171,7 +1171,7 @@
    "id": "EVENT2/FIE_C_10@02087",
    "kind": "line",
    "jp": "亜衣さんの考え方って\n普通の人の反対を行くものが\n多そうでさ……{wait}",
-   "en": "It's just, the way Ai-san thinks\nseems to go against what normal\npeople like a lot of the time...{wait}",
+   "en": "It's just, the way you think,\nAi-san, seems to go against\nwhat most people like a lot...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1444,7 +1444,7 @@
    "id": "EVENT2/FIE_C_10@025E2",
    "kind": "line",
    "jp": "ま、まあね……\nところでさっきの話なんだけど{wait}",
-   "en": "W-well, yeah... Anyway, about\nwhat I was just thinking.{wait}",
+   "en": "W-well, yeah... Anyway,\nabout what I was just saying.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1563,7 +1563,7 @@
    "id": "EVENT2/FIE_C_10@028E6",
    "kind": "line",
    "jp": "……わたしたちのことをね！{wait}",
-   "en": "...all about us, huh!{wait}",
+   "en": "...what we're like, huh!{wait}",
    "spk": "0B:00A7"
   },
   {
@@ -1983,7 +1983,7 @@
    "id": "EVENT2/FIE_C_10@03281",
    "kind": "line",
    "jp": "……まあね{wait}",
-   "en": "...Kinda.{wait}",
+   "en": "...Well, yeah.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2648,7 +2648,7 @@
    "id": "EVENT2/FIE_C_10@0407B",
    "kind": "line",
    "jp": "さ、さすがは九峪様\n宗像の亜衣、感服いたしました{wait}",
-   "en": "Wh-what wisdom, Kutani-sama. I,\nAi of the Munakata, am deeply\nimpressed.{wait}",
+   "en": "A-as expected of Kutani-sama.\nI, Ai of the Munakata,\nam deeply impressed.{wait}",
    "spk": "09:0092"
   },
   {
@@ -2669,7 +2669,7 @@
    "id": "EVENT2/FIE_C_10@040EB",
    "kind": "line",
    "jp": "今日は亜衣さんを誘ってみよう{wait}",
-   "en": "Today, let's try\nasking Ai-san out.{wait}",
+   "en": "Think I'll try asking\nAi-san out today.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3117,7 +3117,7 @@
    "id": "EVENT2/FIE_C_10@04A07",
    "kind": "line",
    "jp": "男性の魅力？\nそれって、オレの話？{wait}",
-   "en": "What makes a man attractive? You\nmean, me?{wait}",
+   "en": "What makes a man attractive?\nTalking about me, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3439,7 +3439,7 @@
    "id": "EVENT2/FIE_C_10@050E0",
    "kind": "line",
    "jp": "ああ、そうだね\n今日は川辺にでも行ってみようよ{wait}",
-   "en": "Oh, right. How about we head\ndown by the river today?{wait}",
+   "en": "Let's see... How about we\nhead down by the river today?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3908,7 +3908,7 @@
    "id": "EVENT2/FIE_C_10@059CB",
    "kind": "line",
    "jp": "そうなんですよ\nなんだか疲れちゃって{wait}",
-   "en": "That is right. I have just been\nfeeling rather tired.{wait}",
+   "en": "It is... I have just\nbeen so tired, somehow.{wait}",
    "spk": "09:008C"
   },
   {

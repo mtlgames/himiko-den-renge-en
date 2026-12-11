@@ -702,7 +702,7 @@
    "id": "EVENT1/REN_C_15@010BA",
    "kind": "line",
    "jp": "ちがうもん！\nボクだって、そういっつもいっつも\n転んでばっかりいないもん！{wait}",
-   "en": "That's not true! I don't go\ntripping over every single time,\ny'know!{wait}",
+   "en": "That's not true! I\ndon't go tripping over\nall the time, y'know!{wait}",
    "spk": "0C:00C9"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT1/REN_C_15@0146E",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:FFFF"
   },
   {

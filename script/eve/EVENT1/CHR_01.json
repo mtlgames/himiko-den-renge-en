@@ -121,7 +121,7 @@
    "id": "EVENT1/CHR_01@00701",
    "kind": "line",
    "jp": "バカ！\nマネするヤツがいたら\nシャレになんねーぞ!!{wait}",
-   "en": "You maniac!\nIf anyone copies you,\nit won't be funny!!{wait}",
+   "en": "You lunatic!\nIf anybody tries this at home,\nit's no joke!!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/CHR_01@00C1C",
    "kind": "line",
    "jp": "ちょ、ちょっと教えてよ\nねぇ、伊万里ったら{wait}",
-   "en": "H-hey, come on, tell me! Come\non, Imari!{wait}",
+   "en": "C-come on, tell me!\nPleeease, Imari!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT1/CHR_01@00F8D",
    "kind": "line",
    "jp": "サンセー\n今夜は一晩中遊びまくろうよ！{wait}",
-   "en": "Seconded! Let's\nparty all night long!{wait}",
+   "en": "I'm in! Let's party\nall night long!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT1/CHR_01@011A4",
    "kind": "line",
    "jp": "チョ～ベリ～グッドね!!{wait}",
-   "en": "Totally super-duper groovy!!{wait}",
+   "en": "Like, totally awesome!!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/CHR_01@0176E",
    "kind": "line",
    "jp": "あっ、そういえば\nい、伊万里\nあ、上乃{wait}",
-   "en": "Oh, that reminds me...\nI-Imari...\nUh, Agano...{wait}",
+   "en": "Oh, that reminds me...\nI-Imari... A-Agano...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -576,14 +576,14 @@
    "id": "EVENT1/CHR_01@01A86",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
+   "en": "So, since it's such a special\nnight, we'd like to show\nyou a Demon Rabbit dance.{wait}",
    "spk": "1A:FFFF"
   },
   {
    "id": "EVENT1/CHR_01@01AB5",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "O-oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
+   "en": "O-oh, re-eally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT1/CHR_01@038A5",
    "kind": "line",
    "jp": "もっと奥に行ってもいいのですが\n……森の奥で\nわたしと二人だけになって……{wait}",
-   "en": "We could go deeper in, but...\ndeep in the woods... alone with\njust me...{wait}",
+   "en": "We could go deeper in,\nbut... deep in the woods,\njust the two of us, alone...{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -1010,7 +1010,7 @@
    "id": "EVENT1/CHR_01@03952",
    "kind": "line",
    "jp": "急に抱きついてくるとか……\n襲うとか……{wait}",
-   "en": "Suddenly hug me...\nor jump on me...{wait}",
+   "en": "Like suddenly hugging\nme... or pouncing on me...{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "EVENT1/CHR_01@039B5",
    "kind": "line",
    "jp": "ど、どうしたの？！\n伊万里の方から\n抱きついてくるなんて？！{wait}",
-   "en": "Wh-what's wrong!? You're the one\nhugging me, Imari!?{wait}",
+   "en": "Wh-what's gotten into\nyou!? YOU'RE the one\nhugging ME, Imari!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1080,7 +1080,7 @@
    "id": "EVENT1/CHR_01@03B42",
    "kind": "line",
    "jp": "ふーう\n女ってほんとに身勝手……{wait}",
-   "en": "Phew... Girls are so selfish...{wait}",
+   "en": "Sheesh... Girls\nare so selfish...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1346,7 +1346,7 @@
    "id": "EVENT1/CHR_01@04A6D",
    "kind": "line",
    "jp": "突然、熊が襲いかかってきたぞ！\nここは男気をみせるチャンス！{wait}",
-   "en": "Suddenly, a bear attacks! Here's\nyour chance to show what a man\nyou are!{wait}",
+   "en": "Suddenly, a bear attacks!\nHere's your chance to show\nwhat kind of man you are!{wait}",
    "spk": "01:0005"
   },
   {
@@ -1360,7 +1360,7 @@
    "id": "EVENT1/CHR_01@04AC3",
    "kind": "line",
    "jp": "両手をあげている時が\n攻撃のチャンス！\n{12}ボタンで攻撃だ！{wait}",
-   "en": "When both paws are raised,\nthat's your chance to strike!\nPress {12} to attack!{wait}",
+   "en": "When both paws are raised,\nthat's your chance to\nstrike! Press {12} to attack!{wait}",
    "spk": "01:0005"
   },
   {

@@ -44,14 +44,14 @@
    "id": "EVENT1/B_07@000EE",
    "kind": "line",
    "jp": "なあ、なあ\nおっちゃんたち、なにしてんの？{wait}",
-   "en": "Hey, hey, mister, whatcha guys\ndoin'?{wait}",
+   "en": "Hey, hey, old-timers,\nwhatcha doin'?{wait}",
    "spk": "4D:0207"
   },
   {
    "id": "EVENT1/B_07@0010A",
    "kind": "line",
    "jp": "おっちゃんじゃなくて、お兄さん！\n飛竜の子がワナにかかっていたから\n逃がしてやったのさ{wait}",
-   "en": "Not \"mister\"--\"big bro\"!{wait}A baby wyvern was caught in a\ntrap, so we let it go.{wait}",
+   "en": "Not \"old-timers\"--\"big bro\"!{wait}A baby wyvern was caught\nin a trap, so we let it go.{wait}",
    "spk": "13:010D"
   },
   {

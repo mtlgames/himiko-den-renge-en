@@ -219,7 +219,7 @@
    "id": "EVENT1/CHR_02@008F0",
    "kind": "line",
    "jp": "だから、こうやって\n潮干狩りにもつきあって\nもらってるんですけど……{wait}",
-   "en": "That's why I have you come clam\ndigging with me like this,\nbut...{wait}",
+   "en": "That's why I've been\nasking you to come clam\ndigging with me, but...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -387,7 +387,7 @@
    "id": "EVENT1/CHR_02@00E7E",
    "kind": "line",
    "jp": "一座に戻ったら\n座長が立ってて優しい声で……\nわたしに……おかえりって……{wait}",
-   "en": "When I got back to the troupe,\nour leader was standing there,\nand in a gentle voice...{wait}he said to me... \"Welcome\nhome\"...{wait}",
+   "en": "When I got back to the troupe,\nour leader was standing there,\nand in a gentle voice...{wait}said to me... \"Welcome home\"...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT1/CHR_02@01647",
    "kind": "line",
    "jp": "にぎやかですねぇ{wait}",
-   "en": "How lively it is.{wait}",
+   "en": "It's so lively, isn't it?{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT1/CHR_02@01797",
    "kind": "line",
    "jp": "そういえば、さっき\n今日、志野は踊らないのかって\n町の人に聞かれたよなぁ{wait}",
-   "en": "Oh yeah, earlier some\ntownspeople asked me if you\nweren't dancing today, Shino.{wait}",
+   "en": "Oh yeah, earlier some\ntownspeople asked me,\n\"Isn't Shino dancing today?\"{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -653,14 +653,14 @@
    "id": "EVENT1/CHR_02@01915",
    "kind": "line",
    "jp": "そういえば、羽江が\n打ち上げ花火を発明したんだ{wait}",
-   "en": "Oh yeah, Ue invented skyrocket\nfireworks.{wait}",
+   "en": "Oh yeah, Ue invented\nsomething called skyrockets.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/CHR_02@01954",
    "kind": "line",
    "jp": "あの……打ち上げ花火って？{wait}",
-   "en": "Um... what are \"skyrocket\nfireworks\"?{wait}",
+   "en": "Um... what are \"skyrockets\"?{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/CHR_02@019B8",
    "kind": "line",
    "jp": "なんだか、わくわくしますね{wait}",
-   "en": "Somehow, it's rather exciting.{wait}",
+   "en": "How exciting. I can hardly wait.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT1/CHR_02@01B4B",
    "kind": "line",
    "jp": "線香花火って言って\n夏の夜、縁側で家族そろって\n楽しむ物さ{wait}",
-   "en": "They're called sparklers.\nFamilies enjoy them together on\nthe porch on summer nights.{wait}",
+   "en": "They're called sparklers.\nFamilies enjoy them together\non the porch on summer nights.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/CHR_02@01B95",
    "kind": "line",
    "jp": "落ちちゃいました……{wait}",
-   "en": "It fell off...{wait}",
+   "en": "The little glowing\nbead dropped...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -751,14 +751,14 @@
    "id": "EVENT1/CHR_02@01C2F",
    "kind": "line",
    "jp": "ぶぅ～{wait}",
-   "en": "Hmph.{wait}",
+   "en": "Hmmph!{wait}",
    "spk": "37:FFFF"
   },
   {
    "id": "EVENT1/CHR_02@01FD4",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -891,14 +891,14 @@
    "id": "EVENT1/CHR_02@02453",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
+   "en": "So, since it's such a special\nnight, we'd like to show\nyou a Demon Rabbit dance.{wait}",
    "spk": "1A:FFFF"
   },
   {
    "id": "EVENT1/CHR_02@02482",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "O-oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
+   "en": "O-oh, re-eally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT1/CHR_02@02D57",
    "kind": "line",
    "jp": "いいですか、これは砥部さんから\n教わった犬ゾリの応用発展系の\n遊びなのです{wait}",
-   "en": "Listen, this is a game I\ndeveloped from the dog-sledding\nTobe-san taught me.{wait}",
+   "en": "Listen, this is an advanced\napplication of the dog-sledding\nTobe-san taught me.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -1115,7 +1115,7 @@
    "id": "EVENT1/CHR_02@038E4",
    "kind": "line",
    "jp": "厳しい人でした\nわたしにも、珠洲にも……{wait}",
-   "en": "He was a strict man... with me,\nand with Suzu...{wait}",
+   "en": "Our leader was strict...\nwith me, and with Suzu...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -1269,7 +1269,7 @@
    "id": "EVENT1/CHR_02@03D11",
    "kind": "line",
    "jp": "ええ、踊っているときは\n恥ずかしくないのですが……{wait}",
-   "en": "Yes. When I am dancing, I do not\nfeel embarrassed, but...{wait}",
+   "en": "Yes. When I'm dancing, I\ndon't feel embarrassed, but...{wait}",
    "spk": "08:007D"
   },
   {
@@ -1283,7 +1283,7 @@
    "id": "EVENT1/CHR_02@03D5F",
    "kind": "line",
    "jp": "はい\n……では今度改めてお見せします{wait}",
-   "en": "Very well... Then I shall show\nyou properly another time.{wait}",
+   "en": "Very well... Then I'll show\nyou properly another time.{wait}",
    "spk": "08:0084"
   },
   {

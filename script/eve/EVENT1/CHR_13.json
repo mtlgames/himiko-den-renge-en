@@ -289,7 +289,7 @@
    "id": "EVENT1/CHR_13@01008",
    "kind": "line",
    "jp": "なんでだよ？\nこんなに楽しいのに！{wait}",
-   "en": "Why not? It's so fun!{wait}",
+   "en": "Why not? It's a blast!{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT1/CHR_13@0116F",
    "kind": "line",
    "jp": "うん、羽江が\n打ち上げ花火を\n発明したんだって……{wait}",
-   "en": "Yeah, Ue says she invented\nskyrockets...{wait}",
+   "en": "Yeah, Ue says she\ninvented skyrockets...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -359,7 +359,7 @@
    "id": "EVENT1/CHR_13@01305",
    "kind": "line",
    "jp": "すげえ、すげえ、すげえ！\nこんなの、はじめて見たぜ！{wait}",
-   "en": "Amazing, amazing, amazing! I've\nnever seen anything like this!{wait}",
+   "en": "Whoa, whoa, WHOA! I've never\nseen nothin' like this!{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -819,7 +819,7 @@
    "id": "EVENT1/CHR_13@02C60",
    "kind": "line",
    "jp": "まあね{wait}",
-   "en": "Well, y'know.{wait}",
+   "en": "Well, naturally.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -889,7 +889,7 @@
    "id": "EVENT1/CHR_13@02ED6",
    "kind": "line",
    "jp": "九峪もいざというときには\n頼りになるんだな\n見直したぜ！{wait}",
-   "en": "Guess you're pretty reliable\nwhen it counts, Kutani. I\nmisjudged ya!{wait}",
+   "en": "Guess you're pretty reliable\nwhen it counts, Kutani.\nGotta hand it to ya!{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -1141,7 +1141,7 @@
    "id": "EVENT1/CHR_13@03AF0.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
@@ -1183,7 +1183,7 @@
    "id": "EVENT1/CHR_13@03C84",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1197,7 +1197,7 @@
    "id": "EVENT1/CHR_13@03CBE",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
+   "en": "Um, the customer from\nearlier hasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1407,7 +1407,7 @@
    "id": "EVENT1/CHR_13@042B8",
    "kind": "line",
    "jp": "突然、熊が襲いかかってきたぞ！\nここは男気をみせるチャンス！{wait}",
-   "en": "Suddenly, a bear attacks! Here's\nyour chance to show what a man\nyou are!{wait}",
+   "en": "Suddenly, a bear attacks!\nHere's your chance to show\nwhat kind of man you are!{wait}",
    "spk": "07:FFFF"
   },
   {
@@ -1421,7 +1421,7 @@
    "id": "EVENT1/CHR_13@0430E",
    "kind": "line",
    "jp": "両手をあげている時が\n攻撃のチャンス！\n{12}ボタンで攻撃だ！{wait}",
-   "en": "When both paws are raised,\nthat's your chance to strike!\nPress {12} to attack!{wait}",
+   "en": "When both paws are raised,\nthat's your chance to\nstrike! Press {12} to attack!{wait}",
    "spk": "07:FFFF"
   },
   {

@@ -149,7 +149,7 @@
    "id": "EVENT1/CHR_03@00731",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -240,7 +240,7 @@
    "id": "EVENT1/CHR_03@009DC",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT1/CHR_03@00F98",
    "kind": "line",
    "jp": "亜衣姉さま\nそんなこと言っては\n羽江がかわいそうですよ{wait}",
-   "en": "Sister Ai, don't say things like\nthat. It's not fair to Ue.{wait}",
+   "en": "Sister Ai, don't say things\nlike that. It's not fair to Ue.{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT1/CHR_03@01182",
    "kind": "line",
    "jp": "（か～ぎぃやぁ）{wait}",
-   "en": "(Aaaaaah...){wait}",
+   "en": "(Whoooa!){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT1/CHR_03@01551",
    "kind": "line",
    "jp": "やあ、星華\n見事な名月だね\n心が洗われるよ{wait}",
-   "en": "Hey, Seika. What a gorgeous\nharvest moon. It washes your\nheart clean.{wait}",
+   "en": "Hey, Seika. What a\ngorgeous harvest moon.\nIt's good for the soul.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT1/CHR_03@01786",
    "kind": "line",
    "jp": "あなたがまだ寝てる頃からね{wait}",
-   "en": "Since back when you were still\nasleep.{wait}",
+   "en": "Since back when you\nwere still asleep.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT1/CHR_03@017D9",
    "kind": "line",
    "jp": "さて、のぞきなんて\n不粋なことやめて\n私たちも他でお月見としますか{wait}",
-   "en": "Now then, let us stop this\ntasteless peeping and do our own\nmoon-viewing elsewhere.{wait}",
+   "en": "Now then, let us stop this\ntasteless peeping and do our\nown moon-viewing elsewhere.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -730,14 +730,14 @@
    "id": "EVENT1/CHR_03@021C9",
    "kind": "line",
    "jp": "ミ、ミカンでも食べますか？{wait}",
-   "en": "W-would you care for a mandarin\norange?{wait}",
+   "en": "W-would you care for\na mandarin orange?{wait}",
    "spk": "03:FFFF"
   },
   {
    "id": "EVENT1/CHR_03@021E1",
    "kind": "line",
    "jp": "はい　いただきます{wait}",
-   "en": "Yes, please. Thank you.{wait}",
+   "en": "Y-yes, please. Thank you.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT1/CHR_03@02744",
    "kind": "line",
    "jp": "!?\n雨……雨ですね!?{wait}",
-   "en": "!? Rain... It's raining!?{wait}",
+   "en": "!? Rain... It is raining!?{wait}",
    "spk": "03:FFFF"
   },
   {

@@ -296,7 +296,7 @@
    "id": "EVENT0/OMAKE_02@00A1B",
    "kind": "line",
    "jp": "厳しい人でした\nわたしにも、珠洲にも……{wait}",
-   "en": "He was a strict man... with me,\nand with Suzu...{wait}",
+   "en": "Our leader was strict...\nwith me, and with Suzu...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -338,7 +338,7 @@
    "id": "EVENT0/OMAKE_02@00B46",
    "kind": "line",
    "jp": "みんなが辛いときだから\nそれを忘れさせてあげるんだって\n座長はそれを教えたかったんですね{wait}",
-   "en": "Because times are hard for\neveryone, we must help them\nforget...{wait}That is what he wanted to teach\nme, isn't it?{wait}",
+   "en": "Because times are hard for\neveryone, we must help them\nforget their troubles...{wait}That is what our leader\nwanted to teach me, isn't it?{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -387,7 +387,7 @@
    "id": "EVENT0/OMAKE_02@00F22",
    "kind": "line",
    "jp": "にぎやかですねぇ{wait}",
-   "en": "How lively it is.{wait}",
+   "en": "It's so lively, isn't it?{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT0/OMAKE_02@01072",
    "kind": "line",
    "jp": "そういえば、さっき\n今日、志野は踊らないのかって\n町の人に聞かれたよなぁ{wait}",
-   "en": "Oh yeah, earlier some\ntownspeople asked me if you\nweren't dancing today, Shino.{wait}",
+   "en": "Oh yeah, earlier some\ntownspeople asked me,\n\"Isn't Shino dancing today?\"{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,14 +471,14 @@
    "id": "EVENT0/OMAKE_02@011F0",
    "kind": "line",
    "jp": "そういえば、羽江が\n打ち上げ花火を発明したんだ{wait}",
-   "en": "Oh yeah, Ue invented skyrocket\nfireworks.{wait}",
+   "en": "Oh yeah, Ue invented\nsomething called skyrockets.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_02@0122F",
    "kind": "line",
    "jp": "あの……打ち上げ花火って？{wait}",
-   "en": "Um... what are \"skyrocket\nfireworks\"?{wait}",
+   "en": "Um... what are \"skyrockets\"?{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT0/OMAKE_02@01293",
    "kind": "line",
    "jp": "なんだか、わくわくしますね{wait}",
-   "en": "Somehow, it's rather exciting.{wait}",
+   "en": "How exciting. I can hardly wait.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT0/OMAKE_02@01426",
    "kind": "line",
    "jp": "線香花火って言って\n夏の夜、縁側で家族そろって\n楽しむ物さ{wait}",
-   "en": "They're called sparklers.\nFamilies enjoy them together on\nthe porch on summer nights.{wait}",
+   "en": "They're called sparklers.\nFamilies enjoy them together\non the porch on summer nights.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT0/OMAKE_02@01470",
    "kind": "line",
    "jp": "落ちちゃいました……{wait}",
-   "en": "It fell off...{wait}",
+   "en": "The little glowing\nbead dropped...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT0/OMAKE_02@0150A",
    "kind": "line",
    "jp": "ぶぅ～{wait}",
-   "en": "Hmph.{wait}",
+   "en": "Hmmph!{wait}",
    "spk": "37:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT0/OMAKE_02@01BDF",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -807,14 +807,14 @@
    "id": "EVENT0/OMAKE_02@0205E",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
+   "en": "So, since it's such a special\nnight, we'd like to show\nyou a Demon Rabbit dance.{wait}",
    "spk": "1A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_02@0208D",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "O-oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
+   "en": "O-oh, re-eally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT0/OMAKE_02@025ED",
    "kind": "line",
    "jp": "一座に戻ったら\n座長が立ってて優しい声で……\nわたしに……おかえりって……{wait}",
-   "en": "When I got back to the troupe,\nour leader was standing there,\nand in a gentle voice...{wait}he said to me... \"Welcome\nhome\"...{wait}",
+   "en": "When I got back to the troupe,\nour leader was standing there,\nand in a gentle voice...{wait}said to me... \"Welcome home\"...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -1094,7 +1094,7 @@
    "id": "EVENT0/OMAKE_02@03005",
    "kind": "line",
    "jp": "いいですか、これは砥部さんから\n教わった犬ゾリの応用発展系の\n遊びなのです{wait}",
-   "en": "Listen, this is a game I\ndeveloped from the dog-sledding\nTobe-san taught me.{wait}",
+   "en": "Listen, this is an advanced\napplication of the dog-sledding\nTobe-san taught me.{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -1367,7 +1367,7 @@
    "id": "EVENT0/OMAKE_02@03B30",
    "kind": "line",
    "jp": "だから、こうやって\n潮干狩りにもつきあって\nもらってるんですけど……{wait}",
-   "en": "That's why I have you come clam\ndigging with me like this,\nbut...{wait}",
+   "en": "That's why I've been\nasking you to come clam\ndigging with me, but...{wait}",
    "spk": "08:FFFF"
   },
   {

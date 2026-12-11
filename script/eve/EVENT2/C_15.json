@@ -9,7 +9,7 @@
    "id": "EVENT2/C_15@0006B",
    "kind": "line",
    "jp": "あなた方は……{wait}",
-   "en": "And you are...?{wait}",
+   "en": "And who might you all be...?{wait}",
    "spk": "17:012E"
   },
   {
@@ -37,7 +37,7 @@
    "id": "EVENT2/C_15@00134",
    "kind": "line",
    "jp": "細かいことは、いずれ……{wait}",
-   "en": "The details can wait for\nlater...{wait}",
+   "en": "The details can wait\nfor another time...{wait}",
    "spk": "08:0077"
   },
   {
@@ -72,7 +72,7 @@
    "id": "EVENT2/C_15@0024E",
    "kind": "line",
    "jp": "酒を一杯、といきたいが……\n先にあたしらの総大将に\n会ってくれ{wait}",
-   "en": "I'd say let's have a drink,\nbut... first, go meet our\ncommander.{wait}",
+   "en": "I'd love to pour you\na drink, but... first,\ngo meet our commander.{wait}",
    "spk": "06:004E"
   },
   {
@@ -121,14 +121,14 @@
    "id": "EVENT2/C_15@003DF",
    "kind": "line",
    "jp": "いやあ、気にしなくていいよ\nそれよりも、こっちの方も\n城を落とす手間がはぶけたんだ{wait}",
-   "en": "Hey, don't worry about it.\nBesides, you saved us a lot of\ntrouble taking that castle.{wait}",
+   "en": "Hey, don't worry about it.\nBesides, you saved us a lot\nof trouble taking that castle.{wait}",
    "spk": "13:010A"
   },
   {
    "id": "EVENT2/C_15@00412",
    "kind": "line",
    "jp": "こっちの方こそ助かったよ{wait}",
-   "en": "If anything, you helped us out.{wait}",
+   "en": "If anything, we're the ones\nwho should be thanking you.{wait}",
    "spk": "13:010A"
   },
   {
@@ -142,14 +142,14 @@
    "id": "EVENT2/C_15@0046E",
    "kind": "line",
    "jp": "これまで父とともに\n雌伏のときを過ごしてきましたが\nこの軍のうわさを聞いて……{wait}",
-   "en": "My father and I had been lying\nlow, biding our time... Then we\nheard of this army...{wait}",
+   "en": "My father and I had been\nlying low, biding our time...\nThen we heard of this army...{wait}",
    "spk": "17:012E"
   },
   {
    "id": "EVENT2/C_15@004A4",
    "kind": "line",
    "jp": "それでお力になれないものかと\n時期を待っていました……{wait}",
-   "en": "So we bided our time, hoping we\ncould be of some help to you...{wait}",
+   "en": "So we waited for the right\nmoment, hoping we could\nbe of some help to you...{wait}",
    "spk": "17:012E"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT2/C_15@00610",
    "kind": "line",
    "jp": "では、あなた方が……{wait}",
-   "en": "So you are the ones...{wait}",
+   "en": "Then you're the army\nI've heard about...{wait}",
    "spk": "17:012F"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT2/C_15@00647",
    "kind": "line",
    "jp": "本来ならあなた方と連絡を取り\nことに及ぶべきでしたが……{wait}",
-   "en": "By rights, I should have\ncontacted you before taking\naction...{wait}",
+   "en": "By rights, I should\nhave contacted you\nbefore taking action...{wait}",
    "spk": "17:012F"
   }
  ]

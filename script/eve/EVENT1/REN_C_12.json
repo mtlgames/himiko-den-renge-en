@@ -79,14 +79,14 @@
    "id": "EVENT1/REN_C_12@004DE",
    "kind": "line",
    "jp": "ははは、あいかわらずだな\nで、おれになにか用かい{wait}",
-   "en": "Hahaha, same as ever. So, need\nsomething from me?{wait}",
+   "en": "Hahaha, you never change.\nSo, need something from me?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_12@00504",
    "kind": "line",
    "jp": "うん、あのね……\nわたしと初詣に\nいってくれないかなぁって思って{wait}",
-   "en": "Yeah, see... I was wondering if\nyou'd go on a New Year's shrine\nvisit with meee.{wait}",
+   "en": "Yeah, see... I was wondering\nif you'd go on a New Year's\nshrine visit with meee...{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -114,7 +114,7 @@
    "id": "EVENT1/REN_C_12@0059E",
    "kind": "line",
    "jp": "またか？\n毎度のことながら\n姉ちゃんたちは……{wait}",
-   "en": "Again? As always, your sisters\nare...{wait}",
+   "en": "Again? Those sisters of\nyours, same as always...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT1/REN_C_12@00B41",
    "kind": "line",
    "jp": "あーん、大丈夫だから、ね、ね！\n情報収集なんかにもぴったり！\nだから、ね？{wait}",
-   "en": "Awww, it's okay, really! Okay?\nIt's perfect for gathering\nintel, too! So, okay?{wait}",
+   "en": "Awww, it'll be fine! C'mon!\nIt's perfect for gathering\nintel, too! So, pleeease?{wait}",
    "spk": "0B:00AF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/REN_C_12@00D44",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0B:00A6"
   },
   {

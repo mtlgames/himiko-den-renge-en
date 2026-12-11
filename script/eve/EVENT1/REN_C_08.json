@@ -16,7 +16,7 @@
    "id": "EVENT1/REN_C_08@00360",
    "kind": "line",
    "jp": "お暇なときは\nぜひあたくしのところに\nお立ち寄り下さいね{wait}",
-   "en": "When you have a spare moment, do\nbe sure to drop by my place.{wait}",
+   "en": "When you have a spare moment,\ndo be sure to call on me.{wait}",
    "spk": "25:016C"
   },
   {
@@ -30,7 +30,7 @@
    "id": "EVENT1/REN_C_08@003A5",
    "kind": "line",
    "jp": "お暇なときは\nぜひまたあたくしのところに\nお立ち寄り下さいね{wait}",
-   "en": "When you have a spare moment, do\nbe sure to drop by my place\nagain.{wait}",
+   "en": "When you have a spare moment,\ndo be sure to call on me again.{wait}",
    "spk": "25:017E"
   },
   {
@@ -51,14 +51,14 @@
    "id": "EVENT1/REN_C_08@003F9",
    "kind": "line",
    "jp": "お暇なときは\nあたくしのところに\nお立ち寄り下さいね{wait}",
-   "en": "When you have a spare moment, do\ndrop by my place.{wait}",
+   "en": "When you have a spare\nmoment, do call on me.{wait}",
    "spk": "25:0178"
   },
   {
    "id": "EVENT1/REN_C_08@0041F",
    "kind": "line",
    "jp": "……九峪様\n今週もまた遊びに来て下さるわよね\n……では失礼しますわ{wait}",
-   "en": "...Kutani-sama, you\nwill come visit me again\nthis week, won't you?{wait}...Now, if you'll excuse me.{wait}",
+   "en": "...Kutani-sama, you\nwill come visit me again\nthis week, won't you?{wait}...And now, I shall\ntake my leave.{wait}",
    "spk": "25:017A"
   },
   {
@@ -317,14 +317,14 @@
    "id": "EVENT1/REN_C_08@00853",
    "kind": "line",
    "jp": "遊びに行くのなら\nつきあってさしあげましょうか？{wait}",
-   "en": "If you are going to enjoy\nyourself, shall I graciously\nkeep you company?{wait}",
+   "en": "If you are going out\nto have fun, shall I\ngraciously keep you company?{wait}",
    "spk": "25:016C"
   },
   {
    "id": "EVENT1/REN_C_08@00877",
    "kind": "line",
    "jp": "……って\nそれはつまり一緒に夏祭り\n行きませんかってことだな？{wait}",
-   "en": "...Wait, so you mean \"Let's go\nto the summer festival\ntogether,\" right?{wait}",
+   "en": "...Wait, so what you're really\nsaying is, \"Won't you go to\nthe summer festival with me?\"{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT1/REN_C_08@00A3B",
    "kind": "line",
    "jp": "もし行かれるなら……ですわ……\nこのあたくしの誘いですもの……\nもちろん……ねぇ、九峪様？{wait}",
-   "en": "Only if you are going... It is\nan invitation from me, after\nall...{wait}So of course... Isn't that\nright, Kutani-sama?{wait}",
+   "en": "Only if you are going...\nIt is an invitation\nfrom me, after all...{wait}So naturally you will come...\nwon't you, Kutani-sama?{wait}",
    "spk": "25:016C"
   },
   {
@@ -548,21 +548,21 @@
    "id": "EVENT1/REN_C_08@00C7E",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/REN_C_08@00C93",
    "kind": "line",
    "jp": "そうですわね……{wait}",
-   "en": "Well, then...{wait}",
+   "en": "I suppose so...{wait}",
    "spk": "25:0170"
   },
   {
    "id": "EVENT1/REN_C_08@00C9E",
    "kind": "line",
    "jp": "ではもし思い出したら\nあたくしをお訪ね下さいね\nお待ちしておりますわよ……{wait}",
-   "en": "Then if you remember something,\ndo come and call on me. I shall\nbe waiting...{wait}",
+   "en": "Then if you remember\nsomething, do come and call\non me. I shall be waiting...{wait}",
    "spk": "25:0170"
   }
  ]

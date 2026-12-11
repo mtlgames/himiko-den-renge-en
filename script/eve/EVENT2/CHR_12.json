@@ -23,7 +23,7 @@
    "id": "EVENT2/CHR_12@00DBC",
    "kind": "line",
    "jp": "ぶー\nそれってどういう意味ぃ？\n別に遊んでくれなくたっていいよ{wait}",
-   "en": "Hmph! What's that supposed to\nmeeean? You don't have to play\nwith me, y'know!{wait}",
+   "en": "Hmph! What's that supposed\nto meeean? You don't have\nto play with me, y'know!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -37,7 +37,7 @@
    "id": "EVENT2/CHR_12@00E2A",
    "kind": "line",
    "jp": "大丈夫！\n対潮干狩り用特別掘削機銀次郎に\nまかせてあるから{wait}",
-   "en": "It's fine! I left it to Ginjiro,\nmy Special Clam-Digging\nExcavator!{wait}",
+   "en": "It's fine! I left it to Ginjiro,\nmy Special Anti-Clam Excavator!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -79,7 +79,7 @@
    "id": "EVENT2/CHR_12@00FFA",
    "kind": "line",
    "jp": "まるでラジコンだな……{wait}",
-   "en": "It's like a remote-control\ncar...{wait}",
+   "en": "It's like a\nremote-control toy...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -156,14 +156,14 @@
    "id": "EVENT2/CHR_12@0140C",
    "kind": "line",
    "jp": "おっ、あの大きな笹がそうかな\n結構、みんな書いてるんだな……{wait}",
-   "en": "Oh, I bet that big bamboo's the\none. Looks like lots of people\nwrote wishes...{wait}",
+   "en": "Oh, I bet that big bamboo\nbranch is the one. Looks like\nlots of people wrote wishes...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/CHR_12@01442",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT2/CHR_12@01888",
    "kind": "line",
    "jp": "あのね、わたしね\nスイカ割りがしたいの！{wait}",
-   "en": "Y'know, I wanna... I wanna do\nwatermelon splitting!{wait}",
+   "en": "Um, y'know... I wanna\ndo watermelon splitting!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT2/CHR_12@026A9",
    "kind": "line",
    "jp": "ぶー\n雪合戦って言ったじゃない\nもう……え～い！{wait}",
-   "en": "Hmph! I said a snowball fight!\nGeez... Take that!{wait}",
+   "en": "Hmph! I said a snowball\nfight! Geez... Take that!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT2/CHR_12@0299A",
    "kind": "line",
    "jp": "お、おい\nそれはいったい……{wait}",
-   "en": "H-hey... What on earth is\nthat...?{wait}",
+   "en": "H-hey... What the\nheck is that...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT2/CHR_12@02A05",
    "kind": "line",
    "jp": "今なら、説明書と\nわたしの手形付きだよ\nさぁ、いっくよぉ！　それえっ！{wait}",
-   "en": "Order now and you get a manual\nAND my handprint! Okay, here I\ngooo! Take thaaat!{wait}",
+   "en": "Order now and you get a\nmanual AND my handprint! Okay,\nhere I gooo! Take thaaat!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT2/CHR_12@03815",
    "kind": "line",
    "jp": "そっちの方を今度は食べてよ！{wait}",
-   "en": "Now eat those ones too!{wait}",
+   "en": "Try those ones next, okay?{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT2/CHR_12@03ABC",
    "kind": "line",
    "jp": "さてと……\nどこで買うのか決めてるのか？{wait}",
-   "en": "So... have you decided where\nyou're buying it?{wait}",
+   "en": "So... have you decided which\nshop you're buying from?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -905,7 +905,7 @@
    "id": "EVENT2/CHR_12@03DBC",
    "kind": "line",
    "jp": "やったなぁ！　九峪さま{wait}",
-   "en": "Hey, you got me, Kutani-sama!{wait}",
+   "en": "Ooh, you're gonna\nget it, Kutani-sama!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/CHR_12@03E7A",
    "kind": "line",
    "jp": "えっ!!{wait}",
-   "en": "Huh!!{wait}",
+   "en": "Wha--!!{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -954,7 +954,7 @@
    "id": "EVENT2/CHR_12@03F09",
    "kind": "line",
    "jp": "ぶぅ～{wait}",
-   "en": "Hmph.{wait}",
+   "en": "Hmmph!{wait}",
    "spk": "0B:FFFF"
   },
   {

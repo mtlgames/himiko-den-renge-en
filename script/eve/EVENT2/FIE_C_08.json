@@ -184,7 +184,7 @@
    "id": "EVENT2/FIE_C_08@006EA",
    "kind": "line",
    "jp": "ふふふっ\nまさかとは失礼ですわね……\nでも、さすが九峪様……{wait}",
-   "en": "Fufu. \"Don't tell me\"? How\nrude... But that's my\nKutani-sama...{wait}",
+   "en": "Fufu. \"Don't tell me\"?\nHow rude... But how very\nlike you, Kutani-sama...{wait}",
    "spk": "25:016C"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT2/FIE_C_08@008A3",
    "kind": "line",
    "jp": "ずばり、王様ゲーム！{wait}",
-   "en": "Behold: the King Game!{wait}",
+   "en": "Get this: the King Game!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT2/FIE_C_08@00923",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT2/FIE_C_08@00965",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT2/FIE_C_08@00C2F",
    "kind": "line",
    "jp": "もちろん憶えてるさ\nはい、プレゼント！\n大演歌歌手の紅白の衣装！　どう？{wait}",
-   "en": "Of course I remembered. Here, a\npresent!{wait}A huge stage costume, the kind\nenka divas wear on the big New\nYear's Eve show! Well?{wait}",
+   "en": "Of course I remembered.\nHere, a present!{wait}A giant stage costume, the kind\nenka divas fly around in on the\nbig New Year's Eve show! Well?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT2/FIE_C_08@00CEE",
    "kind": "line",
    "jp": "ははは\nでも空は飛ばないでくれよ！{wait}",
-   "en": "Hahaha. Just don't go flying off\ninto the sky in it!{wait}",
+   "en": "Hahaha. Just don't go flying\noff into the sky in it!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT2/FIE_C_08@011B0",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT2/FIE_C_08@013AD",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -975,7 +975,7 @@
    "id": "EVENT2/FIE_C_08@01BB1",
    "kind": "line",
    "jp": "怖いものなしの天目が？\nなにが気になるっていうんだい{wait}",
-   "en": "You, Tenmoku, who fears nothing?\nWhat could be bugging you?{wait}",
+   "en": "Fearless Tenmoku? What could\npossibly be bugging you?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT2/FIE_C_08@01D5C",
    "kind": "line",
    "jp": "あちゃあ{wait}",
-   "en": "Oops.{wait}",
+   "en": "Ouch.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1185,14 +1185,14 @@
    "id": "EVENT2/FIE_C_08@02030",
    "kind": "line",
    "jp": "まあさすがは九峪様\nよくわかっていらっしゃるわ\nでも、イライラしちゃう～！{wait}",
-   "en": "My, that's my Kutani-sama, you\nunderstand perfectly. But it's\nstill so irritatiiing!{wait}",
+   "en": "My, how like you, Kutani-sama.\nYou understand perfectly. But\nit's still so irritatiiing!{wait}",
    "spk": "25:0179"
   },
   {
    "id": "EVENT2/FIE_C_08@02065",
    "kind": "line",
    "jp": "さて、あの天目ともなんとなく\n進展してるような……\nともかく当たって砕けろだ！{wait}",
-   "en": "Well, things with Tenmoku seem\nto be going somewhere, kinda...\nAnyway, nothing ventured!{wait}",
+   "en": "Well, things with Tenmoku seem\nto be going somewhere, kinda...\nAnyway, here goes nothing!{wait}",
    "spk": "13:0118"
   },
   {
@@ -1283,7 +1283,7 @@
    "id": "EVENT2/FIE_C_08@02209",
    "kind": "line",
    "jp": "な、な、なに、やってるの！{wait}",
-   "en": "Wh-wh-what are you doing!{wait}",
+   "en": "Wh-wh-what are you doing!?{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -1962,7 +1962,7 @@
    "id": "EVENT2/FIE_C_08@02FA5",
    "kind": "line",
    "jp": "天目のお肌のためにね！{wait}",
-   "en": "For the sake of Tenmoku's skin,\nright!{wait}",
+   "en": "For the sake of your\nskin, Tenmoku, right!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2480,7 +2480,7 @@
    "id": "EVENT2/FIE_C_08@039B8",
    "kind": "line",
    "jp": "さあ、飢えた虎のオリに\n入るような覚悟で天目を誘うぞ！{wait}",
-   "en": "Okay! Time to ask Tenmoku out,\nlike stepping into a starving\ntiger's cage!{wait}",
+   "en": "Okay! Time to ask Tenmoku out,\nwith the nerve of a man walking\ninto a starving tiger's cage!{wait}",
    "spk": "13:0118"
   },
   {
@@ -2529,7 +2529,7 @@
    "id": "EVENT2/FIE_C_08@03ACF",
    "kind": "line",
    "jp": "なんですって！\nでは、怒ると美人じゃなくなると？\nそんな美人がいるのかしら!?{wait}",
-   "en": "What did you say!?{wait}So a beauty stops being\nbeautiful when she's angry? Does\nsuch a beauty even exist!?{wait}",
+   "en": "What did you say!?{wait}So a beauty stops being\nbeautiful when she's angry? As\nif a TRUE beauty ever would!{wait}",
    "spk": "25:0177"
   },
   {
@@ -2543,7 +2543,7 @@
    "id": "EVENT2/FIE_C_08@03B22",
    "kind": "line",
    "jp": "あら、あたくしほどの美しさを\nもってすれば、たとえ怒っていても\n美貌は変わりませんわ！{wait}",
-   "en": "Oh my, with beauty such as mine,\nmy looks remain unchanged even\nwhen I'm angry!{wait}",
+   "en": "Oh my, with beauty such\nas mine, my looks remain\nunchanged even when I'm angry!{wait}",
    "spk": "25:016C"
   },
   {
@@ -2767,7 +2767,7 @@
    "id": "EVENT2/FIE_C_08@04046",
    "kind": "line",
    "jp": "……がっくし{wait}",
-   "en": "...Crushed.{wait}",
+   "en": "...Shot down.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT2/FIE_C_08@04402",
    "kind": "line",
    "jp": "あら、あたくしも\nずいぶんとやすく見られたものね！\n九峪様、覚悟なさい！{wait}",
-   "en": "My, you certainly think little\nof me! Kutani-sama, prepare\nyourself!{wait}",
+   "en": "My, you must take me for a\ncheap woman! Kutani-sama,\nprepare yourself!{wait}",
    "spk": "25:016E"
   },
   {

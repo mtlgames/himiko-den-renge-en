@@ -65,7 +65,7 @@
    "id": "EVENT1/CHR_04@00399",
    "kind": "line",
    "jp": "わかった\n自分の分くらい自分で捕る！{wait}",
-   "en": "Fine! I'll catch my own share\nmyself!{wait}",
+   "en": "Fine! I'll catch\nmy own share, then!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -443,7 +443,7 @@
    "id": "EVENT1/CHR_04@00EA3",
    "kind": "line",
    "jp": "そうかぁ……残念だな{wait}",
-   "en": "Aww... Too bad.{wait}",
+   "en": "Hmm... Shame.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -590,7 +590,7 @@
    "id": "EVENT1/CHR_04@01357",
    "kind": "line",
    "jp": "ああ、月見酒は最高にうまいぞ{wait}",
-   "en": "Yeah, sake under the moon is the\nfinest there is.{wait}",
+   "en": "Yeah, sake under the moon\nis the finest there is.{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -723,7 +723,7 @@
    "id": "EVENT1/CHR_04@01660",
    "kind": "line",
    "jp": "ははは\nだいぶ、九峪も話せるように\nなったではないか{wait}",
-   "en": "Hahaha! You've really come\naround, Kutani!{wait}",
+   "en": "Hahaha! You're turning\ninto a real sport, Kutani!{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT1/CHR_04@03081",
    "kind": "choice",
    "jp": "スカイマリー\nダンシングシノ\nスターセイカ\nフジナカクテル\nチャイナコウラン\nタダミアキンド",
-   "en": "Sky Mari\nDancing Shino\nStar Seika\nFujina Cocktail\nChina Kouran\nTadami Trader",
+   "en": "Sky Imari\nDancing Shino\nStar Seika\nFujina Cocktail\nChina Kouran\nTadami Trader",
    "wide": "0-5,7-10,12-13,15-20,22,24-28,30-37,39-44"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT1/CHR_04@032CB",
    "kind": "line",
    "jp": "って、どっちなんだよ藤那\n言ってることが、さっきと違うぞ{wait}",
-   "en": "Wait, which is it, Fujina?\nThat's not what you said a\nminute ago.{wait}",
+   "en": "Wait, which is it,\nFujina? That's not what\nyou said a minute ago.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT1/CHR_04@034F8",
    "kind": "line",
    "jp": "藤那……\n言ってることが違ってないか？{wait}",
-   "en": "Fujina... Aren't you\ncontradicting yourself?{wait}",
+   "en": "Fujina... Isn't that different\nfrom what you said before?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1143,7 +1143,7 @@
    "id": "EVENT1/CHR_04@038D4",
    "kind": "line",
    "jp": "ふぅ……そうか……\nどうやら、あたしの力では\n現状を打開できないようだな……{wait}",
-   "en": "Phew... I see... Seems my power\nalone can't turn this situation\naround...{wait}",
+   "en": "Sigh... I see... Seems\nmy power alone can't turn\nthis situation around...{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -1206,7 +1206,7 @@
    "id": "EVENT1/CHR_04@03BB3",
    "kind": "line",
    "jp": "って、増えてるじゃんかぁ{wait}",
-   "en": "Hey, now it's more!?{wait}",
+   "en": "Hey, it went UP!?{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -30,7 +30,7 @@
    "id": "EVENT2/REN_C_14@00417",
    "kind": "line",
    "jp": "お暇なときは\nぜひまたわたしのところに\nお立ち寄り下さいね{wait}",
-   "en": "Whenever you're free, please do\nstop by and see me again.{wait}",
+   "en": "Whenever you're free, please\ndo stop by and see me again.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT2/REN_C_14@014AF",
    "kind": "line",
    "jp": "そんなこと言われてもすぐには……{wait}",
-   "en": "Even if you put it like that, I\ncan't think of one right off the\nbat...{wait}",
+   "en": "Easy for you to say,\nbut I can't come up with\none just like that...{wait}",
    "spk": "13:FFFF"
   },
   {

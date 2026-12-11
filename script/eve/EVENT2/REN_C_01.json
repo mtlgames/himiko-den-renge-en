@@ -16,7 +16,7 @@
    "id": "EVENT2/REN_C_01@003CA",
    "kind": "line",
    "jp": "お暇なときは\nぜひわたしのところに\nお立ち寄り下さいね{wait}",
-   "en": "Whenever you're free, please do\nstop by and see me.{wait}",
+   "en": "Whenever you're free, please\ndo stop by and see me.{wait}",
    "spk": "02:001A"
   },
   {
@@ -30,7 +30,7 @@
    "id": "EVENT2/REN_C_01@00419",
    "kind": "line",
    "jp": "お暇なときは\nぜひまたわたしのところに\nお立ち寄り下さいね{wait}",
-   "en": "Whenever you're free, please do\nstop by and see me again.{wait}",
+   "en": "Whenever you're free, please\ndo stop by and see me again.{wait}",
    "spk": "02:001A"
   },
   {
@@ -51,7 +51,7 @@
    "id": "EVENT2/REN_C_01@0047D",
    "kind": "line",
    "jp": "お暇なときは\nわたしのところに\nお立ち寄り下さい{wait}",
-   "en": "When you have some free time,\nplease stop by my place.{wait}",
+   "en": "When you have some free time,\nplease stop by and see me.{wait}",
    "spk": "02:001A"
   },
   {
@@ -107,7 +107,7 @@
    "id": "EVENT2/REN_C_01@005D5",
    "kind": "line",
    "jp": "がんばらなくっちゃな{wait}",
-   "en": "Guess I'd better get to work.{wait}",
+   "en": "Guess I'd better\ngive it my all, then.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT2/REN_C_01@00C56",
    "kind": "line",
    "jp": "おお、伊万里\nこの寒いのに元気だのぉ{wait}",
-   "en": "Ohh, Imari. Full of\nvim and vigor in this\ncold, aren't ye, eh?{wait}",
+   "en": "Ohh, Imari. Full of pep in this\ncold, aren't you, young'un?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -730,7 +730,7 @@
    "id": "EVENT2/REN_C_01@011CF",
    "kind": "line",
    "jp": "気軽に楽しめる遊び……ねえ{wait}",
-   "en": "Easy, fun games... huh.{wait}",
+   "en": "A casual game you\ncan all enjoy... huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT2/REN_C_01@0121C",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

@@ -282,7 +282,7 @@
    "id": "EVENT2/FIE_C_06@00A15",
    "kind": "line",
    "jp": "ぎょうさん、金もかかるし\n書類も書かなならん\nほんま、大忙しや{wait}",
-   "en": "It's gonna cost a heap o' money,\nand there's paperwork to write.\nWe'll be busy, busy, for real.{wait}",
+   "en": "It's gonna cost a heap o' money,\nand there's paperwork to write.{wait}We'll be busy as all\nget-out, for real.{wait}",
    "spk": "36:01D4"
   },
   {
@@ -506,14 +506,14 @@
    "id": "EVENT2/FIE_C_06@00E91",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_06@00EC6",
    "kind": "line",
    "jp": "そうやね……\nそのためにも\nうちら、がんばらんと{wait}",
-   "en": "Right... For their sake too, we\ngotta keep workin' hard.{wait}",
+   "en": "Right... That's why we gotta\nkeep workin' hard, too.{wait}",
    "spk": "36:01CF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT2/FIE_C_06@01228",
    "kind": "line",
    "jp": "只深のがないぞぉ{wait}",
-   "en": "There isn't one of you,\nTadamiii...{wait}",
+   "en": "Where's the one of\nyou, Tadamiii...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/FIE_C_06@0158E",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -877,7 +877,7 @@
    "id": "EVENT2/FIE_C_06@015D1",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1122,7 +1122,7 @@
    "id": "EVENT2/FIE_C_06@01E75",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1206,7 +1206,7 @@
    "id": "EVENT2/FIE_C_06@02070",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1325,7 +1325,7 @@
    "id": "EVENT2/FIE_C_06@023C4",
    "kind": "line",
    "jp": "せやな！\n商売人たるもの、と～ぜんですがな{wait}",
-   "en": "Yup! For a merchant, that's only\nna-tu-ral, y'know!{wait}",
+   "en": "Yup! For a merchant, that's\nonly naturaaal, y'know!{wait}",
    "spk": "36:01CA"
   },
   {
@@ -1486,7 +1486,7 @@
    "id": "EVENT2/FIE_C_06@02798",
    "kind": "line",
    "jp": "「でんがな、まんがな」\nこっちへ来て、こんなひびきの\n言葉を聞くとは思わなかったな{wait}",
-   "en": "\"Y'know,\" \"ain'tcha\"...{wait}Never thought I'd hear\ntalk that sounds like\nthat after coming here.{wait}",
+   "en": "\"Y'know,\" \"y'know\"...{wait}Never thought I'd hear\ntalk that sounds like\nthat after coming here.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT2/FIE_C_06@0294E",
    "kind": "line",
    "jp": "うちの話し方って\n色気がないんとちゃいますの？{wait}",
-   "en": "Ain't the way I talk just... not\nsexy at all?{wait}",
+   "en": "Ain't the way I talk\njust... not ladylike at all?{wait}",
    "spk": "36:01CF"
   },
   {
@@ -1591,7 +1591,7 @@
    "id": "EVENT2/FIE_C_06@02A20",
    "kind": "line",
    "jp": "はは、でもこうやってると\nマンザイやってるみたいで\n楽しいよ{wait}",
-   "en": "Haha, but going back and forth\nlike this feels like we're doing\na comedy act. It's fun.{wait}",
+   "en": "Haha, but going back and forth\nlike this feels like we're doing\na comedy double act. It's fun.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2333,7 +2333,7 @@
    "id": "EVENT2/FIE_C_06@03896",
    "kind": "line",
    "jp": "そんな、そういう意味じゃないよ！\nたまには息抜きだって必要だろ？\nしょうがないじゃんか{wait}",
-   "en": "Come on, that's not what I\nmeant! Everyone needs a breather\nnow and then, right?{wait}It can't be helped!{wait}",
+   "en": "Come on, that's not what\nI meant! Everyone needs a\nbreather now and then, right?{wait}Gimme a break!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT2/FIE_C_06@039C6",
    "kind": "line",
    "jp": "そないなこと、見ればわかります\nそれより、金目のモノ\nありましたんかいな{wait}",
-   "en": "I can see that just fine by\nlookin'. More to the point, find\nanything valuable?{wait}",
+   "en": "I can see that just fine by\nlookin'. More to the point,\nfind anythin' valuable?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2501,7 +2501,7 @@
    "id": "EVENT2/FIE_C_06@03C03",
    "kind": "line",
    "jp": "あっ、やっぱり？{wait}",
-   "en": "Aw, no dice, huh?{wait}",
+   "en": "Heh, figured as much?{wait}",
    "spk": "36:01C4"
   },
   {
@@ -2690,7 +2690,7 @@
    "id": "EVENT2/FIE_C_06@03FAF",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "What?{wait}",
+   "en": "Huh? The what?{wait}",
    "spk": "13:011B"
   },
   {
@@ -2739,7 +2739,7 @@
    "id": "EVENT2/FIE_C_06@040AA",
    "kind": "line",
    "jp": "アカン、九峪はんの声がしてきた\nもううちも終わりやな{wait}",
-   "en": "Oh no, I'm hearin' Kutani-han's\nvoice. I'm done for, ain't I...{wait}",
+   "en": "Now I'm hearin' Kutani-han's\nvoice... This is it\nfor me, ain't it...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -3306,7 +3306,7 @@
    "id": "EVENT2/FIE_C_06@04BB6",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4734,7 +4734,7 @@
    "id": "EVENT2/FIE_C_06@06AA2",
    "kind": "line",
    "jp": "あ、ああ\n……ごめん{wait}",
-   "en": "Ah, r-right... ...Sorry.{wait}",
+   "en": "Ah, r-right... Sorry.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4874,7 +4874,7 @@
    "id": "EVENT2/FIE_C_06@06DD7",
    "kind": "line",
    "jp": "まあ、がんばってな{wait}",
-   "en": "Well, give it your best.{wait}",
+   "en": "Well, good luck with that.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -4930,7 +4930,7 @@
    "id": "EVENT2/FIE_C_06@06EF5",
    "kind": "line",
    "jp": "うん、うちだけ一人でしょ\nちょっぴりさみしいですわ{wait}",
-   "en": "Yeah, I'm the only one on my\nown. It's a bit lonely.{wait}",
+   "en": "Yeah, I'm the only one\nall on my own. Gets a\nlittle lonely, y'know.{wait}",
    "spk": "36:01CC"
   },
   {
@@ -5112,7 +5112,7 @@
    "id": "EVENT2/FIE_C_06@072AD",
    "kind": "line",
    "jp": "九峪はん、ほんまにありがとうな\n……うち、やっぱり一人やない！\nだって九峪はんがいるもん{wait}",
-   "en": "Kutani-han, thanks, really. ...I\nain't alone after all!{wait}'Cause I got you, Kutani-han.{wait}",
+   "en": "Kutani-han, thanks, really.\n...I ain't alone after all!{wait}'Cause I got you, Kutani-han.{wait}",
    "spk": "36:01D1"
   },
   {
@@ -5504,7 +5504,7 @@
    "id": "EVENT2/FIE_C_06@07A5B",
    "kind": "line",
    "jp": "どういたしまして\n……でもちょっと\n言うのが遅いわ{wait}",
-   "en": "You're welcome... ...Bit late\nsayin' it, though.{wait}",
+   "en": "You're welcome. ...Bit\nlate sayin' it, though.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -5560,7 +5560,7 @@
    "id": "EVENT2/FIE_C_06@07B97",
    "kind": "line",
    "jp": "えらい冷めたお人やな{wait}",
-   "en": "Ain't you a cold fish.{wait}",
+   "en": "Ain't you a cold fish!{wait}",
    "spk": "36:01C7"
   },
   {

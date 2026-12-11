@@ -359,7 +359,7 @@
    "id": "EVENT1/REN_C_13@0099A",
    "kind": "line",
    "jp": "お祭りなんて何年ぶりかな……\nわかった\n予定があいたら行くよ{wait}",
-   "en": "A festival... How many years has\nit been... Okay, I'll go if my\nschedule frees up.{wait}",
+   "en": "A festival... How many years\nhas it been? Okay, I'll go\nif my schedule frees up.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT1/REN_C_13@00AA8",
    "kind": "line",
    "jp": "九峪！　そろそろ秋祭りの\n時期なんだってな\n九峪は行くのかい？{wait}",
-   "en": "Kutani! I hear the autumn\nfestival's coming up soon. You\ngoing, Kutani?{wait}",
+   "en": "Kutani! I hear the\nautumn festival's coming\nup soon. You going?{wait}",
    "spk": "07:0065"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT1/REN_C_13@00B68",
    "kind": "line",
    "jp": "なーにジジイみてえなこと\n言ってんだよ！\n外見てみろよ、外！{wait}",
-   "en": "What're you griping like an old\ngeezer for! Look outside!\nOutside!{wait}",
+   "en": "Quit griping like some old\ngeezer! Look outside! Outside!{wait}",
    "spk": "07:0065"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT1/REN_C_13@01373",
    "kind": "line",
    "jp": "今日はそこを\n訪ねるつもりなんだが……\n……九峪も一緒に行かないか？{wait}",
-   "en": "I'm planning to visit it\ntoday... ...Wanna come with me,\nKutani?{wait}",
+   "en": "I'm planning to visit\nit today... Wanna\ncome with me, Kutani?{wait}",
    "spk": "07:0065"
   },
   {
@@ -954,7 +954,7 @@
    "id": "EVENT1/REN_C_13@014BC",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

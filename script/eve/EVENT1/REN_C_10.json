@@ -408,7 +408,7 @@
    "id": "EVENT1/REN_C_10@00B64",
    "kind": "line",
    "jp": "九峪様\n悪霊が取りつき\n人に害をなす鏡があるそうです……{wait}",
-   "en": "Kutani-sama, I hear there is a\nhaunted mirror... An evil spirit\nin it brings people harm...{wait}",
+   "en": "Kutani-sama, I hear of a mirror\npossessed by an evil spirit\nthat brings people harm...{wait}",
    "spk": "09:008C"
   },
   {
@@ -429,7 +429,7 @@
    "id": "EVENT1/REN_C_10@00BED",
    "kind": "line",
    "jp": "ちなみに\nボクは悪霊じゃないからね{wait}",
-   "en": "Just so you know, I'm not an\nevil spirit!{wait}",
+   "en": "Just so you know, I'm not\nan evil spirit, okay!?{wait}",
    "spk": "35:01B7"
   },
   {
@@ -730,7 +730,7 @@
    "id": "EVENT1/REN_C_10@011B3",
    "kind": "line",
    "jp": "気軽に楽しめる遊び……ねえ{wait}",
-   "en": "Easy, fun games... huh.{wait}",
+   "en": "A casual game you\ncan all enjoy... huh.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT1/REN_C_10@01201",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

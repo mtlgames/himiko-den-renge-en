@@ -107,7 +107,7 @@
    "id": "EVENT2/FIE_C_03@00744",
    "kind": "line",
    "jp": "ほんとうかなぁ？{wait}",
-   "en": "Is that sooo?{wait}",
+   "en": "Are you suuure?{wait}",
    "spk": "03:004C"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/FIE_C_03@00788",
    "kind": "line",
    "jp": "それより、星華のお願いは？{wait}",
-   "en": "Anyway, what was your wish,\nSeika?{wait}",
+   "en": "Anyway, what was\nyour wish, Seika?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT2/FIE_C_03@00813",
    "kind": "line",
    "jp": "おい星華\nずるいぞぉ\nちゃんとオレは言ったのに{wait}",
-   "en": "Hey, Seika, no fair! I told you\nmine properly!{wait}",
+   "en": "Hey, Seika, no fair! I\ntold you mine properly!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -310,7 +310,7 @@
    "id": "EVENT2/FIE_C_03@00B4E",
    "kind": "line",
    "jp": "そうですよね\n九峪様は、いつも……\nいつも、いつも、いつも！{wait}",
-   "en": "I knew it. Kutani-sama, you are\nalways... always, always,\nalways!{wait}",
+   "en": "I knew it. Kutani-sama,\nyou are always...\nalways, always, always!{wait}",
    "spk": "03:0044"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT2/FIE_C_03@00BE0",
    "kind": "line",
    "jp": "どこへでも！\n他の女の子のところへ\n行けばいいんです{wait}",
-   "en": "Anywhere you like! Go off to\nyour other girls!{wait}",
+   "en": "Anywhere you like! Go\noff to your other girls!{wait}",
    "spk": "03:004D"
   },
   {
@@ -394,7 +394,7 @@
    "id": "EVENT2/FIE_C_03@00CF8",
    "kind": "line",
    "jp": "そう？　私は\n「冬虫夏草（とうちゅうかそう）」\nがいいわ{wait}",
-   "en": "Is that so? I prefer \"winter\nworm, summer grass\" myself.{wait}",
+   "en": "Is that so? I prefer\ncordyceps myself.{wait}",
    "spk": "09:008C"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/FIE_C_03@010B4",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -667,7 +667,7 @@
    "id": "EVENT2/FIE_C_03@01255",
    "kind": "line",
    "jp": "そうか……\nまさに、めぐみの雨ってわけだ\nよかったね{wait}",
-   "en": "I see... A real blessing of\nrain, then. That's great.{wait}",
+   "en": "I see... A real blessing from\nthe heavens, then. That's great.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT2/FIE_C_03@01474",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "03:003A"
   },
   {
@@ -926,7 +926,7 @@
    "id": "EVENT2/FIE_C_03@01713",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -940,14 +940,14 @@
    "id": "EVENT2/FIE_C_03@01755",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_03@0177F",
    "kind": "line",
    "jp": "はい、九峪様\nそれから私も……{wait}",
-   "en": "Yes, Kutani-sama. And then I...{wait}",
+   "en": "Yes, Kutani-sama.\nAnd I draw one too...{wait}",
    "spk": "03:0039"
   },
   {
@@ -1003,7 +1003,7 @@
    "id": "EVENT2/FIE_C_03@018A5",
    "kind": "line",
    "jp": "えっ、よくご存じですね\nどうしてそれを？{wait}",
-   "en": "Oh, how did you\nknow? Who told you?{wait}",
+   "en": "Oh! How did you know about that?{wait}",
    "spk": "03:0046"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT2/FIE_C_03@02023",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1269,7 +1269,7 @@
    "id": "EVENT2/FIE_C_03@0221D",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT2/FIE_C_03@0235E",
    "kind": "line",
    "jp": "またお時間があるときに\n声をかけて下さいね{wait}",
-   "en": "Please ask me again\nwhen I have time.{wait}",
+   "en": "Please ask me again\nsome other time.{wait}",
    "spk": "03:0037"
   },
   {
@@ -1724,7 +1724,7 @@
    "id": "EVENT2/FIE_C_03@02C3C",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:010A"
   },
   {
@@ -1745,7 +1745,7 @@
    "id": "EVENT2/FIE_C_03@02C79",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -2326,7 +2326,7 @@
    "id": "EVENT2/FIE_C_03@036E6",
    "kind": "line",
    "jp": "いいや\nそれって、俺を避けてるってこと\nかもしれないな{wait}",
-   "en": "Nope. Maybe that means she's\navoiding me.{wait}",
+   "en": "Nope. Maybe that means\nshe's avoiding me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2424,7 +2424,7 @@
    "id": "EVENT2/FIE_C_03@03880",
    "kind": "line",
    "jp": "やっぱ\n二人の関係って\nうまくいってないな{wait}",
-   "en": "Yeah... things between us really\naren't going well.{wait}",
+   "en": "Yeah... things between us\nreally aren't going well.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2508,7 +2508,7 @@
    "id": "EVENT2/FIE_C_03@039DC",
    "kind": "line",
    "jp": "いいです！\nもう好きにして下さい\n失礼します！{wait}",
-   "en": "Fine! Do as you\nplease! Good day!{wait}",
+   "en": "Fine! Do as you please!\nGood day!{wait}",
    "spk": "03:0044"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT2/FIE_C_03@04235",
    "kind": "line",
    "jp": "九峪様のおかげです{wait}",
-   "en": "It's all thanks to you,\nKutani-sama.{wait}",
+   "en": "It is all thanks to\nyou, Kutani-sama.{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -3215,7 +3215,7 @@
    "id": "EVENT2/FIE_C_03@0471F",
    "kind": "line",
    "jp": "だから、ふたりともわたしの話を…{wait}",
-   "en": "Like I said, you\ntwo, listen to me...{wait}",
+   "en": "I keep telling you\ntwo, listen to meee...{wait}",
    "spk": "0B:00AB"
   },
   {
@@ -3320,7 +3320,7 @@
    "id": "EVENT2/FIE_C_03@0490B",
    "kind": "line",
    "jp": "私が言っているとおりでしょう\n耶麻台国軍で、今一番いい男は……{wait}",
-   "en": "It's just as I said. The best\nman in the Yamatai army right\nnow is...{wait}",
+   "en": "It is just as I said. The\nbest man in the Yamatai\narmy right now is...{wait}",
    "spk": "09:008C"
   },
   {
@@ -4132,7 +4132,7 @@
    "id": "EVENT2/FIE_C_03@059D0",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Truly?{wait}",
    "spk": "03:003A"
   },
   {
@@ -4174,7 +4174,7 @@
    "id": "EVENT2/FIE_C_03@05A66",
    "kind": "line",
    "jp": "他の兵士たちが\nまじめにやってるのに\nそんなうらやましい……{wait}",
-   "en": "All the other soldiers are\nworking hard, and he gets to...\nLucky...{wait}",
+   "en": "All the other soldiers are\nworking hard, and he gets\nto goof off? Lucky him...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4209,7 +4209,7 @@
    "id": "EVENT2/FIE_C_03@05AF2",
    "kind": "line",
    "jp": "本当ですか？{wait}",
-   "en": "Is that so?{wait}",
+   "en": "Truly?{wait}",
    "spk": "03:003A"
   },
   {
@@ -4307,7 +4307,7 @@
    "id": "EVENT2/FIE_C_03@05D44",
    "kind": "line",
    "jp": "わたしは……まだ、わかりません\nでも、理解しあえるものでしたら\nそうしたいと思います{wait}",
-   "en": "I... still don't know. But if we\ncan come to understand each\nother, I would like that.{wait}",
+   "en": "I... do not know yet. But\nif we can come to understand\neach other, I would like that.{wait}",
    "spk": "03:0038"
   },
   {
@@ -4524,7 +4524,7 @@
    "id": "EVENT2/FIE_C_03@0621F",
    "kind": "line",
    "jp": "優しく面倒みてるのを見ると\n家庭的なんだなって\n思っちゃって{wait}",
-   "en": "But seeing you look after the\nkid so gently, I got to thinking\nyou're the homey type.{wait}",
+   "en": "But seeing you look after the\nkid so gently, I got to thinking\nyou're the domestic type.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5203,7 +5203,7 @@
    "id": "EVENT2/FIE_C_03@07068",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "0A:0099"
   },
   {
@@ -5329,7 +5329,7 @@
    "id": "EVENT2/FIE_C_03@072F8",
    "kind": "line",
    "jp": "それは違うぞ！\n結局は、部下の努力が\n星華の支持につながるんじゃないか{wait}",
-   "en": "You're wrong! In the end, it's\nher people's hard work that wins\nSeika support!{wait}",
+   "en": "That's not it! In the end,\nit's her people doing their\njobs that wins Seika support!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5385,7 +5385,7 @@
    "id": "EVENT2/FIE_C_03@073FC",
    "kind": "line",
    "jp": "ええ、大丈夫ですけど{wait}",
-   "en": "Yes, that's fine. What is it?{wait}",
+   "en": "Yes, I am free. Why do you ask?{wait}",
    "spk": "03:0037"
   },
   {
@@ -5525,14 +5525,14 @@
    "id": "EVENT2/FIE_C_03@07697",
    "kind": "line",
    "jp": "はい元気です\n九峪様は？{wait}",
-   "en": "I am well. And you, Kutani-sama?{wait}",
+   "en": "I am fine, thank you.\nAnd you, Kutani-sama?{wait}",
    "spk": "03:0037"
   },
   {
    "id": "EVENT2/FIE_C_03@076B1",
    "kind": "line",
    "jp": "ああ、オレも元気です……\nって、英語のテキストみたい……{wait}",
-   "en": "Yes, I am fine, thank you...\nGeez, we sound like an English\ntextbook...{wait}",
+   "en": "I am fine, too... Geez, we sound\nlike an English textbook...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5609,7 +5609,7 @@
    "id": "EVENT2/FIE_C_03@07831",
    "kind": "line",
    "jp": "えっ!!{wait}",
-   "en": "Huh!!{wait}",
+   "en": "Wha--!!{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -5777,7 +5777,7 @@
    "id": "EVENT2/FIE_C_03@07B9A",
    "kind": "line",
    "jp": "誰が当たり散らしてるんですか！\n私は注意してるんですよ！{wait}",
-   "en": "Who is taking anything out on\nanyone!? I am reprimanding him!{wait}",
+   "en": "I am not taking anything out\non him! I am reprimanding him!{wait}",
    "spk": "03:0044"
   },
   {
@@ -5931,7 +5931,7 @@
    "id": "EVENT2/FIE_C_03@07F19",
    "kind": "line",
    "jp": "星華様が元気がないので\n私に励ますようにと\nおっしゃって……{wait}",
-   "en": "He said you were feeling low,\nSeika-sama, and asked me to\ncheer you up...{wait}",
+   "en": "Kutani-sama told me you were\nfeeling low, Seika-sama, and\nasked me to cheer you up...{wait}",
    "spk": "09:008C"
   },
   {

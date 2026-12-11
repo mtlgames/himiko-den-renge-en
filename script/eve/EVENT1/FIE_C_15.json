@@ -16,7 +16,7 @@
    "id": "EVENT1/FIE_C_15@003B1",
    "kind": "line",
    "jp": "あけましておめでとうございます{wait}",
-   "en": "Happy New Year to you!{wait}",
+   "en": "I humbly wish you\na Happy New Year!{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -779,7 +779,7 @@
    "id": "EVENT1/FIE_C_15@01646",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT1/FIE_C_15@01843",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "EVENT1/FIE_C_15@01C10",
    "kind": "line",
    "jp": "え？　あ……うん……\nそうだね……特別だもんね\nでも「特別な任務」ってなに？{wait}",
-   "en": "Huh? Oh... okay... Right... It's\nspecial, after all. But what's\nthis \"special mission\"?{wait}",
+   "en": "Huh? Oh... okay... Right...\n'Cause I'm special, huh. But\nwhat's this \"special mission\"?{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -1381,7 +1381,7 @@
    "id": "EVENT1/FIE_C_15@0221F",
    "kind": "line",
    "jp": "ウミノイエ？{wait}",
-   "en": "Beach shack?{wait}",
+   "en": "A beach... shack?{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -2473,7 +2473,7 @@
    "id": "EVENT1/FIE_C_15@038C3",
    "kind": "choice",
    "jp": "ゆっくり確実に頼むよ\n紛失しないでくれよな\n壊さないように運んでね",
-   "en": "Slow and sure, please\nDon't lose it, okay?\nCarry it without breaking it",
+   "en": "Slow and sure, please\nDon't lose it, okay?\nTry not to break it, okay?",
    "wide": "0-3,6,8-9,13-20,23-28,30-32"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT1/FIE_C_15@03A58",
    "kind": "line",
    "jp": "そりゃそうだけど\nまず、只深のところに\n届けるのが目的だよ{wait}",
-   "en": "Well, yeah, but first of all,\nthe point is to deliver it to\nTadami.{wait}",
+   "en": "Well, yeah, but first\nof all, the point is to\ndeliver it to Tadami.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2571,7 +2571,7 @@
    "id": "EVENT1/FIE_C_15@03AC9",
    "kind": "line",
    "jp": "え？\nでも、なくさないことより\n届けることが目的なんだよね？{wait}",
-   "en": "Huh? But delivering it matters\nmore than not losing it, right?{wait}",
+   "en": "Huh? But the point is delivering\nit, not not losing it, right?{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2585,7 +2585,7 @@
    "id": "EVENT1/FIE_C_15@03B0B",
    "kind": "line",
    "jp": "え？　え？\nなくすことより\n届けないことが目的だっけ？{wait}",
-   "en": "Huh? Huh? So NOT delivering it\nmatters more than losing it?{wait}",
+   "en": "Huh? Huh? So the point is NOT\ndelivering it, not losing it?{wait}",
    "spk": "0C:00CC"
   },
   {
@@ -2669,7 +2669,7 @@
    "id": "EVENT1/FIE_C_15@03CC4",
    "kind": "choice",
    "jp": "じゃ、上着かけてあげるよ\n乾布摩擦しようぜ\nよし、焚き火だ！",
-   "en": "Then I'll put my jacket on you\nLet's do a dry-towel rubdown\nAll right, campfire time!",
+   "en": "Then I'll put my jacket on you\nShirts off, dry-towel rubdown!\nAll right, campfire time!",
    "wide": "1-2,5-11,17-19,22-24,26,28-29"
   },
   {
@@ -2739,7 +2739,7 @@
    "id": "EVENT1/FIE_C_15@03E44",
    "kind": "line",
    "jp": "九峪サマから\n絶対に見えないところだったら\nやってもいいよ{wait}",
-   "en": "I'll do it if it's somewhere you\nabsolutely can't see me,\nKutani-sama.{wait}",
+   "en": "I'll do it if it's\nsomewhere you absolutely\ncan't see me, Kutani-sama.{wait}",
    "spk": "0C:00CD"
   },
   {
@@ -2774,7 +2774,7 @@
    "id": "EVENT1/FIE_C_15@03F13",
    "kind": "line",
    "jp": "だってぇ！\nまたボクが\nボヤを出したって思われちゃう！{wait}",
-   "en": "But... everyone'll think I\nstarted another fire!{wait}",
+   "en": "But... everyone'll think I\nset something on fire again!{wait}",
    "spk": "0C:00BC"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT1/FIE_C_15@03F56",
    "kind": "line",
    "jp": "そうかな……\nわかった\nじゃ、焚き火しよう{wait}",
-   "en": "Do you think so...? Okay. Then\nlet's make a campfire!{wait}",
+   "en": "Well... if you say so. Okay.\nThen let's make a campfire!{wait}",
    "spk": "0C:00BC"
   },
   {

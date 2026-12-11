@@ -142,7 +142,7 @@
    "id": "EVENT1/B_10@0024B",
    "kind": "line",
    "jp": "とにかく話を聞きに来てください{wait}",
-   "en": "In any case, come and hear what\nwe have to say.{wait}",
+   "en": "Now, come and hear\nwhat we have to say.{wait}",
    "spk": "03:0037"
   },
   {
@@ -184,7 +184,7 @@
    "id": "EVENT1/B_10@00306",
    "kind": "line",
    "jp": "おまえが……きのせいか？{wait}",
-   "en": "You are... Kino-seeing things?{wait}",
+   "en": "You are... Kinose? Or\nI just seeing things?{wait}",
    "spk": "10:00F1"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT1/B_10@00422",
    "kind": "line",
    "jp": "まあいいわ\n殺されるよりはマシでしょ？\nすきにしてちょうだい{wait}",
-   "en": "Well, fine. Better than getting\nkilled, right? Do as you like.{wait}",
+   "en": "Oh, well, fine. Beats\ngetting killed, doesn't\nit? Do whatever you like.{wait}",
    "spk": "26:0180"
   }
  ]

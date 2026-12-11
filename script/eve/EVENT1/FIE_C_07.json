@@ -268,7 +268,7 @@
    "id": "EVENT1/FIE_C_07@008AC",
    "kind": "line",
    "jp": "すまなかったな\nどうかしているようだ{wait}",
-   "en": "Forgive me. I don't seem to be\nmyself.{wait}",
+   "en": "Forgive me. I don't\nseem to be myself.{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -303,7 +303,7 @@
    "id": "EVENT1/FIE_C_07@009DF",
    "kind": "line",
    "jp": "九峪\n同行するぞ{wait}",
-   "en": "Kutani. I'm coming with you.{wait}",
+   "en": "Kutani. I will come with you.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT1/FIE_C_07@00A32",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -429,7 +429,7 @@
    "id": "EVENT1/FIE_C_07@00C6A",
    "kind": "line",
    "jp": "当然だ\nもっと総大将の自覚を持て！\n続けるぞ！{wait}",
-   "en": "Naturally. Act more like a\ncommander! I'll continue!{wait}",
+   "en": "Naturally. Act more like a\ncommander! I will continue!{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -576,7 +576,7 @@
    "id": "EVENT1/FIE_C_07@00FBB",
    "kind": "line",
    "jp": "おお、これは……\nふん、なかなか実用的だ\n感謝するぞ、九峪{wait}",
-   "en": "Oh, this is... Hmph, quite\npractical. I'm grateful, Kutani.{wait}",
+   "en": "Oh, this is... Hmph,\nquite practical. I\nam grateful, Kutani.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/FIE_C_07@01540",
    "kind": "line",
    "jp": "暇つぶしにはなったな……\nまたつきあってやるぞ、九峪{wait}",
-   "en": "It killed some time, I\nsuppose... I'll keep you company\nagain, Kutani.{wait}",
+   "en": "It killed some time, I\nsuppose... I will keep\nyou company again, Kutani.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/FIE_C_07@0162F",
    "kind": "line",
    "jp": "……\nもう帰るぞ、九峪……{wait}",
-   "en": "... I'm going back now,\nKutani...{wait}",
+   "en": "... I am going\nback now, Kutani...{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -758,7 +758,7 @@
    "id": "EVENT1/FIE_C_07@01756",
    "kind": "line",
    "jp": "けっこう暇つぶしになったな……\nまたつきあってやるぞ、九峪{wait}",
-   "en": "That killed time rather\nnicely... I'll keep you company\nagain, Kutani.{wait}",
+   "en": "That killed time rather\nnicely... I will keep you\ncompany again, Kutani.{wait}",
    "spk": "0D:00D6"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT1/FIE_C_07@01825",
    "kind": "line",
    "jp": "次は暇つぶしに\nつきあってやるよ……\n気が向いたら、だがな{wait}",
-   "en": "Next time, I'll keep you company\nto kill time... If I feel like\nit, that is.{wait}",
+   "en": "Next time, I will keep you\ncompany to kill time... If\nI feel like it, that is.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -933,7 +933,7 @@
    "id": "EVENT1/FIE_C_07@01A82",
    "kind": "line",
    "jp": "……九峪が\nあ、ん、な、もの見せるからだ\nこ、腰が抜けて、立てん……{wait}",
-   "en": "...Because you showed me t-h-a-t\nthing, Kutani... M-my legs gave\nout. I can't stand...{wait}",
+   "en": "...Because you showed me t-h-a-t\nthing, Kutani... M-my legs\ngave out. I can't stand...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT1/FIE_C_07@01BEF",
    "kind": "line",
    "jp": "ふん、これが最後だぞ\nつき合ってやるよ{wait}",
-   "en": "Hmph. This is the last time.\nI'll keep you company.{wait}",
+   "en": "Hmph. This is the last time.\nI will keep you company.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -1143,14 +1143,14 @@
    "id": "EVENT1/FIE_C_07@01E26",
    "kind": "line",
    "jp": "……バカまでうつってしまうとはな{wait}",
-   "en": "...And I even caught your\nstupidity.{wait}",
+   "en": "...And your idiocy\neven rubbed off on me.{wait}",
    "spk": "0D:00D8"
   },
   {
    "id": "EVENT1/FIE_C_07@01E3F",
    "kind": "line",
    "jp": "ああ、オレはバカだ！\nでも一度くらいは清瑞……\nおまえもバカになれよ{wait}",
-   "en": "Yeah, I'm an idiot! But just\nonce, Kiyomizu... be an idiot\nwith me.{wait}",
+   "en": "Yeah, I'm an idiot! But\njust once, Kiyomizu...\nbe an idiot with me.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT1/FIE_C_07@01EBA",
    "kind": "line",
    "jp": "よっ、照れるね\n頬なんか染めちゃって\nあは、あははは……{wait}",
-   "en": "Whoo, look who's bashful! Look\nat you blushing! Aha, ahahaha...{wait}",
+   "en": "Whoo, look who's bashful! Cheeks\nall pink, too! Aha, ahahaha...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1241,7 +1241,7 @@
    "id": "EVENT1/FIE_C_07@01FC4",
    "kind": "line",
    "jp": "そう、作戦といえば\n敵を偵察してこようと思っているが\nどこを調べたらいい？{wait}",
-   "en": "Yes, speaking of strategy... I'm\nplanning to scout the enemy.\nWhere should I look?{wait}",
+   "en": "Yes, speaking of strategy...\nI am planning to scout the\nenemy. Where should I look?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -1570,7 +1570,7 @@
    "id": "EVENT1/FIE_C_07@02632",
    "kind": "line",
    "jp": "ああ\nでも、腹が減っては\nいくさができぬって……{wait}",
-   "en": "Yeah, but you know, an army\nmarches on its stomach...{wait}",
+   "en": "Yeah, but you know what\nthey say... you can't fight\non an empty stomach...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1885,7 +1885,7 @@
    "id": "EVENT1/FIE_C_07@02BAE",
    "kind": "line",
    "jp": "おい、本当にどうしたんだ！\nい、いつもの九峪らしくないぞ！{wait}",
-   "en": "Hey, what's really wrong with\nyou?! Y-you're not acting like\nthe usual Kutani!{wait}",
+   "en": "Hey, what's really wrong\nwith you!? Y-you're not\nacting like the usual Kutani!{wait}",
    "spk": "0D:00D9"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT1/FIE_C_07@03570",
    "kind": "line",
    "jp": "九峪……\n私も……九峪だけは忘れないぞ……\nこんなバカ、珍しいからな……{wait}",
-   "en": "Kutani... You, at least... I\nwill not forget... An idiot like\nyou is rare, after all...{wait}",
+   "en": "Kutani... You, at least... I\nwill not forget... An idiot\nlike you is rare, after all...{wait}",
    "spk": "0D:00DB"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT1/FIE_C_07@03757",
    "kind": "line",
    "jp": "なんのつもりだ！{wait}",
-   "en": "What do you think you are\ndoing?!{wait}",
+   "en": "What do you think\nyou are doing!?{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -2487,7 +2487,7 @@
    "id": "EVENT1/FIE_C_07@03838",
    "kind": "line",
    "jp": "いや、集中できた……\nたまに瞑想するとすっきりするな{wait}",
-   "en": "No, I was able to focus...\nMeditating now and then clears\nthe mind.{wait}",
+   "en": "Ah, I was able to focus...\nMeditating now and\nthen clears the mind.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -2543,7 +2543,7 @@
    "id": "EVENT1/FIE_C_07@0392C",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "EVENT1/FIE_C_07@03B7F",
    "kind": "line",
    "jp": "ちょっとムシが\nよすぎるのではないか？{wait}",
-   "en": "Is that not asking\na little too much?{wait}",
+   "en": "Is that not a little\ntoo convenient?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2753,7 +2753,7 @@
    "id": "EVENT1/FIE_C_07@03D29",
    "kind": "line",
    "jp": "そんなこと言っても……{wait}",
-   "en": "Even if you say that...{wait}",
+   "en": "But still...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2865,7 +2865,7 @@
    "id": "EVENT1/FIE_C_07@03F5E",
    "kind": "line",
    "jp": "なるためには……{wait}",
-   "en": "To set one...{wait}",
+   "en": "To set an example...?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -2879,7 +2879,7 @@
    "id": "EVENT1/FIE_C_07@03F85",
    "kind": "line",
    "jp": "もう、おまえには頼まん……{wait}",
-   "en": "I am done asking you...{wait}",
+   "en": "I will not count\non you anymore...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -3194,7 +3194,7 @@
    "id": "EVENT1/FIE_C_07@04546",
    "kind": "line",
    "jp": "なんなんだ？\nやりきれんこの気持ちは……{wait}",
-   "en": "What is this? This feeling I\ncannot bear...{wait}",
+   "en": "What is this...? This feeling\nI just cannot shake...{wait}",
    "spk": "0D:00D9"
   },
   {

@@ -9,7 +9,7 @@
    "id": "EVENT1/REN_C_07@00384",
    "kind": "line",
    "jp": "……九峪\n最近、精進を怠っていないか？{wait}",
-   "en": "...Kutani. You haven't been\nslacking on your training\nlately?{wait}",
+   "en": "...Kutani. Have you been\nneglecting your training lately?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -282,7 +282,7 @@
    "id": "EVENT1/REN_C_07@00927",
    "kind": "line",
    "jp": "なにをのんきなことを！\nこれはあくまでも訓練だ\n手加減はなしだぞ!!{wait}",
-   "en": "Don't be so carefree! This is\nstrictly training. I won't go\neasy on you!!{wait}",
+   "en": "Do not be so carefree! This\nis strictly training. I\nwill not go easy on you!!{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/REN_C_07@009F8",
    "kind": "line",
    "jp": "私はそうは思わんが……\nまぁ、たまには、な\nとにかく、護衛が必要だな……{wait}",
-   "en": "It is hardly rare, but... well,\nonce in a while, then. Anyway,\nyou will need a guard...{wait}",
+   "en": "I would hardly call it\n\"once in a while\"... but\nfine, once in a while.{wait}Anyway, you will need a guard...{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT1/REN_C_07@00B98",
    "kind": "line",
    "jp": "九峪\nそろそろ秋祭りの時期らしいな{wait}",
-   "en": "Kutani. It seems it's nearly\ntime for the autumn festival.{wait}",
+   "en": "Kutani. It seems the autumn\nfestival is nearly upon us.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -478,7 +478,7 @@
    "id": "EVENT1/REN_C_07@00CC2",
    "kind": "line",
    "jp": "こんなときは雪中訓練に限る\nそう思わないか？{wait}",
-   "en": "Times like this call for snow\ntraining. Don't you agree?{wait}",
+   "en": "Times like this call for snow\ntraining. Surely you agree?{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT1/REN_C_07@00F4A",
    "kind": "line",
    "jp": "そういうことだ\nでは待ってるからな{wait}",
-   "en": "That's right. Then I will be\nwaiting.{wait}",
+   "en": "That is right. Then\nI will be waiting.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT1/REN_C_07@0100B",
    "kind": "line",
    "jp": "……とにかくそいつを退治したい\nつき合ってくれるな？{wait}",
-   "en": "...In any case, I want to deal\nwith this thief. You'll come\nalong, won't you?{wait}",
+   "en": "...In any case, I want to\ndeal with this thief. You\nwill come along, will you not?{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -716,7 +716,7 @@
    "id": "EVENT1/REN_C_07@010BC",
    "kind": "line",
    "jp": "だらだらと時間を浪費するようでは\n耶麻台国軍の総大将はつとまらんぞ{wait}",
-   "en": "If you squander your time lazing\nabout, you won't last as\ncommander of the Yamatai army.{wait}",
+   "en": "If you squander your time lazing\nabout, you will not last as\ncommander of the Yamatai army.{wait}",
    "spk": "0D:00D5"
   },
   {
@@ -744,7 +744,7 @@
    "id": "EVENT1/REN_C_07@0113E",
    "kind": "line",
    "jp": "待て、しゃべる前から\n完全に予測できるボケはやめろ\nそれも時間の無駄だ{wait}",
-   "en": "Stop. Don't make a joke I can\npredict before you even open\nyour mouth.{wait}That's a waste of time too.{wait}",
+   "en": "Stop. Do not make a joke\nI can predict before you\neven open your mouth.{wait}That is a waste of time too.{wait}",
    "spk": "0D:00DC"
   },
   {
@@ -856,7 +856,7 @@
    "id": "EVENT1/REN_C_07@01333",
    "kind": "line",
    "jp": "冗談も過ぎると\n痛い目を見るぞ？{wait}",
-   "en": "Push your jokes too far and\nyou'll get hurt.{wait}",
+   "en": "Push your jokes too far\nand you will get hurt.{wait}",
    "spk": "0D:00D5"
   },
   {

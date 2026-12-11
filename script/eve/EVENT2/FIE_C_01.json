@@ -114,7 +114,7 @@
    "id": "EVENT2/FIE_C_01@00735",
    "kind": "line",
    "jp": "……帰りたいのはやまやまだけど\n帰るのがもったいなくなってきたな{wait}",
-   "en": "...I really do want to go home,\nbut leaving's starting to feel\nlike a waste.{wait}",
+   "en": "...I really do want to go\nhome, but I'm starting to\nthink it'd be a shame to leave.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -345,7 +345,7 @@
    "id": "EVENT2/FIE_C_01@00C9B",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT2/FIE_C_01@00DFA",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/FIE_C_01@011FD",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -646,7 +646,7 @@
    "id": "EVENT2/FIE_C_01@0123F",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -681,7 +681,7 @@
    "id": "EVENT2/FIE_C_01@012FD",
    "kind": "line",
    "jp": "じゃあ、九峪様……\n……キスしてくださいます？{wait}",
-   "en": "Then, Kutani-sama... ...will you\nkiss me?{wait}",
+   "en": "Then, Kutani-sama...\nwill you kiss me?{wait}",
    "spk": "02:0031"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT2/FIE_C_01@01B56",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT2/FIE_C_01@01D50",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT2/FIE_C_01@01E8E",
    "kind": "line",
    "jp": "またお時間があるときに\n声をかけて下さいね{wait}",
-   "en": "Please ask me again\nwhen I have time.{wait}",
+   "en": "Please ask me again\nsome other time.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1304,7 +1304,7 @@
    "id": "EVENT2/FIE_C_01@0238D",
    "kind": "line",
    "jp": "それはどうも{wait}",
-   "en": "How kind of you.{wait}",
+   "en": "...Thanks, I suppose.{wait}",
    "spk": "02:001A"
   },
   {
@@ -1360,7 +1360,7 @@
    "id": "EVENT2/FIE_C_01@02462",
    "kind": "line",
    "jp": "違います　軍のことです\nなんだか、兵士たちの仲が\nあまりよくないような気がして……{wait}",
-   "en": "No. The army. I get the feeling\nthe soldiers aren't getting\nalong very well...{wait}",
+   "en": "No. It's about the army. I get\nthe feeling the soldiers aren't\ngetting along very well...{wait}",
    "spk": "02:001A"
   },
   {
@@ -2060,7 +2060,7 @@
    "id": "EVENT2/FIE_C_01@02F80",
    "kind": "line",
    "jp": "ううん\nそれじゃ、今晩ね！{wait}",
-   "en": "Ahem. Well then, tonight it is!{wait}",
+   "en": "Uh, never mind. Tonight, then!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2368,7 +2368,7 @@
    "id": "EVENT2/FIE_C_01@034BF",
    "kind": "line",
    "jp": "九峪様のおかげです{wait}",
-   "en": "It's all thanks to you,\nKutani-sama.{wait}",
+   "en": "It is all thanks to\nyou, Kutani-sama.{wait}",
    "spk": "02:001A"
   },
   {
@@ -2788,7 +2788,7 @@
    "id": "EVENT2/FIE_C_01@03DAE",
    "kind": "line",
    "jp": "あら、描けるんですか？{wait}",
-   "en": "Oh my, you can draw?{wait}",
+   "en": "Oh, you can draw?{wait}",
    "spk": "02:001A"
   },
   {
@@ -2907,7 +2907,7 @@
    "id": "EVENT2/FIE_C_01@04027",
    "kind": "line",
    "jp": "九峪様、ひっど～い！{wait}",
-   "en": "Kutani-sama, you meanie!{wait}",
+   "en": "Kutani-sama, you meeean!{wait}",
    "spk": "01:0007"
   },
   {
@@ -2949,7 +2949,7 @@
    "id": "EVENT2/FIE_C_01@040FB",
    "kind": "line",
    "jp": "九峪様、ひっど～い！{wait}",
-   "en": "Kutani-sama, you meanie!{wait}",
+   "en": "Kutani-sama, you meeean!{wait}",
    "spk": "01:0009"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT2/FIE_C_01@04169",
    "kind": "line",
    "jp": "でも、九峪様の絵からは悪意とか\nおもしろくしようとか\nそういう考えが読みとれますけど？{wait}",
-   "en": "But I can see malice in your\ndrawing, Kutani-sama, and an\nurge to make it funny. Can't I?{wait}",
+   "en": "But I see malice in your\ndrawing, Kutani-sama. You meant\nit to be funny, didn't you?{wait}",
    "spk": "02:0036"
   },
   {
@@ -3838,14 +3838,14 @@
    "id": "EVENT2/FIE_C_01@0516A",
    "kind": "line",
    "jp": "伊万里がいつも食べてるものなら\nそうだろうと思ったんだ……{wait}",
-   "en": "But if it's something you eat\nall the time, Imari, I figured\nit had to be...{wait}",
+   "en": "But if it's something you\neat all the time, Imari, I\nfigured it had to work...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_01@0519A",
    "kind": "line",
    "jp": "まあ！\nそれって……{wait}",
-   "en": "Oh my! You mean...{wait}",
+   "en": "Oh! You mean...{wait}",
    "spk": "02:0030"
   },
   {
@@ -4020,7 +4020,7 @@
    "id": "EVENT2/FIE_C_01@054C8",
    "kind": "line",
    "jp": "九峪様のお考え一つで\nわたしたちは動きます\nよく考えて発言なさってください{wait}",
-   "en": "We move on a single thought of\nyours, Kutani-sama. Please think\ncarefully before you speak.{wait}",
+   "en": "One word from you, Kutani-sama,\nand we all move. Please think\ncarefully before you speak.{wait}",
    "spk": "02:0024"
   },
   {
@@ -4594,7 +4594,7 @@
    "id": "EVENT2/FIE_C_01@0605C",
    "kind": "line",
    "jp": "ウソ！\n九峪様は\nもうおわかりになってるはずです！{wait}",
-   "en": "That's not true! Kutani-sama,\nyou must already understand!{wait}",
+   "en": "Liar! Kutani-sama,\nyou must already know!{wait}",
    "spk": "02:001D"
   },
   {
@@ -4727,7 +4727,7 @@
    "id": "EVENT2/FIE_C_01@0636B",
    "kind": "line",
    "jp": "伊万里！\n冗談だってば！{wait}",
-   "en": "Imari! I said I was kidding!{wait}",
+   "en": "Imari! I'm KIDDING!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4916,7 +4916,7 @@
    "id": "EVENT2/FIE_C_01@06713",
    "kind": "line",
    "jp": "そんなぁ！\nオレと伊万里の仲じゃないか！{wait}",
-   "en": "Aw, come on! Imari, you and me\nare close, aren't we?{wait}",
+   "en": "Aw, come on! It's you and\nme, Imari! We're close!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4958,7 +4958,7 @@
    "id": "EVENT2/FIE_C_01@067CB",
    "kind": "line",
    "jp": "ええ、大丈夫ですけど{wait}",
-   "en": "Yes, that's fine. What is it?{wait}",
+   "en": "Yes, I am free. Why do you ask?{wait}",
    "spk": "02:001A"
   },
   {
@@ -5273,7 +5273,7 @@
    "id": "EVENT2/FIE_C_01@06E13",
    "kind": "line",
    "jp": "伊万里\nそんな弱気でどうするんだよ{wait}",
-   "en": "Imari, don't go talking so\ngloomy.{wait}",
+   "en": "Imari, don't lose heart like\nthat. That's no way to talk.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5385,7 +5385,7 @@
    "id": "EVENT2/FIE_C_01@0700D",
    "kind": "choice",
    "jp": "みんなのところに行こうよ\n花でも見に行こうよ\n横に寝ころんでいいかい？",
-   "en": "Let's go join everyone.\nWanna go look at some flowers?\nMind if I lie down next to you?",
+   "en": "Let's go join everyone\nWanna go look at some flowers?\nMind if I lie down next to you?",
    "wide": "0-7,9-11,14-17,19-21,24,26-34"
   },
   {

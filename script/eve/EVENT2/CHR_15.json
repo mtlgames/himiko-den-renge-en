@@ -184,7 +184,7 @@
    "id": "EVENT2/CHR_15@00905",
    "kind": "line",
    "jp": "ボクもうれしいんだ\n九峪サマと一緒にいられて……{wait}",
-   "en": "I'm happy too... 'cause I get to\nbe with you, Kutani-sama...{wait}",
+   "en": "I'm happy too... 'cause I get\nto be with you, Kutani-sama...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -324,7 +324,7 @@
    "id": "EVENT2/CHR_15@00F5E",
    "kind": "line",
    "jp": "わかったよ\n愛宕がこんなに喜んでるからね{wait}",
-   "en": "All right. You're having so much\nfun, after all, Atago.{wait}",
+   "en": "All right. Since you're\nhaving so much fun, Atago.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT2/CHR_15@01361",
    "kind": "line",
    "jp": "おーい愛宕！\nそんなに走ると転ぶ……\nめずらしく転ばないなあ……{wait}",
-   "en": "Hey, Atago! If you run like\nthat, you'll trip... Huh, for\nonce she didn't...{wait}",
+   "en": "Hey, Atago! If you run\nlike that, you'll trip...\nHuh, for once she didn't...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT2/CHR_15@01AAA",
    "kind": "line",
    "jp": "もしかしたら\n九峪サマのジャマをしてるんじゃ\nないかな、って心配なんだ……{wait}",
-   "en": "I'm worried that maybe... I'm\njust getting in your way,\nKutani-sama...{wait}",
+   "en": "I'm worried that maybe...\nI'm just getting in\nyour way, Kutani-sama...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT2/CHR_15@01B61",
    "kind": "line",
    "jp": "ああ、きれいなお月サマ！{wait}",
-   "en": "Ahh, the moon's so pretty!{wait}",
+   "en": "Ahh, Mr. Moon is so pretty!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -611,7 +611,7 @@
    "id": "EVENT2/CHR_15@0211E",
    "kind": "line",
    "jp": "あははは\n海ヘビも冬眠するのかな？\nで、愛宕はなにして遊んでたの？{wait}",
-   "en": "Ahaha. Do sea snakes hibernate\ntoo? Anyway, what were you up\nto, Atago?{wait}",
+   "en": "Ahaha. Do sea snakes\nhibernate too? Anyway,\nwhat were you up to, Atago?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -709,7 +709,7 @@
    "id": "EVENT2/CHR_15@027F2",
    "kind": "line",
    "jp": "ねぇ、ねぇ\n踊り、教えて、教えて！{wait}",
-   "en": "Hey, hey! Teach me the dance,\nteach me!{wait}",
+   "en": "Hey, hey! Teach me how\nto dance, teach me!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -765,7 +765,7 @@
    "id": "EVENT2/CHR_15@02943",
    "kind": "line",
    "jp": "どうって……\nその……\nお、おもしろかったよ……{wait}",
-   "en": "How was it...? Um... I-it was\nfunny...{wait}",
+   "en": "How was it...? Um... I-it\nwas... interesting...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -814,7 +814,7 @@
    "id": "EVENT2/CHR_15@02C59",
    "kind": "line",
    "jp": "しかし、この破片……\n悪い予感がするな{wait}",
-   "en": "Still, these shards... I've got\na bad feeling about this.{wait}",
+   "en": "Still, these shards... I've\ngot a bad feeling about this.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -863,7 +863,7 @@
    "id": "EVENT2/CHR_15@02DDC",
    "kind": "line",
    "jp": "は、はははは……\nところで今の、何個目の作品なの？{wait}",
-   "en": "Ha, hahaha... So, uh, how many\nis that now?{wait}",
+   "en": "Ha, hahaha... So, uh,\nwhich piece was that one?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT2/CHR_15@02E67",
    "kind": "line",
    "jp": "いいの、次はもっといいのを\n焼くから……期待しててね！\n九峪サマ、来てくれてありがとう！{wait}",
-   "en": "It's okay. I'll fire an even\nbetter one next time... so look\nforward to it!{wait}Thanks for coming, Kutani-sama!{wait}",
+   "en": "It's okay. I'll make an\neven better one next time...\nso look forward to it!{wait}Thanks for coming, Kutani-sama!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -968,7 +968,7 @@
    "id": "EVENT2/CHR_15@032B1",
    "kind": "line",
    "jp": "だあってぇ……\nボク「カッコいいバンド」って\nお願いしたのに{wait}",
-   "en": "But... I asked for a \"cool\nband\"...{wait}",
+   "en": "Buuut... I asked\nfor a \"cool band\"...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1185,7 +1185,7 @@
    "id": "EVENT2/CHR_15@03C54",
    "kind": "line",
    "jp": "ボクも負けるもんか！{wait}",
-   "en": "I'm not gonna lose either!{wait}",
+   "en": "Two can play at that game!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1227,7 +1227,7 @@
    "id": "EVENT2/CHR_15@03FE5",
    "kind": "line",
    "jp": "よう、愛宕\nこんなところでやけ食いかい？{wait}",
-   "en": "Hey, Atago.\nStress-eating out here?{wait}",
+   "en": "Hey, Atago. Stress-eating, huh?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1262,7 +1262,7 @@
    "id": "EVENT2/CHR_15@0408B.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
@@ -1304,7 +1304,7 @@
    "id": "EVENT2/CHR_15@04226",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT2/CHR_15@04260",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
+   "en": "Um, the customer from\nearlier hasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1346,7 +1346,7 @@
    "id": "EVENT2/CHR_15@042C5",
    "kind": "line",
    "jp": "先ほどのお客様が\nずいぶんたくさんの\nお皿を壊されまして……{wait}",
-   "en": "The customer from earlier broke\nan awful lot of plates...{wait}",
+   "en": "The customer from earlier\nbroke an awful lot of plates...{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -1360,7 +1360,7 @@
    "id": "EVENT2/CHR_15@0434D",
    "kind": "line",
    "jp": "ボク太ってなんかいないもん！\n九峪サマのバカぁ！{wait}",
-   "en": "I'm not fat or anything!\nKutani-sama, you dummy!{wait}",
+   "en": "I am NOT fat!\nKutani-sama, you dummy!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -1388,7 +1388,7 @@
    "id": "EVENT2/CHR_15@04448",
    "kind": "line",
    "jp": "ボク太ってなんかいないもん！{wait}",
-   "en": "I'm not fat or anything!{wait}",
+   "en": "I am NOT fat!{wait}",
    "spk": "0C:FFFF"
   },
   {

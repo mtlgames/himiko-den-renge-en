@@ -37,7 +37,7 @@
    "id": "EVENT2/C_00@0021A",
    "kind": "line",
    "jp": "あの人の遅刻はいつものことです\n少しは落ち着いてお待ちなさい{wait}",
-   "en": "Her lateness is nothing new. Do\ntry to wait a little more\ncalmly.{wait}",
+   "en": "Her lateness is nothing new. Do\ntry to be a little more patient.{wait}",
    "spk": "27:0186"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/C_00@005EB",
    "kind": "line",
    "jp": "おかげで\n泗国（しこく）討伐中のわたしも\n呼び戻されてしまいましたよ{wait}",
-   "en": "Thanks to which, I was recalled\nin the middle of my campaign\nagainst Shikoku.{wait}",
+   "en": "Thanks to which, I was\nrecalled in the middle of\nmy campaign against Shikoku.{wait}",
    "spk": "27:0187"
   },
   {
@@ -149,7 +149,7 @@
    "id": "EVENT2/C_00@0066C",
    "kind": "line",
    "jp": "平定し終わっていたから\nいいようなものの{wait}",
-   "en": "...I'd already finished crushing\nit, so no harm done.{wait}",
+   "en": "...Lucky I'd already\nfinished crushing it.{wait}",
    "spk": "28:018C"
   },
   {
@@ -247,7 +247,7 @@
    "id": "EVENT2/C_00@00892",
    "kind": "line",
    "jp": "二人とも、今は出面の話より\nこちらの件を{wait}",
-   "en": "You two -- rather than\nIzumo, let us discuss\nthe matter at hand.{wait}",
+   "en": "You two -- enough about\nIzumo. Let us discuss\nthe matter at hand.{wait}",
    "spk": "27:0186"
   },
   {
@@ -373,7 +373,7 @@
    "id": "EVENT2/C_00@00BB2",
    "kind": "line",
    "jp": "そう言われれば、そうよねえ{wait}",
-   "en": "Now that you mention\nit, that's true.{wait}",
+   "en": "Now that you mention\nit, you're quite right.{wait}",
    "spk": "25:0152"
   },
   {

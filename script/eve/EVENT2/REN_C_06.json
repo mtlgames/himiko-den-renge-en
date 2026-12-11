@@ -30,7 +30,7 @@
    "id": "EVENT2/REN_C_06@0040A",
    "kind": "line",
    "jp": "暇ができたら\nまたうちのところに遊びに来てや\n……待ってるで{wait}",
-   "en": "When you get some free time,\ncome visit me again, y'hear.\n...I'll be waitin'.{wait}",
+   "en": "When you get some free\ntime, come visit me again,\ny'hear. ...I'll be waitin'.{wait}",
    "spk": "36:01D1"
   },
   {
@@ -44,14 +44,14 @@
    "id": "EVENT2/REN_C_06@0045E",
    "kind": "line",
    "jp": "暇なときは\nうちのところに遊びに来てや{wait}",
-   "en": "When you're free, come visit me,\ny'hear.{wait}",
+   "en": "When you're free,\ncome on by and see me.{wait}",
    "spk": "36:01C0"
   },
   {
    "id": "EVENT2/REN_C_06@00483",
    "kind": "line",
    "jp": "九峪はん\n今週もまた、遊びに来てや\nほな、失礼しますわ{wait}",
-   "en": "Kutani-han, come visit again\nthis week, y'hear. Well then,\nI'll be off.{wait}",
+   "en": "Kutani-han, come visit\nagain this week. Well\nthen, I'll be off.{wait}",
    "spk": "36:01D6"
   },
   {
@@ -72,7 +72,7 @@
    "id": "EVENT2/REN_C_06@004E9",
    "kind": "line",
    "jp": "なんや\nまだちいとも片付いてないんやな{wait}",
-   "en": "What's this? You ain't tidied up\none bit yet, huh.{wait}",
+   "en": "What's this? Year's near done\nand you ain't tidied up one bit?{wait}",
    "spk": "36:01C7"
   },
   {
@@ -163,7 +163,7 @@
    "id": "EVENT2/REN_C_06@006A4",
    "kind": "line",
    "jp": "まぁ、気が向いたらでええから\n来ておくれや{wait}",
-   "en": "Anyhow, only if you're in the\nmood. Come on by, y'hear?{wait}",
+   "en": "Anyhow, only if you're in\nthe mood. Come on by, y'hear?{wait}",
    "spk": "36:01CA"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT2/REN_C_06@00CF3",
    "kind": "line",
    "jp": "ほな、待ってます\nコタツなんかから、はよ出て\n来ておくれや{wait}",
-   "en": "Well, I'll be waitin'. Get outta\nthat kotatsu quick and come on,\ny'hear.{wait}",
+   "en": "Well, I'll be waitin'.\nGet outta that kotatsu\nquick and come on, y'hear.{wait}",
    "spk": "36:01C4"
   },
   {
@@ -723,7 +723,7 @@
    "id": "EVENT2/REN_C_06@01089",
    "kind": "line",
    "jp": "ほんなら、待っとるさかいになぁ{wait}",
-   "en": "Then I'll be waitin', y'hear.{wait}",
+   "en": "Then I'll be waitin' on ya.{wait}",
    "spk": "36:01C0"
   },
   {
@@ -835,14 +835,14 @@
    "id": "EVENT2/REN_C_06@012B0",
    "kind": "line",
    "jp": "な、なんだって……{wait}",
-   "en": "Wh-what did you say...{wait}",
+   "en": "Wh-what...!?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_06@012C6",
    "kind": "line",
    "jp": "耶麻台国軍の総大将が\n不人気じゃあきまへん{wait}",
-   "en": "The commander of the Yamatai\nArmy can't be unpopular.{wait}",
+   "en": "The Yamatai Army's\ncommander can't go bein'\nunpopular. That won't do!{wait}",
    "spk": "36:01CF"
   },
   {

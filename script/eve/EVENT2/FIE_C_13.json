@@ -16,7 +16,7 @@
    "id": "EVENT2/FIE_C_13@003F3",
    "kind": "line",
    "jp": "そうだな\n今年もよろしく頼むぜ、大将！{wait}",
-   "en": "Right. I'm countin' on you again\nthis year, boss!{wait}",
+   "en": "Sure was. I'm countin' on\nyou again this year, boss!{wait}",
    "spk": "07:0073"
   },
   {
@@ -191,7 +191,7 @@
    "id": "EVENT2/FIE_C_13@007A6",
    "kind": "line",
    "jp": "九峪は、耶麻台国を復興したら\n自分の世界に帰るんだろ？{wait}",
-   "en": "Once you've restored Yamatai,\nyou're goin' back to your own\nworld, right, Kutani?{wait}",
+   "en": "Once you've restored Yamatai,\nyou're goin' back to your\nown world, right, Kutani?{wait}",
    "spk": "07:020D"
   },
   {
@@ -233,7 +233,7 @@
    "id": "EVENT2/FIE_C_13@008A0",
    "kind": "line",
    "jp": "おれにだって\nもう帰るところはないのに……{wait}",
-   "en": "And I ain't got anywhere left to\ngo home to...{wait}",
+   "en": "And I ain't got anywhere\nleft to go home to...{wait}",
    "spk": "07:020D"
   },
   {
@@ -254,7 +254,7 @@
    "id": "EVENT2/FIE_C_13@008EC",
    "kind": "line",
    "jp": "おれ、もう帰るな\n珍しく早起きしたから\n眠くなっちまったよ{wait}",
-   "en": "I'm headin' back. Got up early\nfor once, so now I'm all sleepy.{wait}",
+   "en": "I'm headin' home. Got up early\nfor once, so now I'm all sleepy.{wait}",
    "spk": "07:020D"
   },
   {
@@ -898,7 +898,7 @@
    "id": "EVENT2/FIE_C_13@019BC",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -982,7 +982,7 @@
    "id": "EVENT2/FIE_C_13@01BA5",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1059,7 +1059,7 @@
    "id": "EVENT2/FIE_C_13@01D75",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:010A"
   },
   {
@@ -1276,7 +1276,7 @@
    "id": "EVENT2/FIE_C_13@02104",
    "kind": "line",
    "jp": "……ま、それも運命ってやつさ\nどんなにあがいたってダメなんだよ\nはっきりわかったんだ{wait}",
-   "en": "...Well, call it fate. No matter\nhow hard you struggle, it's no\ngood. I saw that clear as day.{wait}",
+   "en": "...Call it fate. No matter how\nhard I fight it, it's no use.\nI see that clear as day now.{wait}",
    "spk": "07:0076"
   },
   {
@@ -1318,7 +1318,7 @@
    "id": "EVENT2/FIE_C_13@021C4",
    "kind": "line",
    "jp": "ごめんよ、織部\n今日はオレ\nキミを女の子として扱いたいんだ{wait}",
-   "en": "I'm sorry, Oribe. Today, I want\nto treat you like a girl.{wait}",
+   "en": "I'm sorry, Oribe. Today, I\nwant to treat you as a girl.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1339,7 +1339,7 @@
    "id": "EVENT2/FIE_C_13@02220",
    "kind": "line",
    "jp": "……うん……{wait}",
-   "en": "...Yeah...{wait}",
+   "en": "...Mm-hm...{wait}",
    "spk": "07:0076"
   },
   {
@@ -1584,7 +1584,7 @@
    "id": "EVENT2/FIE_C_13@0272C",
    "kind": "choice",
    "jp": "義賊として誇りを持てよ！\n職業選択の自由だぜ、アハハン\nオレらには織部の能力が必要なんだ",
-   "en": "Be proud you were a noble thief!\nFreedom to choose jobs, ahahan\nWe need your skills, Oribe",
+   "en": "Be proud you were a noble thief!\nChoose any job you like~ ahahan\nWe need your skills, Oribe",
    "wide": "2-4,6-7,9-11,17,20,22-26,28-32,35,38,41-43"
   },
   {
@@ -2151,7 +2151,7 @@
    "id": "EVENT2/FIE_C_13@0329D",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2431,7 +2431,7 @@
    "id": "EVENT2/FIE_C_13@0388E",
    "kind": "choice",
    "jp": "気の済むまで話をしてあげなよ\nいっそ、その人の娘になれば？\n本当は元盗賊だと明かしたら？",
-   "en": "Talk as long as they want\nWhy not just be their daughter?\nSay you're really an ex-thief?",
+   "en": "Talk as long as they want\nJust be their granddaughter?\nSay you're really an ex-thief?",
    "wide": "1,3-5,7-13,15-20,22,24-28,32,36-37,39-43"
   },
   {
@@ -2487,7 +2487,7 @@
    "id": "EVENT2/FIE_C_13@03A14",
    "kind": "line",
    "jp": "……おれが死んだら\nあの人は、結局\n孫娘を亡くすことになる……{wait}",
-   "en": "...If I die, then in the end,\nthey'd lose their granddaughter\nall over again...{wait}",
+   "en": "...If I die, then in the\nend, they'd lose their\ngranddaughter after all...{wait}",
    "spk": "07:0068"
   },
   {
@@ -2522,7 +2522,7 @@
    "id": "EVENT2/FIE_C_13@03AF7",
    "kind": "line",
    "jp": "……あまりいい話じゃないだろ？{wait}",
-   "en": "...Not a very\nhappy story, is it?{wait}",
+   "en": "...Not a happy story, is it?{wait}",
    "spk": "07:0068"
   },
   {
@@ -2550,7 +2550,7 @@
    "id": "EVENT2/FIE_C_13@03B6C",
    "kind": "line",
    "jp": "足の向くまま、気の向くまま\nちょっと歩いてみようよ{wait}",
-   "en": "Wherever our feet and\nour fancy take us. Let's\njust walk for a bit.{wait}",
+   "en": "Wherever our feet take us.\nLet's just walk for a bit.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT2/FIE_C_13@043B0",
    "kind": "line",
    "jp": "よお、九峪じゃねえか\nどうしたんだ？{wait}",
-   "en": "Yo, if it ain't\nKutani. What's up?{wait}",
+   "en": "Yo, if it ain't Kutani.\nWhat's up?{wait}",
    "spk": "07:0065"
   },
   {

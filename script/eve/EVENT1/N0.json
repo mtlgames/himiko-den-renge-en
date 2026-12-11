@@ -436,7 +436,7 @@
    "id": "EVENT1/N0@00AFE",
    "kind": "line",
    "jp": "こちらこそ\nよろしくお頼み申す！{wait}",
-   "en": "The honor is mine. I'll serve\nyou well!{wait}",
+   "en": "Likewise! I'll serve you well!{wait}",
    "spk": "14:0124"
   },
   {
@@ -457,7 +457,7 @@
    "id": "EVENT1/N0@00B85",
    "kind": "line",
    "jp": "わたしの名は土岐\n仙族の者だ……{wait}",
-   "en": "The name's Toki. I am of the\nImmortal clan...{wait}",
+   "en": "My name is Toki. I am\nof the Immortal clan...{wait}",
    "spk": "18:0130"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT1/N0@00BB9",
    "kind": "line",
    "jp": "いったい何用かな？{wait}",
-   "en": "And what do you want?{wait}",
+   "en": "And what business\nmight you have with me?{wait}",
    "spk": "18:0130"
   },
   {
@@ -492,7 +492,7 @@
    "id": "EVENT1/N0@00C39",
    "kind": "line",
    "jp": "どちらでもないというなら\nオレたち、耶麻台国軍に\n手を貸してくれないか？{wait}",
-   "en": "If you're not on either side,\nthen won't you lend a hand to\nus, the Yamatai army?{wait}",
+   "en": "If you're not on either\nside, then how about lending\nthe Yamatai army a hand?{wait}",
    "spk": "13:010A"
   },
   {
@@ -583,7 +583,7 @@
    "id": "EVENT1/N0@00E45",
    "kind": "line",
    "jp": "こちらこそ、よろしく{wait}",
-   "en": "Likewise, I'm sure.{wait}",
+   "en": "Likewise. I look forward to it.{wait}",
    "spk": "18:0131"
   },
   {
@@ -814,7 +814,7 @@
    "id": "EVENT1/N0@012B5",
    "kind": "line",
    "jp": "ああ、神の遣いって言っても\nそんなに大したモンじゃないから\n気楽にしてくれていいよ{wait}",
-   "en": "Oh, but even if I'm the\nMessenger of the Gods, it's no\nbig deal,{wait}so feel free to relax around me.{wait}",
+   "en": "Oh, but don't let the\n\"Messenger of the Gods\" thing\nfool you. It's no big deal,{wait}so feel free to relax around me.{wait}",
    "spk": "13:0111"
   },
   {
@@ -849,7 +849,7 @@
    "id": "EVENT1/N0@01359",
    "kind": "line",
    "jp": "九峪くん……ですか？\n……やはり総大将様に対しては\n使いにくいですね{wait}",
-   "en": "Kutani-kun...? ...I'd find that\nrather hard to call the\ncommander.{wait}",
+   "en": "Kutani-kun...? ...That\nwould be rather hard to\nuse with the commander.{wait}",
    "spk": "0E:00DF"
   },
   {
@@ -1031,7 +1031,7 @@
    "id": "EVENT1/N0@016B5",
    "kind": "line",
    "jp": "あら、ゆるしてくれるの？\nありがと～～\nで、逃がしてくれるんでしょ？{wait}",
-   "en": "Oh, you're letting me off? Thank\nyouuu! So you're gonna let me\ngo, right?{wait}",
+   "en": "Oh, you're forgiving me?\nThank youuu! So you're\ngonna let me go, right?{wait}",
    "spk": "1A:0136"
   },
   {
@@ -1178,7 +1178,7 @@
    "id": "EVENT1/N0@0191B",
    "kind": "line",
    "jp": "そう言われましても……{wait}",
-   "en": "Well, sir, you see...{wait}",
+   "en": "Well, sir, what am I\nsupposed to think...{wait}",
    "spk": "16:012D"
   },
   {
@@ -1304,7 +1304,7 @@
    "id": "EVENT1/N0@01B3A",
    "kind": "line",
    "jp": "嵩虎……\nおまえっていったい……{wait}",
-   "en": "Takatora... Just what are you...{wait}",
+   "en": "Takatora... What's\ngotten into you...{wait}",
    "spk": "13:010D"
   },
   {
@@ -1710,7 +1710,7 @@
    "id": "EVENT1/N0@022D0",
    "kind": "line",
    "jp": "助けてくれるんでしょ？\nわたしからもお願いするわ\n恩はちゃんと返すわよ{wait}",
-   "en": "You're letting me go, aren't\nyou? I'm asking too. I'll repay\nthe favor, I promise.{wait}",
+   "en": "You're sparing me, aren't\nyou? Then I'm asking too. I'll\nrepay the favor, I promise.{wait}",
    "spk": "1B:013B"
   },
   {
@@ -1990,7 +1990,7 @@
    "id": "EVENT1/N0@0281E",
    "kind": "line",
    "jp": "わたしも耶麻台国軍に\n参加させてもらえないかしら？{wait}",
-   "en": "Might you let me join the\nYamatai army too?{wait}",
+   "en": "Mind if I join the\nYamatai army too?{wait}",
    "spk": "1B:013B"
   },
   {
@@ -2284,21 +2284,21 @@
    "id": "EVENT1/N0@02D75",
    "kind": "line",
    "jp": "久しぶりね……\n兎音、兎奈美{wait}",
-   "en": "It's been a while... Tone,\nTonami.{wait}",
+   "en": "It's been a while...\nTone, Tonami.{wait}",
    "spk": "04:01E6"
   },
   {
    "id": "EVENT1/N0@02D97",
    "kind": "line",
    "jp": "げ！{wait}",
-   "en": "Uh-oh!{wait}",
+   "en": "Eep!{wait}",
    "spk": "1A:0138"
   },
   {
    "id": "EVENT1/N0@02DA6",
    "kind": "line",
    "jp": "げげ!!{wait}",
-   "en": "Uh-oh, uh-oh!!{wait}",
+   "en": "Eep, eep!!{wait}",
    "spk": "1B:013C"
   },
   {
@@ -2543,7 +2543,7 @@
    "id": "EVENT1/N0@0321B",
    "kind": "line",
    "jp": "自分の力と相手を比べて\nひけるときはひく……\nそれはできるみたいだし……{wait}",
-   "en": "You can weigh your strength\nagainst an opponent's and back\ndown when you should...{wait}You seem capable of that much...{wait}",
+   "en": "Weighing your strength against\nan opponent's and backing\ndown when you should...{wait}You seem capable of\nthat much, at least...{wait}",
    "spk": "3B:01E6"
   },
   {
@@ -2711,7 +2711,7 @@
    "id": "EVENT1/N0@035FE",
    "kind": "line",
    "jp": "初めまして　私は花火と申します\nあなたがたは狗根国を倒すために\n戦われていると聞きましたが……{wait}",
-   "en": "How do you do. My name is\nHanabi. I've heard you are\nfighting to defeat Kukone...{wait}",
+   "en": "How do you do. My name is\nHanabi. I have heard you are\nfighting to defeat Kukone...{wait}",
    "spk": "05:0044"
   },
   {
@@ -2760,7 +2760,7 @@
    "id": "EVENT1/N0@03727",
    "kind": "line",
    "jp": "あなたは神の遣いであると\n聞きました{wait}",
-   "en": "I have heard that you are the\nMessenger of the Gods.{wait}",
+   "en": "I have heard that you are\nthe Messenger of the Gods.{wait}",
    "spk": "05:0044"
   },
   {
@@ -2893,7 +2893,7 @@
    "id": "EVENT1/N0@03A26",
    "kind": "line",
    "jp": "まあ、伊雅様の!?\nで、伊雅様は今、どちらに？{wait}",
-   "en": "Oh my, Iga-sama's!? Then where\nis Iga-sama now?{wait}",
+   "en": "Oh my, Iga-sama's ninja!?\nThen where is Iga-sama now?{wait}",
    "spk": "05:0039"
   },
   {
@@ -2928,7 +2928,7 @@
    "id": "EVENT1/N0@03A9E",
    "kind": "line",
    "jp": "……そうだったの……幼い頃\n伊雅様にはよく遊んでもらったわ{wait}",
-   "en": "...I see... When I was little,\nIga-sama often played with me.{wait}",
+   "en": "...I see... When I was\nlittle, Iga-sama used to\nplay with me so often.{wait}",
    "spk": "05:003E"
   },
   {
@@ -2984,7 +2984,7 @@
    "id": "EVENT1/N0@03BF8",
    "kind": "line",
    "jp": "私は方術を使えますし\n各地の仲間から情報を集められます\n少しはお役に立てるでしょう{wait}",
-   "en": "I can use sorcery and gather\nword from allies everywhere. I\nshall be of some use.{wait}",
+   "en": "I can use sorcery and gather\nword from allies everywhere.\nI should be of some small use.{wait}",
    "spk": "03:0045"
   },
   {
@@ -3222,7 +3222,7 @@
    "id": "EVENT1/N0@0418B",
    "kind": "line",
    "jp": "まあ、伊雅様の!?\nで、伊雅様は今、どちらに？{wait}",
-   "en": "Oh my, Iga-sama's!? Then where\nis Iga-sama now?{wait}",
+   "en": "Oh my, Iga-sama's ninja!?\nThen where is Iga-sama now?{wait}",
    "spk": "05:0039"
   },
   {
@@ -3257,7 +3257,7 @@
    "id": "EVENT1/N0@04203",
    "kind": "line",
    "jp": "……そうだったの……幼い頃\n伊雅様にはよく遊んでもらったわ{wait}",
-   "en": "...I see... When I was little,\nIga-sama often played with me.{wait}",
+   "en": "...I see... When I was\nlittle, Iga-sama used to\nplay with me so often.{wait}",
    "spk": "05:003E"
   },
   {
@@ -3313,7 +3313,7 @@
    "id": "EVENT1/N0@0435E",
    "kind": "line",
    "jp": "私は方術を使えますし\n各地の仲間から情報を集められます\n少しはお役に立てるでしょう{wait}",
-   "en": "I can use sorcery and gather\nword from allies everywhere. I\nshall be of some use.{wait}",
+   "en": "I can use sorcery and gather\nword from allies everywhere.\nI should be of some small use.{wait}",
    "spk": "03:0045"
   },
   {
@@ -3488,7 +3488,7 @@
    "id": "EVENT1/N0@046D3",
    "kind": "line",
    "jp": "竜人族だって!?\nじゃあ、ひょっとしたら\nその女、藤那か!?{wait}",
-   "en": "The dragonfolk!? Then maybe that\nwoman is... Fujina!?{wait}",
+   "en": "The dragonfolk!? Then that\nwoman... she's THAT Fujina!?{wait}",
    "spk": "35:01B5"
   },
   {
@@ -3691,7 +3691,7 @@
    "id": "EVENT1/N0@04B82",
    "kind": "line",
    "jp": "まあ……いいだろう\n王族なんだしな\n仲間として迎えるよ{wait}",
-   "en": "Well... fine. She's royalty,\nafter all. We'll welcome you as\none of us.{wait}",
+   "en": "Well... fine. You're\nroyalty, after all. We'll\nwelcome you as one of us.{wait}",
    "spk": "13:010D"
   },
   {
@@ -3712,7 +3712,7 @@
    "id": "EVENT1/N0@04C2C",
    "kind": "line",
    "jp": "それにしても大将、耶麻台国軍\nえらい勢いやないですかあ{wait}",
-   "en": "Still, Chief, the Yamatai army's\nsure on a roll, ain't it?{wait}",
+   "en": "Still, Chief, the Yamatai\narmy's sure on a roll, ain't it?{wait}",
    "spk": "04:01CD"
   },
   {
@@ -4573,7 +4573,7 @@
    "id": "EVENT1/N0@05FED",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "13:010C"
   },
   {
@@ -4823,7 +4823,7 @@
    "id": "EVENT1/N0@072FF",
    "kind": "line",
    "jp": "これを九峪様に差し上げます\n大切にして下さいね{wait}",
-   "en": "I'd like you to have this,\nKutani-sama. Please take good\ncare of it.{wait}",
+   "en": "I present this to you,\nKutani-sama. Please\ntake good care of it.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -4935,7 +4935,7 @@
    "id": "EVENT1/N0@07756",
    "kind": "line",
    "jp": "自警団を結成しても\nよろしいですか？{wait}",
-   "en": "May they form a neighborhood\nwatch?{wait}",
+   "en": "May we form a\nneighborhood watch?{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -4998,7 +4998,7 @@
    "id": "EVENT1/N0@079ED",
    "kind": "line",
    "jp": "九峪様！\nせっかくの秋ですから、兵を連れて\n紅葉狩りに行きたいのですが{wait}",
-   "en": "Kutani-sama! It's autumn, so I'd\nlike to take the soldiers to go\nsee the autumn leaves.{wait}",
+   "en": "Kutani-sama! It's autumn, so\nI'd like to take the soldiers\nout to see the autumn leaves.{wait}",
    "spk": "02:FFFF"
   },
   {
@@ -5593,7 +5593,7 @@
    "id": "EVENT1/N0@09216",
    "kind": "line",
    "jp": "クンフー着\n香蘭が普段使っているものと\n同じデザインの練習着{wait}",
-   "en": "Kung Fu Garb\nTraining clothes in the same\ndesign Kouran usually wears.{wait}",
+   "en": "Kung Fu Garb\nTraining clothes like the\nones Kouran usually wears.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -6167,14 +6167,14 @@
    "id": "EVENT1/N0@0AAA1",
    "kind": "line",
    "jp": "九峪様！　書物を集めて\n自由に読むことができる……\nそんな施設を造りたいのですが……{wait}",
-   "en": "Kutani-sama! I'd like to build a\nplace where books are collected\nand anyone can read freely...{wait}",
+   "en": "Kutani-sama! I would like to\nbuild a place to keep books,\nwhere anyone may read freely...{wait}",
    "spk": "25:FFFF"
   },
   {
    "id": "EVENT1/N0@0AAF8",
    "kind": "line",
    "jp": "九峪様\n世界のいろんな料理を学べるような\n料理教室を開きたいのですが……{wait}",
-   "en": "Kutani-sama, I'd like to hold a\ncooking class to learn dishes\nfrom all over the world...{wait}",
+   "en": "Kutani-sama, I would like to\nhold a class to learn dishes\nfrom all over the world...{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -6398,7 +6398,7 @@
    "id": "EVENT1/N0@0B421",
    "kind": "line",
    "jp": "九峪様、よろしければ\nこれを使って下さい{wait}",
-   "en": "Kutani-sama, if it pleases you,\nplease make use of this.{wait}",
+   "en": "Kutani-sama, if it pleases\nyou, do make use of this.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -6412,7 +6412,7 @@
    "id": "EVENT1/N0@0B49A",
    "kind": "line",
    "jp": "これを九峪様に差し上げます\n大切にして下さいね{wait}",
-   "en": "I'd like you to have this,\nKutani-sama. Please take good\ncare of it.{wait}",
+   "en": "I present this to you,\nKutani-sama. Please\ntake good care of it.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -6426,7 +6426,7 @@
    "id": "EVENT1/N0@0B517",
    "kind": "line",
    "jp": "九峪様、よろしければ\nこれを使って下さい{wait}",
-   "en": "Kutani-sama, if it pleases you,\nplease make use of this.{wait}",
+   "en": "Kutani-sama, if it pleases\nyou, do make use of this.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -6587,7 +6587,7 @@
    "id": "EVENT1/N0@0BBC4",
    "kind": "line",
    "jp": "銀の箸\n夷緒がお守りがわりに\n持ち歩いているお箸{wait}",
-   "en": "Silver Sticks\nChopsticks Io carries as a\ngood-luck charm.{wait}",
+   "en": "Silver Chopsticks\nChopsticks Io carries\nas a good-luck charm.{wait}",
    "spk": "FF:FFFF"
   },
   {
@@ -7210,112 +7210,112 @@
    "id": "EVENT1/N0@0D4E1",
    "kind": "line",
    "jp": "九峪サマ！\nボクが道に迷わないように\n地図を作って欲しいんだけど？{wait}",
-   "en": "Kutani-samaaa! Could you make a\nmap so I don't get lost?{wait}",
+   "en": "Kutani-samaaa! Could you make\na map so I don't get lost?{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D52B",
    "kind": "line",
    "jp": "九峪サマ！\nボクのダンスをみんなに\n教えたいんだけど？　いいかな？{wait}",
-   "en": "Kutani-sama! I wanna teach\neveryone my dance! Is that okay?{wait}",
+   "en": "Kutani-samaaa! I wanna teach\neveryone my dance! Is that okay?{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D570",
    "kind": "line",
    "jp": "九峪サマ！\nみんなの体験談を語り合うような\nお茶会を開きたいんだけど？{wait}",
-   "en": "Kutani-sama! I wanna hold a tea\nparty where everyone swaps\nstories of their adventures!{wait}",
+   "en": "Kutani-samaaa! I wanna hold a\ntea party where everyone swaps\nstories of their adventures!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D5BE",
    "kind": "line",
    "jp": "九峪サマ！\nのんびりとお昼寝できるような\n公園を造って欲しいんだけど……{wait}",
-   "en": "Kutani-sama! Could you build a\npark where I can nap in\npeace...?{wait}",
+   "en": "Kutani-samaaa! Could\nyou build a park where\nI can nap in peace...?{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D60C",
    "kind": "line",
    "jp": "九峪サマ\nボクの故郷の方の植物を集めて\n植物園を開きたいんだけど？{wait}",
-   "en": "Kutani-sama, I wanna gather\nplants from my homeland and open\na botanical garden!{wait}",
+   "en": "Kutani-samaaa, I wanna gather\nplants from my homeland and\nopen a botanical garden!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D65A",
    "kind": "line",
    "jp": "九峪サマ！\nみんなが安心できるように\n消防団を結成したいんだけど……{wait}",
-   "en": "Kutani-sama! I wanna form a fire\nbrigade so everyone can feel\nsafe...{wait}",
+   "en": "Kutani-samaaa! I wanna\nform a fire brigade so\neveryone can feel safe...{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D6A6",
    "kind": "line",
    "jp": "九峪サマ\n暑いよぉ……\nプールを造ろうよ{wait}",
-   "en": "Kutani-sama... it's so hooot...\nLet's build a pool!{wait}",
+   "en": "Kutani-samaaa... it's so\nhooot... Let's build a pool!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D6E1",
    "kind": "line",
    "jp": "九峪サマ\n動物をいっぱい集めて\n動物園を造ろうよ！{wait}",
-   "en": "Kutani-sama, let's gather lots\nof animals and build a zoo!{wait}",
+   "en": "Kutani-samaaa, let's gather\nlots of animals and build a zoo!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D724",
    "kind": "line",
    "jp": "九峪サマ\n大声コンテストを開こうよ！{wait}",
-   "en": "Kutani-sama, let's hold a\nshouting contest!{wait}",
+   "en": "Kutani-samaaa, let's\nhold a shouting contest!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D75C",
    "kind": "line",
    "jp": "九峪サマ\n疲れたらすぐに休めるような\n施設を造ろうよ{wait}",
-   "en": "Kutani-sama, let's build a place\nwhere you can rest the moment\nyou get tired!{wait}",
+   "en": "Kutani-samaaa, let's build\na place where you can rest\nthe moment you get tired!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D79F",
    "kind": "line",
    "jp": "九峪サマ！\n今の道は歩くのに疲れちゃうから\n道路整備して歩きやすくしようよ{wait}",
-   "en": "Kutani-sama! Walking these roads\nwears me out, so let's fix 'em\nup and make 'em easier!{wait}",
+   "en": "Kutani-samaaa! Walking these\nroads wears me out, so let's\nfix 'em up and make 'em easier!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D803",
    "kind": "line",
    "jp": "九峪サマ！\nダンスパーティを開こうよ{wait}",
-   "en": "Kutani-samaaa! Let's throw a\ndance party!{wait}",
+   "en": "Kutani-samaaa! Let's\nthrow a dance party!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D824",
    "kind": "line",
    "jp": "九峪サマ！\n前に大好評だった\nダンスパーティをまた開こうよ{wait}",
-   "en": "Kutani-sama! The dance party was\na huge hit before, so let's\nthrow another one!{wait}",
+   "en": "Kutani-samaaa! The dance\nparty was a huge hit before,\nso let's throw another one!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D86B",
    "kind": "line",
    "jp": "九峪サマ！\nいつも協力してくれてる\n町の人のために大掃除をしようよ{wait}",
-   "en": "Kutani-sama! Let's clean up the\ntown for the people who always\nhelp us out!{wait}",
+   "en": "Kutani-samaaa! Let's clean\nup the town for the people\nwho always help us out!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D8B6",
    "kind": "line",
    "jp": "九峪サマ！\nお城の中の大掃除をしようよ{wait}",
-   "en": "Kutani-sama! Let's give the\ncastle a big cleaning!{wait}",
+   "en": "Kutani-samaaa! Let's give\nthe castle a big cleaning!{wait}",
    "spk": "0C:FFFF"
   },
   {
    "id": "EVENT1/N0@0D8F1",
    "kind": "line",
    "jp": "九峪サマ！\nみんなで、自分の友だちを\n自慢しあう大会をやろうよ！{wait}",
-   "en": "Kutani-sama! Let's hold a\ncontest where everyone shows off\ntheir friends!{wait}",
+   "en": "Kutani-samaaa! Let's hold\na contest where everyone\nshows off their friends!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7329,7 +7329,7 @@
    "id": "EVENT1/N0@0D959",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "Is that so...{wait}",
+   "en": "Oh... I see...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7399,7 +7399,7 @@
    "id": "EVENT1/N0@0DACF",
    "kind": "line",
    "jp": "……とはいったものの……\nお札が足りないではないか\nしかたない、あたしは飲むとするか{wait}",
-   "en": "...That said... we're short on\ntalismans, aren't we? Oh well,\nI'll just go drink, then.{wait}",
+   "en": "...That said... we don't have\nenough talismans! Oh well,\nguess I'll just go drink, then.{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7420,7 +7420,7 @@
    "id": "EVENT1/N0@0DB4D",
    "kind": "line",
    "jp": "？　九峪様！\nお札、足りないね！\nせっかくの提案、ムダになたのこと{wait}",
-   "en": "? Kutani-sama! Talismans, not\nenough! Good idea, all wasted!{wait}",
+   "en": "Huh? Kutani-sama! Talismans, not\nenough! Nice idea, go to waste!{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7539,7 +7539,7 @@
    "id": "EVENT1/N0@0DE06",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "Is that so...{wait}",
+   "en": "Oh... I see...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7609,7 +7609,7 @@
    "id": "EVENT1/N0@0DF8A",
    "kind": "line",
    "jp": "……あら、九峪様？\nお札が足りないようですけど……\nしっかりして下さいね……{wait}",
-   "en": "...Oh, Kutani-sama? We seem\nshort on talismans... Do be more\ncareful...{wait}",
+   "en": "...Oh, Kutani-sama? We\nseem short on talismans...\nDo try to get a grip...{wait}",
    "spk": "0C:FFFF"
   },
   {
@@ -7664,7 +7664,7 @@
    "id": "EVENT1/N0@0E26B",
    "kind": "line",
    "jp": "やあ、あなた様が耶麻台国軍の\n総大将殿でっか\nいやあ、噂通りのええ男やないの{wait}",
-   "en": "Hey there, so you're the\ncommander of the Yamatai army,\nare ya?{wait}My, my, ain't you every bit as\nhandsome as they say!{wait}",
+   "en": "Hey there, so you're\nthe commander of the\nYamatai army, are ya?{wait}My, my, ain't you every bit\nas handsome as they say!{wait}",
    "spk": "04:FFFF"
   },
   {

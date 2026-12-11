@@ -9,7 +9,7 @@
    "id": "EVENT1/B_03@00072",
    "kind": "line",
    "jp": "よし！　久指間城もおとしたぞ！{wait}",
-   "en": "All right! We've taken Kushima\nCastle!{wait}",
+   "en": "All right! We've\ntaken Kushima Castle!{wait}",
    "spk": "13:010A"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/B_03@007C9",
    "kind": "line",
    "jp": "よし、オレたちの勝利だ！\nこれで久指間（くしま）城を\nおとしたぞ！{wait}",
-   "en": "All right, victory is ours!\nThat's Kushima Castle taken!{wait}",
+   "en": "All right, we won! That's\nKushima Castle taken!{wait}",
    "spk": "13:010A"
   },
   {
@@ -380,7 +380,7 @@
    "id": "EVENT1/B_03@008D9",
    "kind": "line",
    "jp": "花火様はあなた方のお力になりたい\nとおっしゃっています\n私たちが花火様をお連れしますね{wait}",
-   "en": "Hanabi-sama wishes to lend you\nher strength. We shall bring\nHanabi-sama to you.{wait}",
+   "en": "Hanabi-sama wishes to lend\nyou her strength. We shall\nbring Hanabi-sama to you.{wait}",
    "spk": "09:008C"
   },
   {
@@ -464,7 +464,7 @@
    "id": "EVENT1/B_03@00AA2",
    "kind": "line",
    "jp": "花火様はあなた方のお力になりたい\nとおっしゃっています\n私たちが花火様をお連れします{wait}",
-   "en": "Hanabi-sama wishes to lend you\nher strength. We will bring\nHanabi-sama here.{wait}",
+   "en": "Hanabi-sama wishes to lend\nyou her strength. We shall\nbring Hanabi-sama to you.{wait}",
    "spk": "09:008C"
   },
   {
@@ -541,7 +541,7 @@
    "id": "EVENT1/B_03@00C3B",
    "kind": "line",
    "jp": "花火様はあなた方のお力になりたい\nとおっしゃっています\n私たちが花火様をお連れします{wait}",
-   "en": "Hanabi-sama wishes to lend you\nher strength. We will bring\nHanabi-sama here.{wait}",
+   "en": "Hanabi-sama wishes to lend\nyou her strength. We shall\nbring Hanabi-sama to you.{wait}",
    "spk": "09:008C"
   },
   {

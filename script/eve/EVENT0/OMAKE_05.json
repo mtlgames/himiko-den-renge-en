@@ -208,7 +208,7 @@
    "id": "EVENT0/OMAKE_05@003A1",
    "kind": "line",
    "jp": "しかし、香蘭と乾布摩擦だなんて\nちょっとうれし恥ずかしって\n感じだよな{wait}",
-   "en": "Still, dry-towel rubbing with\nKouran... that's kind of\nexciting and embarrassing.{wait}",
+   "en": "Still, a dry-towel rubdown\nwith Kouran... that's kind\nof exciting and embarrassing.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -250,7 +250,7 @@
    "id": "EVENT0/OMAKE_05@00502",
    "kind": "line",
    "jp": "寒風摩擦、開始ね{wait}",
-   "en": "Cold-wind rubbing, begin!{wait}",
+   "en": "Cold-wind rubdown, begin!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -299,14 +299,14 @@
    "id": "EVENT0/OMAKE_05@00840",
    "kind": "line",
    "jp": "覚えてるのこと～\n来週はかならず\nやっつけるのこと～{wait}",
-   "en": "You remember this!\nNext week, for sure\nI beat you!{wait}",
+   "en": "This not over!\nNext week, for sure\nI beat you!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_05@0089C",
    "kind": "line",
    "jp": "どこで、覚えてくるんだ\nそんなもん……{wait}",
-   "en": "Where does she pick up stuff\nlike that...?{wait}",
+   "en": "Where does she pick\nup stuff like that...?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -327,7 +327,7 @@
    "id": "EVENT0/OMAKE_05@00969",
    "kind": "line",
    "jp": "香蘭……母上以外……\n負けたことなかた……\n……自信あったある{wait}",
-   "en": "Kouran... except Mother...\nnever lose before...\n...Kouran was confident.{wait}",
+   "en": "Kouran... except Mother...\nnever lose before...\n...Kouran very sure of self.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -432,7 +432,7 @@
    "id": "EVENT0/OMAKE_05@00BD3",
    "kind": "line",
    "jp": "ちなみに、柔よくだぞ\n重力じゃないからな……{wait}",
-   "en": "By the way, that's \"yielding.\"\nNot \"wielding\"...{wait}",
+   "en": "By the way, that's\n\"yielding.\" Not \"wielding\"...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -586,14 +586,14 @@
    "id": "EVENT0/OMAKE_05@01340",
    "kind": "line",
    "jp": "酒なくて、なんの己が桜かな！{wait}",
-   "en": "No sake, what is point of cherry\nblossom?!{wait}",
+   "en": "No sake, what is point\nof cherry blossom?!{wait}",
    "spk": "10:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_05@01360",
    "kind": "line",
    "jp": "……あってる\nでも、ここじゃ桃だよな{wait}",
-   "en": "...That's right too.\nBut here, they're peach\nblossoms.{wait}",
+   "en": "...That's right too. But\nhere, they're peach blossoms.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -705,7 +705,7 @@
    "id": "EVENT0/OMAKE_05@01ED5",
    "kind": "line",
    "jp": "あいやぁ～\n九峪様、修行ぶそくね！\nねぎカモねぎカモ{wait}",
-   "en": "Aiyaaa! Kutani-sama need more\ntraining! Lamb to slaughter,\nlamb to slaughter!{wait}",
+   "en": "Aiyaaa! Kutani-sama need\nmore training! Lamb to\nslaughter, lamb to slaughter!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -719,7 +719,7 @@
    "id": "EVENT0/OMAKE_05@02300",
    "kind": "line",
    "jp": "おお、飛んで来る来る夏の虫！{wait}",
-   "en": "Ooh! Moth come flying to...\nsummer!{wait}",
+   "en": "Ooh! Moth come\nflying to... summer!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -824,7 +824,7 @@
    "id": "EVENT0/OMAKE_05@024E2",
    "kind": "line",
    "jp": "返り討ちね！{wait}",
-   "en": "I beat you back!{wait}",
+   "en": "You come, you lose!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1090,7 +1090,7 @@
    "id": "EVENT0/OMAKE_05@02EBA",
    "kind": "line",
    "jp": "夜、香蘭、修行疲れて\n母上、恨んで泣いてた{wait}",
-   "en": "At night, Kouran tired from\ntraining,\nhate Mother and cry.{wait}",
+   "en": "At night, Kouran tired from\ntraining, hate Mother and cry.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1223,14 +1223,14 @@
    "id": "EVENT0/OMAKE_05@03227",
    "kind": "line",
    "jp": "せっかくですから\n魔兎族の踊りをご披露しようと\n思うんですけど{wait}",
-   "en": "So we thought, since we're here,\nwe'd show you a Demon Rabbit\ndance.{wait}",
+   "en": "So, since it's such a special\nnight, we'd like to show\nyou a Demon Rabbit dance.{wait}",
    "spk": "1A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_05@03256",
    "kind": "line",
    "jp": "へ、へえぇ\nそういえば兎と月は\n切っても切れない関係だもんな{wait}",
-   "en": "O-oh, rea-ally? I guess rabbits\nand the moon do go hand in hand.{wait}",
+   "en": "O-oh, re-eally? I guess rabbits\nand the moon do go hand in hand.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1356,7 +1356,7 @@
    "id": "EVENT0/OMAKE_05@03606",
    "kind": "line",
    "jp": "星なてない\nみんな、生きてるよ\n香蘭のトモダチね{wait}",
-   "en": "No become star.\nAll still alive.\nIs Kouran friends.{wait}",
+   "en": "No become star. All still\nalive. Is Kouran friends.{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1377,7 +1377,7 @@
    "id": "EVENT0/OMAKE_05@03686",
    "kind": "line",
    "jp": "そう、九峪様\nいつかみんなと修行する！\n楽しいよ{wait}",
-   "en": "Yes, Kutani-sama!\nSomeday, train with them!\nIs fun!{wait}",
+   "en": "Yes, Kutani-sama! Someday,\nyou train with them! Is fun!{wait}",
    "spk": "10:FFFF"
   },
   {
@@ -1426,7 +1426,7 @@
    "id": "EVENT0/OMAKE_05@0379D",
    "kind": "line",
    "jp": "きれいだなって、さ{wait}",
-   "en": "I was just thinking how\npretty...{wait}",
+   "en": "I was just thinking\nhow pretty...{wait}",
    "spk": "13:FFFF"
   },
   {

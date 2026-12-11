@@ -506,7 +506,7 @@
    "id": "EVENT1/FIE_C_09@00CFA",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/FIE_C_09@00D3E",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -534,7 +534,7 @@
    "id": "EVENT1/FIE_C_09@00D8A",
    "kind": "line",
    "jp": "そう\nで、王様のくじを引いた人が……{wait}",
-   "en": "Right. And whoever draws the\nKing lot...{wait}",
+   "en": "Right. And whoever\ndraws the King slip...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT1/FIE_C_09@015A6",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -835,7 +835,7 @@
    "id": "EVENT1/FIE_C_09@0179B",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT1/FIE_C_09@0190F",
    "kind": "line",
    "jp": "上乃を口説くには、やっぱり\n恋敵の遠州をなんとかしないと\nいけないな……{wait}",
-   "en": "If I want to win Agano over,\nI'll have to do something about\nmy rival, Enshu...{wait}",
+   "en": "If I want to win Agano over,\nI'll have to do something about\nEnshu, my rival in love...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1220,7 +1220,7 @@
    "id": "EVENT1/FIE_C_09@01ED8",
    "kind": "choice",
    "jp": "上乃が露出度高過ぎ、だから\n上乃が色っぽいから\n上乃が恥知らずだから",
-   "en": "Agano shows way too much skin\nBecause Agano's sexy\nBecause Agano's shameless",
+   "en": "Because she shows too much skin\nBecause Agano's sexy\nBecause Agano's shameless",
    "wide": "2,8-12,16,18,20-22,26,29-33"
   },
   {
@@ -1822,7 +1822,7 @@
    "id": "EVENT1/FIE_C_09@02A04",
    "kind": "line",
    "jp": "それって危ない九峪様みたい{wait}",
-   "en": "That's just like Dangerous\nKutani-sama.{wait}",
+   "en": "Red eyes? That's just\nlike you when you get\ndangerous, Kutani-sama.{wait}",
    "spk": "01:0009"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT1/FIE_C_09@02A66",
    "kind": "line",
    "jp": "九峪様の目が赤くなったときは\nケモノ状態だから\n気をつけなさいって{wait}",
-   "en": "She said when your eyes go red,\nKutani-sama, you're in beast\nmode, so watch out.{wait}",
+   "en": "She said when your eyes go\nred, Kutani-sama, you're in\nbeast mode, so watch out.{wait}",
    "spk": "01:0009"
   },
   {
@@ -2333,7 +2333,7 @@
    "id": "EVENT1/FIE_C_09@0341D",
    "kind": "line",
    "jp": "こうして彼は上乃と結婚し\nなぜか兎小屋に住む生活が\nスタートする……{wait}",
-   "en": "And so the guy married Agano,\nand for some reason began a life\nliving in a rabbit hutch...{wait}",
+   "en": "And so this guy marries Agano,\nand for some reason starts\na life in a rabbit hutch...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2347,7 +2347,7 @@
    "id": "EVENT1/FIE_C_09@03467",
    "kind": "line",
    "jp": "ところがいつしか彼は\n上乃の尻に敷かれ兎の餌代稼ぎに\n追われる不幸な人生を……{wait}",
-   "en": "But before long, Agano had him\nunder her thumb...{wait}And his life became a misery of\nearning money for rabbit food...{wait}",
+   "en": "But before long, Agano\nhas him under her thumb...{wait}And his life becomes a misery of\nearning money for rabbit food...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2466,7 +2466,7 @@
    "id": "EVENT1/FIE_C_09@0369F",
    "kind": "choice",
    "jp": "背中をさすってやるよ\nお菓子って……おかしい？\n代わりにお菓子を食べてやる！",
-   "en": "I'll rub your back\nChoking on sweets? How unsweet!\nI'll eat the sweets for you!",
+   "en": "I'll rub your back\nSweets stuck? Sticky situation!\nI'll eat the sweets for you!",
    "wide": "2-9,11,14-22,25-28,31,34-37"
   },
   {
@@ -2515,7 +2515,7 @@
    "id": "EVENT1/FIE_C_09@037BF",
    "kind": "line",
    "jp": "どうした、上乃？\nそんなにウケたのか？{wait}",
-   "en": "What's wrong, Agano? Was it\nreally that funny?{wait}",
+   "en": "What's wrong, Agano? Was\nit really that funny?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2536,7 +2536,7 @@
    "id": "EVENT1/FIE_C_09@0381C",
    "kind": "line",
    "jp": "つまんないシャレに\nつっこめないのがこんなに\nつらいとは……{wait}",
-   "en": "Who knew not being able to\nheckle a lame pun could hurt\nthis much...{wait}",
+   "en": "Who knew not being able\nto heckle a lame pun\ncould hurt this much...{wait}",
    "spk": "01:000B"
   },
   {
@@ -3299,7 +3299,7 @@
    "id": "EVENT1/FIE_C_09@0475E",
    "kind": "line",
    "jp": "こらぁ{wait}",
-   "en": "Hey!{wait}",
+   "en": "Hey, now!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3649,7 +3649,7 @@
    "id": "EVENT1/FIE_C_09@04DC5",
    "kind": "choice",
    "jp": "上乃も機嫌をなおせよ\nそうだ！　おまえもマジメにやれ！\n当たり散らすのはやめろよ",
-   "en": "Agano, you cool it too\nRight! You shape up, too!\nStop taking it out on him",
+   "en": "Agano, you cool it too\nRight! You, soldier, shape up!\nStop taking it out on him",
    "wide": "2,5-9,11-20,22-26,29-30,32-39"
   },
   {

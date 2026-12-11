@@ -93,7 +93,7 @@
    "id": "EVENT2/REN_C_11@00556",
    "kind": "line",
    "jp": "もし、もしですよ……\n初詣に行かれるのでしたら\nわたしも一緒に……{wait}",
-   "en": "If... just supposing... you go\non a shrine visit, I'd like to\ncome along...{wait}",
+   "en": "If... just supposing...\nyou go on a shrine visit,\nthen I... I'd like to...{wait}",
    "spk": "0A:009F"
   },
   {
@@ -177,14 +177,14 @@
    "id": "EVENT2/REN_C_11@00705",
    "kind": "line",
    "jp": "で、よろしければ\n一緒に潮干狩りにでも……\nと思いまして……{wait}",
-   "en": "So, if you'd like... I thought\nwe might go clam digging\ntogether...{wait}",
+   "en": "So, if you'd like...\nI thought we might go\nclam digging together...{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_11@00732",
    "kind": "line",
    "jp": "ようは貝料理が作りたいから\n潮干狩りに行きたいと{wait}",
-   "en": "So basically, you want clams to\ncook, so you want to go clam\ndigging.{wait}",
+   "en": "So basically, you want to dig\nup clams so you can cook them.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -247,7 +247,7 @@
    "id": "EVENT2/REN_C_11@00882",
    "kind": "line",
    "jp": "はい、楽しみに待っています！{wait}",
-   "en": "Okay! I'll be looking forward\nto it!{wait}",
+   "en": "Yes! I'll be looking\nforward to it!{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -296,7 +296,7 @@
    "id": "EVENT2/REN_C_11@0097E",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0A:00A4"
   },
   {
@@ -562,7 +562,7 @@
    "id": "EVENT2/REN_C_11@00E61",
    "kind": "line",
    "jp": "用というほどのことでは\nないんですが……{wait}",
-   "en": "It's nothing so important,\nbut...{wait}",
+   "en": "It's nothing important,\nreally, but...{wait}",
    "spk": "0A:009E"
   },
   {
@@ -597,7 +597,7 @@
    "id": "EVENT2/REN_C_11@00F1C",
    "kind": "line",
    "jp": "はい！\nありがとうございます{wait}",
-   "en": "Okay! Thank you so much!{wait}",
+   "en": "Yes! Thank you so much!{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -632,7 +632,7 @@
    "id": "EVENT2/REN_C_11@00FC8",
    "kind": "line",
    "jp": "そうだなぁ……\nオレのあいてる時間でよければ\nいっしょに森に行こう{wait}",
-   "en": "Well... if it's when I've got\nfree time, let's go to the\nforest together.{wait}",
+   "en": "Well... if you don't mind\nwaiting till I'm free, let's\ngo to the forest together.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT2/REN_C_11@010B4",
    "kind": "line",
    "jp": "今日はそこを訪ねるつもり\nなんですけど……\n……九峪さまもご一緒しません？{wait}",
-   "en": "I'm planning to visit it\ntoday... ...Would you come with\nme, Kutani-sama?{wait}",
+   "en": "I'm planning to visit it\ntoday, but... would you\ncome with me, Kutani-sama?{wait}",
    "spk": "0A:0099"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT2/REN_C_11@012FB",
    "kind": "line",
    "jp": "う、羽江が出る合コン……!?{wait}",
-   "en": "U-Ue's going to a group\ndate...!?{wait}",
+   "en": "A group date...\nwith U-Ue in it...!?{wait}",
    "spk": "13:FFFF"
   }
  ]

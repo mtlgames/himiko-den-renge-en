@@ -212,7 +212,7 @@
    "id": "EVENT2/FIE_C_02@0093C",
    "kind": "line",
    "jp": "あの……九峪さま\n九峪さまは、耶麻台国が復興したら\nご自分の世界に帰られるのですか？{wait}",
-   "en": "Um... Kutani-sama... Once\nYamatai is restored, will you go\nback to your own world?{wait}",
+   "en": "Um... Kutani-sama... Once\nYamatai is restored, will you\ngo back to your own world?{wait}",
    "spk": "08:0084"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT2/FIE_C_02@00EA5",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -625,7 +625,7 @@
    "id": "EVENT2/FIE_C_02@011A2",
    "kind": "line",
    "jp": "そうなんですか……{wait}",
-   "en": "Is that so...{wait}",
+   "en": "Oh... I see...{wait}",
    "spk": "08:0084"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT2/FIE_C_02@0162A",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -884,7 +884,7 @@
    "id": "EVENT2/FIE_C_02@0166C",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -947,7 +947,7 @@
    "id": "EVENT2/FIE_C_02@017BD",
    "kind": "line",
    "jp": "えっ、よくご存じですね\nどうしてそれを？{wait}",
-   "en": "Oh, how did you\nknow? Who told you?{wait}",
+   "en": "Oh! How did you know about that?{wait}",
    "spk": "08:007B"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT2/FIE_C_02@01F2C",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1213,7 +1213,7 @@
    "id": "EVENT2/FIE_C_02@0212B",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1276,7 +1276,7 @@
    "id": "EVENT2/FIE_C_02@022C8",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "08:0077"
   },
   {
@@ -1500,14 +1500,14 @@
    "id": "EVENT2/FIE_C_02@02759",
    "kind": "line",
    "jp": "そうですか……そう考えると\n九峪さまには\n親しみさえ感じてしまいますね{wait}",
-   "en": "I see... When I think of it that\nway, I even feel a sort of\ncloseness to you, Kutani-sama.{wait}",
+   "en": "I see... Put that way, I can't\nhelp feeling close to you,\nKutani-sama... forgive me.{wait}",
    "spk": "08:0077"
   },
   {
    "id": "EVENT2/FIE_C_02@0278B",
    "kind": "line",
    "jp": "そんなに申し訳なさそうにする\n必要はないよ{wait}",
-   "en": "There's no need to sound so\nsorry about it.{wait}",
+   "en": "There's no need to\nsound so sorry about it.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2200,7 +2200,7 @@
    "id": "EVENT2/FIE_C_02@03473",
    "kind": "line",
    "jp": "志野は優しいからね\nたとえ女王になろうとなるまいと\nきっとうまくやれるよ{wait}",
-   "en": "You're kind, Shino. Whether you\nbecome queen or not, I'm sure\nyou'll do just fine.{wait}",
+   "en": "You're kind, Shino. Whether\nyou become queen or not, I'm\nsure you'll do just fine.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2571,7 +2571,7 @@
    "id": "EVENT2/FIE_C_02@03B02",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "08:0078"
   },
   {
@@ -3068,7 +3068,7 @@
    "id": "EVENT2/FIE_C_02@0437D",
    "kind": "line",
    "jp": "そんなことはないさ\nみんな志野の踊りを\nまた見たいって待っているんだ{wait}",
-   "en": "That's not true. Everyone's\nwaiting to see Shino dance\nagain.{wait}",
+   "en": "That's not true.\nEveryone's waiting to see\nyou dance again, Shino.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3131,7 +3131,7 @@
    "id": "EVENT2/FIE_C_02@04480",
    "kind": "line",
    "jp": "どんなときでも諦めるなって……\nそして、オレは\n志野の踊りが見たいって……{wait}",
-   "en": "\"Never give up, no matter\nwhat...\" and \"I want to see you\ndance, Shino...\"{wait}",
+   "en": "That I should never give up,\nno matter what... and that you\nwanted to see Shino dance...{wait}",
    "spk": "08:008A"
   },
   {
@@ -3264,7 +3264,7 @@
    "id": "EVENT2/FIE_C_02@046BE",
    "kind": "choice",
    "jp": "オレも志野と踊りたいのに！\nオレもみんなと一緒に踊るぞ！\nちぇ、すねちゃうぞ……",
-   "en": "I wanna dance with Shino too!\nI'll dance with everyone too!\nHmph. I'm gonna sulk...",
+   "en": "I wanna dance with Shino too!\nThen I'll dance with everybody!\nHmph. I'm gonna sulk...",
    "wide": "0-2,5,7-12,14-20,23,25,27,29,31-36,38-39"
   },
   {
@@ -3299,7 +3299,7 @@
    "id": "EVENT2/FIE_C_02@047B9",
    "kind": "line",
    "jp": "九峪さまも一緒に踊りましょうよ{wait}",
-   "en": "Come dance with us too,\nKutani-sama.{wait}",
+   "en": "Yes, come dance with\nus all, Kutani-sama.{wait}",
    "spk": "08:007A"
   },
   {
@@ -3446,7 +3446,7 @@
    "id": "EVENT2/FIE_C_02@04A56",
    "kind": "line",
    "jp": "オレはいつだって\nホントのことしか\n言わないぜ{wait}",
-   "en": "I only ever tell the truth.{wait}",
+   "en": "Hey, I never say\nanything but the truth.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3621,7 +3621,7 @@
    "id": "EVENT2/FIE_C_02@04DF2",
    "kind": "choice",
    "jp": "うまそうな子犬だ\n志野は優しいね\n家で子犬は飼えません！",
-   "en": "Looks like a tasty puppy.\nYou're so kind, Shino.\nWe can't keep a puppy at home!",
+   "en": "Looks like a tasty puppy.\nYou're so kind, Shino.\nNo puppies in this house, missy!",
    "wide": "0-4,7,11,13-15,18,21,23-27"
   },
   {
@@ -3684,7 +3684,7 @@
    "id": "EVENT2/FIE_C_02@04F63",
    "kind": "line",
    "jp": "もうっ！\nここは九峪さまの家じゃ\nありませんよ{wait}",
-   "en": "Honestly! This isn't your house,\nKutani-sama!{wait}",
+   "en": "Honestly! This isn't\nyour house, Kutani-sama!{wait}",
    "spk": "08:007B"
   },
   {
@@ -3957,7 +3957,7 @@
    "id": "EVENT2/FIE_C_02@054D7",
    "kind": "line",
    "jp": "やあ、志野\nこんなところでどうかしたの？{wait}",
-   "en": "Hey, Shino. What are you doing\nout here?{wait}",
+   "en": "Hey, Shino. Something wrong?\nWhat are you doing out here?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3992,7 +3992,7 @@
    "id": "EVENT2/FIE_C_02@055A4",
    "kind": "line",
    "jp": "いや、志野が元気ないから\nはげまそうと思って{wait}",
-   "en": "Nah, you looked down, Shino, so\nI thought I'd cheer you up.{wait}",
+   "en": "Nah, you looked down, Shino,\nso I thought I'd cheer you up.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4020,7 +4020,7 @@
    "id": "EVENT2/FIE_C_02@05638",
    "kind": "line",
    "jp": "なんに悩んでるかはわからないけど\n力を抜いてみるのも\n必要だと思うよ{wait}",
-   "en": "I don't know what's bugging you,\nbut I think sometimes you need\nto loosen up a little.{wait}",
+   "en": "I don't know what's bugging\nyou, but I think sometimes you\nneed to loosen up a little.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4069,7 +4069,7 @@
    "id": "EVENT2/FIE_C_02@0572F",
    "kind": "line",
    "jp": "だって志野って\n「橋が転がってもおかしい」\n年頃だろ？{wait}",
-   "en": "I mean, Shino, you're at the age\nwhere you giggle at anything,\neven a pier, right?{wait}",
+   "en": "I mean, Shino, you're at\nthat age where everything's\nfunny, even pier puns, right?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4615,7 +4615,7 @@
    "id": "EVENT2/FIE_C_02@061F4",
    "kind": "line",
    "jp": "お年寄りのお世話かい？\n大変だね{wait}",
-   "en": "Looking after the old folks?\nThat's gotta be rough.{wait}",
+   "en": "Looking after an old-timer?\nThat's gotta be rough.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4664,7 +4664,7 @@
    "id": "EVENT2/FIE_C_02@062E8",
    "kind": "line",
    "jp": "しません！{wait}",
-   "en": "I do not!{wait}",
+   "en": "Not in the least!{wait}",
    "spk": "08:007F"
   },
   {
@@ -4881,7 +4881,7 @@
    "id": "EVENT2/FIE_C_02@0671B",
    "kind": "line",
    "jp": "ああ志野、ちょうどよかった\nもしよければ一緒に\n海へ行かないか{wait}",
-   "en": "Oh, Shino, perfect timing. If\nyou'd like, want to go to the\nsea with me?{wait}",
+   "en": "Oh, Shino, perfect timing.\nIf you're free, wanna\ngo to the sea with me?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4937,7 +4937,7 @@
    "id": "EVENT2/FIE_C_02@06825",
    "kind": "line",
    "jp": "そ、そうなの？\nそうだっけ？{wait}",
-   "en": "R-really? Was it?{wait}",
+   "en": "R-really? Am I?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4958,7 +4958,7 @@
    "id": "EVENT2/FIE_C_02@06879",
    "kind": "line",
    "jp": "海に誘っていただいて\n楽しみにしていたのに……{wait}",
-   "en": "And I was so looking forward to\nit, after you invited me to the\nsea...{wait}",
+   "en": "And here I was, looking forward\nto you inviting me to the sea...{wait}",
    "spk": "08:FFFF"
   },
   {
@@ -5280,7 +5280,7 @@
    "id": "EVENT2/FIE_C_02@06F23",
    "kind": "line",
    "jp": "志野、最近元気ないんだよな\n誘っても大丈夫かな……\nとりあえず、行くだけ行ってみるか{wait}",
-   "en": "Shino's been down lately. Is it\nokay to ask her out...? Well,\nI'll go and see, anyway.{wait}",
+   "en": "Shino's been down lately. Is\nit okay to ask her out...?\nWell, guess I'll just go try.{wait}",
    "spk": "13:011A"
   },
   {
@@ -5420,7 +5420,7 @@
    "id": "EVENT2/FIE_C_02@07236",
    "kind": "line",
    "jp": "ええ……\n……ありがとうございます{wait}",
-   "en": "Yes... ...Thank you.{wait}",
+   "en": "Yes... Thank you.{wait}",
    "spk": "08:0085"
   }
  ]

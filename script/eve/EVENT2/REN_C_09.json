@@ -16,7 +16,7 @@
    "id": "EVENT2/REN_C_09@0036C",
    "kind": "line",
    "jp": "ヒマなときがあったら\nあたしのとこにも遊びに来てよ！\nじゃね～！{wait}",
-   "en": "If you get some free\ntime, come hang out at\nmy place too! See yaaa!{wait}",
+   "en": "If you get some free\ntime, come hang out at\nmy place too! Seeyaaa!{wait}",
    "spk": "01:0018"
   },
   {
@@ -261,14 +261,14 @@
    "id": "EVENT2/REN_C_09@0080D",
    "kind": "line",
    "jp": "おう、上乃か\nこの寒いのに元気だな{wait}",
-   "en": "Oh, Agano. You're lively, even\nin this cold.{wait}",
+   "en": "Oh, Agano. You sure are\nfull of energy in this cold.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/REN_C_09@00830",
    "kind": "line",
    "jp": "ヤダー\n年寄りみたいなこと言って！\nそれよりも外を見てってば！{wait}",
-   "en": "Ew, you sound like an old man!\nForget that, look outside\nalready!{wait}",
+   "en": "Oh, come on, you sound\nlike an old man! Forget\nthat, look outside already!{wait}",
    "spk": "01:0009"
   },
   {
@@ -562,7 +562,7 @@
    "id": "EVENT2/REN_C_09@00D6B",
    "kind": "line",
    "jp": "そう言われても急には……{wait}",
-   "en": "Even if you ask me that out of\nnowhere...{wait}",
+   "en": "Putting me on the\nspot like that...{wait}",
    "spk": "13:FFFF"
   },
   {

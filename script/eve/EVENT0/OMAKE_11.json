@@ -122,7 +122,7 @@
    "id": "EVENT0/OMAKE_11@002D4",
    "kind": "line",
    "jp": "あっ、夷緒！\nがんばれ！　夷緒！{wait}",
-   "en": "Ah, Io! Go for it! Io!{wait}",
+   "en": "Hey, it's Io! Go,\nIo! You can do it!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -150,7 +150,7 @@
    "id": "EVENT0/OMAKE_11@0045F",
    "kind": "line",
    "jp": "そんなぁ……\nわたし\nちっともうれしくないですぅ……{wait}",
-   "en": "Oh nooo... I'm not happy about\nthis at alll...{wait}",
+   "en": "Oh nooo... I'm not happy\nabout this at aaall...{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -164,7 +164,7 @@
    "id": "EVENT0/OMAKE_11@004BA",
    "kind": "line",
    "jp": "だって……\n女相撲で優勝だなんて\n全然女の子らしくありません{wait}",
-   "en": "But... winning a women's sumo\ntournament isn't the least bit\ngirly!{wait}",
+   "en": "But... winning a women's\nsumo tournament isn't\nthe least bit girly!{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -255,7 +255,7 @@
    "id": "EVENT0/OMAKE_11@00AE7",
    "kind": "line",
    "jp": "（あんな蹴りを食らったら\n　まず助からないな……\n　夷緒を怒らせるのはやめよう）{wait}",
-   "en": "(Nobody would survive a kick\nlike that... Note to self: never\nmake Io mad.){wait}",
+   "en": "(Nobody would survive a\nkick like that... Note to\nself: never make Io mad.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -297,7 +297,7 @@
    "id": "EVENT0/OMAKE_11@00E2D",
    "kind": "line",
    "jp": "ふふふ、おかしいですね\n九峪さまは大げさですよ{wait}",
-   "en": "Tee-hee, how funny. You're\nexaggerating, Kutani-sama.{wait}",
+   "en": "Hee hee, how funny. You're\nexaggerating, Kutani-sama.{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -423,7 +423,7 @@
    "id": "EVENT0/OMAKE_11@0125C",
    "kind": "line",
    "jp": "あ、あの山を越えるの!?\n夷緒はいつもそんなに走るのか!?{wait}",
-   "en": "Y-you're running over THAT\nmountain!? Do you always run\nthat far, Io!?{wait}",
+   "en": "Wh-we're running over\nTHAT mountain!? Do you\nalways run that far, Io!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -514,7 +514,7 @@
    "id": "EVENT0/OMAKE_11@0178A",
    "kind": "line",
    "jp": "あっ！　ぶっ壊れたぞ！\n夷緒を怒らせるからだよ\nまったく……{wait}",
-   "en": "Whoa! It's busted! That's what\nyou get for making Io mad.\nGeez...{wait}",
+   "en": "Whoa! It's busted!\nThat's what you get for\nmaking Io mad. Geez...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -689,7 +689,7 @@
    "id": "EVENT0/OMAKE_11@022A5.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
@@ -731,7 +731,7 @@
    "id": "EVENT0/OMAKE_11@0244E",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -745,7 +745,7 @@
    "id": "EVENT0/OMAKE_11@02488",
    "kind": "line",
    "jp": "あの、先ほどのお客様は\nお代がまだなのですが{wait}",
-   "en": "Um, the customer from earlier\nhasn't paid yet.{wait}",
+   "en": "Um, the customer from\nearlier hasn't paid yet.{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -808,28 +808,28 @@
    "id": "EVENT0/OMAKE_11@0264E",
    "kind": "line",
    "jp": "そうですか\n少しは気を利かせてくれるように\nなったんですね{wait}",
-   "en": "Is that so? So you've finally\nlearned to be a little\nconsiderate.{wait}",
+   "en": "Oh? So you've finally learned\nto be a little considerate.{wait}",
    "spk": "0A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_11@02677",
    "kind": "line",
    "jp": "ああ、まあね\nなんか、悪いなぁ～って{wait}",
-   "en": "Yeah, well...\nI kinda feel bad, y'know.{wait}",
+   "en": "Yeah, well... I kinda\nfeel bad, y'know.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_11@02699",
    "kind": "line",
    "jp": "まあ\n今日はやけに素直なんですね{wait}",
-   "en": "My, you're awfully honest today.{wait}",
+   "en": "My, you're awfully\nagreeable today.{wait}",
    "spk": "0A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_11@026B6",
    "kind": "line",
    "jp": "そうだな\n夷緒にはかなわないからな{wait}",
-   "en": "Yeah, well... I'm no match for\nyou, Io.{wait}",
+   "en": "Yeah. I can never\nwin against you, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -850,7 +850,7 @@
    "id": "EVENT0/OMAKE_11@02896",
    "kind": "line",
    "jp": "それにしてもなんか新鮮だな\n夷緒の水着姿って{wait}",
-   "en": "Man, this is kind of new. Seeing\nyou in a swimsuit, Io.{wait}",
+   "en": "Man, this is kinda refreshing.\nSeeing you in a swimsuit, Io.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1123,7 +1123,7 @@
    "id": "EVENT0/OMAKE_11@03870",
    "kind": "line",
    "jp": "ふふふ\nこの雪だるま\nまるで夫婦みたい{wait}",
-   "en": "Tee-hee. These snowmen... they\nlook just like a married couple.{wait}",
+   "en": "Hehe. These snowmen... they\nlook just like a married couple.{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -1165,14 +1165,14 @@
    "id": "EVENT0/OMAKE_11@04804",
    "kind": "line",
    "jp": "人間、たまには\n息抜きも必要だと思います\nでも、たまに……ですか？{wait}",
-   "en": "Everyone needs a break once in a\nwhile, I think. But... only once\nin a while?{wait}",
+   "en": "Everyone needs a break\nonce in a while, I think.\nBut... only once in a while?{wait}",
    "spk": "0A:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_11@0483E",
    "kind": "line",
    "jp": "あははは、ま、まぁね……\nそれよりも収穫具合はどうなんだ？{wait}",
-   "en": "Ahaha, w-well, yeah... More\nimportantly, how's your haul\ncoming along?{wait}",
+   "en": "Ahaha, w-well, yeah... Anyway,\nhow's the catch? Getting much?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1214,7 +1214,7 @@
    "id": "EVENT0/OMAKE_11@0497D",
    "kind": "line",
    "jp": "こうやって\n取ってたんですけど……\n全然女の子らしくありませんよね{wait}",
-   "en": "That's how I've been catching\nthem... It's not girly at all,\nis it?{wait}",
+   "en": "That's how I've been\ncatching them... It's\nnot girly at all, is it?{wait}",
    "spk": "0A:FFFF"
   },
   {

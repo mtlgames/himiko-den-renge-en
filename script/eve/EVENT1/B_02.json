@@ -121,7 +121,7 @@
    "id": "EVENT1/B_02@00318",
    "kind": "line",
    "jp": "協力したい、だなんて本当かな？\nこの人を連れていって、もしも\nウソだったら大変だわ……{wait}",
-   "en": "Does she really want to help? If\nI bring her and it's a lie,\nthat'd be terrible...{wait}",
+   "en": "Does she really want to help?\nIf I bring her back and it's\na lie, that'd be terrible...{wait}",
    "spk": "02:001A"
   },
   {
@@ -219,7 +219,7 @@
    "id": "EVENT1/B_02@005CB",
    "kind": "line",
    "jp": "初めまして　私は花火と申します\nあなたがたは狗根国を倒すために\n戦われていると聞きましたが……{wait}",
-   "en": "How do you do. My name is\nHanabi. I've heard you are\nfighting to defeat Kukone...{wait}",
+   "en": "How do you do. My name is\nHanabi. I have heard you are\nfighting to defeat Kukone...{wait}",
    "spk": "05:0044"
   },
   {
@@ -268,7 +268,7 @@
    "id": "EVENT1/B_02@006F1",
    "kind": "line",
    "jp": "あなたは神の遣いであると\n聞きました{wait}",
-   "en": "I have heard that you are the\nMessenger of the Gods.{wait}",
+   "en": "I have heard that you are\nthe Messenger of the Gods.{wait}",
    "spk": "05:0044"
   },
   {
@@ -415,7 +415,7 @@
    "id": "EVENT1/B_02@00A45",
    "kind": "line",
    "jp": "まあ、伊雅様の!?\nで、伊雅様は今、どちらに？{wait}",
-   "en": "Oh my, Iga-sama's!? Then where\nis Iga-sama now?{wait}",
+   "en": "Oh my, Iga-sama's ninja!?\nThen where is Iga-sama now?{wait}",
    "spk": "05:0039"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT1/B_02@00ABD",
    "kind": "line",
    "jp": "……そうだったの……幼い頃\n伊雅様にはよく遊んでもらったわ{wait}",
-   "en": "...I see... When I was little,\nIga-sama often played with me.{wait}",
+   "en": "...I see... When I was\nlittle, Iga-sama used to\nplay with me so often.{wait}",
    "spk": "05:003E"
   },
   {
@@ -506,7 +506,7 @@
    "id": "EVENT1/B_02@00C17",
    "kind": "line",
    "jp": "私は方術を使えますし\n各地の仲間から情報を集められます\n少しはお役に立てるでしょう{wait}",
-   "en": "I can use sorcery and gather\nword from allies everywhere. I\nshall be of some use.{wait}",
+   "en": "I can use sorcery and gather\nword from allies everywhere.\nI should be of some small use.{wait}",
    "spk": "03:0045"
   },
   {
@@ -646,7 +646,7 @@
    "id": "EVENT1/B_02@00FA3",
    "kind": "line",
    "jp": "ええ……あなたは誰ですか？{wait}",
-   "en": "Yes...? And who might you be?{wait}",
+   "en": "Yes... And who might you be?{wait}",
    "spk": "08:0077"
   },
   {

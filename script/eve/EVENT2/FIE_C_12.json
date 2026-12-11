@@ -415,7 +415,7 @@
    "id": "EVENT2/FIE_C_12@00C2E",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -674,7 +674,7 @@
    "id": "EVENT2/FIE_C_12@0146C",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -758,14 +758,14 @@
    "id": "EVENT2/FIE_C_12@0165A",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_12@0168C",
    "kind": "line",
    "jp": "うん、伸ばそう！{wait}",
-   "en": "Yeah, let's kick back!{wait}",
+   "en": "Yeah, let's spread 'em!{wait}",
    "spk": "0B:00B6"
   },
   {
@@ -1017,7 +1017,7 @@
    "id": "EVENT2/FIE_C_12@01BB3",
    "kind": "line",
    "jp": "？\nなんにもないけど？{wait}",
-   "en": "? There's nothing here, though?{wait}",
+   "en": "Huh? There's nothing\nhere, though.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1899,7 +1899,7 @@
    "id": "EVENT2/FIE_C_12@02CCA",
    "kind": "line",
    "jp": "だって薬が切れたらプシューって\nおっぱい縮んじゃいそうだもん！{wait}",
-   "en": "'Cause when the potion wore off,\nmy boobs would go *pssshh* and\nshrink!{wait}",
+   "en": "'Cause when the potion\nwears off, my boobs'll\ngo *pssshh* and shrink!{wait}",
    "spk": "0B:00AA"
   },
   {
@@ -1969,7 +1969,7 @@
    "id": "EVENT2/FIE_C_12@02E0C",
    "kind": "line",
    "jp": "仕方ないな{wait}",
-   "en": "Oh well. Can't be helped.{wait}",
+   "en": "Geez, what a mess...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2025,7 +2025,7 @@
    "id": "EVENT2/FIE_C_12@02F4C",
    "kind": "line",
    "jp": "だめだ！\n全ての実験を禁止しても\nいいくらいだぞ！{wait}",
-   "en": "No way! I ought to ban every one\nof your experiments!{wait}",
+   "en": "Sorry won't cut it! I\nought to ban every one\nof your experiments!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2046,14 +2046,14 @@
    "id": "EVENT2/FIE_C_12@02FCC",
    "kind": "line",
    "jp": "そうか、まあ仕方ないな\nだが、今後、危険な実験は\nひとけのないところでやるんだ！{wait}",
-   "en": "I see. Well, I guess it can't be\nhelped.{wait}But from now on, do dangerous\nexperiments where nobody's\naround!{wait}",
+   "en": "I see. Well, I guess\nit can't be helped.{wait}But from now on, do\ndangerous experiments\nwhere nobody's around!{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT2/FIE_C_12@03009",
    "kind": "line",
    "jp": "わかりました……{wait}",
-   "en": "Okaaay...{wait}",
+   "en": "Yes... I understand...{wait}",
    "spk": "0B:00AB"
   },
   {
@@ -2459,7 +2459,7 @@
    "id": "EVENT2/FIE_C_12@0382C",
    "kind": "line",
    "jp": "うーん\n亜衣さんで言うと\nたしかにどっちがどっちだか……{wait}",
-   "en": "Hmm... With Ai-san, it's true,\nit's hard to say which is\nwhich...{wait}",
+   "en": "Hmm... With Ai-san,\nit's true, it's hard to\nsay which is which...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2494,7 +2494,7 @@
    "id": "EVENT2/FIE_C_12@038E9",
    "kind": "line",
    "jp": "後のこと考えてない？{wait}",
-   "en": "Did you think about what'll\nhappen if she hears that?{wait}",
+   "en": "Aren't you worried about\nwhat'll happen later?{wait}",
    "spk": "0B:00A7"
   },
   {
@@ -2697,7 +2697,7 @@
    "id": "EVENT2/FIE_C_12@03C25",
    "kind": "choice",
    "jp": "みんながいるじゃないか\n実験で部屋にこもるからだよ\nオレが友達じゃだめかい？",
-   "en": "You've got everyone, don't you?\nYou stay shut in to experiment\nCan't I be your friend?",
+   "en": "You've got everyone, don't you?\n'Cause you hole up experimenting\nCan't I be your friend?",
    "wide": "0-5,7-10,14,17-24,26-28,32-37"
   },
   {
@@ -2711,7 +2711,7 @@
    "id": "EVENT2/FIE_C_12@03C9E",
    "kind": "line",
    "jp": "まずは身近な仲間を大切にしようぜ\n友達はたくさんいるに\n越したことはないけどね{wait}",
-   "en": "First, take good care of the\nfriends close to you.{wait}Though the more friends you\nhave, the better.{wait}",
+   "en": "Start by looking after the\nfriends you've already got.{wait}Though hey, the more\nfriends the better.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2830,7 +2830,7 @@
    "id": "EVENT2/FIE_C_12@03F5F",
    "kind": "line",
    "jp": "あっ、九峪さま{wait}",
-   "en": "Oh, Kutani-sama.{wait}",
+   "en": "Oh! Kutani-sama!{wait}",
    "spk": "0B:00A6"
   },
   {
@@ -3075,14 +3075,14 @@
    "id": "EVENT2/FIE_C_12@043CE",
    "kind": "choice",
    "jp": "オムライスがいいな\nフランス料理だろ、この場合は\nおにぎりだろ、基本は",
-   "en": "Omurice sounds good\nFrench food, given the occasion\nRice balls. Back to basics",
+   "en": "Omurice sounds good\nGotta be French food for this\nRice balls. Back to basics",
    "wide": "0-8,10-13,16-20,23,25-31,34"
   },
   {
    "id": "EVENT2/FIE_C_12@04430",
    "kind": "line",
    "jp": "おむら……いす？{wait}",
-   "en": "Omu... rice?{wait}",
+   "en": "Omu... rye... ice?{wait}",
    "spk": "0B:00AD"
   },
   {
@@ -3222,7 +3222,7 @@
    "id": "EVENT2/FIE_C_12@046A8",
    "kind": "line",
    "jp": "そうか……\nおにぎりを頼んだオレが悪かった\nボロボロボロ……{wait}",
-   "en": "I see... My bad for asking for\nrice balls... *crumble crumble\ncrumble*...{wait}",
+   "en": "I see... My bad for asking\nfor rice balls... *crumble\ncrumble crumble*...{wait}",
    "spk": "13:FFFF"
   },
   {

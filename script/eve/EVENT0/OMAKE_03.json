@@ -240,7 +240,7 @@
    "id": "EVENT0/OMAKE_03@006AF",
    "kind": "line",
    "jp": "!?\n雨……雨ですね!?{wait}",
-   "en": "!? Rain... It's raining!?{wait}",
+   "en": "!? Rain... It is raining!?{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -352,7 +352,7 @@
    "id": "EVENT0/OMAKE_03@00F84",
    "kind": "line",
    "jp": "亜衣姉さま\nそんなこと言っては\n羽江がかわいそうですよ{wait}",
-   "en": "Sister Ai, don't say things like\nthat. It's not fair to Ue.{wait}",
+   "en": "Sister Ai, don't say things\nlike that. It's not fair to Ue.{wait}",
    "spk": "0A:FFFF"
   },
   {
@@ -422,7 +422,7 @@
    "id": "EVENT0/OMAKE_03@0116E",
    "kind": "line",
    "jp": "（か～ぎぃやぁ）{wait}",
-   "en": "(Aaaaah!){wait}",
+   "en": "(Whoooa!){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -450,7 +450,7 @@
    "id": "EVENT0/OMAKE_03@012C0",
    "kind": "line",
    "jp": "しょぼーん{wait}",
-   "en": "*sniffle*{wait}",
+   "en": "*droop*{wait}",
    "spk": "0B:FFFF"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT0/OMAKE_03@01410",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -569,7 +569,7 @@
    "id": "EVENT0/OMAKE_03@017D6",
    "kind": "line",
    "jp": "やあ、星華\n見事な名月だね\n心が洗われるよ{wait}",
-   "en": "Hey, Seika. What a gorgeous\nharvest moon. It washes your\nheart clean.{wait}",
+   "en": "Hey, Seika. What a\ngorgeous harvest moon.\nIt's good for the soul.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -604,7 +604,7 @@
    "id": "EVENT0/OMAKE_03@01881",
    "kind": "line",
    "jp": "今、一瞬考えただろ？{wait}",
-   "en": "You just had to think about it,\ndidn't you?{wait}",
+   "en": "You hesitated just\nnow, didn't you?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT0/OMAKE_03@01A0B",
    "kind": "line",
    "jp": "あなたがまだ寝てる頃からね{wait}",
-   "en": "Since back when you were still\nasleep.{wait}",
+   "en": "Since back when you\nwere still asleep.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -702,7 +702,7 @@
    "id": "EVENT0/OMAKE_03@01A5E",
    "kind": "line",
    "jp": "さて、のぞきなんて\n不粋なことやめて\n私たちも他でお月見としますか{wait}",
-   "en": "Now then, let us stop this\ntasteless peeping and do our own\nmoon-viewing elsewhere.{wait}",
+   "en": "Now then, let us stop this\ntasteless peeping and do our\nown moon-viewing elsewhere.{wait}",
    "spk": "09:FFFF"
   },
   {
@@ -751,7 +751,7 @@
    "id": "EVENT0/OMAKE_03@01CB7",
    "kind": "line",
    "jp": "はい？{wait}",
-   "en": "Pardon?{wait}",
+   "en": "Huh?{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -891,7 +891,7 @@
    "id": "EVENT0/OMAKE_03@02650",
    "kind": "line",
    "jp": "そうですねぇ……でも\nそのときはもっと広い居間とか\n子供部屋とか、ほしいですねぇ{wait}",
-   "en": "Hmm, perhaps... But by that day,\nI would want a larger living\nroom, and a room for children...{wait}",
+   "en": "Hmm, perhaps... But when that\nday comes, I would want a bigger\nliving room, and a nursery...{wait}",
    "spk": "03:FFFF"
   },
   {
@@ -912,14 +912,14 @@
    "id": "EVENT0/OMAKE_03@026E2",
    "kind": "line",
    "jp": "ミ、ミカンでも食べますか？{wait}",
-   "en": "W-would you care for a mandarin\norange?{wait}",
+   "en": "W-would you care for\na mandarin orange?{wait}",
    "spk": "03:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_03@026FA",
    "kind": "line",
    "jp": "はい　いただきます{wait}",
-   "en": "Yes, please. Thank you.{wait}",
+   "en": "Y-yes, please. Thank you.{wait}",
    "spk": "13:FFFF"
   },
   {

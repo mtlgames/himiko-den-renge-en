@@ -9,7 +9,7 @@
    "id": "EVENT2/C_18@000E1",
    "kind": "line",
    "jp": "氷貴将軍帖佐ともあろう者が\nこのようなところで\n朽ち果てるか……{wait}",
-   "en": "To think Chosa, the Frost\nGeneral, would meet his end in a\nplace like this...{wait}",
+   "en": "To think Chosa, the Frost\nGeneral, would meet his\nend in a place like this...{wait}",
    "spk": "27:0187"
   },
   {
@@ -30,7 +30,7 @@
    "id": "EVENT2/C_18@0016F",
    "kind": "line",
    "jp": "あの子？\nあの子って？{wait}",
-   "en": "That child? What child?{wait}",
+   "en": "That child? Whom do you mean?{wait}",
    "spk": "02:001F"
   },
   {
@@ -72,7 +72,7 @@
    "id": "EVENT2/C_18@00266",
    "kind": "line",
    "jp": "あの子？\nあの子って？{wait}",
-   "en": "That child? What child?{wait}",
+   "en": "That child? Whom do you mean?{wait}",
    "spk": "03:003A"
   },
   {
@@ -128,7 +128,7 @@
    "id": "EVENT2/C_18@003A4",
    "kind": "line",
    "jp": "くっ！\n耶麻台国軍もなかなかやる\n……だがこのままでは済まさん！{wait}",
-   "en": "Ngh! The Yamatai army is quite\ngood... ...But I won't let it\nend like this!{wait}",
+   "en": "Ngh! The Yamatai army is\nno pushover... ...But I\nwon't let it end like this!{wait}",
    "spk": "27:0188"
   },
   {
@@ -149,14 +149,14 @@
    "id": "EVENT2/C_18@0043B",
    "kind": "line",
    "jp": "氷貴将軍帖佐ともあろう者が\nこのようなところで\n朽ち果てるか……{wait}",
-   "en": "To think Chosa, the Frost\nGeneral, would meet his end in a\nplace like this...{wait}",
+   "en": "To think Chosa, the Frost\nGeneral, would meet his\nend in a place like this...{wait}",
    "spk": "27:0187"
   },
   {
    "id": "EVENT2/C_18@0046D",
    "kind": "line",
    "jp": "おまえは強かった……\nその強さであの子も\n守ってやってくれ……{wait}",
-   "en": "You were strong... With that\nstrength, protect that child as\nwell...{wait}",
+   "en": "You were strong...\nUse that strength to\nprotect that child too...{wait}",
    "spk": "27:0187"
   },
   {
@@ -331,14 +331,14 @@
    "id": "EVENT2/C_18@008FC",
    "kind": "line",
    "jp": "こらぁ、も一度、目ぇ開けんかい!!\n目ぇ開けて説明せい!!\nこら、ちょうさーーーっ!!{wait}",
-   "en": "Hey! Open yer eyes again!! Open\n'em and explain yerself!! C'mon,\nChosaaaa!!{wait}",
+   "en": "Hey! Open yer eyes again!!\nOpen 'em and explain\nyerself!! Oi, Chosaaaa!!{wait}",
    "spk": "36:FFFF"
   },
   {
    "id": "EVENT2/C_18@0093B",
    "kind": "line",
    "jp": "目ぇ……開けんかい……！\nお願いや……!!\nなあ……{wait}",
-   "en": "Open... yer eyes...! Please...!!\nC'mon...{wait}",
+   "en": "Open... yer eyes...!\nPlease...!! C'mon...{wait}",
    "spk": "36:FFFF"
   },
   {

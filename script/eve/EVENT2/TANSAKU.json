@@ -219,7 +219,7 @@
    "id": "EVENT2/TANSAKU@00702",
    "kind": "line",
    "jp": "こん「特製虎ばさみ」を使うだぁよ\n兎を捕まえるときにゃあ\nこいつを持ってくだぁ{wait}",
-   "en": "Ya use this here \"Special\nTiger-Jaw Trap.\"{wait}When ya go catchin' rabbits,\ntake this along.{wait}",
+   "en": "Ya use this here\n\"Special Tiger-Jaw Trap.\"{wait}When ya go catchin'\nrabbits, take this along.{wait}",
    "spk": "48:0205"
   },
   {
@@ -499,7 +499,7 @@
    "id": "EVENT2/TANSAKU@010C6",
    "kind": "line",
    "jp": "ん！\nこの声は……清瑞！\n見つかったら大変だけど……{wait}",
-   "en": "Hm! That voice... Kiyomizu! If\nshe catches me, I'm in big\ntrouble, but...{wait}",
+   "en": "Hm! That voice... Kiyomizu!\nIf she catches me, I'm\nin big trouble, but...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -513,7 +513,7 @@
    "id": "EVENT2/TANSAKU@01107",
    "kind": "line",
    "jp": "……き、清瑞も最高だよ……\nまさに虎穴に入らずんば\n虎児を得ず……ラッキー！{wait}",
-   "en": "...Y-you're the best too,\nKiyomizu...{wait}Like they say, nothing ventured,\nnothing gained... Lucky!{wait}",
+   "en": "...Y-you're the best\ntoo, Kiyomizu...{wait}No tiger cub without braving\nthe tiger's den... Lucky!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -737,7 +737,7 @@
    "id": "EVENT2/TANSAKU@0154B",
    "kind": "line",
    "jp": "しかし重然\nいかつい体のわりには……\nずいぶん、なんというか、その……{wait}",
-   "en": "But Juzen, for such a rugged\nbody... it's pretty, um, how do\nI put this...{wait}",
+   "en": "But Juzen, for such a rugged\nguy... yours is kinda,\num... how do I put this...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -772,7 +772,7 @@
    "id": "EVENT2/TANSAKU@01609",
    "kind": "line",
    "jp": "……\n（はずれだ……）{wait}",
-   "en": "... (Total bust...){wait}",
+   "en": "... (Total dud...){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1129,7 +1129,7 @@
    "id": "EVENT2/TANSAKU@01E8D",
    "kind": "line",
    "jp": "いい情報があるといいですね\n一度、会いに行かないと……{wait}",
-   "en": "I hope he has some good\ninformation. We should go see\nhim once...{wait}",
+   "en": "I hope he has some good\ninformation. We ought\nto pay him a visit...{wait}",
    "spk": "08:0077"
   },
   {
@@ -3124,7 +3124,7 @@
    "id": "EVENT2/TANSAKU@044E3",
    "kind": "line",
    "jp": "じゃあ、なんか\nつかんでる情報はない？{wait}",
-   "en": "Then isn't there anything you've\ngot on her?{wait}",
+   "en": "So what've you got on her, then?{wait}",
    "spk": "13:010A"
   },
   {
@@ -3208,7 +3208,7 @@
    "id": "EVENT2/TANSAKU@046A7",
    "kind": "line",
    "jp": "そんなことはわかってるんだよ\nそれ以外のことを聞きたいんだ{wait}",
-   "en": "I already know that! I want to\nhear something else!{wait}",
+   "en": "I already know that!\nTell me something else!{wait}",
    "spk": "13:0110"
   },
   {
@@ -3285,7 +3285,7 @@
    "id": "EVENT2/TANSAKU@04848",
    "kind": "line",
    "jp": "いやいや\nそれは狗根国の後ろに\n魔界がついてる場合ですがな{wait}",
-   "en": "No, no. That's only if the Demon\nWorld were backin' Kukone.{wait}",
+   "en": "No, no. That's only if the\nDemon World were backin' Kukone.{wait}",
    "spk": "42:01F8"
   },
   {
@@ -3306,7 +3306,7 @@
    "id": "EVENT2/TANSAKU@048E5",
    "kind": "line",
    "jp": "ええ、ですからこの戦い……\n負けられませんで{wait}",
-   "en": "Yup. That's why this war... we\ncan't afford to lose it.{wait}",
+   "en": "Yup. That's why this war...\nwe can't afford to lose it.{wait}",
    "spk": "42:01F8"
   }
  ]

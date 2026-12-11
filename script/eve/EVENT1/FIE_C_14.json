@@ -58,7 +58,7 @@
    "id": "EVENT1/FIE_C_14@0049C",
    "kind": "line",
    "jp": "まずは九峪様が先でしょう{wait}",
-   "en": "Surely you should go first,\nKutani-sama.{wait}",
+   "en": "Oh no, you go\nfirst, Kutani-sama.{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -212,7 +212,7 @@
    "id": "EVENT1/FIE_C_14@00792",
    "kind": "line",
    "jp": "狗根国を追い出し\n耶麻台国を復興させる……{wait}",
-   "en": "Drive out Kukone and restore\nYamatai...{wait}",
+   "en": "Drive out Kukone and\nrestore Yamatai...{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -317,7 +317,7 @@
    "id": "EVENT1/FIE_C_14@009CC",
    "kind": "line",
    "jp": "それなら、その力に頼ることは\nあっても、願うことはあっても……\n想うことはなかったのに……{wait}",
-   "en": "Then I might have relied on your\npower, or prayed to it...{wait}But I would never have come to\nlove you...{wait}",
+   "en": "Then I might have relied on\nyour power, or prayed to it...{wait}But I would never have come\nto feel this way about you...{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -331,7 +331,7 @@
    "id": "EVENT1/FIE_C_14@00A15",
    "kind": "line",
    "jp": "どうかしてますね……\nわたし……\n九峪様を困らせるようなことを……{wait}",
-   "en": "What's come over me... Saying\nsuch things, troubling you,\nKutani-sama...{wait}",
+   "en": "What's come over me...\nSaying such things,\ntroubling you, Kutani-sama...{wait}",
    "spk": "0E:00E4"
   },
   {
@@ -520,7 +520,7 @@
    "id": "EVENT1/FIE_C_14@00E04",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -807,7 +807,7 @@
    "id": "EVENT1/FIE_C_14@01420",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT1/FIE_C_14@01462",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1003,7 +1003,7 @@
    "id": "EVENT1/FIE_C_14@01853",
    "kind": "line",
    "jp": "ええ\n今日は特になにもないから\nかまわないわよ{wait}",
-   "en": "Sure. I've nothing in particular\nto do today, so I don't mind.{wait}",
+   "en": "Sure. I don't have anything\nto do today, so I don't mind.{wait}",
    "spk": "0E:00E0"
   },
   {
@@ -1038,7 +1038,7 @@
    "id": "EVENT1/FIE_C_14@01C3B",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1122,7 +1122,7 @@
    "id": "EVENT1/FIE_C_14@01E3B",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1353,14 +1353,14 @@
    "id": "EVENT1/FIE_C_14@02372",
    "kind": "line",
    "jp": "あなたは耶麻台国の総大将\n死なれては皆が困るわ……{wait}",
-   "en": "You are the commander of\nYamatai. If you died, everyone\nwould be lost...{wait}",
+   "en": "You are the commander\nof Yamatai. If you died,\neveryone would be lost...{wait}",
    "spk": "0E:00E6"
   },
   {
    "id": "EVENT1/FIE_C_14@0239E",
    "kind": "line",
    "jp": "オレだって\n音羽さんに死なれたら困るよ{wait}",
-   "en": "Well, I'd be lost too if you\ndied, Otoha-san.{wait}",
+   "en": "Well, I'd be lost too\nif you died, Otoha-san.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1549,7 +1549,7 @@
    "id": "EVENT1/FIE_C_14@027E5",
    "kind": "line",
    "jp": "先になにを贈ろうと思っているか\n聞いてくれる？{wait}",
-   "en": "First, will you hear what I'm\nthinking of giving you?{wait}",
+   "en": "Can I tell you what I'm\nthinking of giving you first?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2319,7 +2319,7 @@
    "id": "EVENT1/FIE_C_14@03757",
    "kind": "line",
    "jp": "もらってしまった、ってことは\nもしや……恋文？{wait}",
-   "en": "\"Gone and received,\" huh? Could\nit be... a love letter?{wait}",
+   "en": "\"Gone and received,\" huh?\nCould it be... a love letter?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2641,7 +2641,7 @@
    "id": "EVENT1/FIE_C_14@03D90",
    "kind": "line",
    "jp": "そうね……\n本当に好きなら求める前に\nただ、与えたいと思うものだわ{wait}",
-   "en": "Let me see...{wait}If you truly love someone,\nbefore asking for anything, you\nsimply want to give.{wait}",
+   "en": "Well...{wait}If you truly love someone,\nbefore asking for anything,\nyou simply want to give.{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -2690,7 +2690,7 @@
    "id": "EVENT1/FIE_C_14@03E93",
    "kind": "line",
    "jp": "……す、するどい{wait}",
-   "en": "...Th-that's sharp.{wait}",
+   "en": "...Y-you're sharp.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3096,7 +3096,7 @@
    "id": "EVENT1/FIE_C_14@046EE",
    "kind": "line",
    "jp": "また、ややこしそうだね{wait}",
-   "en": "Sounds like a tricky one again.{wait}",
+   "en": "Huh, sounds like a tricky one.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3474,7 +3474,7 @@
    "id": "EVENT1/FIE_C_14@04E8E",
    "kind": "line",
    "jp": "わたしだって女です\n料理ぐらいできます{wait}",
-   "en": "I'm a woman too, you know. I can\nat least cook.{wait}",
+   "en": "I'm a woman too, you\nknow. I can at least cook.{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -3488,7 +3488,7 @@
    "id": "EVENT1/FIE_C_14@04EDB",
    "kind": "line",
    "jp": "いじわる言う人にはあげません{wait}",
-   "en": "I don't give any to people who\nsay mean things.{wait}",
+   "en": "People who say mean\nthings don't get any.{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -3537,7 +3537,7 @@
    "id": "EVENT1/FIE_C_14@04FC6",
    "kind": "line",
    "jp": "音羽さんにも純粋なところが\nあったんだね{wait}",
-   "en": "So you've got an innocent side\ntoo, Otoha-san.{wait}",
+   "en": "So you've got a sweet,\npure side too, Otoha-san.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3558,7 +3558,7 @@
    "id": "EVENT1/FIE_C_14@05028",
    "kind": "line",
    "jp": "わたしだって女ですからね\n弱いところだってあります{wait}",
-   "en": "I'm a woman too, you know. I\nhave my weak points.{wait}",
+   "en": "I'm a woman too, you know.\nI have my weak points.{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -3649,7 +3649,7 @@
    "id": "EVENT1/FIE_C_14@051F4",
    "kind": "line",
    "jp": "もちろんよ\nわたしだって女なんですからね\nもうちょっと考えてください！{wait}",
-   "en": "Of course. I'm a woman too, you\nknow. Please think a little\nharder!{wait}",
+   "en": "Of course. I'm a woman\ntoo, you know. Please\nthink a little harder!{wait}",
    "spk": "0E:00E7"
   },
   {
@@ -3810,7 +3810,7 @@
    "id": "EVENT1/FIE_C_14@05528",
    "kind": "line",
    "jp": "今日は、音羽さんを\n海にでも誘ってみるかな？{wait}",
-   "en": "Maybe I'll ask Otoha-san to the\nbeach today.{wait}",
+   "en": "Maybe I'll ask Otoha-san\nto the beach today.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3838,7 +3838,7 @@
    "id": "EVENT1/FIE_C_14@055CE",
    "kind": "line",
    "jp": "しかし\n海って気持ちいいよね{wait}",
-   "en": "Man, the ocean feels great,\ndoesn't it?{wait}",
+   "en": "Man, the ocean feels\ngreat, doesn't it?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3859,7 +3859,7 @@
    "id": "EVENT1/FIE_C_14@0562F",
    "kind": "line",
    "jp": "最近も海に来られたのですか？{wait}",
-   "en": "Have you been to the sea\nrecently?{wait}",
+   "en": "Have you been to\nthe beach recently?{wait}",
    "spk": "0E:00E6"
   },
   {
@@ -4062,7 +4062,7 @@
    "id": "EVENT1/FIE_C_14@05979",
    "kind": "choice",
    "jp": "みんなのところに行こうよ\n花でも見に行こうよ\n横に寝ころんでいいかい？",
-   "en": "Let's go join everyone.\nWanna go look at some flowers?\nMind if I lie down next to you?",
+   "en": "Let's go join everyone\nWanna go look at some flowers?\nMind if I lie down next to you?",
    "wide": "0-7,9-11,14-17,19-21,24,26-34"
   },
   {

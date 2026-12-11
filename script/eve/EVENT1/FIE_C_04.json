@@ -23,7 +23,7 @@
    "id": "EVENT1/FIE_C_04@0051B",
    "kind": "line",
    "jp": "しかし、朝の澄んだ空気の元で\n飲む酒は格別だな{wait}",
-   "en": "But man, sake hits different in\nthe clear morning air.{wait}",
+   "en": "But man, sake tastes better than\never in the clear morning air.{wait}",
    "spk": "06:0063"
   },
   {
@@ -51,7 +51,7 @@
    "id": "EVENT1/FIE_C_04@00592",
    "kind": "line",
    "jp": "まったく……これなら\n九峪が早く成人するよう\n祈願するのだったな{wait}",
-   "en": "Honestly... Then I should've\nprayed for you to hurry up and\ngrow up, Kutani.{wait}",
+   "en": "Honestly... Then I should've\nprayed for you to hurry up\nand come of age, Kutani.{wait}",
    "spk": "06:0064"
   },
   {
@@ -156,7 +156,7 @@
    "id": "EVENT1/FIE_C_04@0077C",
    "kind": "line",
    "jp": "早く……\nいっしょに、飲みたいぞぉ……{wait}",
-   "en": "Hurry... I wanna drink with you,\nalready...{wait}",
+   "en": "Hurry... I wanna drink\nwith you, already...{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -737,7 +737,7 @@
    "id": "EVENT1/FIE_C_04@01331",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -989,7 +989,7 @@
    "id": "EVENT1/FIE_C_04@01B98",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1073,7 +1073,7 @@
    "id": "EVENT1/FIE_C_04@01D89",
    "kind": "line",
    "jp": "そうなんだ\nそれはよかったよ\nさあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Really? That's great. Alright,\ntoday let's really kick back and\nrelax.{wait}",
+   "en": "Really? That's great.\nAlright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1535,7 +1535,7 @@
    "id": "EVENT1/FIE_C_04@0279C",
    "kind": "line",
    "jp": "不愉快だ\n酒がまずくなるから\nあっちで飲むぞ{wait}",
-   "en": "How unpleasant. You're ruining\nmy sake, so I'll drink over\nthere.{wait}",
+   "en": "You've spoiled my mood.\nYou're ruining my sake,\nso I'll drink over there.{wait}",
    "spk": "06:0064"
   },
   {
@@ -2004,7 +2004,7 @@
    "id": "EVENT1/FIE_C_04@0303A",
    "kind": "line",
    "jp": "最近\nちょっと調子こいてるんじゃ\nないかってんだよ{wait}",
-   "en": "I'm sayin' you've been gettin'\nkinda full of yourself lately,\ny'hear?{wait}",
+   "en": "I'm sayin' you've been\ngettin' way too full of\nyourself lately, got it?{wait}",
    "spk": "06:005B"
   },
   {
@@ -2452,7 +2452,7 @@
    "id": "EVENT1/FIE_C_04@03888",
    "kind": "line",
    "jp": "まあ、仕方ないな\n九峪はミセイネンだからな{wait}",
-   "en": "Well, can't be helped. You ARE a\nminor, Kutani.{wait}",
+   "en": "Well, can't be helped.\nYou ARE a minor, Kutani.{wait}",
    "spk": "06:0060"
   },
   {
@@ -2732,7 +2732,7 @@
    "id": "EVENT1/FIE_C_04@03E31",
    "kind": "line",
    "jp": "それはまた見上げた心がけだ{wait}",
-   "en": "Now that's an admirable\nattitude.{wait}",
+   "en": "Wow, that's actually\npretty admirable.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2970,7 +2970,7 @@
    "id": "EVENT1/FIE_C_04@0424E",
    "kind": "line",
    "jp": "こっちこそ、閑谷から聞いて\n驚いたよ　藤那が命がけで\nオレを守ってくれたんだってね{wait}",
-   "en": "Same here, Fujina. Kanya told me\nyou risked your life to protect\nme. I was stunned.{wait}",
+   "en": "I should be thanking\nyou, Fujina.{wait}Kanya told me you risked\nyour life to protect\nme. I was stunned.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3075,7 +3075,7 @@
    "id": "EVENT1/FIE_C_04@04479",
    "kind": "line",
    "jp": "これはまた、ずいぶん唐突だな\nそういう九峪は、あたしに\nどんな答えを望んでる？{wait}",
-   "en": "My, that's awfully sudden. And\nwhat answer are you hoping I'll\ngive, Kutani?{wait}",
+   "en": "Well, that's awfully sudden.\nAnd what answer are you\nhoping I'll give, Kutani?{wait}",
    "spk": "06:005A"
   },
   {
@@ -3425,7 +3425,7 @@
    "id": "EVENT1/FIE_C_04@04BBC",
    "kind": "line",
    "jp": "ああ、なぜか仙界にいたら\n強くなってたんだ{wait}",
-   "en": "Yeah, somehow I got stronger\nwhile I was in the Immortal\nRealm.{wait}",
+   "en": "Yeah, somehow my tolerance\nwent up while I was\nin the Immortal Realm.{wait}",
    "spk": "06:0057"
   },
   {
@@ -3551,14 +3551,14 @@
    "id": "EVENT1/FIE_C_04@04E0F",
    "kind": "line",
    "jp": "ははは、藤那らしいね{wait}",
-   "en": "Hahaha, that's just like you,\nFujina.{wait}",
+   "en": "Hahaha, that's so Fujina.{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT1/FIE_C_04@04E28",
    "kind": "line",
    "jp": "藤那らしいか……\nあたしらしいって、九峪に\n決められたくないね{wait}",
-   "en": "\"Just like Fujina,\" huh... I\ndon't need you deciding what I'm\nlike, Kutani.{wait}",
+   "en": "\"So Fujina,\" huh... I\ndon't need you deciding\nwhat I'm like, Kutani.{wait}",
    "spk": "06:005C"
   },
   {
@@ -4384,7 +4384,7 @@
    "id": "EVENT1/FIE_C_04@05F79",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "What?{wait}",
+   "en": "Huh? The what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -4720,7 +4720,7 @@
    "id": "EVENT1/FIE_C_04@065C8",
    "kind": "line",
    "jp": "まあ九峪、しっかり頼んだぞ{wait}",
-   "en": "Well, I'm counting on you,\nKutani.{wait}",
+   "en": "Still, Kutani...\nI'm counting on you.{wait}",
    "spk": "06:005A"
   },
   {
@@ -4937,7 +4937,7 @@
    "id": "EVENT1/FIE_C_04@069F8",
    "kind": "line",
    "jp": "藤那は甘えてるよ！\nそんなのでいいのか!?{wait}",
-   "en": "You're just wallowing, Fujina!\nAre you really okay with this!?{wait}",
+   "en": "You're just making\nexcuses, Fujina! Are you\nreally okay with this!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5000,7 +5000,7 @@
    "id": "EVENT1/FIE_C_04@06AF0",
    "kind": "line",
    "jp": "え、え、なあに？\nボクならいくらでもつきあうよ！{wait}",
-   "en": "Huh, huh, what is it? I'll keep\nyou company as long as you want!{wait}",
+   "en": "Huh? Wh-what is it? I'll keep\nyou company as long as you want!{wait}",
    "spk": "34:01A7"
   },
   {
@@ -5441,7 +5441,7 @@
    "id": "EVENT1/FIE_C_04@07431",
    "kind": "line",
    "jp": "……やはり、反省がたりんな{wait}",
-   "en": "...Clearly not sorry enough.{wait}",
+   "en": "...Clearly you haven't\nlearned your lesson.{wait}",
    "spk": "18:0132"
   },
   {
@@ -5742,7 +5742,7 @@
    "id": "EVENT1/FIE_C_04@07A0D",
    "kind": "line",
    "jp": "じゃあ、気をつけるんだぞ！{wait}",
-   "en": "Now, be careful, got it!?{wait}",
+   "en": "Now, watch it from\nnow on, got it!?{wait}",
    "spk": "06:005C"
   },
   {
@@ -5791,7 +5791,7 @@
    "id": "EVENT1/FIE_C_04@07AE7",
    "kind": "line",
    "jp": "誰が当たり散らしてるんだ！\nあたしは注意してるんだぞ！{wait}",
-   "en": "Who's taking anything out on\nanyone!? I'm giving him a\nwarning!{wait}",
+   "en": "Who's taking it out on anyone!?\nI'm just setting him straight!{wait}",
    "spk": "06:0058"
   },
   {

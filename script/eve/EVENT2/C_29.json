@@ -159,7 +159,7 @@
    "id": "EVENT2/C_29@0040D",
    "kind": "line",
    "jp": "おい、あとで\nちゃんと説明しろよ{wait}",
-   "en": "Hey, you'd better explain\nproperly later.{wait}",
+   "en": "Hey, you're telling me\nthe whole story later.{wait}",
    "spk": "13:010A"
   },
   {
@@ -187,7 +187,7 @@
    "id": "EVENT2/C_29@004C0",
    "kind": "line",
    "jp": "……そうか　じゃあ\n二人にお目付役を頼もうか{wait}",
-   "en": "...Got it. Then I'll ask you two\nto keep an eye on her.{wait}",
+   "en": "...Got it. Then I'll put you two\nin charge of looking after her.{wait}",
    "spk": "13:010A"
   },
   {
@@ -201,7 +201,7 @@
    "id": "EVENT2/C_29@00501",
    "kind": "line",
    "jp": "かまわないさ　天目が\nあまり無茶しないように\n見張ってやってくれよ{wait}",
-   "en": "Don't sweat it. Just keep an eye\non Tenmoku so she doesn't do\nanything too reckless.{wait}",
+   "en": "Don't sweat it. Just keep an\neye on Tenmoku so she doesn't\ndo anything too reckless.{wait}",
    "spk": "13:010A"
   },
   {
@@ -299,7 +299,7 @@
    "id": "EVENT2/C_29@0077C",
    "kind": "line",
    "jp": "王妃であるあたくしの母だけは\n逃げのびたのよ{wait}",
-   "en": "My mother, the queen, alone\nescaped.{wait}",
+   "en": "Only my mother, the\nqueen, managed to escape.{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -348,7 +348,7 @@
    "id": "EVENT2/C_29@008F0",
    "kind": "line",
    "jp": "次は東山、あなたの番よ！\n出面王家を滅ぼしたあなただけは\n絶対に許さない！{wait}",
-   "en": "Next it's your turn,\nHigashiyama!{wait}You destroyed the Izumo royal\nhouse, and you I will never\nforgive!{wait}",
+   "en": "Next it's your\nturn, Higashiyama!{wait}You destroyed the Izumo\nroyal house. You, I\nwill never forgive!{wait}",
    "spk": "25:FFFF"
   },
   {
@@ -390,7 +390,7 @@
    "id": "EVENT2/C_29@009F0",
    "kind": "line",
    "jp": "墓碑銘はわしが刻んでやる\n「最後の出面王族、ここに眠る」\n……とな{wait}",
-   "en": "No, I'll be the one carving the\ntombstone:{wait}\"Here lies the last of the Izumo\nroyals.\" ...Just like that.{wait}",
+   "en": "No, I'll be the one\ncarving the epitaph:{wait}\"Here lies the last of the\nIzumo royals.\" ...How's that?{wait}",
    "spk": "29:FFFF"
   },
   {
@@ -649,7 +649,7 @@
    "id": "EVENT2/C_29@00FBE",
    "kind": "line",
    "jp": "帰ったら勝利の舞いね！{wait}",
-   "en": "When we get back, I'll dance a\nvictory dance!{wait}",
+   "en": "When we get back, a\nvictory dance, then!{wait}",
    "spk": "08:007A"
   },
   {
@@ -670,7 +670,7 @@
    "id": "EVENT2/C_29@01015",
    "kind": "line",
    "jp": "だから、違うってばよ{wait}",
-   "en": "It's helmet STRAP! Who puts a\ndiaper on a helmet!?{wait}",
+   "en": "I'm telling you, it's\nhelmet STRAP! Who puts\na diaper on a helmet!?{wait}",
    "spk": "13:0111"
   },
   {

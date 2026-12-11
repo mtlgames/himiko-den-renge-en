@@ -670,7 +670,7 @@
    "id": "EVENT1/B_99@00F8F",
    "kind": "line",
    "jp": "九峪には見えないのか……\nでは、こうすれば{wait}",
-   "en": "You can't see it, Kutani...\nThen, like this.{wait}",
+   "en": "You cannot see it,\nKutani... Then, like this.{wait}",
    "spk": "0F:00E9"
   },
   {
@@ -691,7 +691,7 @@
    "id": "EVENT1/B_99@01023",
    "kind": "line",
    "jp": "これは……？\nずいぶんと古い死体だな\n完全にひからびている……{wait}",
-   "en": "What's this...? A very old\ncorpse. Completely dried out...{wait}",
+   "en": "What is this...? A very old\ncorpse. Completely dried out...{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -754,7 +754,7 @@
    "id": "EVENT1/B_99@01195",
    "kind": "line",
    "jp": "ここにも爆裂弾をしかけないとね{wait}",
-   "en": "We'll have to plant a blast bomb\nhere too.{wait}",
+   "en": "We'll have to plant a\nblast bomb here too.{wait}",
    "spk": "0F:00E9"
   },
   {
@@ -852,7 +852,7 @@
    "id": "EVENT1/B_99@0142F",
    "kind": "line",
    "jp": "清瑞、ここはオレに任せて\nおまえたちはみんなのもとへ帰れ{wait}",
-   "en": "Kiyomizu, leave this to me. You\nguys go back to the others.{wait}",
+   "en": "Kiyomizu, leave this to me.\nYou guys go back to the others.{wait}",
    "spk": "13:011C"
   },
   {

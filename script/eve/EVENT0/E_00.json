@@ -828,7 +828,7 @@
    "id": "EVENT0/E_00@0137A",
    "kind": "line",
    "jp": "おい、まさか、てめえ……{wait}",
-   "en": "Hey, don't tell me, you\nlittle...{wait}",
+   "en": "Hey, don't tell\nme... you didn't...{wait}",
    "spk": "13:010D"
   },
   {
@@ -842,7 +842,7 @@
    "id": "EVENT0/E_00@013B1",
    "kind": "line",
    "jp": "なんだとお、どういうことだ\nてめえええっっ！{wait}",
-   "en": "WHAT!? What's that supposed to\nmean, you little--!!{wait}",
+   "en": "WHAT!? What's that supposed\nto mean, you little--!!{wait}",
    "spk": "13:010F"
   },
   {
@@ -870,7 +870,7 @@
    "id": "EVENT0/E_00@0146B",
    "kind": "line",
    "jp": "だったら、耶麻台国が復興して\n火魅子が擁立できただけ\nよかったじゃないか～{wait}",
-   "en": "So at least Yamatai got restored\nand we crowned a Himiko. Isn't\nthat grea~t?{wait}",
+   "en": "So at least Yamatai got restored\nand we crowned a Himiko.\nIsn't that just greeeat?{wait}",
    "spk": "35:01B9"
   },
   {
@@ -975,7 +975,7 @@
    "id": "EVENT0/E_00@01679",
    "kind": "line",
    "jp": "あの……\n火魅子様から聞きました{wait}",
-   "en": "Um... I heard it from\nHimiko-sama.{wait}",
+   "en": "Um... I heard it\nfrom Himiko-sama.{wait}",
    "spk": "02:0024"
   },
   {
@@ -1150,7 +1150,7 @@
    "id": "EVENT0/E_00@01977",
    "kind": "line",
    "jp": "あの……\n火魅子さまから聞きました{wait}",
-   "en": "Um... I heard it from\nHimiko-sama.{wait}",
+   "en": "Um... I heard it\nfrom Himiko-sama.{wait}",
    "spk": "08:007F"
   },
   {
@@ -1325,7 +1325,7 @@
    "id": "EVENT0/E_00@01C77",
    "kind": "line",
    "jp": "あの……\n火魅子様から聞きました{wait}",
-   "en": "Um... I heard it from\nHimiko-sama.{wait}",
+   "en": "Um... I heard it\nfrom Himiko-sama.{wait}",
    "spk": "03:0045"
   },
   {
@@ -1381,7 +1381,7 @@
    "id": "EVENT0/E_00@01D70",
    "kind": "line",
    "jp": "いや……だったんです{wait}",
-   "en": "I... hated it.{wait}",
+   "en": "I... could not bear it.{wait}",
    "spk": "03:0042"
   },
   {
@@ -1507,7 +1507,7 @@
    "id": "EVENT0/E_00@01F88",
    "kind": "line",
    "jp": "……じつは\n火魅子様から聞いたのだが{wait}",
-   "en": "...Truth is, I heard it from\nHimiko-sama.{wait}",
+   "en": "...Truth is, I heard\nit from Himiko-sama.{wait}",
    "spk": "06:005C"
   },
   {
@@ -1682,7 +1682,7 @@
    "id": "EVENT0/E_00@0226A",
    "kind": "line",
    "jp": "……香蘭ね\n火魅子様に聞いたよ{wait}",
-   "en": "...Kouran hear it from\nHimiko-sama.{wait}",
+   "en": "...Kouran hear it\nfrom Himiko-sama.{wait}",
    "spk": "10:00F1"
   },
   {
@@ -1738,7 +1738,7 @@
    "id": "EVENT0/E_00@02359",
    "kind": "line",
    "jp": "自分のこと、いやね{wait}",
-   "en": "I hate myself.{wait}",
+   "en": "I not like myself.{wait}",
    "spk": "10:00F6"
   },
   {
@@ -1850,7 +1850,7 @@
    "id": "EVENT0/E_00@0255E",
    "kind": "line",
    "jp": "あの……\n火魅子様から聞きました{wait}",
-   "en": "Um... I heard it from\nHimiko-sama.{wait}",
+   "en": "Um... I heard it\nfrom Himiko-sama.{wait}",
    "spk": "36:01CF"
   },
   {
@@ -1997,7 +1997,7 @@
    "id": "EVENT0/E_00@027CD",
    "kind": "line",
    "jp": "……じつは\n火魅子様から聞いたのだが{wait}",
-   "en": "...In truth, I heard it from\nHimiko-sama.{wait}",
+   "en": "...In truth, I heard\nit from Himiko-sama.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2018,7 +2018,7 @@
    "id": "EVENT0/E_00@0282C",
    "kind": "line",
    "jp": "そう……か\n相変わらずどうしようも\nないやつだな{wait}",
-   "en": "I see... Hopeless as ever,\naren't you.{wait}",
+   "en": "I see... You are as\nhopeless as ever.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -2599,7 +2599,7 @@
    "id": "EVENT0/E_00@03234",
    "kind": "line",
    "jp": "あの……\n火魅子さまから聞きました{wait}",
-   "en": "Um... I heard it from\nHimiko-sama.{wait}",
+   "en": "Um... I heard it\nfrom Himiko-sama.{wait}",
    "spk": "0A:009B"
   },
   {
@@ -3320,7 +3320,7 @@
    "id": "EVENT0/E_00@03E47",
    "kind": "line",
    "jp": "嵩虎じゃないか\nどうして、ここに!?{wait}",
-   "en": "Takatora? What are you doing\nhere!?{wait}",
+   "en": "Takatora! What are\nyou doing here!?{wait}",
    "spk": "13:010E"
   },
   {
@@ -3467,7 +3467,7 @@
    "id": "EVENT0/E_00@0413E",
    "kind": "line",
    "jp": "そうじゃない\n火魅子の鈴に、さ{wait}",
-   "en": "Not like that. I mean Himiko's\nbell: the queen's bell.{wait}",
+   "en": "Not like that. I mean the\nHimiko's bell, the queen's.{wait}",
    "spk": "35:01B4"
   },
   {
@@ -4706,7 +4706,7 @@
    "id": "EVENT0/E_00@05CB0",
    "kind": "line",
    "jp": "……よかったの……こと……{wait}",
-   "en": "...Is... good... thing...{wait}",
+   "en": "...Is... good... for you...{wait}",
    "spk": "10:00F6"
   },
   {
@@ -4909,7 +4909,7 @@
    "id": "EVENT0/E_00@06010",
    "kind": "line",
    "jp": "……九峪さま！{wait}",
-   "en": "...Kutani-samaaa!{wait}",
+   "en": "...Kutani-sama!{wait}",
    "spk": "0B:00AC"
   },
   {
@@ -5266,7 +5266,7 @@
    "id": "EVENT0/E_00@0675B",
    "kind": "line",
    "jp": "鈴を捨てたら\n還れないじゃないか！\nなんてバカな奴なんだ……{wait}",
-   "en": "Throw away the bell and you\ncan't go back! What kind of\nidiot are you...{wait}",
+   "en": "Throw away the bell and\nyou can't go back! What\nkind of idiot are you...{wait}",
    "spk": "06:FFFF"
   },
   {
@@ -5357,7 +5357,7 @@
    "id": "EVENT0/E_00@06920",
    "kind": "line",
    "jp": "うち、嬉しい……{wait}",
-   "en": "Oh, I'm so happy...{wait}",
+   "en": "Aw, I'm so happy...{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -5371,7 +5371,7 @@
    "id": "EVENT0/E_00@06972",
    "kind": "line",
    "jp": "鈴を捨てたら……還れないぞ……\nなんて……バカな奴なんだ……{wait}",
-   "en": "If you throw away the bell...\nyou can't go back... What... an\nidiot you are...{wait}",
+   "en": "You threw away the bell...\nyou can't go back now...\nWhat... an idiot you are...{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -5560,7 +5560,7 @@
    "id": "EVENT0/E_00@06E16",
    "kind": "line",
    "jp": "ああ、踏ん切りがついたのさ\nオレにはもう、なにもない！\nあるのは……{wait}",
-   "en": "Yeah, I've made up my\nmind. I've got nothing\nleft! All I've got is...{wait}",
+   "en": "Yeah, I've made up my mind.\nThere's nothing else for\nme now! All I've got is...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5595,7 +5595,7 @@
    "id": "EVENT0/E_00@06ECE",
    "kind": "line",
    "jp": "でもオレの世界に戻ったら\nいつか音羽さんがオレの中から\n消えていきそうで恐かったんだ{wait}",
-   "en": "But if I went back to my\nworld...{wait}I was scared that someday you'd\nfade away from inside me,\nOtoha-san.{wait}",
+   "en": "But if I went back\nto my world...{wait}I was scared that someday you'd\nfade from my heart, Otoha-san.{wait}",
    "spk": "13:FFFF"
   },
   {

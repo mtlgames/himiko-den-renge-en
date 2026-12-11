@@ -149,7 +149,7 @@
    "id": "EVENT2/FIE_C_05@00731",
    "kind": "line",
    "jp": "もう\nお願いかなたから、ないね{wait}",
-   "en": "Already... wish come\ntrue, so no more.{wait}",
+   "en": "My wish already come\ntrue, so no more.{wait}",
    "spk": "10:00FB"
   },
   {
@@ -408,7 +408,7 @@
    "id": "EVENT2/FIE_C_05@00C86",
    "kind": "line",
    "jp": "そうだな\nでも本当の平和が来なければ\n心からは収穫を祝えないな{wait}",
-   "en": "Yeah. But until real peace\ncomes, nobody can celebrate the\nharvest from the heart.{wait}",
+   "en": "Yeah. But until real\npeace comes, we can't\nreally enjoy the harvest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -471,7 +471,7 @@
    "id": "EVENT2/FIE_C_05@00DEF",
    "kind": "line",
    "jp": "いいかい？\nくじを用意して、王様という字と\n数字をそれぞれに書く{wait}",
-   "en": "Okay, listen. You make lots, and\nwrite \"King\" on one and numbers\non the rest.{wait}",
+   "en": "Okay, listen. You make paper\nslips, and write \"King\" on\none and numbers on the rest.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -485,7 +485,7 @@
    "id": "EVENT2/FIE_C_05@00E31",
    "kind": "line",
    "jp": "それからその場にいる人たちで\nくじを引き合うんだ{wait}",
-   "en": "Then everyone there draws a lot.{wait}",
+   "en": "Then everyone\nthere draws a slip.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -688,7 +688,7 @@
    "id": "EVENT2/FIE_C_05@015DA",
    "kind": "line",
    "jp": "さあ、今日は思い切り羽を伸ばそう{wait}",
-   "en": "Alright, today let's really kick\nback and relax.{wait}",
+   "en": "Alright, today let's\nreally spread our wings.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1598,7 +1598,7 @@
    "id": "EVENT2/FIE_C_05@025F3",
    "kind": "line",
    "jp": "それは地獄耳と千里眼だな……{wait}",
-   "en": "That's \"eagle eyes\" and \"big\nears\" mashed together...{wait}",
+   "en": "That's \"eagle eyes\" and \"all\nears\" mashed together...{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1836,14 +1836,14 @@
    "id": "EVENT2/FIE_C_05@029AE",
    "kind": "line",
    "jp": "九峪様、今はいくさの最中ね\n得にも薬にもならない野草摘みは\n無駄でないか？{wait}",
-   "en": "Kutani-sama, now we are in\nmiddle of war.{wait}Picking plants that do\nno gain and no good...\nthat is waste, no?{wait}",
+   "en": "Kutani-sama, now we\nare in middle of war.{wait}Picking plants that do\nno gain and no good...\nthat is waste, no?{wait}",
    "spk": "10:00EB"
   },
   {
    "id": "EVENT2/FIE_C_05@029E9",
    "kind": "line",
    "jp": "……そりゃ、毒にも薬にもだよ{wait}",
-   "en": "...It's \"neither harm nor good,\"\nKouran.{wait}",
+   "en": "...It's \"no harm and\nno good,\" Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2375,7 +2375,7 @@
    "id": "EVENT2/FIE_C_05@032E9",
    "kind": "line",
    "jp": "頼もしいね\nオレはがんばり屋の香蘭が好きさ{wait}",
-   "en": "That's the spirit. I like how\nhard you work, Kouran.{wait}",
+   "en": "That's the spirit. I like you\nwhen you work hard, Kouran.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2480,7 +2480,7 @@
    "id": "EVENT2/FIE_C_05@03443",
    "kind": "line",
    "jp": "砥部のことが好き{wait}",
-   "en": "like Tobe.{wait}",
+   "en": "...like Tobe.{wait}",
    "spk": "10:00EF"
   },
   {
@@ -2536,7 +2536,7 @@
    "id": "EVENT2/FIE_C_05@03535",
    "kind": "line",
    "jp": "そうか{wait}",
-   "en": "I see.{wait}",
+   "en": "Okay.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -2613,7 +2613,7 @@
    "id": "EVENT2/FIE_C_05@036CC",
    "kind": "line",
    "jp": "九峪様、ちょどいい\n外は雨、香蘭、ヒマをもてなしてた{wait}",
-   "en": "Kutani-sama, good timing!\nOutside is rain. Kouran have\ntime on hands, too many hands.{wait}",
+   "en": "Kutani-sama, good timing!\nOutside is rain. Kouran\nhave too much time on hand.{wait}",
    "spk": "10:00F9"
   },
   {
@@ -3089,7 +3089,7 @@
    "id": "EVENT2/FIE_C_05@04010",
    "kind": "line",
    "jp": "ま、待て香蘭！\nオレはいいから\n他の女王候補にやってやれ！{wait}",
-   "en": "W-wait, Kouran! I'm fine! Go do\nit for the other queen\ncandidates!{wait}",
+   "en": "W-wait, Kouran! I'm\nfine! Go do it for the\nother queen candidates!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3110,7 +3110,7 @@
    "id": "EVENT2/FIE_C_05@040A0",
    "kind": "line",
    "jp": "九峪様、やさしね\n他の女王候補思いやる\nでも九峪様一番ね！{wait}",
-   "en": "Kutani-sama so kind. You care\nfor other queen candidates. But\nKutani-sama go first!{wait}",
+   "en": "Kutani-sama so kind. You care\nfor other queen candidates.\nBut Kutani-sama go first!{wait}",
    "spk": "10:00FF"
   },
   {
@@ -3215,14 +3215,14 @@
    "id": "EVENT2/FIE_C_05@042C1",
    "kind": "line",
    "jp": "そっ、それだけは勘弁してほし！\n香蘭、二千年の歴史と伝統の\n大技だけは、もう味わいたくないね{wait}",
-   "en": "N-no, anything but that!{wait}Two thousand years of history\nand tradition, that big\ntechnique...{wait}Kouran never want taste it\nagain!{wait}",
+   "en": "N-no, anything but that!{wait}Two thousand years of\nhistory and tradition,\nthat special move...{wait}Kouran never want\ntaste it again!{wait}",
    "spk": "10:00ED"
   },
   {
    "id": "EVENT2/FIE_C_05@04306",
    "kind": "line",
    "jp": "二千年の歴史と伝統の大技？\nどんなんだよ？{wait}",
-   "en": "A big technique with two\nthousand years of history and\ntradition? What's that?{wait}",
+   "en": "A special move with two\nthousand years of history\nand tradition? Like what?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3425,14 +3425,14 @@
    "id": "EVENT2/FIE_C_05@04701",
    "kind": "line",
    "jp": "香蘭、キョド料理作る\n九峪様、食べる！{wait}",
-   "en": "Kouran make lo-cal cooking!\nKutani-sama, you eat!{wait}",
+   "en": "Kouran make lo-cal dish!\nKutani-sama, you eat!{wait}",
    "spk": "10:00FF"
   },
   {
    "id": "EVENT2/FIE_C_05@04728",
    "kind": "line",
    "jp": "キョド？\nああ、郷土料理ね{wait}",
-   "en": "Low-cal? Oh, you mean local\ncooking.{wait}",
+   "en": "Low-cal? Oh, you\nmean a local dish.{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -3446,7 +3446,7 @@
    "id": "EVENT2/FIE_C_05@0476A",
    "kind": "choice",
    "jp": "ラーメンは激辛が一番だね\n……まっかっかのラーメンだな\nオレより他の女王に食わせてやろう",
-   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed the other queens, not me",
+   "en": "Ramen's best super spicy!\n...That's some red, red ramen\nFeed the other queen candidates",
    "wide": "0-4,7,10-11,13-26,28-31,33-34,36,38-43"
   },
   {
@@ -4069,7 +4069,7 @@
    "id": "EVENT2/FIE_C_05@0547E",
    "kind": "line",
    "jp": "でも、九峪様も行くって言った！\n香蘭だけ責めるの卑怯！{wait}",
-   "en": "But Kutani-sama also say he go!\nBlame only Kouran, that is\ndirty!{wait}",
+   "en": "But Kutani-sama say\n\"let's go\" too! Blame only\nKouran, that is dirty!{wait}",
    "spk": "10:00F1"
   },
   {
@@ -4468,7 +4468,7 @@
    "id": "EVENT2/FIE_C_05@05CB1",
    "kind": "line",
    "jp": "うん、ふとてる嵩虎に聞いた\n嵩虎がんばて、食べるの我慢してる\nでも香蘭は食べたいね{wait}",
-   "en": "Yes, I asked\nTakatora, who is fat.{wait}Takatora try hard,\nhold back from eating.\nBut Kouran want eat.{wait}",
+   "en": "Yes, I ask fat Takatora.{wait}Takatora try hard,\nhold back from eating.\nBut Kouran want eat.{wait}",
    "spk": "10:00EE"
   },
   {
@@ -4923,7 +4923,7 @@
    "id": "EVENT2/FIE_C_05@06633",
    "kind": "line",
    "jp": "なぜ、そこだけ\nすらすらと話せるんだぁ～{wait}",
-   "en": "Why can you talk so smoothly for\njust THAT parrrt!?{wait}",
+   "en": "Why can you say THAT\nline perfectly smooth!?{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -5028,7 +5028,7 @@
    "id": "EVENT2/FIE_C_05@068E7",
    "kind": "line",
    "jp": "いいえ、そんなことより\n早く元気をお出しなさい{wait}",
-   "en": "No, never mind that. Hurry and\ncheer up.{wait}",
+   "en": "No, never mind that. Now,\nlet me see you smile again.{wait}",
    "spk": "11:0101"
   },
   {

@@ -149,6 +149,7 @@ be in the English, and nothing from the Avoid column may be.
 | 奴狼 | Doro | | | |
 | 相馬 | Soma | | | |
 | 蛇渇 | Jakatsu | | Kukone general | Dakatsu |
+| 回青 | Kaisei | | name plate カイセイ (gfx/names.tsv 42) | |
 | 趙次郎 | Chojiro | | | |
 | 平八郎 | Heihachiro | | | |
 | 鋼雷 | Korai | | | |

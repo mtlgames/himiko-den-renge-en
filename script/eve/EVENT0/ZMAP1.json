@@ -142,7 +142,7 @@
    "id": "EVENT0/ZMAP1@006E2",
    "kind": "line",
    "jp": "さっさと帰らないと、殺すぞ！{wait}",
-   "en": "Leave now, or I'll kill you!{wait}",
+   "en": "Leave now, or I will kill you!{wait}",
    "spk": "04:00CE"
   },
   {
@@ -555,7 +555,7 @@
    "id": "EVENT0/ZMAP1@00E84",
    "kind": "line",
    "jp": "はあ……{wait}",
-   "en": "Um... okay...{wait}",
+   "en": "Er... very well...{wait}",
    "spk": "15:0126"
   },
   {
@@ -786,7 +786,7 @@
    "id": "EVENT0/ZMAP1@01335",
    "kind": "line",
    "jp": "つまり準備をしている状態\nというわけだ{wait}",
-   "en": "In other words, it shows they're\ngetting ready.{wait}",
+   "en": "In other words, it shows\nthey are getting ready.{wait}",
    "spk": "0D:FFFF"
   },
   {
@@ -821,7 +821,7 @@
    "id": "EVENT0/ZMAP1@01406",
    "kind": "line",
    "jp": "得意な敵と戦えば有利だが\n苦手な敵と戦うことになれば\n損害は大きくなるだろう{wait}",
-   "en": "Fight a foe you're strong\nagainst and you have the edge. A\nbad matchup costs you dearly.{wait}",
+   "en": "Fight a foe you are strong\nagainst and you have the edge.\nA bad matchup costs you dearly.{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -1157,14 +1157,14 @@
    "id": "EVENT0/ZMAP1@01B9E",
    "kind": "line",
    "jp": "なんだって？{wait}",
-   "en": "What?{wait}",
+   "en": "Huh? The what?{wait}",
    "spk": "13:0114"
   },
   {
    "id": "EVENT0/ZMAP1@01BB3",
    "kind": "line",
    "jp": "ほほお\nわしの気配に気づくとは{wait}",
-   "en": "Hoho... So you sensed my\npresence.{wait}",
+   "en": "Hoho... So you\nsensed my presence.{wait}",
    "spk": "04:FFFF"
   },
   {
@@ -1451,7 +1451,7 @@
    "id": "EVENT0/ZMAP1@02316",
    "kind": "line",
    "jp": "ここまでくれば安全です{wait}",
-   "en": "We're safe now that we've come\nthis far.{wait}",
+   "en": "We're safe now that\nwe've come this far.{wait}",
    "spk": "04:FFFF"
   },
   {
@@ -1780,7 +1780,7 @@
    "id": "EVENT0/ZMAP1@02986",
    "kind": "line",
    "jp": "そんな昔のことは忘れたな\n今のわしは山人の里の村長だ\nこの村と仲間を守る義務がある{wait}",
-   "en": "I've long forgotten those days.\nNow I'm chief of this hill\nvillage.{wait}It's my duty to protect this\nvillage and its people.{wait}",
+   "en": "I've long forgotten those days.\nNow I'm chief of the hill folk.{wait}It's my duty to protect this\nvillage and my comrades.{wait}",
    "spk": "3D:01EB"
   },
   {
@@ -2256,7 +2256,7 @@
    "id": "EVENT0/ZMAP1@033D1",
    "kind": "line",
    "jp": "わかりました、九峪様\nわたしもお手伝いいたします{wait}",
-   "en": "Understood, Kutani-sama. I'll\nhelp you too.{wait}",
+   "en": "All right, Kutani-sama.\nI'll help you as well.{wait}",
    "spk": "02:002D"
   },
   {
@@ -2578,7 +2578,7 @@
    "id": "EVENT0/ZMAP1@03A69",
    "kind": "line",
    "jp": "大丈夫だよ\nオレが戦ってるんだぜ！{wait}",
-   "en": "Don't worry. Even I'm fighting!{wait}",
+   "en": "Don't worry. Hey, I'm out\nthere fighting, aren't I!{wait}",
    "spk": "13:0117"
   },
   {
@@ -2634,7 +2634,7 @@
    "id": "EVENT0/ZMAP1@03C2F",
    "kind": "line",
    "jp": "お初にお目にかかります\n城主様にはご機嫌麗しく\n恐悦至極に存じまする{wait}",
-   "en": "It is an honor to meet you. We\nare overjoyed to find your\nlordship in such fine spirits.{wait}",
+   "en": "It is an honor to meet you.\nWe are overjoyed to find your\nlordship in such fine spirits.{wait}",
    "spk": "37:01D8"
   },
   {
@@ -2725,7 +2725,7 @@
    "id": "EVENT0/ZMAP1@03F00",
    "kind": "line",
    "jp": "蛇渇様……そのお怪我は？\nまさか、そやつらに？{wait}",
-   "en": "Jakatsu-sama... That wound?\nDon't tell me they did that?{wait}",
+   "en": "Jakatsu-sama... That\nwound? Don't tell me\nthey did that to you!?{wait}",
    "spk": "40:01F1"
   },
   {
@@ -2858,7 +2858,7 @@
    "id": "EVENT0/ZMAP1@041E6",
    "kind": "line",
    "jp": "い、いきなりなにをするんだ{wait}",
-   "en": "Wh-what do you think you're\ndoing!?{wait}",
+   "en": "Wh-what do you\nthink you're doing!?{wait}",
    "spk": "04:FFFF"
   },
   {
@@ -2900,7 +2900,7 @@
    "id": "EVENT0/ZMAP1@042DE",
    "kind": "line",
    "jp": "耶麻台国の復興？\nそれじゃあ\n狗根国の手下じゃないんだな{wait}",
-   "en": "Restore Yamatai? Then you're not\nKukone's lackeys.{wait}",
+   "en": "Restore Yamatai? Then\nyou're not Kukone's lackeys.{wait}",
    "spk": "04:020A"
   },
   {
@@ -3159,7 +3159,7 @@
    "id": "EVENT0/ZMAP1@048B6",
    "kind": "line",
    "jp": "危ないところを\nありがとうございました{wait}",
-   "en": "Thank you for saving us from\nthat peril.{wait}",
+   "en": "Thank you so much for saving\nus. That was a close call.{wait}",
    "spk": "08:0077"
   },
   {
@@ -3180,7 +3180,7 @@
    "id": "EVENT0/ZMAP1@04932",
    "kind": "line",
    "jp": "一年ほど前、わたしを育ててくれた\n旅芸人一座の座長がここの城主に\n殺されてしまったのです{wait}",
-   "en": "About a year ago, the lord here\nkilled the head of the traveling\ntroupe who raised me.{wait}",
+   "en": "About a year ago, the lord here\nkilled the head of our traveling\ntroupe, the one who raised me.{wait}",
    "spk": "08:007C"
   },
   {
@@ -3530,7 +3530,7 @@
    "id": "EVENT0/ZMAP1@0505B",
    "kind": "line",
    "jp": "用があるから呼んだんだ{wait}",
-   "en": "I called you because I want\nsomething.{wait}",
+   "en": "Why else would I call you?{wait}",
    "spk": "0D:00CE"
   },
   {
@@ -4293,7 +4293,7 @@
    "id": "EVENT0/ZMAP1@05EE2",
    "kind": "line",
    "jp": "この作り、このデザイン\n当時の技術の粋を集めて作られた\n究極の一品にちがいない{wait}",
-   "en": "The craftsmanship, the design...{wait}Surely the ultimate\npiece, made with the\nfinest skill of its day.{wait}",
+   "en": "The craftsmanship, the design...{wait}Surely it's the ultimate\npiece, made with the\nfinest skill of its day.{wait}",
    "spk": "3C:FFFF"
   },
   {
@@ -4349,7 +4349,7 @@
    "id": "EVENT0/ZMAP1@05FBF",
    "kind": "line",
    "jp": "変なものぉ!?\nなんだよ、それ？{wait}",
-   "en": "Something weird!? What's that\nsupposed to mean?{wait}",
+   "en": "Something weird!? What's\nthat supposed to mean?{wait}",
    "spk": "13:010C"
   },
   {

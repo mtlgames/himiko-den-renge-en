@@ -143,7 +143,7 @@
    "id": "EVENT0/OMAKE_09@004E2",
    "kind": "line",
    "jp": "九峪様、ひっど～い！{wait}",
-   "en": "Kutani-sama, you meanie!{wait}",
+   "en": "Kutani-sama, you meeean!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -213,7 +213,7 @@
    "id": "EVENT0/OMAKE_09@00913",
    "kind": "line",
    "jp": "いやー\nこのあいだ\nひどい目に会いましてねぇ～{wait}",
-   "en": "Well, y'see, the other day I had\na real awful time of iiit.{wait}",
+   "en": "Well, y'see, the other day I had\na real awful time, I tell yaaa.{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -297,7 +297,7 @@
    "id": "EVENT0/OMAKE_09@00AD8",
    "kind": "line",
    "jp": "なんや、バイオレンスな展開やね{wait}",
-   "en": "Whoa, now that's a violent turn\nof events.{wait}",
+   "en": "Whoa, now ain't that a\nviolent turn of events.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -346,7 +346,7 @@
    "id": "EVENT0/OMAKE_09@00C04",
    "kind": "line",
    "jp": "あほか！\nそんなん、わかりそうなもんやがな\nもう少し気ぃ、つけんとぉ{wait}",
-   "en": "Are ya stupid!? Anybody coulda\nfigured that out! Ya gotta be\nmore careful, y'know.{wait}",
+   "en": "Ya dummy! Anybody coulda\nfigured that out! Ya gotta\nbe more careful, y'know.{wait}",
    "spk": "36:FFFF"
   },
   {
@@ -409,7 +409,7 @@
    "id": "EVENT0/OMAKE_09@00E36",
    "kind": "line",
    "jp": "え～、見てわかりませんか？\n合コンですよ、ご・う・こ・ん！{wait}",
-   "en": "Huh? Can't you tell? It's a\ndouble! D-O-U-B-L-E!{wait}",
+   "en": "Huh? Can't you tell? It's\na double! D-O-U-B-L-E!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -423,21 +423,21 @@
    "id": "EVENT0/OMAKE_09@00E8B",
    "kind": "line",
    "jp": "え～、合コンじゃないですか\n「合同コント」{wait}",
-   "en": "Huh? Sure it's a double. A\n\"double skit\"!{wait}",
+   "en": "Huh? Sure it's a\ndouble. A \"double act\"!{wait}",
    "spk": "01:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@00ED9",
    "kind": "line",
    "jp": "ご、合同コント？\n上乃のいってた合コンって\nそのことだったのか？{wait}",
-   "en": "A d-double skit? That's the\n\"double\" you were talking about,\nAgano?{wait}",
+   "en": "A d-double act? That's\nthe \"double\" you were\ntalking about, Agano?{wait}",
    "spk": "13:FFFF"
   },
   {
    "id": "EVENT0/OMAKE_09@00F01",
    "kind": "line",
    "jp": "（それに今のは\n　コントじゃなくて漫才だろが）{wait}",
-   "en": "(Besides, that wasn't a skit.\nThat was a comedy-duo routine.){wait}",
+   "en": "(Besides, an act? That was\njust her saying dumb stuff\nand Tadami yelling at her.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -535,7 +535,7 @@
    "id": "EVENT0/OMAKE_09@0118B",
    "kind": "line",
    "jp": "えっ!!{wait}",
-   "en": "Huh!!{wait}",
+   "en": "Wha--!!{wait}",
    "spk": "01:FFFF"
   },
   {
@@ -591,14 +591,14 @@
    "id": "EVENT0/OMAKE_09@014E9.2",
    "kind": "choice",
    "jp": "とりあえずおごる",
-   "en": "Treat her, for now",
+   "en": "Just treat her",
    "wide": "0-7"
   },
   {
    "id": "EVENT0/OMAKE_09@0155D",
    "kind": "line",
    "jp": "ようし\nじゃオレも負けてられないな\n食べるぞ！{wait}",
-   "en": "Alright, then I can't lose\neither. Time to eat!{wait}",
+   "en": "Alright, then I can't let\nyou beat me. Time to eat!{wait}",
    "spk": "13:FFFF"
   },
   {
@@ -633,7 +633,7 @@
    "id": "EVENT0/OMAKE_09@016A2",
    "kind": "line",
    "jp": "すみませんがお連れの方ですか？{wait}",
-   "en": "Excuse me, are you with that\ncustomer?{wait}",
+   "en": "Excuse me, are you with the\nyoung lady who just left?{wait}",
    "spk": "4A:FFFF"
   },
   {
@@ -745,7 +745,7 @@
    "id": "EVENT0/OMAKE_09@01941",
    "kind": "line",
    "jp": "ああ、まあね\n（やれやれ\n　なんとか機嫌がなおったぞ）{wait}",
-   "en": "Yeah, well...\n(Phew... Looks like I managed to\ncheer her up.){wait}",
+   "en": "Yeah, well... (Phew... Looks\nlike I managed to cheer her up.){wait}",
    "spk": "13:FFFF"
   },
   {
@@ -1144,7 +1144,7 @@
    "id": "EVENT0/OMAKE_09@02F8D",
    "kind": "line",
    "jp": "それもそっか\nじゃあ、津波もおさまったし……\nさあ、続きしよ！{wait}",
-   "en": "Guess so! Okay, the tsunami's\nover... so let's keep going!{wait}",
+   "en": "Guess so! Okay, the\ntsunami's over... so\nlet's get back to digging!{wait}",
    "spk": "01:FFFF"
   },
   {
