@@ -133,3 +133,16 @@ The key is `h*31 + byte mod 2^32` over the buffer bytes (= `insert.eve_line_byte
 put the line; identical lines share a key. Session 60: the 282-scene tour with the probe showed 4,777 / 37,827
 lines (the scenes stop after ~3000 frames of script and take one branch per run). Choices (op 87/C0) and printf
 are not in the line buffers and not in `strings.tsv`.
+
+**Line walker** (`tools/lua/probe_walk.lua`, driven by `tools/cover.py walk`): DWELL frames after each new line it
+sets the interpreter's script pointer to the next op-85 start whose key is not in SEEN (`cover.py seen`, rebuilt at
+the start of every `walk`), so one run per EVE file shows every line it has; ~80-85 frames a line (council N-files
+~140). `cover.py walk` runs one warp per file with unseen lines (`work/qa/cover/walk_<folder>_<file>`, skipped once
+the dir exists), `--jobs 3`, until `--budget` frames are started; `cover.py walks` summarises the runs (`NOFILE`, no
+`end`, `text 0` = a run to fix). Session 61: 4,777 -> 35,623 lines. Findings:
+- A head the warp patched (`s0x..` pokes, e_00_h*) matches no signature: the probe then tries every file's targets.
+- FIE_C_nn at turn 5 ends at once when the file has no turn-5 talk (07, 09-12: evevars.py), the map goes idle and the
+  pointer writes never run (re-arming ZMAP state 8 did not help); `cover.WALK_POKE` starts them at v3.1=4. Turn 6
+  of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead. FIE_C_10 at turn 4 also handed over (20 lines, 0 jumps).
+- N3 returns to the map at once (no line, even unwalked): its first op tests v0.94 == 1 (then v0.60, v0.61, v0.50).
+- `WALKFILE EVENT1/B_08.EVE` on a stale buffer before the warp is a false match (its few targets fit leftover RAM).

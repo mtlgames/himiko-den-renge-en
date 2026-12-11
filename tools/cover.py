@@ -118,6 +118,109 @@ def cmd_files(_):
     print(f"total\t{sum(hit.values())}/{sum(tot.values())}")
 
 
+SEEN = COVER / "seen.txt"
+
+
+def cmd_seen(_):
+    """work/qa/cover/seen.txt: every key some run's log.txt shows, for probe_walk.lua's SEEN."""
+    s = shown()
+    SEEN.write_text("".join(f"{k:08X}\n" for k in sorted(s)), encoding="utf-8")
+    print(f"{len(s)} keys -> {SEEN}")
+    return s
+
+
+def walk_plan(seen):
+    """[(file, scene, unseen keys)] for every EVE file with unseen lines that has a scene and walker targets."""
+    import csv
+    scenes = list(csv.DictReader((ROOT / "tools/debug/scenes.tsv").open(encoding="utf-8"), delimiter="\t"))
+    targets = {ln.split()[2].rsplit(".", 1)[0] for ln in (COVER / "targets.txt").read_text(encoding="utf-8").splitlines()
+               if ln.startswith("F ")}
+    keys = {}
+    for i, k in (r.split("\t") for r in STRINGS.read_text(encoding="utf-8").splitlines()):
+        keys.setdefault(i.split("@")[0], set()).add(int(k, 16))
+    out = []
+    for f, ks in keys.items():
+        un = ks - seen
+        if not un:
+            continue
+        folder, stem = f.split("/")
+        sc = [r for r in scenes if r["eve"] == stem and f"EVENT{r['folder']}" == folder]
+        if f not in targets or not sc:
+            out.append((f, None, un))
+            continue
+        sc.sort(key=lambda r: not r["scene"].startswith(stem.lower()))   # zmap1_0, not tact_tut_menu
+        out.append((f, sc[0], un))
+    return out
+
+
+# Per-file POKE for the walker where the scene's own start shows nothing: FIE_C_nn talks at the scenes' turn 5 end at
+# once when the file has no turn-5 talk (tools/debug/evevars.py), the map goes idle and the walker's jumps never run;
+# turn 4 starts a talk in every FIE_C file. (Turn 6 of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead.)
+WALK_POKE = {f"EVENT{d}/FIE_C_{n}": "v3.1=4" for d in (1, 2) for n in ("07", "09", "10", "11", "12")}
+
+
+def cmd_walk(a):
+    """Run probe_walk.lua once per EVE file with unseen lines, `--jobs` at a time, until `--budget` frames are
+    started; a file whose output dir walk_<file> already exists is skipped (re-run `walk` after a batch)."""
+    import concurrent.futures as cf
+    seen = cmd_seen(None)
+    plan = sorted(walk_plan(seen), key=lambda p: p[0])
+    todo, frames, claimed = [], 0, set()
+    for f, sc, un in plan:
+        name = "walk_" + f.replace("/", "_")
+        if sc is None:
+            print(f"  no scene/targets: {f} ({len(un)} unseen)")
+            continue
+        if (COVER / name).exists() and not a.redo:
+            continue
+        if len(un & claimed) * 2 > len(un):
+            continue   # mostly the same lines as a file already in this batch (EVENT1/EVENT2 copies)
+        n = int(sc["frames"]) + a.per_line * len(un)
+        if todo and frames + n > a.budget:
+            break
+        todo.append((f, sc["scene"], name, n, len(un)))
+        frames += n
+        claimed |= un
+    print(f"{len(todo)} runs, {frames} frames")
+    for t in todo:
+        print("  ", *t)
+    if a.dry:
+        return 0
+    tg, sn = (COVER / "targets.txt").as_posix(), SEEN.as_posix()
+
+    def run(t):
+        f, scene, name, n, _ = t
+        cmd = [sys.executable, "-X", "utf8", str(ROOT / "tools/debug/warp.py"), scene, "--build", "--root", "cover",
+               "--as", name, "--probe", "tools/lua/probe_walk.lua", "--var", f"TARGETS='{tg}'", "--var",
+               f"SEEN='{sn}'", "--frames", str(n), "--shot-every", "3000"]
+        if f in WALK_POKE:
+            cmd += ["--var", f"POKE='{WALK_POKE[f]}'"]   # after the scene's own POKE: this one wins
+        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        return f, r.returncode
+
+    with cf.ThreadPoolExecutor(a.jobs) as ex:
+        for f, rc in ex.map(run, todo):
+            print(f"{f}\texit {rc}", flush=True)
+    return 0
+
+
+def cmd_walks(_):
+    """One line per walk_* run: new keys logged, jumps, whether the file was recognised and walked to its end."""
+    import re
+    for d in sorted(p for p in COVER.glob("walk_*") if p.is_dir()):
+        log = d / "log.txt"
+        if not log.is_file():
+            print(f"{d.name}\tno log")
+            continue
+        t = log.read_text(encoding="utf-8", errors="replace")
+        end = re.search(r"^WALKEND \S+ f(\d+)", t, re.M)
+        last = re.findall(r"^WALK \S+ (\d+/\d+)", t, re.M)
+        fin = re.search(r"^final frame (\d+)", t, re.M)
+        print(f"{d.name}\ttext {len(re.findall(r'^TEXT ', t, re.M))}\tjumps {len(last)}"
+              f"\t{'file' if 'WALKFILE' in t else 'NOFILE'}\t{'end f' + end.group(1) if end else 'last ' + (last[-1] if last else '-')}"
+              f"\t{'final ' + fin.group(1) if fin else 'NO FINAL'}")
+
+
 def cmd_report(a):
     args = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/textcover.py"), str(COVER), str(STRINGS)]
     if WAIVE.is_file():
@@ -137,6 +240,15 @@ def main():
     sub.add_parser("strings").set_defaults(fn=cmd_strings)
     sub.add_parser("files").set_defaults(fn=cmd_files)
     sub.add_parser("targets").set_defaults(fn=cmd_targets)
+    sub.add_parser("seen").set_defaults(fn=lambda a: cmd_seen(a) and 0)
+    sub.add_parser("walks").set_defaults(fn=cmd_walks)
+    p = sub.add_parser("walk")
+    p.add_argument("--jobs", type=int, default=3)
+    p.add_argument("--budget", type=int, default=450000, help="frames started per batch")
+    p.add_argument("--per-line", type=int, default=90)
+    p.add_argument("--dry", action="store_true")
+    p.add_argument("--redo", action="store_true", help="also files that already have a walk_ dir")
+    p.set_defaults(fn=cmd_walk)
     p = sub.add_parser("report")
     p.add_argument("--list", action="store_true")
     p.set_defaults(fn=cmd_report)

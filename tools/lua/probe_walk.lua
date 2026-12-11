@@ -2,7 +2,7 @@
 -- forces the loaded EVE through its lines: DWELL frames after each new line shows, it sets the interpreter's script
 -- pointer to the next op-85 start (TARGETS, from `tools/cover.py targets`) whose bank string's key is unseen, so
 -- the next op run is that line, whatever branch the script was on. STALL frames with no new line: jump anyway.
---   --var "TARGETS='work/qa/cover/targets.txt'" [--var DWELL=8] [--var STALL=400]
+--   --var "TARGETS='work/qa/cover/targets.txt'" [--var "SEEN='work/qa/cover/seen.txt'"] [--var DWELL=8] [--var STALL=400]
 -- Log: `WALK <file> <i>/<n> f<frame>` per jump, `WALKFILE <file>` when a file is recognised, `WALKEND <file>`.
 local M = PCSX.getMemPtr()
 local function u8(a) return M[a % 0x200000] end
@@ -42,8 +42,19 @@ local function sig(base)
   return h
 end
 
-local INT = {{state = 0x8002D48C, buf = 0x8002D4A4}, {state = 0x8002E464, buf = 0x8002E47C}}
+local INT = {{state = 0x8002D48C, buf = 0x8002D4A4}, {state = 0x8002E464, buf = 0x8002E47C, zmap = true}}
+local ZSTATE = 0x800C8AE8
 local seen, FRAME = {}, 0
+-- SEEN (optional, `tools/cover.py seen`): keys shown by earlier runs, one hex key a line; the walker skips them.
+-- They are not logged again here (the earlier run's log.txt already counts them).
+local preseen = {}
+if SEEN then
+  for line in io.lines(SEEN) do
+    local k = tonumber(line, 16)
+    if k then preseen[k] = true end
+  end
+end
+local function done(k) return seen[k] or preseen[k] end
 for _, it in ipairs(INT) do it.last, it.sig, it.file, it.idx, it.due, it.quiet = nil, nil, nil, 0, nil, 0 end
 
 local function pick(base, s)
@@ -62,8 +73,13 @@ local function jump(it, base)
     it.idx = it.idx + 1
     local o = f.offs[it.idx]
     local k = key(base + (u8(base + o + 2) + u8(base + o + 3) * 256) * 2)
-    if not seen[k] then
+    if not done(k) then
       w32(it.state, base + o)
+      if it.zmap and u8(ZSTATE) == 3 then
+        -- a ZMAP-run script that ended (FIE_C_nn at a turn with no talk) left the map idle: re-arm the field-talk
+        -- run state as its loader does (docs/re/flow.md §ZMAP.BIN), so the interpreter runs from the new pointer
+        M[ZSTATE % 0x200000], M[0x800C8AF0 % 0x200000], M[0x800C8AF4 % 0x200000] = 8, 3, 0
+      end
       L.log(string.format("WALK %s %d/%d f%d", f.name, it.idx, #f.offs, FRAME))
       return
     end
@@ -82,8 +98,16 @@ L.on_frame(function()
         if it.file then L.log(string.format("WALKFILE %s f%d", it.file.name, FRAME))
         elseif files[s] then L.log(string.format("WALKSIG %08X %08X f%d: sig known, targets differ", base, s, FRAME))
         elseif DEBUG then L.log(string.format("WALKSIG %08X %08X f%d", base, s, FRAME)) end
-      elseif not it.file and files[s] and FRAME % 30 == 0 then
-        it.file = pick(base, s)   -- the head arrives first: the rest of the file may still be loading
+      elseif not it.file and FRAME % 30 == 0 then
+        -- the head arrives first: the rest of the file may still be loading. A head the warp patched (a scene's
+        -- s0x.. poke) matches no sig: then try every file's targets.
+        it.file = pick(base, s)
+        if not it.file and not files[s] then
+          for k in pairs(files) do
+            it.file = pick(base, k)
+            if it.file then break end
+          end
+        end
         if it.file then L.log(string.format("WALKFILE %s f%d", it.file.name, FRAME)) end
       end
       local h, n = key(it.buf)
@@ -97,7 +121,7 @@ L.on_frame(function()
       else
         it.quiet = it.quiet + 1
       end
-      if it.file and not it.ended and ((it.due and FRAME == it.due) or (it.idx > 0 and it.quiet > 0 and it.quiet % ST == 0)) then
+      if it.file and not it.ended and ((it.due and FRAME == it.due) or (it.quiet > 0 and it.quiet % ST == 0)) then
         jump(it, base)
       end
     end

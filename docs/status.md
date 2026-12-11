@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: inkbox on choice boxes, text coverage, s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,623 / 37,827 walked), s51 leftovers).
+- **Session 61 (phase 8):** **Line walker over every EVE file:** `probe_walk.lua` now takes SEEN (skips shown keys),
+  matches heads the warp patched, starts walking a file that never shows a first line; `cover.py seen|walk|walks`
+  (docs/re/flow.md §Text coverage, Line walker). 7 batches: **35,623 / 37,827** lines shown (was 4,777). Stopped
+  because Claude Code killed batch 7 for low host memory (0.2 GB of 15.5 GB free, with no emulator running: java,
+  qemu-system-x86_64 and Memory Compression held the most); run nothing until memory is back.
+  **Resume here:** (a) delete any `work/qa/cover/walk_*` dir that `cover.py walks` shows with `NO FINAL`, then
+  `cover.py walk --per-line 85 --budget 250000` in the foreground (batches under 10 min; 10 runs / 131k frames
+  left, EVENT2 copies); (b) redo the four that need care: N3 (add `"EVENT1/N3": "v0.94=1"` etc. to
+  `cover.WALK_POKE`, test first), FIE_C_10 (turn 4 hands over: try 6 or 7), N0 (760/1084: re-run, `--per-line
+  150`), N1 (428/459): delete their walk_ dirs and re-run; EVENT2 N0/N1/N3 likewise; (c) `cover.py report --list`,
+  waive the rest with reasons in docs/text_unshown.tsv; (d) choices (op 87/C0) and bin strings
+  (`probe_strings.lua`, --debugger). Then the s51 leftovers, phase-8 done-when, phase 9.
 - **Session 60 (phase 8):** (1) **inkbox done** (shots `docs/screenshots/phase8/inkbox_*.png`): council menu
   plates centred (25/24, 25/24, 5/5, 25/23, 27/26 px). The others are left-aligned by the game itself, matched
   against the original's shot of the same box: op-87 box (chr_04_1 v3.1=14, f11300) left 18 / right 15, original
