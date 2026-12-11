@@ -247,5 +247,9 @@ count, size and CLUT, file not larger). Done: the five game-over cards (GAMEOVER
   PUPPET HMK_EQP/HMK_NAI/HMK_PREZ and EVENT.BIN 枚 (session 52, D25; EVENT.BIN's block rewritten in place:
   `gfx.VLZ_EMBED`, romdiff span `gfx.vlz_spans`) (ZMAP/ETC.DAT 0x3060/0x10140/0x15C10 done session 51, D24: style a on 0x10140
   because inpainted style w grew the block past the original and ETC.DAT may not grow; style h = pixel font on a
-  textured ground, ground voted from mid-tone colours only). Still Japanese: OPENING0 disclaimer (check it is
-  reachable).
+  textured ground, ground voted from mid-tone colours only). OPENING0 disclaimer (entry 4 of the file's 6-word
+  offset table, VLZ3 320x240 at 0xDE1C, 本ソフトは開発中の為…): **unreachable, kept Japanese** (session 68). A
+  24,000-frame cold boot of the original with no input (logos, intro movie, title, attract loop) never shows it:
+  each shot diffed against the decoded block, the closest is a black frame (mean 3.56), while entry 3 (publisher
+  logos) matches its shots at 0.26 under the same test; New Game from the title (scene title_menu, toured) does not
+  show it either.

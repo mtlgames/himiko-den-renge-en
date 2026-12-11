@@ -149,7 +149,7 @@ def cmd_waive(_):
             why = f"same box as its group, not run on its own ({shown}; {how})"
         note = note.replace("\t", " ")
         out.append(f"{eid}\t{why}: {note[:160]}\n")
-    WAIVE.write_text("".join(out), encoding="utf-8")
+    WAIVE.write_text("".join(out), encoding="utf-8", newline="\n")
     print(f"{WAIVE}: {len(out)} waived, {len(left)} with no docs/bin_groups.tsv row: {' '.join(left[:20])}")
     return 1 if left else 0
 
