@@ -22,6 +22,12 @@ HAND = [
     ("zmap3", 3, 2, "", 1, 12000, "", "", "", "world map, second half (faction card first)"),
     ("tact", 2, 1, "", 3, 12000, "", "", "", "tactics battle"),
     ("kaku", 2, 1, "", 4, 12000, "", "", "", "KAKU real-time battle (leftover debug setup menu first)"),
+    # B_/C_ scripts also run under EVENT.BIN (OPENING can name \B_00.EVE): their branch for that case holds
+    # lines the ZMAP-run scene never reaches (session 66, text coverage).
+    ("b_00_1ev", 2, 1, "B_00", "", 20000, "", "", "", "B_00 under EVENT.BIN"),
+    ("c_00_2ev", 3, 2, "C_00", "", 20000, "", "", "", "C_00 under EVENT.BIN"),
+    ("c_14_2ev", 3, 2, "C_14", "", 20000, "", "", "", "C_14 under EVENT.BIN"),
+    ("c_15_2ev", 3, 2, "C_15", "", 20000, "", "", "", "C_15 under EVENT.BIN"),
 ]
 # evcg_N: any EVCGDATA card N shown full screen. OMAKE_B (the disc-swap prompt) picks EVCG 646/647/648 by the disc
 # it wants; from a warp it takes the 648 (DISC 3) branch, whose op at 0x4F (89 88 02) is patched to show N. Used for

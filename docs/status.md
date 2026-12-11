@@ -2,7 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (36,419 / 37,827: N0 walked; FIE_C_10 and the rest left), s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); event-text coverage done: 37,825 / 37,827 shown, 2 empty strings waived; left: choices + bin strings, s51 leftovers).
+- **Session 66 (phase 8):** **Event-text coverage done:** `cover.py report` 37,825 / 37,827, 2 waived (empty
+  strings, docs/text_unshown.tsv), 0 failing. probe_walk `EARLY=n` + `cover.WALK_EARLY` (FIE_C_10, EVENT2 C_14/C_15
+  end before their first line; jump on the frame after load); new scenes `b_00_1ev`, `c_00_2ev` (+ c_14/15_2ev) run
+  B_/C_ under EVENT.BIN, whose branch holds B_00's villain council and C_00's 72 lines; N0's hanging line reached by
+  natural flow (seen_n0 trick), shot ok. Details docs/re/flow.md §Line walker. A pcsx run outlived its frames for
+  10 min (EVENT2/N0): kill it, the log is complete. **Resume here:** (d) choices (op 87/C0) and bin strings
+  (`probe_strings.lua`, --debugger), then the s51 leftovers, the phase-8 done-when, phase 9.
 - **Session 65 (phase 8):** host memory 0.3-2.3 GB free (java/qemu from other work). N0 walks showed why runs
   "walked" with no text: jumping to some lines (N0 675, key AF4B2BC7) hangs the interpreter, and every later jump
   stalls. `probe_walk.lua` now logs `WALKSTUCK <file> <key>` after 3 empty jumps in a row and ends the run;

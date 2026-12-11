@@ -6,6 +6,10 @@ zmap2	2	1		1	12000				world map, first half
 zmap3	3	2		1	12000				world map, second half (faction card first)
 tact	2	1		3	12000				tactics battle
 kaku	2	1		4	12000				KAKU real-time battle (leftover debug setup menu first)
+b_00_1ev	2	1	B_00		20000				B_00 under EVENT.BIN
+c_00_2ev	3	2	C_00		20000				C_00 under EVENT.BIN
+c_14_2ev	3	2	C_14		20000				C_14 under EVENT.BIN
+c_15_2ev	3	2	C_15		20000				C_15 under EVENT.BIN
 evcg_646	1	0	OMAKE_B		12000	s0x4F=898602			OMAKE_B patched to show EVCGDATA entry 646
 evcg_647	1	0	OMAKE_B		12000	s0x4F=898702			OMAKE_B patched to show EVCGDATA entry 647
 evcg_142	1	0	OMAKE_B		12000	s0x4F=898E00			OMAKE_B patched to show EVCGDATA entry 142

@@ -157,11 +157,14 @@ def walk_plan(seen):
 # once when the file has no turn-5 talk (tools/debug/evevars.py), the map goes idle and the walker's jumps never run;
 # turn 4 starts a talk in every FIE_C file. (Turn 6 of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead.)
 WALK_POKE = {f"EVENT{d}/FIE_C_{n}": "v3.1=4" for d in (1, 2) for n in ("07", "09", "11", "12")}
-# FIE_C_10 at turn 4 hands over to CHR_10 after ~20 walked lines, and at turn 6 before any line (session 63). Run it
-# again and again at turn 4: SEEN makes each run start past the lines the last one showed. N3's first op returns to
-# the map unless v0.94 == 1.
+# FIE_C_10's first ops (`97 00` at every turn tried) hand over to CHR_10 under EVENT.BIN 4 frames after the load
+# (0x800D121D = 3, the 20 lines are CHR_10's): the walker must jump before that, on the frame after it recognises
+# the file (WALK_EARLY, probe_walk EARLY; session 66). N3's first op returns to the map unless v0.94 == 1.
 WALK_POKE |= {f"EVENT{d}/FIE_C_10": "v3.1=4" for d in (1, 2)}
 WALK_POKE |= {f"EVENT{d}/N3": "v0.94=1" for d in (1, 2)}
+WALK_EARLY = {f"EVENT{d}/FIE_C_10": 1 for d in (1, 2)}
+# EVENT2 C_14/C_15 (disc 3) also end before their first line when walked late; EARLY=1 walks all 33.
+WALK_EARLY |= {"EVENT2/C_14": 1, "EVENT2/C_15": 1}
 
 
 def cmd_walk(a):
@@ -214,6 +217,8 @@ def cmd_walk(a):
                f"SEEN='{sn}'", "--var", f"SKIP='{sk.as_posix()}'", "--frames", str(n), "--shot-every", "3000"]
         if f in WALK_POKE:
             cmd += ["--var", f"POKE='{WALK_POKE[f]}'"]   # after the scene's own POKE: this one wins
+        if f in WALK_EARLY:
+            cmd += ["--var", f"EARLY={WALK_EARLY[f]}"]
         r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
         return f, r.returncode
 

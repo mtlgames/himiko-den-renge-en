@@ -5,6 +5,8 @@
 --   --var "TARGETS='work/qa/cover/targets.txt'" [--var "SEEN='work/qa/cover/seen.txt'"] [--var DWELL=8] [--var STALL=400]
 -- Log: `WALK <file> <i>/<n> f<frame>` per jump, `WALKFILE <file>` when a file is recognised, `WALKEND <file>`,
 -- `WALKSTUCK <file> <key>` when STUCKN (3) jumps in a row show nothing ([--var "SKIP='...'"] skips such keys).
+-- [--var EARLY=n]: first jump n frames after a file is recognised, for a file that hands over before any line
+-- (FIE_C_10 goes to CHR_10 ~230 frames after it loads).
 local M = PCSX.getMemPtr()
 local function u8(a) return M[a % 0x200000] end
 local function u32(a) return u8(a) + u8(a + 1) * 256 + u8(a + 2) * 65536 + u8(a + 3) * 16777216 end
@@ -107,6 +109,7 @@ L.on_frame(function()
       local s = sig(base)
       if s ~= it.sig then
         it.sig, it.file, it.idx, it.due, it.ended = s, pick(base, s), 0, nil, false
+        if it.file and EARLY then it.due = FRAME + tonumber(EARLY) end
         if it.file then L.log(string.format("WALKFILE %s f%d", it.file.name, FRAME))
         elseif files[s] then L.log(string.format("WALKSIG %08X %08X f%d: sig known, targets differ", base, s, FRAME))
         elseif DEBUG then L.log(string.format("WALKSIG %08X %08X f%d", base, s, FRAME)) end

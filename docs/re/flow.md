@@ -151,3 +151,12 @@ the dir exists), `--jobs 3`, until `--budget` frames are started; `cover.py walk
   (SKIP) so later runs never jump there, and `--again` runs a file once more into `walk_<file>.rN` beside the old
   dirs (every `walk_*/log.txt` counts). Loop `--again` on a file until a run ends without WALKSTUCK.
 - `WALKFILE EVENT1/B_08.EVE` on a stale buffer before the warp is a false match (its few targets fit leftover RAM).
+- Session 66, the last 1,408 lines. FIE_C_10 (both copies) and EVENT2 C_14/C_15 end before their first line: FIE_C_10's
+  head runs `97 00` and ZMAP hands over to CHR_10 under EVENT.BIN 4 frames after the load (0x800D121D = 3, state 2),
+  at every turn tried (4, 6, 7, 8, 12). probe_walk `EARLY=1` (cover.WALK_EARLY) jumps on the frame after the file is
+  recognised, before that op runs: all lines walk. B_00's 40 lines (villains' council) and EVENT2 C_00's 72 are
+  its EVENT.BIN branch (OPENING can name `\B_00.EVE`): scenes `b_00_1ev`, `c_00_2ev` show them unwalked. A line
+  that hangs the interpreter when jumped to (N0 AF4B2BC7) shows when the walker jumps to a line a few before it with
+  a SEEN file that leaves those out and `DWELL=2000`, so the script reaches it on its own. A pcsx run can stay alive
+  after its last frame (EVENT2/N0, 10 min): its log is complete, kill it. Result: 37,825 / 37,827 shown, 2 empty
+  strings waived (docs/text_unshown.tsv).
