@@ -3,7 +3,8 @@
 -- pointer to the next op-85 start (TARGETS, from `tools/cover.py targets`) whose bank string's key is unseen, so
 -- the next op run is that line, whatever branch the script was on. STALL frames with no new line: jump anyway.
 --   --var "TARGETS='work/qa/cover/targets.txt'" [--var "SEEN='work/qa/cover/seen.txt'"] [--var DWELL=8] [--var STALL=400]
--- Log: `WALK <file> <i>/<n> f<frame>` per jump, `WALKFILE <file>` when a file is recognised, `WALKEND <file>`.
+-- Log: `WALK <file> <i>/<n> f<frame>` per jump, `WALKFILE <file>` when a file is recognised, `WALKEND <file>`,
+-- `WALKSTUCK <file> <key>` when STUCKN (3) jumps in a row show nothing ([--var "SKIP='...'"] skips such keys).
 local M = PCSX.getMemPtr()
 local function u8(a) return M[a % 0x200000] end
 local function u32(a) return u8(a) + u8(a + 1) * 256 + u8(a + 2) * 65536 + u8(a + 3) * 16777216 end
@@ -54,7 +55,17 @@ if SEEN then
     if k then preseen[k] = true end
   end
 end
-local function done(k) return seen[k] or preseen[k] end
+-- SKIP (optional, `tools/cover.py walk` writes it): keys of lines whose jump hung the interpreter in an earlier run
+-- (WALKSTUCK); never jump to them again.
+local skip = {}
+if SKIP then
+  for line in io.lines(SKIP) do
+    local k = tonumber(line, 16)
+    if k then skip[k] = true end
+  end
+end
+local STUCK = tonumber(STUCKN or 3)
+local function done(k) return seen[k] or preseen[k] or skip[k] end
 for _, it in ipairs(INT) do it.last, it.sig, it.file, it.idx, it.due, it.quiet = nil, nil, nil, 0, nil, 0 end
 
 local function pick(base, s)
@@ -74,6 +85,7 @@ local function jump(it, base)
     local o = f.offs[it.idx]
     local k = key(base + (u8(base + o + 2) + u8(base + o + 3) * 256) * 2)
     if not done(k) then
+      it.tkey = k
       w32(it.state, base + o)
       if it.zmap and u8(ZSTATE) == 3 then
         -- a ZMAP-run script that ended (FIE_C_nn at a turn with no talk) left the map idle: re-arm the field-talk
@@ -112,7 +124,7 @@ L.on_frame(function()
       end
       local h, n = key(it.buf)
       if n > 0 and h ~= it.last then
-        it.last, it.quiet = h, 0
+        it.last, it.quiet, it.stalls = h, 0, 0
         if not seen[h] then
           seen[h] = true
           L.log(string.format("TEXT %08X f%d", h, FRAME))
@@ -122,7 +134,18 @@ L.on_frame(function()
         it.quiet = it.quiet + 1
       end
       if it.file and not it.ended and ((it.due and FRAME == it.due) or (it.quiet > 0 and it.quiet % ST == 0)) then
-        jump(it, base)
+        if it.quiet > 0 and it.tkey then
+          -- STALL frames after a jump with no line: count it. After STUCK in a row the interpreter is hung (every
+          -- later jump stalls too): name the first one's line and stop, so the next run skips it.
+          it.stalls = (it.stalls or 0) + 1
+          if it.stalls == 1 then it.culprit = it.tkey end
+          if it.stalls >= STUCK then
+            it.ended = true
+            L.log(string.format("WALKSTUCK %s %08X f%d", it.file.name, it.culprit, FRAME))
+            FRAMES = math.min(FRAMES or math.huge, L.frame + 2)   -- end the run now (pcsx_lib: final shot + exit)
+          end
+        end
+        if not it.ended then jump(it, base) end
       end
     end
   end

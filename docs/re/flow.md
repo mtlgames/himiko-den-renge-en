@@ -145,4 +145,9 @@ the dir exists), `--jobs 3`, until `--budget` frames are started; `cover.py walk
   pointer writes never run (re-arming ZMAP state 8 did not help); `cover.WALK_POKE` starts them at v3.1=4. Turn 6
   of FIE_C_07 hands over to CHR_07 under EVENT.BIN instead. FIE_C_10 at turn 4 also handed over (20 lines, 0 jumps).
 - N3 returns to the map at once (no line, even unwalked): its first op tests v0.94 == 1 (then v0.60, v0.61, v0.50).
+- Some lines hang the interpreter when jumped to (N0 675 and 116): every later jump stalls with an empty box, so
+  a run "walks" to the end showing nothing. The probe now stops after 3 empty jumps in a row with `WALKSTUCK <file>
+  <key>` (the first one's line) and ends the run; `cover.py walk` gathers those keys into `work/qa/cover/skip.txt`
+  (SKIP) so later runs never jump there, and `--again` runs a file once more into `walk_<file>.rN` beside the old
+  dirs (every `walk_*/log.txt` counts). Loop `--again` on a file until a run ends without WALKSTUCK.
 - `WALKFILE EVENT1/B_08.EVE` on a stale buffer before the warp is a false match (its few targets fit leftover RAM).

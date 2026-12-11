@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (35,441 / 37,827: EVENT1 N0 and FIE_C_10 walks left), s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); left: text coverage (36,419 / 37,827: N0 walked; FIE_C_10 and the rest left), s51 leftovers).
+- **Session 65 (phase 8):** host memory 0.3-2.3 GB free (java/qemu from other work). N0 walks showed why runs
+  "walked" with no text: jumping to some lines (N0 675, key AF4B2BC7) hangs the interpreter, and every later jump
+  stalls. `probe_walk.lua` now logs `WALKSTUCK <file> <key>` after 3 empty jumps in a row and ends the run;
+  `cover.py walk` writes those keys to `work/qa/cover/skip.txt` (SKIP), and `--again` runs a file again into
+  `walk_<file>.rN` (docs/re/flow.md §Line walker). EVENT1/N0: run r2 walked to its end (+280 lines; killed for low
+  memory before its final shot, log counts). Coverage **36,419 / 37,827**. **Resume here** (foreground, one file a
+  call, timeout 600 s, re-check free memory first): loop `cover.py walk --jobs 1 --per-line 20 --again --only
+  EVENT1/FIE_C_10` while each run adds text (WALKSTUCK runs end early and add a skip key; stop when a run adds
+  nothing), then `cover.py report --list` for the files left, the same `--again` loop on any with many unseen lines,
+  then (c)/(d) of Session 61.
 - **Session 64 (phase 8):** host memory 0.3 GB free at start (java from other work). New `cover.py walk --only FILE..`
   (one file per run). Foreground walks are fast (~450 frames/s): EVENT2/TANSAKU 29 s, EVENT1/N3 89 s (**N3 walks
   now**, v0.94=1: 189/189 jumps to the end). EVENT1/N1 walked to its end (402 lines, WALKEND f48653) but the run went

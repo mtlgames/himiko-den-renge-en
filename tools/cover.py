@@ -178,7 +178,12 @@ def cmd_walk(a):
         if sc is None:
             print(f"  no scene/targets: {f} ({len(un)} unseen)")
             continue
-        if (COVER / name).exists() and not a.redo:
+        if (COVER / name).exists() and a.again:
+            r = 1
+            while (COVER / f"{name}.r{r}").exists():
+                r += 1
+            name = f"{name}.r{r}"   # a further run beside the old ones: SEEN/SKIP start it past what they did
+        elif (COVER / name).exists() and not a.redo:
             continue
         if len(un & claimed) * 2 > len(un):
             continue   # mostly the same lines as a file already in this batch (EVENT1/EVENT2 copies)
@@ -194,12 +199,19 @@ def cmd_walk(a):
     if a.dry:
         return 0
     tg, sn = (COVER / "targets.txt").as_posix(), SEEN.as_posix()
+    # keys whose jump hung the interpreter in an earlier walk (probe_walk.lua WALKSTUCK): the next runs skip them
+    stuck = sorted({ln.split()[2] for log in COVER.glob("walk_*/log.txt")
+                    for ln in log.read_text(encoding="utf-8", errors="replace").splitlines()
+                    if ln.startswith("WALKSTUCK ")})
+    sk = COVER / "skip.txt"
+    sk.write_text("".join(k + "\n" for k in stuck), encoding="utf-8")
+    print(f"{len(stuck)} stuck keys skipped")
 
     def run(t):
         f, scene, name, n, _ = t
         cmd = [sys.executable, "-X", "utf8", str(ROOT / "tools/debug/warp.py"), scene, "--build", "--root", "cover",
                "--as", name, "--probe", "tools/lua/probe_walk.lua", "--var", f"TARGETS='{tg}'", "--var",
-               f"SEEN='{sn}'", "--frames", str(n), "--shot-every", "3000"]
+               f"SEEN='{sn}'", "--var", f"SKIP='{sk.as_posix()}'", "--frames", str(n), "--shot-every", "3000"]
         if f in WALK_POKE:
             cmd += ["--var", f"POKE='{WALK_POKE[f]}'"]   # after the scene's own POKE: this one wins
         r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -255,6 +267,7 @@ def main():
     p.add_argument("--per-line", type=int, default=90)
     p.add_argument("--dry", action="store_true")
     p.add_argument("--redo", action="store_true", help="also files that already have a walk_ dir")
+    p.add_argument("--again", action="store_true", help="run files that have a walk_ dir again, into walk_<file>.rN")
     p.add_argument("--only", nargs="+", metavar="FILE", help="only these EVE files, e.g. EVENT1/N3 (one run at a "
                    "time when host memory is low)")
     p.set_defaults(fn=cmd_walk)
