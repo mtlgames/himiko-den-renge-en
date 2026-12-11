@@ -2,7 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); event-text + choice coverage done: 38,325 / 38,327 shown, 2 empty strings waived; bin-string coverage gate exits 0 (170 shown, 1,700 waived by group); left: s51 leftovers).
+- **Phase:** 9. Release: not started (phase 8 done in session 69: `vqa.py check` 859 sheets 0 not ok, `cover.py report` 38,325 / 38,327 with 2 waived, `bincover.py report` 0 failing, inkbox done s60, stress sheets in the vqa gate, every graphics row English in game or (duel art, ETC.DAT panels) in game for its sheet plus a render of the built data; OPENING0 disclaimer unreachable, kept Japanese).
+- **Session 69 (phase 8 -> 9):** s51 leftovers closed. (c) **Duel command menu in game:** ATTACK / SPECIAL / ITEM /
+  RANGE / FORMATION / RETREAT and the S/M/L popup (`docs/screenshots/phase8/kaku_cmd_menu.png`, run
+  `work/qa/warp/kaku_btn2` f11610; route: `kaku` scene, `--var PRESS_AT=0`, 30x "54 -;6 circle", then "84 -;6 cross"
+  x2, "84 -;6 down" x2, frames 11600-11700). Down/up switch the acting character, not the menu cursor; the menu shuts
+  after ~120 frames, so FORMATION (FORE/REAR), COMBO OK and Low Spirit! were not reached in game: they are rows of the
+  same KSSTATE.VLY sheet, checked in a decode of the built data (`gfx.py preview vlz`,
+  `docs/screenshots/phase8/data_ksstate.png`). States made by warp freeze in play.py (skill-gotchas line 16): drive
+  KAKU by PRESS routes. (b) **ETC.DAT army plates / 0x15C10 STA panel:** ring command 6 is Form (編成); it does
+  nothing on turn 1 with `edit_ok.mcd` or `stress_max.mcd`, so the plates stay data-checked
+  (`data_etc_10140.png`, `data_etc_15c10.png`; the same block's Info tabs and stat labels are in game since s51).
+  (a) **TACT seals in game:** the duel intro cards carry them ("Kukone Army", "Kiyomizu";
+  `docs/screenshots/phase8/tact_seals.png`, tour `game_over` f16800). Build unchanged (disc 1 track 1 sha1
+  8b0b5db7), check green (75 tests).
+  **Resume here (phase 9):** the release done-when (skill table, `references/pipeline.md` §Release): every chapter's
+  story-pass verdict still current (`qa_gate.py check work/qa/story/manifest.tsv`; lines changed after phase 6 lose
+  theirs), `docs/polish.md` has 125 unticked lines (review Minors: work them or tick with a reason), `tools/release.py`
+  runs the gates (vqa, cover, bincover, boxes) and `jp_left`, debug tool off in the release build, xdelta per .bin
+  re-applied and verified, README with no template placeholders and the base hashes, zip = patches + README. Never
+  `gh release create`.
 - **Session 68 (phase 8):** (1) **Bin-string coverage gate:** new `tools/bincover.py starts|report|waive`
   (docs/re/flow.md §Text coverage, Bin strings). `report` exits 0: **170 / 1,870 shown** (probe_strings reads credited
   by the bytes in RAM: marker logs from phase 5 + new normal-build tours under `work/qa/binprobe`: menu_map_store,
