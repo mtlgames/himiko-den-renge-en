@@ -15,7 +15,13 @@ local function w32(a, v)
 end
 local DW, ST = tonumber(DWELL or 8), tonumber(STALL or 400)
 
--- targets: sig -> list of {name, offs}
+local CW = tonumber(CDWELL or 60)
+
+-- targets: sig -> list of {name, offs}; offs entries {off} (op-85 line) or {off, end, key} (choice op 87/C0,
+-- `C <start> <end> <key>`: jumped to like a line; its key is logged when the script pointer leaves the op's start,
+-- i.e. the op ran: op 87 waits at its own start until the pick; op C0 runs through in the same frame and the plates
+-- show while a later op (06) waits. CDWELL frames later the walk goes on. C0 plates draw only in a field scene
+-- (CHR_nn under EVENT.BIN), not over OMAKE_nn's CG: walk choices from CHR_ scenes.)
 local files, cur = {}, nil
 for line in io.lines(TARGETS) do
   local s, name = line:match("^F (%x+) (%S+)")
@@ -25,7 +31,12 @@ for line in io.lines(TARGETS) do
     files[k] = files[k] or {}
     table.insert(files[k], cur)
   elseif line ~= "" then
-    table.insert(cur.offs, tonumber(line, 16))
+    local o, e, k = line:match("^C (%x+) (%x+) (%x+)")
+    if o then
+      table.insert(cur.offs, {tonumber(o, 16), tonumber(e, 16), tonumber(k, 16)})
+    else
+      table.insert(cur.offs, {tonumber(line, 16)})
+    end
   end
 end
 
@@ -73,8 +84,11 @@ for _, it in ipairs(INT) do it.last, it.sig, it.file, it.idx, it.due, it.quiet =
 local function pick(base, s)
   for _, c in ipairs(files[s] or {}) do
     local ok = true
-    for _, o in ipairs(c.offs) do
-      if u8(base + o) ~= 0x85 or u8(base + o + 1) ~= 0x1F or u8(base + o + 4) ~= 0 then ok = false; break end
+    for _, t in ipairs(c.offs) do
+      local o = t[1]
+      if t[2] then
+        if u8(base + o) ~= 0x87 and u8(base + o) ~= 0xC0 then ok = false; break end
+      elseif u8(base + o) ~= 0x85 or u8(base + o + 1) ~= 0x1F or u8(base + o + 4) ~= 0 then ok = false; break end
     end
     if ok then return c end
   end
@@ -84,17 +98,19 @@ local function jump(it, base)
   local f = it.file
   while it.idx < #f.offs do
     it.idx = it.idx + 1
-    local o = f.offs[it.idx]
-    local k = key(base + (u8(base + o + 2) + u8(base + o + 3) * 256) * 2)
+    local t = f.offs[it.idx]
+    local o = t[1]
+    local k = t[3] or key(base + (u8(base + o + 2) + u8(base + o + 3) * 256) * 2)
     if not done(k) then
       it.tkey = k
+      it.cstart, it.ckey = t[2] and base + o, t[3]
       w32(it.state, base + o)
       if it.zmap and u8(ZSTATE) == 3 then
         -- a ZMAP-run script that ended (FIE_C_nn at a turn with no talk) left the map idle: re-arm the field-talk
         -- run state as its loader does (docs/re/flow.md §ZMAP.BIN), so the interpreter runs from the new pointer
         M[ZSTATE % 0x200000], M[0x800C8AF0 % 0x200000], M[0x800C8AF4 % 0x200000] = 8, 3, 0
       end
-      L.log(string.format("WALK %s %d/%d f%d", f.name, it.idx, #f.offs, FRAME))
+      L.log(string.format("WALK %s %d/%d f%d%s", f.name, it.idx, #f.offs, FRAME, t[2] and " choice" or ""))
       return
     end
   end
@@ -135,6 +151,18 @@ L.on_frame(function()
         it.due = FRAME + DW
       else
         it.quiet = it.quiet + 1
+      end
+      if DEBUG and it.cstart and u32(it.state) ~= it.lastp then
+        it.lastp = u32(it.state)
+        L.log(string.format("WALKPTR +%X (choice +%X) f%d", it.lastp - base, it.cstart - base, FRAME))
+      end
+      if it.cstart and u32(it.state) ~= it.cstart then
+        it.cstart = nil
+        if not seen[it.ckey] then
+          seen[it.ckey] = true
+          L.log(string.format("TEXT %08X f%d choice", it.ckey, FRAME))
+        end
+        it.quiet, it.stalls, it.due = 0, 0, FRAME + CW
       end
       if it.file and not it.ended and ((it.due and FRAME == it.due) or (it.quiet > 0 and it.quiet % ST == 0)) then
         if it.quiet > 0 and it.tkey then

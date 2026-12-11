@@ -2,7 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); event-text coverage done: 37,825 / 37,827 shown, 2 empty strings waived; left: choices + bin strings, s51 leftovers).
+- **Phase:** 8. QA in the emulator: in progress (graphics: names, loading, cards incl. omake menus, story scrolls, strips, boss plates, 180, TACT seals/banners, credits, VLZ encoder + game over (all 5 in game) + KSSTATE2; credits in game; KAKU duel HUD art in game; ZMAP/ETC.DAT map UI in game; council menu art (PUPPET, EVENT.BIN) in data; screen tour + visual-QA tooling; full screen tour + first visual-QA round done, all fixed: gate `vqa.py check` 0 not ok (session 59, opening FMV credits English); event-text + choice coverage done: 38,325 / 38,327 shown, 2 empty strings waived; left: bin strings, s51 leftovers).
+- **Session 67 (phase 8):** **Choice coverage done:** `cover.py report` **38,325 / 38,327** (event lines + the 500
+  choice entries, op 87/C0), 2 waived, 0 failing. The walker (probe_walk.lua) now takes `C <start> <end> <key>`
+  targets and logs a choice when the script pointer leaves the op's start; how 87/C0 run and why OMAKE_ runs can't
+  stand in for CHR_ ones: docs/re/flow.md §Text coverage, Choices. 3 foreground batches (~7 min each, 2.4-2.7 GB
+  free). New probes `probe_opwait.lua` (script pointer changes), `probe_scriptptrs.lua`. Build unchanged (disc 1
+  track 1 sha1 8b0b5db7), check green (75 tests).
+  **Resume here:** bin strings (EXE/overlay, 1,870 entries): only 133 were ever read by `probe_strings.lua` (the
+  rest of docs/bin_groups.tsv is range/table/hand/static inference, `how` column). Plan: a coverage table of bin
+  strings keyed by address + first built bytes (overlays share addresses: credit a read only when the logged bytes
+  match the normal build's bytes, as `boxes_text.read_logs` does with marker bytes), probe tours with `--debugger
+  --jobs 1` (`probe_strings.lua`, STARTS from `boxes_text.py starts`), then waive debug strings (noise.tsv,
+  `status: debug`) with reasons. Then the s51 leftovers, the phase-8 done-when, phase 9.
 - **Session 66 (phase 8):** **Event-text coverage done:** `cover.py report` 37,825 / 37,827, 2 waived (empty
   strings, docs/text_unshown.tsv), 0 failing. probe_walk `EARLY=n` + `cover.WALK_EARLY` (FIE_C_10, EVENT2 C_14/C_15
   end before their first line; jump on the frame after load); new scenes `b_00_1ev`, `c_00_2ev` (+ c_14/15_2ev) run

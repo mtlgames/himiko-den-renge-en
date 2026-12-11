@@ -160,3 +160,16 @@ the dir exists), `--jobs 3`, until `--budget` frames are started; `cover.py walk
   a SEEN file that leaves those out and `DWELL=2000`, so the script reaches it on its own. A pcsx run can stay alive
   after its last frame (EVENT2/N0, 10 min): its log is complete, kill it. Result: 37,825 / 37,827 shown, 2 empty
   strings waived (docs/text_unshown.tsv).
+
+**Choices (session 67).** `cover.py strings` also lists the 500 choice entries (op 87, op C0 `.0 .1 .2`); their
+key is the h*31 hash over the built op's bytes (`cover.choice_ops`, offsets from `insert.rebuild_eve`'s
+`info["newpos"]`), so an op C0's three entries share one key, and so do identical ops in EVENT1/EVENT2/OMAKE copies.
+`cover.py targets` adds `C <start> <end> <key>` per choice op; probe_walk jumps to an unseen one like a line and logs
+`TEXT <key> .. choice` when the script pointer leaves the op's start (`CDWELL`, 60 frames, then on). How the ops run
+(`tools/lua/probe_opwait.lua` logs every pointer change): op 87 waits at its own start until the pick; op C0 does
+not wait: in one frame the interpreter runs `13 .. C0 .. 05 .. 90` and waits at the next op (`06`) with the plates
+up (CHR_10 +2CA, plates at f10060 of the walk, shot checked). C0 plates draw only in a field scene: OMAKE_10 runs the
+same op over its CG with no plates, so `cover.py walk` sorts OMAKE_ files last and the CHR_ run claims the shared keys.
+Printf (op F5) is TTY-only (session 12) and not in strings.tsv. Result: 38,325 / 38,327, 0 failing.
+`tools/lua/probe_scriptptrs.lua` lists every RAM word pointing into the script buffer at one frame (found nothing for
+C0: it keeps no pointer).

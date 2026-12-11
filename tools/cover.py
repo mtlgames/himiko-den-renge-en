@@ -62,37 +62,78 @@ def sig(b: bytes) -> int:
     return h
 
 
+def built_eves():
+    """(doc, copy names, built bytes, {original op offset: built offset}) per EVE doc, as the normal build makes it."""
+    import build
+    for doc in insert.eve_docs():
+        first = doc["copies"][0]
+        disc, rel = first.split("/", 1)
+        data = (build.unpack(int(disc[4:])) / "tree" / rel).read_bytes()
+        entries = {e["id"].split("@", 1)[1]: e for e in doc["lines"]}
+        info = {}
+        new = insert.rebuild_eve(data, eve.dialect_for(doc["file"]), entries, "normal", {}, doc["file"], info)
+        yield doc, data, new, info["newpos"]
+
+
+def choice_ops(doc, data, new, newpos):
+    """[(ids, start, end, key)] for each choice op (87, C0) of a doc, at its offsets in the built file. key = the
+    h*31 hash over the built op's bytes (no NUL stop): probe_walk.lua logs it when the interpreter's script pointer
+    rests at the op's end, i.e. the handler ran and opened the box (the pointer waits there for the pick)."""
+    by_site = {}
+    for e in doc["lines"]:
+        if e["kind"] == "choice":
+            by_site.setdefault(e["id"].split("@", 1)[1].split(".")[0], []).append(e["id"])
+    out = []
+    for o in eve.parse(data, eve.dialect_for(doc["file"])):
+        ids = by_site.get(f"{o.off:05X}")
+        if ids and o.code in (0x87, 0xC0):
+            s, t = newpos[o.off], newpos[o.end]
+            h = 0
+            for c in new[s:t]:
+                h = (h * 31 + c) % 4294967296
+            out.append((ids, s, t, h))
+    return out
+
+
 def cmd_targets(_):
     """work/qa/cover/targets.txt for tools/lua/probe_walk.lua: per built EVE `F <sig> <name>`, then the file offsets
-    of its op-85 starts (`85 1F lo hi 00`), as many as the file has lines (else the file is left out)."""
+    of its op-85 starts (`85 1F lo hi 00`), as many as the file has lines (else the file is left out), and its choice
+    ops as `C <start> <end> <key>` (choice_ops)."""
     import re
-    import build
-    import eve as _eve
-    out, bad, sigs = [], [], {}
-    for disc in (1, 2, 3):
-        for rel, data in sorted(insert.eve_patches(disc, lambda d: build.unpack(d) / "tree").items()):
-            name = rel.replace("\\", "/")
-            if name in sigs.values():
-                continue
-            doc = next(d for d in insert.eve_docs() if any(c.endswith(name) for c in d["copies"]))
-            want = sum(1 for e in doc["lines"] if e["kind"] == "line")
-            offs = [m.start() for m in re.finditer(rb"\x85\x1F..\x00", data, re.S)]
-            s = sig(data)   # EVENT1/EVENT2 copies can share it: the probe checks every target of each candidate
-            if len(offs) != want:
-                bad.append(f"{name}: {len(offs)} matches, {want} lines")
-                continue
-            sigs[name + "#"] = name
-            out.append(f"F {s:08X} {name}\n" + "".join(f"{o:X}\n" for o in offs))
-    _ = _eve
+    out, bad, names = [], [], set()
+    for doc, data, new, newpos in built_eves():
+        want = sum(1 for e in doc["lines"] if e["kind"] == "line")
+        offs = [m.start() for m in re.finditer(rb"\x85\x1F..\x00", new, re.S)]
+        if len(offs) != want:
+            bad.append(f"{doc['file']}: {len(offs)} matches, {want} lines")
+            continue
+        ch = choice_ops(doc, data, new, newpos)
+        body = "".join(f"{o:X}\n" for o in offs) + "".join(f"C {s:X} {t:X} {k:08X}\n" for _, s, t, k in ch)
+        # one block per copy path (same bytes); EVENT1/EVENT2 copies can share a sig: the probe checks every target
+        # of each candidate
+        for c in doc["copies"]:
+            name = c.split("/", 1)[1].replace("\\", "/")
+            if name not in names:
+                names.add(name)
+                out.append(f"F {sig(new):08X} {name}\n" + body)
+    n = len(names)
     (COVER / "targets.txt").write_text("".join(out), encoding="utf-8")
-    print(f"{len(sigs)} files -> {COVER / 'targets.txt'}; left out: {len(bad)}")
+    print(f"{n} files -> {COVER / 'targets.txt'}; left out: {len(bad)}")
     for b in bad:
         print("  ", b)
 
 
+def choice_keys():
+    """(id, file, key) for every choice entry (an op C0's three entries share their op's key)."""
+    for doc, data, new, newpos in built_eves():
+        for ids, _, _, k in choice_ops(doc, data, new, newpos):
+            for i in ids:
+                yield i, doc["file"], k
+
+
 def cmd_strings(_):
     COVER.mkdir(parents=True, exist_ok=True)
-    rows = list(line_keys())
+    rows = list(line_keys()) + list(choice_keys())
     STRINGS.write_text("".join(f"{i}\t{k:08X}\n" for i, _, k in rows), encoding="utf-8")
     dup = sum(n - 1 for n in Counter(k for _, _, k in rows).values() if n > 1)
     print(f"{len(rows)} lines -> {STRINGS} ({dup} share a key with an earlier line)")
@@ -172,7 +213,8 @@ def cmd_walk(a):
     started; a file whose output dir walk_<file> already exists is skipped (re-run `walk` after a batch)."""
     import concurrent.futures as cf
     seen = cmd_seen(None)
-    plan = sorted(walk_plan(seen), key=lambda p: p[0])
+    # OMAKE_nn replays CHR_nn over a CG, where op-C0 plates never draw: let the CHR_ run claim their shared keys
+    plan = sorted(walk_plan(seen), key=lambda p: (p[0].startswith("EVENT0/OMAKE_"), p[0]))
     todo, frames, claimed = [], 0, set()
     for f, sc, un in plan:
         name = "walk_" + f.replace("/", "_")

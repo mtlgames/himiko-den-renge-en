@@ -186,7 +186,8 @@ def inline_op(data, o, entries, mode, overrides, name):
 
 def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?", info=None):
     """Original EVE bytes + {id site: entry} -> new EVE bytes (bytecode with bank refs + bank).
-    `info` (a dict), if given, gets code_len: where the bytecode ends and the bank starts."""
+    `info` (a dict), if given, gets code_len: where the bytecode ends and the bank starts, and newpos: {original op
+    offset: new offset}."""
     overrides = overrides or {}
     ops = eve.parse(data, dialect)
     texts = []                       # (index into pieces, bank bytes)
@@ -276,6 +277,7 @@ def rebuild_eve(data, dialect, entries, mode="normal", overrides=None, name="?",
     assert len(out) == code_len
     if info is not None:
         info["code_len"] = code_len
+        info["newpos"] = newpos      # original op offset (and len(data)) -> offset in the new file
     return bytes(out + bank)
 
 
