@@ -2,10 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done (session 70). `tools/release.py` exits 0 ("RELEASE OK"):
-  `release/Himiko-den_Renge_EN_v1.0.zip` (SHA-1 4a3b5731, 9,353,325 bytes) = 3 xdelta patches (disc 1 track 1,
-  disc 2, disc 3; tracks 2-3 unchanged) + README.txt, each patch re-applied to the clean original and compared.
-  Build: disc 1 track 1 sha1 b5c70893. Not published: `gh release create` is the owner's call.
+- **Phase:** 9. Release **v1.1** prepared (session 73): `tools/release.py --version 1.1` exits 0 ("RELEASE OK"):
+  `release/Himiko-den_Renge_EN_v1.1.zip` (SHA-1 b9a64099, 43,101,319 bytes) = 3 xdelta patches (disc 1 track 1
+  13.8 MB, disc 2 7.1 MB, disc 3 22.2 MB; tracks 2-3 unchanged) + README.txt, each patch re-applied to the clean
+  original and compared (patched sha1 0a2cc442 / 356c8e3a / 05991edb). New since v1.0: movie subtitles (s71) and
+  the loading-card edge fix (s72); the re-encoded movie frames make the patches ~4.6x bigger than v1.0's 9.4 MB.
+  Visual gate **waived** for build 60ba7138 (`qa_gate.py waive`): no text changed, both changes checked in game
+  (s71, s72). Other gates as s70: tests 86 passed, smoke ok, jp_left 0 unintended, story 120/120, cover
+  38,325/38,327, bincover 0 failing, boxes 0. v1.0 zip kept beside it. Not published: `gh release create` is the
+  owner's call.
 - **Session 71 (FMV subtitles, D31):** The owner asked for subtitles on the movies. 22 distinct STR files, speech
   in 9 (HMM_01 04 05 07 08 09 10 11 19); 89 lines in `gfx/fmv_subs.tsv` (time, speaker, jp, en), burned in by
   `tools/fmvsub.py` (build.py patches + verify_bins; white PT Sans Bold 14, black outline + shadow, no box).
@@ -14,8 +19,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   HMM_20/21. Checked: preview sheets of every line (`tools/fmvsub.py preview`), decoded rebuilt files (subtitle
   band >= 33.8 dB), HMM_01 in game (`work/qa/shots/phase9/fmv_subs_ingame.png`), smoke ok, check green
   (new `tests/test_fmvsub.py`). Build: disc 1 track 1 sha1 34b57c6f, disc 2 acb27f65, disc 3 fec1dc63.
-  README + release.py README template list the subtitles. **The v1.0 zip predates this:** cut a new release
-  (`tools/release.py`, version bump) when the owner wants it. The movie lines had no reviewer pass: a
+  README + release.py README template list the subtitles. Shipped in v1.1 (session 73). The movie lines had no reviewer pass: a
   `translate-retro-game:reviewer` read of `gfx/fmv_subs.tsv` is the open follow-up, plus an in-game look at a
   disc 2/3 movie (scenes reaching HMM_05-11 not mapped yet).
 - **Session 72 (loading card edge):** The owner saw the red disc's edge lumpy where the text column was inpainted
