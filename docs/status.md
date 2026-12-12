@@ -6,6 +6,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `release/Himiko-den_Renge_EN_v1.0.zip` (SHA-1 4a3b5731, 9,353,325 bytes) = 3 xdelta patches (disc 1 track 1,
   disc 2, disc 3; tracks 2-3 unchanged) + README.txt, each patch re-applied to the clean original and compared.
   Build: disc 1 track 1 sha1 b5c70893. Not published: `gh release create` is the owner's call.
+- **Session 71 (FMV subtitles, D31):** The owner asked for subtitles on the movies. 22 distinct STR files, speech
+  in 9 (HMM_01 04 05 07 08 09 10 11 19); 89 lines in `gfx/fmv_subs.tsv` (time, speaker, jp, en), burned in by
+  `tools/fmvsub.py` (build.py patches + verify_bins; white PT Sans Bold 14, black outline + shadow, no box).
+  Lines found with Demucs vocal separation + faster-whisper large-v3, speakers from frames + pitch + the event
+  script (method: docs/re/graphics.md §Movie subtitles). Not subtitled: screams/battle cries, the sung vocals of
+  HMM_20/21. Checked: preview sheets of every line (`tools/fmvsub.py preview`), decoded rebuilt files (subtitle
+  band >= 33.8 dB), HMM_01 in game (`docs/screenshots/phase9/fmv_subs_ingame.png`), smoke ok, check green
+  (new `tests/test_fmvsub.py`). Build: disc 1 track 1 sha1 34b57c6f, disc 2 acb27f65, disc 3 fec1dc63.
+  README + release.py README template list the subtitles. **The v1.0 zip predates this:** cut a new release
+  (`tools/release.py`, version bump) when the owner wants it. The movie lines had no reviewer pass: a
+  `translate-retro-game:reviewer` read of `gfx/fmv_subs.tsv` is the open follow-up, plus an in-game look at a
+  disc 2/3 movie (scenes reaching HMM_05-11 not mapped yet).
 - **Session 70 (phase 9 done):** Sessions after 69 (commits 8164cff, 89272d6) did the polish pass b295-b380 (every
   docs/polish.md line ticked or waived, D29), the story re-review (story gate 120/120) and wrote `tools/release.py`.
   This session: (1) **Full build re-tour** (the polish changed ~1,800 lines, so the visual manifest was stale):

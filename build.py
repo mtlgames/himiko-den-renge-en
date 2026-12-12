@@ -139,6 +139,10 @@ def verify_bins(disc, tree, out, logs=None):
             import fmv
             errs += [f"disc{disc} {b}" for b in fmv.verify((tree / rel).read_bytes(), new)]
             continue
+        import fmvsub
+        if fmvsub.is_subbed(rel):  # movie subtitles re-encoded (tools/fmvsub.py): video chunks of their frames
+            errs += [f"disc{disc} {b}" for b in fmvsub.verify(rel[6:-4], (tree / rel).read_bytes(), new)]
+            continue
         if rel == gfx.STAFF_BG:  # staff-roll heading glows widened (gfx.glow_patch)
             errs += [f"disc{disc} {b}" for b in gfx.verify_glow(rel, (tree / rel).read_bytes(), new)]
             continue
@@ -204,6 +208,8 @@ def patches(disc):
     if disc == 1:  # opening movie credits (tools/fmv.py, gfx/fmv.tsv)
         import fmv
         out[fmv.REL] = fmv.build((tree / fmv.REL).read_bytes())
+    import fmvsub  # spoken movies' English subtitles (tools/fmvsub.py, gfx/fmv_subs.tsv)
+    out.update(fmvsub.patches(tree))
     verify_bins(disc, tree, out, logs)
     return out
 

@@ -214,6 +214,32 @@ V3 104-165, V4 150-206, H1 1140-1195, H2 1192-1253, H3 1254-1299 (hard cut in), 
 - In game: scenes `title`/`omake_0` reach V1-V4; H1-H4 play at ~f14160-14880 of `warp.py title --frames 15100`.
   Shot `docs/screenshots/phase8/fmv_credits.png` (review agent: ok).
 
+## Movie subtitles (session 71, `tools/fmvsub.py`, D31)
+
+22 distinct STR files (disc 1: HMM_00-04, 12-21; disc 2: 02, 03, 05-08; disc 3: 09-11; 02/03 are byte-identical
+on discs 1 and 2). All are 320x160 MDEC v2 at 15 fps (10 sectors/frame, all intra frames), stereo XA 37800 Hz.
+Speech is in 9: HMM_01 (prologue: museum storeroom, the mirror), 04 (Kutani at sunset), 05/07/08 (the Biwajima,
+captain Heihachiro), 09 (Tenmoku kills Korai), 10 (Shigaraki at the Demon World's spring), 11 (Kyo, Yanbaru),
+19 (ending: "I'm back... Himiko"). HMM_20 (opening) and 21 carry sung vocals only; the rest are music/effects.
+None of the movie lines are in the event scripts.
+- **How the lines were found** (session tools, not committed): jPSXdec item 1 -> WAV; Demucs `htdemucs_ft
+  --two-stems=vocals`; speech regions = vocal-stem RMS within 32 dB of its 99th percentile, gaps < 0.4 s merged;
+  faster-whisper large-v3 (`language=ja`, VAD off, `condition_on_previous_text=False`) on the whole stem and on
+  each region, then again on unclear clips with an `initial_prompt` of the names (九峪、日魅子 / 天目、鋼雷 /
+  紫香楽、帖佐、回青): that turned "九州正々ととごう" into 征西都督府 and "東西 海星" into 帖佐、回青. Whisper
+  hallucinates stock phrases on music and screams (ご視聴ありがとうございました, おやすみなさい, 次回予告): any
+  segment with no_speech_prob > ~0.6 was ignored. Speakers: who is on screen across the region, the median pitch
+  (Himiko ~230 Hz, Kutani ~120, Tenmoku ~170-210, Korai ~140) and the dialogue's logic; HMM_01's last shout
+  (Whisper "スタミー") is Himiko reaching out, 九峪ーっ.
+- **Rendering:** see the fmvsub.py docstring. Full-frame `replace` keeps the text sharp (decoded subtitle band
+  vs the rendered PNG: PSNR >= 33.8 dB in every movie, median ~40); `partial-replace` with a rect left the new
+  macroblocks smeared and half-transparent. The picture above the band re-encodes at ~42 dB. Files keep their
+  size; only the video sectors of subtitled frames change, audio is byte-identical (`fmvsub.verify` in
+  `build.verify_bins`). Cache: `work/fmv/cache/<movie>_<key>.STR`; source frames: `work/fmv/src/<movie>/`.
+- **In game:** warp `a_00_0 --build --frames 20000` plays HMM_01 from ~f15400 (movie second t at ~f15940 + 60t);
+  `docs/screenshots/phase9/fmv_subs_ingame.png` shows its lines on cue. Other movies were checked in decodes of the
+  built files only (same encoder path).
+
 ## VLZ format and encoder (session 47, `tools/vlzenc.py`)
 
 Read from the decoder EXE 0x8001B330 (state block 0x8001BCC0, CLUT out 0x8001BAC0, history-list base pointer

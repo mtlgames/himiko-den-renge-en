@@ -17,7 +17,8 @@ or memory card helps most.
 | Menus, items, battle and map system text | Translated |
 | Graphics with text (name plates, cards, banners, map and battle HUD, location cards) | Translated; the 火魅子伝 title logo, publisher logos, the 天 emblem and the 侍 timer badge stay as art |
 | Credits roll | Translated (staff readings are best guesses where no published romanisation was found) |
-| Voice acting, songs | Japanese audio |
+| Movies (FMV): spoken lines | English subtitles burned into the video (9 movies, 89 lines) |
+| Voice acting, songs | Japanese audio (songs not subtitled) |
 | Opening disclaimer card | Left in Japanese (never shown in play) |
 
 Known issues: the console's own memory card manager shows save titles in Japanese (the BIOS reads Shift-JIS only,

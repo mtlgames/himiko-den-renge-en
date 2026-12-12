@@ -157,7 +157,8 @@ Graphics with text (name plates, cards, banners,
   maps, battle HUD, credits, location cards)       translated (the 火魅子伝 title logo, publisher logos,
                                                    the 天 emblem and the 侍 timer badge stay as art)
 Opening disclaimer card (never shown in play)      left in Japanese
-Voice acting, songs, FMV audio                     Japanese audio (unchanged)
+Spoken lines in the movies (FMV)                   English subtitles burned into the video
+Voice acting, songs, FMV audio                     Japanese audio (unchanged; songs not subtitled)
 
 Base dump (Redump-style names; check before patching)
 ------------------------------------------------------

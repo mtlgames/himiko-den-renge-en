@@ -1,0 +1,103 @@
+movie	start	end	speaker	jp	en
+# Spoken lines of the movies (tools/fmvsub.py). start/end: seconds into the movie (15 fps; frame = s x 15), timed on the
+# Demucs vocal stem; speaker from the frames and pitch. Screams, gasps and battle cries are not subtitled. en: '|' forces
+# a line break, else lines wrap to the subtitle width. Movies with no speech: HMM_00 02 03 06 12-18 (music, effects),
+# HMM_20 (opening song; its credits are tools/fmv.py), HMM_21 (song).
+# HMM_01 (disc 1): prologue, the museum storeroom, then the mirror takes Himiko
+HMM_01	16.30	20.14	Kutani	おい、いいのかよ。勝手に入り込んで。	Hey, is this really okay? Just barging in like this?
+HMM_01	28.76	29.40	Himiko	鈴がね。	The bell...
+HMM_01	30.74	31.76	Kutani	電気つけるぞ。	I'm turning on the light.
+HMM_01	34.18	34.66	Himiko	鳴るの。	...it rings.
+HMM_01	37.02	39.60	Kutani	鈴って、あの？	The bell? You mean that one?
+HMM_01	40.42	43.20	Himiko	そう。一度も鳴ったことのなかった鈴が	Yeah. The bell that had never rung, not even once...
+HMM_01	43.78	46.74	Himiko	鏡から出た変なものを見てから鳴るようになって	...started ringing after I saw that weird thing come out of the mirror.
+HMM_01	48.52	50.58	Himiko	だから、確かめたいの。	So I want to see for myself.
+HMM_01	77.50	78.00	Himiko	あれ？	Huh?
+HMM_01	82.16	84.08	Himiko	確かおじいちゃん、ここにしまって……	I'm sure Grandpa put it away in here...
+HMM_01	135.26	136.70	Kutani	おい！	Hey!
+HMM_01	166.76	167.42	Kutani	日魅子！	Himiko!
+HMM_01	180.24	181.46	Kutani	ひ、日魅子！	H-Himiko!
+HMM_01	210.68	214.18	Himiko	九峪ーっ！	Kutani!
+# HMM_04 (disc 1): Kutani alone on a balcony at sunset
+HMM_04	22.62	23.94	Kutani	あの森の向こうには	Beyond that forest...
+HMM_04	24.78	27.68	Kutani	狗根国の支配する大地が広がっているんだ	...lies the land that Kukone rules.
+HMM_04	29.86	32.76	Kutani	俺たち……耶麻台国軍は本当に勝てるのかな	Can we... Can the Yamatai army really win?
+HMM_04	60.44	62.86	Kutani	勝つしかないよな	We've got no choice but to win.
+HMM_04	64.26	66.12	Kutani	負けたら元の世界に戻れない	If we lose, I can never go back to my own world.
+HMM_04	68.76	69.36	Kutani	日魅子……	Himiko...
+HMM_04	79.24	83.64	Kutani	俺が無事帰れるように祈っててくれ	Pray that I make it home safe.
+# HMM_05 (disc 2): the Biwajima flies to Kyushu
+HMM_05	127.56	131.02	Heihachiro	目標、九洲征西都督府！	Set course for the Western Command in Kyushu!
+HMM_05	158.46	159.40	Kukone commander	来たな。	It's here.
+HMM_05	161.82	166.04	Kukone commander	これで耶麻台国の残党どもも終わりだ。	Now the Yamatai stragglers are finished.
+# HMM_07 (disc 2): the Biwajima's bridge, then the wyvern landing
+HMM_07	33.40	36.82	Heihachiro	耶麻台国軍が竜神族を味方につけるとはな。	So the Yamatai army has won over the Dragon God clan.
+HMM_07	38.02	40.80	Heihachiro	耶麻台の総大将は、どうやらできる男のようだ。	Yamatai's commander seems to be a capable man.
+HMM_07	41.86	46.22	officer	偵察の報告によると、海上をこちらに向かってきているとのことです。	Our scouts report they're crossing the sea toward us.
+HMM_07	47.58	49.68	Heihachiro	空中戦に戦闘態勢を変えろ。	Switch to aerial combat stations.
+HMM_07	50.60	52.16	Heihachiro	丁重にお迎えするんだ。	Let's give them a proper welcome.
+HMM_07	160.72	161.90	Heihachiro	上陸したか。	So they've landed.
+HMM_07	163.34	164.38	Heihachiro	だろうな。	As I thought.
+HMM_07	166.66	167.96	Heihachiro	戦いはこれからだ。	The real fight starts now.
+# HMM_08 (disc 2): Heihachiro lets Kutani go and goes down with the Biwajima
+HMM_08	29.84	32.32	Heihachiro	お主の戦いぶり、見事であった。	You fought splendidly.
+HMM_08	34.22	35.98	Kutani	あんたもな。	So did you.
+HMM_08	44.72	45.20	Heihachiro	去れ！	Go!
+HMM_08	54.66	56.06	Kutani	あんたはどうするんだ！	What about you!?
+HMM_08	65.70	66.40	Heihachiro	さらばだ。	Farewell.
+HMM_08	75.56	79.02	Kutani	あんたの背中、忘れないぜ。	I won't forget the way you stood your ground.
+HMM_08	95.00	96.62	Kutani	とっとと逃げればよかったのによ。	You should've just gotten out while you could.
+HMM_08	107.88	111.06	Kutani	よし、帰るぞ！俺たちの耶麻台国へ！	All right, let's head home! Back to our Yamatai!
+# HMM_09 (disc 3): Korai flees the battle; Tenmoku finds him
+HMM_09	30.40	31.50	Korai	ちぃ……	Tch...
+HMM_09	39.60	44.20	Korai	耶麻台国の奴らがこれほどやるとは……	Who'd have thought the Yamatai rabble could fight like this...
+HMM_09	44.90	46.10	Korai	ぬかったわ……	I was careless...
+HMM_09	60.80	64.40	Korai	俺としたことが、何をびくついているのだ！	What's wrong with me? Why am I so jumpy!?
+HMM_09	75.70	79.60	Tenmoku	何してんのよ、鋼雷ちゃん。	What are you doing, Korai-chan?
+HMM_09	80.20	82.60	Tenmoku	あたくしよ、あたくし。	It's me. Me!
+HMM_09	84.10	85.00	Korai	天目か？	Tenmoku?
+HMM_09	86.90	90.50	Tenmoku	耶麻台国軍の兵士が追ってきてるから、急いだほうがよくてよ。	Yamatai soldiers are on your trail. You had best hurry.
+HMM_09	90.90	92.80	Korai	どうしてお主がここにいるのだ。	What are you doing here?
+HMM_09	92.80	96.10	Tenmoku	念のため、様子を見に来ましたの。	I came to look in on things, just in case.
+HMM_09	98.30	103.30	Korai	そうか。まあ何にしても助かったわい。	I see. Well, either way, you've saved my hide.
+HMM_09	107.12	109.88	Korai	天目、すまん。手を貸してくれんか。	Tenmoku, sorry, but could you lend me a hand?
+HMM_09	109.88	111.70	Tenmoku	ええ、よくてよ。	Why, certainly.
+HMM_09	120.54	122.30	Korai	手間をかけるな。	Sorry for the trouble.
+HMM_09	123.16	128.90	Korai	それにしても珍しいな。お主がそんな地味な格好とは。	It's rare to see you dressed so plainly, though.
+HMM_09	130.18	133.20	Tenmoku	今日はね、目立つわけにはいかないからね。	Today, I simply can't afford to stand out.
+HMM_09	133.20	137.70	Korai	それはそうだ。目立っては敵に所在を教えるようなものだからな。	Of course. Standing out would only tell the enemy where we are.
+HMM_09	137.70	138.92	Tenmoku	そうじゃないのよね。	Oh, that's not it.
+HMM_09	138.92	144.50	Tenmoku	知られたくないのは、敵にではなくて……味方にです。	It's not the enemy I don't want knowing... It's our own side.
+HMM_09	155.00	157.40	Korai	こ、これは何の真似だ！	Wh-what is the meaning of this!?
+HMM_09	157.88	161.94	Tenmoku	だから言ったのに。やりすぎると恨みを買うって。	I did warn you. Go too far, and you make enemies.
+HMM_09	161.94	163.60	Korai	な、なに……	Wh-what...?
+HMM_09	164.40	165.90	Korai	貴様、いったい……	You... What are you...
+HMM_09	184.50	186.10	Tenmoku	かわいそうに。	Poor thing.
+HMM_09	187.00	190.80	Tenmoku	飛燕将軍鋼雷は、戦いに敗れ逃げる途中、	So Korai, the Flying Swallow General, lost the battle, and as he fled...
+HMM_09	191.20	194.50	Tenmoku	耶麻台国兵に討ち取られてしまったというわけね。	...he was cut down by Yamatai soldiers. That's how it went.
+HMM_09	200.40	202.10	Tenmoku	これで残るは……	Now all that's left is...
+# HMM_10 (disc 3): Shigaraki at the Demon World's spring; Kutani's army arrives
+HMM_10	12.10	13.84	Shigaraki	なんということだ。	How can this be...
+HMM_10	17.60	23.20	Shigaraki	狗根国が誇る帖佐、回青の両将軍までもやられてしまうとは。	Even Chosa and Kaisei, the pride of Kukone, have fallen...
+HMM_10	23.20	27.38	Shigaraki	耶麻台国の奴らは何もできないのではなかったのか。	Weren't those Yamatai rabble supposed to be helpless?
+HMM_10	27.40	31.00	Shigaraki	私より優れている奴らが存在するというのか。	Can there truly be those who surpass me?
+HMM_10	31.00	33.20	Shigaraki	私より！この私より！	Surpass me!? Surpass ME!?
+HMM_10	33.90	36.70	Shigaraki	やだ、この手だけは……	No... Anything but this...
+HMM_10	38.50	41.40	Shigaraki	嫌だ、使いたくない……	No... I don't want to use it...
+HMM_10	51.40	55.10	Shigaraki	嫌だ、嫌だ、まずそうだし……	No, no... It looks so foul...
+HMM_10	55.10	58.30	Shigaraki	嫌だ……嫌だ……	No... no...
+HMM_10	70.50	71.90	Shigaraki	うまい……	...Delicious.
+HMM_10	128.00	130.40	Shigaraki	バカな。	Impossible!
+HMM_10	131.00	136.10	Shigaraki	枯れたというのか。魔界の……魔界の泉が。	It's run dry? The Demon World's... The Demon World's spring?
+HMM_10	136.30	140.30	Shigaraki	この程度で枯れ果てるとは、魔界も大したことないわ。	Dried up after so little? The Demon World is nothing much.
+HMM_10	140.30	142.10	Shigaraki	まだ飲み足りん。	I haven't had nearly enough!
+HMM_10	143.50	146.10	Shigaraki	そうだ、魔界の力はどうした。	Wait... What of the Demon World's power?
+HMM_10	146.10	150.20	Shigaraki	この泉に身を捧げれば、強大なる魔界の力を……	If I give myself to this spring... the mighty power of the Demon World...
+HMM_10	150.20	155.00	Shigaraki	力……強大なる魔界の力を……	Power... The mighty power of the Demon World...
+HMM_10	161.40	163.20	Shigaraki	あ、来た！まずい！	They're here! This is bad!
+HMM_10	163.20	166.90	Shigaraki	耶麻台国の奴らが来た！逃げねば！	The Yamatai rabble are here! I must flee!
+HMM_10	195.80	197.60	Kutani	みんな止まれ！	Everyone, stop!
+# HMM_11 (disc 3): Kyo, before the march on Yanbaru Castle
+HMM_11	5.50	8.60	Kyo	さあ九峪ー、耶牟原城を解放だ！	Come on, Kutani! Let's go free Yanbaru Castle!
+# HMM_19 (disc 1): ending, back in the present day
+HMM_19	135.20	137.70	Kutani	帰ってきたよ……日魅子。	I'm back... Himiko.
