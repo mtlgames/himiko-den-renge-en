@@ -906,9 +906,12 @@ def render_banner(data):
 
 
 def render_card(data):
-    """Inpaint the vertical text off the red disc (each covered pixel takes the commonest colour at its radius
-    from the uncovered ring), then letter LOADING across the disc in the text's own greys."""
+    """Inpaint the vertical text off the red disc, then letter LOADING across it in the text's own greys.
+    The disc is an ellipse (63 px wide, ~57 tall: PS1 pixels are not square), so each covered pixel takes the
+    colour of its point turned 90 degrees round the fitted ellipse, which lands on the uncovered side of the
+    disc; a circular radius copied the wrong ring onto the strip's top and bottom (lumps, no rim line)."""
     import math
+    import numpy as np
     bpp, w, h, clut, p, n = tim_parts(data, LOAD_CARD)
     assert (bpp, w, h) == (8, 64, 96)
     pix = list(data[p:p + n])
@@ -918,16 +921,25 @@ def render_card(data):
     xs = [x for y in range(h) for x in range(w) if grey(pix[y * w + x])]
     cx0, cx1 = min(xs) - 2, max(xs) + 2
     text = {(x, y) for y in range(h) for x in range(cx0, cx1 + 1)}
-    reds = [(x, y) for y in range(h) for x in range(w) if (x, y) not in text and rgb[pix[y * w + x]][0] > 60]
-    cx = (min(x for x, _ in reds) + max(x for x, _ in reds)) / 2 - 0.5
-    cy = (min(y for _, y in reds) + max(y for _, y in reds)) / 2
-    by_r = {}
-    for x, y in ((x, y) for y in range(h) for x in range(w) if (x, y) not in text):
-        by_r.setdefault(round(2 * math.hypot(x - cx, y - cy)), []).append(pix[y * w + x])
+    red = lambda x, y: 0 <= x < w and 0 <= y < h and rgb[pix[y * w + x]][0] > 60  # noqa: E731
+    # fit the ellipse A x^2 + B y^2 + C x + D y = 1 to the disc's edge pixels outside the text column
+    edge = [(x + 0.5 * dx, y + 0.5 * dy) for y in range(h) for x in range(w) if (x, y) not in text and red(x, y)
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)) if not red(x + dx, y + dy)]
+    m = np.array([(x * x, y * y, x, y) for x, y in edge], float)
+    a, b, c, d = np.linalg.lstsq(m, np.ones(len(edge)), rcond=None)[0]
+    cx, cy = -c / (2 * a), -d / (2 * b)
+    k = 1 + a * cx * cx + b * cy * cy
+    ax, ay = math.sqrt(k / a), math.sqrt(k / b)
+
+    old = pix[:]
     for x, y in text:
-        r = round(2 * math.hypot(x - cx, y - cy))
-        ring = by_r[min(by_r, key=lambda k: abs(k - r))]   # nearest sampled radius (the centre has none)
-        pix[y * w + x] = max(set(ring), key=ring.count)
+        u, v = (x - cx) / ax, (y - cy) / ay
+        sx, sy = round(cx - v * ax), round(cy + u * ay)     # the side of the disc for the strip's top/bottom
+        if not (0 <= sx < w and 0 <= sy < h) or (sx, sy) in text:
+            sx, sy = round(cx + v * ax), round(cy - u * ay)  # the other side
+        if not (0 <= sx < w and 0 <= sy < h) or (sx, sy) in text:
+            sx, sy = cx0 - 1, y                              # the centre turns into the strip: flat red beside it
+        pix[y * w + x] = old[sy * w + sx]
     # ink: the brightest text grey; antialias: a mid grey; both from the original's text pixels
     greys = sorted({i for i in range(len(rgb)) if grey(i)}, key=lambda i: -sum(rgb[i]))
     ink, mid = greys[0], greys[len(greys) // 2]

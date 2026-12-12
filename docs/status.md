@@ -18,6 +18,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/release.py`, version bump) when the owner wants it. The movie lines had no reviewer pass: a
   `translate-retro-game:reviewer` read of `gfx/fmv_subs.tsv` is the open follow-up, plus an in-game look at a
   disc 2/3 movie (scenes reaching HMM_05-11 not mapped yet).
+- **Session 72 (loading card edge):** The owner saw the red disc's edge lumpy where the text column was inpainted
+  (`docs/screenshots/phase8/loading_compare.png`). Cause: the disc is an ellipse (63x~57 px) but the fill went by
+  circular radius. `gfx.render_card` now fits the ellipse and copies each strip pixel from its point turned 90
+  degrees round it; rim line continuous, no lumps. Re-shot `loading_compare.png` and `loading_card.png` (warp
+  a_00_0 --build, f9300). All 3 discs rebuilt (EXE changed): disc 1 track 1 sha1 0a2cc442, disc 2 356c8e3a,
+  disc 3 05991edb; check green. The v1.0 zip predates this too.
 - **Session 70 (phase 9 done):** Sessions after 69 (commits 8164cff, 89272d6) did the polish pass b295-b380 (every
   docs/polish.md line ticked or waived, D29), the story re-review (story gate 120/120) and wrote `tools/release.py`.
   This session: (1) **Full build re-tour** (the polish changed ~1,800 lines, so the visual manifest was stale):
