@@ -25,7 +25,7 @@ ZMAP@80091520	name	army to organize (map prompt)
 ZMAP@80091660	name	army to organize (map message)
 ZMAP@800916D4	item	%sを手に入れたぜ: item or general (docs/bin_callers.tsv)
 ZMAP@800916E8	item	%sを入手しました: item
-ZMAP@800917B0	name	general gained experience (measured: Kutani, docs/screenshots/phase7/map_message_wrap32.png)
+ZMAP@800917B0	name	general gained experience (measured: Kutani, work/qa/shots/phase7/map_message_wrap32.png)
 ZMAP@800917CC	name	general leveled up
 ZMAP@80091984	name	smith reply (%s様)
 ZMAP@80091A4C	name	fortune (%s殿)
@@ -43,5 +43,5 @@ ZMAP@80091EE8	castle	ignored advice
 ZMAP@80091F3C	castle	ignored advice
 ZMAP@80092254	name	army to organize (map prompt)
 ZMAP@800922F0	name	army to organize (map message)
-ZMAP@80093854	castle	castle panel title (docs/screenshots/phase7/map_castle_panel_21.png)
+ZMAP@80093854	castle	castle panel title (work/qa/shots/phase7/map_castle_panel_21.png)
 ZMAP@80093864	castle	castle panel title

@@ -12,14 +12,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Lines found with Demucs vocal separation + faster-whisper large-v3, speakers from frames + pitch + the event
   script (method: docs/re/graphics.md §Movie subtitles). Not subtitled: screams/battle cries, the sung vocals of
   HMM_20/21. Checked: preview sheets of every line (`tools/fmvsub.py preview`), decoded rebuilt files (subtitle
-  band >= 33.8 dB), HMM_01 in game (`docs/screenshots/phase9/fmv_subs_ingame.png`), smoke ok, check green
+  band >= 33.8 dB), HMM_01 in game (`work/qa/shots/phase9/fmv_subs_ingame.png`), smoke ok, check green
   (new `tests/test_fmvsub.py`). Build: disc 1 track 1 sha1 34b57c6f, disc 2 acb27f65, disc 3 fec1dc63.
   README + release.py README template list the subtitles. **The v1.0 zip predates this:** cut a new release
   (`tools/release.py`, version bump) when the owner wants it. The movie lines had no reviewer pass: a
   `translate-retro-game:reviewer` read of `gfx/fmv_subs.tsv` is the open follow-up, plus an in-game look at a
   disc 2/3 movie (scenes reaching HMM_05-11 not mapped yet).
 - **Session 72 (loading card edge):** The owner saw the red disc's edge lumpy where the text column was inpainted
-  (`docs/screenshots/phase8/loading_compare.png`). Cause: the disc is an ellipse (63x~57 px) but the fill went by
+  (`work/qa/shots/phase8/loading_compare.png`). Cause: the disc is an ellipse (63x~57 px) but the fill went by
   circular radius. `gfx.render_card` now fits the ellipse and copies each strip pixel from its point turned 90
   degrees round it; rim line continuous, no lumps. Re-shot `loading_compare.png` and `loading_card.png` (warp
   a_00_0 --build, f9300). All 3 discs rebuilt (EXE changed): disc 1 track 1 sha1 0a2cc442, disc 2 356c8e3a,
@@ -34,7 +34,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ren_c_15_2 box caught between lines (dense run fine); c_17_2 **侍 timer badge** = PUPPET/HMK_TE01.VLY, kept as
   art (**D30**, README updated); e_00_h00 save box: the English credits end later than the original's, so the tour
   stops before it; a dense run shows "Save your game.", "Checking...", "Saving..." / "Do not remove the memory
-  card.", file select and overwrite prompt in English (`docs/screenshots/phase8/memcard_saving.png`; first in-game
+  card.", file select and overwrite prompt in English (`work/qa/shots/phase8/memcard_saving.png`; first in-game
   shot of the memcard_msg group). (2) **Hotfix:** EXE@800109D0 "Checking" -> "Checking..." (matches "Saving...";
   12-byte slot), checked in game, gate waived for that build (`MANIFEST.waive`). (3) Release gates: smoke ok,
   jp_left 0 unintended (debug 108, known 21, tty 195), vqa 863/863, story 120/120, cover 38,325/38,327 (2 waived),
@@ -42,17 +42,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   **Next (owner):** playtest the v1.0 patches, then publish if wanted (`references/pipeline.md` §Publish). Any later
   text change needs a new tour or a waive with an in-game check, and `release.py --force`.
 - **Session 69 (phase 8 -> 9):** s51 leftovers closed. (c) **Duel command menu in game:** ATTACK / SPECIAL / ITEM /
-  RANGE / FORMATION / RETREAT and the S/M/L popup (`docs/screenshots/phase8/kaku_cmd_menu.png`, run
+  RANGE / FORMATION / RETREAT and the S/M/L popup (`work/qa/shots/phase8/kaku_cmd_menu.png`, run
   `work/qa/warp/kaku_btn2` f11610; route: `kaku` scene, `--var PRESS_AT=0`, 30x "54 -;6 circle", then "84 -;6 cross"
   x2, "84 -;6 down" x2, frames 11600-11700). Down/up switch the acting character, not the menu cursor; the menu shuts
   after ~120 frames, so FORMATION (FORE/REAR), COMBO OK and Low Spirit! were not reached in game: they are rows of the
   same KSSTATE.VLY sheet, checked in a decode of the built data (`gfx.py preview vlz`,
-  `docs/screenshots/phase8/data_ksstate.png`). States made by warp freeze in play.py (skill-gotchas line 16): drive
+  `work/qa/shots/phase8/data_ksstate.png`). States made by warp freeze in play.py (skill-gotchas line 16): drive
   KAKU by PRESS routes. (b) **ETC.DAT army plates / 0x15C10 STA panel:** ring command 6 is Form (編成); it does
   nothing on turn 1 with `edit_ok.mcd` or `stress_max.mcd`, so the plates stay data-checked
   (`data_etc_10140.png`, `data_etc_15c10.png`; the same block's Info tabs and stat labels are in game since s51).
   (a) **TACT seals in game:** the duel intro cards carry them ("Kukone Army", "Kiyomizu";
-  `docs/screenshots/phase8/tact_seals.png`, tour `game_over` f16800). Build unchanged (disc 1 track 1 sha1
+  `work/qa/shots/phase8/tact_seals.png`, tour `game_over` f16800). Build unchanged (disc 1 track 1 sha1
   8b0b5db7), check green (75 tests).
   **Resume here (phase 9):** the release done-when (skill table, `references/pipeline.md` §Release): every chapter's
   story-pass verdict still current (`qa_gate.py check work/qa/story/manifest.tsv`; lines changed after phase 6 lose
@@ -147,7 +147,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   150`), N1 (428/459): delete their walk_ dirs and re-run; EVENT2 N0/N1/N3 likewise; (c) `cover.py report --list`,
   waive the rest with reasons in docs/text_unshown.tsv; (d) choices (op 87/C0) and bin strings
   (`probe_strings.lua`, --debugger). Then the s51 leftovers, phase-8 done-when, phase 9.
-- **Session 60 (phase 8):** (1) **inkbox done** (shots `docs/screenshots/phase8/inkbox_*.png`): council menu
+- **Session 60 (phase 8):** (1) **inkbox done** (shots `work/qa/shots/phase8/inkbox_*.png`): council menu
   plates centred (25/24, 25/24, 5/5, 25/23, 27/26 px). The others are left-aligned by the game itself, matched
   against the original's shot of the same box: op-87 box (chr_04_1 v3.1=14, f11300) left 18 / right 15, original
   18 / 8, top/bottom 7/10 in both; op-C0 plates (chr_10_1 v3.1=4, f11160) left 2-4 like the original's 2-3, plates
@@ -173,7 +173,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   inpainted and re-lettered, 470 frames re-encoded by jPSXdec, held by `fmv.verify` in `build.verify_bins`, cached
   in `work/fmv/cache/` (Java/jPSXdec/OpenCV only needed when the tsv, script or fonts change; `pip install
   opencv-python-headless`). New test `tests/test_fmv.py`. title + omake_0 re-toured and reviewed ok; H1-H4 (past
-  the tour's end) shot in game, `docs/screenshots/phase8/fmv_credits.png`, review agent ok after fixes (leftover
+  the tour's end) shot in game, `work/qa/shots/phase8/fmv_credits.png`, review agent ok after fixes (leftover
   ー strokes, logo-mark bleed, H1 label on bright leaves, H2 near the right edge). Gate `vqa.py check`: 859 sheets,
   **0 not ok**. Check green (75 tests), smoke ok, build disc 1 track 1 sha1 8b0b5db7.
   **Resume here:** the rest of the Session 56+ Resume list below: (2) inkbox on choice boxes, (3) text coverage,
@@ -181,14 +181,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Session 58 (phase 8):** (1) **Staff-roll glow fixed:** the per-line glow is a type byte in STAFF.BIN's line
   table (0 name, 1 section, 2 heading, 3 company) picking a strip of `STAFF_BG.DVE`; `gfx.glow_patch` widens the
   green and yellow strips to x 6-185 (docs/re/graphics.md §Credits, Glows). e_00_h03/h04 re-toured, 14/14 ok.
-  Shot `docs/screenshots/phase8/staff_glow.png`. Check green (72 tests).
+  Shot `work/qa/shots/phase8/staff_glow.png`. Check green (72 tests).
   (2) **Opening FMV credits (the last 2 gate issues, title/vqa + omake_0/vqa): researched, not fixed.** They are in
   `MOVIE/HMM_20.STR` (disc 1 only); cards, frame ranges, English, the verified jPSXdec export/replace commands and
   the plan are in docs/re/graphics.md §Opening movie credits. jPSXdec v2.0 is unpacked in `tools/jpsxdec/`
   (gitignored), Java 17 in `~/.jdks/`. (Done in session 59.)
 - **Session 57 (phase 8):** (1) **Duel intro 対 -> "VS"** (gfx group `versus`): a raw 48x48 4-bit image in
   TCCMN.LZD (docs/re/graphics.md §Duel intro 対), redrawn by `gfx.versus_patch` over the text build's TCCMN,
-  span allowed in `build.verify_bins`, tested in test_gfx. Shot `docs/screenshots/phase8/duel_versus.png`. New probe
+  span allowed in `build.verify_bins`, tested in test_gfx. Shot `work/qa/shots/phase8/duel_versus.png`. New probe
   `tools/lua/probe_vram.lua` (VRAM + RAM dumps at frames). game_over, game_over_3/4, battle_e_kaku re-toured and
   reviewed: all ok (2 flags on "focus attack" were a unit's weapon crossing the box: `verdicts/recheck_3.tsv`).
   (2) **Staff band, not solved:** STAFF.BIN loads at 0x800911B0; STAFF.CHM is in RAM at 0x80168FF0 during the roll
@@ -212,7 +212,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   count; `insert.zmap_plates` (called in `build.patches`, spans in `build.ASM_RANGES`, test in test_insert) sets it
   from the English. menu_map_train, battle_skill, fie_c_04_2, menu_map_ring re-toured: ok. (3) Not bugs, in
   `work/qa/verdicts/recheck_2.tsv`: c_22_2 (1 px glyph bearing), menu_map_turn (the advisor line shows at f5040
-  and the route dismisses it: `docs/screenshots/phase8/turn_advisor.png`), game_over/vqa_9 (滅 watermark kept, D26).
+  and the route dismisses it: `work/qa/shots/phase8/turn_advisor.png`), game_over/vqa_9 (滅 watermark kept, D26).
   (4) **Staff-roll yellow band** (company headings): a fixed glow at x 196-235 in both builds; the original gives
   long company names (無錫馬良動画有限公司 slot 270, 東京アニメーションセンター 294) **no** glow. Fix to do: drop the
   glow for English company lines wider than the band (Group TAC Digital Lab 315/355, Takahashi Production T2 Studio
@@ -241,7 +241,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (e_00_h00, e_00_r5, fie_c_03_2, tansaku, tact_tut_*). (4) **Fixed: map command ring labels cut to 4 cells**
   ("Atta", "Scou", "Invi"): `text.asm` widens the ring's clip window 24 -> 48 px, its plate to 4 middle pieces, the
   scroll gap/step, and shifts it 12 px left; ZMAP.json centres the 10 labels with leading spaces; boxes.tsv
-  ring_cmd 8. Shot `docs/screenshots/phase8/ring_attack.png`. (5) Save list heading centred (7 leading spaces, the
+  ring_cmd 8. Shot `work/qa/shots/phase8/ring_attack.png`. (5) Save list heading centred (7 leading spaces, the
   original has 6 before 22 cells).
   **Not bugs** (write them as ok in a recheck file with these reasons): omake_1/2 black tile (the English menu
   shows at f9690, timing only: `work/qa/warp/omake1_dense`); "Ninja Suord" (reads "Sword" at full size, a downscale
@@ -294,7 +294,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   disclaimer reachability.
 - **Session 51 (phase 8):** (1) **Game-over cards all in game:** scenes `game_over_2`..`_5` (mkscenes: the
   `game_over` route + held poke `!0x80086048=N`; OPENING 0x80094448 picks GAMEOVER.DAT entry halfword
-  0x80086048 - 1), shots `docs/screenshots/phase8/gameover_2..5.png` (f29000). (2) **ZMAP/ETC.DAT map UI (D24)** in
+  0x80086048 - 1), shots `work/qa/shots/phase8/gameover_2..5.png` (f29000). (2) **ZMAP/ETC.DAT map UI (D24)** in
   `gfx/vlz.tsv`: 0x10140 army plates, Army/Captain/Sorcery/Soldier Info tabs, stat labels (style a: the inpainted
   style w grew the block 23248 -> 26660 and the build refuses a larger ETC.DAT; a = 20964); 0x15C10 STA/ATK/DEF/AGI;
   0x3060 date "1 / 4 / 1" and talisman "[icon] 0" (new style h = m with the ground voted from mid-tone colours only;
@@ -314,13 +314,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   CLUT, streams, UAD, STP) with every section 4-aligned (`vlzenc.uad`, `docs/re/graphics.md` §VLZ format, test in
   `tests/test_vlz.py`). Untouched re-encodes grow by 4 bytes (188 of 770 blocks; 12 on one), relettered ones
   shrink. The parked rows are live (`gfx/vlz_pending.tsv` removed); clear0 stays off (not needed). In game:
-  `docs/screenshots/phase8/kaku_hud.png` (warp `game_over --build --frames 27400 --as kaku_s50c`, f27200; f27400
+  `work/qa/shots/phase8/kaku_hud.png` (warp `game_over --build --frames 27400 --as kaku_s50c`, f27200; f27400
   shows LOSSES / DEFEAT). Row tags まえ/うしろ sized from the UAD (two 16x8 sprites at 64,128 / 80,128): FORE /
   REAR (style m; m's border ground now skips the ink colour, else REAR came out a white block). FORE/REAR and the
   command menu / status popups are not yet seen in game (need a duel where the player picks commands).
   Scene `kaku` (debug setup menu -> battle) with `--build --state --mash 60` ends on the command menu: ATTACK /
   FORMATION tab, S/M/L button icons in the special list, combo 10, shield/sword icons all English
-  (`docs/screenshots/phase8/kaku_cmd.png`, run `kaku_s50m`, state `work/states/kaku.sstate`, play session
+  (`work/qa/shots/phase8/kaku_cmd.png`, run `kaku_s50m`, state `work/states/kaku.sstate`, play session
   `work/play/kaku50`: one `down` did not move the tab; the menu's buttons are still unknown).
   Check green (70 tests), smoke ok on the 9b8f797 build.
 - **Resume here (phase 8, session 51+):** (1) shots of the duel command menu (ATTACK..RETREAT), the status cells,
@@ -350,7 +350,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `vlz_image` leaves out, or from how KAKU uploads the sheet (its own copy of the decoder? a fixed packed size or
   block count read from the header?); add one sheet at a time (KSP000 first, smallest; then KSSTATE without
   clear0; then clear0) and warp `game_over --build --frames 27400` after each; compare VRAM with a `ppudump`-style
-  probe if needed. Then size まえ/うしろ, take `docs/screenshots/phase8/kaku_hud.png` (f27000 crop 0,150,320,90 zoom 3) and shots of the command menu / status popups. (2)-(4) as in session
+  probe if needed. Then size まえ/うしろ, take `work/qa/shots/phase8/kaku_hud.png` (f27000 crop 0,150,320,90 zoom 3) and shots of the command menu / status popups. (2)-(4) as in session
   48's Resume below (game-over cards, rest of VLZ: ZMAP/ETC.DAT, PUPPET, EVENT.BIN 枚; TACT seal screen; tour).
 - **Session 47 (phase 8):** **VLZ encoder** `tools/vlzenc.py` (format read from EXE 0x8001B330: `docs/re/graphics.md`
   §VLZ format; Python decoder matches the EXE; all 770 disc-1 VLZ blocks re-encode to the same pixels/CLUT, never
@@ -358,7 +358,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   cards columns; packs rebuilt by `vlz_pack`, checked by `verify_vlz` in `gfx.py check` and `build.verify_bins`;
   `render_card_image` split so `render_card_pixels` serves any decoded image). Done in data: the 5 game-over cards
   (GAMEOVER.DAT; new style g) and KSSTATE2 plates DRAW / TIME UP / VICTORY / DEFEAT / LOSSES / ESCAPE (style b; new
-  style e for 消耗率). In game: `docs/screenshots/phase8/gameover_1.png` (warp `game_over --build --frames 28800`,
+  style e for 消耗率). In game: `work/qa/shots/phase8/gameover_1.png` (warp `game_over --build --frames 28800`,
   f28800, disc 2). `build.stage` now fills sectors a shrunk file frees with a dummy (they were raw zero sectors).
   All 3 discs built, check green (69 tests; the log shows "Windows fatal exception: access violation" lines from
   unicorn during tests, which still pass). Readings to confirm: game-over names Kaisei (回青), Jakatsu (蛇渇).
@@ -370,7 +370,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   the load base; TACT.json lost its 6 `exe:` refs and the bogus entry; `test_no_exe_ref_into_overlay_table`. The
   overlay table is now identical to the original on all 3 discs. `warp.py --cue` (new) boots any experiment image
   (a padded original data track ran the roll fine: the CD-DA track shift was not the cause). Credits English in game:
-  `docs/screenshots/phase8/credits_1.png`, `credits_2.png`, `credits_end.png` (staff1 f16200/f27900/f29100; roll
+  `work/qa/shots/phase8/credits_1.png`, `credits_2.png`, `credits_end.png` (staff1 f16200/f27900/f29100; roll
   ~f10500-29100, then the clear-save screen). Disc 3 too: `credits_disc3.png` (staff3 f28500, slot 437 line).
   `game_over --shot-every 20` (run `go_dense`) shows no KSSTATE2 plate at f27200-27600: f27400 is KSSTATE (防/気
   still Japanese, item 3), then black; the result plate may not show in this run (try a duel won/lost by time).
@@ -383,7 +383,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   phase-8 list (screen tour + visual QA via review_agent.py, inkbox, stress saves, textcover).
 - **Session 46 (phase 8):** EVCG 180 found (N3 0x1723, disc 3: card 523 + `9A` + four `9B` columns; new card style
   q = b turned vertical, white on a flat dark ground): "Next day, / Tenmoku was gone / from the Kukone / army." in
-  game `docs/screenshots/phase8/strip_180.png` (scene `strip_180`). 225 is Himiko's portrait, no text (kept).
+  game `work/qa/shots/phase8/strip_180.png` (scene `strip_180`). 225 is Himiko's portrait, no text (kept).
   **Credits (item 2) done in data:** STAFF.CHM is a u32 offset table (443 slots), not a CHM (`docs/re/graphics.md`
   §Credits); group `staff` (`gfx/staff.tsv`, 413 plates + the 完 card "The End"; `gfx.staff_build`,
   `verify_staff` in `gfx.verify`, test `test_staff_build` discs 1/3; `tools/staff_dump.py SLOT..`). PT Sans Bold 11
@@ -396,12 +396,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   new card style s (word-wrapped paragraph boxes, right to left); English in game `scroll_87.png`, `scroll_167.png`
   (scenes `scroll_87`/`scroll_167`). Location strips 222-224/226/227/251/253 and boss plates 41/101/103/129/159/161/
   163/174/176 (op 9A load + 9B per column; each uses its background card's CLUT): style u (o turned vertical), one
-  row per column; all 16 in game `docs/screenshots/phase8/strips.png` (scenes `strip_N`, drawn at test positions over
+  row per column; all 16 in game `work/qa/shots/phase8/strips.png` (scenes `strip_N`, drawn at test positions over
   their own background card). 163's tiny column is a polish line. All 3 discs built, check green (64 tests).
 - **(credits shot blocked by open bug 2) was: Resume here (phase 8, session 47+):** credits in-game shot (not taken in s46: the run was stopped by the host
   for low memory before its first frame): `build.py` all discs first (build/ disc 1 predates the "The End" card),
   then `warp.py staff1 --build --frames 60000 --shot-every 300` (the roll starts near f10500), zoomed shots into
-  `docs/screenshots/phase8/credits_*.png`, and staff3 on disc 3 (slot 437); VLZ (item 4: write the VLZ encoder,
+  `work/qa/shots/phase8/credits_*.png`, and staff3 on disc 3 (slot 437); VLZ (item 4: write the VLZ encoder,
   decoder EXE 0x8001B330, test by unicorn round trip like `dve.py`; OPENING 18 incl. prologue cards + game over,
   KAKU 16 incl. KSSTATE2 消耗率/敗北, PUPPET 13, ZMAP 4, EVENT.BIN 1); the TACT seal screen; then the rest of the
   phase-8 list (screen tour + visual QA sheets via review_agent.py, inkbox, stress saves, textcover).
@@ -410,7 +410,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   find the TACT screen that shows a unit seal and shoot it; then STAFF.CHM credits (item 2), VLZ (item 4), then the
   rest of the phase-8 list (screen tour + visual QA sheets via review_agent.py, inkbox, stress saves, textcover).
 - **Session 44 (phase 8):** omake event-art menus 649-663 English (15 x 12 title plates + Event Art / Portraits /
-  Back; D22), in game `docs/screenshots/phase8/evcg_649.png`, `evcg_653.png`, `evcg_660.png`; style n erases with
+  Back; D22), in game `work/qa/shots/phase8/evcg_649.png`, `evcg_653.png`, `evcg_660.png`; style n erases with
   grow 2 (a ghost of 夏 stayed). 239: plate tops erased (kana tops above y 16 were left), coloured 一二三 -> coloured
   1 2 3 (new style c), in game `evcg_239.png`. TACTDATA done (item 3): group `seals` (`gfx/seals.tsv`, 119 seals +
   VICTORY/DEFEAT/ESCAPE banners, `gfx.verify_tim_lzd` in `build.verify_bins` and `gfx.py check`, 2 tests); DEFEAT in
@@ -424,7 +424,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   222-227/251/253, boss plates; then STAFF.CHM credits (item 2; `omake_0` plays the staff sequence with vertical
   Japanese titles), VLZ (item 4: KSSTATE2 消耗率/敗北 shows in `game_over` f27360+), then the rest of the phase-8 list.
 - **Session 43 (phase 8, cards in game):** scene `evcg_N` (OMAKE_B with its card op patched, `docs/re/graphics.md`)
-  shows any EVCG entry full screen: in game and zoomed into `docs/screenshots/phase8/`: 143 (`evcg_143.png`), 230,
+  shows any EVCG entry full screen: in game and zoomed into `work/qa/shots/phase8/`: 143 (`evcg_143.png`), 230,
   231, 240, 665-667 (`evcg_N.png`), 646-648 (`disc_swap_N.png`), 238. New card styles n / v (black ink on wood,
   v turned vertical): omake menu 238 (Music / Event Art / Movies / Extras, glossary) and 239 (plate sprites + the
   numeral cells as digits). `warp.lua` now applies `s0x` script patches to ZMAP-run scripts too (`spokes`), but
@@ -444,17 +444,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   screenshot), x (pale ink over a flame, dark rim). Drawn (preview only, **not yet seen in game**): 646-648 "Please
   insert DISC n", 142 YOU LOST, 665-667 army cards (Unit Captain / First..Third Army / Leader / names), 230/231
   battle-HUD tutorial (Kutani, Info/Item/Move/Cast/Flee as in TACT, Orders, Battle Map, Getting Ready, Ready!).
-  Previews `docs/screenshots/phase8/*_preview.png`; `tools/evcg_dump.py IDX..` dumps original entries. Warp
+  Previews `work/qa/shots/phase8/*_preview.png`; `tools/evcg_dump.py IDX..` dumps original entries. Warp
   `zmap1_0 --build --frames 40000 --mash 40` did not reach the army cards (stops in a dialogue near f19000): find
   the ZMAP1 offset of `89 99 02` (665) and warp/poke nearer. Disc 1 builds, smoke ok, check green (63 tests).
 - **(done s43 but 142) was: Resume here (phase 8, session 43+):** in-game shots of 646-648/142/665-667/230/231 (zoomed, into
-  `docs/screenshots/phase8/`); then the rest of the cards list below (omake menus 238/239 + 649-663, story cards
+  `work/qa/shots/phase8/`); then the rest of the cards list below (omake menus 238/239 + 649-663, story cards
   87/167 4-bit, 180, vertical titles, boss plates), then STAFF.CHM, TACTDATA, VLZ.
 - **Session 41 (phase 8, EVCGDATA cards):** group `cards` (`gfx/cards.tsv`, one row per text piece: erase rect,
   text box, align, size, style w/k; renderer `gfx.render_card_image`: mask + onion-peel inpaint + outlined PT Sans
   Bold quantised to the card's CLUT; DVE or raw DVEB, whichever is smaller). Done: entries 0 (date card), 2
   (Excavation Site), 4, 5 (Kyushu Sogo University / Institute of Archaeology, D21); in game
-  `docs/screenshots/phase8/cards_a00.png`. `chm_build` now keeps the archive layout (EVCGDATA is out of index order
+  `work/qa/shots/phase8/cards_a00.png`. `chm_build` now keeps the archive layout (EVCGDATA is out of index order
   and shares blocks); `gfx.py check` skips the EXE (it crashed on it). EVCGDATA inventory (78 survey rows ->
   entries): story cards 87 (400x240 4-bit), 167 (640x240 4-bit), 180, 240, endings 248/250/252/254/256/258; boss
   plates 41, 101, 103, 129, 159, 161, 163, 174, 176; small vertical brush titles 222-227, 251, 253 (24-40 px
@@ -465,7 +465,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   paper); done 248-258 (ending cards, "And so X, / who fought with distinction / ... / as the thirteenth
   Himiko—"), 240 (Oribe's father's letter), 143 (This Week's Date Spot). Event op `0x89 h` = show EVCG entry h
   (`docs/re/graphics.md` lists which scripts show which entry). In game: ending card (e_00_0 f13440,
-  `docs/screenshots/phase8/ending_card_tadami.png`); **not yet seen**: 240 (try warp chr_13_1, disc 2) and 143
+  `work/qa/shots/phase8/ending_card_tadami.png`); **not yet seen**: 240 (try warp chr_13_1, disc 2) and 143
   (FIE_C_*, discs 2/3): rebuild discs 2/3 first. Disc 1 builds, smoke ok, check green.
 - **Resume here (phase 8, session 42+):** cards group, in order: 646-648 disc swap ("Please insert DISC n": keep
   the logo; the digit is a blue sprite, move it), 142 YOU WON!!/負け (YOU WON is English already: only 負け ->
@@ -479,12 +479,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`build.patches` -> `gfx.patches`) and `gfx.verify` in `verify_bins` (untouched entries byte-identical, replaced ones
   same size/mode/CLUT, archive not larger). Fonts: PT Sans (Narrow) Bold, OFL, in `fonts/` (`docs/fonts.md`).
   Pilot: **names** (NAMEDATA.CHM, 78 plates, `gfx/names.tsv`, D20): in game only the top 16 rows show inside the
-  red bar; shot `docs/screenshots/phase8/plate_himiko.png` (warp `a_00_0 --build`, f9900). Second group:
+  red bar; shot `work/qa/shots/phase8/plate_himiko.png` (warp `a_00_0 --build`, f9900). Second group:
   **loading** (EXE TIMs: 読み込み中 card done in game, `loading_card.png`; the ◆読み込み中◆ banner is drawn but its
   screen is not found yet). Disc 1 builds, smoke ok, check green. Discs 2/3 not rebuilt this session (same archive
   and EXE offsets; run `build.py` before any disc-2/3 warp).
 - **Graphics plan from session 40 (item 1 in progress, see Resume above):** graphics groups next, in-thread with `tools/gfx.py` (Orca: no subagents),
-  each = TSV + renderer + `gfx.py preview` + a zoomed warp shot into `docs/screenshots/phase8/`:
+  each = TSV + renderer + `gfx.py preview` + a zoomed warp shot into `work/qa/shots/phase8/`:
   1. `EVCGDATA.CHM` cards (location/date/boss/ending cards, omake menu, battle HUD art; DVE + DVEB, some cards
      store tiles out of order: `graphics_text.tsv` rows); scenes `a_00_0` (date + 発掘現場 cards), `e_00_r*`.
   2. `STAFF.CHM` credits (414 images; D3 English, D2 romanised; disc 3 adds 0x84884 編曲): needs a credits
@@ -499,7 +499,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1. `%s` linted at its longest value: `docs/bin_vars.tsv` (castle 10 / name 12 / item 13, `batches.with_vars`,
      used by `batches.py check` and `boxes_text.py`); a drawn `%s` with no row fails. 2. map_message measured
      (`--qa ZMAP@800917B0`, warp `menu_map_train`): hard wrap after 32 cells, a 32-cell row + `\n` draws no blank
-     row -> budget 32 (`docs/screenshots/phase7/map_message_*.png`); castle panel plate grows to "Hisakajima
+     row -> budget 32 (`work/qa/shots/phase7/map_message_*.png`); castle panel plate grows to "Hisakajima
      Unscouted" (21, warp `zmap3` **disc 3**) -> budget 21. 3. Balanced wrap (`batches.wrap_box`), lint fails a
      paragraph ending on a row under 6 cells; `batches.py rewrap --write` re-wrapped 1965 event entries (words
      unchanged); story verdicts carried by `tools/storywaive.py` (111 chapters, line breaks only; gate 120/120).
@@ -527,14 +527,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Session 37:** 隊長情報 and 兵士情報 class fields are 12 cells (`tools/asm/text.asm` `cap_panel`/`sol_panel` at
   ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` ZMAP now 0x800D5800; `docs/re/engine.md` §Wider panels):
   `Lv`+level move 16 px right, `体` 9 px right and the soldier class starts at x+4. Shots (12 W via `--qa`):
-  `docs/screenshots/phase7/info_captain_wide.png`, `info_soldier_wide.png`. `docs/boxes.tsv` info_class = 12,
+  `work/qa/shots/phase7/info_captain_wide.png`, `info_soldier_wide.png`. `docs/boxes.tsv` info_class = 12,
   `boxes_text.py check` 0 problems. All 3 discs build, check green (test_build allows the new asm ranges and ZMAP's
   growth to the stubs' end), disc 1 smoke ok, `menu_map_info --build` warp ok.
 - **(done s38) was: Resume here (phase 7, session 38):** item 3 below (talisman digit, 周目 "Run 2", "Castles %02d", Biwajima labels,
   TACT △・□, ZMAP `、`), then the build lint/romdiff green (`references/pipeline.md` §Checks). Then phase 7 is done.
 - **Session 36:** D18: the 軍団情報 row panel is 54 px wider (`tools/asm/text.asm` now also patches ZMAP.BIN; stub
   `army_panel` in the old reader's spare EXE bytes; `docs/re/engine.md` §Wider panels). Name 12 cells, troop class
-  12; arrow moved; shot `docs/screenshots/phase7/info_army_wide.png` (warp `menu_map_info --build`, **disc 2**: the
+  12; arrow moved; shot `work/qa/shots/phase7/info_army_wide.png` (warp `menu_map_info --build`, **disc 2**: the
   scene's disc column). Box gate: `info_name` passes (budget 12); only `info_class` left (隊長情報 class to the
   baked `Lv` = 9 cells, 兵士情報 to `体` = 10). New probes: `tools/lua/probe_word.lua` (RAM word), `probe_regs.lua`
   (registers + stack args at an exec breakpoint, `--var AT=.. DISTINCT=1`, needs `--debugger`). All 3 discs build,
@@ -543,7 +543,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Snakecharmer, Ex-Big Four 11, Mainlander/Sky People/Dragonfolk 10). 隊長情報: find the panel's sprite call (the
   panel texture is ETC.DAT VLZ 0x10140, `tools/vlz.py work/disc2/tree/ZMAP/ETC.DAT --off 10140 --png F`; `Lv` at
   about (188,57)); cover the old `Lv` with a bar piece, draw `Lv` from the texture ~3 cells right, move the `%2d`
-  level (ZMAP 0x800B0014 `addiu a0, s4, 0x76`) after it. 兵士情報 (`docs/screenshots/phase5/info_soldier.png`): the
+  level (ZMAP 0x800B0014 `addiu a0, s4, 0x76`) after it. 兵士情報 (`work/qa/shots/phase5/info_soldier.png`): the
   `体` label (texture VLZ 0x15C10 row panel) 2 cells right, or HP digits. Then set `info_class` to 12 with shots.
 - **Session 35:** TCCMN rebuilt (`insert.tccmn_rebuild`: header-addressed sections, TACT copies them to the heap, so
   the file may grow; `docs/re/text.md`). Disc 1 smoke ok; warps on the build ran through for EVENT (e_00_0), TACT
@@ -722,7 +722,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     0x8005379C=54,0x8005379D=40,0x8005391F=32,0x80053920=36,0x80053921=33,0x80053922=45,0x80053923=42,
     0x80053924=39,0x80053925=40;` prepended and `@+0x800608E0=3;300 -;300 -;6 start;300 -;6 circle;90 -;6 right;
     30 -;6 circle;120 -;6 down;30 -` after the battle starts) -> `work/qa/warp/m5_tactskill` p48.
-  - Measured (`docs/screenshots/phase5/tact_skill.png`, `tact_map.png`): new groups `tact_skill` 15 (TCCMN names,
+  - Measured (`work/qa/shots/phase5/tact_skill.png`, `tact_map.png`): new groups `tact_skill` 15 (TCCMN names,
     column to the count), `tact_skill_desc` 26 (TACT@800911B0..8009130C effect lines, split off tact_label; box
     hugs the text at the right edge), `tact_map` 12 (TCCMN map names, auto-sized plate top left). tact_label is now
     12 cells max (unit names, 無し/不明, item verbs, PAUSE/勝ち/負け, help ON/OFF).
@@ -733,7 +733,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the loop at TACT 0x800B3BC0: from the map 道具一覧 store? try card `edit_store.mcd` instead of edit_rich).
     tact_result/tact_msg: a won battle / enemy retreat (a strong poked general, or poke enemy HP). equip_desc/
     council_help as session 21.
-- **Session 21:** measured (shots in `docs/screenshots/phase5/`, run dirs `work/qa/warp/m5_*`):
+- **Session 21:** measured (shots in `work/qa/shots/phase5/`, run dirs `work/qa/warp/m5_*`):
   - choices: op 87 = one centred box sized from the longest option (`choice` 32: `--qa` test in `m5_chr04q`, a
     32-byte option draws clean, 40 bytes break the frame; scene `chr_04_1 --var "POKE='v3.1=14'"`, choice at
     f11064). Op C0 = three fixed-width plates from x = the op's first arg (0x64 x42, 0x8C x2, 0xA6 x7) to x+152:
@@ -769,7 +769,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   by the record field that points at the string (pointer at +0x14 mod 0x20 = name -> kaku_name 106, any other =
   skill -> kaku_skill 93; records 0x20 bytes at 800C27xx..800C3B94); ZMAP@800918C0 (end-turn confirm) ->
   map_message; EVENT@80093370 (贈り物がありません) -> new gift_empty. KAKU debug menu callers -> `debug`.
-  Measured (shots in `docs/screenshots/phase5/`, from `warp.py SCENE --build --shot-every N --as m5_SCENE`, dirs
+  Measured (shots in `work/qa/shots/phase5/`, from `warp.py SCENE --build --shot-every N --as m5_SCENE`, dirs
   `work/qa/warp/m5_*`): council_msg = event window (self 32), kaku_help 45, kaku_name 12, kaku_callout 40 (free
   text, now empty: callout strings are kaku_skill), map_menu 10 / choice_map 6 / map_castle 10 / map_castle_panel
   14 (auto-sized plates, JP-width), map_pick_name 10 (untested growth), gift_list 16, gift_empty 18, equip_name 6.
@@ -789,7 +789,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   enemy castle-lord titles 80011280/B0/304/314/320 (10-12 cells) -> hand rows `tact_label` only (the 情報 class
   field is 9 cells). `as_drawn`: bin text is measured with `{0A}` as a line break, `{wait}` 0 cells, pad icons
   `{10}`-`{13}` 2 cells. New `boxes_text.py tag X269 Z483..` = marker tag on a shot -> id, groups, JP, cells.
-  Measured (shots in `docs/screenshots/phase5/`, notes in `docs/boxes.tsv`): store_item 12, store_kind 5, store_desc
+  Measured (shots in `work/qa/shots/phase5/`, notes in `docs/boxes.tsv`): store_item 12, store_kind 5, store_desc
   28 (`marker_map_store.png`); info_name 7, info_class 9 (`info_army.png`, `info_captain.png`), info_equip 13,
   info_grade 2, info_blank/map_spell 12/map_spell_desc 22 (`info_spell.png`: 方術情報 page, menu_map_info f6000);
   memory card menu_title 28 / menu_list 23 / card_msg 34 (`memcard.png`, menu_save f2400/f2700: the box grows to
@@ -871,7 +871,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   script, interpreter 2) show `[id] The quick brown fox...` markers in Latin. Identity build still `build.py --verify`.
 - **Session 11:** the wrong glyphs were `text.asm` patching 0x800 bytes late (armips header size; the old readers
   ran). Fixed + `test_asm_writes_only_its_ranges`. Font D10: the game's 6 px half-width ASCII; torture line ok
-  (`docs/screenshots/phase5/`); event box wraps by itself at 32 cells, 3 rows (`docs/re/engine.md` §Renderer).
+  (`work/qa/shots/phase5/`); event box wraps by itself at 32 cells, 3 rows (`docs/re/engine.md` §Renderer).
   `tools/lua/probe_grid.lua` logs the event text grid.
   Choices: `insert.py` now rewrites op 87/C0 choices and F5 printf inline (marker: `[id] ...` per option, printf
   keeps its `%d`); `test_marker_rewrites_choices_inline`; all 145 scripts fit their buffers in marker mode.
@@ -891,7 +891,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     12 px, it wraps by itself at the window width.
 - **Session 12:** EXE/overlay strings are in the marker build, written in place (`insert.bin_patches`, same byte
   length, tag `X155.abc..`; `docs/re/engine.md` §EXE/overlay strings). Seen in-game: map 道具 list, description,
-  ring (`docs/screenshots/phase5/marker_map_store.png`). Linker-shared string tails are skipped (TACT@800911E8).
+  ring (`work/qa/shots/phase5/marker_map_store.png`). Linker-shared string tails are skipped (TACT@800911E8).
   F5 printf **verified** TTY-only (handler EVENT 0x800A3268), left out of the width gate.
   Width-gate tooling: `tools/boxes_text.py starts|groups|text|check` (TEXT.tsv for `boxes.py`: event, choice per
   option, bin strings by `docs/bin_groups.tsv`); probe `tools/lua/probe_strings.lua` (read breakpoints, needs

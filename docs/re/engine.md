@@ -35,7 +35,7 @@
 - Marker build: `bin_marker` keeps the byte length (a kanji = 2 ASCII cells), every printf conversion, control
   token and line break; the first run starts with a tag `<X|E|Z|T|K><entry index>.` (X = EXE). In-game the map
   道具 list shows `X155.abc x 1 Z481` with the description `Z297.abcdefghijklm`, the map ring `Z33.abcdef`
-  (`docs/screenshots/phase5/`), so the menu drawers take ASCII like the event box.
+  (`work/qa/shots/phase5/`), so the menu drawers take ASCII like the event box.
 - The linker shares string tails: `TACT@800911E8` (する) is the last 4 bytes of `TACT@800911D4`. A string inside
   the one before it is skipped by the marker (it shows the tail of its parent's marker); it can't take its own
   English in place. (Session 48: TACT@800911E8 was never a string: its only ref was the EXE overlay table's STAFF
@@ -70,7 +70,7 @@
   string with in-file refs moves); every TACT string places.
 - TCCMN (LZSS, no pointers into it) is rebuilt instead: `insert.tccmn_rebuild` (`docs/re/text.md` TCCMN).
 
-## Wider panels (D18, phase 7 session 36; seen in game: `docs/screenshots/phase7/info_army_wide.png`)
+## Wider panels (D18, phase 7 session 36; seen in game: `work/qa/shots/phase7/info_army_wide.png`)
 
 - **軍団情報 row panel** (ZMAP 0x800B07D8.., one panel per general, 0x26 px apart): texts first (name x+0x28 from
   army table 0x80053778 + id*0x38 +0; troop slot classes +0x0C/+0x0D -> table 0x80053F58 + id*16 word 0; counts
@@ -88,7 +88,7 @@
   and 兵士情報 (ZMAP 0x800AED60..: class [sp+0x40] = x+8, HP `%3d` [sp+0x44] = x+0x57, troop icon x+0x6C; three
   row panels u 0 v 0x68 0x80x0x23 tpage 0x180, sprite calls 0x800AF3A0/3EC/44C): the `Lv` and `体` labels are baked
   into the panel textures (ETC.DAT VLZ 0x10140, panel at u 0x58 v 0x26; VLZ 0x15C10). Done (phase 7 session 37,
-  shots `docs/screenshots/phase7/info_captain_wide.png`, `info_soldier_wide.png`, 12 W): the panel sprite calls go
+  shots `work/qa/shots/phase7/info_captain_wide.png`, `info_soldier_wide.png`, 12 W): the panel sprite calls go
   to `cap_panel` / `sol_panel` (ZMAP 0x800D5800, past ZMAP's end; `insert.GROW_LIMIT` keeps strings below it),
   which first draw pieces of the same texture over the panel (drawn earlier = on top): the class bar's end further
   right (covers the old label) and the label (with the level bar for `Lv`) further right. 隊長情報: `Lv` and level
@@ -114,7 +114,7 @@
   draw the text at x - size*6 and the plate as size*12 px plus 8 px caps. `insert.zmap_plates` sets both sizes
   from the English widths (never below the original's), so "Kutani" no longer runs off its 24 px plate.
 - **Battle-name plate** (TCCMN map records): sized to the name; 14 cells end just before the PUSH START plate,
-  16 overlap it (`docs/screenshots/phase7/tact_map_14.png`). PUSH START's x is not an immediate in TACT's code
+  16 overlap it (`work/qa/shots/phase7/tact_map_14.png`). PUSH START's x is not an immediate in TACT's code
   nor a (x, y) halfword pair in its data.
 
 ## Build romdiff gate
@@ -147,13 +147,13 @@ track grows; its CD-DA track files keep their size (the cue is per-track files) 
   the same row. `insert.paged` writes 0x0C after every such 0x15 (an extra English box, D13; verified session 53,
   E_00@0013B: the box clears and the next part starts at the top left).
 - **The event box wraps by itself after 32 cells (192 px)** and shows 3 rows: English budget 32 x 3 per box
-  (measured: `docs/screenshots/phase5/torture_ruler.png`, a 32-digit ruler ends inside the frame). A 4th row is not
+  (measured: `work/qa/shots/phase5/torture_ruler.png`, a 32-digit ruler ends inside the frame). A 4th row is not
   shown, so English must be pre-wrapped at 32 with at most 2 `\n` per box.
 - Rows are drawn by EVENT 0x800A95FC -> EXE 0x8001CA44 (string drawer) -> 0x8001C5C4 (glyph lookup): 0x01-0x08 =
   colour, 0x10-0x13 = icons, 0x20-0x7F = half-width ASCII (index byte-0x20: u = (i>>2)*6, bit plane i&3, 6 px),
   0xA0-0xDF = half-width katakana (index byte-0x40), else a Shift-JIS pair (12 px).
 - **Font: the game's own 6 px half-width ASCII** (decision D10). Torture line (every printable byte, 3 rows of 32):
-  `docs/screenshots/phase5/torture_ascii.png`, all glyphs draw; 0x5C is `¥` (never use a backslash); g/p/q/y are
+  `work/qa/shots/phase5/torture_ascii.png`, all glyphs draw; 0x5C is `¥` (never use a backslash); g/p/q/y are
   cramped (phase-8 glyph polish in HMKKNJ.DAT).
 - The "wrong glyphs" bug (`ABC` drew `モ`) was `text.asm` opening the EXE with header size 0x8000F800 - 0x800: both
   reader patches went 0x800 bytes late (over other code) and the original readers ran on the `1F lo hi 00`

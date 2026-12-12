@@ -37,7 +37,7 @@ Discs 2-3 share every image file with disc 1 except `STAFF.CHM`: disc 3 adds one
 | Group | Rows | Content | Notes |
 |---|---|---|---|
 | `STAFF.CHM` | 414 | staff roll: one image per credit line/heading, 完 | D3: English credits. Names romanised (D2) |
-| `TACTDATA/*.LZD` | 122 | tactics: unit name seals (伊雅, 組頭, 狗根国軍...), 勝利/敗北 banners | done (s44): group `seals` (`gfx/seals.tsv`, `gfx.render_seal` / `render_tact_banner`, checked by `gfx.verify_tim_lzd`); DEFEAT in game (`docs/screenshots/phase8/tact_defeat.png`), seals preview only (`seals_preview.png`: their screen not found yet) |
+| `TACTDATA/*.LZD` | 122 | tactics: unit name seals (伊雅, 組頭, 狗根国軍...), 勝利/敗北 banners | done (s44): group `seals` (`gfx/seals.tsv`, `gfx.render_seal` / `render_tact_banner`, checked by `gfx.verify_tim_lzd`); DEFEAT in game (`work/qa/shots/phase8/tact_defeat.png`), seals preview only (`seals_preview.png`: their screen not found yet) |
 | `NAMEDATA.CHM` | 78 | dialogue name plates: kanji name + katakana reading (日魅子/ヒミコ), 79 entries (entry 76 = the frame) | 96x32 4-bit |
 | `EVCGDATA.CHM` | 78 | location cards (発掘現場, 国府城, 暗黒神殿...), date card (1999年 5月 九州), boss intro plates (天目 / 月輪将軍 / 四天王 / 九洲占領軍), ending story cards (第十三代火魅子...), omake menu (おんがく / イベント絵 / ムービー), battle HUD art (情報 道具 移動 方術 退却, 戦場ノ図, 準備中/準備完了), date-spot title, YOU WON!!/負け | some cards store tiles out of order; DVEB entries |
 | `OPENING/*.DAT` | 18 | vertical prologue story cards over 滅/失 kanji (OPENING0/1), title logo 火魅子伝 + 恋解 subtitle, title menu (already English: Push START button, new game...), dev disclaimer card (本ソフトは開発中の為...), publisher logos 博報堂/アミューズ/RED | GAMEOVER.DAT has the game-over art |
@@ -76,9 +76,9 @@ the loader buffer is not yet checked). `gfx.py preview` writes original | Englis
 
 | Group | TSV | Status | Notes |
 |---|---|---|---|
-| names (NAMEDATA.CHM, 78 plates) | `gfx/names.tsv` | done (pilot, session 40) | The dialogue box shows only the top 16 rows (kanji row) inside its red bar (`a_00_0` f9900; shot `docs/screenshots/phase8/plate_himiko.png`). English: PT Sans Narrow Bold 14, the kanji row's grey ramp (0/2/5) + shadow 14, ink within x 5..90; the kana band gets the same name in gold (1/3/6). Entry 76 is the bar (kept). |
-| loading (EXE TIMs 0x41140 card 64x96 8-bit, 0x42C18 banner 136x16 4-bit; same offsets on all discs) | code (`LOADING`) | card done (shot `docs/screenshots/phase8/loading_card.png`, a_00_0 f9300); banner drawn, **not yet seen in game** (find its screen: memory card / save?) | Card: the text column is rebuilt from the disc's own side: the disc is an ellipse (63x~57 px), fitted by least squares, and each covered pixel copies its point turned 90 degrees round it (the centre copies the flat red beside the strip; a circular-radius fill left lumps and no rim line at the strip's top and bottom), "Loading" PT Sans Narrow Bold 13 in the text's greys. Banner: diamonds kept, "Loading" PT Sans Bold with the per-glyph sheen (index 1 bottom-left .. 15 top-right). Pixels are written in place; `verify_bins` allows exactly the two pixel spans (`gfx.loading_spans`). |
-| cards (EVCGDATA.CHM text over art, one TSV row per text piece) | `gfx/cards.tsv` | opening cards 0 (date), 2 (Excavation Site), 4, 5 (university) done, shot `docs/screenshots/phase8/cards_a00.png` (a_00_0 --build, f9600-f11400) | Erase rect: bright unsaturated pixels (style w: white ink; style k: also near-black, for black ink in a white rim) grown 2 px, inpainted onion-peel from the edge in; English PT Sans Bold, fitted into the box, 1 px rim, blended in RGB then quantised to the card's own CLUT (CLUT word 0 = transparent, used only for exact black). Untouched pixels keep their index. A block is stored as DVE or raw DVEB, whichever is smaller (noisy art: DVE can exceed raw). |
+| names (NAMEDATA.CHM, 78 plates) | `gfx/names.tsv` | done (pilot, session 40) | The dialogue box shows only the top 16 rows (kanji row) inside its red bar (`a_00_0` f9900; shot `work/qa/shots/phase8/plate_himiko.png`). English: PT Sans Narrow Bold 14, the kanji row's grey ramp (0/2/5) + shadow 14, ink within x 5..90; the kana band gets the same name in gold (1/3/6). Entry 76 is the bar (kept). |
+| loading (EXE TIMs 0x41140 card 64x96 8-bit, 0x42C18 banner 136x16 4-bit; same offsets on all discs) | code (`LOADING`) | card done (shot `work/qa/shots/phase8/loading_card.png`, a_00_0 f9300); banner drawn, **not yet seen in game** (find its screen: memory card / save?) | Card: the text column is rebuilt from the disc's own side: the disc is an ellipse (63x~57 px), fitted by least squares, and each covered pixel copies its point turned 90 degrees round it (the centre copies the flat red beside the strip; a circular-radius fill left lumps and no rim line at the strip's top and bottom), "Loading" PT Sans Narrow Bold 13 in the text's greys. Banner: diamonds kept, "Loading" PT Sans Bold with the per-glyph sheen (index 1 bottom-left .. 15 top-right). Pixels are written in place; `verify_bins` allows exactly the two pixel spans (`gfx.loading_spans`). |
+| cards (EVCGDATA.CHM text over art, one TSV row per text piece) | `gfx/cards.tsv` | opening cards 0 (date), 2 (Excavation Site), 4, 5 (university) done, shot `work/qa/shots/phase8/cards_a00.png` (a_00_0 --build, f9600-f11400) | Erase rect: bright unsaturated pixels (style w: white ink; style k: also near-black, for black ink in a white rim) grown 2 px, inpainted onion-peel from the edge in; English PT Sans Bold, fitted into the box, 1 px rim, blended in RGB then quantised to the card's own CLUT (CLUT word 0 = transparent, used only for exact black). Untouched pixels keep their index. A block is stored as DVE or raw DVEB, whichever is smaller (noisy art: DVE can exceed raw). |
 
 Event op `0x89 h` shows EVCGDATA entry h (A_00: `89 00 00` date card, `89 02 00` Excavation Site...). Entries
 never named by a literal 0x89 (story cards 87/167/180, boss plates, the small vertical titles 222-227/251/253) are
@@ -92,7 +92,7 @@ composites them; read that code before laying English out.
 new block goes back into its own slot when it fits, else at the end (archives over `gfx.WHOLE_MAX` = 1 MB are read
 entry by entry, so they may grow: the date-spot banner 143 is appended); NAMEDATA (43 KB, maybe loaded whole: must
 not grow; its plates outgrow their slots one by one) is repacked compactly. Text-card styles: t (whole card
-redrawn: ending cards 248-258, in game `docs/screenshots/phase8/ending_card_tadami.png`, e_00_0 f13440; Oribe's
+redrawn: ending cards 248-258, in game `work/qa/shots/phase8/ending_card_tadami.png`, e_00_0 f13440; Oribe's
 letter 240, not yet seen: OMAKE_13 on disc 1 stops at the disc-3 prompt, try chr_13_1 on disc 2) and d (dark ink on
 paper: 143 This Week's Date Spot, FIE_C_* on discs 2/3, not yet seen). Session 42 styles p, b, r, o, i, x (see
 `gfx.py` cards comment): disc swap 646-648, YOU LOST 142, army cards 665-667, HUD tutorial 230/231. Session 43
@@ -101,7 +101,7 @@ Movies / Extras plates) and 239 (its plate sprites; the kanji-numeral cells 一.
 
 In-game proof for any card: scene `evcg_N` (`tools/debug/mkscenes.py`) warps to OMAKE_B (the disc-swap prompt) with
 its card op at 0x4F patched to `89 N`, so EVCG entry N shows full screen. In game so far (zoomed shots
-`docs/screenshots/phase8/`): 0, 2, 4, 5, 143, 230, 231, 238, 240, 248-258, 646-648 (`disc_swap_N.png`), 665-667.
+`work/qa/shots/phase8/`): 0, 2, 4, 5, 143, 230, 231, 238, 240, 248-258, 646-648 (`disc_swap_N.png`), 665-667.
 142 is a sprite sheet of a minigame (a clawed beast, heart counters, YOU WON!! / 負け cells), **not** the duel
 loss: `game_over` (s44, `--frames 31000 --shot-every 30`) shows KAKU's 消耗率 / 敗北 (KSSTATE2.VLY, VLZ item) then
 滅. Only EVENT.BIN and ZMAP.BIN name EVCGDATA; EVENT's loader 0x800B36AC(a0 dest, a1 entry) is called from 7 places.
@@ -113,7 +113,7 @@ loss: `game_over` (s44, `--frames 31000 --shot-every 30`) shows KAKU's 消耗率
 The scroll (0x800A792C) draws 21 strips of 16 px; image column c is at screen x = c + 304 - x, x running from
 width + 304 down to -16, 1 px per 8 frames, with voiced narration (0x800157B4, pairs at 0x800921D4): the image
 pans **rightward**, its right end entering first. English (cards style s): one word-wrapped paragraph box per
-Japanese paragraph, laid right to left. In game: `docs/screenshots/phase8/scroll_87.png`, `scroll_167.png`
+Japanese paragraph, laid right to left. In game: `work/qa/shots/phase8/scroll_87.png`, `scroll_167.png`
 (scenes `scroll_87` / `scroll_167`: OMAKE_B's op at 0x4F patched to `9E k 08`).
 
 **Location strips and boss plates (session 45).** Op `9A x y N` loads EVCG entry N to VRAM (pixels only); op
@@ -121,7 +121,7 @@ Japanese paragraph, laid right to left. In game: `docs/screenshots/phase8/scroll
 background card shown first (222/74, 223-224/93, 226-227/98, 251-253/209, 41/40, 101/100, 103/102, 129/128,
 159/158, 161/160, 163/162, 174/173, 176/175). Columns come from the scripts' 9B ops (B_00, C_00, N3, ZMAP1; 174
 and 176 measured from the filler): every column is lettered on its own, turned to read top to bottom (style u).
-In game: `docs/screenshots/phase8/strips.png` (scenes `strip_N`). 180 (session 46) is the same kind: N3 0x1723
+In game: `work/qa/shots/phase8/strips.png` (scenes `strip_N`). 180 (session 46) is the same kind: N3 0x1723
 (disc 3) shows card 523, `9A 0 0 180`, then four 9B columns (u 0/24/40/64, widths 24/16/24/24, heights
 48/112/88/56) read right to left: 翌日 / 狗根国軍から / 天目の姿が / 消えた, white on a flat dark ground (style q: b
 turned vertical): "Next day, / Tenmoku was gone / from the Kukone / army."; in game `strip_180.png` (scene
@@ -137,7 +137,7 @@ sweep missed it) inside `TACTDATA/TCCMN.LZD`, decompressed offset 0xDD08: sectio
 lives in the indices (15 yellow top .. 5 red foot, low indices = dark edges). Found by VRAM dumps on `game_over`
 f16700 (`tools/lua/probe_vram.lua`; the card shows ~f16650-16900, then a frozen copy at VRAM 512,256) and a shape
 match of the screen's warm pixels against every 4/8-bit view of VRAM. `gfx.versus_patch` redraws it as "VS" over
-the text build's TCCMN (`build.verify_bins` allows only that span); shot `docs/screenshots/phase8/duel_versus.png`.
+the text build's TCCMN (`build.verify_bins` allows only that span); shot `work/qa/shots/phase8/duel_versus.png`.
 
 ## Credits (STAFF.CHM, session 46)
 
@@ -159,7 +159,7 @@ type draws a second additive 192x16 sprite over the plate (STAFF 0x80091B5C..), 
 The green (x 42-149) and yellow (56-135) strips were sized for the Japanese; `gfx.glow_patch` stretches them about
 the plate centre to x 6-185 (English heading ink reaches 13-178), checked by `gfx.verify_glow`. No free VRAM beside
 the strips (u 192-255 only; rows 48+ hold other images), so one width per type. Shot
-`docs/screenshots/phase8/staff_glow.png`.
+`work/qa/shots/phase8/staff_glow.png`.
 
 ## Opening movie credits (MOVIE/HMM_20.STR, session 58)
 
@@ -212,7 +212,7 @@ V3 104-165, V4 150-206, H1 1140-1195, H2 1192-1253, H3 1254-1299 (hard cut in), 
   original + tsv + script + fonts), so builds need Java/jPSXdec/OpenCV (`pip install opencv-python-headless`) only
   when one of those changes.
 - In game: scenes `title`/`omake_0` reach V1-V4; H1-H4 play at ~f14160-14880 of `warp.py title --frames 15100`.
-  Shot `docs/screenshots/phase8/fmv_credits.png` (review agent: ok).
+  Shot `work/qa/shots/phase8/fmv_credits.png` (review agent: ok).
 
 ## Movie subtitles (session 71, `tools/fmvsub.py`, D31)
 
@@ -237,7 +237,7 @@ None of the movie lines are in the event scripts.
   size; only the video sectors of subtitled frames change, audio is byte-identical (`fmvsub.verify` in
   `build.verify_bins`). Cache: `work/fmv/cache/<movie>_<key>.STR`; source frames: `work/fmv/src/<movie>/`.
 - **In game:** warp `a_00_0 --build --frames 20000` plays HMM_01 from ~f15400 (movie second t at ~f15940 + 60t);
-  `docs/screenshots/phase9/fmv_subs_ingame.png` shows its lines on cue. Other movies were checked in decodes of the
+  `work/qa/shots/phase9/fmv_subs_ingame.png` shows its lines on cue. Other movies were checked in decodes of the
   built files only (same encoder path).
 
 ## VLZ format and encoder (session 47, `tools/vlzenc.py`)

@@ -631,7 +631,7 @@ def vlz_render(blob, pieces):
     """New VLZ block: the image relettered with the cards renderer, encoded on the original header and CLUT."""
     import vlzenc
     _w, _h, idx, clut = vlz_image(blob)
-    # clear0 stays False: the KAKU sheets letter cleanly without it (session 50, docs/screenshots/phase8/kaku_hud.png);
+    # clear0 stays False: the KAKU sheets letter cleanly without it (session 50, work/qa/shots/phase8/kaku_hud.png);
     # the s49 HUD loss was the encoder dropping the UAD table (vlzenc.uad), not clear0
     new = render_card_pixels(idx, clut, pieces, clear0=False)
     return vlzenc.encode(blob, new.tobytes())[0]
