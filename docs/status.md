@@ -2,7 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release **v1.1** prepared (session 73): `tools/release.py --version 1.1` exits 0 ("RELEASE OK"):
+- **Phase:** 9. **v1.2 released (session 75)** on the private repo (GitHub release v1.2, owner asked: "prepare
+  release and publish, keep repo private"). `release/Himiko-den_Renge_EN_v1.2.zip` (SHA-1 490def7b, 43,100,318
+  bytes): patches disc 1 track 1 748cf90a, disc 2 c052d186, disc 3 e606bdfe; patched sha1 0c58061c / 9764b302 /
+  6f18e0f7 (build 52605f39). New since v1.1: descenders (D33, s74) and D34 below. Gates: full re-tour of the
+  descender build (286 scenes + 12 stress, 863 sheets reviewed), ZMAP/TACT scenes re-toured on the final build,
+  gate waived for the rest (only ZMAP/TACT strings changed); story 120/120, cover 38,325/38,327, bincover 0
+  failing (TACT compaction moved strings: re-probed battle_n_move + tact), boxes 0, 91 tests, smoke ok.
+- **Session 75 (v1.2):** (1) **Inlined fixed-size copies (D34, engine.md §Relocated strings):** 18 ZMAP/TACT
+  strings are copied with sizeof(Japanese) bytes, so longer English was cut with no NUL since v1.0 (turn-end prompt
+  "Are you s", Takatora's council call closed half-typed instead of waiting, stat labels "Stami"+junk). Reworded to
+  fit; `insert.bin_patches` now refuses longer English, `tests/test_insert.py` replays every copy; batches.py
+  GLOSSARY_WAIVED for the 回青/蛇渇 prompt. Checked in game: `work/qa/shots/s75/inline_copy_fix.png`. Fortune,
+  smith, Shigaraki-prompt and TACT retreat lines have no tour scene: covered by the replay test only.
+  (2) Warp: evmode rows get the N0 poke 0x800537D8=0 (evmode1 crashed in N0's proposal on the build). (3) Tour
+  note: save-list scenes must use the `_en.mcd` cards (`--sav work/saves/edit_ok_en.mcd`, `stress_max_en.mcd`),
+  or the original card's 会議/城 title shows (D27). Open: movie-subtitle reviewer pass (s71) still not done.
+- Release **v1.1** prepared (session 73), superseded by v1.2, not published: `tools/release.py --version 1.1` exits 0 ("RELEASE OK"):
   `release/Himiko-den_Renge_EN_v1.1.zip` (SHA-1 b9a64099, 43,101,319 bytes) = 3 xdelta patches (disc 1 track 1
   13.8 MB, disc 2 7.1 MB, disc 3 22.2 MB; tracks 2-3 unchanged) + README.txt, each patch re-applied to the clean
   original and compared (patched sha1 0a2cc442 / 356c8e3a / 05991edb). New since v1.0: movie subtitles (s71) and
