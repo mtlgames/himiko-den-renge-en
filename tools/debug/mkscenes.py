@@ -75,9 +75,10 @@ for _h, _cols in STRIPS.items():
                  f"OMAKE_B patched to draw EVCGDATA strip/plate {_h} column by column"))
 # EVENT.BIN sub-screens: its mode byte 0x80060119 picks the handler (docs/re/flow.md); blank card in slot 1.
 # Mode 4 stalls the emulator between f10500 and f10800 (same frame on every run), after its sub-screen and the
-# council text have shown (f9600-f9900): end it at f10200.
+# council text have shown (f9600-f9900): end it at f10200. That stall is N0's next-target proposal with no heroine
+# joined (FAMILY "N0" below); the poke 0x800537D8=0 (heroine 1 joined) keeps the build's mode 1 out of it too.
 for _m in (1, 2, 3, 4, 5, 7):
-    HAND.append((f"evmode{_m}", 2, 1, "N0", "", 10200 if _m == 4 else 11000, f"0x80060119={_m}", "",
+    HAND.append((f"evmode{_m}", 2, 1, "N0", "", 10200 if _m == 4 else 11000, f"0x80060119={_m},0x800537D8=0", "",
                  "tools/pcsx/memcard1.mcd",
                  f"EVENT.BIN mode {_m} sub-screen"))
 # Load scenes (no eve, no ovl): boot, load the card's first save; poke = what must hold in RAM after the load.
