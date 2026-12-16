@@ -178,7 +178,7 @@
   {
    "id": "ZMAP@800915F0",
    "jp": "九峪様、会議のお時間です{wait}",
-   "en": "Kutani-sama, it's time for\nthe council.{wait}",
+   "en": "Kutani-sama, to council!{wait}",
    "max": 28,
    "refs": [
     "lui@800A1EBC+800A1EC0",
@@ -290,7 +290,7 @@
   {
    "id": "ZMAP@800917E8",
    "jp": "相当な経験を積まれたようだな\nそろそろ新たな兵士を\n指揮してみてはどうだ？{wait}",
-   "en": "You've gained a great deal\nof experience. Perhaps it's\ntime to command new soldiers?{wait}",
+   "en": "You've gained much\nexperience. Why not try\ncommanding new soldiers?{wait}",
    "max": 76,
    "refs": [
     "lui@800A3584+800A3588"
@@ -299,7 +299,7 @@
   {
    "id": "ZMAP@80091834",
    "jp": "わたしが教えられることは\nないようですな{wait}",
-   "en": "It seems there's nothing\nmore I can teach you.{wait}",
+   "en": "I can teach you\nnothing more.{wait}",
    "max": 44,
    "refs": [
     "lui@800A3944+800A3948"
@@ -317,7 +317,7 @@
   {
    "id": "ZMAP@800918C0",
    "jp": "ターンを終了して会議にうつります\nよろしいですか？",
-   "en": "End the turn and move on to\nthe council. Are you sure?",
+   "en": "End the turn and go to\nthe council. Are you sure?",
    "max": 52,
    "refs": [
     "lui@800A4128+800A412C"
@@ -335,7 +335,7 @@
   {
    "id": "ZMAP@80091948",
    "jp": "ほほ…\nかなり傷んでおられるようだ…\nしばしお待ちくだされ{wait}",
-   "en": "Hoho...\nThis is badly worn, I see...\nGive me a little while.{wait}",
+   "en": "Hoho...\nBadly worn, I see...\nGive me a little while.{wait}",
    "max": 60,
    "refs": [
     "lui@800A4858+800A485C"
@@ -362,7 +362,7 @@
   {
    "id": "ZMAP@800919F8",
    "jp": "わたしにできることは\nないようですな{wait}",
-   "en": "It seems there's nothing\nmore I can do for you.{wait}",
+   "en": "I can do nothing\nmore for you.{wait}",
    "max": 40,
    "refs": [
     "lui@800A4A90+800A4A94"
@@ -434,7 +434,7 @@
   {
    "id": "ZMAP@80091B34",
    "jp": "今週はへたに動かぬことじゃ\nよいな{wait}",
-   "en": "Best not to move rashly\nthis week. Mind that, eh?{wait}",
+   "en": "Don't act rashly\nthis week, eh?{wait}",
    "max": 36,
    "refs": [
     "lui@800A4F28+800A4F2C"
@@ -443,7 +443,7 @@
   {
    "id": "ZMAP@80091B58",
    "jp": "おお、これは吉兆{wait}",
-   "en": "Oh, now this is a good omen!{wait}",
+   "en": "Oh, a good omen!{wait}",
    "max": 20,
    "refs": [
     "lui@800A4FE0+800A4FE4"
@@ -452,7 +452,7 @@
   {
    "id": "ZMAP@80091B6C",
    "jp": "おお、これは凶兆{wait}",
-   "en": "Oh, now this is an ill omen...{wait}",
+   "en": "Oh, an ill omen.{wait}",
    "max": 20,
    "refs": [
     "lui@800A5048+800A504C"
@@ -461,7 +461,7 @@
   {
    "id": "ZMAP@80091B80",
    "jp": "体力",
-   "en": "Stamina",
+   "en": "HP",
    "max": 8,
    "refs": [
     "lui@800A5474+800A5478"
@@ -470,7 +470,7 @@
   {
    "id": "ZMAP@80091B88",
    "jp": "攻撃力",
-   "en": "Attack",
+   "en": "ATK",
    "max": 8,
    "refs": [
     "lui@800A54A0+800A54A4"
@@ -479,7 +479,7 @@
   {
    "id": "ZMAP@80091B90",
    "jp": "防御力",
-   "en": "Defense",
+   "en": "DEF",
    "max": 8,
    "refs": [
     "lui@800A54DC+800A54E0"
@@ -488,7 +488,7 @@
   {
    "id": "ZMAP@80091B98",
    "jp": "俊敏値",
-   "en": "Agility",
+   "en": "AGI",
    "max": 8,
    "refs": [
     "lui@800A5518+800A551C"
@@ -623,7 +623,7 @@
   {
    "id": "ZMAP@80091CE8",
    "jp": "では、占ってみるかのぉ……{wait}",
-   "en": "Well now, let's read the\nfortunes, shall we...{wait}",
+   "en": "Well, let me divine...{wait}",
    "max": 28,
    "refs": [
     "lui@800A5EC4+800A5EC8"
@@ -722,7 +722,7 @@
   {
    "id": "ZMAP@8009208C",
    "jp": "紫香楽に挑む軍団長を選択してください",
-   "en": "Select the army leader to challenge Shigaraki",
+   "en": "Choose a leader to face Shigaraki.",
    "max": 40,
    "refs": [
     "lui@800A75C8+800A75CC"
@@ -731,7 +731,7 @@
   {
    "id": "ZMAP@800920B4",
    "jp": "回青",
-   "en": "Kaisei",
+   "en": "Pick",
    "max": 8,
    "refs": [
     "lui@800A76BC+800A76C0"
@@ -740,7 +740,7 @@
   {
    "id": "ZMAP@800920BC",
    "jp": "蛇渇",
-   "en": "Jakatsu",
+   "en": "Pick",
    "max": 8,
    "refs": [
     "lui@800A7740+800A7744"
@@ -749,7 +749,7 @@
   {
    "id": "ZMAP@800920C4",
    "jp": "戦にのぞむ２軍団を選択してください",
-   "en": "Select two armies to send into battle",
+   "en": " two armies for this battle.",
    "max": 36,
    "refs": [
     "lui@800A776C+800A7774"

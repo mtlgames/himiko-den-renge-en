@@ -401,6 +401,24 @@ def _lui_own(data, base, foff, ref):
     return False
 
 
+def _inline_copy(data, base, foff, ref):
+    """True if a `lui@H+L` pair's address feeds an inlined struct copy: the compiler copies a `char s[] = "..."`
+    initialiser with lwl/lwr/lw/lb from the register L sets, a fixed sizeof(s) bytes (unrolled, or a 16-byte loop
+    plus a tail), so a relocated or longer string is cut at the Japanese length with no NUL (ZMAP 0x800A1EBC, the
+    map's "council time" line, and the stat labels at 0x800A5474; docs/re/engine.md)."""
+    kind, loc = ref.split("@")
+    if not kind.endswith("lui") or "+" not in loc:
+        return False
+    lo_at = int(loc.split("+")[1], 16)
+    w = lambda a: struct.unpack_from("<I", data, a - base + foff)[0]  # noqa: E731
+    dst = (w(lo_at) >> 16) & 31
+    for a in range(lo_at + 4, lo_at + 4 * 7, 4):
+        x = w(a)
+        if x >> 26 in (0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26) and (x >> 21) & 31 == dst:
+            return True
+    return False
+
+
 class WriteLog:
     """Every byte bin_patches changes in one file, for romdiff's write check (build.verify_bins): strings and
     reference words are writes; room a string gives up (the padding after an in-place string, a moved string's old
@@ -508,6 +526,10 @@ def bin_patches(disc, tree_of, mode="normal", overrides=None, plan=None, logs=No
             new = codec.sjis_encode(text)
             if b"\0" in new:
                 raise ValueError(f"{e['id']}: NUL inside a string")
+            fixed = [r for r in e.get("refs") or [] if _inline_copy(orig, base, foff, r)]
+            if fixed and mode != "marker" and len(new) > len(jp):
+                raise ValueError(f"{e['id']}: {len(new)} bytes, but {fixed[0]} copies the string with an inlined "
+                                 f"fixed-size copy of {len(jp) + 1} bytes (the Japanese + NUL): at most {len(jp)}")
             compact = (mode != "marker" and name in COMPACT and e.get("refs")
                        and not any(r.startswith("exe:") for r in e["refs"]))
             if not inner and len(new) + 1 <= e["max"] and not compact:

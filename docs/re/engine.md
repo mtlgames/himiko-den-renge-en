@@ -66,6 +66,17 @@
   in-place EXE string: the EXE is always resident) is reused instead of a new copy.
 - 4-aligned (the copy routine, e.g. ZMAP 0x800A358C, takes a word path when both ends are aligned); unaligned only
   when no aligned gap is left.
+- **Inlined fixed-size copies** (**verified** in game, session 75): that copy is not a strcpy. The compiler inlined
+  `char s[] = "..."` initialisers as lwl/lwr/lw/lb copies of exactly sizeof(s) = the Japanese bytes + NUL (unrolled,
+  or a 16-byte loop plus a tail) into the message buffer 0x800D1880 or a stack/work array. A longer English string,
+  moved or in place, is cut at the Japanese length with **no NUL**. Seen: the turn-end prompt stopped at "Are you s"
+  (49 bytes = the Japanese) and Takatora's "time for the council" box closed half-typed (its `{wait}` was past the
+  copy; the original holds the box for a button). 18 strings had this from v1.0 on: ZMAP's council call, turn-end
+  prompt, trainer/smith/fortune lines, the 天意 stat labels (ZMAP 0x800A5474: label + " has risen"), the 紫香楽 /
+  回青 / 蛇渇 battle prompts (0x800A75C8, 0x800A76BC, 0x800A7740), two TACT retreat lines. `insert._inline_copy`
+  spots a lui pair whose register is loaded from within 6 instructions; `bin_patches` then refuses English longer
+  than the Japanese bytes, and `tests/test_insert.py` replays every such copy on the patched binaries. Wording that
+  had to shrink: D34.
 - TACT can't grow (its unit table 0x800C6C70 starts at its file end), so it compacts (`COMPACT`: every translated
   string with in-file refs moves); every TACT string places.
 - TCCMN (LZSS, no pointers into it) is rebuilt instead: `insert.tccmn_rebuild` (`docs/re/text.md` TCCMN).

@@ -36,6 +36,8 @@ FREE = {"{wait}"}  # box ends: the English may add boxes (ending rule in problem
 VARIABLE = r"%[-0-9]*[sd]"  # printf conversions in EXE strings
 HONORIFICS = {r"(?:様|さま|サマ)": "-sama", "さん": "-san", "はん": "-han", r"(?:くん|君)": "-kun",
               "ちゃん(?!と)": "-chan", "殿": "-dono"}  # ちゃんと = "properly"  # after a Characters-table name (glossary ruling: kept, hyphenated)
+# Strings whose fixed-size copy leaves no room for a glossary name (D34: 回青 / 蛇渇, 4 bytes, the prompt drops it)
+GLOSSARY_WAIVED = {"ZMAP@800920B4", "ZMAP@800920BC"}
 BOX_CELLS, BOX_ROWS = 32, 3  # event window 2 (docs/boxes.tsv `event`)
 CHOICE_CELLS, PLATE_CELLS = 32, 23  # op 87 options, op C0 plates (docs/boxes.tsv)
 ICON = re.compile(r"\{1[0-3]\}")  # pad-button icons draw one full-width cell
@@ -345,7 +347,8 @@ def problems(entry, en, terms):
     for jps, ens, avoid in terms:
         if is_bin(entry):  # castle names on the map and in menus have no room for "Castle" (map_castle: 10 cells)
             ens = ens + [e.removesuffix(" Castle") for e in ens]
-        if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_terms for e in ens) \
+                and entry.get("id") not in GLOSSARY_WAIVED:
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
     flat = " ".join(en.split())

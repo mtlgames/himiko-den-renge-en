@@ -178,3 +178,34 @@ def test_bin_patches_relocates_with_refs():
     orig = (DISC1 / "ZMAP.BIN").read_bytes()
     words = [k for k in range(0, len(orig) - 3, 4) if orig[k:k + 4] == (0x8009125C).to_bytes(4, "little")]
     assert words and all(z[k:k + 4] == new.to_bytes(4, "little") for k in words)
+
+
+def test_inline_copies_carry_the_whole_english():
+    """Strings the code copies with an inlined fixed-size copy (sizeof the Japanese array: ZMAP's "council time" line,
+    the stat labels) arrive whole: replay each copy on the patched binary, len(jp) + 1 bytes from the address its lui
+    pair now builds, and find the English and its NUL."""
+    if not (TREE / "ZMAP.BIN").exists():
+        pytest.skip("disc 2 not unpacked")
+    import codec
+    out = insert.bin_patches(2, lambda d: TREE.parents[1] / f"disc{d}/tree", "normal")
+    seen = 0
+    for name, doc in insert.bin_docs():
+        rel = insert.EXE_NAME[2] if name == "EXE" else insert.BIN_FILES[name]
+        if name in insert.LZD_BINS or rel not in out:
+            continue
+        orig, new = (TREE / rel).read_bytes(), out[rel]
+        base, foff = int(doc["base"], 16), int(doc["file_offset"], 16)
+        for e in doc["lines"]:
+            if e.get("status") == "unused" or not e.get("en"):
+                continue
+            for r in e.get("refs") or []:
+                if not insert._inline_copy(orig, base, foff, r):
+                    continue
+                h, lo = (int(x, 16) for x in r.split("@")[1].split("+"))
+                hi = struct.unpack_from("<I", new, h - base + foff)[0] & 0xFFFF
+                low = struct.unpack_from("<h", new, lo - base + foff)[0]  # the immediate is the low half-word
+                at = (hi << 16) + low - base + foff
+                got = new[at:at + len(codec.sjis_encode(e["jp"])) + 1]
+                assert b"\0" in got and got.split(b"\0")[0] == codec.sjis_encode(e["en"]), (e["id"], r, got)
+                seen += 1
+    assert seen >= 30
