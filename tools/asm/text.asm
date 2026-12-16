@@ -78,9 +78,44 @@ army_panel:
     j       0x800B0C30
     nop
     .endarea
+; Descenders (tools/font.py): the string drawer EXE 0x8001CA44 (every text sprite: EVENT, KAKU, ZMAP, TACT,
+; OPENING and the EXE call it) draws each glyph as an 11-row sprite at the row's y (s5). The g j p q y cells are
+; redrawn 2 rows higher with their tails in rows 9..10; these codes are drawn DROP px lower, so the body sits on the
+; baseline and the tail uses the gap below (rows are 14 px apart). glyph_drop wraps the glyph lookup call and leaves
+; the offset at sp+0x1C (the drawer's frame: the record it passes is sp+0x10..0x1B, saved registers start at
+; 0x20); glyph_y stores y + offset. A Shift-JIS code is > 0xFF, so its trail byte never matches.
+DROP equ 2                        ; must match DROP in tools/font.py
     .org 0x8002E3A8 + 0x60
     .area 0xBC - 0x60, 0
+glyph_drop:                       ; a0 = character code, a2 = sp+0x10 (set in the caller's delay slot)
+    move    t0, zero
+    addiu   t1, a0, -0x67         ; g
+    beqz    t1, @@low
+    addiu   t1, a0, -0x6A         ; j
+    beqz    t1, @@low
+    addiu   t1, a0, -0x70         ; p
+    beqz    t1, @@low
+    addiu   t1, a0, -0x71         ; q
+    beqz    t1, @@low
+    addiu   t1, a0, -0x79         ; y
+    bnez    t1, @@store
+    nop
+@@low:
+    li      t0, DROP
+@@store:
+    j       0x8001C5C4            ; the glyph lookup returns to the drawer
+    sb      t0, 0x1C(sp)
+glyph_y:                          ; the drawer's ra is saved at sp+0x3C and reloaded before it returns
+    lbu     t0, 0x1C(sp)
+    nop
+    addu    t0, t0, s5
+    jr      ra
+    sh      t0, -8(s0)            ; the sprite's y
     .endarea
+    .org 0x8001CB00               ; was: jal 0x8001C5C4 (delay slot addiu a2,sp,0x10 stays)
+    jal     glyph_drop
+    .org 0x8001CB6C               ; was: sh s5,-8(s0) (delay slot sb v0,-0xC(s0) stays)
+    jal     glyph_y
 ; Memory card directory title (EXE 0x800271DC..0x8002738C builds it at sp+0x20 for the BIOS card manager, which
 ; reads Shift-JIS only): its strings stay Japanese (docs/re/save.md). With no lap count it pads with EXE 0x8001082C,
 ; which is also a castle-name table entry the game shows ("---" in English); point that one pad at the two

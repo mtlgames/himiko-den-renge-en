@@ -167,7 +167,7 @@ fie_c_12_1	2	1	FIE_C_12	1	13000	v3.1=5			ZMAP-run script
 fie_c_13_1	2	1	FIE_C_13	1	13000	v3.1=5			ZMAP-run script
 fie_c_14_1	2	1	FIE_C_14	1	13000	v3.1=5			ZMAP-run script
 fie_c_15_1	2	1	FIE_C_15	1	13000	v3.1=5			ZMAP-run script
-n0_1	2	1	N0		12500				EVENT.BIN script
+n0_1	2	1	N0		12500	0x800537D8=0			EVENT.BIN script
 n1_1	2	1	N1		12500				EVENT.BIN script
 n2_1	2	1	N2		12500				EVENT.BIN script
 n3_1	2	1	N3		12500				EVENT.BIN script
@@ -247,7 +247,7 @@ fie_c_12_2	3	2	FIE_C_12	1	13000	v3.1=5			ZMAP-run script
 fie_c_13_2	3	2	FIE_C_13	1	13000	v3.1=5			ZMAP-run script
 fie_c_14_2	3	2	FIE_C_14	1	13000	v3.1=5			ZMAP-run script
 fie_c_15_2	3	2	FIE_C_15	1	13000	v3.1=5			ZMAP-run script
-n0_2	3	2	N0		12500				EVENT.BIN script
+n0_2	3	2	N0		12500	0x800537D8=0			EVENT.BIN script
 n1_2	3	2	N1		12500				EVENT.BIN script
 n2_2	3	2	N2		12500				EVENT.BIN script
 n3_2	3	2	N3		12500				EVENT.BIN script

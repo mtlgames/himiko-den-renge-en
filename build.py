@@ -88,7 +88,8 @@ def asm(disc, tree, edited=None):
 ASM_BASE = {"EXE": 0x8000F800, "EVENT.BIN": 0x800911B0, "ZMAP.BIN": 0x800911B0}
 ASM_RANGES = {"EXE": [(0x8002D3D0, 0xBC), (0x8002E3A8, 0xBC),
                       (0x80027234, 4), (0x80027320, 8),              # card title (docs/re/save.md)
-                      (0x80026AE0, 4)],                              # save list: 21-byte slot line
+                      (0x80026AE0, 4),                               # save list: 21-byte slot line
+                      (0x8001CB00, 4), (0x8001CB6C, 4)],             # string drawer: descender drop (tools/font.py)
               "EVENT.BIN": [(0x80093640, 4), (0x8009EC1C, 8)],       # script buffer; talisman digit
               # 軍団情報 row drawer: base x, class/count columns, the jump to the wide-panel stub
               # map command ring label: x shift, scroll step/gap, other string, clip width, plate pieces
@@ -142,6 +143,10 @@ def verify_bins(disc, tree, out, logs=None):
         import fmvsub
         if fmvsub.is_subbed(rel):  # movie subtitles re-encoded (tools/fmvsub.py): video chunks of their frames
             errs += [f"disc{disc} {b}" for b in fmvsub.verify(rel[6:-4], (tree / rel).read_bytes(), new)]
+            continue
+        import font
+        if rel == font.REL:  # descender cells (tools/font.py): only their own bit planes
+            errs += [f"disc{disc} {b}" for b in font.verify((tree / rel).read_bytes(), new)]
             continue
         if rel == gfx.STAFF_BG:  # staff-roll heading glows widened (gfx.glow_patch)
             errs += [f"disc{disc} {b}" for b in gfx.verify_glow(rel, (tree / rel).read_bytes(), new)]
@@ -210,6 +215,8 @@ def patches(disc):
         out[fmv.REL] = fmv.build((tree / fmv.REL).read_bytes())
     import fmvsub  # spoken movies' English subtitles (tools/fmvsub.py, gfx/fmv_subs.tsv)
     out.update(fmvsub.patches(tree))
+    import font  # g j p q y redrawn with real descenders (tools/font.py; the drop is in tools/asm/text.asm)
+    out[font.REL] = font.patch((tree / font.REL).read_bytes())
     verify_bins(disc, tree, out, logs)
     return out
 

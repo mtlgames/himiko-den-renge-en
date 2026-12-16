@@ -64,6 +64,11 @@ Used by the debug tool (`tools/debug/warp.lua`, `warp.py`, `scenes.tsv`).
   and 0x800608AC (the files then load from the booted disc: no disc swap). `EVENT1/N0` from disc 2 shows its first
   box ~300 frames later. Swapping discs with `PCSX.CDRom.setIso` instead hung the emulator (mid-load) or stopped
   the title accepting New Game (at the title); not needed.
+- **verified** (session 74) A warped scene runs on bare New Game memory: no heroine has joined (byte +0x28 of
+  records 1-6 at 0x80053778 = 0xFF). N0's council-end "next target" proposal then picks advisor 0 and sprintf gets
+  a stack word as its format (EVENT 0x8009F12C, no guard in the game) and PCSX pauses. The proposal is op FA's
+  case 2, reached by `FA 8` (only disc 2's N0 has it); the N0 scenes now poke 0x800537D8=0 (heroine 1 joined,
+  `mkscenes.py` FAMILY). `tools/lua/probe_freeze.lua` (--debugger) logs any such pause with registers and RAM.
 - **verified** Overlay warp: write the overlay index to 0x800608E0 on the same frame instead (STAFF 7, ZMAP 1,
   TACT 3, KAKU 4, OPENING 6 all come up with default data: staff roll, map, a tactics battle, a duel).
 - **verified** ZMAP-run scripts (B_, C_, FIE_C_, TANSAKU): warp to ZMAP, wait for state 3 held 30 frames, copy the

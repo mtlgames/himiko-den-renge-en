@@ -11,6 +11,32 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (s71, s72). Other gates as s70: tests 86 passed, smoke ok, jp_left 0 unintended, story 120/120, cover
   38,325/38,327, bincover 0 failing, boxes 0. v1.0 zip kept beside it. Not published: `gh release create` is the
   owner's call.
+- **Session 74 (descenders, D33; not released, not committed at session end unless the owner says so):** g j p q
+  y now hang below the baseline in all text: `tools/font.py` redraws the five HMKKNJ.DAT cells 2 rows higher with
+  2-row tails, `tools/asm/text.asm` glyph_drop / glyph_y draw those codes 2 px lower (string drawer EXE 0x8001CA44,
+  every overlay uses it); build.verify_bins checks the font bit-exactly, new `tests/test_font.py`. Checked in game:
+  3-row test line in the event box (`work/qa/shots/descenders/n0_qa_zoom.png`, tails clear of the frame), menus
+  menu_equip/gift_list/map_store/map_info/save and battle_skill (12 px-pitch ability list: tails end just above
+  the next row, legible). Build: disc 1 track 1 sha1 9ae1ccb0, disc 2 4b30fdc5, disc 3 bb1c8967; smoke ok, check
+  green. **Before a v1.2 release:** code + font change = full re-tour (`qa_gate.py scope`), then release.py.
+  `docs/re/font.md` corrected: the font is two 256-wide pages, rows 11 px.
+  **n0_1 freeze: diagnosed, a warp artefact, not a translation bug.** `warp.py n0_1 --build` stops at frame
+  ~10500 after "That concludes the report." (v1.0, v1.1 and this build alike). `tools/lua/probe_freeze.lua`
+  (--debugger) caught the pause at pc 0x8002FF1C, inside sprintf (0x8002FED4), called from EVENT 0x8009F12C with
+  format pointer a1 = 0x31303038 ("8001", stack text). The council's "next target" proposal picks an advisor from
+  heroines 1-6 who have joined (byte +0x28 of each 0x38-byte record at 0x80053778 != 0xFF) and indexes the 18
+  proposal lines (table 0x80091A04, copied whole to sp+0x38) as (advisor-1)*3 + rand()%3. The warp starts N0 from
+  bare New Game memory: all six bytes are 0xFF (RAM dump `work/qa/warp/n0_1_freeze/freeze_ram.bin`), the
+  candidate count is 0, `blez s6` (0x8009EFA0) skips the pick, advisor = 0, index -2, garbage format string. The
+  game has no guard there (original code, untouched by the build); real play reaches the first council with
+  heroines joined. The pointer table and the switch table (0x80091E00) are intact in the build. Not known: why
+  today's runs reach the proposal while the s70 tour and the original-disc run sat on the report box with no
+  arrow (the branch at N0 0x3321 differs: original took 0x3349). **Fixed in the warp:** `mkscenes.py` family
+  "N0" pokes 0x800537D8=0 (heroine 1 joined; 0x00 is what Kutani's and Kiyomizu's records hold in a real save);
+  n0_1 and n0_2 now run to 12500 on the build, n0_1 plays Imari's proposals ("let's attack Kanoya Castle next")
+  and leaves the council (`work/qa/shots/descenders/n0_proposal.png`). The proposal is op FA case 2 reached via
+  `FA 8`, used only by disc 2's N0 (no other EVE has it). Side effect: FA 0 adds joined members to the weekly
+  talisman count, so the warp shows 4 instead of 3.
 - **Session 71 (FMV subtitles, D31):** The owner asked for subtitles on the movies. 22 distinct STR files, speech
   in 9 (HMM_01 04 05 07 08 09 10 11 19); 89 lines in `gfx/fmv_subs.tsv` (time, speaker, jp, en), burned in by
   `tools/fmvsub.py` (build.py patches + verify_bins; white PT Sans Bold 14, black outline + shadow, no box).

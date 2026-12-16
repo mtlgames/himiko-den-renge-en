@@ -202,6 +202,10 @@ FAMILY = {
     "A_00": (False, "", 12000),
     "E_00": (False, "v0.245=1", E00_FRAMES),
     "OMAKE": (False, "", 12000),
+    # N0's council end proposes the next target through a heroine who has joined (byte +0x28 of her 0x38-byte
+    # record at 0x80053778, 0xFF = not joined; 0x00 as Kutani and Kiyomizu have in a real save). Warped from New
+    # Game none has, and the game indexes before its line table and hangs in sprintf (docs/re/flow.md §Warp).
+    "N0": (False, "0x800537D8=0", 12500),
     "N": (False, "", 12500),
     "CHR_": (False, "v3.1=6", 12500),
     "REN_C_": (False, "v3.1=6,v3.2=1", 12500),

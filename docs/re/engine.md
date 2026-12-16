@@ -153,8 +153,9 @@ track grows; its CD-DA track files keep their size (the cue is per-track files) 
   colour, 0x10-0x13 = icons, 0x20-0x7F = half-width ASCII (index byte-0x20: u = (i>>2)*6, bit plane i&3, 6 px),
   0xA0-0xDF = half-width katakana (index byte-0x40), else a Shift-JIS pair (12 px).
 - **Font: the game's own 6 px half-width ASCII** (decision D10). Torture line (every printable byte, 3 rows of 32):
-  `work/qa/shots/phase5/torture_ascii.png`, all glyphs draw; 0x5C is `¥` (never use a backslash); g/p/q/y are
-  cramped (phase-8 glyph polish in HMKKNJ.DAT).
+  `work/qa/shots/phase5/torture_ascii.png`, all glyphs draw; 0x5C is `¥` (never use a backslash). g j p q y have
+  real descenders since session 74 (D33, `docs/re/font.md`): drawn 2 px lower by glyph_drop / glyph_y in
+  `tools/asm/text.asm` (hooks at 0x8001CB00 and 0x8001CB6C, stubs in reader 2's spare room at 0x8002E408).
 - The "wrong glyphs" bug (`ABC` drew `モ`) was `text.asm` opening the EXE with header size 0x8000F800 - 0x800: both
   reader patches went 0x800 bytes late (over other code) and the original readers ran on the `1F lo hi 00`
   references. Fixed; `tests/test_build.py::test_asm_writes_only_its_ranges` guards it. Probe:
