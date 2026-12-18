@@ -9,6 +9,15 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 or memory card helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/1_dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/2_choice.png" alt="Choice" width="49%">
+  <img src="docs/screenshots/3_castle_menu.png" alt="Castle menu" width="49%">
+  <img src="docs/screenshots/4_army_info.png" alt="Army info" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
